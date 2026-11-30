@@ -1,4 +1,3 @@
-import { ChevronRight } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { card, pressable } from "@/components/native/saved/savedStyles";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
@@ -20,7 +19,7 @@ export default function ChipotleBasePicker({ bases, readyMade, onBuild, onMenu }
 }) {
   return (
     <div className="px-[18px]">
-      <SectionHeading id="chipotle-bases" title="Build your own" hint="Pick a base" />
+      <SectionHeading id="chipotle-bases" title="Build your own" />
       <ul aria-labelledby="chipotle-bases" className="grid grid-cols-2 gap-2.5">
         {bases.map((base) => (
           <li key={base.id} className="min-w-0">
@@ -40,35 +39,17 @@ export default function ChipotleBasePicker({ bases, readyMade, onBuild, onMenu }
 
       {readyMade.length ? (
         <>
-          <SectionHeading id="chipotle-ready-made" title="Ready-made" hint="No building" />
-          <ul aria-labelledby="chipotle-ready-made" className="flex flex-col gap-2.5">
+          <SectionHeading id="chipotle-explore-menu" title="Explore the menu" />
+          <ul aria-labelledby="chipotle-explore-menu" className="grid grid-cols-2 gap-2.5">
             {readyMade.map((group) => (
-              <li key={group.id}>
+              <li key={group.id} className="min-w-0">
                 <button
                   type="button"
                   onClick={() => onMenu(group.id)}
-                  aria-label={`${group.label}, ${group.count} items${group.startsAt ? `, starts at ${Math.round(group.startsAt.calories)} calories` : ""}`}
-                  className={`flex w-full cursor-pointer items-center gap-3 rounded-[22px] py-2.5 pl-2.5 pr-3.5 text-left focus-ring ${card} ${pressable}`}
+                  className={`flex h-full w-full cursor-pointer flex-col items-center gap-2.5 rounded-[22px] px-2.5 pb-3 pt-3.5 text-center focus-ring ${card} ${pressable}`}
                 >
-                  <RestaurantItemImage src={group.image} alt="" containerClassName="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
-                  <span className="block min-w-0 flex-1">
-                    <span className="flex items-baseline gap-2">
-                      <span className="min-w-0 flex-1 truncate text-base font-bold leading-5">{group.label}</span>
-                      <span className="shrink-0 text-[13px] text-slate-500">{group.count} items</span>
-                    </span>
-                    {group.startsAt ? (
-                      <span aria-hidden="true" className="mt-1.5 flex items-baseline gap-2 rounded-xl bg-slate-50 px-2.5 py-1.5 text-xs font-extrabold tabular-nums">
-                        <span className="text-[11px] font-bold text-slate-500">Starts at</span>
-                        <span className={`font-heading text-[14px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{Math.round(group.startsAt.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
-                        <span className="ml-auto flex gap-2">
-                          <span className={macroColorTokens.protein.valueClassName}>{g(group.startsAt.protein)} P</span>
-                          <span className={macroColorTokens.carbs.valueClassName}>{g(group.startsAt.carbs)} C</span>
-                          <span className={macroColorTokens.totalFat.valueClassName}>{g(group.startsAt.totalFat)} F</span>
-                        </span>
-                      </span>
-                    ) : null}
-                  </span>
-                  <ChevronRight size={20} strokeWidth={2.4} className="shrink-0 text-slate-400" aria-hidden="true" />
+                  <RestaurantItemImage src={group.image} alt="" containerClassName="flex size-[72px] items-center justify-center overflow-hidden rounded-[18px] bg-white" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
+                  <span className="text-[15px] font-bold leading-5">{group.label}</span>
                 </button>
               </li>
             ))}
@@ -79,11 +60,10 @@ export default function ChipotleBasePicker({ bases, readyMade, onBuild, onMenu }
   );
 }
 
-function SectionHeading({ id, title, hint }: { id: string; title: string; hint: string }) {
+function SectionHeading({ id, title }: { id: string; title: string }) {
   return (
-    <div className="flex items-baseline px-1 pb-2.5 pt-[22px]">
-      <h2 id={id} className="flex-1 text-xl font-bold">{title}</h2>
-      <span className="text-sm font-semibold text-slate-500">{hint}</span>
+    <div className="px-1 pb-2.5 pt-[22px]">
+      <h2 id={id} className="text-xl font-bold">{title}</h2>
     </div>
   );
 }

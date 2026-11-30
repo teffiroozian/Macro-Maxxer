@@ -34,6 +34,7 @@ import type { CoreMacros } from "@/types/nutrition";
 import type { RestaurantData } from "@/types/restaurant";
 import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./ChipotleBasePicker";
 import ChipotleBuilder from "./ChipotleBuilder";
+import ChipotleReadyMadeMenu from "./ChipotleReadyMadeMenu";
 import { BUILD_ENTREES, isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ReadyMadeGroup } from "./useChipotleBuild";
 
 const BUILD_TITLES: Record<BuildEntree, string> = {
@@ -226,7 +227,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     return (
       <>
         <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50" />
-        <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 shadow-[0_1px_0_#e2e8f0]">
+        <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900">
           <button type="button" onClick={back} aria-label="Back to bases" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
           <div className="flex min-w-0 flex-1 items-center gap-[9px]">
             <NativeRestaurantLogo src={logo} size={32} />
@@ -234,8 +235,11 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           </div>
           <span className="pr-1 text-[15px] text-slate-500">{groupItems[group].length} items</span>
         </header>
-        <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 px-[18px] pb-6 pt-[calc(var(--safe-area-top)+66px)] text-slate-900">
-          <ItemList rows={groupItems[group]} {...listProps} />
+        <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900">
+          <ChipotleReadyMadeMenu
+            key={group} restaurantId={id} items={groupItems[group]} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+            inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
+          />
         </main>
         {toast}
       </>

@@ -15,7 +15,7 @@ import { nutritionOf, useChipotleBuild, type BuildEntree, type BuildSection, typ
 const BAR = 52;
 const TACO_COUNTS: ChipotleTacoCount[] = [1, 3];
 
-type NavEntry = { id: string; label: string; count?: string };
+type NavEntry = { id: string; label: string };
 
 // Keyed by base, so each base starts empty.
 export default function ChipotleBuilder({ restaurantId, entree, ingredients, config, logo, title, onBack, onAdd }: {
@@ -36,21 +36,22 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
   const rest = sections.filter((section) => section.id !== "included ingredients");
   const nav: NavEntry[] = [
     ...(base ? [{ id: "base", label: entree === "tacos" ? "Tacos" : "Meal" }] : []),
-    ...rest.map((section) => {
-      const n = section.items.filter((item) => item.id && build.selected.has(item.id)).length;
-      return { id: section.id, label: section.title, count: n ? (section.max && section.max > 1 ? `${n}/${section.max}` : String(n)) : undefined };
-    }),
+    ...rest.map((section) => ({ id: section.id, label: section.title })),
   ];
   const [active, setActive] = useState(nav[0]?.id);
   const sectionOf = (id: string) => document.getElementById(`build-section-${id.replace(/\s+/g, "-")}`);
   const navRef = useRef<HTMLDivElement>(null);
   const navIds = nav.map((entry) => entry.id).join("|");
+  // While a pill tap scrolls the page, keep that pill highlighted.
+  const jumping = useRef(false);
+  const [confirmClear, setConfirmClear] = useState(false);
 
   // The section under the nav is the one being browsed.
   useEffect(() => {
     let frame = 0;
     const update = () => {
       frame = 0;
+      if (jumping.current) return;
       const line = (navRef.current?.getBoundingClientRect().bottom ?? 0) + 12;
       let current = navIds.split("|")[0];
       for (const id of navIds.split("|")) {
@@ -66,9 +67,16 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
     return () => { window.removeEventListener("scroll", onScroll); if (frame) cancelAnimationFrame(frame); };
   }, [navIds]);
 
-  // Keep the active pill in view when the list holds more than fits.
+  // Keep the active pill in view when the list holds more than fits. This
+  // scrolls only the pill strip: scrollIntoView would also move the page and
+  // cancel the scroll a pill tap just started.
   useEffect(() => {
-    navRef.current?.querySelector<HTMLElement>(`[data-nav="${active}"]`)?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    const pill = navRef.current?.querySelector<HTMLElement>(`[data-nav="${active}"]`);
+    const strip = pill?.parentElement;
+    if (!pill || !strip) return;
+    const left = pill.offsetLeft - strip.scrollLeft;
+    if (left < 0) strip.scrollTo({ left: pill.offsetLeft - 4 });
+    else if (left + pill.offsetWidth > strip.clientWidth) strip.scrollTo({ left: pill.offsetLeft + pill.offsetWidth - strip.clientWidth + 4 });
   }, [active]);
 
   const jump = (id: string) => {
@@ -76,6 +84,10 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
     const bottom = navRef.current?.getBoundingClientRect().bottom ?? 0;
     if (!element) return;
     setActive(id);
+    jumping.current = true;
+    const release = () => { jumping.current = false; window.removeEventListener("scrollend", release); };
+    window.addEventListener("scrollend", release);
+    window.setTimeout(release, 1000);
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.scrollTo({ top: Math.max(0, window.scrollY + element.getBoundingClientRect().top - bottom - 4), behavior: smooth ? "smooth" : "instant" });
   };
@@ -90,7 +102,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
           <NativeRestaurantLogo src={logo} size={32} />
           <h1 className="min-w-0 truncate text-[17px] font-bold">{title}</h1>
         </div>
-        <button type="button" onClick={build.clear} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
+        <button type="button" onClick={() => setConfirmClear(true)} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
       </header>
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900">
@@ -101,7 +113,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
                 const on = entry.id === active;
                 return (
                   <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-1 shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-3 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
-                    {entry.label}{entry.count ? <span className={`text-xs font-extrabold ${on ? "text-emerald-200" : "text-accent-strong"}`}>{entry.count}</span> : null}
+                    {entry.label}
                   </button>
                 );
               })}
@@ -160,6 +172,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
       </main>
 
       <ChipotleBuildIsland build={build} onAdd={(quantity) => onAdd(build.cartItem(quantity), build.clear)} />
+      {confirmClear ? <ClearConfirm onCancel={() => setConfirmClear(false)} onClear={() => { build.clear(); setConfirmClear(false); }} /> : null}
     </>
   );
 }
@@ -243,6 +256,28 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
         </div>
       ) : null}
       {control?.disabled ? <p className="-mt-1 px-4 pb-2.5 text-xs font-semibold text-slate-500">Half portion each when you pick two</p> : null}
+    </div>
+  );
+}
+
+function ClearConfirm({ onCancel, onClear }: { onCancel: () => void; onClear: () => void }) {
+  const cancelRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    cancelRef.current?.focus();
+    const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") onCancel(); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onCancel]);
+  return (
+    <div className="fixed inset-0 z-[var(--z-dialog)] flex items-center justify-center bg-slate-900/40 px-8" onClick={onCancel}>
+      <div role="alertdialog" aria-modal="true" aria-labelledby="clear-build-title" aria-describedby="clear-build-detail" onClick={(event) => event.stopPropagation()} className="w-full max-w-[300px] rounded-3xl bg-white p-5 text-center shadow-[0_20px_40px_-12px_rgb(15_23_42/0.35)]">
+        <h2 id="clear-build-title" className="text-[17px] font-bold text-slate-900">Clear your selections?</h2>
+        <p id="clear-build-detail" className="mt-1.5 text-sm text-slate-500">This removes everything you&apos;ve picked so far.</p>
+        <div className="mt-5 grid grid-cols-2 gap-2.5">
+          <button ref={cancelRef} type="button" onClick={onCancel} className="h-11 cursor-pointer rounded-full bg-slate-100 text-[15px] font-semibold text-slate-700 active:bg-slate-200 focus-ring">Cancel</button>
+          <button type="button" onClick={onClear} className="h-11 cursor-pointer rounded-full bg-red-600 text-[15px] font-semibold text-white active:bg-red-700 focus-ring">Clear</button>
+        </div>
+      </div>
     </div>
   );
 }
