@@ -4,12 +4,17 @@
 //   npm run ios:install -- --check    only report whether the phone is reachable
 //   npm run ios:install -- --no-build install the last build again
 //   npm run ios:install -- --renew    let Xcode renew an expired signing profile
+//   npm run ios:live                  install a dev build that loads `npm run dev:ios`
+//                                     from this Mac over Wi-Fi and live-reloads
+//
+// A live install keeps loading the Mac until a normal ios:install replaces it.
+// Set IOS_LIVE_HOST to override the Mac address the live build points at.
 //
 // Installs over the existing app and never uninstalls it, so app data stays.
 // Set IOS_DEVICE to a UDID when more than one iPhone is paired.
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
-import { homedir, tmpdir } from "node:os";
+import { homedir, networkInterfaces, tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -17,7 +22,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // Outside the repository, so builds leave nothing to commit.
 const derivedData = path.join(homedir(), "Library/Developer/Xcode/DerivedData/MacroMaxxer-ios-install");
 const appPath = path.join(derivedData, "Build/Products/Debug-iphoneos/App.app");
-const FLAGS = ["--check", "--no-build", "--renew"];
+const FLAGS = ["--check", "--no-build", "--renew", "--live"];
+const DEV_PORT = 3001;
 const args = process.argv.slice(2);
 const unknown = args.filter((arg) => !FLAGS.includes(arg));
 if (unknown.length) fail(`Unknown option: ${unknown.join(", ")}. Options: ${FLAGS.join(", ")}`);
@@ -27,9 +33,9 @@ function fail(message) {
   process.exit(1);
 }
 
-function run(label, command, commandArgs, hint = "") {
+function run(label, command, commandArgs, hint = "", env = process.env) {
   console.log(`\n▸ ${label}`);
-  const result = spawnSync(command, commandArgs, { cwd: root, stdio: "inherit" });
+  const result = spawnSync(command, commandArgs, { cwd: root, stdio: "inherit", env });
   if (result.error || result.status !== 0) {
     fail(`${label} failed.${result.error ? ` ${result.error.message}` : ""}${hint ? `\n${hint}` : ""}`);
   }
@@ -76,15 +82,47 @@ if (!phone.state || phone.state === "unavailable") {
 }
 if (args.includes("--check")) process.exit(0);
 
-if (!args.includes("--no-build")) {
-  run("Build the web bundle", "npm", ["run", "build:capacitor"]);
-  run("Sync into the iOS project", "npx", ["cap", "sync", "ios"]);
+// The Mac's address on the Wi-Fi network the phone shares (Wi-Fi first).
+function lanAddress() {
+  if (process.env.IOS_LIVE_HOST) return process.env.IOS_LIVE_HOST;
+  const interfaces = networkInterfaces();
+  const candidates = ["en0", "en1", ...Object.keys(interfaces)]
+    .flatMap((name) => interfaces[name] ?? [])
+    .filter((net) => net.family === "IPv4" && !net.internal);
+  if (!candidates.length) fail("This Mac has no network address. Join the same Wi-Fi as the iPhone.");
+  return candidates[0].address;
+}
+
+const signing = ["-allowProvisioningUpdates"];
+function buildApp(env) {
   run("Build and sign the app", "xcodebuild", [
     "-project", "ios/App/App.xcodeproj", "-scheme", "App", "-configuration", "Debug",
     "-destination", "generic/platform=iOS", "-derivedDataPath", derivedData, "-quiet",
-    ...(args.includes("--renew") ? ["-allowProvisioningUpdates"] : []),
+    ...(args.includes("--renew") ? signing : []),
     "build",
-  ], "If the error mentions signing or a profile, run: npm run ios:install -- --renew");
+  ], "If the error mentions signing or a profile, run it again with -- --renew", env);
+}
+
+if (args.includes("--live")) {
+  const url = `http://${lanAddress()}:${DEV_PORT}`;
+  const reachable = await fetch(url, { signal: AbortSignal.timeout(5000) }).then(() => true, () => false);
+  console.log(reachable ? `▸ dev:ios answers at ${url}` : `! Nothing answers at ${url} yet. Start it with: npm run dev:ios`);
+  // The bundled copy is only a fallback here, so build it only when missing.
+  if (!existsSync(path.join(root, "out/index.html"))) run("Build the web bundle", "npm", ["run", "build:capacitor"]);
+  const env = { ...process.env, CAP_SERVER_URL: url };
+  run(`Point the iOS app at ${url}`, "npx", ["cap", "sync", "ios"], "", env);
+  buildApp(env);
+  run("Install over the existing app", "xcrun", ["devicectl", "device", "install", "app", "--device", phone.udid, appPath],
+    "The app was not removed. If the profile expired, run: npm run ios:live -- --renew");
+  console.log(`\n✓ Installed. Open Macro Maxxer on the phone: it loads ${url} while npm run dev:ios runs.`);
+  console.log("  Run npm run ios:install to go back to the bundled app.");
+  process.exit(0);
+}
+
+if (!args.includes("--no-build")) {
+  run("Build the web bundle", "npm", ["run", "build:capacitor"]);
+  run("Sync into the iOS project", "npx", ["cap", "sync", "ios"]);
+  buildApp(process.env);
 } else if (!existsSync(appPath)) {
   fail("There is no earlier build to install. Run without --no-build.");
 }

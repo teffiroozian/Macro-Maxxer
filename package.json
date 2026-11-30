@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
-    "dev:ios": "IOS_DEV=1 next dev --webpack --port 3001",
+    "dev:ios": "IOS_DEV=1 next dev --webpack --hostname 0.0.0.0 --port 3001",
     "build": "next build",
     "build:capacitor": "node scripts/build-capacitor.mjs",
     "ios:install": "node scripts/ios-install.mjs",
+    "ios:live": "node scripts/ios-install.mjs --live",
     "start": "next start",
     "lint": "eslint",
     "test": "node --import tsx --test tests/*.test.mjs",

@@ -1,3 +1,4 @@
+import { networkInterfaces } from "node:os";
 import type { NextConfig } from "next";
 
 const isCapacitorBuild = process.env.CAPACITOR_BUILD === "1";
@@ -7,12 +8,22 @@ const isCapacitorBuild = process.env.CAPACITOR_BUILD === "1";
 // The production guard keeps a stray IOS_DEV from leaking into a real build.
 const isIosDev = process.env.IOS_DEV === "1" && process.env.NODE_ENV !== "production";
 const isNativeTarget = isCapacitorBuild || isIosDev;
+// The iPhone app loads dev:ios from the Mac's network address (`npm run
+// ios:live`), so Next must accept that origin for its hot-reload connection.
+const lanOrigins = Object.values(networkInterfaces())
+  .flat()
+  .filter((net) => net && net.family === "IPv4" && !net.internal)
+  .map((net) => net!.address);
 
 const nextConfig: NextConfig = {
   ...(isCapacitorBuild ? { output: "export" as const } : {}),
   // Separate output and tsconfig so dev:ios can run beside `npm run dev`.
   ...(isIosDev
-    ? { distDir: ".next-ios", typescript: { tsconfigPath: "tsconfig.ios-dev.json" } }
+    ? {
+        distDir: ".next-ios",
+        typescript: { tsconfigPath: "tsconfig.ios-dev.json" },
+        allowedDevOrigins: [...lanOrigins, "*.local"],
+      }
     : {}),
   env: {
     NEXT_PUBLIC_CAPACITOR_BUILD: isNativeTarget ? "1" : "0",
