@@ -1,0 +1,59 @@
+{
+  "restaurant": "in-n-out",
+  "targetIds": [
+    "in-n-out-coffee",
+    "in-n-out-decaf-coffee"
+  ],
+  "productNames": [
+    "Coffee",
+    "Decaf Coffee"
+  ],
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "stylePreset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+  "registryPath": "docs/image-import/discovery/in-n-out/candidates.json",
+  "officialCategoryLead": {
+    "url": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/cups.png?v=1.2&package=INNOUT",
+    "result": "Returned HTML in the earlier production check. Category lead only."
+  },
+  "references": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current menu identities and documented portions",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu",
+      "role": "Official menu category coverage",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.reddit.com/r/innout/comments/1k30sup/finally_tried_the_coffee/",
+      "imageUrl": "https://i.redd.it/lbij2zdzntve1.jpeg",
+      "sourceDate": "2025-04-19",
+      "creator": "Customer post",
+      "imageSha256": "3bb3dd4f6a91b8cd99f8166c0f576acf64618f30c07309b2b81bda693428905e",
+      "rights": "Inspected for visual facts, with no generation grant established.",
+      "role": "Exact regular coffee cup with white sipping lid, brown palm row and wave lines. Decaf lid variation is anecdotal.",
+      "usedForGeneration": false
+    },
+    {
+      "asset": "/restaurants/in-n-out/imported/c6a977688c3ae806f1750ee53fbbe716aa6e5aacdede4a33137bbe1b29a5850a.webp",
+      "evidencePath": "docs/image-import/evidence/in-n-out-hot-cocoa-production-design-a.json",
+      "sha256": "c6a977688c3ae806f1750ee53fbbe716aa6e5aacdede4a33137bbe1b29a5850a",
+      "role": "Internal Design A style and hot-cup category geometry",
+      "usedForGeneration": true
+    }
+  ],
+  "prompt": "Create one original photorealistic commercial menu packshot of a 15 US fl oz takeaway coffee in a straight-sided, gently tapered tall white paper hot cup, seated low-profile raised white plastic sipping lid and no straw. Packaging is based on a current real In-N-Out coffee: a row of muted warm brown palm silhouettes around the upper rim bracketed by thin brown rules, several delicate irregular brown wave lines beneath, white lower cup. No overflow, visible liquid, handle, steam, props, or extra text. Use the supplied Macro Maxxer generated asset as Design A style reference: smoothly diffused clean warm-neutral lighting, front three-quarter view with a hint of top, realistic material textures, upright and centered with consistent breathing space, full silhouette, a short subtle soft ground contact shadow. Export one square with true transparent alpha, including clean edges, no white matte, no stray pixels, no drawn checkerboard. Cup and soft shadow only.",
+  "sharedAsset": true,
+  "fidelityConcern": "The regular coffee cup is documented. Decaf may use a different lid color or marking.",
+  "assetPath": "/restaurants/in-n-out/imported/beb2de7f5a6c25441b7dcfae2ae16fda36afeb663fb09d42dbe87cd023e860ee.webp",
+  "assetSha256": "beb2de7f5a6c25441b7dcfae2ae16fda36afeb663fb09d42dbe87cd023e860ee",
+  "originalSha256": "263f1186327216489023d76c93ddd113140430c30bdbfa02709059333c64ad96",
+  "alphaQA": {
+    "marginAlphaMax": 0,
+    "transparentPixels": 375504,
+    "translucentLowerPixels": 4470
+  }
+}

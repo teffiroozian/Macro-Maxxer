@@ -1,0 +1,47 @@
+{
+  "targetId": "in-n-out-hot-cocoa",
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "discovery": {
+    "registry": "docs/image-import/discovery/in-n-out/candidates.json",
+    "exactRegistryCandidate": [],
+    "officialMenu": "https://www.in-n-out.com/menu",
+    "officialImageUrl": "https://www.in-n-out.com/ino-images/default-source/history/hero-2018a.jpg",
+    "retrievalResult": "HTML response, no image bytes",
+    "orderingSystemExactReference": "None established"
+  },
+  "reference": {
+    "source": "https://www.tastingtable.com/2080771/in-n-out-hot-cocoa-ghirardelli/",
+    "imageUrl": "https://www.tastingtable.com/img/gallery/the-iconic-california-chocolate-behind-in-n-outs-hot-cocoa/intro-1768943204.jpg",
+    "creator": "In-N-Out / Facebook, as credited by Tasting Table",
+    "published": "2026-01-25 (article; original capture date unknown)",
+    "rights": "Standing user authorization for public official references; separate third-party grant not established.",
+    "role": "Brand-credited exact Hot Cocoa cup and lid, republished in 2026",
+    "referenceSha256": "1dab9c66580d6a3d9a8e9920efcbe80c7df527800f1b41db3352828aac059f0b",
+    "usedForGeneration": true
+  },
+  "corroboratingEvidence": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current official default recipe and portion confirmation"
+    }
+  ],
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "approvedAsset": "/restaurants/in-n-out/imported/9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d.webp",
+    "sha256": "9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d",
+    "scope": "Design A light, framing, and shadow"
+  },
+  "prompt": "Create original Macro Maxxer Design A restaurant menu photography of exactly one standard In-N-Out Hot Cocoa, the small 8 fluid ounce serving. Image 1 is an In-N-Out product image and is used only for package identity: short white slightly tapered paper cup, dark cocoa-brown thin horizontal lines, palm trees and fine waves, a dark brown raised flat sip-through lid with a small oval drinking opening, no straw. Show the full modest 8 oz cup including its base recreated in new studio lighting, with cover ON like the product reference, no steam, no topping visible and no other item. Image 2 guides warm realistic light, soft feathered contact shadow and consistent airy margins only, not its food. Centered square transparent alpha, upright full product, three-quarter angle from slightly above the brown lid. Clean naturally antialiased rim and zero pale fringes, stray pixels, or background. Faithful takeaway appearance rather than a cafe mug or gourmet topping.",
+  "sourceChecks": {
+    "productName": "Hot Cocoa",
+    "defaultVariantId": "in-n-out-hot-cocoa-8-fl-oz"
+  },
+  "fidelityConcern": "Reference crops the cup base. Height and lower print are inferred from the 8 fl oz serving and visible packaging.",
+  "alphaQA": {
+    "marginAlphaMax": 1,
+    "transparentPixels": 360376,
+    "translucentContactPixels": 5415
+  },
+  "originalSha256": "8377605010554232c88a856a677620c643b947a936295266ddb8de469a743a01"
+}

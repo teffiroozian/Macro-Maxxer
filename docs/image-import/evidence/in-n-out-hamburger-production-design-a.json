@@ -1,0 +1,48 @@
+{
+  "targetId": "in-n-out-hamburger",
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "discovery": {
+    "registry": "docs/image-import/discovery/in-n-out/candidates.json",
+    "exactRegistryCandidate": [],
+    "officialMenu": "https://www.in-n-out.com/menu",
+    "officialImageUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/ingredients/hamburger.jpg?package=INNOUT&v=2023",
+    "retrievalResult": "HTML response, no image bytes",
+    "orderingSystemExactReference": "None established"
+  },
+  "reference": {
+    "source": "https://commons.wikimedia.org/wiki/File:In-N-Out_Hamburger_(14628668703).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/In-N-Out_Hamburger_%2814628668703%29.jpg",
+    "creator": "Willis Lam",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "captured": "2014-07-04",
+    "role": "Exact one-patty Hamburger with onions; current official ingredient description corroborates food identity",
+    "referenceSha256": "c8991811a97d26578786ce97c6dba4358a2203ed2610d6912e479cde6930fcca",
+    "usedForGeneration": true,
+    "licenseRequirements": "Credit author, link license and source, indicate changes, and assess share-alike for any distributed adaptation."
+  },
+  "corroboratingEvidence": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current official default recipe and portion confirmation"
+    }
+  ],
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "approvedAsset": "/restaurants/in-n-out/imported/9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d.webp",
+    "sha256": "9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d",
+    "scope": "Design A light, framing, and shadow"
+  },
+  "prompt": "Create a fresh, original commercial menu photograph of one standard In-N-Out hamburger with raw onion. Reference 1 describes the actual food and proportion; reference 2 is approved Macro Maxxer Design A lighting, camera, and crop only (it is a double burger, so do not copy its layers or wrapper details). One thin grilled beef patty, golden plain toasted bun without seeds, iceberg lettuce, tomato, raw onion ring and spread. No cheese whatsoever. Simple folded white In-N-Out wrapper at lower rear/sides with restrained red palm print, open in front to see layers. Do not put 'Double-Double' on the wrapper. No tray, fries, ketchup packet, or other object. Realistic everyday proportions. Warm soft commercial side light, low front three-quarter view, full product alone centered in a square with generous ~10% margins, actual transparent alpha, short soft translucent contact shadow, clean antialiased silhouette with no stray pixels or pale fringes.",
+  "sourceChecks": {
+    "productName": "Hamburger",
+    "defaultVariantId": "in-n-out-hamburger-with-onion"
+  },
+  "fidelityConcern": "The exact reference is from 2014. Wrapper folds, printing placement and portions are approximate.",
+  "alphaQA": {
+    "marginAlphaMax": 1,
+    "transparentPixels": 263842,
+    "translucentContactPixels": 10271
+  },
+  "originalSha256": "cb4d94cefb03e21c5d3296c5fa0a4ecd6a3f67c495553f42a58483e191bc02b0"
+}

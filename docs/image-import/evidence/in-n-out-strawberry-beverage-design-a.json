@@ -1,0 +1,58 @@
+{
+  "restaurant": "in-n-out",
+  "targetIds": [
+    "in-n-out-strawberry-shake"
+  ],
+  "productNames": [
+    "Strawberry Shake"
+  ],
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "stylePreset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+  "registryPath": "docs/image-import/discovery/in-n-out/candidates.json",
+  "officialCategoryLead": {
+    "url": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/shakes.png?package=INNOUT",
+    "result": "Returned HTML in the earlier production check. Category lead only."
+  },
+  "references": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current menu identities and documented portions",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu",
+      "role": "Official menu category coverage",
+      "usedForGeneration": false
+    },
+    {
+      "asset": "/restaurants/in-n-out/imported/01e9b9edc90c65bc0430f3276ae4e6e4b178490dc445aea6e5953e14f98b1a36.webp",
+      "evidencePath": "docs/image-import/evidence/in-n-out-vanilla-shake-production-design-a.json",
+      "sha256": "01e9b9edc90c65bc0430f3276ae4e6e4b178490dc445aea6e5953e14f98b1a36",
+      "role": "Internal Design A edit target and verified shake packaging",
+      "usedForGeneration": true
+    },
+    {
+      "evidencePath": "docs/image-import/evidence/in-n-out-vanilla-shake-reference-verification.json",
+      "role": "Newer exact Vanilla photos corroborate common shake packaging.",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.sfgate.com/food/article/in-n-out-eliminates-ingredient-from-menu-20327196.php",
+      "sourceDate": "2025",
+      "role": "Restaurant-confirmed removal of artificial color supports a muted interpretation. Exact current shade is unverified.",
+      "usedForGeneration": false
+    }
+  ],
+  "prompt": "Precisely edit the provided In-N-Out Vanilla Shake Design A asset into Strawberry Shake. Preserve the same green palm/wave print, cup size and silhouette, low lid, red-striped straw, lighting, angle, and position. The tiny amount of shake seen through the lid becomes a very soft muted pale pink, a conservative approximation. No fruit, red streaks, or garnish. Do not open or remove the lid. A single full product centered in a square with the established Design A padding, soft warm natural commercial lighting, genuinely transparent background, and a short faint neutral contact shadow. Clean natural antialiased edges, no white matte, stray specks, floor, extra props or text overlays.",
+  "sharedAsset": false,
+  "fidelityConcern": "Subtle pink tint is approximate after reformulation. Corrected shake family packaging is reused.",
+  "assetPath": "/restaurants/in-n-out/imported/08919f7a5fcfccdae4211c1efd8e43ab101a4204cb71f9dfdd1c4f1583679b31.webp",
+  "assetSha256": "08919f7a5fcfccdae4211c1efd8e43ab101a4204cb71f9dfdd1c4f1583679b31",
+  "originalSha256": "45181240ccc88b714bb0fbcb640d3ada94e384eaa68e5ca94ded2aa5b9fec4e2",
+  "alphaQA": {
+    "marginAlphaMax": 1,
+    "transparentPixels": 457989,
+    "translucentLowerPixels": 3132
+  }
+}

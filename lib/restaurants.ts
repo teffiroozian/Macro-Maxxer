@@ -2,11 +2,12 @@
 
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import restaurants from "@/data/restaurants/index.json";
+import { inNOutEntry } from "@/lib/restaurantImports/in-n-out";
 import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
 
 // gives restaurant data the RestaurantIndexEntry shape
-const restaurantIndex = restaurants as RestaurantIndexEntry[];
+const restaurantIndex: RestaurantIndexEntry[] = [...restaurants, inNOutEntry];
 
 // Keep every runtime import explicit. A template import rooted at
 // data/restaurants causes Next/Turbopack to scan raw collector inputs and
@@ -21,6 +22,7 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
   habit: async () => (await import("@/data/restaurants/habit.json")).default as RestaurantMenu,
   mcdonalds: async () =>
     (await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter")).MCDONALDS_GENERATED_RUNTIME_MENU,
+  "in-n-out": async () => (await import("@/lib/restaurantImports/in-n-out")).inNOutMenu,
   mod: async () => (await import("@/data/restaurants/mod.json")).default as RestaurantMenu,
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
   panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,

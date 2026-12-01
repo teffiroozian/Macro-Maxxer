@@ -47,6 +47,12 @@ export default function RestaurantPageContent({
               {restaurantData.nutritionSourceAttribution}
             </p>
           ) : null}
+          {restaurantData.id === "in-n-out" && (
+            <p className="mx-auto mt-3 max-w-3xl text-center text-xs leading-5 text-slate-500">
+              The 15, 22 and 29 fl oz Diet Coke servings report less than 1 g of carbs. Macro calculations use an estimate of 0.5 g for those servings.
+              {" "}<a className="underline" href="/restaurants/in-n-out/image-credits.txt">AI-generated menu image credits</a>
+            </p>
+          )}
         </main>
       </div>
     </>

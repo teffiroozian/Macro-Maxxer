@@ -1,0 +1,62 @@
+{
+  "restaurant": "in-n-out",
+  "targetIds": [
+    "in-n-out-milk"
+  ],
+  "productNames": [
+    "Milk"
+  ],
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "stylePreset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+  "registryPath": "docs/image-import/discovery/in-n-out/candidates.json",
+  "officialCategoryLead": {
+    "url": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/cups.png?v=1.2&package=INNOUT",
+    "result": "Returned HTML in the earlier production check. Category lead only."
+  },
+  "references": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current menu identities and documented portions",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu",
+      "role": "Official menu category coverage",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.reddit.com/r/innout/comments/1ilu1cc/super_bowl_shift_burger_did_not_disappoint_today/",
+      "imageUrl": "https://i.redd.it/h0x6ft63m7ie1.jpg",
+      "sourceDate": "2025-02-10",
+      "creator": "Customer post",
+      "imageSha256": "7844fed6aa108b0cac4be9572a9abd295d6dba1d9637fd5a4768516f22e5ffbf",
+      "rights": "Inspected for visual facts, with no generation grant established.",
+      "role": "Colorado serving shows a blue-and-white gable-top 2% milk carton. Bottle variation is based on customer comments.",
+      "usedForGeneration": false
+    },
+    {
+      "asset": "/restaurants/in-n-out/imported/c6a977688c3ae806f1750ee53fbbe716aa6e5aacdede4a33137bbe1b29a5850a.webp",
+      "evidencePath": "docs/image-import/evidence/in-n-out-hot-cocoa-production-design-a.json",
+      "sha256": "c6a977688c3ae806f1750ee53fbbe716aa6e5aacdede4a33137bbe1b29a5850a",
+      "role": "Internal Design A lighting, framing and shadow only",
+      "usedForGeneration": true
+    }
+  ],
+  "prompt": "Create one original photorealistic commercial menu packshot of In-N-Out's 10 US fl oz 2% reduced-fat milk, represented by a small closed single-serving blue-and-white gable-top paperboard milk carton with folded sealed peak and quadrangular body, as corroborated by a recent U.S. serving. Deep blue main face and white side and upper panels, minimal factual white lettering '2% MILK' and a restrained blue rule. Keep dairy supplier unbranded, no invented logo, no cap, no glass, no liquid or props. Use supplied Macro Maxxer Design A generated photograph for polished clean diffused lighting and framing only. Upright straight-sided carton front three-quarter view so the diagonal gable and right side are visible, centered with generous even clear padding, full silhouette, realistic matte pack textures and a subtle tight soft grounding shadow. Export square, actual transparent alpha, no matte ring, no checkerboard and no stray specks.",
+  "sharedAsset": false,
+  "fidelityConcern": "The unbranded blue-and-white carton represents one documented serving. Supplier and carton or bottle format may vary by market.",
+  "assetPath": "/restaurants/in-n-out/imported/dee00cc7d4397680317dc33d8b631f59abbaf3a6ca05c319b6b3e7a083375340.webp",
+  "assetSha256": "dee00cc7d4397680317dc33d8b631f59abbaf3a6ca05c319b6b3e7a083375340",
+  "originalSha256": "e43fbe6400f1afd0297030725032096c52c1d049950f0099e1c56f951464d3c9",
+  "alphaQA": {
+    "marginAlphaMax": 1,
+    "transparentPixels": 350411,
+    "translucentLowerPixels": 4434
+  },
+  "revision": {
+    "prompt": "Make one limited packaging correction to the supplied original Macro Maxxer Design A milk carton product photo. Preserve the square composition, neutral soft commercial lighting, closed gable-top paper carton, same blue and white color panels, camera angle, proportions and full centered silhouette. On the white top panel REMOVE every palm tree and leave plain white paper with only the single blue rule already present. REMOVE the small line of tiny lettering at the bottom of the blue face. Preserve ONLY the clearly readable 2% MILK on the blue face. No logos, no decoration in place of the palms. Maintain genuine clean transparent alpha with a subtle short soft grounding shadow. Do not add a floor or background.",
+    "priorGeneratedAssetSha256": "98f163f2111eacce34e01c920457ae818cf1679a4004cf22b179953f8d1d89b4",
+    "reason": "Removed speculative decorative branding and tiny label text from the carton."
+  }
+}
