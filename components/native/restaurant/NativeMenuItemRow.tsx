@@ -24,7 +24,7 @@ export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item:
             <span className="absolute -left-1.5 -top-1.5 flex h-[22px] min-w-6 items-center justify-center rounded-[11px] bg-white px-[7px] text-[11.5px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)]">#{rank}</span>
           </span>
           <span className="flex min-w-0 flex-1 flex-col gap-[3px] pt-0.5">
-            <span className="line-clamp-2 text-base font-bold leading-[1.25] text-slate-900">{item.name}</span>
+            <span className="line-clamp-2 font-heading text-[15px] font-bold leading-[1.25] tracking-[-0.02em] text-slate-900">{item.name}</span>
             <span className="mt-[3px]"><NativeProteinScorePill score={getProteinScore(item)} /></span>
           </span>
         </span>

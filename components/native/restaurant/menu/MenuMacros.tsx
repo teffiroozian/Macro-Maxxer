@@ -4,21 +4,24 @@ import type { Nutrition } from "@/types/nutrition";
 
 const LABELS = { calories: "Calories", protein: "Protein", carbs: "Carbs", totalFat: "Fat", fiber: "Fiber" } as const;
 
-export default function MenuMacros({ nutrition, mode = "standard", columns = 4, className = "" }: {
+export default function MenuMacros({ nutrition, mode = "standard", columns = 4, roomy = false, className = "" }: {
   nutrition: Nutrition;
   mode?: CardDisplayMode;
   columns?: 2 | 4;
+  // Featured picks: larger numbers, small medium-weight labels.
+  roomy?: boolean;
   className?: string;
 }) {
   return (
-    <span aria-hidden="true" className={`grid ${columns === 4 ? "grid-cols-4" : mode === "fiber" ? "grid-cols-3" : "grid-cols-2 gap-y-1.5"} ${className}`}>
+    // Columns size to their content and sit left; each number centers over its label.
+    <span aria-hidden="true" className={`grid justify-start ${columns === 4 ? roomy ? "grid-cols-4 gap-x-1" : "grid-cols-[repeat(4,auto)] gap-x-3" : mode === "fiber" ? "grid-cols-[repeat(3,auto)] gap-x-3" : "grid-cols-[repeat(2,auto)] gap-x-5 gap-y-1.5"} ${className}`}>
       {getRankingCardMacroKeys(undefined, mode).map((key) => {
         const value = nutrition[key];
         const known = typeof value === "number" && Number.isFinite(value);
         return (
-          <span key={key} className="block min-w-0">
-            <span className={`block truncate font-heading text-sm font-bold leading-[18px] tracking-[-0.02em] tabular-nums ${known ? macroColorTokens[key].valueClassName : "text-slate-400"}`}>{known ? `${Math.round(value).toLocaleString("en-US")}${key === "calories" ? "" : "g"}` : "—"}</span>
-            <span className="mt-px block text-[10.5px] min-[360px]:text-xs leading-[15px] text-slate-500 dark:text-slate-400">{LABELS[key]}</span>
+          <span key={key} className={`flex min-w-0 flex-col items-center text-center ${roomy ? "" : "min-w-[52px]"}`}>
+            <span className={`block truncate font-heading font-bold tracking-[-0.02em] tabular-nums ${roomy ? "text-[15.5px] leading-5" : "text-sm leading-[18px]"} ${known ? macroColorTokens[key].valueClassName : "text-slate-400"}`}>{known ? `${Math.round(value).toLocaleString("en-US")}${key === "calories" ? "" : "g"}` : "—"}</span>
+            <span className={`mt-px block leading-[15px] text-slate-500 dark:text-slate-400 ${roomy ? "text-[11px] font-medium" : "text-[10.5px] min-[360px]:text-xs"}`}>{LABELS[key]}</span>
           </span>
         );
       })}

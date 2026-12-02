@@ -1049,3 +1049,13 @@ html.capacitor-native.dark .native-order-active:active { background-color: var(-
     html.capacitor-native.dark .native-order-active { background-color: var(--product-accent); }
     html.capacitor-native.dark .native-order-active:active { background-color: var(--product-accent-strong); }
 }
+
+/* iOS app: every heading uses the heading font (Unbounded). Base layer and
+   :where() keep this below utilities, so a heading can still opt out with an
+   explicit font class. */
+@layer base {
+  :where(html.capacitor-native) :where(h1, h2, h3) {
+    font-family: var(--font-unbounded);
+    letter-spacing: -0.02em;
+  }
+}

@@ -6,13 +6,15 @@ export function BoltIcon({ size, color }: { size: number; color: string }) {
   );
 }
 
-export default function NativeProteinScorePill({ score }: { score: number | undefined }) {
+// The web's Protein Score chip: tier-tinted pill, bolt in a tier circle.
+// `short` drops "protein" for narrow grid cards.
+export default function NativeProteinScorePill({ score, short = false, className = "" }: { score: number | undefined; short?: boolean; className?: string }) {
   const t = PILL_TIERS[getScoreTier(score)];
   return (
-    <span className="inline-flex w-fit items-center gap-1.5 rounded-full py-1 pl-1 pr-2.5 text-xs leading-none" style={{ background: t.chip }} aria-hidden="true">
+    <span className={`inline-flex w-fit max-w-full items-center gap-1.5 whitespace-nowrap rounded-full py-[3px] pl-[3px] pr-2 text-[11.5px] leading-none ${className}`} style={{ background: t.chip }} aria-hidden="true">
       <span className="flex size-4 items-center justify-center rounded-full" style={{ background: t.icon }}><BoltIcon size={10} color={t.iconFg} /></span>
       <span style={{ color: t.suffix }}>
-        <b className="font-bold" style={{ color: t.value }}>{formatScore(score)}g protein</b>
+        <b className="font-bold" style={{ color: t.value }}>{formatScore(score)}g{short ? "" : " protein"}</b>
         <span className="ml-0.5">/ 100 cal</span>
       </span>
     </span>

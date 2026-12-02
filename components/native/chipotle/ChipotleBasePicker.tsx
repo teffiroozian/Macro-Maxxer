@@ -3,88 +3,74 @@ import { card, pressable } from "@/components/native/saved/savedStyles";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import type { CoreMacros } from "@/types/nutrition";
+import { ExploreGrid } from "@/components/native/restaurant/RestaurantCategories";
+import RestaurantPanel from "@/components/native/restaurant/RestaurantPanel";
 import type { BuildEntree, ReadyMadeGroup } from "./useChipotleBuild";
 
-export type BaseCard = { id: BuildEntree; label: string; image: string; startsAt: CoreMacros | null; includes: string };
-export type ReadyMadeCard = { id: ReadyMadeGroup; label: string; image: string; count: number; startsAt: CoreMacros | null };
+export type BaseCard<Id extends string = BuildEntree> = { id: Id; label: string; image: string; startsAt: CoreMacros | null; includes: string; startsLabel?: string; note?: string };
+export type ReadyMadeCard<Id extends string = ReadyMadeGroup> = { id: Id; label: string; image: string; count: number; startsAt: CoreMacros | null };
 
 const g = (value: number) => `${Math.round(value)}g`;
 
 // Each base opens the builder; each ready-made group lists its items.
-export default function ChipotleBasePicker({ bases, readyMade, onBuild, onMenu }: {
-  bases: BaseCard[];
-  readyMade: ReadyMadeCard[];
-  onBuild: (id: BuildEntree) => void;
-  onMenu: (id: ReadyMadeGroup) => void;
+// Shared by Chipotle and every imported builder restaurant (CAVA and later).
+export default function ChipotleBasePicker<B extends string = BuildEntree, R extends string = ReadyMadeGroup>({ bases, readyMade, onBuild, onMenu }: {
+  bases: BaseCard<B>[];
+  readyMade: ReadyMadeCard<R>[];
+  onBuild: (id: B) => void;
+  onMenu: (id: R) => void;
 }) {
   return (
-    <div className="px-[18px]">
-      <SectionHeading id="chipotle-bases" title="Build your own" />
-      <ul aria-labelledby="chipotle-bases" className="grid grid-cols-2 gap-2.5">
-        {bases.map((base) => (
-          <li key={base.id} className="min-w-0">
-            <button
-              type="button"
-              onClick={() => onBuild(base.id)}
-              aria-label={`Build a ${base.label}${base.startsAt ? `, starts at ${Math.round(base.startsAt.calories)} calories` : ""}`}
-              className={`flex h-full w-full cursor-pointer flex-col rounded-[22px] px-2.5 pb-3 pt-2.5 text-left focus-ring ${card} ${pressable}`}
-            >
-              <RestaurantItemImage src={base.image} alt="" containerClassName="flex h-[78px] w-full items-center justify-center" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
-              <span className="mt-1.5 block text-center font-heading text-[15px] font-bold tracking-[-0.02em]">{base.label}</span>
-              <StartsAt macros={base.startsAt} includes={base.includes} />
-            </button>
-          </li>
-        ))}
-      </ul>
+    <>
+      <RestaurantPanel id="chipotle-bases" title="Build your own">
+        <ul className="grid grid-cols-2 gap-2.5">
+          {bases.map((base) => (
+            <li key={base.id} className="min-w-0">
+              <button
+                type="button"
+                onClick={() => onBuild(base.id)}
+                aria-label={`${base.label}${base.startsAt ? `, starts at ${Math.round(base.startsAt.calories)} calories` : ""}`}
+                className={`flex h-full w-full cursor-pointer flex-col rounded-[22px] px-2.5 pb-3 pt-2.5 text-left focus-ring ${card} ${pressable}`}
+              >
+                <RestaurantItemImage src={base.image} alt="" containerClassName="flex h-[92px] w-full items-center justify-center" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
+                <span className="mt-1.5 flex min-h-10 flex-1 items-center justify-center text-center font-heading text-[15px] font-bold tracking-[-0.02em]">{base.label}</span>
+                <StartsAt macros={base.startsAt} label={base.startsLabel} note={base.note} />
+              </button>
+            </li>
+          ))}
+        </ul>
+      </RestaurantPanel>
 
       {readyMade.length ? (
-        <>
-          <SectionHeading id="chipotle-explore-menu" title="Explore the menu" />
-          <ul aria-labelledby="chipotle-explore-menu" className="grid grid-cols-2 gap-2.5">
-            {readyMade.map((group) => (
-              <li key={group.id} className="min-w-0">
-                <button
-                  type="button"
-                  onClick={() => onMenu(group.id)}
-                  className={`flex h-full w-full cursor-pointer flex-col items-center gap-2.5 rounded-[22px] px-2.5 pb-3 pt-3.5 text-center focus-ring ${card} ${pressable}`}
-                >
-                  <RestaurantItemImage src={group.image} alt="" containerClassName="flex size-[72px] items-center justify-center overflow-hidden rounded-[18px] bg-white" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
-                  <span className="text-[15px] font-bold leading-5">{group.label}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </>
+        <RestaurantPanel id="chipotle-explore-menu" title="Explore the menu">
+          <ExploreGrid items={readyMade.map((group) => ({ id: group.id, label: group.label, count: group.count, image: group.image }))} onPick={(id) => onMenu(id as R)} />
+        </RestaurantPanel>
       ) : null}
-    </div>
+    </>
   );
 }
 
-function SectionHeading({ id, title }: { id: string; title: string }) {
+// Starts-at box: calories, then protein / carbs / fat spread across the width
+// with a small light label under each value.
+function StartsAt({ macros, label = "Starts at", note }: { macros: CoreMacros | null; label?: string; note?: string }) {
+  const value = "font-heading text-sm font-bold leading-[18px] tracking-[-0.02em] tabular-nums";
+  const small = "mt-px block text-[10.5px] font-medium leading-[13px] text-slate-500 dark:text-slate-400";
   return (
-    <div className="px-1 pb-2.5 pt-[22px]">
-      <h2 id={id} className="text-xl font-bold">{title}</h2>
-    </div>
-  );
-}
-
-function StartsAt({ macros, includes }: { macros: CoreMacros | null; includes: string }) {
-  return (
-    <span aria-hidden="true" className="mt-2.5 flex flex-1 flex-col rounded-[14px] bg-slate-50 px-2.5 py-[9px]">
+    <span aria-hidden="true" className="mt-2 flex flex-col gap-2 rounded-[14px] bg-slate-50 px-2.5 py-2.5 dark:bg-surface-hover">
       {macros ? (
         <>
           <span className="flex items-baseline justify-between text-[11px] font-bold text-slate-500">
-            Starts at
+            {label}
             <span className={`font-heading text-[17px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{Math.round(macros.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
           </span>
-          <span className="mt-1.5 flex justify-between text-xs font-extrabold tabular-nums">
-            <span className={macroColorTokens.protein.valueClassName}>{g(macros.protein)} P</span>
-            <span className={macroColorTokens.carbs.valueClassName}>{g(macros.carbs)} C</span>
-            <span className={macroColorTokens.totalFat.valueClassName}>{g(macros.totalFat)} F</span>
+          <span className="flex justify-between">
+            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.protein.valueClassName}`}>{g(macros.protein)}</span><span className={small}>Protein</span></span>
+            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.carbs.valueClassName}`}>{g(macros.carbs)}</span><span className={small}>Carbs</span></span>
+            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.totalFat.valueClassName}`}>{g(macros.totalFat)}</span><span className={small}>Fat</span></span>
           </span>
         </>
       ) : <span className="text-[11px] font-bold text-slate-500">Varies by build</span>}
-      <span className="mt-1.5 block border-t border-slate-200 pt-1.5 text-[11.5px] leading-4 text-slate-600">{includes}</span>
+      {note ? <span className="block text-[10.5px] leading-[14px] text-slate-500">{note}</span> : null}
     </span>
   );
 }

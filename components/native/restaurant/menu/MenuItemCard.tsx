@@ -2,7 +2,8 @@ import { Minus, Plus } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { addCircle, card } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import { formatScore, getProteinScore, getScoreTier, PILL_TIERS } from "@/lib/native/fullMenu";
+import { getProteinScore } from "@/lib/native/fullMenu";
+import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
@@ -68,13 +69,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
     </span>
   );
   const name = <Title text={title} query={query} />;
-  const scoreLine = (
-    <span className="mt-[3px] flex items-center gap-1 whitespace-nowrap text-[13px] leading-[17px] text-slate-500 dark:text-slate-400">
-      <svg width="12" height="12" viewBox="0 0 24 24" className="shrink-0 text-accent-strong" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" /></svg>
-      <b className="font-bold dark:!text-slate-100" style={{ color: PILL_TIERS[getScoreTier(score)].value }}>{formatScore(score)}g</b>
-      <span className="truncate">{list ? "protein / 100 cal" : "per 100 cal"}</span>
-    </span>
-  );
+  const scoreLine = <NativeProteinScorePill score={score} short={!list} className="mt-1" />;
 
   return (
     <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "h-full p-[9px] pb-2.5"}`}>
@@ -82,13 +77,13 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         {photo}
         {list ? (
           <span className="block min-w-0 flex-1 pt-px">
-            <span className={`line-clamp-2 text-base font-bold leading-5 text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
+            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
             {scoreLine}
             <MenuMacros nutrition={nutrition} mode={mode} className="mt-2" />
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
-            <span className="line-clamp-2 min-h-[38px] text-[15px] font-bold leading-[19px] text-slate-900 dark:text-slate-50">{name}</span>
+            <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
             {scoreLine}
             <MenuMacros nutrition={nutrition} mode={mode} columns={2} className="mt-2" />
           </span>
