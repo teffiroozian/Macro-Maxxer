@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "restaurants": [
+    {
+      "entry": {
+        "id": "preview-cava",
+        "name": "CAVA — UNVERIFIED TEST",
+        "logo": "/logo.svg",
+        "cover": "",
+        "menuFile": "isolated-acceptance-fixture",
+        "isMacroFriendly": false,
+        "description": "UNVERIFIED technical fixture. Exact retail serving equivalence is unresolved. Do not use these values for dietary decisions. Fixed default only; customizations disabled.",
+        "nutritionSourceUrl": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+        "nutritionSourceAttribution": "UNVERIFIED TEST: official guide values are shown only to exercise the app. The guide-to-Paramus serving match is NOT verified."
+      },
+      "menu": {
+        "hasBuildYourOwn": false,
+        "items": [
+          {
+            "id": "preview-cava-greek-chicken-pita-unverified-test",
+            "name": "Greek Chicken Pita — UNVERIFIED TEST",
+            "importClassification": {
+              "capabilities": [
+                "standard"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "",
+            "category": "Pitas",
+            "categories": [
+              "Pitas"
+            ],
+            "servingType": "entree",
+            "nutrition": {
+              "calories": 720,
+              "protein": 48,
+              "carbs": 64,
+              "totalFat": 30,
+              "satFat": 9,
+              "transFat": 0,
+              "cholesterol": 170,
+              "sodium": 2230,
+              "fiber": 8,
+              "sugars": 6
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA — UNVERIFIED TEST",
+                "menu": {
+                  "itemIds": [
+                    "/menu/greek-chicken-pita"
+                  ],
+                  "role": "standalone_product",
+                  "defaultIngredients": "Grilled Chicken, Tzatziki, Tomato + Onion, Kalamata Olives, Crumbled Feta, Shredded Romaine, Yogurt Dill"
+                },
+                "nutrition": {
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "retrievedAt": "2026-11-23T21:14:59.891Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "method": "UNVERIFIED_FIXTURE",
+                  "locator": "page 1 · table 1 · row 13",
+                  "verificationStatus": "serving_equivalence_unverified"
+                }
+              }
+            }
+          }
+        ],
+        "ingredients": [],
+        "addonGroups": {},
+        "experience": {
+          "structure": "standard",
+          "builderItemIds": [],
+          "standardItemIds": [
+            "preview-cava-greek-chicken-pita-unverified-test"
+          ]
+        }
+      },
+      "registry": {
+        "restaurantId": "preview-cava",
+        "version": 1,
+        "entries": [
+          {
+            "id": "preview-cava-greek-chicken-pita-unverified-test",
+            "kind": "item",
+            "keys": [
+              "src:/menu/greek-chicken-pita",
+              "name:pitas/greek chicken pita unverified test"
+            ]
+          }
+        ]
+      },
+      "reviewSha256": "UNVERIFIED_NOT_APPROVED",
+      "knownGaps": [
+        {
+          "name": "Greek Chicken Pita",
+          "reasons": [
+            "serving_equivalence_unverified",
+            "guide_revision_unknown"
+          ]
+        }
+      ],
+      "sampledLocation": {
+        "label": "Paramus, NJ",
+        "locationUrl": "https://cava.com/locations/paramus-nj"
+      }
+    }
+  ]
+}

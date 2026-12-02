@@ -1,0 +1,23 @@
+{
+  "_note": "Restaurant identification marks only. Logo usage is tracked separately from product photography permissions and is pending legal review before publication. logo.svg is the unmodified source mark centered on a square white tile; logo-source.svg is the mark as retrieved.",
+  "logos": {
+    "cava": {
+      "path": "/restaurants/cava/brand/logo.svg",
+      "sourcePath": "/restaurants/cava/brand/logo-source.svg",
+      "sourceUrl": "https://cava.com/",
+      "sourceLocator": "Inline SVG in the site header home link (fill set to black, inline style removed)",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "in-n-out": {
+      "path": "/restaurants/in-n-out/brand/logo.svg",
+      "sourcePath": "/restaurants/in-n-out/brand/logo-source.svg",
+      "sourceUrl": "https://www.in-n-out.com/ResourcePackages/INNOUT/content/images/logo-2021.svg?package=INNOUT",
+      "sourceLocator": "Site header logo on https://www.in-n-out.com/",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    }
+  }
+}
