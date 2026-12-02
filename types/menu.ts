@@ -1,4 +1,5 @@
-import type { RestaurantBuilderConfig } from "@/types/builder";
+import type { RestaurantBuilderConfig, RestaurantExperience } from "@/types/builder";
+import type { OrderingPlan } from "@/types/ordering";
 import type { Nutrition } from "@/types/nutrition";
 
 export type ServingType = "addon" | "breakfast" | "combo" | "dessert" | "drink" | "entree" | "kids" | "shareable" | "side" | "single";
@@ -82,6 +83,7 @@ export type MenuSourceIdentity = {
 // item variants allow for different versions of the same base item, 
 // e.g. 8pc vs 10pc nuggets, small vs medium fries
 export type ItemVariant = {
+  portionScope?: "individual" | "shareable";
   category?: string;
   tags?: string[];
   id: string;
@@ -115,6 +117,7 @@ export type ComboMealChoiceOption = {
   itemId: string;
   orderingOptionId?: string;
   fixedVariantId?: string;
+  assumedCompatibility?: boolean;
   variantIdByMealSize?: Partial<Record<"medium" | "large", string>>;
   // Restricts a parent item to the concrete source variants that may be
   // selected for this meal. The cart still stores both identities.
@@ -251,7 +254,36 @@ export type RestaurantCustomizationRules = {
 };
 
 // represents one menu item
+export type MealPreset = {
+  builderItemId: string;
+  selections: Array<{
+    itemId: string;
+    quantity: number;
+    // Nutrition of the selected portion in this preset's serving context.
+    nutrition: Nutrition;
+  }>;
+};
+
+export type MenuAvailability = { kind: "permanent" | "seasonal" | "promotional" | "regional"; locations?: string[]; endsAt?: string; note?: string };
+export type ImportClassification = {
+  capabilities: Array<"standard" | "variant" | "combo" | "builder">;
+  availability: MenuAvailability;
+  nutrition: "official" | "calculated" | "estimated" | "incomplete";
+};
+
+// Customer-facing source taxonomy; independent of nutrition/ranking classifications.
+export type NavigationCategory = {
+  label: string;
+  order: number;
+  itemOrder?: number;
+  parentLabel?: string;
+  sourceUrl: string;
+  orderEvidence: "source_display_order" | "source_sequence";
+};
 export type MenuItem = {
+  portionScope?: "individual" | "shareable";
+  navigationCategories?: NavigationCategory[];
+  importClassification?: ImportClassification;
   // One primary organization; tags carry cross-category classifications.
   category?: string;
   tags?: string[];
@@ -264,6 +296,8 @@ export type MenuItem = {
   categories: string[];
   servingType: ServingType;
   // explicit combo data for items that can be configured as combo meals.
+  orderingPlan?: OrderingPlan;
+  additionalOrderingPlans?: OrderingPlan[];
   comboConfig?: ComboMealConfig;
   comboConfigByVariantId?: Record<string, ComboMealConfig>;
   // Source ordering identity carried by resolved combo-only clones. It is
@@ -282,6 +316,7 @@ export type MenuItem = {
   rankingNutrition?: Nutrition;
   source?: MenuSourceIdentity;
 
+  mealPreset?: MealPreset;
   ingredientRef?: string;
   ingredients?: string[];
   // Default components that are part of the product's composition but are
@@ -404,6 +439,7 @@ export type IngredientItem =
 
 // Menu JSON files contain restaurant menu content only; identity/metadata lives in data/restaurants/index.json.
 export type RestaurantMenu = {
+  experience?: RestaurantExperience;
   hasBuildYourOwn?: boolean;
   items: MenuItem[];
   ingredients?: IngredientItem[];

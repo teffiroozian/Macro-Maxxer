@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Check, ChevronLeft, Lock, Plus } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
@@ -44,6 +44,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
   const navIds = nav.map((entry) => entry.id).join("|");
   // While a pill tap scrolls the page, keep that pill highlighted.
   const jumping = useRef(false);
+  const jumpToken = useRef(0);
   const [confirmClear, setConfirmClear] = useState(false);
 
   // The section under the nav is the one being browsed.
@@ -52,7 +53,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
     const update = () => {
       frame = 0;
       if (jumping.current) return;
-      const line = (navRef.current?.getBoundingClientRect().bottom ?? 0) + 12;
+      const line = navBottom(navRef.current) + 12;
       let current = navIds.split("|")[0];
       for (const id of navIds.split("|")) {
         const top = document.getElementById(`build-section-${id.replace(/\s+/g, "-")}`)?.getBoundingClientRect().top;
@@ -79,15 +80,28 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
     else if (left + pill.offsetWidth > strip.clientWidth) strip.scrollTo({ left: pill.offsetLeft + pill.offsetWidth - strip.clientWidth + 4 });
   }, [active]);
 
+  // Every build starts at its top, not where the menu page was scrolled.
+  useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: "instant" }); }, [entree]);
   const jump = (id: string) => {
     const element = sectionOf(id);
-    const bottom = navRef.current?.getBoundingClientRect().bottom ?? 0;
+    const bottom = navBottom(navRef.current);
     if (!element) return;
     setActive(id);
     jumping.current = true;
-    const release = () => { jumping.current = false; window.removeEventListener("scrollend", release); };
-    window.addEventListener("scrollend", release);
-    window.setTimeout(release, 1000);
+    // Only this jump's own end releases the highlight: a timer or scrollend
+    // left over from an earlier tap must not hand it back mid-scroll.
+    const token = ++jumpToken.current;
+    const release = () => {
+      window.removeEventListener("scrollend", release);
+      window.removeEventListener("touchstart", release);
+      window.removeEventListener("wheel", release);
+      if (token === jumpToken.current) jumping.current = false;
+    };
+    window.setTimeout(() => window.addEventListener("scrollend", release), 50);
+    // The user taking over the scroll ends the jump; the timer is a backstop.
+    window.addEventListener("touchstart", release, { passive: true });
+    window.addEventListener("wheel", release, { passive: true });
+    window.setTimeout(release, 3000);
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.scrollTo({ top: Math.max(0, window.scrollY + element.getBoundingClientRect().top - bottom - 4), behavior: smooth ? "smooth" : "instant" });
   };
@@ -112,7 +126,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
               {nav.map((entry) => {
                 const on = entry.id === active;
                 return (
-                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-1 shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-3 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
+                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
                     {entry.label}
                   </button>
                 );
@@ -221,7 +235,7 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
   const calories = Math.round(nutrition.calories ?? 0);
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   return (
-    <div className={`rounded-[22px] ${card} ${ring} ${full ? "opacity-55" : ""}`}>
+    <div className={`rounded-[22px] ${card} ${ring} ${full ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
       <button
         type="button"
         role={shell ? "radio" : undefined}
@@ -280,4 +294,12 @@ function ClearConfirm({ onCancel, onClear }: { onCancel: () => void; onClear: ()
       </div>
     </div>
   );
+}
+
+// Where the nav's bottom sits once it is stuck, so a tab tap lands its section
+// just under the nav even when the jump starts above the sticky point.
+function navBottom(nav: HTMLElement | null) {
+  if (!nav) return 0;
+  const top = parseFloat(getComputedStyle(nav).top);
+  return (Number.isFinite(top) ? top : nav.getBoundingClientRect().top) + nav.offsetHeight;
 }

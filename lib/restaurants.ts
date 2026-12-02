@@ -4,6 +4,8 @@ import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import restaurants from "@/data/restaurants/index.json";
 import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
+import { getImportedRestaurant, getImportedRestaurants } from "@/lib/restaurantImports/catalog";
+import { withRestaurantExperience } from "@/lib/restaurantExperience";
 
 // gives restaurant data the RestaurantIndexEntry shape
 const restaurantIndex = restaurants as RestaurantIndexEntry[];
@@ -30,8 +32,17 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
 };
 
 // gives other files access to the restaurant list
+// Imported restaurants (CAVA, In-N-Out, future pipeline imports) come from
+// lib/restaurantImports/catalog. Outside development only the published
+// catalog is used; staged previews never reach a production build.
+// Existing restaurants keep their own loaders and are never replaced.
 export function getAllRestaurants(): RestaurantIndexEntry[] {
-  return restaurantIndex;
+  const imported = getImportedRestaurants().map(({ entry }) => entry);
+  const live = (id: string) => restaurantIndex.some(entry => entry.id === id && !entry.isComingSoon);
+  return [
+    ...restaurantIndex.filter(entry => !entry.isComingSoon || !imported.some(other => other.id === entry.id)),
+    ...imported.filter(entry => !live(entry.id)),
+  ];
 }
 
 // turns a string into a URL-safe slug
@@ -51,7 +62,7 @@ export function toItemSlug(item: Pick<MenuItem, "id" | "name">) {
 // takes the restaurant id from the URL and loads its full menu data
 export async function getRestaurantData(id: string): Promise<RestaurantData | null> {
   // searches in index json file for restaurant
-  const restaurant = restaurantIndex.find((entry) => entry.id === id);
+  const restaurant = getAllRestaurants().find((entry) => entry.id === id);
   if (!restaurant) return null;
 
   // dynamically loads the menu content for the selected restaurant.
@@ -69,9 +80,12 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
   // old file is kept in place as a fallback/reference until runtime QA on
   // the generated data is complete — remove this branch once it's promoted
   // and chickfila.json is retired.
-  const loadMenu = runtimeMenuLoaders[restaurant.id];
-  if (!loadMenu) return null;
-  const menu = await loadMenu();
+  const loadMenu = runtimeMenuLoaders[restaurant.id] as (() => Promise<RestaurantMenu>) | undefined;
+  const imported = loadMenu ? undefined : getImportedRestaurant(id);
+  if (!loadMenu && !imported) return null;
+  const menu = imported
+    ? withRestaurantExperience(imported.menu)
+    : await loadMenu!();
 
   // pulling important pieces out of the menu
   const items = (menu.items ?? []).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
@@ -96,6 +110,7 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
     lastUpdated: restaurant.lastUpdated,
     // menu file data
     hasBuildYourOwn,
+    experience: menu.experience,
     items,
     menuItemCount: getCanonicalMenuItemCount(items),
     ingredients,
@@ -107,13 +122,14 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
 
 // finds a menu item based on the URL slug from the list
 export function getItemBySlug(items: MenuItem[], slug: string) {
-  return items.find((item) => toItemSlug(item) === slug);
+  return items.find((item) => toItemSlug(item) === slug &&
+    (!item.importClassification?.availability.endsAt || Date.parse(item.importClassification.availability.endsAt) > Date.now()));
 }
 
 // Lightweight shared metadata for selectors and restaurant search. Menu
 // contents stay server-side; only canonical counts accompany index identity.
 export async function getAllRestaurantsWithMenuCounts(): Promise<RestaurantIndexEntry[]> {
-  return Promise.all(restaurantIndex.map(async (entry) => {
+  return Promise.all(getAllRestaurants().map(async (entry) => {
     if (entry.isComingSoon) return entry;
     const restaurant = await getRestaurantData(entry.id);
     return { ...entry, menuItemCount: restaurant?.menuItemCount ?? 0 };

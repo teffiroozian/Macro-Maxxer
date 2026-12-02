@@ -1,4 +1,4 @@
-import type { RestaurantBuilderConfig } from "@/types/builder";
+import type { RestaurantBuilderConfig, RestaurantExperience } from "@/types/builder";
 import type { IngredientItem, MenuItem, RestaurantAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 
 export type MenuSizeSelectorCapability = { enabled: boolean; defaultValue: string; allowedValues?: string[] };
@@ -38,6 +38,7 @@ export type RestaurantIndexEntry = {
 // entire menu file for a restaurant
 export type RestaurantData = RestaurantIndexEntry & {
   hasBuildYourOwn: boolean;
+  experience?: RestaurantExperience;
   items: MenuItem[];
   ingredients: IngredientItem[];
   addonGroups: RestaurantAddonGroups;
