@@ -2,6 +2,7 @@
 // lib/restaurants.ts for the matching getRestaurantData switch) rather than
 // the old hand-authored data/restaurants/chickfila.json, which stays in
 // place temporarily as a fallback/reference until runtime QA is complete.
+import { getImportedRestaurant } from "@/lib/restaurantImports/catalog";
 import chickfilaMenu from "@/data/restaurants/chick-fil-a/generated/restaurant.json";
 import { CHIPOTLE_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter";
 import { STARBUCKS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter";
@@ -46,7 +47,7 @@ const restaurantMenusById: Record<string, RestaurantMenu> = {
 };
 
 export function getCartRestaurantMenu(restaurantId: string): RestaurantMenu | null {
-  return restaurantMenusById[restaurantId] ?? null;
+  return getImportedRestaurant(restaurantId)?.menu ?? restaurantMenusById[restaurantId] ?? null;
 }
 
 export function getCartItemImagePresentation(
@@ -205,7 +206,7 @@ export function resolveCartItemComboSelections(cartItem: CartItem): ResolvedCart
       // (resolveMenuItemVariantNutrition), so a combo drink/side's full
       // nutrition set (not just calories/protein/carbs/fat) always matches
       // what the menu card showed when it was selected.
-      nutrition: item ? resolveMenuItemVariantNutrition(item as MenuItem, variant ?? undefined) : undefined,
+      nutrition: customization.nutritionSnapshot ?? (item ? resolveMenuItemVariantNutrition(item as MenuItem, variant ?? undefined) : undefined),
     };
   });
 }
@@ -275,7 +276,7 @@ export function resolveCartItemCustomizationCards(cartItem: CartItem): ResolvedC
           // variant (falling back to the item's declared default, then its
           // own direct nutrition), instead of a plain item?.nutrition read
           // silently coming back undefined and dropping the card.
-          nutrition: item ? resolveEffectiveIngredientNutrition(item, customization.variantId) : undefined,
+          nutrition: customization.nutritionSnapshot ?? (item ? resolveEffectiveIngredientNutrition(item, customization.variantId) : undefined),
         });
       });
 
@@ -489,6 +490,10 @@ export function resolveCartItemMacroBreakdown(cartItem: CartItem): {
     const addedCards = resolveCartItemCustomizationCards(cartItem).filter((card) => card.sign === "add");
     return { kind: "ingredients", entries: toMacroBreakdownEntries(addedCards) };
   }
+
+  // A nested recipe can change the nutrition of a combo component. Keep its
+  // saved total authoritative instead of recomputing from flat catalog cards.
+  if (cartItem.selection.ordering) return { kind: "items", entries: [] };
 
   const mainItem = resolveCartItemMainItem(cartItem);
   const mainItemCard: ResolvedCartItemCard[] = mainItem

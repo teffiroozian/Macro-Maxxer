@@ -104,7 +104,9 @@ function buildApp(env) {
 }
 
 if (args.includes("--live")) {
-  const url = `http://${lanAddress()}:${DEV_PORT}`;
+  // IOS_LIVE_URL: a full address such as a Cloudflare tunnel, for networks
+  // where the phone can't reach this Mac directly.
+  const url = process.env.IOS_LIVE_URL ?? `http://${lanAddress()}:${DEV_PORT}`;
   const reachable = await fetch(url, { signal: AbortSignal.timeout(5000) }).then(() => true, () => false);
   console.log(reachable ? `▸ dev:ios answers at ${url}` : `! Nothing answers at ${url} yet. Start it with: npm run dev:ios`);
   // The bundled copy is only a fallback here, so build it only when missing.

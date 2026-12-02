@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
     ? {
         distDir: ".next-ios",
         typescript: { tsconfigPath: "tsconfig.ios-dev.json" },
-        allowedDevOrigins: [...lanOrigins, "*.local"],
+        allowedDevOrigins: [...lanOrigins, "*.local", "*.trycloudflare.com"],
       }
     : {}),
   env: {
