@@ -1,4 +1,5 @@
 import { getProteinScore } from "@/lib/native/fullMenu";
+import { findRestaurantImage } from "@/lib/restaurantImages";
 import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, type CategoryPreset } from "@/lib/menuSections/categoryPresets";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
@@ -63,7 +64,8 @@ export function createRestaurantMenu(restaurantId: string, items: MenuItem[], si
 
 export const defaultView = (menu: RestaurantMenu): RestaurantMenuView => ({
   filters: selectCategoryPreset({ ...NATIVE_VARIANT_DEFAULTS }, menu.main),
-  sort: SORT_OPTION_VALUES.DEFAULT_ORDER,
+  // Most people are here for protein: rank by it unless they choose otherwise.
+  sort: SORT_OPTION_VALUES.HIGHEST_PROTEIN,
   goal: null,
 });
 
@@ -118,7 +120,7 @@ export type MenuCategory = { id: string; label: string; count: number; state: Ca
 export function menuCategories(menu: RestaurantMenu, filters: Filters): MenuCategory[] {
   const totals = new Map<string, number>();
   for (const row of countRows(menu, filters, {})) totals.set(getPrimaryMenuCategory(row), (totals.get(getPrimaryMenuCategory(row)) ?? 0) + 1);
-  return menu.allIds.map((id) => {
+  return browseOrder(menu).map((id) => {
     const rows = menu.official.filter((row) => getPrimaryMenuCategory(row) === id);
     const included = rows.filter((row) => matchesMenuMembership(row, filters.categories, filters.categoryTags, filters.categoryExclusions)).length;
     return { id, label: getCategoryLabel(id, "menu"), count: totals.get(id) ?? 0, state: included === 0 ? "none" : included === rows.length ? "all" : "some" };
@@ -178,7 +180,7 @@ export function filterChips(filters: Filters): FilterChip[] {
 }
 
 export function isNarrowed(menu: RestaurantMenu, view: RestaurantMenuView): boolean {
-  return !isDefaultOrderSort(view.sort) || countActive(view.filters) > 0 || selectedPreset(menu, view.filters)?.id !== menu.main.id;
+  return view.sort !== defaultView(menu).sort || countActive(view.filters) > 0 || selectedPreset(menu, view.filters)?.id !== menu.main.id;
 }
 
 // ── Explore by goal ──────────────────────────────────────────────────────
@@ -226,6 +228,7 @@ export type PickReason = "score" | "protein" | "breakfast" | "fiber" | "carbs" |
 export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string };
 
 const PICK_LIMIT = 4;
+const NON_ENTREE = /side|dip|drink|beverage|dessert|treat|bakery|kid|snack|sauce|dressing|extra|condiment|fries|shake|coffee|tea\b|lemonade/i;
 // Enough protein for a low number to still be a meal.
 const MEAL_PROTEIN = 15;
 
@@ -239,19 +242,63 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
     return measured.sort((a, b) => (lowest ? a.v - b.v : b.v - a.v) || a.item.name.localeCompare(b.item.name))[0];
   };
   const meals = rows.filter((item) => (n(item).protein ?? 0) >= MEAL_PROTEIN);
-  const candidates: { reason: PickReason; label: string; found?: { item: MenuItem; v: number } }[] = [
-    { reason: "score", label: "Best Protein Score", found: best(meals, getProteinScore) },
-    { reason: "protein", label: "Most protein", found: best(rows, (item) => n(item).protein) },
-    { reason: "breakfast", label: "Leanest breakfast", found: best(meals.filter((item) => getPrimaryMenuCategory(item) === "breakfast"), getProteinScore) },
-    { reason: "fiber", label: "Most fiber", found: best(rows, (item) => n(item).fiber) },
-    { reason: "carbs", label: "Lowest carb meal", found: best(meals, (item) => n(item).carbs, true) },
-    { reason: "calories", label: "Lightest meal", found: best(meals, (item) => n(item).calories, true) },
-  ];
+  // Main entrées only: no drinks, sides, dips, desserts or kids meals.
+  const entrees = rows.filter((item) => !NON_ENTREE.test(getPrimaryMenuCategory(item)));
   const picks: FeaturedPick[] = [];
-  for (const { reason, label, found } of candidates) {
-    if (!found || found.v <= 0 && reason !== "carbs") continue;
-    if (picks.length === PICK_LIMIT || picks.some((pick) => pick.item.id === found.item.id)) continue;
+  const unpicked = (items: MenuItem[]) => items.filter((item) => !picks.some((pick) => pick.item.id === item.id));
+  // Every restaurant gets the same four slots, in this order: Best Protein
+  // Score, Most protein, Lowest calorie entrée, Most fiber. When the top item
+  // for a slot is already featured (common on small menus), the slot takes the
+  // next one and says so honestly ("High protein" instead of "Most protein").
+  const slot = (reason: PickReason, top: string, next: string, items: MenuItem[], value: (item: MenuItem) => number | undefined, lowest = false) => {
+    const leader = best(items, value, lowest);
+    if (!leader || (!lowest && leader.v <= 0)) return;
+    const taken = picks.some((pick) => pick.item.id === leader.item.id);
+    const found = taken ? best(unpicked(items), value, lowest) : leader;
+    if (!found || (!lowest && found.v <= 0)) return;
+    picks.push({ item: found.item, reason, label: taken ? next : top });
+  };
+  slot("score", "Best Protein Score", "High Protein Score", meals, getProteinScore);
+  slot("protein", "Most protein", "High protein", rows, (item) => n(item).protein);
+  slot("calories", "Lowest calorie entrée", "Light entrée", entrees, (item) => n(item).calories, true);
+  slot("fiber", "Most fiber", "High fiber", rows, (item) => n(item).fiber);
+  // A slot with nothing true to say (no fiber data, no entrées) falls back to these.
+  const extras: { reason: PickReason; label: string; find: () => { item: MenuItem; v: number } | undefined }[] = [
+    { reason: "breakfast", label: "Leanest breakfast", find: () => best(meals.filter((item) => getPrimaryMenuCategory(item) === "breakfast"), getProteinScore) },
+    { reason: "carbs", label: "Lowest carb meal", find: () => best(meals, (item) => n(item).carbs, true) },
+  ];
+  for (const { reason, label, find } of extras) {
+    if (picks.length >= PICK_LIMIT) break;
+    const found = find();
+    if (!found || picks.some((pick) => pick.item.id === found.item.id)) continue;
     picks.push({ item: found.item, reason, label });
   }
   return picks;
+}
+
+// Explore the menu: one card per real menu category, in menu order.
+export type ExploreCategory = { id: string; label: string; count: number; photo?: MenuItem };
+// Restaurants without a declared section order fall back to a natural browse
+// flow: bowls, pitas/wraps, other mains, sides, drinks, desserts.
+const DECLARED_ORDER = new Set(["starbucks", "mcdonalds"]);
+const EXPLORE_FALLBACK: RegExp[] = [/bowl/i, /pita|wrap|sandwich|burrito|taco/i, /salad|plate|entree|main/i, /kid/i, /side|dip/i, /drink|beverage/i, /dessert|treat|sweet/i];
+const exploreRank = (id: string) => { const i = EXPLORE_FALLBACK.findIndex((re) => re.test(id)); return i === -1 ? 3.5 : i; };
+// The order categories are browsed in: Explore the menu and the Refine
+// sheet's category list use the same one.
+export function browseOrder(menu: Pick<RestaurantMenu, "allIds" | "restaurantId">): string[] {
+  return DECLARED_ORDER.has(menu.restaurantId)
+    ? applyRestaurantMenuSectionOrder(menu.allIds, menu.restaurantId, "menu")
+    : [...menu.allIds].sort((a, b) => exploreRank(a) - exploreRank(b));
+}
+export function exploreCategories(menu: RestaurantMenu): ExploreCategory[] {
+  const ids = browseOrder(menu);
+  return ids.flatMap((id) => {
+    const rows = menu.items.filter((item) => getPrimaryMenuCategory(item) === id);
+    if (!rows.length) return [];
+    const artwork = findRestaurantImage(menu.restaurantId, "category", id);
+    const photo = artwork
+      ? { ...(rows.find(item => item.image === artwork.path) ?? rows[0]), image: artwork.path }
+      : rows.find(item => item.image && item.image !== "/logo.svg");
+    return [{ id, label: getCategoryLabel(id, "menu"), count: rows.length, photo }];
+  });
 }

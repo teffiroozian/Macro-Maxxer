@@ -1,7 +1,10 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { brandCoverColor } from "@/lib/native/brandColors";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { X } from "lucide-react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
@@ -15,8 +18,8 @@ import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreGoals, featuredPicks, filterChips, goalLabel, groupRows,
-  hasCategories, isNarrowed, menuRows, rankText, reconcile, rowKey, rowTitle, searchRows, selectedPreset, type GoalId, type RestaurantMenuView,
+  applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
+  hasCategories, isNarrowed, menuRows, reconcile, rowKey, rowTitle, searchRows, type GoalId, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
@@ -25,16 +28,15 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 import type { RestaurantData } from "@/types/restaurant";
-import MenuDisplaySheet, { type MenuLayout } from "./menu/MenuDisplaySheet";
+import MenuControlsBar, { MenuModeToggle } from "./menu/MenuControlsBar";
+import type { MenuLayout } from "./menu/MenuDisplaySheet";
 import MenuItemCard from "./menu/MenuItemCard";
-import MenuNutritionSheet from "./menu/MenuNutritionSheet";
-import MenuRankSheet from "./menu/MenuRankSheet";
-import MenuSelectionSheet from "./menu/MenuSelectionSheet";
-import MenuToolbar, { type MenuSheetKind } from "./menu/MenuToolbar";
+import MenuRefineSheet from "./menu/MenuRefineSheet";
 import { linkButton } from "./menu/MenuSheet";
+import ExploreCategoryPage from "./ExploreCategoryPage";
 import NativeRestaurantCover from "./NativeRestaurantCover";
 import RestaurantFeaturedPicks from "./RestaurantFeaturedPicks";
-import RestaurantGoals from "./RestaurantGoals";
+import RestaurantCategories from "./RestaurantCategories";
 import RestaurantShortcuts, { type YoursTab } from "./RestaurantShortcuts";
 import RestaurantTopBar from "./RestaurantTopBar";
 import RestaurantYoursSheet from "./RestaurantYoursSheet";
@@ -50,9 +52,23 @@ function formatUpdated(lastUpdated?: string) {
   return date.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 }
 
-export default function NativeRestaurantPage({ restaurantData }: { restaurantData: RestaurantData }) {
-  const { id, name, logo, items, menuSizeSelector } = restaurantData;
+// builderSection: Build Your Own entry cards for imported builder restaurants;
+// builder items themselves stay out of the ranked menu.
+export default function NativeRestaurantPage({ restaurantData, builderSection, menuItems, ingredientItems }: {
+  restaurantData: RestaurantData;
+  builderSection?: ReactNode;
+  menuItems?: MenuItem[];
+  // Build Your Own restaurants: every ingredient, for the full menu's Ingredients view.
+  ingredientItems?: MenuItem[];
+}) {
+  const { id, name, logo, menuSizeSelector } = restaurantData;
+  const items = menuItems ?? restaurantData.items;
   const { openPreview } = useGlobalItemPreview();
+  const router = useRouter();
+  const pathname = usePathname();
+  const exploring = useSearchParams().get("explore");
+  // Leaving an Explore page lands at the top of the restaurant page.
+  useLayoutEffect(() => { if (!exploring) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
   const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
@@ -60,20 +76,26 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
   const savedMeals = useSavedMeals();
   const orderHistory = useOrderHistory();
 
-  const menu = useMemo(
+  const productMenu = useMemo(
     () => createRestaurantMenu(id, items.filter(isStandaloneMenuItem), menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined),
     [id, items, menuSizeSelector],
   );
+  const [showing, setShowing] = useState<"menu" | "ingredients">("menu");
+  const ingredientMenu = useMemo(() => (ingredientItems?.length ? createRestaurantMenu(id, ingredientItems) : null), [id, ingredientItems]);
+  const menu = showing === "ingredients" && ingredientMenu ? ingredientMenu : productMenu;
   const byId = useMemo(() => new Map(menu.items.map((item) => [item.id ?? item.name, item])), [menu]);
-  const goals = useMemo(() => exploreGoals(menu), [menu]);
-  const picks = useMemo(() => featuredPicks(menu), [menu]);
+  const categories = useMemo(() => exploreCategories(productMenu), [productMenu]);
+  const picks = useMemo(() => featuredPicks(productMenu), [productMenu]);
   const here = useMemo(() => ({ query: "", restaurantId: id, sort: "newest" as const }), [id]);
   const meals = useMemo(() => narrowMeals(savedMeals, here, []), [savedMeals, here]);
   const orders = useMemo(() => narrowOrders(orderHistory, here, []), [orderHistory, here]);
 
-  const [view, setViewState] = useState<RestaurantMenuView>(() => defaultView(menu));
+  // Each view (menu, ingredients) keeps its own ranking and limits.
+  const [views, setViews] = useState<Partial<Record<"menu" | "ingredients", RestaurantMenuView>>>({});
+  const view = views[showing] ?? defaultView(menu);
+  const setViewState = (next: RestaurantMenuView) => setViews((current) => ({ ...current, [showing]: next }));
   const [layout, setLayout] = useState<MenuLayout>("list");
-  const [sheet, setSheet] = useState<MenuSheetKind | null>(null);
+  const [sheet, setSheet] = useState<"refine" | null>(null);
   const [yours, setYours] = useState<YoursTab | null>(null);
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState("");
@@ -144,8 +166,6 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
   const mode = resolveCardDisplayMode(ranked ? getRankState(view.sort).metric : undefined, view.filters.cardDisplayOverride);
   const variantsShown = !searching && Boolean(view.filters.showServingSizeVariants || view.filters.showRecipeVariants || (view.filters.separateSizesInProteinScore && getRankState(view.sort).metric === "protein-score" && ranked));
   const filterCount = countActive(view.filters);
-  const preset = selectedPreset(menu, view.filters);
-  const menuName = hasCategories(view.filters) ? preset?.label ?? "Custom" : "None";
   const narrowed = isNarrowed(menu, view);
   const chips = filterChips(view.filters);
   const action = !hasCategories(view.filters) ? "Choose a category" : result.rows.length ? `Show ${result.rows.length} item${result.rows.length === 1 ? "" : "s"}` : "No items match";
@@ -217,8 +237,24 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
   const search = (value: string) => { setQuery(value); window.scrollTo({ top: 0, behavior: "instant" }); };
   const clearSearch = () => { search(""); input.current?.focus({ preventScroll: true }); };
 
-  const cover = restaurantData.cover?.includes("/brand/cover") ? restaurantData.cover : undefined;
-  const summary = filterCount ? ` of ${result.pool} items, ${rankText(view.sort)}` : ` ${result.rows.length === 1 ? "item" : "items"}, ${rankText(view.sort)}`;
+
+  const exploreSections = useMemo(
+    () => categories.map((category) => ({ id: category.id, label: category.label, items: productMenu.items.filter((item) => getPrimaryMenuCategory(item) === category.id) })),
+    [categories, productMenu],
+  );
+  if (exploring && exploreSections.some((section) => section.id === exploring)) {
+    return (
+      <>
+        <ExploreCategoryPage
+          restaurantId={id} restaurantName={name} sections={exploreSections} current={exploring} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+          onPick={(category) => router.replace(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })}
+          onBack={() => { if (window.history.length > 1) router.back(); else router.replace(pathname, { scroll: false }); }}
+          inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
+        />
+        {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
+      </>
+    );
+  }
 
   return (
     <>
@@ -227,26 +263,29 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
         name={name} logo={logo} compact={compact} pinned={pinned} favorite={favorites.includes(id)} searching={searching} query={query}
         onFavorite={() => toggleFavorite(id)} onSearch={openSearch} onQuery={search} onClear={clearSearch} onCancel={closeSearch}
       />
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-[#eef2f6] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {searching ? <div aria-hidden="true" className="h-[calc(var(--safe-area-top)+52px)]" /> : (
           <>
-            <NativeRestaurantCover name={name} logo={logo} cover={cover} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
+            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
-            <RestaurantGoals goals={goals} active={view.goal} onPick={pickGoal} />
-            <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
+            <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
+              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
+              {builderSection}
+              <RestaurantCategories categories={categories} onPick={(category) => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })} />
+            </div>
           </>
         )}
 
-        <section aria-label={searching ? `Search ${name}` : "Full menu"} className="min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)]" onTouchMove={() => input.current?.blur()}>
+        <section aria-label={searching ? `Search ${name}` : "Full menu"} className={`min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)] ${searching ? "" : "mx-1.5 mb-4 rounded-[28px] bg-white pb-2 pt-7 dark:bg-surface-card"}`} onTouchMove={() => input.current?.blur()}>
           {searching ? null : (
             <>
-              <div className="flex items-baseline px-5 pb-2 pt-1.5">
-                <h2 className="flex-1 text-[22px] font-bold leading-[30px]">Full menu</h2>
-                <span className="text-[15px] text-slate-500 dark:text-slate-400">{menu.items.length} items</span>
+              <div className="flex items-center gap-2 pb-1 pl-[18px] pr-3">
+                <h2 className="min-w-0 flex-1 text-[22px] font-bold leading-[30px]">Full menu</h2>
+                {ingredientMenu ? <MenuModeToggle mode={showing} onChange={(next) => { setShowing(next); toFirst(); }} /> : null}
               </div>
               <div ref={menuTop} aria-hidden="true" />
-              <div className={`sticky top-[calc(var(--safe-area-top)+52px)] z-[calc(var(--z-sticky)-1)] bg-slate-50 dark:bg-app-background ${pinned ? "shadow-[0_1px_0_#e2e8f0] dark:shadow-[0_1px_0_var(--border-divider)]" : ""}`}>
-                <MenuToolbar menuName={menuName} sort={view.sort} filterCount={filterCount} layout={layout} onOpen={setSheet} />
+              <div className={`sticky top-[calc(var(--safe-area-top)+52px)] z-[calc(var(--z-sticky)-1)] bg-white dark:bg-surface-card ${pinned ? "shadow-[0_1px_0_#e2e8f0] dark:shadow-[0_1px_0_var(--border-divider)]" : ""}`}>
+                <MenuControlsBar count={result.rows.length} total={filterCount ? result.pool : undefined} noun={showing === "ingredients" ? "ingredients" : "items"} sort={view.sort} activeCount={filterCount} layout={layout} onLayout={changeLayout} onRefine={() => setSheet("refine")} />
               </div>
             </>
           )}
@@ -254,22 +293,19 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
           {searching ? (
             text ? <p role="status" className="flex min-h-11 items-center px-5 text-[15px] text-slate-600 dark:text-slate-300"><span><b className="font-bold text-slate-900 dark:text-slate-50">{rows.length}</b> {rows.length === 1 ? "item" : "items"} for “{text}”</span></p> : null
           ) : (
-            <div className="px-5">
-              <div className="flex min-h-[46px] items-center gap-3">
-                <p role="status" className="min-w-0 flex-1 text-[15px] leading-5 text-slate-600 dark:text-slate-300"><b className="font-bold text-slate-900 dark:text-slate-50">{result.rows.length}</b>{summary}</p>
-                {narrowed ? <button type="button" onClick={reset} className={linkButton}>Reset</button> : null}
-              </div>
-              {view.goal || chips.length ? (
-                <ul aria-label="Active filters" className="flex flex-wrap gap-2 pb-3">
+            view.goal || chips.length || narrowed ? (
+              <div className="flex items-start gap-3 px-[18px] pb-3 pt-1">
+                <ul aria-label="Active filters" className="flex min-w-0 flex-1 flex-wrap gap-2">
                   {view.goal ? <Chip label={goalLabel(view.goal)} onRemove={() => view.goal && pickGoal(view.goal)} /> : null}
                   {chips.map((chip) => <Chip key={chip.key} label={chip.label} onRemove={() => setFilters({ ...view.filters, [chip.key]: undefined })} />)}
                 </ul>
-              ) : null}
-            </div>
+                {narrowed ? <button type="button" onClick={reset} className={`!h-8 ${linkButton}`}>Reset</button> : null}
+              </div>
+            ) : <div className="h-1" />
           )}
 
           {groups.map((group) => (
-            <div key={group.id} className="px-[18px] pb-3.5">
+            <div key={group.id} className="px-3 pb-3.5">
               {group.title ? <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{group.rows.length}</span></h3> : null}
               <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
                 {group.rows.map((row, index) => {
@@ -304,10 +340,7 @@ export default function NativeRestaurantPage({ restaurantData }: { restaurantDat
         </section>
       </main>
 
-      {sheet === "menu" ? <MenuSelectionSheet menu={menu} view={view} action={action} disabled={!result.rows.length} onChange={setFilters} onClose={closeSheet} /> : null}
-      {sheet === "rank" ? <MenuRankSheet sort={view.sort} hasFiber={menu.hasFiber} action={action} disabled={!result.rows.length} onChange={setSort} onClose={closeSheet} /> : null}
-      {sheet === "nutrition" ? <MenuNutritionSheet menu={menu} filters={view.filters} action={action} disabled={!result.rows.length} onChange={setFilters} onClose={closeSheet} /> : null}
-      {sheet === "display" ? <MenuDisplaySheet layout={layout} mode={mode} filters={view.filters} onLayout={changeLayout} onChange={(filters) => change({ ...view, filters })} onClose={closeSheet} /> : null}
+      {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
       {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
     </>

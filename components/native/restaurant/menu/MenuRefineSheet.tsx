@@ -1,0 +1,254 @@
+"use client";
+import { useMemo, useState, type CSSProperties, type ReactNode } from "react";
+import { AlignLeft, ArrowDown, ArrowUp, ArrowUpNarrowWide, Candy, Check, ChevronDown, Drumstick, Droplet, Flame, Hexagon, Leaf, ListChecks, Minus, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
+import { FIBER_COLOR, getDarkRangeColor } from "@/components/nutrition/metricColors";
+import { selectCategoryPreset, selectCustomCategories, toggleCategoryMembership } from "@/lib/menuSections/categoryPresets";
+import type { Filters } from "@/lib/menuSections/filterOptions";
+import { buildNutritionHistogram, getNutritionHistogramBinInclusion, type NutritionDisplayBounds } from "@/lib/menuSections/nutritionDisplayRange";
+import { getMobileProteinShortcuts, type NutritionShortcut } from "@/lib/menuSections/nutritionPresets";
+import { getNaturalRankDirection, getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, toRankSort, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
+import {
+  ADVANCED_KEYS, countActive, menuCategories, METRIC_LABELS, nutritionControls, selectedPreset,
+  type NutritionFilterKey, type RestaurantMenu, type RestaurantMenuView,
+} from "@/lib/native/restaurantMenu";
+import MenuSheet, { segment, segments } from "./MenuSheet";
+
+type Section = "rank" | "categories" | "nutrition";
+
+const RANK_ICONS: Record<RankMetric, LucideIcon> = { protein: Drumstick, calories: Flame, "protein-score": Zap, fiber: Leaf, carbs: Wheat, fat: Droplet };
+const MAIN_METRICS: RankMetric[] = ["protein", "calories", "protein-score", "fiber"];
+const MORE_METRICS: RankMetric[] = ["carbs", "fat"];
+
+const ADVANCED: { key: NutritionFilterKey; label: string; max: number; unit: string; minimum?: boolean; color: string; Icon: LucideIcon }[] = [
+  { key: "carbsMax", label: "Max carbs", max: 200, unit: "g", color: "#ca8a04", Icon: Wheat },
+  { key: "fatMax", label: "Max fat", max: 100, unit: "g", color: "#2563eb", Icon: Droplet },
+  { key: "fiberMin", label: "Min fiber", max: 30, unit: "g", minimum: true, color: FIBER_COLOR, Icon: Leaf },
+  { key: "sodiumMax", label: "Max sodium", max: 3000, unit: "mg", color: "#64748b", Icon: Hexagon },
+  { key: "sugarMax", label: "Max sugar", max: 100, unit: "g", color: "#be185d", Icon: Candy },
+];
+
+const rangeStyle = (color: string, fill: number) => ({ "--range-color": color, "--range-dark-color": getDarkRangeColor(color), "--range-fill-percent": `${fill}%` }) as CSSProperties;
+
+// One sheet for everything that shapes the list: how it is ranked, which
+// categories it covers and the nutrition limits. Each part folds away and shows
+// its current choice. Shared by the full menu, the Ingredients view and the
+// Explore pages (which hide Categories, since they are one category).
+export default function MenuRefineSheet({ menu, view, matching, action, disabled, showCategories = true, onFilters, onSort, onReset, onClose }: {
+  menu: RestaurantMenu;
+  view: RestaurantMenuView;
+  // Items left after every limit, shown beside each active limit.
+  matching: number;
+  action: string;
+  disabled: boolean;
+  showCategories?: boolean;
+  onFilters: (filters: Filters) => void;
+  onSort: (sort: SortOption) => void;
+  onReset: () => void;
+  onClose: () => void;
+}) {
+  // Everything starts folded: the summaries say what is set.
+  const [open, setOpen] = useState<Section | null>(null);
+  const { filters, sort } = view;
+  const toggle = (section: Section) => setOpen(open === section ? null : section);
+  const ranked = !isDefaultOrderSort(sort);
+  const { metric, direction } = getRankState(sort);
+  const rankSummary = ranked ? `${direction === "highest" ? "Highest" : "Lowest"} ${METRIC_LABELS[metric].toLowerCase()}` : "Default order";
+  const preset = selectedPreset(menu, filters);
+  const nutritionSet = countActive(filters);
+  return (
+    <MenuSheet title="Refine" badge={nutritionSet || undefined} action={action} disabled={disabled} onReset={onReset} onClose={onClose}>
+      <Fold title="Rank by" Icon={ArrowUpNarrowWide} summary={rankSummary} open={open === "rank"} onToggle={() => toggle("rank")}>
+        <RankRows menu={menu} sort={sort} onSort={onSort} />
+      </Fold>
+      {showCategories ? (
+        <Fold title="Categories" Icon={ListChecks} summary={filters.categories?.length || filters.categoryTags?.length ? preset?.id === menu.main.id ? "Main dishes" : preset?.label ?? "Custom" : "None"} open={open === "categories"} onToggle={() => toggle("categories")}>
+          <Categories menu={menu} filters={filters} onChange={onFilters} />
+        </Fold>
+      ) : null}
+      <Fold title="Nutrition" Icon={SlidersHorizontal} summary={nutritionSet ? `${nutritionSet} set` : "Any"} open={open === "nutrition"} onToggle={() => toggle("nutrition")} last>
+        <Nutrition menu={menu} filters={filters} matching={matching} onChange={onFilters} />
+      </Fold>
+    </MenuSheet>
+  );
+}
+
+// Each part is its own card: a tinted icon and heading-font title, then the
+// options below a divider, so the header never blends into its content.
+function Fold({ title, Icon, summary, open, onToggle, children }: { title: string; Icon: LucideIcon; summary: string; open: boolean; onToggle: () => void; last?: boolean; children: ReactNode }) {
+  return (
+    <section aria-label={title} className="mb-2.5 rounded-[22px] bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
+      <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-[22px] px-3.5 text-left focus-ring">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent-strong" aria-hidden="true"><Icon size={18} strokeWidth={2.3} /></span>
+        <span className="flex-1 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
+        <span className="max-w-[45%] truncate text-[15px] font-semibold text-accent-strong">{summary}</span>
+        <ChevronDown size={18} strokeWidth={2.4} className={`shrink-0 text-slate-400 transition-transform duration-150 motion-reduce:transition-none ${open ? "rotate-180" : ""}`} aria-hidden="true" />
+      </button>
+      {open ? <div className="border-t border-slate-200 px-3.5 pb-3.5 pt-1.5 dark:border-divider">{children}</div> : null}
+    </section>
+  );
+}
+
+function RankRows({ menu, sort, onSort }: { menu: RestaurantMenu; sort: SortOption; onSort: (sort: SortOption) => void }) {
+  const ranked = !isDefaultOrderSort(sort);
+  const { metric: active, direction } = getRankState(sort);
+  const available = (metric: RankMetric) => metric !== "fiber" || menu.hasFiber;
+  const [more, setMore] = useState(ranked && MORE_METRICS.includes(active));
+  const row = (key: string, label: string, Icon: LucideIcon, on: boolean, pick: () => void, metric?: RankMetric) => (
+    <div key={key} className="flex items-center gap-2 border-t border-slate-100 first:border-t-0 dark:border-divider">
+      <button type="button" role="radio" aria-checked={on} onClick={pick} className="flex h-[52px] min-w-0 flex-1 cursor-pointer items-center gap-3 text-left focus-ring">
+        <Icon size={18} strokeWidth={on ? 2.4 : 2.1} className={`shrink-0 ${on ? "text-accent-strong" : "text-slate-500 dark:text-slate-400"}`} aria-hidden="true" />
+        <span className={`min-w-0 flex-1 truncate text-base ${on ? "font-bold" : "font-medium text-slate-700 dark:text-slate-200"}`}>{label}</span>
+      </button>
+      {on && metric ? (
+        <button type="button" onClick={() => onSort(toRankSort(metric, direction === "highest" ? "lowest" : "highest"))} aria-label={`${direction === "highest" ? "Highest" : "Lowest"} first, tap to flip`}
+          className="flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-full bg-accent-soft pl-2 pr-2.5 text-[13px] font-bold text-accent-strong focus-ring">
+          {direction === "highest" ? <ArrowDown size={14} strokeWidth={2.6} aria-hidden="true" /> : <ArrowUp size={14} strokeWidth={2.6} aria-hidden="true" />}
+          {direction === "highest" ? "Highest" : "Lowest"}
+        </button>
+      ) : (
+        <span aria-hidden="true" className={`size-[22px] shrink-0 rounded-full ${on ? "border-[7px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
+      )}
+    </div>
+  );
+  const metricRow = (metric: RankMetric) => row(metric, METRIC_LABELS[metric], RANK_ICONS[metric], ranked && active === metric,
+    () => { if (!(ranked && active === metric)) onSort(toRankSort(metric, getNaturalRankDirection(metric))); }, metric);
+  return (
+    <div role="radiogroup" aria-label="Rank by">
+      {row("default", "Default order", AlignLeft, !ranked, () => onSort(SORT_OPTION_VALUES.DEFAULT_ORDER))}
+      {MAIN_METRICS.filter(available).map(metricRow)}
+      <button type="button" aria-expanded={more} onClick={() => setMore(!more)} className="flex h-11 w-full cursor-pointer items-center gap-2 text-left text-[15px] font-semibold text-slate-600 dark:text-slate-300 focus-ring">
+        More
+        <ChevronDown size={16} strokeWidth={2.5} className={`transition-transform duration-150 motion-reduce:transition-none ${more ? "rotate-180" : ""}`} aria-hidden="true" />
+        <span aria-hidden="true" className="h-px flex-1 bg-slate-200 dark:bg-divider" />
+      </button>
+      {more ? MORE_METRICS.map(metricRow) : null}
+    </div>
+  );
+}
+
+function Categories({ menu, filters, onChange }: { menu: RestaurantMenu; filters: Filters; onChange: (filters: Filters) => void }) {
+  const categories = menuCategories(menu, filters);
+  const selected = filters.categories ?? menu.allIds;
+  const current = selectedPreset(menu, filters);
+  const all = menu.presets.find((preset) => preset.id === "all");
+  const none = !filters.categories?.length && !filters.categoryTags?.length;
+  const chips: { label: string; on: boolean; pick: () => void }[] = [
+    ...(all ? [{ label: "All items", on: current?.id === "all", pick: () => onChange(selectCategoryPreset(filters, all)) }] : []),
+    ...(menu.main.id !== "all" ? [{ label: "Main dishes", on: current?.id === menu.main.id, pick: () => onChange(selectCategoryPreset(filters, menu.main)) }] : []),
+    { label: "Clear all", on: none, pick: () => onChange(selectCustomCategories(filters, [])) },
+  ];
+  return (
+    <>
+      <div className="flex flex-wrap gap-1.5">
+        {chips.map((chip) => (
+          <button key={chip.label} type="button" aria-pressed={chip.on} onClick={chip.pick}
+            className={`h-[34px] cursor-pointer rounded-full px-3.5 text-[13.5px] font-bold focus-ring ${chip.on ? "bg-slate-900 text-white dark:bg-slate-50 dark:text-slate-950" : "bg-surface-card text-slate-700 shadow-[inset_0_0_0_1px_#cbd5e1] dark:text-slate-200 dark:shadow-[inset_0_0_0_1px_var(--border-control)]"}`}>
+            {chip.label}
+          </button>
+        ))}
+      </div>
+      <ul className="mt-1.5">
+        {categories.map((category) => {
+          const { state } = category;
+          return (
+            <li key={category.id} className="border-t border-slate-100 first:border-t-0 dark:border-divider">
+              <button type="button" role="checkbox" aria-checked={state === "some" ? "mixed" : state === "all"} onClick={() => onChange(toggleCategoryMembership(filters, selected, category.id, state))} className="flex h-12 w-full cursor-pointer items-center gap-3 text-left focus-ring">
+                <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent dark:text-slate-950" : state === "some" ? "bg-accent-soft text-accent-strong shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
+                  {state === "all" ? <Check size={14} strokeWidth={3.4} /> : state === "some" ? <Minus size={14} strokeWidth={3.4} /> : null}
+                </span>
+                <span className="min-w-0 flex-1 truncate text-base font-medium">{category.label}</span>
+                <span className="text-[15px] tabular-nums text-slate-500 dark:text-slate-400">{category.count}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}
+
+// Count of items still matching, shown only next to a limit that is set.
+function Matching({ count }: { count: number }) {
+  return <span className="flex h-[22px] min-w-6 items-center justify-center rounded-full bg-[#065f46] px-[7px] text-[12.5px] font-bold tabular-nums text-white" aria-label={`${count} items match`}>{count} {count === 1 ? "item" : "items"}</span>;
+}
+
+function Histogram({ values, bounds, threshold, minimum }: { values: number[]; bounds: NutritionDisplayBounds; threshold?: number; minimum: boolean }) {
+  const bars = useMemo(() => {
+    const buckets = buildNutritionHistogram(values, bounds);
+    const peak = Math.max(1, ...buckets);
+    return buckets.map((count) => count / peak);
+  }, [values, bounds]);
+  const included = useMemo(() => getNutritionHistogramBinInclusion(values, bounds, threshold, minimum), [values, bounds, threshold, minimum]);
+  return (
+    <div className="flex h-[52px] items-end gap-[3px] px-1" aria-hidden="true">
+      {bars.map((height, index) => (
+        <span key={index} className={`flex-1 rounded-t-[2px] ${included[index] ? (minimum ? "bg-[#c2410c]" : "bg-[#111318] dark:bg-slate-200") : minimum ? "bg-orange-200 dark:bg-control" : "bg-slate-300 dark:bg-control"}`} style={{ height: Math.max(2, height * 52) }} />
+      ))}
+    </div>
+  );
+}
+
+function MainLimit({ label, Icon, text, value, bounds, values, color, presets, minimum, step, matching, onChange }: {
+  label: string; Icon: LucideIcon; text: string; value?: number; bounds: NutritionDisplayBounds; values: number[]; color: string;
+  presets: NutritionShortcut[]; minimum: boolean; step: number; matching: number; onChange: (value?: number) => void;
+}) {
+  const rest = minimum ? bounds.min : bounds.max;
+  // Max limits read low to high with Any last, matching the slider (Any sits at its right end).
+  const ordered = minimum ? presets : [...presets.filter((preset) => preset.value !== undefined).sort((a, b) => (a.value ?? 0) - (b.value ?? 0)), ...presets.filter((preset) => preset.value === undefined)];
+  const current = Math.min(bounds.max, Math.max(bounds.min, value ?? rest));
+  const fill = ((current - bounds.min) / Math.max(1, bounds.max - bounds.min)) * 100;
+  return (
+    <section aria-label={label} className="border-b border-slate-100 pb-4 pt-1 dark:border-divider">
+      <div className="flex h-11 items-center gap-2.5">
+        <Icon size={18} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
+        <h3 className="text-base font-bold">{label}</h3>
+        {value === undefined ? null : <Matching count={matching} />}
+        <span className={`ml-auto text-[15px] font-semibold ${value === undefined ? "text-slate-500 dark:text-slate-400" : "text-accent-strong"}`}>{text}</span>
+      </div>
+      <Histogram values={values} bounds={bounds} threshold={value} minimum={minimum} />
+      <div className="flex h-9 items-center">
+        <input type="range" aria-label={label} aria-valuetext={text} min={bounds.min} max={bounds.max} step={step} value={current} onChange={(event) => { const next = Number(event.target.value); onChange(next === rest ? undefined : next); }} className={`nutrition-range native-menu-range ${minimum ? "minimum" : ""}`} style={rangeStyle(color, fill)} />
+      </div>
+      <div role="radiogroup" aria-label={`${label} presets`} className={`mt-1 ${segments}`}>
+        {ordered.map((preset) => <button key={preset.label} type="button" role="radio" aria-checked={value === preset.value} onClick={() => onChange(preset.value)} className={`${segment(value === preset.value)} !text-sm`}>{preset.label}</button>)}
+      </div>
+    </section>
+  );
+}
+
+function Nutrition({ menu, filters, matching, onChange }: { menu: RestaurantMenu; filters: Filters; matching: number; onChange: (filters: Filters) => void }) {
+  const data = useMemo(() => nutritionControls(menu, filters), [menu, filters]);
+  const advanced = countActive(filters, ADVANCED_KEYS);
+  const [more, setMore] = useState(advanced > 0);
+  const set = (key: NutritionFilterKey, value?: number) => onChange({ ...filters, [key]: value });
+  return (
+    <>
+      <MainLimit label="Max calories" Icon={Flame} text={filters.caloriesMax === undefined ? "Any" : `Under ${filters.caloriesMax} cal`} value={filters.caloriesMax} bounds={data.calorieBounds} values={data.calories} color="#111318" presets={data.caloriePresets} minimum={false} step={10} matching={matching} onChange={(value) => set("caloriesMax", value)} />
+      <MainLimit label="Min protein" Icon={Drumstick} text={filters.proteinMin === undefined ? "Any" : `${filters.proteinMin}g or more`} value={filters.proteinMin} bounds={data.proteinBounds} values={data.proteins} color="#c2410c" presets={getMobileProteinShortcuts(data.maxProtein, data.proteinBounds.max)} minimum step={1} matching={matching} onChange={(value) => set("proteinMin", value)} />
+      <button type="button" aria-expanded={more} onClick={() => setMore(!more)} className="flex h-12 w-full cursor-pointer items-center gap-2 text-left focus-ring">
+        <span className="text-base font-bold">More nutrition</span>
+        <ChevronDown size={16} strokeWidth={2.5} className={`text-slate-500 transition-transform duration-150 motion-reduce:transition-none ${more ? "rotate-180" : ""}`} aria-hidden="true" />
+        <span aria-hidden="true" className="h-px flex-1 bg-slate-200 dark:bg-divider" />
+        {advanced ? <span className="text-[14px] font-semibold text-accent-strong">{advanced} set</span> : null}
+      </button>
+      {more ? ADVANCED.map(({ key, label, max, unit, minimum = false, color, Icon }) => {
+        const value = filters[key];
+        const current = value ?? (minimum ? 0 : max);
+        const text = value === undefined ? "Any" : `${minimum ? "≥" : "≤"} ${value.toLocaleString("en-US")}${unit}`;
+        return (
+          <div key={key} className="pb-1.5 pt-1">
+            <div className="flex h-9 items-center gap-2.5">
+              <Icon size={17} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
+              <span className="text-[15px] font-semibold">{label}</span>
+              {value === undefined ? null : <Matching count={matching} />}
+              <span className={`ml-auto text-[15px] font-semibold tabular-nums ${value === undefined ? "text-slate-500 dark:text-slate-400" : "text-accent-strong"}`}>{text}</span>
+            </div>
+            <div className="flex h-9 items-center">
+              <input type="range" aria-label={label} aria-valuetext={text} min={0} max={max} value={current} onChange={(event) => { const next = Number(event.target.value); set(key, next === (minimum ? 0 : max) ? undefined : next); }} className={`nutrition-range native-menu-range ${minimum ? "minimum" : ""}`} style={rangeStyle(color, (current / max) * 100)} />
+            </div>
+          </div>
+        );
+      }) : null}
+    </>
+  );
+}

@@ -18,12 +18,13 @@ const start = defaultView(cfa);
 const rowsFor = (menu, view) => menuRows(menu, view).rows;
 const preset = (menu, id) => menu.presets.find((p) => p.id === id);
 
-test("opens on the restaurant's main menu in menu order, one row per item", () => {
+test("opens on the restaurant's main menu ranked by highest protein, one row per item", () => {
+  assert.equal(start.sort, "highest-protein");
   const { rows, pool } = menuRows(cfa, start);
   assert.equal(rows.length, pool);
   assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
   assert.equal(selectedPreset(cfa, start.filters).id, "main");
-  assert.deepEqual(groupRows(cfa, rows, start.sort).map((g) => g.title), ["Sandwiches", "Chicken", "Salads", "Wraps", "Breakfast"]);
+  assert.deepEqual(groupRows(cfa, menuRows(cfa, { ...start, sort: "default-order" }).rows, "default-order").map((g) => g.title), ["Sandwiches", "Chicken", "Salads", "Wraps", "Breakfast"]);
   assert.ok(!rows.some((r) => /sauce/i.test(r.name)));
   assert.equal(isNarrowed(cfa, start), false);
 });
@@ -129,12 +130,12 @@ test("featured picks are distinct and each label is true", async () => {
     assert.ok(picks.length >= 3 && picks.length <= 4, id);
     assert.equal(new Set(picks.map((p) => p.item.id)).size, picks.length);
     const rows = rowsFor(menu, defaultView(menu));
-    const most = picks.find((p) => p.reason === "protein");
+    const most = picks.find((p) => p.label === "Most protein");
     if (most) assert.equal(getDefaultMenuItemNutrition(most.item).protein, Math.max(...rows.map((r) => getDefaultMenuItemNutrition(r).protein ?? 0)));
-    const fiber = picks.find((p) => p.reason === "fiber");
+    const fiber = picks.find((p) => p.label === "Most fiber");
     if (fiber) assert.equal(getDefaultMenuItemNutrition(fiber.item).fiber, Math.max(...rows.map((r) => getDefaultMenuItemNutrition(r).fiber ?? 0)));
   }
-  assert.deepEqual(featuredPicks(cfa).map((p) => p.label), ["Best Protein Score", "Most protein", "Leanest breakfast", "Most fiber"]);
+  assert.deepEqual(featuredPicks(cfa).map((p) => p.label), ["Best Protein Score", "Most protein", "Light entrée", "Most fiber"]);
 });
 
 test("search covers the whole menu and leads with the closest names", () => {

@@ -1,11 +1,12 @@
 "use client";
+import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { ChevronLeft } from "lucide-react";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
+import ExploreCategoryPage from "@/components/native/restaurant/ExploreCategoryPage";
 import NativeRestaurantCover from "@/components/native/restaurant/NativeRestaurantCover";
 import RestaurantFeaturedPicks from "@/components/native/restaurant/RestaurantFeaturedPicks";
 import RestaurantShortcuts, { type YoursTab } from "@/components/native/restaurant/RestaurantShortcuts";
@@ -13,7 +14,6 @@ import RestaurantTopBar from "@/components/native/restaurant/RestaurantTopBar";
 import RestaurantYoursSheet from "@/components/native/restaurant/RestaurantYoursSheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
 import { useRestaurantScroll } from "@/components/native/restaurant/useRestaurantScroll";
-import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { getEntreeBaseSummary } from "@/components/restaurant-view/chipotle/entreeBaseSummary";
 import { chipotlePresentationGroupForCompatibleId } from "@/data/restaurants/chipotle-generated-presentation";
@@ -34,11 +34,10 @@ import type { CoreMacros } from "@/types/nutrition";
 import type { RestaurantData } from "@/types/restaurant";
 import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./ChipotleBasePicker";
 import ChipotleBuilder from "./ChipotleBuilder";
-import ChipotleReadyMadeMenu from "./ChipotleReadyMadeMenu";
 import { BUILD_ENTREES, isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ReadyMadeGroup } from "./useChipotleBuild";
 
 const BUILD_TITLES: Record<BuildEntree, string> = {
-  bowl: "Build a Bowl", burrito: "Build a Burrito", quesadilla: "Build a Quesadilla", salad: "Build a Salad", tacos: "Build Tacos", "kids-meal": "Build a Kid's Meal",
+  bowl: "Bowl", burrito: "Burrito", quesadilla: "Quesadilla", salad: "Salad", tacos: "Tacos", "kids-meal": "Kid's Meal",
 };
 
 function formatUpdated(lastUpdated?: string) {
@@ -125,7 +124,8 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   // Each screen starts at its top.
   const screen = entree ?? group ?? "bases";
   useEffect(() => {
-    if (screen !== "bases") window.scrollTo({ top: 0, behavior: "instant" });
+    // Including the way back: leaving a build lands at the top of the page.
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, [screen]);
 
   const open = (key: "build" | "menu", value: string) => router.push(`${pathname}?${key}=${value}`, { scroll: false });
@@ -223,30 +223,19 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   }
 
   if (group) {
-    const label = readyMade.find((card) => card.id === group)?.label ?? "Menu";
     return (
       <>
-        <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50" />
-        <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900">
-          <button type="button" onClick={back} aria-label="Back to bases" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
-          <div className="flex min-w-0 flex-1 items-center gap-[9px]">
-            <NativeRestaurantLogo src={logo} size={32} />
-            <h1 className="min-w-0 truncate text-[17px] font-bold">{label}</h1>
-          </div>
-          <span className="pr-1 text-[15px] text-slate-500">{groupItems[group].length} items</span>
-        </header>
-        <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900">
-          <ChipotleReadyMadeMenu
-            key={group} restaurantId={id} items={groupItems[group]} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
-            inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
-          />
-        </main>
+        <ExploreCategoryPage
+          restaurantId={id} restaurantName={name} current={group} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+          sections={readyMade.map((card) => ({ id: card.id, label: card.label, items: groupItems[card.id] }))}
+          onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
+          inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
+        />
         {toast}
       </>
     );
   }
 
-  const cover = restaurantData.cover?.includes("/brand/cover") ? restaurantData.cover : undefined;
   return (
     <>
       <RestaurantTopBar
@@ -254,7 +243,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         name={name} logo={logo} compact={compact} pinned={false} favorite={favorites.includes(id)} searching={searching} query={query}
         onFavorite={() => toggleFavorite(id)} onSearch={openSearch} onQuery={search} onClear={clearSearch} onCancel={closeSearch}
       />
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-[#eef2f6] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900">
         {searching ? (
           <section aria-label={`Search ${name}`} className="px-[18px] pt-[calc(var(--safe-area-top)+52px)]" onTouchMove={() => input.current?.blur()}>
             {text ? (
@@ -271,11 +260,13 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           </section>
         ) : (
           <>
-            <NativeRestaurantCover name={name} logo={logo} cover={cover} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
+            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
-            <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
-            <div ref={listTop} aria-hidden="true" />
-            <div className="pb-4 pt-2"><RestaurantFeaturedPicks picks={picks} onOpen={openItem} /></div>
+            <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
+              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
+              <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
+              <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
+            </div>
           </>
         )}
       </main>

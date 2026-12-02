@@ -1,19 +1,17 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { X } from "lucide-react";
-import MenuDisplaySheet, { type MenuLayout } from "@/components/native/restaurant/menu/MenuDisplaySheet";
+import MenuControlsBar from "@/components/native/restaurant/menu/MenuControlsBar";
+import type { MenuLayout } from "@/components/native/restaurant/menu/MenuDisplaySheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
-import MenuNutritionSheet from "@/components/native/restaurant/menu/MenuNutritionSheet";
-import MenuRankSheet from "@/components/native/restaurant/menu/MenuRankSheet";
-import MenuSelectionSheet from "@/components/native/restaurant/menu/MenuSelectionSheet";
-import MenuToolbar, { type MenuSheetKind } from "@/components/native/restaurant/menu/MenuToolbar";
+import MenuRefineSheet from "@/components/native/restaurant/menu/MenuRefineSheet";
 import { linkButton } from "@/components/native/restaurant/menu/MenuSheet";
 import { resolveCardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  clearNutrition, countActive, createRestaurantMenu, defaultView, filterChips, groupRows, hasCategories, isNarrowed, menuRows, rankText,
-  reconcile, rowKey, rowTitle, selectedPreset, type RestaurantMenuView,
+  clearNutrition, countActive, createRestaurantMenu, defaultView, filterChips, groupRows, hasCategories, isNarrowed, menuRows,
+  reconcile, rowKey, rowTitle, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
@@ -25,10 +23,12 @@ const HEADER = 52;
 
 // A ready-made group (High Protein Menu, Drinks...) with the same menu,
 // ranking, nutrition and display controls as a standard restaurant menu.
-export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePreference, inCart, onOpen, onAdd, onRemove }: {
+export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePreference, stickyTop = HEADER, inCart, onOpen, onAdd, onRemove }: {
   restaurantId: string;
   items: MenuItem[];
   sizePreference?: string;
+  // Where the controls stick: below the page header (and the Explore tabs).
+  stickyTop?: number;
   inCart: (row: MenuItem) => CartItem | undefined | null;
   onOpen: (row: MenuItem) => void;
   onAdd: (row: MenuItem, title: string) => void;
@@ -42,7 +42,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
 
   const [view, setViewState] = useState<RestaurantMenuView>(() => defaultView(menu));
   const [layout, setLayout] = useState<MenuLayout>("list");
-  const [sheet, setSheet] = useState<MenuSheetKind | null>(null);
+  const [sheet, setSheet] = useState<"refine" | null>(null);
   const closeSheet = useCallback(() => setSheet(null), []);
 
   useEffect(() => {
@@ -71,24 +71,18 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
   const mode = resolveCardDisplayMode(ranked ? getRankState(view.sort).metric : undefined, view.filters.cardDisplayOverride);
   const variantsShown = Boolean(view.filters.showServingSizeVariants || view.filters.showRecipeVariants || (view.filters.separateSizesInProteinScore && getRankState(view.sort).metric === "protein-score" && ranked));
   const filterCount = countActive(view.filters);
-  const preset = selectedPreset(menu, view.filters);
-  const menuName = hasCategories(view.filters) ? preset?.label ?? "Custom" : "None";
   const narrowed = isNarrowed(menu, view);
   const chips = filterChips(view.filters);
   const action = !hasCategories(view.filters) ? "Choose a category" : result.rows.length ? `Show ${result.rows.length} item${result.rows.length === 1 ? "" : "s"}` : "No items match";
-  const summary = filterCount ? ` of ${result.pool} items, ${rankText(view.sort)}` : ` ${result.rows.length === 1 ? "item" : "items"}, ${rankText(view.sort)}`;
 
   return (
     <>
-      <div className="sticky z-[calc(var(--z-sticky)-1)] bg-slate-50 pt-1.5 shadow-[0_1px_0_#e2e8f0]" style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
-        <MenuToolbar menuName={menuName} sort={view.sort} filterCount={filterCount} layout={layout} onOpen={setSheet} />
+      <div className="sticky z-[calc(var(--z-sticky)-1)] bg-slate-50 shadow-[0_1px_0_#e2e8f0] dark:bg-app-background dark:shadow-[0_1px_0_var(--border-divider)]" style={{ top: `calc(var(--safe-area-top) + ${stickyTop}px)` }}>
+        <MenuControlsBar count={result.rows.length} total={filterCount ? result.pool : undefined} sort={view.sort} activeCount={filterCount} layout={layout} onLayout={changeLayout} onRefine={() => setSheet("refine")} />
       </div>
 
-      <div className="px-5">
-        <div className="flex min-h-[46px] items-center gap-3">
-          <p role="status" className="min-w-0 flex-1 text-[15px] leading-5 text-slate-600"><b className="font-bold text-slate-900">{result.rows.length}</b>{summary}</p>
-          {narrowed ? <button type="button" onClick={reset} className={linkButton}>Reset</button> : null}
-        </div>
+      <div className="px-5 pt-3">
+        {narrowed ? <div className="flex justify-end"><button type="button" onClick={reset} className={`!h-8 ${linkButton}`}>Reset</button></div> : null}
         {chips.length ? (
           <ul aria-label="Active filters" className="flex flex-wrap gap-2 pb-3">
             {chips.map((chip) => (
@@ -130,10 +124,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
         </div>
       )}
 
-      {sheet === "menu" ? <MenuSelectionSheet menu={menu} view={view} action={action} disabled={!result.rows.length} onChange={setFilters} onClose={closeSheet} /> : null}
-      {sheet === "rank" ? <MenuRankSheet sort={view.sort} hasFiber={menu.hasFiber} action={action} disabled={!result.rows.length} onChange={setSort} onClose={closeSheet} /> : null}
-      {sheet === "nutrition" ? <MenuNutritionSheet menu={menu} filters={view.filters} action={action} disabled={!result.rows.length} onChange={setFilters} onClose={closeSheet} /> : null}
-      {sheet === "display" ? <MenuDisplaySheet layout={layout} mode={mode} filters={view.filters} onLayout={changeLayout} onChange={(filters) => change({ ...view, filters })} onClose={closeSheet} /> : null}
+      {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} showCategories={false} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
     </>
   );
 }
