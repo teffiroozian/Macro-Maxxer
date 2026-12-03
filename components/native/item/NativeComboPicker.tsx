@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { Check, ChevronDown } from "lucide-react";
+import { Check, ChevronDown, ChevronUp } from "lucide-react";
 import { getDefaultVariantId } from "@/lib/menuItemCalculations";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
@@ -82,7 +82,9 @@ function SortControl({ title, sort, onChange }: { title: string; sort: ChoiceSor
 
 function ChoiceGroup({ title, options, selectedId, selectedVariantId, onSelect, onSelectVariant, className = "", sortable = false }: GroupProps & { className?: string; sortable?: boolean }) {
   const [sort, setSort] = useState<ChoiceSort>("lowest-calories");
+  const [sortOpen, setSortOpen] = useState(false);
   if (options.length === 0) return null;
+  const canSort = sortable && options.length > 2;
   const selected = options.find((o) => (o.id ?? o.name) === selectedId);
   const currentLabel = selected?.variants?.find((v) => v.id === selectedVariantId)?.label;
   const entries: ChoiceEntry[] = options.map((option) => {
@@ -96,10 +98,22 @@ function ChoiceGroup({ title, options, selectedId, selectedVariantId, onSelect, 
   return (
     <div className={`flex flex-col gap-[10px] ${className}`}>
       <div className="flex min-h-8 items-center justify-between gap-3 px-5">
-        <h3 className="font-heading text-[15px] font-bold text-slate-900">{title}</h3>
+        <h3 className="flex items-center gap-1 font-heading text-[15px] font-bold text-slate-900">{title}
+          {canSort ? (
+            <button type="button" aria-expanded={sortOpen} aria-label={`Sort ${title}`} onClick={() => setSortOpen((v) => !v)}
+              className="relative flex size-8 cursor-pointer items-center justify-center rounded-full text-slate-400 before:absolute before:-inset-1.5 focus-ring">
+              {sortOpen ? <ChevronUp size={15} strokeWidth={3} aria-hidden="true" /> : <ChevronDown size={15} strokeWidth={3} aria-hidden="true" />}
+            </button>
+          ) : null}
+        </h3>
         {selected ? <SizeControl option={selected} selectedVariantId={selectedVariantId} onSelectVariant={onSelectVariant} /> : null}
       </div>
-      {sortable && options.length > 2 ? <SortControl title={title} sort={sort} onChange={setSort} /> : null}
+      {canSort ? (
+        // Hidden until the arrow is tapped, sliding open like the menu's section sorts.
+        <div inert={!sortOpen} className={`-mt-[10px] transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${sortOpen ? "h-[42px] overflow-visible opacity-100" : "h-0 overflow-hidden opacity-0"}`}>
+          <div className="pt-[10px]"><SortControl title={title} sort={sort} onChange={setSort} /></div>
+        </div>
+      ) : null}
       <NativeChoiceSet label={title} entries={sortable ? sortEntries(entries, sort) : entries} selectedId={selectedId} onSelect={onSelect} />
     </div>
   );
