@@ -27,7 +27,8 @@ import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
 import { trackCartView } from "@/lib/analytics";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
-import { buildCartNutritionTotals, getCartViewAnalytics } from "@/lib/cart/nutrition";
+import { buildCartNutritionCoverage, buildCartNutritionTotals, getCartViewAnalytics } from "@/lib/cart/nutrition";
+import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { createOrder, findMatchingMeal, restoreLine, restoreOrder } from "@/lib/native/orderWorkspace";
 import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
@@ -156,7 +157,7 @@ export default function NativeCartPage() {
                 onQuantity={(item, quantity) => updateQuantity(item.id, quantity)}
               />
             ))}
-            <OrderAnalysis totals={totals} onOpen={setOverlay} />
+            <OrderAnalysis totals={totals} onOpen={setOverlay} scorable={canScoreProtein(buildCartNutritionCoverage(items))} />
             <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to History and clears your order. Macro Maxxer doesn’t place or pay for food.</p>
           </div>
         ) : null}

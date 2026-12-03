@@ -1,4 +1,4 @@
-import { addNutrition, getNutritionDataQuality, normalizeNutrition } from "@/lib/nutrition";
+import { addNutrition, getNutritionDataQuality, normalizeNutrition, sumNutritionWithCoverage } from "@/lib/nutrition";
 import type { CartItem, CartSelection, CartSelectionOption } from "@/types/cart";
 import type { MenuItem, RestaurantAddonGroups } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -56,6 +56,14 @@ export function buildCartMacroTotals(items: CartItem[]) {
     carbs: totals.carbs,
     totalFat: totals.totalFat,
   };
+}
+
+// Coverage-aware cart total: known minimum with "+" for partially listed macros,
+// "—" for macros no item lists. Shared by cart, home, saved and export.
+export function buildCartNutritionCoverage(items: CartItem[]) {
+  return sumNutritionWithCoverage(
+    items.map((item) => ({ key: item.id, label: item.name, nutrition: item.nutritionPerItem, quantity: item.quantity })),
+  );
 }
 
 export function hasPartialCartNutritionData(items: CartItem[]) {

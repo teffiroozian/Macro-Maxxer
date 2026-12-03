@@ -8,8 +8,9 @@ export type OrderAnalysisPart = "score" | "breakdown" | "facts";
 
 const plainIcon = "bg-slate-100 text-slate-600 dark:bg-surface-hover dark:text-slate-300";
 
-export default function OrderAnalysis({ totals, onOpen }: { totals: OrderTotals; onOpen: (part: OrderAnalysisPart) => void }) {
-  const score = getProteinPer100Calories(totals.protein, totals.calories);
+export default function OrderAnalysis({ totals, onOpen, scorable = true }: { totals: OrderTotals; onOpen: (part: OrderAnalysisPart) => void; scorable?: boolean }) {
+  // Protein Score is hidden when protein or calories are only a known minimum.
+  const score = scorable ? getProteinPer100Calories(totals.protein, totals.calories) : undefined;
   const tier = typeof score === "number" ? getProteinScoreTier(score) : null;
   const style = tier ? proteinScoreTierStyles[tier] : null;
   const rows = [

@@ -1,6 +1,6 @@
-import { formatWhole } from "@/components/native/cart/cartPresentation";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
-import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
+import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
+import { formatCoveredMacro } from "@/lib/nutrition";
 import type { CartItem } from "@/types/cart";
 
 const MACROS = [["calories", "Calories"], ["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] as const;
@@ -9,11 +9,10 @@ const VALUE = { sm: "text-sm", md: "text-[17px]", lg: "text-[19px]" };
 const INLINE = { calories: "cal", protein: "pro", carbs: "carb", totalFat: "fat" };
 
 function macroValues(items: CartItem[]) {
-  const totals = buildCartMacroTotals(items);
-  const approximate = items.length > 0 && hasPartialCartNutritionData(items);
+  const { totals, coverage } = buildCartNutritionCoverage(items);
   return MACROS.map(([key, label]) => ({
     key, label,
-    value: `${key === "calories" && approximate ? "~" : ""}${formatWhole(totals[key], key === "calories" ? "" : "g")}`,
+    value: formatCoveredMacro(key, totals[key], coverage[key]),
     color: macroColorTokens[key].valueClassName,
   }));
 }

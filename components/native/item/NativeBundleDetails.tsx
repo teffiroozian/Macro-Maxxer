@@ -1,19 +1,21 @@
 "use client";
 import { useMemo, useState } from "react";
 import restaurantIndex from "@/data/restaurants/index.json";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import {
   bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
   resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
+import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
+import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
+import { scaleCoverageTotals, sumNutritionWithCoverage } from "@/lib/nutrition";
 import NativeChoiceSet, { NativeMacroLine, type ChoiceEntry } from "./NativeChoiceLayout";
 import NativeImageWell from "./NativeImageWell";
 import NativeItemHero from "./NativeItemHero";
 import { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
 import NativeSectionCard, { CARD_RING, CARD_RING_SELECTED, ringTransition } from "./NativeSectionCard";
-import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros, toMacros, type Macros } from "./nativeItemModel";
+import { formatMacro, scaleMacros, toMacros, type Macros } from "./nativeItemModel";
 
 const EMPTY: Macros = { calories: NaN, protein: NaN, carbs: NaN, totalFat: NaN };
 const LIST_PREVIEW = 5;
@@ -109,7 +111,13 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   const remaining = bundleRemaining(slots, selection);
   const anyPicked = slots.some((slot) => slot.kind !== "addon" && slot.kind !== "fixed" && slotPicked(selection, slot.id) > 0) || slots.some((s) => s.kind === "fixed");
   const total = bundleTotal(slots, selection);
-  const macros = anyPicked ? toMacros(total) : EMPTY;
+  const picksForTotal = slots.flatMap((slot) => Object.entries(selection[slot.id] ?? {}).flatMap(([id, count]) => {
+    const option = slot.resolved.find((o) => o.id === id);
+    return option && count > 0 ? [{ key: `${slot.id}:${id}`, label: option.item.name, nutrition: option.nutrition, quantity: count }] : [];
+  }));
+  const coverage = sumNutritionWithCoverage(picksForTotal);
+  const macros = anyPicked ? (coverage.totals as ReturnType<typeof toMacros>) : EMPTY;
+  const islandCoverage = scaleCoverageTotals(coverage, quantity);
   const hasChoiceDefaults = slots.some((slot) => slot.kind === "choice" && slot.defaultItemIds?.length);
   const usingDefaults = isDefaultSelection(slots, selection);
   const mixSlot = slots.find((slot) => slot.kind === "mix");
@@ -176,14 +184,8 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
       {/* White total island, same family as the build-your-own total. */}
       <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
         {status ? <p className="px-3 text-center text-[13px] font-bold text-slate-900">{item.name} · {status}</p> : null}
-        <div className="flex" aria-live="polite" aria-atomic="true" aria-label={anyPicked ? `${Math.round(macros.calories * quantity)} calories` : "No total yet"}>
-          {MACRO_KEYS.map((key, i) => (
-            <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${i > 0 ? "border-l border-[#eef2f6]" : ""}`}>
-              <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${anyPicked ? macroColorTokens[key].valueClassName : "text-slate-300"}`}>{formatMacro(key, macros[key] * quantity)}</span>
-              <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500">{MACRO_LABELS[key]}</span>
-            </div>
-          ))}
-        </div>
+        {anyPicked ? <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" /> : null}
+        <MacroTotalRow result={anyPicked ? islandCoverage : { ...islandCoverage, totals: EMPTY }} muted={!anyPicked} />
         {!complete && anyPicked ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total so far</p> : quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
           <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900">

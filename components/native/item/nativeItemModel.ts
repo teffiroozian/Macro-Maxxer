@@ -8,11 +8,13 @@ export type MacroKey = keyof Macros;
 export const MACRO_KEYS: MacroKey[] = ["calories", "protein", "carbs", "totalFat"];
 export const MACRO_LABELS: Record<MacroKey, string> = { calories: "Calories", protein: "Protein", carbs: "Carbs", totalFat: "Fat" };
 
+// A macro the restaurant doesn't list stays NaN so it renders "—", never 0.
+const listed = (value: unknown) => (typeof value === "number" && Number.isFinite(value) ? value : NaN);
 export const toMacros = (n?: Partial<Nutrition>): Macros => ({
-  calories: n?.calories ?? 0,
-  protein: n?.protein ?? 0,
-  carbs: n?.carbs ?? 0,
-  totalFat: n?.totalFat ?? 0,
+  calories: listed(n?.calories),
+  protein: listed(n?.protein),
+  carbs: listed(n?.carbs),
+  totalFat: listed(n?.totalFat),
 });
 export const scaleMacros = (m: Macros, k: number): Macros => ({
   calories: m.calories * k, protein: m.protein * k, carbs: m.carbs * k, totalFat: m.totalFat * k,
@@ -38,9 +40,9 @@ export const formatPlainCalories = (value: number) => Math.round(value).toLocale
 
 // Calorie share of protein/carbs/fat (4/4/9 kcal per gram), as whole percents summing to 100.
 export function calorieShares(m: Macros) {
-  const p = Math.max(0, m.protein) * 4;
-  const c = Math.max(0, m.carbs) * 4;
-  const f = Math.max(0, m.totalFat) * 9;
+  const p = Math.max(0, m.protein || 0) * 4;
+  const c = Math.max(0, m.carbs || 0) * 4;
+  const f = Math.max(0, m.totalFat || 0) * 9;
   const total = p + c + f;
   if (total === 0) return { protein: 0, carbs: 0, totalFat: 0 };
   const protein = Math.round((p / total) * 100);

@@ -9,7 +9,7 @@ import { useDialogA11y } from "@/hooks/useDialogA11y";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { buildCartItemExportSummary, formatCartItemName } from "@/lib/cart/displayLabels";
 import { getAllRestaurants } from "@/lib/restaurants";
-import type { NutritionTotals } from "@/lib/cart/nutrition";
+import { buildCartNutritionCoverage, type NutritionTotals } from "@/lib/cart/nutrition";
 import type { CartItem } from "@/types/cart";
 import { downloadElementAsPng, generateElementPng, getExportPngFilename } from "@/lib/export/downloadElementAsPng";
 import { canSharePng, isMobileExportBrowser, pngDataUrlToFile, sharePng } from "@/lib/export/sharePng";
@@ -45,6 +45,7 @@ export default function ExportOrderDialog({ items, nutritionTotals, onClose }: E
     ? preparedImage
     : null;
 
+  const coverage = useMemo(() => buildCartNutritionCoverage(items).coverage, [items]);
   const cardData = useMemo(() => {
     const restaurantsById = new Map(getAllRestaurants().map((restaurant) => [restaurant.id, restaurant]));
     const restaurantIds = Array.from(new Set(items.map((item) => item.restaurantId)));
@@ -192,6 +193,7 @@ export default function ExportOrderDialog({ items, nutritionTotals, onClose }: E
               restaurant={cardData.restaurant}
               orderName={cardData.orderName}
               nutrition={nutritionTotals}
+              coverage={coverage}
               items={cardData.items}
               exportedAt={cardData.exportedAt}
               className="absolute left-0 top-0 origin-top-left"
@@ -206,6 +208,7 @@ export default function ExportOrderDialog({ items, nutritionTotals, onClose }: E
             restaurant={cardData.restaurant}
             orderName={cardData.orderName}
             nutrition={nutritionTotals}
+              coverage={coverage}
             items={cardData.items}
             exportedAt={cardData.exportedAt}
           />

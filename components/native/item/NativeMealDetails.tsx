@@ -1,7 +1,11 @@
 "use client";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import { proteinScoreTierStyles } from "@/components/nutrition/proteinScoreStyles";
+import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
+import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import {
+  formatCoveredMacro,
+  type NutritionCoverageTotals,
   getProteinPer100Calories,
   getProteinScoreTier,
   PROTEIN_SCORE_TIER_ORDER,
@@ -19,7 +23,7 @@ const subHeader = "pb-0.5 pt-[10px] text-[10.5px] font-bold uppercase tracking-[
 
 function MacroLine({ macros, grey }: { macros: Macros; grey?: boolean }) {
   const c = (tone: string) => (grey ? "text-slate-500" : tone);
-  const sign = (key: keyof Macros, v: number) => (grey ? formatDelta(key, v) || formatMacro(key, 0) : formatMacro(key, v));
+  const sign = (key: keyof Macros, v: number) => (grey ? formatDelta(key, v) || formatMacro(key, Number.isFinite(v) ? 0 : v) : formatMacro(key, v));
   return (
     <span className="flex flex-wrap gap-x-2 text-[11.5px] font-bold" aria-hidden="true">
       <span className={c("text-[#111318]")}>{sign("calories", macros.calories)} cal</span>
@@ -48,15 +52,17 @@ function ItemRows({ title, rows, grey }: { title: string; rows: MealRow[]; grey?
   );
 }
 
-export default function NativeMealDetails({ nutrition, baseline, quantity, isEditing, main, mealRows, adjustments, onOpenFacts, onRemove }: {
-  nutrition: Nutrition; baseline: Macros; quantity: number; isEditing: boolean;
+export default function NativeMealDetails({ nutrition, coverage, baseline, quantity, isEditing, main, mealRows, adjustments, onOpenFacts, onRemove }: {
+  nutrition: Nutrition; coverage?: NutritionCoverageTotals; baseline: Macros; quantity: number; isEditing: boolean;
   main: MealRow; mealRows: MealRow[]; adjustments: MealAdjustments; onOpenFacts: () => void; onRemove?: () => void;
 }) {
-  const macros = toMacros(nutrition);
+  const macros = coverage && !coverage.isComplete ? (coverage.totals as Macros) : toMacros(nutrition);
+  const covered = (key: keyof Macros) => (coverage ? formatCoveredMacro(key, macros[key], coverage.coverage[key]) : formatMacro(key, macros[key]));
+  const scorable = !coverage || canScoreProtein(coverage);
   const delta = subMacros(macros, baseline);
   const shares = calorieShares(macros);
   const donut = `conic-gradient(#c2410c 0 ${shares.protein}%, #ca8a04 ${shares.protein}% ${shares.protein + shares.carbs}%, #2563eb ${shares.protein + shares.carbs}% 100%)`;
-  const score = getProteinPer100Calories(macros.protein, macros.calories);
+  const score = scorable ? getProteinPer100Calories(macros.protein, macros.calories) : undefined;
   const tier = score === undefined ? undefined : getProteinScoreTier(score);
   const tierStyle = tier ? proteinScoreTierStyles[tier] : undefined;
   const reference = isEditing ? "vs. your saved item" : "vs. standard";
@@ -70,7 +76,7 @@ export default function NativeMealDetails({ nutrition, baseline, quantity, isEdi
       <div className="flex items-center gap-[18px] rounded-[22px] bg-slate-50 p-4">
         <div className="relative size-[104px] shrink-0 rounded-full transition-[background] duration-300 motion-reduce:transition-none" style={{ background: empty ? "#e2e8f0" : donut }} role="img" aria-label={`${Math.round(macros.calories)} calories`}>
           <div className="absolute inset-[13px] flex flex-col items-center justify-center rounded-full bg-slate-50">
-            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900">{formatPlainCalories(macros.calories)}</span>
+            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900">{coverage ? covered("calories") : formatPlainCalories(macros.calories)}</span>
             <span className="mt-1 text-[9.5px] font-bold uppercase tracking-[0.08em] text-slate-500">Calories</span>
           </div>
         </div>
@@ -79,11 +85,12 @@ export default function NativeMealDetails({ nutrition, baseline, quantity, isEdi
             <li key={key} className="flex items-baseline gap-2">
               <span className="text-[13px] text-slate-500">{MACRO_LABELS[key]}</span>
               <span className="text-[11px] font-bold text-slate-500">{formatDelta(key, delta[key])}</span>
-              <span className={`font-heading ml-auto text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, macros[key])}</span>
+              <span className={`font-heading ml-auto text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{covered(key)}</span>
             </li>
           ))}
         </ul>
       </div>
+      {coverage ? <NutritionBreakdown result={coverage} className="-mt-3" /> : null}
 
       <div className="flex flex-col gap-1.5">
         <p className={eyebrow}>Items</p>

@@ -5,7 +5,7 @@ import type { CSSProperties } from "react";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import { proteinScoreTierStyles } from "@/components/nutrition/proteinScoreStyles";
 import { formatMacroDisplayNumber, formatProteinScoreDisplay } from "@/components/nutrition/macroDisplay";
-import { getProteinPer100Calories, getProteinScoreTier } from "@/lib/nutrition";
+import { getProteinPer100Calories, getProteinScoreTier, type MacroCoverage } from "@/lib/nutrition";
 import { EXPORT_HEIGHT, EXPORT_WIDTH } from "@/lib/export/dimensions";
 import { DEFAULT_BRAND_ACCENT, RESTAURANT_BRAND_COLORS } from "@/lib/theme/colors";
 import type { Nutrition } from "@/types/nutrition";
@@ -32,6 +32,8 @@ export type ExportOrderCardProps = {
   };
   orderName: string;
   nutrition: Nutrition;
+  /** Per-macro coverage; a "partial" macro is a known minimum (shown with "+"). */
+  coverage?: Partial<Record<"calories" | "protein" | "carbs" | "totalFat", MacroCoverage>>;
   items: ExportOrderSummaryItem[];
   exportedAt?: string;
   className?: string;
@@ -143,13 +145,16 @@ const ExportOrderCard = forwardRef<HTMLElement, ExportOrderCardProps>(function E
   restaurant,
   orderName,
   nutrition,
+  coverage,
   items,
   exportedAt,
   className = "",
   style,
 }, ref) {
   const accentColor = restaurant.accentColor ?? RESTAURANT_BRAND_COLORS[restaurant.id] ?? DEFAULT_BRAND_ACCENT;
-  const proteinScore = getProteinPer100Calories(nutrition.protein, nutrition.calories);
+  const plus = (key: "calories" | "protein" | "carbs" | "totalFat") => (coverage?.[key] === "partial" ? "+" : "");
+  const incomplete = Boolean(coverage && Object.values(coverage).some((value) => value !== "complete"));
+  const proteinScore = plus("protein") || plus("calories") ? undefined : getProteinPer100Calories(nutrition.protein, nutrition.calories);
   const proteinScoreTier = typeof proteinScore === "number" ? getProteinScoreTier(proteinScore) : undefined;
   const macroTotal = nutrition.protein + nutrition.carbs + nutrition.totalFat;
   const percentages = {
@@ -221,7 +226,7 @@ const ExportOrderCard = forwardRef<HTMLElement, ExportOrderCardProps>(function E
             <div className={`flex items-center justify-between gap-6 px-[44px] ${size.cardTop}`}>
               <div className="flex items-baseline gap-3">
                 <span className={`font-heading font-bold leading-none tracking-[-0.06em] ${size.calories}`}>
-                  {formatMacroDisplayNumber(nutrition.calories)}
+                  {formatMacroDisplayNumber(nutrition.calories)}{plus("calories")}
                 </span>
                 <span className="text-[21px] font-semibold text-slate-500">calories</span>
               </div>
@@ -253,7 +258,7 @@ const ExportOrderCard = forwardRef<HTMLElement, ExportOrderCardProps>(function E
               ] as const).map(([key, label, value, percentage]) => (
                 <div key={key}>
                   <p className={`font-extrabold leading-none tracking-[-0.04em] ${size.macroValue} ${key === "carbs" ? macroColorTokens.carbs.valueClassName : macroColorTokens[key].barValueClassName}`}>
-                    {formatMacroDisplayNumber(value)}<span className="ml-1 text-[0.45em]">g</span>
+                    {coverage?.[key] === "none" ? "—" : <>{formatMacroDisplayNumber(value)}<span className="ml-1 text-[0.45em]">g{plus(key)}</span></>}
                   </p>
                   <p className="mt-2 text-[15px] font-bold uppercase tracking-[0.14em] text-slate-500">
                     {label} · {Math.round(percentage)}%
@@ -262,6 +267,7 @@ const ExportOrderCard = forwardRef<HTMLElement, ExportOrderCardProps>(function E
               ))}
             </div>
 
+            {incomplete ? <p className="-mt-2 px-[44px] pb-3 text-[15px] font-medium text-slate-400">+ at least this much · — not listed by the restaurant</p> : null}
             <div className={`border-t border-black/10 px-[44px] ${size.detailsBlock}`}>
               <div className="grid grid-cols-2 gap-x-[56px]">
                 {visibleDetails.map((detail) => (

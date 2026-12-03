@@ -18,7 +18,7 @@ export function resolveBundleSlots(bundle: BundleConfig, menuItems: MenuItem[]):
       const item = byId.get(option.itemId);
       if (!item) return [];
       const variant = item.variants?.find((v) => v.id === (option.variantId ?? item.defaultVariantId));
-      return [{ id: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant) }];
+      return [{ id: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }];
     }),
   }));
 }
@@ -63,7 +63,7 @@ export function bundleTotal(slots: ResolvedBundleSlot[], selection: BundleSelect
       if (!option || count <= 0) continue;
       for (const key of NUTRIENT_KEYS) {
         const value = option.nutrition[key];
-        if (typeof value === "number") total[key] = (total[key] ?? 0) + value * count;
+        if (typeof value === "number" && Number.isFinite(value)) total[key] = (total[key] ?? 0) + value * count;
       }
     }
   }
