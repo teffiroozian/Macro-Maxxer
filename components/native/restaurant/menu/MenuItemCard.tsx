@@ -52,6 +52,7 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
 
 export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove }: MenuCardProps) {
   const nutrition = getDefaultMenuItemNutrition(item);
+  const shown = getDefaultMenuItemNutrition(item, NaN);
   const score = getProteinScore(item);
   const list = layout === "list";
   const label = `${rank ? `Number ${rank}, ` : ""}${title}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
@@ -69,7 +70,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
     </span>
   );
   const name = <Title text={title} query={query} />;
-  const scoreLine = <NativeProteinScorePill score={score} short={!list} className="mt-1" />;
+  const scoreLine = score === undefined ? null : <NativeProteinScorePill score={score} short={!list} className="mt-1" />;
 
   return (
     <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "h-full p-[9px] pb-2.5"}`}>
@@ -79,13 +80,13 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
           <span className="block min-w-0 flex-1 pt-px">
             <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
             {scoreLine}
-            <MenuMacros nutrition={nutrition} mode={mode} className="mt-2" />
+            <MenuMacros nutrition={shown} mode={mode} className="mt-2" />
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
             {scoreLine}
-            <MenuMacros nutrition={nutrition} mode={mode} columns={2} className="mt-2" />
+            <MenuMacros nutrition={shown} mode={mode} columns={2} className="mt-2" />
           </span>
         )}
       </button>
