@@ -2,7 +2,8 @@
 import type { MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
 import NativeStepper from "./NativeStepper";
-import { formatMacro, type CustomizeGroup, type CustomizeRow } from "./nativeItemModel";
+import { NativeMacroLine } from "./NativeChoiceLayout";
+import { type CustomizeGroup, type CustomizeRow } from "./nativeItemModel";
 import { Radio } from "./NativeSectionCard";
 
 export type CustomizeHandlers = {
@@ -14,27 +15,14 @@ export type CustomizeHandlers = {
   selectAddon: (ref: string, addon: MenuItem | null) => void;
 };
 
-function MacroLine({ row }: { row: CustomizeRow }) {
-  const m = row.macros;
-  const cal = `${row.plus && m.calories > 0 ? "+" : ""}${formatMacro("calories", m.calories)} cal`;
-  return (
-    <span className="flex flex-wrap gap-x-2 text-[11.5px] font-bold" aria-hidden="true">
-      <span className="text-[#111318]">{cal}</span>
-      <span className="text-[#c2410c]">{formatMacro("protein", m.protein)} P</span>
-      <span className="text-[#ca8a04]">{formatMacro("carbs", m.carbs)} C</span>
-      <span className="text-[#2563eb]">{formatMacro("totalFat", m.totalFat)} F</span>
-    </span>
-  );
-}
-
 function Row({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
   const t = row.target;
   const body = (
     <>
       <NativeImageWell src={row.image} className="size-12 shrink-0 rounded-[14px] p-1" />
-      <span className="flex min-w-0 flex-1 flex-col gap-[3px] text-left">
+      <span className="flex min-w-0 flex-1 flex-col gap-2 text-left">
         <span className="text-[14.5px] font-bold text-slate-900">{row.name}</span>
-        <MacroLine row={row} />
+        <NativeMacroLine macros={row.macros} align="start" />
       </span>
     </>
   );
