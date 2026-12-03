@@ -14,7 +14,7 @@ export default function NativeRecentRestaurantCard({ restaurant }: { restaurant:
     >
       <NativeRestaurantLogo src={restaurant.logo} size={44} />
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <span className="block truncate text-base font-bold text-slate-900 dark:text-slate-50">{restaurant.name}</span>
+        <span className="block truncate font-heading text-base font-bold tracking-[-0.02em] text-slate-900 dark:text-slate-50">{restaurant.name}</span>
         {time ? <span className="text-[13px] text-slate-500 dark:text-slate-400">{time}</span> : null}
       </span>
       <svg width="8" height="14" viewBox="0 0 9 15" fill="none" aria-hidden="true" className="shrink-0">
