@@ -286,15 +286,19 @@ export type NavigationCategory = {
 //   fixed  – always `quantity` × the one option (nothing to pick)
 //   choice – pick exactly one option (default pre-selected when known)
 //   mix    – pick `quantity` items in any mix (defaults optional)
+//   group  – one pick applies to all `quantity` units (Taco Bell swaps the
+//            whole group: 12 Crunchy Tacos -> 12 Soft Tacos, never a mix)
 //   addon  – optional counters, all starting at 0
-export type BundleSlotOption = { itemId: string; variantId?: string };
+// `variantIds` offers versions of one item (Chalupa Supreme: chicken, steak,
+// beef); each becomes its own pickable entry keyed `itemId::variantId`.
+export type BundleSlotOption = { itemId: string; variantId?: string; variantIds?: string[] };
 export type BundleSlot = {
   id: string;
   label: string;
-  kind: "fixed" | "choice" | "mix" | "addon";
+  kind: "fixed" | "choice" | "group" | "mix" | "addon";
   quantity?: number;
   options: BundleSlotOption[];
-  // choice: one id; mix: item ids repeated per unit. Absent = no default.
+  // choice/group: one id; mix: item ids repeated per unit. Absent = no default.
   defaultItemIds?: string[];
   maxPerOption?: number;
 };

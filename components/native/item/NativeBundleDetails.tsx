@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import restaurantIndex from "@/data/restaurants/index.json";
 import {
   bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
-  resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
+  optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -14,13 +14,13 @@ import NativeChoiceSet, { NativeMacroLine, type ChoiceEntry } from "./NativeChoi
 import NativeImageWell from "./NativeImageWell";
 import NativeItemHero from "./NativeItemHero";
 import { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
-import NativeSectionCard, { CARD_RING, CARD_RING_SELECTED, ringTransition } from "./NativeSectionCard";
+import NativeSectionCard, { CARD_RING, CARD_RING_SELECTED, Radio, ringTransition } from "./NativeSectionCard";
 import { formatMacro, scaleMacros, toMacros, type Macros } from "./nativeItemModel";
 
 const EMPTY: Macros = { calories: NaN, protein: NaN, carbs: NaN, totalFat: NaN };
 const LIST_PREVIEW = 5;
 
-export type BundlePick = { slotId: string; slotLabel: string; item: MenuItem; count: number; nutrition: Nutrition };
+export type BundlePick = { slotId: string; slotLabel: string; label: string; item: MenuItem; count: number; nutrition: Nutrition };
 
 const plural = (n: number, word: string) => `${n} ${word.toLowerCase()}${n === 1 || /s$/i.test(word) ? "" : "s"}`;
 
@@ -88,6 +88,109 @@ function FixedRow({ slot }: { slot: ResolvedBundleSlot }) {
   );
 }
 
+// Whole-group swap: one pick applies to all N units ("12×"), so rows are
+// radios with the group's macros, never steppers. Board 4a.
+function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; selectedId?: string; onSelect: (id: string) => void }) {
+  const quantity = slot.quantity ?? 1;
+  const selected = slot.resolved.find((o) => o.id === selectedId);
+  return (
+    <div className="flex flex-col gap-3 px-5">
+      <p className="text-[12.5px] text-slate-500">One pick sets all {quantity}.</p>
+      <div role="radiogroup" aria-label={slot.label} className="flex flex-col gap-2">
+        {slot.resolved.map((option) => {
+          const isSelected = option.id === selectedId;
+          return (
+            <button key={option.id} type="button" role="radio" aria-checked={isSelected} onClick={() => onSelect(option.id)}
+              className={`flex min-h-16 w-full items-center gap-3 rounded-[18px] bg-white p-[10px] text-left ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+              <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-[#e5f2ec] px-2 font-heading text-[15px] font-bold text-accent-strong">{quantity}×</span>
+              <span className="flex min-w-0 flex-1 flex-col gap-2">
+                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{optionLabel(option)}</span>
+                <NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), quantity)} align="start" />
+              </span>
+              <Radio selected={isSelected} />
+            </button>
+          );
+        })}
+      </div>
+      {selected ? (
+        <div className="flex flex-col gap-2 rounded-2xl bg-[#f8fafc] p-3">
+          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-slate-500">Group total · {quantity} {selected.item.name}</p>
+          <NativeMacroLine macros={scaleMacros(toMacros(selected.nutrition), quantity)} />
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+const fmt = (value: number | undefined, unit = "") => (typeof value === "number" && Number.isFinite(value) ? `${formatMacro("calories", value)}${unit}` : "—");
+
+// Versions of one item (Chalupa Supreme: chicken, steak, beef): rows per item;
+// the picked item opens a compact B3-style table of its versions. Board 4b.
+function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; selectedId?: string; onSelect: (id: string) => void }) {
+  const groups = slot.resolved.reduce<ResolvedBundleSlot["resolved"][]>((acc, option) => {
+    const group = acc.find((g) => g[0].groupId === option.groupId);
+    if (group) group.push(option); else acc.push([option]);
+    return acc;
+  }, []);
+  return (
+    <div role="radiogroup" aria-label={slot.label} className="flex flex-col gap-2 px-5">
+      {groups.map((group) => {
+        const picked = group.find((o) => o.id === selectedId);
+        const shown = picked ?? group[0];
+        const hasVersions = group.length > 1;
+        return (
+          <div key={shown.groupId} className={`flex flex-col gap-2 rounded-[18px] bg-white p-[10px] ${ringTransition} ${picked ? CARD_RING_SELECTED : CARD_RING}`}>
+            <button type="button" role="radio" aria-checked={Boolean(picked)} onClick={() => onSelect(shown.id)} className="flex min-h-14 w-full items-center gap-3 text-left focus-ring">
+              <NativeImageWell src={shown.item.image} presentation={shown.item.imagePresentation} className="size-14 flex-none rounded-xl p-1.5" />
+              <span className="flex min-w-0 flex-1 flex-col gap-2">
+                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{shown.item.name}</span>
+                <NativeMacroLine macros={toMacros(shown.nutrition)} align="start" />
+              </span>
+              <Radio selected={Boolean(picked)} />
+            </button>
+            {hasVersions && !picked ? <p className="pl-[68px] text-xs text-slate-500">{group.map((o) => o.variantLabel).join(", ")}</p> : null}
+            {hasVersions && picked ? (
+              <div className="rounded-2xl bg-[#f8fafc] px-2 pb-1.5 pt-3">
+                <table className="w-full border-collapse text-[12.5px] tabular-nums">
+                  <thead>
+                    <tr className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-500">
+                      <th scope="col" className="px-1.5 pb-2 text-left">Version</th>
+                      <th scope="col" className="px-1.5 pb-2 text-right">Cal</th>
+                      <th scope="col" className="px-1.5 pb-2 text-right">Protein</th>
+                      <th scope="col" className="px-1.5 pb-2 text-right">Carbs</th>
+                      <th scope="col" className="px-1.5 pb-2 text-right">Fat</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {group.map((option) => {
+                      const active = option.id === selectedId;
+                      const cell = `h-11 border-t border-[#eef2f6] px-1.5 text-right ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
+                      return (
+                        <tr key={option.id} onClick={() => onSelect(option.id)} className="cursor-pointer">
+                          <td className={`${cell} rounded-l-[10px] text-left text-slate-700`}>
+                            <label className="flex min-h-11 cursor-pointer items-center gap-2">
+                              <input type="radio" name={`${slot.id}-${option.groupId}`} checked={active} onChange={() => onSelect(option.id)} className="m-0 accent-[#2f7a5a]" />
+                              {option.variantLabel}
+                            </label>
+                          </td>
+                          <td className={`${cell} text-slate-900`}>{fmt(option.nutrition.calories)}</td>
+                          <td className={`${cell} text-[#c2410c]`}>{fmt(option.nutrition.protein, "g")}</td>
+                          <td className={`${cell} text-[#ca8a04]`}>{fmt(option.nutrition.carbs, "g")}</td>
+                          <td className={`${cell} rounded-r-[10px] text-[#2563eb]`}>{fmt(option.nutrition.totalFat, "g")}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            ) : null}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 function Pips({ picked, total }: { picked: number; total: number }) {
   if (total > 8) return null;
   return (
@@ -113,12 +216,12 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   const total = bundleTotal(slots, selection);
   const picksForTotal = slots.flatMap((slot) => Object.entries(selection[slot.id] ?? {}).flatMap(([id, count]) => {
     const option = slot.resolved.find((o) => o.id === id);
-    return option && count > 0 ? [{ key: `${slot.id}:${id}`, label: option.item.name, nutrition: option.nutrition, quantity: count }] : [];
+    return option && count > 0 ? [{ key: `${slot.id}:${id}`, label: optionLabel(option), nutrition: option.nutrition, quantity: count }] : [];
   }));
   const coverage = sumNutritionWithCoverage(picksForTotal);
   const macros = anyPicked ? (coverage.totals as ReturnType<typeof toMacros>) : EMPTY;
   const islandCoverage = scaleCoverageTotals(coverage, quantity);
-  const hasChoiceDefaults = slots.some((slot) => slot.kind === "choice" && slot.defaultItemIds?.length);
+  const hasChoiceDefaults = slots.some((slot) => (slot.kind === "choice" || slot.kind === "group") && slot.defaultItemIds?.length);
   const usingDefaults = isDefaultSelection(slots, selection);
   const mixSlot = slots.find((slot) => slot.kind === "mix");
   const itemCount = slots.filter((s) => s.kind !== "addon").reduce((n, s) => n + (s.kind === "choice" ? 1 : s.quantity ?? 1), 0);
@@ -135,7 +238,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
 
   const picks: BundlePick[] = slots.flatMap((slot) => Object.entries(selection[slot.id] ?? {}).flatMap(([id, count]) => {
     const option = slot.resolved.find((o) => o.id === id);
-    return option && count > 0 ? [{ slotId: slot.id, slotLabel: slot.label, item: option.item, count, nutrition: option.nutrition }] : [];
+    return option && count > 0 ? [{ slotId: slot.id, slotLabel: slot.label, label: optionLabel(option), item: option.item, count, nutrition: option.nutrition }] : [];
   }));
 
   return (
@@ -161,8 +264,25 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
           if (slot.kind === "fixed") {
             return <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside="Included"><FixedRow slot={slot} /></NativeSectionCard>;
           }
+          if (slot.kind === "group") {
+            const selectedId = Object.keys(selection[slot.id] ?? {})[0];
+            return (
+              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`All ${slot.quantity ?? 1}`}>
+                <GroupRows slot={slot} selectedId={selectedId} onSelect={(id) => setSelection((s) => setChoice(s, slot.id, id, slot.quantity ?? 1))} />
+              </NativeSectionCard>
+            );
+          }
+          if (slot.kind === "choice" && slot.resolved.some((o) => o.variantLabel)) {
+            const selectedId = Object.keys(selection[slot.id] ?? {})[0];
+            const count = new Set(slot.resolved.map((o) => o.groupId)).size;
+            return (
+              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${count} choices`}>
+                <VariantChoiceRows slot={slot} selectedId={selectedId} onSelect={(id) => setSelection((s) => setChoice(s, slot.id, id))} />
+              </NativeSectionCard>
+            );
+          }
           if (slot.kind === "choice") {
-            const entries: ChoiceEntry[] = slot.resolved.map((o) => ({ id: o.id, label: o.item.name, image: o.item.image, presentation: o.item.imagePresentation, macros: toMacros(o.nutrition) }));
+            const entries: ChoiceEntry[] = slot.resolved.map((o) => ({ id: o.id, label: optionLabel(o), image: o.item.image, presentation: o.item.imagePresentation, macros: toMacros(o.nutrition) }));
             const selectedId = Object.keys(selection[slot.id] ?? {})[0];
             return (
               <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${slot.resolved.length} choices`}>

@@ -5,7 +5,16 @@ import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 // Selection per slot: item id -> count. Fixed slots are implied.
 export type BundleSelection = Record<string, Record<string, number>>;
 
-export type ResolvedBundleOption = { id: string; item: MenuItem; nutrition: Nutrition };
+// `groupId` is the base item id; `variantLabel` is set for versions of one item.
+export type ResolvedBundleOption = { id: string; groupId: string; variantLabel?: string; item: MenuItem; nutrition: Nutrition };
+
+export const VARIANT_SEP = "::";
+// Selection key for an option: the first listed version when it has versions.
+export function optionKey(slot: BundleSlot, itemId: string): string {
+  if (itemId.includes(VARIANT_SEP)) return itemId;
+  const option = slot.options.find((o) => o.itemId === itemId);
+  return option?.variantIds?.length ? `${itemId}${VARIANT_SEP}${option.variantIds[0]}` : itemId;
+}
 export type ResolvedBundleSlot = BundleSlot & { resolved: ResolvedBundleOption[] };
 
 const NUTRIENT_KEYS = ["calories", "protein", "carbs", "totalFat", "satFat", "transFat", "cholesterol", "sodium", "fiber", "sugars"] as const;
@@ -17,21 +26,30 @@ export function resolveBundleSlots(bundle: BundleConfig, menuItems: MenuItem[]):
     resolved: slot.options.flatMap((option) => {
       const item = byId.get(option.itemId);
       if (!item) return [];
+      if (option.variantIds?.length) {
+        return option.variantIds.flatMap((variantId) => {
+          const variant = item.variants?.find((v) => v.id === variantId);
+          return variant ? [{ id: `${option.itemId}${VARIANT_SEP}${variantId}`, groupId: option.itemId, variantLabel: variant.label, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }] : [];
+        });
+      }
       const variant = item.variants?.find((v) => v.id === (option.variantId ?? item.defaultVariantId));
-      return [{ id: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }];
+      return [{ id: option.itemId, groupId: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }];
     }),
   }));
 }
 
-const required = (slot: BundleSlot) => (slot.kind === "choice" ? 1 : slot.kind === "mix" ? slot.quantity ?? 1 : 0);
+const required = (slot: BundleSlot) => (slot.kind === "choice" ? 1 : slot.kind === "mix" || slot.kind === "group" ? slot.quantity ?? 1 : 0);
 
 export function defaultBundleSelection(slots: BundleSlot[]): BundleSelection {
   const selection: BundleSelection = {};
   for (const slot of slots) {
     const picks: Record<string, number> = {};
     if (slot.kind === "fixed") picks[slot.options[0]?.itemId] = slot.quantity ?? 1;
-    else if (slot.kind === "choice" || slot.kind === "mix") {
-      for (const id of (slot.defaultItemIds ?? []).slice(0, required(slot))) picks[id] = (picks[id] ?? 0) + 1;
+    else if (slot.kind === "group") {
+      const id = slot.defaultItemIds?.[0];
+      if (id) picks[optionKey(slot, id)] = slot.quantity ?? 1;
+    } else if (slot.kind === "choice" || slot.kind === "mix") {
+      for (const id of (slot.defaultItemIds ?? []).slice(0, required(slot))) { const key = optionKey(slot, id); picks[key] = (picks[key] ?? 0) + 1; }
     }
     // addon: always starts empty (sauces never on by default)
     selection[slot.id] = picks;
@@ -70,11 +88,13 @@ export function bundleTotal(slots: ResolvedBundleSlot[], selection: BundleSelect
   return total as Nutrition;
 }
 
-export function setChoice(selection: BundleSelection, slotId: string, itemId: string): BundleSelection {
-  return { ...selection, [slotId]: { [itemId]: 1 } };
+// choice: 1 of the pick; group: the pick fills all `quantity` units at once.
+export function setChoice(selection: BundleSelection, slotId: string, itemId: string, quantity = 1): BundleSelection {
+  return { ...selection, [slotId]: { [itemId]: quantity } };
 }
 
 export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: string, delta: 1 | -1): BundleSelection {
+  if (slot.kind === "group" || slot.kind === "choice" || slot.kind === "fixed") return selection;
   const picks = { ...(selection[slot.id] ?? {}) };
   const current = picks[itemId] ?? 0;
   const next = current + delta;
@@ -97,9 +117,12 @@ export function bundlePickPrompt(item: MenuItem): string | null {
   if (!item.bundle || hasBundleDefaults(item.bundle.slots)) return null;
   const empty = defaultBundleSelection(item.bundle.slots);
   const n = bundleRemaining(item.bundle.slots, empty);
-  const slot = item.bundle.slots.find((s) => s.kind === "mix" && slotPicked(empty, s.id) === 0) ?? item.bundle.slots.find((s) => s.kind === "choice");
+  const slot = item.bundle.slots.find((s) => s.kind === "mix" && slotPicked(empty, s.id) === 0) ?? item.bundle.slots.find((s) => s.kind === "choice" || s.kind === "group");
   const word = (slot?.label ?? "item").toLowerCase();
   return `Pick ${n} ${n === 1 ? word.replace(/s$/, "") : /s$/.test(word) ? word : `${word}s`}`;
 }
 
 export const UNKNOWN_NUTRITION = { calories: NaN, protein: NaN, carbs: NaN, totalFat: NaN };
+
+// "Chalupa Supreme (Steak)" for a version, else the item name.
+export const optionLabel = (option: ResolvedBundleOption) => option.variantLabel ? `${option.item.name} (${option.variantLabel})` : option.item.name;

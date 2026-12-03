@@ -1713,7 +1713,7 @@ export default function ItemRouteModal({
                                     kind: "combo" as const,
                                     bundleId: pick.slotId,
                                     itemId: pick.item.id ?? pick.item.name,
-                                    itemLabel: pick.item.name,
+                                    itemLabel: pick.label,
                                     quantity: pick.count,
                                     nutritionSnapshot: pick.nutrition,
                                 })),
