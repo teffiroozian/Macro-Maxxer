@@ -18,6 +18,15 @@
       "retrievedAt": "2026-12-01",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "tacobell": {
+      "path": "/restaurants/tacobell/brand/logo.svg",
+      "sourcePath": "/restaurants/tacobell/brand/logo-source.svg",
+      "sourceUrl": "https://www.tacobell.com/",
+      "sourceLocator": "Inline SVG sprite symbol #icon-tb-mobile-logo used by the site header home link",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }
