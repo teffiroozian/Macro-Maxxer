@@ -67475,6 +67475,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-30-fl-oz"
                   },
@@ -67483,22 +67500,34 @@
                   },
                   {
                     "itemId": "tacobell-pepsi-zero-sugar",
-                    "fixedVariantId": "tacobell-pepsi-zero-sugar-30-fl-oz"
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-baja-blast",
-                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -67508,27 +67537,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-30oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -67680,6 +67760,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-30-fl-oz"
                   },
@@ -67688,22 +67785,34 @@
                   },
                   {
                     "itemId": "tacobell-pepsi-zero-sugar",
-                    "fixedVariantId": "tacobell-pepsi-zero-sugar-30-fl-oz"
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-baja-blast",
-                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -67713,27 +67822,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-30oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -68327,6 +68487,237 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast",
+                      "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Flamin' Hot® Grilled Cheese Burrito",
+                  "kind": "fixed",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "tacobell-flamin-hot-grilled-cheese-burrito"
+                    }
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Chalupa Supreme - Chicken",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-black-bean-chalupa-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-chalupa-supreme",
+                      "variantId": "tacobell-chalupa-supreme-chicken"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-chalupa-supreme"
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Crunchy Taco",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco"
+                  ]
+                },
+                {
+                  "id": "s5",
+                  "label": "Chips and Nacho Cheese Sauce",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-guacamole"
+                    },
+                    {
+                      "itemId": "tacobell-cinnamon-twists"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-chips-and-nacho-cheese-sauce"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -68804,6 +69195,75 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-pineapple-citrus-energy"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-strawberry-passionfruit-agua-refresca"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -69653,6 +70113,9 @@
                 }
               }
             },
+            "addonRefs": [
+              "tacobell-cantina-chicken-rolled-quesadilla-sides"
+            ],
             "comboConfig": {
               "entreeItemId": "tacobell-cantina-chicken-rolled-quesadilla",
               "bundleOptions": [
@@ -69674,6 +70137,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-30-fl-oz"
                   },
@@ -69682,22 +70162,34 @@
                   },
                   {
                     "itemId": "tacobell-pepsi-zero-sugar",
-                    "fixedVariantId": "tacobell-pepsi-zero-sugar-30-fl-oz"
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-baja-blast",
-                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -69707,27 +70199,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-30oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -69797,6 +70340,9 @@
                 }
               }
             },
+            "addonRefs": [
+              "tacobell-cantina-chicken-burrito-sides"
+            ],
             "comboConfig": {
               "entreeItemId": "tacobell-cantina-chicken-burrito",
               "bundleOptions": [
@@ -69822,6 +70368,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-30-fl-oz"
                   },
@@ -69830,22 +70393,34 @@
                   },
                   {
                     "itemId": "tacobell-pepsi-zero-sugar",
-                    "fixedVariantId": "tacobell-pepsi-zero-sugar-30-fl-oz"
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-baja-blast",
-                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -69855,27 +70430,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-30oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -69944,7 +70570,10 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
-            }
+            },
+            "addonRefs": [
+              "tacobell-cantina-chicken-soft-taco-sides"
+            ]
           },
           {
             "id": "tacobell-cantina-chicken-crispy-taco",
@@ -70007,7 +70636,10 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
-            }
+            },
+            "addonRefs": [
+              "tacobell-cantina-chicken-crispy-taco-sides"
+            ]
           },
           {
             "id": "tacobell-cantina-chicken-bowl",
@@ -70070,7 +70702,10 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
-            }
+            },
+            "addonRefs": [
+              "tacobell-cantina-chicken-bowl-sides"
+            ]
           },
           {
             "id": "tacobell-cantina-chicken-rolled-quesadilla-combo",
@@ -70197,6 +70832,204 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Cantina Chicken Crispy Taco",
+                  "kind": "mix",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-cantina-chicken-crispy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-cantina-chicken-soft-taco"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-cantina-chicken-crispy-taco",
+                    "tacobell-cantina-chicken-crispy-taco"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Add-ons",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "tacobell-avocado-verde-salsa-sauce-packet"
+                    }
+                  ],
+                  "maxPerOption": 2
+                },
+                {
+                  "id": "s4",
+                  "label": "Chips and Nacho Cheese Sauce",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    },
+                    {
+                      "itemId": "tacobell-cinnamon-twists"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-guacamole"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-chips-and-nacho-cheese-sauce"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70514,6 +71347,205 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Chalupa Supreme - Chicken",
+                  "kind": "mix",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-chalupa-supreme",
+                      "variantId": "tacobell-chalupa-supreme-chicken"
+                    },
+                    {
+                      "itemId": "tacobell-black-bean-chalupa-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-chalupa-supreme",
+                    "tacobell-chalupa-supreme"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Crunchy Taco",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70641,6 +71673,189 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Crunchy Taco",
+                  "kind": "mix",
+                  "quantity": 3,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70704,6 +71919,189 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Crunchy Taco Supreme®",
+                  "kind": "mix",
+                  "quantity": 3,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70767,6 +72165,189 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Nacho Cheese Doritos® Locos Tacos",
+                  "kind": "mix",
+                  "quantity": 3,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-nacho-cheese-doritos-locos-tacos",
+                    "tacobell-nacho-cheese-doritos-locos-tacos",
+                    "tacobell-nacho-cheese-doritos-locos-tacos"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70830,6 +72411,189 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-30oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+                  "kind": "mix",
+                  "quantity": 3,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-nacho-cheese-doritos-locos-tacos-supreme",
+                    "tacobell-nacho-cheese-doritos-locos-tacos-supreme",
+                    "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70893,6 +72657,237 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast",
+                      "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Chalupa Supreme - Chicken",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-chalupa-supreme",
+                      "variantId": "tacobell-chalupa-supreme-chicken"
+                    },
+                    {
+                      "itemId": "tacobell-black-bean-chalupa-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-chalupa-supreme"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Beefy 5-Layer Burrito",
+                  "kind": "fixed",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "tacobell-beefy-5-layer-burrito"
+                    }
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Crunchy Taco",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco"
+                  ]
+                },
+                {
+                  "id": "s5",
+                  "label": "Cinnamon Twists",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-cinnamon-twists"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-guacamole"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-cinnamon-twists"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -70956,6 +72951,220 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drink",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "variantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast",
+                      "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-aquafina-bottled-water"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-orange-juice"
+                    },
+                    {
+                      "itemId": "tacobell-premium-hot-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "variantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "variantId": "tacobell-pepsi-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "variantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-diet-pepsi"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Beefy 5-Layer Burrito",
+                  "kind": "fixed",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "tacobell-beefy-5-layer-burrito"
+                    }
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Crunchy Taco",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco"
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Cinnamon Twists",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "tacobell-cinnamon-twists"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    },
+                    {
+                      "itemId": "tacobell-chips-and-guacamole"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-cinnamon-twists"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -72073,6 +74282,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-30-fl-oz"
                   },
@@ -72081,22 +74307,34 @@
                   },
                   {
                     "itemId": "tacobell-pepsi-zero-sugar",
-                    "fixedVariantId": "tacobell-pepsi-zero-sugar-30-fl-oz"
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-baja-blast",
-                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -72106,27 +74344,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-30-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-30-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-30-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-30oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -78847,8 +81136,8 @@
             }
           },
           {
-            "id": "tacobell-doritos-locos-taco-party-pack",
-            "name": "Doritos® Locos Taco Party Pack",
+            "id": "tacobell-drinks-party-pack",
+            "name": "Drinks Party Pack",
             "image": "/logo.svg",
             "category": "Bundles",
             "categories": [
@@ -78866,6 +81155,140 @@
               }
             ],
             "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 0,
+              "placeholder": true
+            },
+            "defaultOrder": 122,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Taco Bell",
+                "menu": {
+                  "itemIds": [
+                    "/food/deals-and-combos/drinks-party-pack"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.tacobell.com/food?store=036165",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.tacobell.com/food/deals-and-combos/drinks-party-pack",
+                  "linkedFrom": "https://www.tacobell.com/nutrition/info",
+                  "retrievedAt": "2026-12-02T19:58:00.906Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images not collected yet"
+                }
+              }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Drinks",
+                  "kind": "mix",
+                  "quantity": 4,
+                  "options": [
+                    {
+                      "itemId": "tacobell-pepsi",
+                      "variantId": "tacobell-pepsi-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-diet-pepsi"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew",
+                      "variantId": "tacobell-mtn-dew-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast",
+                      "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
+                      "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-brisk-mango-fiesta",
+                      "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-lipton-unsweetened-iced-tea"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "variantId": "tacobell-mug-root-beer-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dr-pepper",
+                      "variantId": "tacobell-dr-pepper-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "variantId": "tacobell-starry-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-lemonade",
+                      "variantId": "tacobell-tropicana-original-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight",
+                      "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "tacobell-doritos-locos-taco-party-pack",
+            "name": "Doritos® Locos Taco Party Pack",
+            "image": "/logo.svg",
+            "category": "Bundles",
+            "categories": [
+              "Bundles"
+            ],
+            "servingType": "single",
+            "portionScope": "shareable",
+            "navigationCategories": [
+              {
+                "label": "Bundles",
+                "order": 12,
+                "itemOrder": 123,
+                "sourceUrl": "https://www.tacobell.com/food?store=036165",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
               "calories": 2040,
               "protein": 84,
               "carbs": 156,
@@ -78877,7 +81300,7 @@
               "fiber": 36,
               "sugars": 12
             },
-            "defaultOrder": 122,
+            "defaultOrder": 123,
             "source": {
               "menu": {
                 "tags": [],
@@ -78908,6 +81331,21 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Nacho Cheese Doritos® Locos Tacos",
+                  "kind": "fixed",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -78924,7 +81362,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 123,
+                "itemOrder": 124,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -78941,7 +81379,7 @@
               "fiber": 36,
               "sugars": 24
             },
-            "defaultOrder": 123,
+            "defaultOrder": 124,
             "source": {
               "menu": {
                 "tags": [],
@@ -78972,6 +81410,21 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+                  "kind": "fixed",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -78988,7 +81441,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 124,
+                "itemOrder": 125,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79005,7 +81458,7 @@
               "fiber": 38,
               "sugars": 22
             },
-            "defaultOrder": 124,
+            "defaultOrder": 125,
             "source": {
               "menu": {
                 "tags": [],
@@ -79036,6 +81489,55 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchwrap Supreme®",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchwrap-supreme"
+                    }
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Bean Burrito",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-bean-burrito"
+                    }
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Soft Taco",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    }
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Chips and Nacho Cheese Sauce",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79052,7 +81554,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 125,
+                "itemOrder": 126,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79069,7 +81571,7 @@
               "fiber": 36,
               "sugars": 24
             },
-            "defaultOrder": 125,
+            "defaultOrder": 126,
             "source": {
               "menu": {
                 "tags": [],
@@ -79100,6 +81602,55 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchwrap Supreme®",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchwrap-supreme"
+                    }
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Chicken Quesadilla",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-chicken-quesadilla"
+                    }
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Soft Taco",
+                  "kind": "fixed",
+                  "quantity": 4,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    }
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Chips and Nacho Cheese Sauce",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79116,7 +81667,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 126,
+                "itemOrder": 127,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79133,7 +81684,7 @@
               "fiber": 32,
               "sugars": 16
             },
-            "defaultOrder": 126,
+            "defaultOrder": 127,
             "source": {
               "menu": {
                 "tags": [],
@@ -79164,6 +81715,54 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Cheese Quesadilla",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-cheese-quesadilla"
+                    }
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Bean Burrito",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-bean-burrito"
+                    }
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Spicy Potato Soft Taco",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-spicy-potato-soft-taco"
+                    }
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Chips and Nacho Cheese Sauce",
+                  "kind": "fixed",
+                  "quantity": 2,
+                  "options": [
+                    {
+                      "itemId": "tacobell-chips-and-nacho-cheese-sauce"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79180,7 +81779,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 127,
+                "itemOrder": 128,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79197,7 +81796,7 @@
               "fiber": 40,
               "sugars": 16
             },
-            "defaultOrder": 127,
+            "defaultOrder": 128,
             "source": {
               "menu": {
                 "tags": [],
@@ -79228,6 +81827,55 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchy Taco",
+                  "kind": "mix",
+                  "quantity": 4,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    },
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Beefy 5-Layer Burrito",
+                  "kind": "fixed",
+                  "quantity": 4,
+                  "options": [
+                    {
+                      "itemId": "tacobell-beefy-5-layer-burrito"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79244,7 +81892,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 128,
+                "itemOrder": 129,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79261,7 +81909,7 @@
               "fiber": 36,
               "sugars": 0
             },
-            "defaultOrder": 128,
+            "defaultOrder": 129,
             "source": {
               "menu": {
                 "tags": [],
@@ -79292,6 +81940,39 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchy Taco",
+                  "kind": "mix",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79308,7 +81989,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 129,
+                "itemOrder": 130,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79325,7 +82006,7 @@
               "fiber": 36,
               "sugars": 12
             },
-            "defaultOrder": 129,
+            "defaultOrder": 130,
             "source": {
               "menu": {
                 "tags": [],
@@ -79356,6 +82037,39 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchy Taco Supreme®",
+                  "kind": "mix",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79372,7 +82086,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 130,
+                "itemOrder": 131,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79389,7 +82103,7 @@
               "fiber": 36,
               "sugars": 12
             },
-            "defaultOrder": 130,
+            "defaultOrder": 131,
             "source": {
               "menu": {
                 "tags": [],
@@ -79420,6 +82134,39 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Soft Taco",
+                  "kind": "mix",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco",
+                    "tacobell-soft-taco"
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79436,7 +82183,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 131,
+                "itemOrder": 132,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79453,7 +82200,7 @@
               "fiber": 36,
               "sugars": 24
             },
-            "defaultOrder": 131,
+            "defaultOrder": 132,
             "source": {
               "menu": {
                 "tags": [],
@@ -79484,6 +82231,22 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Soft Taco Supreme®",
+                  "kind": "fixed",
+                  "quantity": 12,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79500,7 +82263,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 132,
+                "itemOrder": 133,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79517,7 +82280,7 @@
               "fiber": 36,
               "sugars": 6
             },
-            "defaultOrder": 132,
+            "defaultOrder": 133,
             "source": {
               "menu": {
                 "tags": [],
@@ -79548,6 +82311,44 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchy Taco",
+                  "kind": "mix",
+                  "quantity": 6,
+                  "options": [
+                    {
+                      "itemId": "tacobell-crunchy-taco"
+                    },
+                    {
+                      "itemId": "tacobell-soft-taco",
+                      "variantId": "tacobell-soft-taco-beef"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco",
+                    "tacobell-crunchy-taco"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Nacho Cheese Doritos® Locos Tacos",
+                  "kind": "fixed",
+                  "quantity": 6,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79564,7 +82365,7 @@
               {
                 "label": "Bundles",
                 "order": 12,
-                "itemOrder": 133,
+                "itemOrder": 134,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79581,7 +82382,7 @@
               "fiber": 36,
               "sugars": 18
             },
-            "defaultOrder": 133,
+            "defaultOrder": 134,
             "source": {
               "menu": {
                 "tags": [],
@@ -79612,6 +82413,44 @@
                   "reason": "Trial import: images not collected yet"
                 }
               }
+            },
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Crunchy Taco Supreme®",
+                  "kind": "mix",
+                  "quantity": 6,
+                  "options": [
+                    {
+                      "itemId": "tacobell-soft-taco-supreme",
+                      "variantId": "tacobell-soft-taco-supreme-beef"
+                    },
+                    {
+                      "itemId": "tacobell-crunchy-taco-supreme"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme",
+                    "tacobell-crunchy-taco-supreme"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+                  "kind": "fixed",
+                  "quantity": 6,
+                  "options": [
+                    {
+                      "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme"
+                    }
+                  ]
+                }
+              ]
             }
           },
           {
@@ -79627,7 +82466,7 @@
               {
                 "label": "Bowls",
                 "order": 5,
-                "itemOrder": 134,
+                "itemOrder": 135,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79644,7 +82483,7 @@
               "fiber": 13,
               "sugars": 4
             },
-            "defaultOrder": 134,
+            "defaultOrder": 135,
             "source": {
               "menu": {
                 "tags": [],
@@ -79689,7 +82528,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 135,
+                "itemOrder": 136,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79706,7 +82545,7 @@
               "fiber": 2,
               "sugars": 3
             },
-            "defaultOrder": 135,
+            "defaultOrder": 136,
             "source": {
               "menu": {
                 "tags": [],
@@ -79751,7 +82590,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 136,
+                "itemOrder": 137,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79768,7 +82607,7 @@
               "fiber": 2,
               "sugars": 3
             },
-            "defaultOrder": 136,
+            "defaultOrder": 137,
             "source": {
               "menu": {
                 "tags": [],
@@ -79813,7 +82652,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 137,
+                "itemOrder": 138,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79830,7 +82669,7 @@
               "fiber": 3,
               "sugars": 3
             },
-            "defaultOrder": 137,
+            "defaultOrder": 138,
             "source": {
               "menu": {
                 "tags": [],
@@ -79875,7 +82714,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 138,
+                "itemOrder": 139,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79892,7 +82731,7 @@
               "fiber": 4,
               "sugars": 4
             },
-            "defaultOrder": 138,
+            "defaultOrder": 139,
             "source": {
               "menu": {
                 "tags": [],
@@ -79937,7 +82776,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 139,
+                "itemOrder": 140,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -79954,7 +82793,7 @@
               "fiber": 4,
               "sugars": 3
             },
-            "defaultOrder": 139,
+            "defaultOrder": 140,
             "source": {
               "menu": {
                 "tags": [],
@@ -80006,6 +82845,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-20-fl-oz"
                   },
@@ -80013,11 +82869,15 @@
                     "itemId": "tacobell-diet-pepsi"
                   },
                   {
-                    "itemId": "tacobell-pepsi-zero-sugar"
+                    "itemId": "tacobell-pepsi-zero-sugar",
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast",
@@ -80028,7 +82888,20 @@
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -80038,27 +82911,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-20-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-20-oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -80079,7 +83003,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 140,
+                "itemOrder": 141,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80096,7 +83020,7 @@
               "fiber": 4,
               "sugars": 3
             },
-            "defaultOrder": 140,
+            "defaultOrder": 141,
             "source": {
               "menu": {
                 "tags": [],
@@ -80141,7 +83065,7 @@
               {
                 "label": "Combos & Boxes",
                 "order": 7,
-                "itemOrder": 141,
+                "itemOrder": 142,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80158,7 +83082,7 @@
               "fiber": 6,
               "sugars": 4
             },
-            "defaultOrder": 141,
+            "defaultOrder": 142,
             "source": {
               "menu": {
                 "tags": [],
@@ -80205,7 +83129,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 142,
+                "itemOrder": 143,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80222,7 +83146,7 @@
               "fiber": 3,
               "sugars": 3
             },
-            "defaultOrder": 142,
+            "defaultOrder": 143,
             "source": {
               "menu": {
                 "tags": [],
@@ -80274,6 +83198,23 @@
                 "maxSelections": 1,
                 "options": [
                   {
+                    "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                    "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-wild-strawberry-freeze",
+                    "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-mango-peach-agua-refresca"
+                  },
+                  {
                     "itemId": "tacobell-pepsi",
                     "fixedVariantId": "tacobell-pepsi-20-fl-oz"
                   },
@@ -80281,11 +83222,15 @@
                     "itemId": "tacobell-diet-pepsi"
                   },
                   {
-                    "itemId": "tacobell-pepsi-zero-sugar"
+                    "itemId": "tacobell-pepsi-zero-sugar",
+                    "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                   },
                   {
                     "itemId": "tacobell-mtn-dew",
                     "fixedVariantId": "tacobell-mtn-dew-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mtn-dew-zero"
                   },
                   {
                     "itemId": "tacobell-mtn-dew-baja-blast",
@@ -80296,7 +83241,20 @@
                     "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
                   },
                   {
-                    "itemId": "tacobell-g2-gatorade-fruit-punch"
+                    "itemId": "tacobell-dr-pepper",
+                    "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mug-root-beer",
+                    "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-starry",
+                    "fixedVariantId": "tacobell-starry-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-g2-gatorade-fruit-punch",
+                    "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
                   },
                   {
                     "itemId": "tacobell-brisk-mango-fiesta",
@@ -80306,27 +83264,78 @@
                     "itemId": "tacobell-lipton-unsweetened-iced-tea"
                   },
                   {
-                    "itemId": "tacobell-mug-root-beer",
-                    "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                    "itemId": "tacobell-aquafina-bottled-water"
                   },
                   {
-                    "itemId": "tacobell-dr-pepper",
-                    "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                    "itemId": "tacobell-tropicana-orange-juice"
                   },
                   {
-                    "itemId": "tacobell-starry",
-                    "fixedVariantId": "tacobell-starry-20-fl-oz"
+                    "itemId": "tacobell-premium-hot-coffee"
                   },
                   {
-                    "itemId": "tacobell-mtn-dew-zero"
+                    "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-regular-iced-coffee"
+                  },
+                  {
+                    "itemId": "tacobell-iced-cinnabon-delights-coffee"
                   },
                   {
                     "itemId": "tacobell-tropicana-original-lemonade",
                     "fixedVariantId": "tacobell-tropicana-original-lemonade-20-oz"
                   },
                   {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  },
+                  {
+                    "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                    "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  },
+                  {
                     "itemId": "tacobell-mountain-dew-baja-midnight",
                     "fixedVariantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  },
+                  {
+                    "itemId": "tacobell-milk",
+                    "fixedVariantId": "tacobell-milk-federal-regional"
+                  },
+                  {
+                    "itemId": "tacobell-pepsi-dirty-soda",
+                    "fixedVariantId": "tacobell-pepsi-dirty-soda-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                    "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                    "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-freeze",
+                    "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-citrus-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-tropics-energy"
+                  },
+                  {
+                    "itemId": "tacobell-strawberry-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                  },
+                  {
+                    "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                    "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                   }
                 ]
               },
@@ -80347,7 +83356,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 143,
+                "itemOrder": 144,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80364,7 +83373,7 @@
               "fiber": 3,
               "sugars": 3
             },
-            "defaultOrder": 143,
+            "defaultOrder": 144,
             "source": {
               "menu": {
                 "tags": [],
@@ -80409,7 +83418,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 144,
+                "itemOrder": 145,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80426,7 +83435,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 144,
+            "defaultOrder": 145,
             "source": {
               "menu": {
                 "tags": [],
@@ -80471,7 +83480,7 @@
               {
                 "label": "Combos & Boxes",
                 "order": 7,
-                "itemOrder": 145,
+                "itemOrder": 146,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80488,7 +83497,7 @@
               "fiber": 5,
               "sugars": 4
             },
-            "defaultOrder": 145,
+            "defaultOrder": 146,
             "source": {
               "menu": {
                 "tags": [],
@@ -80535,7 +83544,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 146,
+                "itemOrder": 147,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80552,7 +83561,7 @@
               "fiber": 5,
               "sugars": 3
             },
-            "defaultOrder": 146,
+            "defaultOrder": 147,
             "source": {
               "menu": {
                 "tags": [],
@@ -80700,7 +83709,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 147,
+                "itemOrder": 148,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80717,7 +83726,7 @@
               "fiber": 5,
               "sugars": 3
             },
-            "defaultOrder": 147,
+            "defaultOrder": 148,
             "source": {
               "menu": {
                 "tags": [],
@@ -80874,6 +83883,23 @@
                   "maxSelections": 1,
                   "options": [
                     {
+                      "itemId": "tacobell-mtn-dew-baja-blast-freeze",
+                      "fixedVariantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-wild-strawberry-freeze",
+                      "fixedVariantId": "tacobell-wild-strawberry-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-passionfruit-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-dragonfruit-berry-agua-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-mango-peach-agua-refresca"
+                    },
+                    {
                       "itemId": "tacobell-pepsi",
                       "fixedVariantId": "tacobell-pepsi-20-fl-oz"
                     },
@@ -80881,11 +83907,15 @@
                       "itemId": "tacobell-diet-pepsi"
                     },
                     {
-                      "itemId": "tacobell-pepsi-zero-sugar"
+                      "itemId": "tacobell-pepsi-zero-sugar",
+                      "fixedVariantId": "tacobell-pepsi-zero-sugar-16-fl-oz"
                     },
                     {
                       "itemId": "tacobell-mtn-dew",
                       "fixedVariantId": "tacobell-mtn-dew-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mtn-dew-zero"
                     },
                     {
                       "itemId": "tacobell-mtn-dew-baja-blast",
@@ -80896,7 +83926,20 @@
                       "fixedVariantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
                     },
                     {
-                      "itemId": "tacobell-g2-gatorade-fruit-punch"
+                      "itemId": "tacobell-dr-pepper",
+                      "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mug-root-beer",
+                      "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-starry",
+                      "fixedVariantId": "tacobell-starry-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-g2-gatorade-fruit-punch",
+                      "fixedVariantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
                     },
                     {
                       "itemId": "tacobell-brisk-mango-fiesta",
@@ -80906,27 +83949,78 @@
                       "itemId": "tacobell-lipton-unsweetened-iced-tea"
                     },
                     {
-                      "itemId": "tacobell-mug-root-beer",
-                      "fixedVariantId": "tacobell-mug-root-beer-20-fl-oz"
+                      "itemId": "tacobell-aquafina-bottled-water"
                     },
                     {
-                      "itemId": "tacobell-dr-pepper",
-                      "fixedVariantId": "tacobell-dr-pepper-20-fl-oz"
+                      "itemId": "tacobell-tropicana-orange-juice"
                     },
                     {
-                      "itemId": "tacobell-starry",
-                      "fixedVariantId": "tacobell-starry-20-fl-oz"
+                      "itemId": "tacobell-premium-hot-coffee"
                     },
                     {
-                      "itemId": "tacobell-mtn-dew-zero"
+                      "itemId": "tacobell-hot-cinnabon-delights-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-regular-iced-coffee"
+                    },
+                    {
+                      "itemId": "tacobell-iced-cinnabon-delights-coffee"
                     },
                     {
                       "itemId": "tacobell-tropicana-original-lemonade",
                       "fixedVariantId": "tacobell-tropicana-original-lemonade-20-oz"
                     },
                     {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
+                      "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
+                      "fixedVariantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                    },
+                    {
+                      "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
+                      "fixedVariantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                    },
+                    {
                       "itemId": "tacobell-mountain-dew-baja-midnight",
                       "fixedVariantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                    },
+                    {
+                      "itemId": "tacobell-milk",
+                      "fixedVariantId": "tacobell-milk-federal-regional"
+                    },
+                    {
+                      "itemId": "tacobell-pepsi-dirty-soda",
+                      "fixedVariantId": "tacobell-pepsi-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
+                      "fixedVariantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-tropicana-original-dirty-lemonade",
+                      "fixedVariantId": "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-freeze",
+                      "fixedVariantId": "tacobell-pineapple-freeze-16-oz"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-citrus-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-tropics-energy"
+                    },
+                    {
+                      "itemId": "tacobell-strawberry-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca"
+                    },
+                    {
+                      "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
+                      "fixedVariantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
                     }
                   ]
                 },
@@ -80948,7 +84042,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 148,
+                "itemOrder": 149,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -80965,7 +84059,7 @@
               "fiber": 5,
               "sugars": 4
             },
-            "defaultOrder": 148,
+            "defaultOrder": 149,
             "source": {
               "menu": {
                 "tags": [],
@@ -81113,7 +84207,7 @@
               {
                 "label": "Combos & Boxes",
                 "order": 7,
-                "itemOrder": 149,
+                "itemOrder": 150,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -81130,7 +84224,7 @@
               "fiber": 6,
               "sugars": 12
             },
-            "defaultOrder": 149,
+            "defaultOrder": 150,
             "source": {
               "menu": {
                 "tags": [],
@@ -81177,7 +84271,7 @@
               {
                 "label": "Breakfast",
                 "order": 6,
-                "itemOrder": 150,
+                "itemOrder": 151,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -81194,7 +84288,7 @@
               "fiber": 2,
               "sugars": 1
             },
-            "defaultOrder": 150,
+            "defaultOrder": 151,
             "source": {
               "menu": {
                 "tags": [],
@@ -81239,7 +84333,7 @@
               {
                 "label": "Sides",
                 "order": 8,
-                "itemOrder": 151,
+                "itemOrder": 152,
                 "sourceUrl": "https://www.tacobell.com/food?store=036165",
                 "orderEvidence": "source_sequence"
               }
@@ -81256,7 +84350,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 151,
+            "defaultOrder": 152,
             "source": {
               "menu": {
                 "tags": [],
@@ -81290,7 +84384,39 @@
           }
         ],
         "ingredients": [],
-        "addonGroups": {}
+        "addonGroups": {
+          "tacobell-cantina-chicken-rolled-quesadilla-sides": {
+            "label": "Served with",
+            "itemIds": [
+              "tacobell-reduced-fat-sour-cream",
+              "tacobell-avocado-verde-salsa-sauce-packet"
+            ]
+          },
+          "tacobell-cantina-chicken-burrito-sides": {
+            "label": "Served with",
+            "itemIds": [
+              "tacobell-avocado-verde-salsa-sauce-packet"
+            ]
+          },
+          "tacobell-cantina-chicken-soft-taco-sides": {
+            "label": "Served with",
+            "itemIds": [
+              "tacobell-avocado-verde-salsa-sauce-packet"
+            ]
+          },
+          "tacobell-cantina-chicken-crispy-taco-sides": {
+            "label": "Served with",
+            "itemIds": [
+              "tacobell-avocado-verde-salsa-sauce-packet"
+            ]
+          },
+          "tacobell-cantina-chicken-bowl-sides": {
+            "label": "Served with",
+            "itemIds": [
+              "tacobell-avocado-verde-salsa-sauce-packet"
+            ]
+          }
+        }
       },
       "registry": {
         "restaurantId": "tacobell",
@@ -82921,6 +86047,14 @@
             ]
           },
           {
+            "id": "tacobell-drinks-party-pack",
+            "kind": "item",
+            "keys": [
+              "src:/food/deals-and-combos/drinks-party-pack",
+              "name:bundles/drinks party pack"
+            ]
+          },
+          {
             "id": "tacobell-doritos-locos-taco-party-pack",
             "kind": "item",
             "keys": [
@@ -83210,7 +86344,7 @@
           }
         ]
       },
-      "reviewSha256": "25e5657220984fd753328d87dbe723b47f7847240b376b820a28cea1fdcc479d",
+      "reviewSha256": "7c0e7c197b7aee726009d77bcc42ef317811bafb50a01760678576152df7f61c",
       "sampledLocation": {
         "kind": "public_menu",
         "label": "San Jose, CA (609 Horning Street), store 036165. Menu sampled from this store, not live inventory",
@@ -83219,191 +86353,240 @@
       },
       "knownGaps": [
         {
-          "name": "Discovery Luxe Box™: drink choice",
+          "name": "Chicken Quesadilla: combo swaps",
           "reasons": [
-            "shown without the drink; the drink picker is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
           ],
           "level": 2
         },
         {
-          "name": "Three Drink Theory Kit: item choices",
+          "name": "Crunchwrap Supreme®: combo swaps",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
           ],
           "level": 2
         },
         {
-          "name": "Cantina Chicken Rolled Quesadilla: Reduced Fat Sour Cream, Avocado Verde Salsa Sauce Packet",
+          "name": "Cantina Chicken Rolled Quesadilla: combo swaps",
           "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
           ],
           "level": 2
         },
         {
-          "name": "Cantina Chicken Burrito: Avocado Verde Salsa Sauce Packet",
+          "name": "Cantina Chicken Burrito: combo swaps",
           "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
           ],
           "level": 2
         },
         {
-          "name": "Cantina Chicken Soft Taco: Avocado Verde Salsa Sauce Packet",
+          "name": "Mexican Pizza: combo swaps",
           "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Crispy Taco: Avocado Verde Salsa Sauce Packet",
-          "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Bowl: Avocado Verde Salsa Sauce Packet",
-          "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Rolled Quesadilla Combo: Avocado Verde Salsa Sauce Packet, Reduced Fat Sour Cream",
-          "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Crispy Taco Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Crispy Taco Combo: Avocado Verde Salsa Sauce Packet",
-          "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Cantina Chicken Burrito Combo: Avocado Verde Salsa Sauce Packet",
-          "reasons": [
-            "optional add-ons, left out of the macros; the add-on toggle is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "2 Chicken Chalupas Supreme Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "3 Crunchy Tacos Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "3 Crunchy Tacos Supreme® Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "3 Doritos® Locos Tacos Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "3 Doritos® Locos Tacos Supreme Combo: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Supreme Luxe Box™: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
-          ],
-          "level": 2
-        },
-        {
-          "name": "Classic Luxe Box™: drink choice",
-          "reasons": [
-            "shown without the drink; the drink picker is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
           ],
           "level": 2
         },
         {
           "name": "Jalapeño Peppers",
           "reasons": [
-            "plain ingredient; belongs with ingredient edits (Level 3)"
-          ],
-          "level": 3
-        },
-        {
-          "name": "Nacho Cheese Sauce",
-          "reasons": [
-            "item page shows 60 cal only, no nutrition label"
+            "calories-only: 0 cal; missing protein, carbs, totalFat. Held from the app until it can show blank macros"
           ],
           "level": 1
         },
         {
-          "name": "Drinks Party Pack",
+          "name": "Nacho Cheese Sauce",
           "reasons": [
-            "all-choice bundle with no default contents; needs the bundle picker"
+            "calories-only: 60 cal; missing protein, carbs, totalFat. Held from the app until it can show blank macros"
+          ],
+          "level": 1
+        },
+        {
+          "name": "Taco & Burrito Cravings Pack: Crunchy Taco",
+          "reasons": [
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Taco & Burrito Cravings Pack: item choices",
+          "name": "Taco Party Pack: Crunchy Taco",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Taco Party Pack: item choices",
+          "name": "Supreme Taco Party Pack: Crunchy Taco Supreme®",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Supreme Taco Party Pack: item choices",
+          "name": "Soft Taco Party Pack: Soft Taco",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Soft Taco Party Pack: item choices",
+          "name": "Variety Taco Party Pack: Crunchy Taco",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Variety Taco Party Pack: item choices",
+          "name": "Supreme Variety Taco Party Pack: Crunchy Taco Supreme®",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "Taco Bell swaps the whole group at once; the app's picker allows any mix"
           ],
           "level": 2
         },
         {
-          "name": "Supreme Variety Taco Party Pack: item choices",
+          "name": "Grande Toasted Breakfast Burrito Sausage: combo swaps",
           "reasons": [
-            "shown with its default contents; the bundle picker is not built yet"
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Breakfast Quesadilla Sausage: combo swaps",
+          "reasons": [
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Breakfast Crunchwrap Bacon: combo swaps",
+          "reasons": [
+            "the combo lets you swap its taco or side; Make it a combo offers the default only"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Ingredient edits (74 items, 1647 options)",
+          "reasons": [
+            "captured with calories only; no official macros, so the edit screen isn't offered"
+          ],
+          "level": 3
+        },
+        {
+          "name": "/food/deals-and-combos/chicken-quesadilla-combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "/food/deals-and-combos/crunchwrap-supreme-combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Discovery Luxe Box™: Chalupa Supreme",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Discovery Luxe Box™: Chalupa Supreme - Steak",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "/food/deals-and-combos/cantina-chicken-rolled-quesadilla-combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "/food/deals-and-combos/cantina-chicken-burrito-combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Cantina Chicken Crispy Taco Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "2 Chicken Chalupas Supreme Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "2 Chicken Chalupas Supreme Combo: Chalupa Supreme - Steak",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "2 Chicken Chalupas Supreme Combo: Chalupa Supreme",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "3 Crunchy Tacos Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "3 Crunchy Tacos Supreme® Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "3 Doritos® Locos Tacos Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "3 Doritos® Locos Tacos Supreme Combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Supreme Luxe Box™: Chalupa Supreme - Steak",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "Supreme Luxe Box™: Chalupa Supreme",
+          "reasons": [
+            "bundle option left out: same app item as Chalupa Supreme - Chicken; the picker can't offer two versions of one item"
+          ],
+          "level": 2
+        },
+        {
+          "name": "/food/deals-and-combos/mexican-pizza-combo: MTN DEW® Baja Blast® - Large (410 cal)",
+          "reasons": [
+            "bundle option left out: no MTN DEW® Baja Blast® size has 410 cal"
           ],
           "level": 2
         }
