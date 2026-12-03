@@ -246,7 +246,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     return (
       <>
         <ExploreCategoryPage
-          restaurantId={id} restaurantName={name} sections={exploreSections} current={exploring} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+          restaurantId={id} restaurantName={name} restaurantLogo={logo} sections={exploreSections} current={exploring} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
           onPick={(category) => router.replace(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })}
           onBack={() => { if (window.history.length > 1) router.back(); else router.replace(pathname, { scroll: false }); }}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}

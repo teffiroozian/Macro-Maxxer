@@ -71,9 +71,9 @@ export default function RestaurantTopBar({ barRef, inputRef, searchButtonRef, na
             <button type="button" onClick={back} aria-label="Back" className={circle}><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
             <div aria-hidden={!compact} className={`flex min-w-0 flex-1 items-center gap-[9px] ${ease} ${compact ? "opacity-100" : "opacity-0"}`}>
               <NativeRestaurantLogo src={logo} size={32} />
-              <span className="min-w-0 truncate text-[17px] font-bold">{name}</span>
+              <span className="min-w-0 truncate font-heading text-[16px] font-bold tracking-[-0.02em]">{name}</span>
             </div>
-            <button type="button" onClick={onFavorite} aria-pressed={favorite} aria-label={favorite ? `Remove ${name} from favorites` : `Add ${name} to favorites`} className={circle}><Heart size={21} strokeWidth={2.2} fill={favorite ? "currentColor" : "none"} className={solid ? "text-accent-strong" : ""} aria-hidden="true" /></button>
+            <button type="button" onClick={onFavorite} aria-pressed={favorite} aria-label={favorite ? `Remove ${name} from favorites` : `Add ${name} to favorites`} className={circle}><Heart size={21} strokeWidth={2.2} fill={favorite ? "currentColor" : "none"} className={solid && favorite ? "text-accent-strong" : ""} aria-hidden="true" /></button>
             <button ref={searchButtonRef} type="button" onClick={onSearch} aria-label={`Search ${name}`} className={circle}><Search size={21} strokeWidth={2.3} aria-hidden="true" /></button>
           </>
         )}

@@ -36,7 +36,7 @@ export default function NativeFullMenu({ restaurantData }: { restaurantData: Res
     const main = filterMenuItems({ items: standalone, filters: {}, searchTerms: [], rankedChildSelections: selections, isRankingView: true });
     const sections = applyRestaurantMenuSectionOrder(getOrderedMenuSections(standalone, "menu"), id, "menu").map((section) => ({
       id: section,
-      label: getCategoryLabel(section, "menu"),
+      label: getCategoryLabel(section, "menu", id),
       icon: CATEGORY_ICONS[section] ?? Layers3,
       items: standalone.filter((item) => getItemCategories(item).includes(section)),
     })).filter((p) => p.items.length > 0);

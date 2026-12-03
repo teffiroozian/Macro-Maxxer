@@ -1,6 +1,6 @@
 "use client";
-import { useMemo, useState, type CSSProperties, type ReactNode } from "react";
-import { AlignLeft, ArrowDown, ArrowUp, ArrowUpNarrowWide, Candy, Check, ChevronDown, Drumstick, Droplet, Flame, Hexagon, Leaf, ListChecks, Minus, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { AlignLeft, ArrowDown, ArrowUp, ArrowUpNarrowWide, Candy, Check, ChevronDown, Drumstick, Info, Droplet, Flame, Hexagon, Leaf, ListChecks, Minus, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { FIBER_COLOR, getDarkRangeColor } from "@/components/nutrition/metricColors";
 import { selectCategoryPreset, selectCustomCategories, toggleCategoryMembership } from "@/lib/menuSections/categoryPresets";
 import type { Filters } from "@/lib/menuSections/filterOptions";
@@ -132,38 +132,97 @@ function Categories({ menu, filters, onChange }: { menu: RestaurantMenu; filters
   const current = selectedPreset(menu, filters);
   const all = menu.presets.find((preset) => preset.id === "all");
   const none = !filters.categories?.length && !filters.categoryTags?.length;
-  const chips: { label: string; on: boolean; pick: () => void }[] = [
+  // Presets are one segmented control, like iOS; clearing is a quiet text action beside it.
+  const presets: { label: string; on: boolean; pick: () => void }[] = [
     ...(all ? [{ label: "All items", on: current?.id === "all", pick: () => onChange(selectCategoryPreset(filters, all)) }] : []),
     ...(menu.main.id !== "all" ? [{ label: "Main dishes", on: current?.id === menu.main.id, pick: () => onChange(selectCategoryPreset(filters, menu.main)) }] : []),
-    { label: "Clear all", on: none, pick: () => onChange(selectCustomCategories(filters, [])) },
   ];
+  // Swipe a category left to show only that one. The tip goes away once it's been used.
+  const [tip, setTip] = useState(false);
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => { try { setTip(localStorage.getItem(SWIPE_TIP_KEY) !== "done"); } catch { /* storage unavailable */ } });
+    return () => cancelAnimationFrame(frame);
+  }, []);
+  const only = (id: string) => {
+    onChange(selectCustomCategories(filters, [id]));
+    setTip(false);
+    try { localStorage.setItem(SWIPE_TIP_KEY, "done"); } catch { /* storage unavailable */ }
+  };
   return (
     <>
-      <div className="flex flex-wrap gap-1.5">
-        {chips.map((chip) => (
-          <button key={chip.label} type="button" aria-pressed={chip.on} onClick={chip.pick}
-            className={`h-[34px] cursor-pointer rounded-full px-3.5 text-[13.5px] font-bold focus-ring ${chip.on ? "bg-slate-900 text-white dark:bg-slate-50 dark:text-slate-950" : "bg-surface-card text-slate-700 shadow-[inset_0_0_0_1px_#cbd5e1] dark:text-slate-200 dark:shadow-[inset_0_0_0_1px_var(--border-control)]"}`}>
-            {chip.label}
-          </button>
-        ))}
+      {tip ? <p className="mb-2 flex items-center gap-1.5 text-[13px] text-slate-500 dark:text-slate-400"><Info size={15} strokeWidth={2.2} className="shrink-0 text-accent-strong" aria-hidden="true" />Tip: swipe a category left to show only that one.</p> : null}
+      <div className="flex items-center gap-3">
+        {presets.length ? (
+          <div role="group" aria-label="Category presets" className="flex min-w-0 flex-1 rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">
+            {presets.map((preset) => (
+              <button key={preset.label} type="button" aria-pressed={preset.on} onClick={preset.pick}
+                className={`h-8 flex-1 cursor-pointer rounded-full text-[13.5px] font-semibold transition-colors duration-150 focus-ring ${preset.on ? "bg-white text-slate-900 shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card dark:text-slate-50" : "text-slate-600 dark:text-slate-300"}`}>
+                {preset.label}
+              </button>
+            ))}
+          </div>
+        ) : <span className="flex-1" />}
+        <button type="button" disabled={none} onClick={() => onChange(selectCustomCategories(filters, []))}
+          className="h-8 shrink-0 cursor-pointer px-1 text-[13.5px] font-semibold text-accent-strong disabled:cursor-default disabled:text-slate-400 focus-ring">
+          Clear
+        </button>
       </div>
       <ul className="mt-1.5">
         {categories.map((category) => {
           const { state } = category;
           return (
-            <li key={category.id} className="border-t border-slate-100 first:border-t-0 dark:border-divider">
-              <button type="button" role="checkbox" aria-checked={state === "some" ? "mixed" : state === "all"} onClick={() => onChange(toggleCategoryMembership(filters, selected, category.id, state))} className="flex h-12 w-full cursor-pointer items-center gap-3 text-left focus-ring">
+            <li key={category.id} className="relative overflow-hidden border-t border-slate-100 first:border-t-0 dark:border-divider">
+              <SwipeOnly label={category.label} onOnly={() => only(category.id)}>
+              <button type="button" role="checkbox" aria-checked={state === "some" ? "mixed" : state === "all"} onClick={() => onChange(toggleCategoryMembership(filters, selected, category.id, state))} className="flex h-12 w-full cursor-pointer items-center gap-3 bg-[var(--sheet-row-bg,transparent)] text-left focus-ring">
                 <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent dark:text-slate-950" : state === "some" ? "bg-accent-soft text-accent-strong shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
                   {state === "all" ? <Check size={14} strokeWidth={3.4} /> : state === "some" ? <Minus size={14} strokeWidth={3.4} /> : null}
                 </span>
                 <span className="min-w-0 flex-1 truncate text-base font-medium">{category.label}</span>
                 <span className="text-[15px] tabular-nums text-slate-500 dark:text-slate-400">{category.count}</span>
               </button>
+              </SwipeOnly>
             </li>
           );
         })}
       </ul>
     </>
+  );
+}
+
+const SWIPE_TIP_KEY = "native-refine-swipe-tip";
+const SWIPE_ONLY = 72;
+// A row that slides left under the finger and reveals "Only"; past the
+// threshold, letting go shows only that category. Vertical drags scroll as usual.
+function SwipeOnly({ label, onOnly, children }: { label: string; onOnly: () => void; children: ReactNode }) {
+  const [dx, setDx] = useState(0);
+  const start = useRef<{ x: number; y: number; horizontal?: boolean } | null>(null);
+  const swiped = useRef(false);
+  const end = () => { swiped.current = Boolean(start.current?.horizontal); if (dx >= SWIPE_ONLY) onOnly(); start.current = null; setDx(0); };
+  return (
+    <div
+      // Pointer events: a finger on the phone, or a mouse drag in a desktop browser.
+      onPointerDown={(event) => { start.current = { x: event.clientX, y: event.clientY }; }}
+      onPointerMove={(event) => {
+        const s = start.current; if (!s) return;
+        const x = event.clientX - s.x; const y = event.clientY - s.y;
+        if (s.horizontal === undefined && (Math.abs(x) > 8 || Math.abs(y) > 8)) {
+          s.horizontal = Math.abs(x) > Math.abs(y) && x < 0;
+          if (s.horizontal) event.currentTarget.setPointerCapture(event.pointerId);
+        }
+        if (s.horizontal) setDx(Math.min(110, Math.max(0, -x)));
+      }}
+      onPointerUp={end} onPointerCancel={() => { start.current = null; setDx(0); }}
+      // A drag that became a swipe must not also tick the checkbox.
+      onClickCapture={(event) => { if (swiped.current) { event.stopPropagation(); event.preventDefault(); swiped.current = false; } }}
+      style={{ touchAction: "pan-y" }}
+      className="relative"
+    >
+      <span aria-hidden="true" className={`absolute inset-y-0 right-0 flex items-center justify-end rounded-l-xl pr-3 text-sm font-bold transition-colors ${dx >= SWIPE_ONLY ? "bg-accent-strong text-white" : "bg-accent-soft text-accent-strong"}`} style={{ width: Math.max(dx, 0) }}>{dx > 30 ? "Only" : ""}</span>
+      <div className={`relative bg-white dark:bg-surface-card ${dx ? "" : "transition-transform duration-200 ease-out"}`} style={{ transform: `translateX(${-dx}px)` }}>
+        {children}
+      </div>
+      <button type="button" onClick={onOnly} className="sr-only">Show only {label}</button>
+    </div>
   );
 }
 

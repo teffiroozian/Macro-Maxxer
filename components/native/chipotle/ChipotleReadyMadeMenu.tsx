@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { X } from "lucide-react";
+import { Check, ChevronDown, ChevronUp, X } from "lucide-react";
 import MenuControlsBar from "@/components/native/restaurant/menu/MenuControlsBar";
 import type { MenuLayout } from "@/components/native/restaurant/menu/MenuDisplaySheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
@@ -9,26 +9,39 @@ import { linkButton } from "@/components/native/restaurant/menu/MenuSheet";
 import { resolveCardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
+import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import {
   clearNutrition, countActive, createRestaurantMenu, defaultView, filterChips, groupRows, hasCategories, isNarrowed, menuRows,
-  reconcile, rowKey, rowTitle, type RestaurantMenuView,
+  reconcile, rowKey, rowTitle, smartSectionSort, type MenuGroup, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 
 // Same key as the standard restaurant page, so a chosen grid carries over.
 const LAYOUT_KEY = "native-full-menu-layout";
+// Per-section sorts a person chose, per restaurant.
+const SECTION_SORT_KEY = "native-section-sorts:";
+const SECTION_SORTS: { value: SortOption; label: string }[] = [
+  { value: "highest-protein", label: "High protein" },
+  { value: "highest-protein-score", label: "Protein Score" },
+  { value: "lowest-calories", label: "Lowest calories" },
+  { value: "lowest-carbs", label: "Lowest carbs" },
+  { value: "default-order", label: "Menu order" },
+];
+const sortLabel = (sort: SortOption) => SECTION_SORTS.find((option) => option.value === sort)?.label ?? "Custom";
 // The fixed header above this list.
 const HEADER = 52;
 
 // A ready-made group (High Protein Menu, Drinks...) with the same menu,
 // ranking, nutrition and display controls as a standard restaurant menu.
-export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePreference, stickyTop = HEADER, inCart, onOpen, onAdd, onRemove }: {
+export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePreference, stickyTop = HEADER, anchored = false, inCart, onOpen, onAdd, onRemove }: {
   restaurantId: string;
   items: MenuItem[];
   sizePreference?: string;
   // Where the controls stick: below the page header (and the Explore tabs).
   stickyTop?: number;
+  // Marks each category group so a page can jump to it and follow it.
+  anchored?: boolean;
   inCart: (row: MenuItem) => CartItem | undefined | null;
   onOpen: (row: MenuItem) => void;
   onAdd: (row: MenuItem, title: string) => void;
@@ -43,6 +56,21 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
   const [view, setViewState] = useState<RestaurantMenuView>(() => defaultView(menu));
   const [layout, setLayout] = useState<MenuLayout>("list");
   const [sheet, setSheet] = useState<"refine" | null>(null);
+  // The long Explore menu: each section may rank by its own sort.
+  const [overrides, setOverrides] = useState<Record<string, SortOption>>({});
+  const [openSort, setOpenSort] = useState<string | null>(null);
+  const [sortMenu, setSortMenu] = useState<string | null>(null);
+  useEffect(() => {
+    if (!anchored) return;
+    const frame = requestAnimationFrame(() => {
+      try { setOverrides(JSON.parse(localStorage.getItem(SECTION_SORT_KEY + restaurantId) ?? "{}")); } catch { /* storage unavailable */ }
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [anchored, restaurantId]);
+  const saveOverrides = (next: Record<string, SortOption>) => {
+    setOverrides(next);
+    try { localStorage.setItem(SECTION_SORT_KEY + restaurantId, JSON.stringify(next)); } catch { /* storage unavailable */ }
+  };
   const closeSheet = useCallback(() => setSheet(null), []);
 
   useEffect(() => {
@@ -58,15 +86,37 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
 
   // A changed list starts from its first result.
   const change = (next: RestaurantMenuView) => {
+    // In the long Explore menu, stay in the category being read and go to its top.
+    const controls = document.querySelector("[data-menu-controls]")?.getBoundingClientRect().bottom ?? 0;
+    let here: string | undefined;
+    if (anchored) document.querySelectorAll<HTMLElement>("[data-menu-group]").forEach((group) => { if (group.getBoundingClientRect().top <= controls + 8) here = group.dataset.menuGroup; });
     setViewState({ ...next, filters: reconcile(menu, next.filters) });
-    requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    requestAnimationFrame(() => {
+      const group = here ? document.querySelector<HTMLElement>(`[data-menu-group="${CSS.escape(here)}"]`) : null;
+      const top = group ? group.getBoundingClientRect().top + window.scrollY - controls : 0;
+      if (!anchored || group || window.scrollY > 0) window.scrollTo({ top: Math.max(0, top), behavior: "instant" });
+    });
   };
   const setFilters = (filters: Filters) => change({ ...view, filters, goal: null });
-  const setSort = (sort: SortOption) => change({ ...view, sort, goal: null });
+  // A sort chosen in Refine is for every section again.
+  const setSort = (sort: SortOption) => { if (anchored) saveOverrides({}); change({ ...view, sort, goal: null }); };
   const reset = () => change({ ...defaultView(menu), filters: { ...defaultView(menu).filters, ...displayOf(view.filters) } });
 
   const result = useMemo(() => menuRows(menu, view), [menu, view]);
-  const groups = useMemo(() => groupRows(menu, result.rows, view.sort), [menu, result, view.sort]);
+  const groups = useMemo(() => {
+    const base = groupRows(menu, result.rows, view.sort, anchored);
+    if (!anchored) return base.map((group) => ({ ...group, sort: view.sort }));
+    // Each section ranks by its own sort: a person's choice, else the smart default.
+    const bySort = new Map<SortOption, MenuItem[]>();
+    const rowsFor = (sort: SortOption) => {
+      if (!bySort.has(sort)) bySort.set(sort, sort === view.sort ? result.rows : menuRows(menu, { filters: view.filters, sort }).rows);
+      return bySort.get(sort)!;
+    };
+    return base.map((group: MenuGroup) => {
+      const sort = overrides[group.id] ?? smartSectionSort(group.id, view.sort);
+      return sort === view.sort ? { ...group, sort } : { ...group, sort, rows: rowsFor(sort).filter((row) => getPrimaryMenuCategory(row) === group.id) };
+    });
+  }, [menu, result, view.sort, view.filters, anchored, overrides]);
   const ranked = !isDefaultOrderSort(view.sort);
   const mode = resolveCardDisplayMode(ranked ? getRankState(view.sort).metric : undefined, view.filters.cardDisplayOverride);
   const variantsShown = Boolean(view.filters.showServingSizeVariants || view.filters.showRecipeVariants || (view.filters.separateSizesInProteinScore && getRankState(view.sort).metric === "protein-score" && ranked));
@@ -77,7 +127,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
 
   return (
     <>
-      <div className="sticky z-[calc(var(--z-sticky)-1)] bg-slate-50 shadow-[0_1px_0_#e2e8f0] dark:bg-app-background dark:shadow-[0_1px_0_var(--border-divider)]" style={{ top: `calc(var(--safe-area-top) + ${stickyTop}px)` }}>
+      <div data-menu-controls className="sticky z-[calc(var(--z-sticky)-1)] bg-slate-50 shadow-[0_1px_0_#e2e8f0] dark:bg-app-background dark:shadow-[0_1px_0_var(--border-divider)]" style={{ top: `calc(var(--safe-area-top) + ${stickyTop}px)` }}>
         <MenuControlsBar count={result.rows.length} total={filterCount ? result.pool : undefined} sort={view.sort} activeCount={filterCount} layout={layout} onLayout={changeLayout} onRefine={() => setSheet("refine")} />
       </div>
 
@@ -97,8 +147,53 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
       </div>
 
       {groups.map((group) => (
-        <div key={group.id} className="px-[18px] pb-3.5">
-          {group.title && groups.length > 1 ? <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span></h3> : null}
+        <div key={group.id} data-menu-group={anchored ? group.id : undefined} className="px-[18px] pb-3.5">
+          {group.title && groups.length > 1 ? (
+            <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span>
+              {anchored ? (
+                // Green when this section ranks differently from the menu.
+                <button type="button" aria-expanded={openSort === group.id} aria-label={`Sort ${group.title}, ${sortLabel(group.sort)}`} onClick={() => { setSortMenu(null); setOpenSort(openSort === group.id ? null : group.id); }}
+                  className={`-ml-1 flex size-8 cursor-pointer items-center justify-center rounded-full focus-ring ${group.sort !== view.sort ? "text-accent-strong" : "text-slate-400"}`}>
+                  {openSort === group.id ? <ChevronUp size={15} strokeWidth={3} aria-hidden="true" /> : <ChevronDown size={15} strokeWidth={3} aria-hidden="true" />}
+                </button>
+              ) : null}
+            </h3>
+          ) : null}
+          {anchored ? (
+            // Opens and closes by animating a fixed height (the row is always 42px),
+            // which every WebKit animates both ways, so the list slides instead of jumping.
+            <div inert={openSort !== group.id} className={`transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${openSort === group.id ? "h-[42px] opacity-100" : "h-0 opacity-0"} ${sortMenu === group.id ? "overflow-visible" : "overflow-hidden"}`}>
+            <div>
+            <div className="relative flex items-center gap-2 px-0.5 pb-2.5">
+              <span className="text-[13px] text-slate-500">Sort</span>
+              <button type="button" aria-haspopup="listbox" aria-expanded={sortMenu === group.id} onClick={() => setSortMenu(sortMenu === group.id ? null : group.id)}
+                className="flex h-8 cursor-pointer items-center gap-1.5 rounded-[10px] border border-slate-200 bg-white px-2.5 text-[13px] font-semibold text-slate-900 focus-ring dark:border-divider dark:bg-surface-card dark:text-slate-50">
+                {sortLabel(group.sort)}<ChevronDown size={11} strokeWidth={3} className="text-slate-500" aria-hidden="true" />
+              </button>
+              {sortMenu === group.id ? (
+                <>
+                  <div aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => setSortMenu(null)} />
+                  <ul role="listbox" aria-label={`Sort ${group.title}`} className="native-menu-pop absolute left-9 top-full z-10 -mt-1 w-[190px] rounded-[14px] bg-white p-1 text-[13px] shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
+                    {SECTION_SORTS.map((option) => (
+                      <li key={option.value}>
+                        <button type="button" role="option" aria-selected={option.value === group.sort}
+                          onClick={() => { setSortMenu(null); saveOverrides({ ...overrides, [group.id]: option.value }); }}
+                          className={`flex h-9 w-full cursor-pointer items-center justify-between rounded-[10px] px-2.5 text-left focus-ring ${option.value === group.sort ? "bg-slate-100 font-bold dark:bg-surface-hover" : "active:bg-slate-100"}`}>
+                          {option.label}{option.value === group.sort ? <Check size={14} strokeWidth={3} className="text-accent-strong" aria-hidden="true" /> : null}
+                        </button>
+                      </li>
+                    ))}
+                    {overrides[group.id] ? (
+                      <li><button type="button" onClick={() => { setSortMenu(null); const { [group.id]: _drop, ...rest } = overrides; void _drop; saveOverrides(rest); }}
+                        className="flex h-9 w-full cursor-pointer items-center rounded-[10px] px-2.5 text-left text-slate-500 focus-ring">Reset to default</button></li>
+                    ) : null}
+                  </ul>
+                </>
+              ) : null}
+            </div>
+            </div>
+            </div>
+          ) : null}
           <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
             {group.rows.map((row, index) => {
               const title = rowTitle(row, variantsShown);
@@ -106,7 +201,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
               return (
                 <li key={rowKey(row)} className="min-w-0">
                   <MenuItemCard
-                    item={row} title={title} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} quantity={match?.quantity ?? 0}
+                    item={row} title={title} rank={!isDefaultOrderSort(group.sort) ? index + 1 : undefined} mode={anchored ? resolveCardDisplayMode(isDefaultOrderSort(group.sort) ? undefined : getRankState(group.sort).metric, view.filters.cardDisplayOverride) : mode} layout={layout} quantity={match?.quantity ?? 0}
                     onOpen={() => onOpen(row)} onAdd={() => onAdd(row, title)} onRemove={() => { if (match) onRemove(match); }}
                   />
                 </li>

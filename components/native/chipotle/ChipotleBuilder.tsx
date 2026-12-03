@@ -114,7 +114,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
         <button type="button" onClick={onBack} aria-label="Back to bases" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
         <div className="flex min-w-0 flex-1 items-center gap-[9px]">
           <NativeRestaurantLogo src={logo} size={32} />
-          <h1 className="min-w-0 truncate text-[17px] font-bold">{title}</h1>
+          <h1 className="min-w-0 truncate text-[15px] font-bold">{title}</h1>
         </div>
         <button type="button" onClick={() => setConfirmClear(true)} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
       </header>

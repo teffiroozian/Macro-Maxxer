@@ -8,7 +8,7 @@ import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/men
 import { getOfficialRankingItems, selectRankingItems } from "@/lib/menuSections/ranking";
 import type { CategorySelectionState } from "@/lib/menuSections/resultCounts";
 import { getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
-import { applyRestaurantMenuSectionOrder, getCategoryLabel, getOrderedMenuSections, sortItems } from "@/lib/menuSections/sorting";
+import { applyRestaurantMenuSectionOrder, getCategoryLabel, hasDeclaredMenuOrder, sortItems } from "@/lib/menuSections/sorting";
 import { getRankedMenuItemTitle } from "@/lib/menuItemCard/titlePresentation";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
@@ -84,17 +84,19 @@ export function menuRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "f
 export type MenuGroup = { id: string; title: string; rows: MenuItem[] };
 
 // Menu order keeps the restaurant's sections; a ranking is one flat list.
-export function groupRows(menu: RestaurantMenu, rows: MenuItem[], sort: SortOption): MenuGroup[] {
+// keepSections ranks inside each section instead (the long Explore menu).
+export function groupRows(menu: RestaurantMenu, rows: MenuItem[], sort: SortOption, keepSections = false): MenuGroup[] {
   if (!rows.length) return [];
-  if (!isDefaultOrderSort(sort)) return [{ id: "ranked", title: "", rows }];
+  if (!isDefaultOrderSort(sort) && !keepSections) return [{ id: "ranked", title: "", rows }];
   const byCategory = new Map<string, MenuItem[]>();
   for (const row of rows) {
     const category = getPrimaryMenuCategory(row);
     byCategory.set(category, [...(byCategory.get(category) ?? []), row]);
   }
-  const order = applyRestaurantMenuSectionOrder(getOrderedMenuSections(rows, "menu"), menu.restaurantId, "menu");
+  // Same order as Explore the menu, so its tabs and the list agree.
+  const order = browseOrder(menu);
   const listed = [...order.filter((id) => byCategory.has(id)), ...[...byCategory.keys()].filter((id) => !order.includes(id))];
-  return listed.map((id) => ({ id, title: getCategoryLabel(id, "menu"), rows: byCategory.get(id) ?? [] }));
+  return listed.map((id) => ({ id, title: getCategoryLabel(id, "menu", menu.restaurantId), rows: byCategory.get(id) ?? [] }));
 }
 
 export function searchRows(menu: RestaurantMenu, query: string): MenuItem[] {
@@ -123,7 +125,7 @@ export function menuCategories(menu: RestaurantMenu, filters: Filters): MenuCate
   return browseOrder(menu).map((id) => {
     const rows = menu.official.filter((row) => getPrimaryMenuCategory(row) === id);
     const included = rows.filter((row) => matchesMenuMembership(row, filters.categories, filters.categoryTags, filters.categoryExclusions)).length;
-    return { id, label: getCategoryLabel(id, "menu"), count: totals.get(id) ?? 0, state: included === 0 ? "none" : included === rows.length ? "all" : "some" };
+    return { id, label: getCategoryLabel(id, "menu", menu.restaurantId), count: totals.get(id) ?? 0, state: included === 0 ? "none" : included === rows.length ? "all" : "some" };
   });
 }
 
@@ -229,6 +231,17 @@ export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string }
 
 const PICK_LIMIT = 4;
 const NON_ENTREE = /side|dip|drink|beverage|dessert|treat|bakery|kid|snack|sauce|dressing|extra|condiment|fries|shake|coffee|tea\b|lemonade/i;
+// Side-type sections (sides, drinks, treats, sauces, Other) versus mains.
+// Universal: the same words the Featured picks use to tell entrées apart.
+export const isSideSection = (id: string) => id === "other" || NON_ENTREE.test(id);
+// Smart default per section: mains follow the menu's sort; side-type
+// sections follow it too, except a protein ranking, which they rank by
+// lowest calories instead (nobody wants the most-protein lemonade).
+export function smartSectionSort(id: string, main: SortOption): SortOption {
+  return isSideSection(id) && (main === "highest-protein" || main === "highest-protein-score") ? "lowest-calories" : main;
+}
+// Kids meals can sit in an adult section (Chick-fil-A files them under Chicken).
+const KIDS_ITEM = /\bkid'?s?\b|\bkid’s\b|happy meal/i;
 // Enough protein for a low number to still be a meal.
 const MEAL_PROTEIN = 15;
 
@@ -243,7 +256,7 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
   };
   const meals = rows.filter((item) => (n(item).protein ?? 0) >= MEAL_PROTEIN);
   // Main entrées only: no drinks, sides, dips, desserts or kids meals.
-  const entrees = rows.filter((item) => !NON_ENTREE.test(getPrimaryMenuCategory(item)));
+  const entrees = rows.filter((item) => !NON_ENTREE.test(getPrimaryMenuCategory(item)) && !KIDS_ITEM.test(item.name ?? ""));
   const picks: FeaturedPick[] = [];
   const unpicked = (items: MenuItem[]) => items.filter((item) => !picks.some((pick) => pick.item.id === item.id));
   // Every restaurant gets the same four slots, in this order: Best Protein
@@ -280,15 +293,26 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
 export type ExploreCategory = { id: string; label: string; count: number; photo?: MenuItem };
 // Restaurants without a declared section order fall back to a natural browse
 // flow: bowls, pitas/wraps, other mains, sides, drinks, desserts.
-const DECLARED_ORDER = new Set(["starbucks", "mcdonalds"]);
 const EXPLORE_FALLBACK: RegExp[] = [/bowl/i, /pita|wrap|sandwich|burrito|taco/i, /salad|plate|entree|main/i, /kid/i, /side|dip/i, /drink|beverage/i, /dessert|treat|sweet/i];
-const exploreRank = (id: string) => { const i = EXPLORE_FALLBACK.findIndex((re) => re.test(id)); return i === -1 ? 3.5 : i; };
+const exploreRank = (id: string) => { if (id === "other") return 99; const i = EXPLORE_FALLBACK.findIndex((re) => re.test(id)); return i === -1 ? 3.5 : i; };
 // The order categories are browsed in: Explore the menu and the Refine
 // sheet's category list use the same one.
 export function browseOrder(menu: Pick<RestaurantMenu, "allIds" | "restaurantId">): string[] {
-  return DECLARED_ORDER.has(menu.restaurantId)
+  return hasDeclaredMenuOrder(menu.restaurantId)
     ? applyRestaurantMenuSectionOrder(menu.allIds, menu.restaurantId, "menu")
     : [...menu.allIds].sort((a, b) => exploreRank(a) - exploreRank(b));
+}
+// The automatic thumbnail: the item that best stands for its category, not
+// just the first one. Plain single items beat meals, kids meals, counts,
+// trays and bottles, and an item named after its category ("Chicken
+// Sandwich" for Sandwiches, but not a grouping like "Breakfast Proteins")
+// beats one that is not. Ties keep menu order.
+const NOT_TYPICAL = /\bmeal\b|\bkid|family|\bw\/|\bct\b|\bcount\b|\d+\s?oz\b|\bbottle|\btray\b|\bcombo\b|\bbox\b|\bgallon|\bjug\b/i;
+function typicalItem(categoryId: string, rows: MenuItem[]): MenuItem | undefined {
+  const pictured = rows.filter((item) => item.image && item.image !== "/logo.svg");
+  const stem = categoryId.replace(/(es|s)$/i, "").split(/[^a-z]+/i).find((word) => word.length > 2)?.toLowerCase();
+  const score = (item: MenuItem) => (NOT_TYPICAL.test(item.name) ? 0 : 2) + (stem && item.name.toLowerCase().indexOf(stem) > 0 ? 1 : 0);
+  return pictured.reduce<MenuItem | undefined>((best, item) => (!best || score(item) > score(best) ? item : best), undefined);
 }
 export function exploreCategories(menu: RestaurantMenu): ExploreCategory[] {
   const ids = browseOrder(menu);
@@ -298,7 +322,7 @@ export function exploreCategories(menu: RestaurantMenu): ExploreCategory[] {
     const artwork = findRestaurantImage(menu.restaurantId, "category", id);
     const photo = artwork
       ? { ...(rows.find(item => item.image === artwork.path) ?? rows[0]), image: artwork.path }
-      : rows.find(item => item.image && item.image !== "/logo.svg");
-    return [{ id, label: getCategoryLabel(id, "menu"), count: rows.length, photo }];
+      : typicalItem(id, rows);
+    return [{ id, label: getCategoryLabel(id, "menu", menu.restaurantId), count: rows.length, photo }];
   });
 }

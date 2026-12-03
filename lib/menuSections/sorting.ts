@@ -3,6 +3,7 @@ import {
   MENU_SECTION_ORDER,
 } from "@/data/menuCategoryConfig";
 import type { MenuItem } from "@/types/menu";
+import { sectionFor } from "@/lib/menuSections/memberships";
 import {
   getDefaultMenuItemNutrition,
   getProteinPer100Calories,
@@ -18,7 +19,7 @@ export function normalizeCategory(category: string) {
 
 export function getItemCategories(item: MenuItem) {
   const categories = item.category ? [item.category] : item.categories?.length ? item.categories : ["Other"];
-  return categories.map((category) => normalizeCategory(category));
+  return categories.map((category) => sectionFor(category, item.name));
 }
 
 // How many items belong to each category — used for the small count badge
@@ -219,6 +220,40 @@ const STARBUCKS_MENU_SECTION_ORDER = [
   "snacks",
 ] as const;
 
+// Each restaurant's menu sections, in the order its own website lists them
+// (chick-fil-a.com/menu: Breakfast, Entrées, Salads, Sides, Kid's Meals,
+// Family Style Meals, Treats, Beverages, Coffee, Dipping Sauces & Dressings).
+// Our finer sections sit where their website section sits. "other" is
+// always last, for every restaurant.
+const CHICKFILA_MENU_SECTION_ORDER = [
+  "breakfast",
+  "sandwiches",
+  "wraps",
+  "chicken",
+  "salads",
+  "sides",
+  "kid's meals",
+  "shareables",
+  "treats",
+  "beverages",
+  "coffee",
+  "sauces",
+  "dressings",
+  "condiments",
+] as const;
+
+const MENU_SECTION_ORDERS: Record<string, readonly string[]> = {
+  chickfila: CHICKFILA_MENU_SECTION_ORDER,
+  starbucks: STARBUCKS_MENU_SECTION_ORDER,
+  mcdonalds: MCDONALDS_MENU_SECTION_ORDER,
+};
+export const hasDeclaredMenuOrder = (restaurantId: string) => restaurantId in MENU_SECTION_ORDERS;
+
+// Section names as the restaurant's website writes them, where ours differ.
+const RESTAURANT_SECTION_LABELS: Record<string, Record<string, string>> = {
+  chickfila: { sauces: "Dipping Sauces", shareables: "Family Style Meals" },
+};
+
 const CHICKFILA_INGREDIENT_SECTION_ORDER = [
   "proteins",
   "buns & bread",
@@ -246,13 +281,10 @@ export function applyRestaurantMenuSectionOrder(
         left.localeCompare(right),
     );
   }
-  const restaurantOrder: readonly string[] | undefined = restaurantId === "starbucks"
-    ? STARBUCKS_MENU_SECTION_ORDER
-    : restaurantId === "mcdonalds"
-      ? MCDONALDS_MENU_SECTION_ORDER
-      : undefined;
+  const restaurantOrder = mode === "menu" ? MENU_SECTION_ORDERS[restaurantId] : undefined;
   if (!restaurantOrder) return sections;
   const priority = new Map<string, number>(restaurantOrder.map((section, index) => [section, index]));
+  priority.set("other", Number.MAX_SAFE_INTEGER);
   return [...sections].sort(
     (left, right) =>
       (priority.get(normalizeCategory(left)) ?? Number.POSITIVE_INFINITY) -
@@ -261,9 +293,10 @@ export function applyRestaurantMenuSectionOrder(
   );
 }
 
-export function getCategoryLabel(category: string, mode: CategoryMode = "menu") {
-  void mode;
+export function getCategoryLabel(category: string, mode: CategoryMode = "menu", restaurantId?: string) {
   const normalized = normalizeCategory(category);
+  const restaurantLabel = mode === "menu" && restaurantId ? RESTAURANT_SECTION_LABELS[restaurantId]?.[normalized] : undefined;
+  if (restaurantLabel) return restaurantLabel;
   const labelOverrides: Record<string, string> = {
     "mccafé": "McCafé",
     "mcnuggets & strips": "McNuggets & Strips",

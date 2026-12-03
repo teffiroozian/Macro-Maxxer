@@ -1,6 +1,16 @@
-export type MenuMembership = { category?: string; categories?: string[]; tags?: string[] };
+export type MenuMembership = { name?: string; category?: string; categories?: string[]; tags?: string[] };
+// Universal rule: take-home bottles of sauces, dressings and condiments
+// ("8oz Polynesian Sauce", "16 oz bottle") are not something you add to a
+// meal, so they leave the dipping-sauce style sections for "Other", which
+// every restaurant lists last.
+const CONDIMENT_SECTION = /sauce|dressing|condiment|dip/;
+const BULK_SIZE = /\b\d+(\.\d+)?\s?(oz|fl oz|ounce)\b|\bbottle(d)?\b/i;
+export function sectionFor(category: string, name?: string): string {
+  const normalized = category.trim().toLowerCase();
+  return name && CONDIMENT_SECTION.test(normalized) && BULK_SIZE.test(name) ? "other" : normalized;
+}
 export function getPrimaryMenuCategory(item: MenuMembership): string {
-  return (item.category ?? item.categories?.[0] ?? "Other").trim().toLowerCase();
+  return sectionFor(item.category ?? item.categories?.[0] ?? "Other", item.name);
 }
 // Category/tag selections are a union of memberships, not an intersection.
 export function matchesMenuMembership(item: MenuMembership, categories?: string[], tags?: string[], exclusions?: string[]): boolean {

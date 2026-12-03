@@ -1,8 +1,9 @@
 "use client";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronLeft, LayoutList } from "lucide-react";
 import ChipotleReadyMadeMenu from "@/components/native/chipotle/ChipotleReadyMadeMenu";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
+import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 
@@ -10,34 +11,79 @@ export type ExploreSection = { id: string; label: string; items: MenuItem[] };
 
 const HEADER = 52;
 
-// Explore the menu: one category on its own page, with tabs to move between
-// categories and a picker (first tab, it does not scroll) listing them all.
+// Explore the menu: the whole menu as one long list, opened at the chosen
+// category. The tabs and the picker (first tab, it does not scroll) are
+// shortcuts: tapping one jumps there, and scrolling moves the active tab.
 // Shared by every restaurant page, Chipotle and imported builders included.
-export default function ExploreCategoryPage({ restaurantId, restaurantName, sections, current, sizePreference, onPick, onBack, inCart, onOpen, onAdd, onRemove }: {
+export default function ExploreCategoryPage({ restaurantId, restaurantName, restaurantLogo, sections, current, sizePreference, onBack, inCart, onOpen, onAdd, onRemove }: {
   restaurantId: string;
   restaurantName: string;
+  restaurantLogo?: string;
   sections: ExploreSection[];
   current: string;
   sizePreference?: string;
-  onPick: (id: string) => void;
+  // Kept for callers; tabs now scroll within the one long menu.
+  onPick?: (id: string) => void;
   onBack: () => void;
   inCart: (row: MenuItem) => CartItem | undefined | null;
   onOpen: (row: MenuItem) => void;
   onAdd: (row: MenuItem, title: string) => void;
   onRemove: (match: CartItem) => void;
 }) {
-  const section = sections.find((entry) => entry.id === current) ?? sections[0];
+  const [active, setActive] = useState(current);
+  const section = sections.find((entry) => entry.id === active) ?? sections[0];
   const [picker, setPicker] = useState(false);
   const strip = useRef<HTMLDivElement>(null);
+  // While a tap's jump is running, scrolling must not move the active tab.
+  const jumping = useRef(0);
+  const allItems = useMemo(() => sections.flatMap((entry) => entry.items), [sections]);
 
-  // Each category starts at its top, with its tab in view.
-  useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: "instant" }); }, [current]);
+  // Where content starts below the header, tabs and sticky controls.
+  const stickyBottom = () => document.querySelector("[data-menu-controls]")?.getBoundingClientRect().bottom ?? HEADER + 110;
+  const jumpTo = (id: string, smooth: boolean) => {
+    const group = document.querySelector<HTMLElement>(`[data-menu-group="${CSS.escape(id)}"]`);
+    if (!group) return;
+    window.clearTimeout(jumping.current);
+    jumping.current = window.setTimeout(() => { jumping.current = 0; }, smooth ? 700 : 50);
+    window.scrollTo({ top: Math.max(0, group.getBoundingClientRect().top + window.scrollY - stickyBottom()), behavior: smooth ? "smooth" : "instant" });
+  };
+
+  // Opens at the category that was tapped. Navigation can reset the scroll
+  // just after mount, so the jump is repeated until the page settles.
+  useLayoutEffect(() => {
+    jumpTo(current, false);
+    const frame = requestAnimationFrame(() => jumpTo(current, false));
+    const late = window.setTimeout(() => jumpTo(current, false), 250);
+    return () => { cancelAnimationFrame(frame); window.clearTimeout(late); };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // The active tab follows the scroll: the last category whose top has passed under the controls.
   useEffect(() => {
-    const tab = strip.current?.querySelector<HTMLElement>(`[data-tab="${current}"]`);
+    let frame = 0;
+    const follow = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (jumping.current) return;
+        const line = stickyBottom() + 8;
+        let next = sections[0]?.id;
+        document.querySelectorAll<HTMLElement>("[data-menu-group]").forEach((group) => {
+          if (group.getBoundingClientRect().top <= line) next = group.dataset.menuGroup ?? next;
+        });
+        if (next) setActive(next);
+      });
+    };
+    window.addEventListener("scroll", follow, { passive: true });
+    return () => { window.removeEventListener("scroll", follow); cancelAnimationFrame(frame); };
+  }, [sections]);
+
+  // The tab strip keeps up with the active category. The URL keeps the
+  // category that was opened: rewriting it re-renders the whole page.
+  useEffect(() => {
+    const tab = strip.current?.querySelector<HTMLElement>(`[data-tab="${CSS.escape(active)}"]`);
     if (!tab || !strip.current) return;
     const left = tab.offsetLeft - strip.current.scrollLeft;
-    if (left < 0 || left + tab.offsetWidth > strip.current.clientWidth) strip.current.scrollTo({ left: tab.offsetLeft - 8 });
-  }, [current]);
+    if (left < 0 || left + tab.offsetWidth > strip.current.clientWidth) strip.current.scrollTo({ left: tab.offsetLeft - 8, behavior: jumping.current ? "instant" : "smooth" }); // Two smooth scrolls at once cancel each other in Chrome/WebKit.
+  }, [active]);
   useEffect(() => {
     if (!picker) return;
     const close = (event: KeyboardEvent) => { if (event.key === "Escape") setPicker(false); };
@@ -45,25 +91,33 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, sect
     return () => window.removeEventListener("keydown", close);
   }, [picker]);
 
-  const pick = (id: string) => { setPicker(false); if (id !== current) onPick(id); };
+  // Jumps are instant: a long smooth scroll over a big menu is slow and is
+  // cancelled by the tab strip's own scroll.
+  const pick = (id: string) => { setPicker(false); setActive(id); jumpTo(id, false); };
   if (!section) return null;
   return (
     <>
       <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
       <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <button type="button" onClick={onBack} aria-label={`Back to ${restaurantName}`} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
-        <h1 className="min-w-0 flex-1 truncate font-sans text-[18px] font-semibold tracking-normal">{restaurantName} · {section.label}</h1>
+        <div className="flex min-w-0 flex-1 items-center gap-[9px]">
+          {restaurantLogo ? <NativeRestaurantLogo src={restaurantLogo} size={32} /> : null}
+          {/* The name swaps with a quick slide as the active category changes. */}
+          <h1 aria-label={`${restaurantName} · ${section.label}`} className="min-w-0 overflow-hidden text-[15px] font-bold">
+            <span key={section.id} className="native-title-swap block truncate">{section.label}</span>
+          </h1>
+        </div>
       </header>
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
-        <nav aria-label="Menu categories" className="sticky z-[var(--z-sticky)] bg-slate-50 px-3.5 pb-3 pt-1 dark:bg-app-background" style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
+        <nav aria-label="Menu categories" className={`sticky ${picker ? "z-[calc(var(--z-nav)+1)]" : "z-[var(--z-sticky)]"} bg-slate-50 px-3.5 pb-3 pt-1 dark:bg-app-background`} style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
           <div className="flex items-center rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] dark:bg-surface-card">
             <button type="button" aria-label="All categories" aria-haspopup="listbox" aria-expanded={picker} onClick={() => setPicker(!picker)}
               className="relative flex h-[38px] w-[42px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-slate-100 text-slate-700 dark:bg-surface-hover dark:text-slate-200 focus-ring">
               <LayoutList size={18} strokeWidth={2.2} aria-hidden="true" />
             </button>
             <span aria-hidden="true" className="mx-1.5 h-6 w-px shrink-0 bg-slate-200 dark:bg-divider" />
-            <div ref={strip} className="flex min-w-0 flex-1 gap-0.5 overflow-x-auto rounded-full [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div ref={strip} className="relative flex min-w-0 flex-1 gap-0.5 overflow-x-auto rounded-full [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {sections.map((entry) => {
                 const on = entry.id === section.id;
                 const Icon = getCategoryIcon(entry.id);
@@ -79,7 +133,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, sect
           {picker ? (
             <>
               <div aria-hidden="true" className="fixed inset-0 z-[-1]" onClick={() => setPicker(false)} />
-              <ul role="listbox" aria-label="All categories" className="absolute left-3.5 top-full z-10 -mt-1 w-[250px] rounded-3xl bg-white p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_24px_48px_-16px_rgb(15_23_42/0.4)] dark:bg-surface-card">
+              <ul role="listbox" aria-label="All categories" className="native-menu-pop absolute left-3.5 top-full z-10 -mt-1 max-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-var(--safe-area-bottom)-140px)] w-[250px] overflow-y-auto overscroll-contain rounded-3xl bg-white p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_24px_48px_-16px_rgb(15_23_42/0.4)] dark:bg-surface-card">
                 {sections.map((entry) => {
                   const on = entry.id === section.id;
                   const Icon = getCategoryIcon(entry.id);
@@ -98,7 +152,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, sect
             </>
           ) : null}
         </nav>
-        <ChipotleReadyMadeMenu key={section.id} restaurantId={restaurantId} items={section.items} sizePreference={sizePreference} stickyTop={HEADER + 58}
+        <ChipotleReadyMadeMenu restaurantId={restaurantId} items={allItems} sizePreference={sizePreference} stickyTop={HEADER + 58} anchored
           inCart={inCart} onOpen={onOpen} onAdd={onAdd} onRemove={onRemove} />
       </main>
     </>

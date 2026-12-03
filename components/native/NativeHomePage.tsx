@@ -3,6 +3,7 @@ import { useBrowsingHistory } from "@/lib/history/useBrowsingHistory";
 import { useMenuItemSearch } from "@/lib/search/useMenuItemSearch";
 import type { HomeExploreSpot } from "@/lib/native/exploreSpots";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
+import ThemeToggle from "@/components/ThemeToggle";
 import HomeHeader from "./home/HomeHeader";
 import FavoriteRestaurants from "./home/FavoriteRestaurants";
 import SavedMealsCarousel from "./home/SavedMealsCarousel";
@@ -26,6 +27,7 @@ export default function NativeHomePage({ restaurants, exploreSpots = [] }: {
         {/* Wait for item data, or late cards shift the scroll-snapped row. */}
         {history.entries.length === 0 || searchIndex ? <ContinueBrowsingCarousel history={history} restaurants={restaurants} index={searchIndex ?? []} /> : null}
         <ExploreCarousel spots={exploreSpots} />
+        <div className="mt-8 flex justify-center"><ThemeToggle /></div>
       </div>
     </main>
   );

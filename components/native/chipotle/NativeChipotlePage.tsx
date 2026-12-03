@@ -226,7 +226,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     return (
       <>
         <ExploreCategoryPage
-          restaurantId={id} restaurantName={name} current={group} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+          restaurantId={id} restaurantName={name} restaurantLogo={logo} current={group} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
           sections={readyMade.map((card) => ({ id: card.id, label: card.label, items: groupItems[card.id] }))}
           onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}

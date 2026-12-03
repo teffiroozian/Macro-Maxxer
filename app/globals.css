@@ -1059,3 +1059,26 @@ html.capacitor-native.dark .native-order-active:active { background-color: var(-
     letter-spacing: -0.02em;
   }
 }
+
+/* Category picker: grows out of its button, fast. */
+@keyframes native-menu-pop {
+    from { opacity: 0; transform: translateY(-6px) scale(0.94); }
+    to { opacity: 1; transform: none; }
+}
+.native-menu-pop {
+    transform-origin: 24px 0;
+    animation: native-menu-pop 180ms cubic-bezier(0.2, 0.9, 0.3, 1.1);
+}
+@media (prefers-reduced-motion: reduce) {
+    .native-menu-pop { animation-duration: 1ms; }
+}
+
+/* Explore header: the category name slides in as it changes. */
+@keyframes native-title-swap {
+    from { opacity: 0; transform: translateY(60%); }
+    to { opacity: 1; transform: none; }
+}
+.native-title-swap { animation: native-title-swap 220ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) {
+    .native-title-swap { animation: none; }
+}

@@ -21,12 +21,17 @@ function NativeTab({ label, active, onClick, children }: {
       onClick={onClick}
       aria-label={label}
       aria-current={active ? "page" : undefined}
-      className={`native-floating-tab flex min-w-0 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-[26px] px-0.5 transition-colors duration-200 ease-out focus-ring ${
-        active ? "bg-accent text-white dark:text-slate-950 active:bg-accent-strong" : "text-slate-700 dark:text-slate-300 active:bg-slate-900/[.06] dark:active:bg-surface-hover"
+      className={`native-floating-tab group flex min-w-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-[26px] px-0.5 transition-colors duration-200 ease-out focus-ring ${
+        active ? "text-accent-strong dark:text-accent" : "text-slate-700 dark:text-slate-300"
       }`}
     >
-      {children}
-      <span className="max-w-full truncate text-[10px] font-semibold leading-none">{label}</span>
+      {/* Only the icon is highlighted, so a long label never changes the tab's shape. */}
+      <span className={`flex h-[30px] w-[52px] items-center justify-center rounded-full transition-colors duration-200 ease-out ${
+        active ? "bg-accent text-white dark:text-slate-950" : "group-active:bg-slate-900/[.06] dark:group-active:bg-surface-hover"
+      }`}>
+        {children}
+      </span>
+      <span className={`max-w-full truncate text-[10px] leading-none ${active ? "font-bold" : "font-semibold"}`}>{label}</span>
     </button>
   );
 }
@@ -56,18 +61,18 @@ export default function NativeBottomNav() {
       inert={keyboardOpen}
       className={`native-bottom-nav fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
-      <div className="glass-surface grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(max-content,1fr)_minmax(0,1fr)] gap-0.5 rounded-[31px] p-[5px]">
+      <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>
-          <Home size={23} strokeWidth={2} aria-hidden="true" />
+          <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search")}>
-          <Search size={23} strokeWidth={2} aria-hidden="true" />
+          <Search size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Restaurants" active={destination === "restaurants"} onClick={() => navigate("/restaurants")}>
-          <Store size={23} strokeWidth={2} aria-hidden="true" />
+          <Store size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved")}>
-          <Bookmark size={23} strokeWidth={2} aria-hidden="true" />
+          <Bookmark size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
       </div>
       <button
