@@ -43,6 +43,7 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
             <ul>
               {pick.items.map((item, index) => {
                 const nutrition = getDefaultMenuItemNutrition(item);
+                const shown = getDefaultMenuItemNutrition(item, NaN);
                 return (
                   <li key={item.id ?? item.name} className={index < pick.items.length - 1 ? "border-b border-slate-100" : ""}>
                     <button
@@ -55,7 +56,7 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
                       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="size-[52px] shrink-0 overflow-hidden rounded-xl bg-slate-100" />
                       <span className="flex min-w-0 flex-1 flex-col gap-2">
                         <span className="truncate text-[15px] font-bold text-slate-900">{item.name}</span>
-                        <NativeMacroRow nutrition={nutrition} variant="dense" />
+                        <NativeMacroRow nutrition={shown} variant="dense" />
                       </span>
                     </button>
                   </li>

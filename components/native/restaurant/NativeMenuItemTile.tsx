@@ -11,7 +11,8 @@ const press = "block w-full text-left transition-transform duration-120 active:s
 
 export default function NativeMenuItemTile({ item, rank, onOpen, onAdd }: { item: MenuItem; rank: number; onOpen: () => void; onAdd: () => void }) {
   const prompt = bundlePickPrompt(item);
-  const nutrition = prompt ? UNKNOWN_NUTRITION : getDefaultMenuItemNutrition(item);
+  const nutrition = prompt ? UNKNOWN_NUTRITION : getDefaultMenuItemNutrition(item, NaN);
+  const score = getProteinScore(item);
   const label = itemLabel(rank, item);
   return (
     <li className="min-w-0 rounded-[20px] border border-black/8 bg-white p-2 shadow-elev-2">
@@ -29,7 +30,7 @@ export default function NativeMenuItemTile({ item, rank, onOpen, onAdd }: { item
       <button type="button" onClick={onOpen} aria-label={label} className={press}>
         <span className="flex flex-col gap-[3px] px-1 pt-[9px]" aria-hidden="true">
           <span className="truncate text-sm font-bold text-slate-900">{item.name}</span>
-          <span className="text-xs text-slate-500">{formatScore(getProteinScore(item))}g protein / 100 cal</span>
+          {score === undefined ? null : <span className="text-xs text-slate-500">{formatScore(score)}g protein / 100 cal</span>}
         </span>
         <span className="mt-3 block border-t border-slate-100 px-1 pb-1 pt-3"><NativeMacroRow nutrition={nutrition} variant="grid" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
       </button>

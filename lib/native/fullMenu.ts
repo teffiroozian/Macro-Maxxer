@@ -38,9 +38,13 @@ export function parseMetric(value: string | null): FullMenuMetric {
   }
 }
 
+// Undefined when the item lists no protein (e.g. calories-only sides), so it
+// shows no score, sorts last and fails a minimum-score filter.
 export function getProteinScore(item: MenuItem): number | undefined {
-  const n = getDefaultMenuItemNutrition(item);
-  return typeof n.protein === "number" && typeof n.calories === "number" ? getProteinPer100Calories(n.protein, n.calories) : undefined;
+  const n = getDefaultMenuItemNutrition(item, NaN);
+  return typeof n.protein === "number" && Number.isFinite(n.protein) && typeof n.calories === "number" && Number.isFinite(n.calories)
+    ? getProteinPer100Calories(n.protein, n.calories)
+    : undefined;
 }
 
 export function getMetricValue(item: MenuItem, metric: FullMenuMetric): number | undefined {

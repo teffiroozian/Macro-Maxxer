@@ -16,7 +16,8 @@ export function itemLabel(rank: number, item: MenuItem) {
 
 export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item: MenuItem; rank: number; onOpen: () => void; onAdd: () => void }) {
   const prompt = bundlePickPrompt(item);
-  const nutrition = prompt ? UNKNOWN_NUTRITION : getDefaultMenuItemNutrition(item);
+  const nutrition = prompt ? UNKNOWN_NUTRITION : getDefaultMenuItemNutrition(item, NaN);
+  const score = getProteinScore(item);
   return (
     <li className="relative rounded-[20px] border border-black/8 bg-white shadow-elev-2">
       <button type="button" onClick={onOpen} aria-label={itemLabel(rank, item)} className={`flex w-full flex-col gap-3 rounded-[20px] p-[14px] text-left ${press}`}>
@@ -27,7 +28,7 @@ export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item:
           </span>
           <span className="flex min-w-0 flex-1 flex-col gap-[3px] pt-0.5">
             <span className="line-clamp-2 font-heading text-[15px] font-bold leading-[1.25] tracking-[-0.02em] text-slate-900">{item.name}</span>
-            <span className="mt-[3px]"><NativeProteinScorePill score={getProteinScore(item)} /></span>
+            {score === undefined ? null : <span className="mt-[3px]"><NativeProteinScorePill score={score} /></span>}
           </span>
         </span>
         <span className="border-t border-slate-100 pt-3"><NativeMacroRow nutrition={nutrition} variant="standard" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>

@@ -26,6 +26,7 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
           const { Icon, color } = ICONS[reason];
           const title = rowTitle(item, false);
           const nutrition = getDefaultMenuItemNutrition(item);
+          const shown = getDefaultMenuItemNutrition(item, NaN);
           return (
             <li key={rowKey(item)} className="w-[330px] max-w-[86vw] flex-none snap-start">
               <button type="button" onClick={() => onOpen(item)} aria-label={`${label}: ${title}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`} className={`relative flex w-full cursor-pointer items-center gap-3 rounded-3xl pb-3.5 pl-2.5 pr-4 pt-4 text-left focus-ring ${card} ${pressable}`}>
@@ -35,7 +36,7 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
                 <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-24 shrink-0 items-center justify-center overflow-hidden rounded-[18px] dark:bg-image-placeholder" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
                 <span className="block min-w-0 flex-1">
                   <span className="block truncate font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50">{title}</span>
-                  <MenuMacros nutrition={nutrition} roomy className="mt-2" />
+                  <MenuMacros nutrition={shown} roomy className="mt-2" />
                 </span>
               </button>
             </li>
