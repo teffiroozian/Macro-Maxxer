@@ -16,6 +16,8 @@ const lanOrigins = Object.values(networkInterfaces())
   .map((net) => net!.address);
 
 const nextConfig: NextConfig = {
+  // Lower dev-server memory use (8 GB Mac).
+  experimental: { webpackMemoryOptimizations: true },
   ...(isCapacitorBuild ? { output: "export" as const } : {}),
   // Separate output and tsconfig so dev:ios can run beside `npm run dev`.
   ...(isIosDev
