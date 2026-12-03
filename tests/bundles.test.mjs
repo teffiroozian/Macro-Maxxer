@@ -41,3 +41,30 @@ test("choice defaults pre-select and reset detection", () => {
   assert.equal(isDefaultSelection(kit.slots, sel), true);
   assert.equal(isDefaultSelection(kit.slots, setChoice(sel, "d", "diet")), false);
 });
+
+test("group slot: one pick fills all units, never a mix", () => {
+  const menu2 = [...menu, { id: "soft", name: "Soft Taco", nutrition: n(180, 9, 18, 8) }];
+  const pack2 = { slots: [{ id: "tacos", label: "Tacos", kind: "group", quantity: 12, options: [{ itemId: "taco" }, { itemId: "soft" }], defaultItemIds: ["taco"] }] };
+  const slots = resolveBundleSlots(pack2, menu2);
+  let sel = defaultBundleSelection(pack2.slots);
+  assert.deepEqual(sel.tacos, { taco: 12 });
+  assert.equal(isBundleComplete(pack2.slots, sel), true);
+  sel = setChoice(sel, "tacos", "soft", 12);
+  assert.deepEqual(sel.tacos, { soft: 12 });
+  assert.equal(bundleTotal(slots, sel).calories, 2160);
+  assert.deepEqual(stepCount(sel, pack2.slots[0], "taco", 1), sel);
+});
+
+test("versions of one item resolve to separate entries keyed itemId::variantId", () => {
+  const chalupa = { id: "chalupa", name: "Chalupa Supreme", nutrition: n(330, 16, 30, 16), variants: [
+    { id: "chicken", label: "Chicken", nutrition: n(330, 16, 30, 16), categories: [] },
+    { id: "steak", label: "Steak", nutrition: n(330, 15, 30, 17), categories: [] },
+    { id: "beef", label: "Beef", nutrition: n(350, 14, 31, 19), categories: [] },
+  ] };
+  const box = { slots: [{ id: "c", label: "Chalupa", kind: "choice", options: [{ itemId: "chalupa", variantIds: ["chicken", "steak", "beef"] }], defaultItemIds: ["chalupa"] }] };
+  const slots = resolveBundleSlots(box, [chalupa]);
+  assert.deepEqual(slots[0].resolved.map((o) => o.id), ["chalupa::chicken", "chalupa::steak", "chalupa::beef"]);
+  assert.deepEqual(defaultBundleSelection(box.slots).c, { "chalupa::chicken": 1 });
+  const sel = setChoice(defaultBundleSelection(box.slots), "c", "chalupa::beef");
+  assert.equal(bundleTotal(slots, sel).calories, 350);
+});

@@ -111,7 +111,7 @@ function useSampleCustomize(fx: Fixtures) {
       { key: id, name: ["Selected option", "Other option", "No photo"][i], image: i === 2 ? undefined : icon(3 + i), macros: { calories: 160 - i * 40, protein: 5, carbs: 27 - i * 6, totalFat: 3 }, control: { kind: "radio" as const, selected: radio === id }, target: { type: "ingredient" as const, id, idsInTab: ["r1", "r2", "r3"] } })) },
   ];
   const step = (id: string, by: number) => setCounts((c) => ({ ...c, [id]: Math.min(3, Math.max(0, (c[id] ?? 0) + by)) }));
-  const handlers: CustomizeHandlers = { incrementIngredient: (id) => step(id, 1), decrementIngredient: (id) => step(id, -1), selectSingleIngredient: (id) => setRadio(id), incrementSauce: () => {}, decrementSauce: () => {}, selectAddon: () => {} };
+  const handlers: CustomizeHandlers = { incrementIngredient: (id) => step(id, 1), decrementIngredient: (id) => step(id, -1), setIngredientCount: () => {}, selectSingleIngredient: (id) => setRadio(id), incrementSauce: () => {}, decrementSauce: () => {}, selectAddon: () => {} };
   return { groups, handlers };
 }
 

@@ -60,7 +60,10 @@ export type CustomizeRow = {
   image?: string;
   macros: Macros;
   plus?: boolean;
-  control: { kind: "radio"; selected: boolean } | { kind: "stepper"; count: number; max: number };
+  control:
+    | { kind: "radio"; selected: boolean }
+    | { kind: "stepper"; count: number; max: number }
+    | { kind: "portion"; count: number; options: Array<{ label: string; count: number }> };
   target: CustomizeTarget;
 };
 export type CustomizeGroup = { id: string; title: string; rows: CustomizeRow[]; changed: boolean };
@@ -83,6 +86,29 @@ export function addonSectionTitle(ref: string, label: string) {
   return ref === "dressings" || /dressing/i.test(label) ? "Dressings" : label;
 }
 
+type PortionIngredient = { defaultCount: number; maxQuantity?: number; nutrition: Partial<Nutrition>; nutritionDeltaByCount?: Record<number, Partial<Nutrition>> };
+
+export const EASY_COUNT = 0.5;
+export const hasEasyPortion = (ingredient: PortionIngredient) => Boolean(ingredient.nutritionDeltaByCount?.[EASY_COUNT]);
+
+// None, Easy, Regular, Extra for included ingredients; None, Easy, Regular for add-ons.
+export function portionOptions(ingredient: PortionIngredient) {
+  const options = [{ label: "None", count: 0 }, { label: "Easy", count: EASY_COUNT }, { label: "Regular", count: 1 }];
+  if (ingredient.defaultCount >= 1 && (ingredient.maxQuantity ?? 1) >= 2) options.push({ label: "Extra", count: 2 });
+  return options;
+}
+
+// Amount of an ingredient at a count. Non-whole counts use the restaurant's listed delta only.
+export function ingredientAmountMacros(ingredient: PortionIngredient, count: number): Macros {
+  const unit = toMacros(ingredient.nutrition);
+  if (Number.isInteger(count)) return scaleMacros(unit, count);
+  const delta = ingredient.nutritionDeltaByCount?.[count];
+  if (!delta) return toMacros(undefined);
+  const d = toMacros(delta);
+  const base = scaleMacros(unit, ingredient.defaultCount);
+  return { calories: base.calories + d.calories, protein: base.protein + d.protein, carbs: base.carbs + d.carbs, totalFat: base.totalFat + d.totalFat };
+}
+
 export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
   const groups: CustomizeGroup[] = [];
   const seen = new Set<string>();
@@ -101,6 +127,8 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const image = ingredient.icon && ingredient.icon !== "none" ? ingredient.icon : undefined;
       if (tab.selectionMode === "single") {
         rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+      } else if (hasEasyPortion(ingredient)) {
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
         rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, count), control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
@@ -176,6 +204,13 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
           const previous = tab.ingredients.find((i) => i.defaultCount > 0 && i.id !== ingredient.id);
           added.push({ key: ingredient.id, name: ingredient.label, image, macros: previous ? subMacros(unit, toMacros(previous.nutrition)) : unit });
         }
+        return;
+      }
+      if (!Number.isInteger(count)) {
+        const delta = ingredient.nutritionDeltaByCount?.[count];
+        const row = { key: ingredient.id, name: ingredient.label, image, macros: toMacros(delta), prefix: count === EASY_COUNT ? "Easy " : `${count}× ` };
+        if (diff > 0) added.push(row);
+        else removed.push(row);
         return;
       }
       const row = { key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, diff) };

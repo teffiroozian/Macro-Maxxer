@@ -255,7 +255,9 @@ export function resolveCartItemCustomizationCards(cartItem: CartItem): ResolvedC
         const { item } = resolveCartItemDetails(cartItem, customization);
         const name = item?.name ?? customization.ingredientLabel ?? "Ingredient";
         const qualifierLabel =
-          customization.action === "extra"
+          customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")
+            ? "Easy"
+            : customization.action === "extra"
             ? "Extra"
             : customization.action === "light"
               ? "Light"

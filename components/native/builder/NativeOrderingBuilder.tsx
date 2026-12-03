@@ -353,7 +353,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   );
 }
 
-function Segmented({ label, options, selected, onSelect }: { label: string; options: Array<{ id: string; label: string; disabled?: boolean }>; selected?: string; onSelect: (id: string) => void }) {
+export function Segmented({ label, options, selected, onSelect }: { label: string; options: Array<{ id: string; label: string; disabled?: boolean }>; selected?: string; onSelect: (id: string) => void }) {
   return (
     <div role="radiogroup" aria-label={label} className="mx-2 mb-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px]">
       {options.map((option) => {
