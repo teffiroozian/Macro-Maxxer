@@ -1,29 +1,20 @@
 "use client";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { ItemVariant, MenuItem } from "@/types/menu";
-import NativeImageWell, { usableImage } from "./NativeImageWell";
-import NativeMacroQuad from "./NativeMacroQuad";
+import NativeChoiceSet from "./NativeChoiceLayout";
+import { usableImage } from "./NativeImageWell";
 import { toMacros } from "./nativeItemModel";
-import { CARD_RING, CARD_RING_SELECTED, CheckBadge, railClass, ringTransition } from "./NativeSectionCard";
 
-export default function NativeVariantRail({ item, variants, selectedId, onSelect, fallbackImage }: {
-  item: MenuItem; variants: ItemVariant[]; selectedId?: string; onSelect: (id: string) => void; fallbackImage?: string;
+// Item options (cheese, size, count, flavor…): 2–4 cards or 5+ rows, see NativeChoiceSet.
+export default function NativeVariantRail({ item, variants, selectedId, onSelect, fallbackImage, label = "Options", compare = false }: {
+  item: MenuItem; variants: ItemVariant[]; selectedId?: string; onSelect: (id: string) => void; fallbackImage?: string; label?: string; compare?: boolean;
 }) {
-  return (
-    <div role="radiogroup" aria-label="Options" className={railClass}>
-      {variants.map((variant) => {
-        const selected = variant.id === selectedId;
-        const image = usableImage(variant.image) ?? usableImage(item.image) ?? fallbackImage;
-        return (
-          <button key={variant.id} type="button" role="radio" aria-checked={selected} onClick={() => onSelect(variant.id)}
-            className={`relative flex w-[216px] flex-none snap-start flex-col gap-3 rounded-[24px] bg-white px-[10px] pb-[14px] pt-[10px] text-left ${ringTransition} ${selected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
-            <NativeImageWell src={image} presentation={item.imagePresentation} className="h-[108px] rounded-[17px] p-4" />
-            <CheckBadge selected={selected} className="right-[10px] top-[10px]" />
-            <span className="px-1 text-base font-bold text-slate-900">{variant.label}</span>
-            <span className="px-1"><NativeMacroQuad macros={toMacros(resolveMenuItemVariantNutrition(item, variant))} /></span>
-          </button>
-        );
-      })}
-    </div>
-  );
+  const entries = variants.map((variant) => ({
+    id: variant.id,
+    label: variant.label,
+    image: usableImage(variant.image) ?? usableImage(item.image) ?? fallbackImage,
+    presentation: item.imagePresentation,
+    macros: toMacros(resolveMenuItemVariantNutrition(item, variant)),
+  }));
+  return <NativeChoiceSet label={label} entries={entries} selectedId={selectedId} onSelect={onSelect} compare={compare} />;
 }

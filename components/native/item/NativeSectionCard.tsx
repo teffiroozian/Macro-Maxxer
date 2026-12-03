@@ -20,13 +20,14 @@ export function CheckBadge({ selected, size = 24, className = "" }: { selected: 
   );
 }
 
-export default function NativeSectionCard({ step, title, aside, children }: { step: number; title: string; aside?: string; children: ReactNode }) {
+export default function NativeSectionCard({ step, title, aside, action, children }: { step: number; title: string; aside?: string; action?: ReactNode; children: ReactNode }) {
   return (
     <section className="mt-2 flex flex-col gap-4 rounded-[28px] bg-white pb-6 pt-[22px]">
-      <div className="flex items-baseline gap-[10px] px-5">
+      <div className={`flex gap-[10px] px-5 ${action ? "items-center" : "items-baseline"}`}>
         <span aria-hidden="true" className="font-heading text-[13px] font-bold text-slate-400">{String(step).padStart(2, "0")}</span>
         <h2 className="text-lg font-bold tracking-[-0.01em] text-slate-900">{title}</h2>
         {aside ? <span className="ml-auto text-[12.5px] text-slate-500">{aside}</span> : null}
+        {action}
       </div>
       {children}
     </section>

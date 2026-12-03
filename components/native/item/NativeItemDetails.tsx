@@ -5,6 +5,9 @@ import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResoluti
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
+import { NO_DRINK_OPTION, NO_SIDE_OPTION } from "@/lib/comboMeals";
+import { getDefaultVariantId } from "@/lib/menuItemCalculations";
+import { NativeCompareButton, optionsTitle } from "./NativeChoiceLayout";
 import NativeComboPicker from "./NativeComboPicker";
 import NativeCustomizeGroupList, { type CustomizeHandlers } from "./NativeCustomizeGroup";
 import NativeItemHero from "./NativeItemHero";
@@ -76,6 +79,7 @@ export type NativeItemDetailsProps = {
 export default function NativeItemDetails(p: NativeItemDetailsProps) {
   const { item, combo } = p;
   const [factsOpen, setFactsOpen] = useState(false);
+  const [compareOptions, setCompareOptions] = useState(false);
   const factsTrigger = useRef<HTMLElement | null>(null);
   // Snapshot of the starting configuration (the saved cart item when editing).
   const [baselineCounts] = useState(() => ({ ...p.ingredientCounts }));
@@ -117,12 +121,28 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
       : "",
   ].filter(Boolean).join(" · ");
 
-  const sections: { key: string; title: string; aside?: string; node: React.ReactNode }[] = [];
+  // Lightest real (non-"none") choice in a combo group, for the "640+ cal" combo label.
+  const lightest = (options: MenuItem[], noneId?: string) => {
+    const values = options.filter((o) => (o.id ?? o.name) !== noneId)
+      .map((o) => resolveMenuItemVariantNutrition(o, o.variants?.find((v) => v.id === getDefaultVariantId(o))).calories ?? 0);
+    return values.length ? Math.min(...values) : 0;
+  };
+  const entreeCalories = toMacros(p.baseNutrition).calories;
+  const comboMinCalories = combo.eligible
+    ? entreeCalories + (combo.bundles.length && !combo.sides.length ? lightest(combo.bundles) : lightest(combo.sides, NO_SIDE_OPTION.id) + lightest(combo.drinks, NO_DRINK_OPTION.id))
+    : undefined;
+
+  const sections: { key: string; title: string; aside?: string; action?: React.ReactNode; node: React.ReactNode }[] = [];
   if (showVariants) {
-    sections.push({ key: "options", title: "Options", node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} /> });
+    const optionsLabel = optionsTitle(item, p.variants!);
+    sections.push({
+      key: "options", title: optionsLabel,
+      action: <NativeCompareButton on={compareOptions} onToggle={() => setCompareOptions((v) => !v)} />,
+      node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} label={optionsLabel} compare={compareOptions} />,
+    });
   }
   if (combo.eligible) {
-    sections.push({ key: "meal", title: "Make it a Meal?", node: <NativeMealTypePicker comboType={combo.comboType} onChange={combo.onComboTypeChange} itemImage={p.image} sideImage={combo.selectedSideVariant?.image ?? combo.selectedSide?.image} drinkImage={combo.selectedDrinkVariant?.image ?? combo.selectedDrink?.image} /> });
+    sections.push({ key: "meal", title: "Make it a Meal?", node: <NativeMealTypePicker comboType={combo.comboType} onChange={combo.onComboTypeChange} itemImage={p.image} sideImage={combo.selectedSideVariant?.image ?? combo.selectedSide?.image} drinkImage={combo.selectedDrinkVariant?.image ?? combo.selectedDrink?.image} entreeCalories={entreeCalories} comboMinCalories={comboMinCalories} /> });
     if (isCombo) {
       sections.push({ key: "sidedrink", title: "Side & Drink", node: (
         <NativeComboPicker
@@ -160,7 +180,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
           restaurantName={p.restaurantName} restaurantLogo={logo} editing={p.isEditing} macros={perItem}
         />
         {sections.map((section, index) => (
-          <NativeSectionCard key={section.key} step={index + 1} title={section.title} aside={section.aside}>{section.node}</NativeSectionCard>
+          <NativeSectionCard key={section.key} step={index + 1} title={section.title} aside={section.aside} action={section.action}>{section.node}</NativeSectionCard>
         ))}
       </div>
       <NativeOrderIsland
