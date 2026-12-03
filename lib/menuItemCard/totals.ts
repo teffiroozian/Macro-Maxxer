@@ -73,6 +73,8 @@ export function calculateIngredientCountTotals(
     if (countDelta === 0) return sum;
 
     const stateDelta = ingredient.nutritionDeltaByCount?.[count];
+    // Partial portions (Easy = 0.5) only count when the restaurant lists them; never scale.
+    if (!stateDelta && !Number.isInteger(count)) return sum;
 
     return {
       calories: sum.calories + (stateDelta?.calories ?? (ingredient.nutrition.calories ?? 0) * countDelta),

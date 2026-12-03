@@ -5,10 +5,12 @@ import NativeStepper from "./NativeStepper";
 import { NativeMacroLine } from "./NativeChoiceLayout";
 import { type CustomizeGroup, type CustomizeRow } from "./nativeItemModel";
 import { Radio } from "./NativeSectionCard";
+import { Segmented } from "../builder/NativeOrderingBuilder";
 
 export type CustomizeHandlers = {
   incrementIngredient: (id: string) => void;
   decrementIngredient: (id: string) => void;
+  setIngredientCount: (id: string, count: number) => void;
   selectSingleIngredient: (id: string, idsInTab: string[]) => void;
   incrementSauce: (addon: MenuItem) => void;
   decrementSauce: (addon: MenuItem) => void;
@@ -36,6 +38,16 @@ function Row({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeH
       <button type="button" role="radio" aria-checked={row.control.selected} onClick={onClick} className={`flex w-full items-center gap-3 py-[10px] ${border} focus-ring`}>
         {body}<Radio selected={row.control.selected} />
       </button>
+    );
+  }
+  if (row.control.kind === "portion") {
+    const { count, options } = row.control;
+    return (
+      <div className={`flex flex-col ${border}`}>
+        <div className="flex items-center gap-3 py-[10px]">{body}</div>
+        <Segmented label={`${row.name} portion`} options={options.map((o) => ({ id: String(o.count), label: o.label }))} selected={String(count)}
+          onSelect={(id) => (t.type === "ingredient" ? handlers.setIngredientCount(t.id, Number(id)) : undefined)} />
+      </div>
     );
   }
   const { count, max } = row.control;

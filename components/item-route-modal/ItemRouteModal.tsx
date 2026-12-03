@@ -1749,6 +1749,8 @@ export default function ItemRouteModal({
                 if (nextCount === current) return prev;
                 return { ...prev, [ingredientId]: nextCount };
             });
+        const setIngredientCount = (ingredientId: string, count: number) =>
+            setSelectedIngredientCounts((prev) => (ingredientCounts[ingredientId] === count ? prev : { ...prev, [ingredientId]: count }));
         const selectSingleIngredient = (ingredientId: string, ingredientIdsInTab: string[]) =>
             setSelectedIngredientCounts((prev) => {
                 const next = { ...prev };
@@ -1868,6 +1870,7 @@ export default function ItemRouteModal({
                         sauceCounts={selectedSauceCounts}
                         customizeHandlers={{
                             incrementIngredient,
+                            setIngredientCount,
                             decrementIngredient,
                             selectSingleIngredient,
                             incrementSauce,
