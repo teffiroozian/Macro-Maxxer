@@ -3,11 +3,12 @@ import { useEffect, useState } from "react";
 import { ChevronDown, ChevronUp, X } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
-import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros } from "@/components/native/item/nativeItemModel";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import { getProteinPer100Calories } from "@/lib/nutrition";
+import MacroTotalRow, { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
+import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
+import { CORE_NUTRITION_KEYS, getProteinPer100Calories, scaleCoverageTotals, sumNutritionWithCoverage } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import { nutritionOf, type ChipotleBuild } from "./useChipotleBuild";
 
@@ -18,11 +19,15 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
   const [expanded, setOpen] = useState(false);
   const [quantity, setQuantity] = useState(1);
   const items = build.selectedIds.flatMap((id) => { const item = build.byId.get(id); return item ? [item] : []; });
-  const total = scaleMacros(build.macros, quantity);
   const title = build.entree === "tacos" ? `${build.count} ${build.count === 1 ? "taco" : "tacos"}` : `Your ${NOUNS[build.entree] ?? "build"}`;
   const empty = items.length === 0;
   const open = expanded && !empty;
-  const score = build.macros.calories > 0 ? getProteinPer100Calories(build.macros.protein, build.macros.calories) : undefined;
+  // Coverage comes from the listed values; totals stay the builder's (portions applied),
+  // which already equal the known minimum for a partially listed macro.
+  const listed = sumNutritionWithCoverage(items.map((item) => ({ key: item.id ?? item.name, label: item.name, nutrition: nutritionOf(item) })));
+  const coverage = { ...listed, totals: Object.fromEntries(CORE_NUTRITION_KEYS.map((key) => [key, listed.coverage[key] === "none" ? NaN : build.macros[key]])) as typeof listed.totals };
+  const islandCoverage = scaleCoverageTotals(coverage, quantity);
+  const score = canScoreProtein(coverage) ? getProteinPer100Calories(build.macros.protein, build.macros.calories) : undefined;
 
   useEffect(() => {
     if (!open) return;
@@ -74,14 +79,8 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
         ) : null}
 
         <div className="mx-2 h-px bg-[#eef2f6]" />
-        <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${Math.round(total.calories)} calories, ${Math.round(total.protein)} grams protein`}>
-          {MACRO_KEYS.map((key, index) => (
-            <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
-              <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
-              <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500">{MACRO_LABELS[key]}</span>
-            </div>
-          ))}
-        </div>
+        {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
+        <MacroTotalRow result={islandCoverage} />
         {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
           <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9]">
@@ -105,7 +104,7 @@ function ReviewRow({ item, build }: { item: MenuItem; build: ChipotleBuild }) {
   const nutrition = nutritionOf(item);
   const control = build.portionControl(item);
   const fixed = build.isLocked(id) || build.isShell(id);
-  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => Math.round(nutrition[key] ?? 0);
+  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? Math.round(nutrition[key]) : "—");
   return (
     <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />

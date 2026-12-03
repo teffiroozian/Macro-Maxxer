@@ -3,6 +3,7 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { getProteinScore } from "@/lib/native/fullMenu";
 import type { MenuItem } from "@/types/menu";
+import { bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
 import NativeMacroRow from "./NativeMacroRow";
 import NativeProteinScorePill from "./NativeProteinScorePill";
 
@@ -14,7 +15,8 @@ export function itemLabel(rank: number, item: MenuItem) {
 }
 
 export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item: MenuItem; rank: number; onOpen: () => void; onAdd: () => void }) {
-  const nutrition = getDefaultMenuItemNutrition(item);
+  const prompt = bundlePickPrompt(item);
+  const nutrition = prompt ? UNKNOWN_NUTRITION : getDefaultMenuItemNutrition(item);
   return (
     <li className="relative rounded-[20px] border border-black/8 bg-white shadow-elev-2">
       <button type="button" onClick={onOpen} aria-label={itemLabel(rank, item)} className={`flex w-full flex-col gap-3 rounded-[20px] p-[14px] text-left ${press}`}>
@@ -28,9 +30,9 @@ export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item:
             <span className="mt-[3px]"><NativeProteinScorePill score={getProteinScore(item)} /></span>
           </span>
         </span>
-        <span className="border-t border-slate-100 pt-3"><NativeMacroRow nutrition={nutrition} variant="standard" /></span>
+        <span className="border-t border-slate-100 pt-3"><NativeMacroRow nutrition={nutrition} variant="standard" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
       </button>
-      <button type="button" onClick={onAdd} aria-label={`Add ${item.name}`} className="absolute right-[3px] top-[9px] flex size-11 items-center justify-center focus-ring">
+      <button type="button" onClick={prompt ? onOpen : onAdd} aria-label={`Add ${item.name}`} className="absolute right-[3px] top-[9px] flex size-11 items-center justify-center focus-ring">
         <span className="flex size-[34px] items-center justify-center rounded-full bg-accent-strong">
           <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="#fff" strokeWidth="3" strokeLinecap="round" /></svg>
         </span>

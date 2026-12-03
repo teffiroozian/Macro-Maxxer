@@ -1,15 +1,24 @@
 "use client";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
+import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
+import { scaleCoverageTotals, type NutritionCoverageTotals } from "@/lib/nutrition";
 import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros, type Macros } from "./nativeItemModel";
 
 export const MAX_ORDER_QUANTITY = 9;
 
-export default function NativeOrderIsland({ perItem, quantity, onQuantityChange, label, disabled, onSubmit }: {
-  perItem: Macros; quantity: number; onQuantityChange: (next: number) => void; label: string; disabled: boolean; onSubmit: () => void;
+export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit }: {
+  perItem: Macros; coverage?: NutritionCoverageTotals; quantity: number; onQuantityChange: (next: number) => void; label: string; disabled: boolean; onSubmit: () => void;
 }) {
   const total = scaleMacros(perItem, quantity);
   return (
     <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
+      {coverage && !coverage.isComplete ? (
+        <>
+          <NutritionBreakdown result={scaleCoverageTotals(coverage, quantity)} tableFirst className="px-1" />
+          <MacroTotalRow result={scaleCoverageTotals(coverage, quantity)} />
+        </>
+      ) : (
       <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${Math.round(total.calories)} calories`}>
         {MACRO_KEYS.map((key, index) => (
           <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
@@ -18,6 +27,7 @@ export default function NativeOrderIsland({ perItem, quantity, onQuantityChange,
           </div>
         ))}
       </div>
+      )}
       {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity} items</p> : null}
       <div className="flex gap-1.5">
         <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900">

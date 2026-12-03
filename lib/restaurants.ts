@@ -1,3 +1,4 @@
+import { hasListedCalories } from "@/lib/nutrition";
 // DATA LOADER FILE
 
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
@@ -88,7 +89,8 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
     : await loadMenu!();
 
   // pulling important pieces out of the menu
-  const items = (menu.items ?? []).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
+  // Items without listed calories are hidden entirely: calories are required to show an item.
+  const items = (menu.items ?? []).filter((item) => item.addonEligible || hasListedCalories(item.nutrition) || (item.variants ?? []).some((variant) => hasListedCalories(variant.nutrition))).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
   const ingredients = menu.ingredients ?? [];
   const addonGroups = menu.addonGroups ?? {};
   const hasBuildYourOwn = menu.hasBuildYourOwn ?? false;

@@ -2,7 +2,7 @@
 import { useMemo, useRef, useState } from "react";
 import restaurantIndex from "@/data/restaurants/index.json";
 import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResolution";
-import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import { CORE_NUTRITION_KEYS, resolveMenuItemVariantNutrition, sumNutritionWithCoverage } from "@/lib/nutrition";
 import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { NO_DRINK_OPTION, NO_SIDE_OPTION } from "@/lib/comboMeals";
@@ -106,12 +106,23 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   const mealRows: MealRow[] = [];
   if (isCombo) {
     const row = (option: MenuItem | undefined, variant: ItemVariant | undefined): MealRow[] =>
-      option ? [{ key: option.id ?? option.name, name: `${variant && (option.variants?.length ?? 0) > 1 ? `${variant.label} ` : ""}${option.name}`, image: variant?.image ?? option.image, macros: toMacros(resolveMenuItemVariantNutrition(option, variant)) }] : [];
+      option ? [{ key: option.id ?? option.name, name: `${variant && (option.variants?.length ?? 0) > 1 ? `${variant.label} ` : ""}${option.name}`, image: variant?.image ?? option.image, macros: toMacros(resolveMenuItemVariantNutrition(option, variant, NaN)) }] : [];
     if (combo.selectedBundle) mealRows.push(...row(combo.selectedBundle, undefined));
     mealRows.push(...row(combo.selectedSide, combo.selectedSideVariant), ...row(combo.selectedDrink, combo.selectedDrinkVariant));
   }
 
-  const perItem = toMacros(p.nutrition);
+  // Combined total with coverage: unlisted macros stay "—", partial ones get "+".
+  const mainName = p.selectedVariant ? `${item.name} w/ ${p.selectedVariant.label}` : item.name;
+  const mainMacros = toMacros(resolveMenuItemVariantNutrition(item, p.selectedVariant ?? undefined, NaN));
+  const coverage = sumNutritionWithCoverage(
+    [{ key: "main", name: mainName, macros: mainMacros }, ...mealRows, ...adjustments.added, ...adjustments.sauces]
+      .map((row) => ({ key: row.key, label: row.name, nutrition: row.macros })),
+  );
+  const listedTotal = toMacros(p.nutrition);
+  const perItem = coverage.isComplete ? listedTotal : (Object.fromEntries(CORE_NUTRITION_KEYS.map((key) => [
+    key, coverage.coverage[key] === "complete" ? listedTotal[key] : coverage.totals[key],
+  ])) as typeof listedTotal);
+  const perItemCoverage = { ...coverage, totals: perItem };
   const baselineMacros = p.isEditing ? savedMacros : toMacros(p.baseNutrition);
   const title = `${item.name}${isCombo ? " Meal" : ""}`;
   const subtitle = [
@@ -159,7 +170,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   sections.push({ key: "details", title: "Meal Details", node: (
     <NativeMealDetails
       nutrition={p.nutrition} baseline={baselineMacros} quantity={p.quantity} isEditing={p.isEditing}
-      main={{ key: "main", name: p.selectedVariant ? `${item.name} w/ ${p.selectedVariant.label}` : item.name, image: p.image, macros: toMacros(p.baseNutrition) }}
+      main={{ key: "main", name: mainName, image: p.image, macros: mainMacros }} coverage={perItemCoverage}
       mealRows={mealRows} adjustments={adjustments}
       onOpenFacts={() => { factsTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setFactsOpen(true); }}
       onRemove={p.onRemove}
@@ -184,7 +195,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
         ))}
       </div>
       <NativeOrderIsland
-        perItem={perItem} quantity={p.quantity}
+        perItem={perItem} coverage={perItemCoverage} quantity={p.quantity}
         onQuantityChange={(next) => p.onQuantityChange(Math.min(MAX_ORDER_QUANTITY, Math.max(1, next)))}
         label={p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit}
       />

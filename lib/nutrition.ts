@@ -104,8 +104,8 @@ export function addNutrition(total: Nutrition, next: Partial<Nutrition> | undefi
   return sum;
 }
 
-export function scaleNutrition(nutrition: Partial<Nutrition> | undefined, multiplier: number): Nutrition {
-  const normalized = normalizeNutrition(nutrition);
+export function scaleNutrition(nutrition: Partial<Nutrition> | undefined, multiplier: number, missingAs = 0): Nutrition {
+  const normalized = normalizeNutrition(nutrition, missingAs);
 
   return Object.fromEntries(
     Object.entries(normalized).map(([key, value]) => [key, value * multiplier]),
@@ -132,14 +132,15 @@ export function getNutritionDataQuality(nutrition?: Partial<Nutrition> | null): 
  * getNutritionDataQuality before normalizing when callers need to preserve that
  * distinction.
  */
-export function normalizeNutrition(nutrition?: Partial<Nutrition> | null): Nutrition {
+export function normalizeNutrition(nutrition?: Partial<Nutrition> | null, missingAs = 0): Nutrition {
   const source = nutrition ?? {};
 
+  // Display paths pass NaN so a missing macro renders as "—", never 0.
   const normalized: Nutrition = {
-    calories: asFiniteNutritionNumber(source.calories) ?? 0,
-    protein: asFiniteNutritionNumber(source.protein) ?? 0,
-    carbs: asFiniteNutritionNumber(source.carbs) ?? 0,
-    totalFat: asFiniteNutritionNumber(source.totalFat) ?? 0,
+    calories: asFiniteNutritionNumber(source.calories) ?? missingAs,
+    protein: asFiniteNutritionNumber(source.protein) ?? missingAs,
+    carbs: asFiniteNutritionNumber(source.carbs) ?? missingAs,
+    totalFat: asFiniteNutritionNumber(source.totalFat) ?? missingAs,
   };
 
   for (const key of OPTIONAL_NUTRITION_KEYS) {
@@ -155,14 +156,15 @@ export function normalizeNutrition(nutrition?: Partial<Nutrition> | null): Nutri
 export function resolveMenuItemVariantNutrition(
   item: MenuItem,
   variant?: ItemVariant,
+  missingAs = 0,
 ): Nutrition {
   if (!variant) {
-    return normalizeNutrition(item.nutrition);
+    return normalizeNutrition(item.nutrition, missingAs);
   }
 
   const multiplier = variant.nutritionMultiplier;
   if (typeof multiplier !== "number" || !Number.isFinite(multiplier)) {
-    return normalizeNutrition(variant.nutrition);
+    return normalizeNutrition(variant.nutrition, missingAs);
   }
 
   const variants = item.variants ?? [];
@@ -173,7 +175,7 @@ export function resolveMenuItemVariantNutrition(
             candidate.id === item.defaultVariantId && candidate.id !== variant.id,
         )
       : undefined) ?? variants.find((candidate) => candidate.id !== variant.id);
-  const scaledNutrition = scaleNutrition(baseVariant?.nutrition ?? item.nutrition, multiplier);
+  const scaledNutrition = scaleNutrition(baseVariant?.nutrition ?? item.nutrition, multiplier, missingAs);
 
   for (const key of NUTRITION_KEYS) {
     if (hasNutritionValue(variant.nutrition, key)) {
@@ -187,7 +189,7 @@ export function resolveMenuItemVariantNutrition(
   return scaledNutrition;
 }
 
-export function getDefaultMenuItemNutrition(item: MenuItem): Nutrition {
+export function getDefaultMenuItemNutrition(item: MenuItem, missingAs = 0): Nutrition {
   const variants = item.variants ?? [];
   const defaultVariant =
     (item.defaultVariantId
@@ -195,7 +197,7 @@ export function getDefaultMenuItemNutrition(item: MenuItem): Nutrition {
       : undefined) ??
     variants[0];
 
-  return resolveMenuItemVariantNutrition(item, defaultVariant);
+  return resolveMenuItemVariantNutrition(item, defaultVariant, missingAs);
 }
 
 /**
@@ -213,4 +215,117 @@ export function resolveIngredientRelationshipNutrition(
     item.ingredientNutritionContexts?.[ingredientId];
 
   return relationship ? normalizeNutrition(relationship.nutrition) : undefined;
+}
+
+// ---------------------------------------------------------------------------
+// Partial-nutrition totals. One source of truth for every combined total
+// (item options/meals, BYO builds, bundles, cart, order, saved, export).
+// A macro no part lists is "none" (shown "—"); a macro only some parts list is
+// "partial" (shown as the known minimum with "+"). Never fills in a value.
+
+export type MacroCoverage = "complete" | "partial" | "none";
+
+export type NutritionPart = {
+  key: string;
+  label: string;
+  nutrition?: Partial<Nutrition> | null;
+  quantity?: number;
+};
+
+export type NutritionBreakdownRow = {
+  key: string;
+  label: string;
+  quantity: number;
+  values: Record<CoreNutritionKey, number | undefined>;
+  missing: CoreNutritionKey[];
+};
+
+export type NutritionCoverageTotals = {
+  totals: Record<CoreNutritionKey, number>;
+  coverage: Record<CoreNutritionKey, MacroCoverage>;
+  rows: NutritionBreakdownRow[];
+  isComplete: boolean;
+  caloriesComplete: boolean;
+};
+
+export function sumNutritionWithCoverage(parts: NutritionPart[]): NutritionCoverageTotals {
+  const rows: NutritionBreakdownRow[] = parts
+    .map((part) => {
+      const quantity = Number.isFinite(part.quantity) && (part.quantity ?? 0) > 0 ? (part.quantity as number) : 1;
+      const values = Object.fromEntries(
+        CORE_NUTRITION_KEYS.map((key) => {
+          const value = asFiniteNutritionNumber(part.nutrition?.[key]);
+          return [key, value === undefined ? undefined : value * quantity];
+        }),
+      ) as Record<CoreNutritionKey, number | undefined>;
+      return { key: part.key, label: part.label, quantity, values, missing: CORE_NUTRITION_KEYS.filter((key) => values[key] === undefined) };
+    });
+
+  const totals = {} as Record<CoreNutritionKey, number>;
+  const coverage = {} as Record<CoreNutritionKey, MacroCoverage>;
+  for (const key of CORE_NUTRITION_KEYS) {
+    const known = rows.filter((row) => row.values[key] !== undefined);
+    totals[key] = known.length ? known.reduce((sum, row) => sum + (row.values[key] as number), 0) : NaN;
+    coverage[key] = rows.length === 0 || known.length === 0 ? "none" : known.length === rows.length ? "complete" : "partial";
+  }
+  if (rows.length === 0) for (const key of CORE_NUTRITION_KEYS) totals[key] = 0;
+  if (rows.length === 0) for (const key of CORE_NUTRITION_KEYS) coverage[key] = "complete";
+
+  return {
+    totals,
+    coverage,
+    rows,
+    isComplete: CORE_NUTRITION_KEYS.every((key) => coverage[key] === "complete"),
+    caloriesComplete: coverage.calories === "complete",
+  };
+}
+
+export function scaleCoverageTotals(result: NutritionCoverageTotals, multiplier: number): NutritionCoverageTotals {
+  if (multiplier === 1) return result;
+  const scale = (values: Record<CoreNutritionKey, number | undefined>) =>
+    Object.fromEntries(CORE_NUTRITION_KEYS.map((key) => [key, values[key] === undefined ? undefined : (values[key] as number) * multiplier])) as Record<CoreNutritionKey, number>;
+  return {
+    ...result,
+    totals: scale(result.totals),
+    rows: result.rows.map((row) => ({ ...row, quantity: row.quantity * multiplier, values: scale(row.values) })),
+  };
+}
+
+const MACRO_WORDS: Record<CoreNutritionKey, string> = { calories: "calories", protein: "protein", carbs: "carbs", totalFat: "fat" };
+
+function joinWords(words: string[], conjunction: string) {
+  if (words.length <= 1) return words[0] ?? "";
+  return `${words.slice(0, -1).join(", ")} ${conjunction} ${words[words.length - 1]}`;
+}
+
+// The one-line summary shown on the collapsed breakdown bar.
+export function describeNutritionCoverage(result: NutritionCoverageTotals) {
+  const incomplete = result.rows.filter((row) => row.missing.length > 0);
+  if (incomplete.length === 0) return "";
+  const listed = (row: NutritionBreakdownRow) => CORE_NUTRITION_KEYS.filter((key) => !row.missing.includes(key)).map((key) => MACRO_WORDS[key]);
+  if (incomplete.length === 1) {
+    const row = incomplete[0];
+    const has = listed(row);
+    if (has.length === 0) return `${row.label} doesn't list nutrition`;
+    if (has.length <= 2) return `${row.label} only lists ${joinWords(has, "&")}`;
+    return `${row.label} doesn't list ${joinWords(row.missing.map((key) => MACRO_WORDS[key]), "or")}`;
+  }
+  const same = incomplete.every((row) => row.missing.join() === incomplete[0].missing.join());
+  const has = listed(incomplete[0]);
+  if (same && has.length > 0 && has.length <= 2) return `${incomplete.length} items only list ${joinWords(has, "&")}`;
+  if (same) return `${incomplete.length} items don't list ${joinWords(incomplete[0].missing.map((key) => MACRO_WORDS[key]), "or")}`;
+  return `${incomplete.length} items don't list every macro`;
+}
+
+// "42g+" for a known minimum, "—" when nothing is listed.
+export function formatCoveredMacro(key: CoreNutritionKey, value: number, coverage: MacroCoverage = "complete") {
+  if (coverage === "none" || !Number.isFinite(value)) return "—";
+  const rounded = Math.round(value);
+  const text = key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  return coverage === "partial" ? `${text}+` : text;
+}
+
+// Items with no calories are hidden from menus entirely.
+export function hasListedCalories(nutrition?: Partial<Nutrition> | null) {
+  return asFiniteNutritionNumber(nutrition?.calories) !== undefined;
 }

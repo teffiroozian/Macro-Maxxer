@@ -280,7 +280,28 @@ export type NavigationCategory = {
   sourceUrl: string;
   orderEvidence: "source_display_order" | "source_sequence";
 };
+// A bundle (party pack, kit) has no nutrition of its own: its total is the
+// sum of what fills its slots. Slot options reference MenuItem ids from the
+// same restaurant menu, so every number comes from a real menu item.
+//   fixed  – always `quantity` × the one option (nothing to pick)
+//   choice – pick exactly one option (default pre-selected when known)
+//   mix    – pick `quantity` items in any mix (defaults optional)
+//   addon  – optional counters, all starting at 0
+export type BundleSlotOption = { itemId: string; variantId?: string };
+export type BundleSlot = {
+  id: string;
+  label: string;
+  kind: "fixed" | "choice" | "mix" | "addon";
+  quantity?: number;
+  options: BundleSlotOption[];
+  // choice: one id; mix: item ids repeated per unit. Absent = no default.
+  defaultItemIds?: string[];
+  maxPerOption?: number;
+};
+export type BundleConfig = { slots: BundleSlot[] };
+
 export type MenuItem = {
+  bundle?: BundleConfig;
   portionScope?: "individual" | "shareable";
   navigationCategories?: NavigationCategory[];
   importClassification?: ImportClassification;
