@@ -133,7 +133,7 @@ export function buildIngredientCustomizationLabels({
     .flatMap((ingredient) => {
       const ingredientCount = ingredientCounts[ingredient.id] ?? ingredient.defaultCount;
       if (suppressRemovedIngredientCustomizationsInCart && ingredientCount <= 0) return [];
-      return [formatIngredientCountCustomizationLabel(ingredient.label, ingredientCount)];
+      return [formatIngredientCountCustomizationLabel(ingredient.label, ingredientCount, ingredient.id)];
     });
 }
 

@@ -25,6 +25,7 @@ import type { MacroBreakdownEntry, MacroBreakdownNestedKind } from "@/types/macr
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import { resolveEffectiveIngredientNutrition } from "@/lib/ingredientNutrition";
 import { getRestaurantItemImagePresentation } from "@/lib/restaurantPresentation";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export type CartDetailMenuItem = MenuItem | IngredientItem;
 
@@ -256,7 +257,7 @@ export function resolveCartItemCustomizationCards(cartItem: CartItem): ResolvedC
         const name = item?.name ?? customization.ingredientLabel ?? "Ingredient";
         const qualifierLabel =
           customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")
-            ? "Easy"
+            ? halfPortionLabel(customization.ingredientId)
             : customization.action === "extra"
             ? "Extra"
             : customization.action === "light"

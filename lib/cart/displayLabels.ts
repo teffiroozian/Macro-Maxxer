@@ -6,6 +6,7 @@ import { getProteinMultiplier, getSplitPortionModeLabel, normalizeIngredientCate
 import { resolveChipotleIngredientDisplayName } from "@/lib/restaurantBuilders/chipotle/ingredientMenuItems";
 import type { ChipotleBuilderConfig, ChipotleEntreeSelection } from "@/lib/restaurantBuilders/chipotle/types";
 import { resolvePrimaryCategory } from "@/lib/ingredientTabs";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export function hasComboCustomization(item: CartItem) {
   return (item.customizations ?? []).some((customization) => customization.kind === "combo");
@@ -291,7 +292,7 @@ function ingredientCustomizationDelta(customization: CartCustomization): CartCus
   const label = customization.ingredientLabel ?? "Ingredient";
 
   if (customization.kind === "ingredient" && customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")) {
-    return { sign: customization.action === "remove" ? "remove" : "add", label: `Easy ${label}` };
+    return { sign: customization.action === "remove" ? "remove" : "add", label: `${halfPortionLabel(customization.ingredientId)} ${label}` };
   }
   if (customization.action === "remove") return { sign: "remove", label };
   if (customization.action === "light") return { sign: "remove", label: `Light ${label}` };

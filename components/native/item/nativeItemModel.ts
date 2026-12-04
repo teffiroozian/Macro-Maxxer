@@ -2,6 +2,7 @@ import { addonGroupUsesQuantitySelection } from "@/lib/addonGroups";
 import type { ResolvedIngredientTab } from "@/lib/itemDetails/ingredientResolution";
 import type { MenuItem, ResolvedAddonGroups } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export type Macros = { calories: number; protein: number; carbs: number; totalFat: number };
 export type MacroKey = keyof Macros;
@@ -86,14 +87,14 @@ export function addonSectionTitle(ref: string, label: string) {
   return ref === "dressings" || /dressing/i.test(label) ? "Dressings" : label;
 }
 
-type PortionIngredient = { defaultCount: number; maxQuantity?: number; nutrition: Partial<Nutrition>; nutritionDeltaByCount?: Record<number, Partial<Nutrition>> };
+type PortionIngredient = { id?: string; defaultCount: number; maxQuantity?: number; nutrition: Partial<Nutrition>; nutritionDeltaByCount?: Record<number, Partial<Nutrition>> };
 
 export const EASY_COUNT = 0.5;
 export const hasEasyPortion = (ingredient: PortionIngredient) => Boolean(ingredient.nutritionDeltaByCount?.[EASY_COUNT]);
 
 // None, Easy, Regular, Extra for included ingredients; None, Easy, Regular for add-ons.
 export function portionOptions(ingredient: PortionIngredient) {
-  const options = [{ label: "None", count: 0 }, { label: "Easy", count: EASY_COUNT }, { label: "Regular", count: 1 }];
+  const options = [{ label: "None", count: 0 }, { label: halfPortionLabel(ingredient.id), count: EASY_COUNT }, { label: "Regular", count: 1 }];
   if (ingredient.defaultCount >= 1 && (ingredient.maxQuantity ?? 1) >= 2) options.push({ label: "Extra", count: 2 });
   return options;
 }
@@ -208,7 +209,7 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
       }
       if (!Number.isInteger(count)) {
         const delta = ingredient.nutritionDeltaByCount?.[count];
-        const row = { key: ingredient.id, name: ingredient.label, image, macros: toMacros(delta), prefix: count === EASY_COUNT ? "Easy " : `${count}× ` };
+        const row = { key: ingredient.id, name: ingredient.label, image, macros: toMacros(delta), prefix: count === EASY_COUNT ? `${halfPortionLabel(ingredient.id)} ` : `${count}× ` };
         if (diff > 0) added.push(row);
         else removed.push(row);
         return;

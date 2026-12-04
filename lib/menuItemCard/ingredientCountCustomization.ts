@@ -3,6 +3,7 @@ import type { ResolvedPanelIngredient } from "@/lib/itemDetails/types";
 import type { CartCustomization } from "@/types/cart";
 import type { MenuItem, RestaurantCustomizationRules } from "@/types/menu";
 import { resolveIngredientCategoryRule, resolveItemCustomization } from "@/lib/ingredientTabs";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export function incrementIngredientCountWithinCategoryLimit({
   ingredientId,
@@ -28,10 +29,10 @@ export function incrementIngredientCountWithinCategoryLimit({
   return { ...ingredientCounts, [ingredientId]: current + 1 };
 }
 
-export function formatIngredientCountCustomizationLabel(ingredientName: string, count: number) {
+export function formatIngredientCountCustomizationLabel(ingredientName: string, count: number, ingredientId?: string) {
   if (count === 0) return `${ingredientName}: Removed`;
-  // Half portion: "Lettuce: Easy", the restaurant's own word, not "0.5x".
-  if (count === 0.5) return `${ingredientName}: Easy`;
+  // Half portion: "Lettuce: Easy" (Taco Bell) or "Mayonnaise: Light" (Wendy's), the restaurant's own word, not "0.5x".
+  if (count === 0.5) return `${ingredientName}: ${halfPortionLabel(ingredientId)}`;
   return `${ingredientName}: ${count}x`;
 }
 
@@ -59,7 +60,7 @@ export function getSelectedIngredientCountsFromCustomizations(
   );
   const customizedIngredientIds = new Set<string>();
   const parsedCounts = (hasStructuredIngredientSelections ? [] : customizations ?? []).reduce<Record<string, number>>((acc, label) => {
-    const match = label.match(/^(.*?):\s*(Removed|(\d+(?:\.\d+)?)x|Remove|Extra|Easy)$/i);
+    const match = label.match(/^(.*?):\s*(Removed|(\d+(?:\.\d+)?)x|Remove|Extra|Easy|Light)$/i);
     if (!match) return acc;
 
     const ingredientKey = match[1].trim().toLowerCase();
@@ -72,7 +73,7 @@ export function getSelectedIngredientCountsFromCustomizations(
         ? 0
         : rawValue === "extra"
           ? 2
-          : rawValue === "easy"
+          : rawValue === "easy" || rawValue === "light"
             ? 0.5
             : Number.parseFloat(match[3] ?? "");
 
