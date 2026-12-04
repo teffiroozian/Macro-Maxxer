@@ -131,16 +131,20 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       } else if (hasEasyPortion(ingredient)) {
         rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, count), control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
     });
     if (rows.length > 0) groups.push({ id: tab.id, title: tab.sectionTitle ?? tab.label, rows, changed });
   });
 
+  // Variant items can list one add-on group per variant (e.g. two "Individual Sauces"); show each title once.
+  const titles = new Set<string>();
   (s.item.addonRefs ?? []).forEach((ref) => {
     const group = s.addons?.[ref];
     if (!group || group.items.length === 0) return;
     const title = addonSectionTitle(ref, group.label);
+    if (titles.has(title.toLowerCase())) return;
+    titles.add(title.toLowerCase());
     if (addonGroupUsesQuantitySelection(ref)) {
       const max = group.maxPerItem ?? DEFAULT_SAUCE_MAX;
       const total = group.items.reduce((sum, addon) => sum + (s.sauceCounts[addon.name] ?? 0), 0);
@@ -180,7 +184,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
 }
 
 export const changeCount = (groups: CustomizeGroup[]) => groups.filter((g) => g.changed).length;
-export const changeLabel = (n: number) => (n === 0 ? "Standard preparation" : n === 1 ? "1 change" : `${n} changes`);
+export const changeLabel = (n: number) => (n === 0 ? "" : n === 1 ? "1 change" : `${n} changes`);
 
 export type MealRow = { key: string; name: string; image?: string; macros: Macros; prefix?: string };
 export type MealAdjustments = { added: MealRow[]; removed: MealRow[]; sauces: MealRow[] };

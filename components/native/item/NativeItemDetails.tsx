@@ -18,7 +18,7 @@ import NativeOrderIsland, { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
 import NativeSectionCard from "./NativeSectionCard";
 import NativeVariantRail from "./NativeVariantRail";
 import {
-  buildCustomizeGroups, buildMealAdjustments, changeCount, changeLabel, toMacros,
+  buildCustomizeGroups, buildMealAdjustments, toMacros,
   type CustomizeState, type MealRow,
 } from "./nativeItemModel";
 
@@ -165,7 +165,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     }
   }
   if (groups.length > 0) {
-    sections.push({ key: "customize", title: "Customize", aside: changeLabel(changeCount(groups)), node: <NativeCustomizeGroupList groups={groups} handlers={p.customizeHandlers} /> });
+    sections.push({ key: "customize", title: "Customize", node: <NativeCustomizeGroupList groups={groups} handlers={p.customizeHandlers} /> });
   }
   sections.push({ key: "details", title: "Meal Details", node: (
     <NativeMealDetails

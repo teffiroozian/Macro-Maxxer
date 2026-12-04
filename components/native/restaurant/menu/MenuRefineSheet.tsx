@@ -228,7 +228,7 @@ function SwipeOnly({ label, onOnly, children }: { label: string; onOnly: () => v
 
 // Count of items still matching, shown only next to a limit that is set.
 function Matching({ count }: { count: number }) {
-  return <span className="flex h-[22px] min-w-6 items-center justify-center rounded-full bg-[#065f46] px-[7px] text-[12.5px] font-bold tabular-nums text-white" aria-label={`${count} items match`}>{count} {count === 1 ? "item" : "items"}</span>;
+  return <span className="text-[13px] font-medium tabular-nums text-slate-500 dark:text-slate-400" aria-label={`${count} items match`}>{count} {count === 1 ? "item" : "items"}</span>;
 }
 
 function Histogram({ values, bounds, threshold, minimum }: { values: number[]; bounds: NutritionDisplayBounds; threshold?: number; minimum: boolean }) {
@@ -300,7 +300,7 @@ function Nutrition({ menu, filters, matching, onChange }: { menu: RestaurantMenu
               <Icon size={17} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
               <span className="text-[15px] font-semibold">{label}</span>
               {value === undefined ? null : <Matching count={matching} />}
-              <span className={`ml-auto text-[15px] font-semibold tabular-nums ${value === undefined ? "text-slate-500 dark:text-slate-400" : "text-accent-strong"}`}>{text}</span>
+              <span className={`ml-auto tabular-nums ${value === undefined ? "text-[15px] font-semibold text-slate-500 dark:text-slate-400" : "flex h-[26px] items-center rounded-full bg-[#065f46] px-2.5 text-[14px] font-bold text-white"}`}>{text}</span>
             </div>
             <div className="flex h-9 items-center">
               <input type="range" aria-label={label} aria-valuetext={text} min={0} max={max} value={current} onChange={(event) => { const next = Number(event.target.value); set(key, next === (minimum ? 0 : max) ? undefined : next); }} className={`nutrition-range native-menu-range ${minimum ? "minimum" : ""}`} style={rangeStyle(color, (current / max) * 100)} />
