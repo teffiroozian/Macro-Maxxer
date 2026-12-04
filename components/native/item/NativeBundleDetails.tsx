@@ -218,7 +218,11 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
     const option = slot.resolved.find((o) => o.id === id);
     return option && count > 0 ? [{ key: `${slot.id}:${id}`, label: optionLabel(option), nutrition: option.nutrition, quantity: count }] : [];
   }));
-  const coverage = sumNutritionWithCoverage(picksForTotal);
+  // Calories: the rounded-once bundle total (exact parts added, then rounded), so the page matches the list card.
+  const summed = sumNutritionWithCoverage(picksForTotal);
+  const coverage = summed.coverage.calories === "complete" && Number.isFinite(total.calories)
+    ? { ...summed, totals: { ...summed.totals, calories: total.calories } }
+    : summed;
   const macros = anyPicked ? (coverage.totals as ReturnType<typeof toMacros>) : EMPTY;
   const islandCoverage = scaleCoverageTotals(coverage, quantity);
   const hasChoiceDefaults = slots.some((slot) => (slot.kind === "choice" || slot.kind === "group") && slot.defaultItemIds?.length);

@@ -29,7 +29,10 @@ export function incrementIngredientCountWithinCategoryLimit({
 }
 
 export function formatIngredientCountCustomizationLabel(ingredientName: string, count: number) {
-  return count === 0 ? `${ingredientName}: Removed` : `${ingredientName}: ${count}x`;
+  if (count === 0) return `${ingredientName}: Removed`;
+  // Half portion: "Lettuce: Easy", the restaurant's own word, not "0.5x".
+  if (count === 0.5) return `${ingredientName}: Easy`;
+  return `${ingredientName}: ${count}x`;
 }
 
 export function getSelectedIngredientCountsFromCustomizations(
@@ -56,7 +59,7 @@ export function getSelectedIngredientCountsFromCustomizations(
   );
   const customizedIngredientIds = new Set<string>();
   const parsedCounts = (hasStructuredIngredientSelections ? [] : customizations ?? []).reduce<Record<string, number>>((acc, label) => {
-    const match = label.match(/^(.*?):\s*(Removed|(\d+(?:\.\d+)?)x|Remove|Extra)$/i);
+    const match = label.match(/^(.*?):\s*(Removed|(\d+(?:\.\d+)?)x|Remove|Extra|Easy)$/i);
     if (!match) return acc;
 
     const ingredientKey = match[1].trim().toLowerCase();
@@ -69,7 +72,9 @@ export function getSelectedIngredientCountsFromCustomizations(
         ? 0
         : rawValue === "extra"
           ? 2
-          : Number.parseFloat(match[3] ?? "");
+          : rawValue === "easy"
+            ? 0.5
+            : Number.parseFloat(match[3] ?? "");
 
     if (!Number.isFinite(nextCount)) return acc;
 

@@ -158,7 +158,9 @@ export function resolvePanelIngredientTabs(
     (variant) => variant.id === selectedVariantId,
   );
   const selectedParentVariantLabel = selectedParentVariant?.label;
-  const ingredientDefaultsById = resolveIncludedIngredientDefaults(item.ingredients);
+  const ingredientDefaultsById = resolveIncludedIngredientDefaults(
+    (selectedVariantId ? item.ingredientsByVariantId?.[selectedVariantId] : undefined) ?? item.ingredients,
+  );
   const informationalIngredientLabels = new Map(
     (item.informationalIngredients ?? []).map((ingredient) => [ingredient.id.toLowerCase(), ingredient.label]),
   );

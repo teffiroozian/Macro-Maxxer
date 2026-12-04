@@ -345,6 +345,8 @@ export type MenuItem = {
   mealPreset?: MealPreset;
   ingredientRef?: string;
   ingredients?: string[];
+  // Default ingredients for one version (a Chicken version includes chicken, not beef). Falls back to `ingredients`.
+  ingredientsByVariantId?: Record<string, string[]>;
   // Default components that are part of the product's composition but are
   // informational only in customization (for example, the fixed chicken
   // filet in a sandwich). They appear in Included and contribute no delta
