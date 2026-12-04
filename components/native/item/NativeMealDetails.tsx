@@ -1,4 +1,8 @@
 "use client";
+import { useState } from "react";
+import { ChartNoAxesColumn, ChevronRight, ClipboardList, PencilLine, Zap } from "lucide-react";
+import { card, muted, row as rowStyle } from "@/components/native/saved/savedStyles";
+import OrderSheet from "@/components/native/order/OrderSheet";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import { proteinScoreTierStyles } from "@/components/nutrition/proteinScoreStyles";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
@@ -69,55 +73,42 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
   const sub = `${quantity > 1 ? `Per item · ${quantity} in order · ` : ""}${reference}`;
   const empty = shares.protein + shares.carbs + shares.totalFat === 0;
 
+  const changes = [
+    ...adjustments.added.map((r) => `${r.prefix ?? ""}${r.name}`),
+    ...adjustments.removed.map((r) => `no ${r.name}`),
+    ...adjustments.sauces.map((r) => `${r.prefix ?? ""}${r.name}`),
+  ];
+  const [open, setOpen] = useState<null | "score" | "breakdown" | "changes">(null);
+  const plainIcon = "bg-slate-100 text-slate-600";
+  const rows = [
+    ...(score !== undefined && tier && tierStyle ? [{ part: "score" as const, title: "Protein Score", detail: `${score.toFixed(1)}g per 100 calories`, Icon: Zap, icon: `${tierStyle.iconWrap} ${tierStyle.icon}`, tag: PROTEIN_SCORE_TIER_SCALE[tier].label }] : []),
+    { part: "breakdown" as const, title: "Macro breakdown", detail: `${formatPlainCalories(macros.calories)} cal · ${shares.protein}% protein`, Icon: ChartNoAxesColumn, icon: plainIcon, tag: "" },
+    ...(changes.length ? [{ part: "changes" as const, title: "Your changes", detail: changes.join(", "), Icon: PencilLine, icon: plainIcon, tag: "" }] : []),
+    { part: "facts" as const, title: "Nutrition Facts", detail: "Sodium, sugar, fiber and more", Icon: ClipboardList, icon: plainIcon, tag: "" },
+  ];
+
   return (
     <div className="flex flex-col gap-[22px] px-5">
       <p className="-mt-2 text-[13px] text-slate-500">{sub}</p>
 
-      <div className="flex items-center gap-[18px] rounded-[22px] bg-slate-50 p-4">
-        <div className="relative size-[104px] shrink-0 rounded-full transition-[background] duration-300 motion-reduce:transition-none" style={{ background: empty ? "#e2e8f0" : donut }} role="img" aria-label={`${Math.round(macros.calories)} calories`}>
-          <div className="absolute inset-[13px] flex flex-col items-center justify-center rounded-full bg-slate-50">
-            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900">{coverage ? covered("calories") : formatPlainCalories(macros.calories)}</span>
-            <span className="mt-1 text-[9.5px] font-bold uppercase tracking-[0.08em] text-slate-500">Calories</span>
-          </div>
-        </div>
-        <ul className="flex min-w-0 flex-1 flex-col gap-[10px]">
-          {MACRO_KEYS.map((key) => (
-            <li key={key} className="flex items-baseline gap-2">
-              <span className="text-[13px] text-slate-500">{MACRO_LABELS[key]}</span>
-              <span className="text-[11px] font-bold text-slate-500">{formatDelta(key, delta[key])}</span>
-              <span className={`font-heading ml-auto text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{covered(key)}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-      {coverage ? <NutritionBreakdown result={coverage} className="-mt-3" /> : null}
+      <ul className={`overflow-hidden rounded-3xl ${card}`}>
+        {rows.map(({ part, title, detail, Icon, icon, tag }) => (
+          <li key={part} className={rowStyle}>
+            <button type="button" aria-haspopup="dialog" onClick={() => (part === "facts" ? onOpenFacts() : setOpen(part))} className="flex min-h-[70px] w-full cursor-pointer items-center gap-3.5 px-4 text-left active:bg-slate-50 focus-ring">
+              <span className={`flex size-10 shrink-0 items-center justify-center rounded-full ${icon}`}><Icon size={20} strokeWidth={2.2} fill={part === "score" ? "currentColor" : "none"} aria-hidden="true" /></span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-base font-semibold leading-5">{title}</span>
+                <span className={`mt-px block truncate text-sm leading-[18px] ${muted}`}>{detail}</span>
+              </span>
+              {tag && tierStyle ? <span className={`shrink-0 rounded-full px-[11px] py-[5px] text-sm font-bold leading-4 ${tierStyle.chip} ${tierStyle.value}`}>{tag}</span> : null}
+              <ChevronRight size={16} strokeWidth={2.3} className={`shrink-0 ${muted}`} aria-hidden="true" />
+            </button>
+          </li>
+        ))}
+      </ul>
 
-      <div className="flex flex-col gap-1.5">
-        <p className={eyebrow}>Items</p>
-        <ItemRows title="Main item" rows={[main]} />
-        <ItemRows title="Added" rows={adjustments.added} grey />
-        <ItemRows title="Removed" rows={adjustments.removed} grey />
-        <ItemRows title="Side & drink" rows={mealRows} />
-        <ItemRows title="Dipping sauces" rows={adjustments.sauces} />
-      </div>
-
-      <div className="flex flex-col gap-[10px]">
-        <p className={eyebrow}>Macro split</p>
-        <div className="flex h-3 gap-0.5 overflow-hidden rounded-md bg-slate-100" role="img" aria-label={`Protein ${shares.protein}%, carbs ${shares.carbs}%, fat ${shares.totalFat}%`}>
-          {([["protein", "#c2410c"], ["carbs", "#ca8a04"], ["totalFat", "#2563eb"]] as const).map(([key, color]) => (
-            <span key={key} className="block h-full transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${shares[key]}%`, background: color }} />
-          ))}
-        </div>
-        <div className="grid grid-cols-3" aria-hidden="true">
-          {(["protein", "carbs", "totalFat"] as const).map((key) => (
-            <div key={key} className="flex flex-col gap-[5px]">
-              <span className={`font-heading text-[17px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{shares[key]}%</span>
-              <span className="text-[10px] font-bold uppercase tracking-[0.07em] text-slate-500">{MACRO_LABELS[key]}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-
+      {open === "score" ? (
+        <OrderSheet title="Protein Score" onClose={() => setOpen(null)}>
       {score !== undefined && tier && tierStyle ? (
         <div className="flex flex-col gap-[10px]">
           <p className={eyebrow}>Protein score</p>
@@ -144,13 +135,63 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
         </div>
       ) : null}
 
-      <button type="button" onClick={onOpenFacts} className="flex items-center justify-between gap-3 rounded-[18px] px-4 py-[14px] text-left shadow-[0_0_0_1px_#e2e8f0] focus-ring">
-        <span className="flex flex-col gap-0.5">
-          <span className="text-[15px] font-bold text-slate-900">Nutrition Facts</span>
-          <span className="text-[12.5px] text-slate-500">Sodium, sugar, fiber, cholesterol and more</span>
-        </span>
-        <svg width="16" height="16" viewBox="0 0 9 15" fill="none" aria-hidden="true"><path d="m1.5 1.5 6 6-6 6" stroke="#047857" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
-      </button>
+        </OrderSheet>
+      ) : null}
+      {open === "breakdown" ? (
+        <OrderSheet title="Macro breakdown" onClose={() => setOpen(null)}>
+          <div className="flex flex-col gap-[22px]">
+      <div className="flex items-center gap-[18px] rounded-[22px] bg-slate-50 p-4">
+        <div className="relative size-[104px] shrink-0 rounded-full transition-[background] duration-300 motion-reduce:transition-none" style={{ background: empty ? "#e2e8f0" : donut }} role="img" aria-label={`${Math.round(macros.calories)} calories`}>
+          <div className="absolute inset-[13px] flex flex-col items-center justify-center rounded-full bg-slate-50">
+            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900">{coverage ? covered("calories") : formatPlainCalories(macros.calories)}</span>
+            <span className="mt-1 text-[9.5px] font-bold uppercase tracking-[0.08em] text-slate-500">Calories</span>
+          </div>
+        </div>
+        <ul className="flex min-w-0 flex-1 flex-col gap-[10px]">
+          {MACRO_KEYS.map((key) => (
+            <li key={key} className="flex items-baseline gap-2">
+              <span className="text-[13px] text-slate-500">{MACRO_LABELS[key]}</span>
+              <span className="text-[11px] font-bold text-slate-500">{formatDelta(key, delta[key])}</span>
+              <span className={`font-heading ml-auto text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{covered(key)}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {coverage ? <NutritionBreakdown result={coverage} className="-mt-3" /> : null}
+
+      <div className="flex flex-col gap-1.5">
+        <p className={eyebrow}>Items</p>
+        <ItemRows title="Main item" rows={[main]} />
+        <ItemRows title="Side & drink" rows={mealRows} />
+      </div>
+
+      <div className="flex flex-col gap-[10px]">
+        <p className={eyebrow}>Macro split</p>
+        <div className="flex h-3 gap-0.5 overflow-hidden rounded-md bg-slate-100" role="img" aria-label={`Protein ${shares.protein}%, carbs ${shares.carbs}%, fat ${shares.totalFat}%`}>
+          {([["protein", "#c2410c"], ["carbs", "#ca8a04"], ["totalFat", "#2563eb"]] as const).map(([key, color]) => (
+            <span key={key} className="block h-full transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${shares[key]}%`, background: color }} />
+          ))}
+        </div>
+        <div className="grid grid-cols-3" aria-hidden="true">
+          {(["protein", "carbs", "totalFat"] as const).map((key) => (
+            <div key={key} className="flex flex-col gap-[5px]">
+              <span className={`font-heading text-[17px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{shares[key]}%</span>
+              <span className="text-[10px] font-bold uppercase tracking-[0.07em] text-slate-500">{MACRO_LABELS[key]}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+          </div>
+        </OrderSheet>
+      ) : null}
+      {open === "changes" ? (
+        <OrderSheet title="Your changes" onClose={() => setOpen(null)}>
+          <ItemRows title="Added" rows={adjustments.added} grey />
+          <ItemRows title="Removed" rows={adjustments.removed} grey />
+          <ItemRows title="Dipping sauces" rows={adjustments.sauces} />
+        </OrderSheet>
+      ) : null}
 
       {onRemove ? <button type="button" onClick={onRemove} className="h-12 rounded-2xl bg-[#fef2f2] text-[15px] font-bold text-[#b91c1c] focus-ring">Remove from order</button> : null}
     </div>
