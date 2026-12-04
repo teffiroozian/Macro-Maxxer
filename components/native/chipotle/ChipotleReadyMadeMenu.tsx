@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Check, ChevronDown, ChevronUp, X } from "lucide-react";
+import { ChevronDown, ChevronUp, Droplet, Drumstick, Flame, Leaf, Wheat, X, Zap, type LucideIcon } from "lucide-react";
 import MenuControlsBar from "@/components/native/restaurant/menu/MenuControlsBar";
 import type { MenuLayout } from "@/components/native/restaurant/menu/MenuDisplaySheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
@@ -21,14 +21,16 @@ import type { MenuItem } from "@/types/menu";
 const LAYOUT_KEY = "native-full-menu-layout";
 // Per-section sorts a person chose, per restaurant.
 const SECTION_SORT_KEY = "native-section-sorts:";
-const SECTION_SORTS: { value: SortOption; label: string }[] = [
-  { value: "highest-protein", label: "High protein" },
-  { value: "highest-protein-score", label: "Protein Score" },
-  { value: "lowest-calories", label: "Lowest calories" },
-  { value: "lowest-carbs", label: "Lowest carbs" },
-  { value: "default-order", label: "Menu order" },
+// Fixed directions, no flip: each option says which way it ranks.
+const SECTION_SORTS: { value: SortOption; label: string; Icon: LucideIcon }[] = [
+  { value: "highest-protein-score", label: "High Protein Score", Icon: Zap },
+  { value: "highest-protein", label: "High protein", Icon: Drumstick },
+  { value: "lowest-calories", label: "Lowest calories", Icon: Flame },
+  { value: "lowest-carbs", label: "Lowest carbs", Icon: Wheat },
+  { value: "lowest-fat", label: "Lowest fat", Icon: Droplet },
+  { value: "highest-fiber", label: "High fiber", Icon: Leaf },
 ];
-const sortLabel = (sort: SortOption) => SECTION_SORTS.find((option) => option.value === sort)?.label ?? "Custom";
+const sortLabel = (sort: SortOption) => SECTION_SORTS.find((option) => option.value === sort)?.label ?? (sort === "default-order" ? "Menu order" : "Custom");
 // The fixed header above this list.
 const HEADER = 52;
 
@@ -173,21 +175,20 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
               {sortMenu === group.id ? (
                 <>
                   <div aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => setSortMenu(null)} />
-                  <ul role="listbox" aria-label={`Sort ${group.title}`} className="native-menu-pop absolute left-9 top-full z-10 -mt-1 w-[190px] rounded-[14px] bg-white p-1 text-[13px] shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
-                    {SECTION_SORTS.map((option) => (
-                      <li key={option.value}>
-                        <button type="button" role="option" aria-selected={option.value === group.sort}
-                          onClick={() => { setSortMenu(null); saveOverrides({ ...overrides, [group.id]: option.value }); }}
-                          className={`flex h-9 w-full cursor-pointer items-center justify-between rounded-[10px] px-2.5 text-left focus-ring ${option.value === group.sort ? "bg-slate-100 font-bold dark:bg-surface-hover" : "active:bg-slate-100"}`}>
-                          {option.label}{option.value === group.sort ? <Check size={14} strokeWidth={3} className="text-accent-strong" aria-hidden="true" /> : null}
+                  <div role="radiogroup" aria-label={`Sort ${group.title}`} className="native-menu-pop absolute left-9 top-full z-10 -mt-1 w-[232px] rounded-[18px] bg-white px-3 py-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
+                    {SECTION_SORTS.filter((option) => option.value !== "highest-fiber" || menu.hasFiber).map(({ value, label, Icon }) => {
+                      const on = value === group.sort;
+                      return (
+                        <button key={value} type="button" role="radio" aria-checked={on}
+                          onClick={() => { setSortMenu(null); saveOverrides({ ...overrides, [group.id]: value }); }}
+                          className="flex h-11 w-full cursor-pointer items-center gap-2.5 border-t border-slate-100 text-left first:border-t-0 focus-ring dark:border-divider">
+                          <Icon size={18} strokeWidth={on ? 2.4 : 2.1} className={`shrink-0 ${on ? "text-accent-strong" : "text-slate-500 dark:text-slate-400"}`} aria-hidden="true" />
+                          <span className={`min-w-0 flex-1 truncate text-[14px] ${on ? "font-bold text-slate-900 dark:text-slate-50" : "font-medium text-slate-700 dark:text-slate-200"}`}>{label}</span>
+                          <span aria-hidden="true" className={`size-[18px] shrink-0 rounded-full ${on ? "border-[6px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
                         </button>
-                      </li>
-                    ))}
-                    {overrides[group.id] ? (
-                      <li><button type="button" onClick={() => { setSortMenu(null); const { [group.id]: _drop, ...rest } = overrides; void _drop; saveOverrides(rest); }}
-                        className="flex h-9 w-full cursor-pointer items-center rounded-[10px] px-2.5 text-left text-slate-500 focus-ring">Reset to default</button></li>
-                    ) : null}
-                  </ul>
+                      );
+                    })}
+                  </div>
                 </>
               ) : null}
             </div>
