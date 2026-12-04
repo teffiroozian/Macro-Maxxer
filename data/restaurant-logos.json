@@ -27,15 +27,15 @@
       "retrievedAt": "2026-12-03",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "wendys": {
+      "path": "/restaurants/wendys/brand/logo.svg",
+      "sourcePath": "/restaurants/wendys/brand/logo-source.svg",
+      "sourceUrl": "https://order.wendys.com/us/en/national/menu",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
-  },
-  "wendys": {
-    "path": "/restaurants/wendys/brand/logo.svg",
-    "sourcePath": "/restaurants/wendys/brand/logo-source.svg",
-    "sourceUrl": "https://order.wendys.com/us/en/national/menu",
-    "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
-    "retrievedAt": "2026-12-03",
-    "usage": "restaurant-identification",
-    "legalReview": "pending"
   }
 }
