@@ -12,7 +12,7 @@ function findCrunchyTacoBeef() {
     const node = stack.pop();
     if (Array.isArray(node)) stack.push(...node);
     else if (node && typeof node === "object") {
-      if (node.id === "tacobell-crunchy-taco--seasoned-beef") return node;
+      if (node.id === "tacobell-crunchy-taco--seasoned-beef" && node.nutritionDeltaByCount) return node;
       stack.push(...Object.values(node));
     }
   }

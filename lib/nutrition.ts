@@ -190,6 +190,8 @@ export function resolveMenuItemVariantNutrition(
 }
 
 export function getDefaultMenuItemNutrition(item: MenuItem, missingAs = 0): Nutrition {
+  // A bundle with nothing picked by default has no total: shown as "—", skipped by picks and rankings.
+  if (bundleHasNoDefaultPicks(item)) return { calories: NaN, protein: NaN, carbs: NaN, totalFat: NaN };
   const variants = item.variants ?? [];
   const defaultVariant =
     (item.defaultVariantId
@@ -198,6 +200,11 @@ export function getDefaultMenuItemNutrition(item: MenuItem, missingAs = 0): Nutr
     variants[0];
 
   return resolveMenuItemVariantNutrition(item, defaultVariant, missingAs);
+}
+
+function bundleHasNoDefaultPicks(item: MenuItem): boolean {
+  return Boolean(item.bundle?.slots.some((slot) =>
+    (slot.kind === "choice" || slot.kind === "group" || slot.kind === "mix") && !(slot.defaultItemIds?.length)));
 }
 
 /**

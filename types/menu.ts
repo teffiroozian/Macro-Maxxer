@@ -291,7 +291,8 @@ export type NavigationCategory = {
 //   addon  – optional counters, all starting at 0
 // `variantIds` offers versions of one item (Chalupa Supreme: chicken, steak,
 // beef); each becomes its own pickable entry keyed `itemId::variantId`.
-export type BundleSlotOption = { itemId: string; variantId?: string; variantIds?: string[] };
+// exactCalories: unrounded official value, so a bundle total rounds once.
+export type BundleSlotOption = { itemId: string; variantId?: string; variantIds?: string[]; exactCalories?: number; exactCaloriesByVariantId?: Record<string, number> };
 export type BundleSlot = {
   id: string;
   label: string;

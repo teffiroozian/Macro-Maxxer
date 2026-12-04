@@ -6,7 +6,7 @@ import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 export type BundleSelection = Record<string, Record<string, number>>;
 
 // `groupId` is the base item id; `variantLabel` is set for versions of one item.
-export type ResolvedBundleOption = { id: string; groupId: string; variantLabel?: string; item: MenuItem; nutrition: Nutrition };
+export type ResolvedBundleOption = { id: string; groupId: string; variantLabel?: string; item: MenuItem; nutrition: Nutrition; exactCalories?: number };
 
 export const VARIANT_SEP = "::";
 // Selection key for an option: the first listed version when it has versions.
@@ -19,21 +19,40 @@ export type ResolvedBundleSlot = BundleSlot & { resolved: ResolvedBundleOption[]
 
 const NUTRIENT_KEYS = ["calories", "protein", "carbs", "totalFat", "satFat", "transFat", "cholesterol", "sodium", "fiber", "sugars"] as const;
 
+const finite = (value: unknown): number | undefined => (typeof value === "number" && Number.isFinite(value) ? value : undefined);
+
+// FDA calorie rounding: under 5 -> 0, up to 50 -> nearest 5, above 50 -> nearest 10.
+export function roundCalories(value: number): number {
+  if (value < 5) return 0;
+  if (value <= 50) return Math.round(value / 5) * 5;
+  return Math.round(value / 10) * 10;
+}
+
+// "Chalupa Supreme - Chicken" -> "Chalupa Supreme" when the slot holds versions of that item.
+function slotTitle(slot: BundleSlot, byId: Map<string, MenuItem>): string {
+  for (const option of slot.options) {
+    const name = byId.get(option.itemId)?.name;
+    if (option.variantIds?.length && name && slot.label.startsWith(`${name} - `)) return name;
+  }
+  return slot.label;
+}
+
 export function resolveBundleSlots(bundle: BundleConfig, menuItems: MenuItem[]): ResolvedBundleSlot[] {
   const byId = new Map(menuItems.map((m) => [m.id ?? m.name, m]));
   return bundle.slots.map((slot) => ({
     ...slot,
+    label: slotTitle(slot, byId),
     resolved: slot.options.flatMap((option) => {
       const item = byId.get(option.itemId);
       if (!item) return [];
       if (option.variantIds?.length) {
         return option.variantIds.flatMap((variantId) => {
           const variant = item.variants?.find((v) => v.id === variantId);
-          return variant ? [{ id: `${option.itemId}${VARIANT_SEP}${variantId}`, groupId: option.itemId, variantLabel: variant.label, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }] : [];
+          return variant ? [{ id: `${option.itemId}${VARIANT_SEP}${variantId}`, groupId: option.itemId, variantLabel: variant.label, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN), exactCalories: finite(option.exactCaloriesByVariantId?.[variantId]) }] : [];
         });
       }
       const variant = item.variants?.find((v) => v.id === (option.variantId ?? item.defaultVariantId));
-      return [{ id: option.itemId, groupId: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN) }];
+      return [{ id: option.itemId, groupId: option.itemId, item, nutrition: resolveMenuItemVariantNutrition(item, variant, NaN), exactCalories: finite(option.exactCalories) }];
     }),
   }));
 }
@@ -73,18 +92,24 @@ export function bundleRemaining(slots: BundleSlot[], selection: BundleSelection)
 }
 
 // Sum of chosen slot items. Never invents numbers: missing values stay missing.
+// Calories: when every pick has an exact value, sum those and round once.
 export function bundleTotal(slots: ResolvedBundleSlot[], selection: BundleSelection): Nutrition {
   const total: Record<string, number | undefined> = { calories: 0, protein: 0, carbs: 0, totalFat: 0 };
+  let exact: number | undefined = 0;
+  let picked = 0;
   for (const slot of slots) {
     for (const [id, count] of Object.entries(selection[slot.id] ?? {})) {
       const option = slot.resolved.find((o) => o.id === id);
       if (!option || count <= 0) continue;
+      picked += count;
+      exact = exact !== undefined && option.exactCalories !== undefined ? exact + option.exactCalories * count : undefined;
       for (const key of NUTRIENT_KEYS) {
         const value = option.nutrition[key];
         if (typeof value === "number" && Number.isFinite(value)) total[key] = (total[key] ?? 0) + value * count;
       }
     }
   }
+  if (picked > 0 && exact !== undefined) total.calories = roundCalories(exact);
   return total as Nutrition;
 }
 
