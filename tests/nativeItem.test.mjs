@@ -31,15 +31,16 @@ test("calorie shares sum to 100", () => {
   assert.deepEqual(calorieShares(n(0)), { protein: 0, carbs: 0, totalFat: 0 });
 });
 
-test("customize groups report changes and zero-count rows keep macros shape", () => {
+test("customize groups report changes and zero-count rows show one serving", () => {
   const counts = { white: 0, multi: 1, pickles: 0, lettuce: 1 };
   const groups = buildCustomizeGroups({ ...base, ingredientCounts: counts });
   assert.equal(changeCount(groups), 2);
   assert.equal(changeLabel(2), "2 changes");
-  assert.equal(changeLabel(0), "Standard preparation");
+  assert.equal(changeLabel(0), "");
   const pickles = groups[1].rows.find(r => r.key === "pickles");
   assert.equal(pickles.control.count, 0);
-  assert.equal(pickles.macros.calories, 0);
+  assert.equal(pickles.macros.calories, 5);
+  assert.equal(pickles.included, true);
   assert.equal(groups[0].rows.find(r => r.key === "multi").control.selected, true);
   assert.equal(changeCount(buildCustomizeGroups({ ...base, ingredientCounts: { white: 1, multi: 0, pickles: 1, lettuce: 1 } })), 0);
 });

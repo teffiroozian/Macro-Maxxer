@@ -61,6 +61,8 @@ export type CustomizeRow = {
   image?: string;
   macros: Macros;
   plus?: boolean;
+  // On the item by default: listed under the Included tab.
+  included?: boolean;
   control:
     | { kind: "radio"; selected: boolean }
     | { kind: "stepper"; count: number; max: number }
@@ -127,11 +129,11 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const unit = toMacros(ingredient.nutrition);
       const image = ingredient.icon && ingredient.icon !== "none" ? ingredient.icon : undefined;
       if (tab.selectionMode === "single") {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else if (hasEasyPortion(ingredient)) {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
     });
     if (rows.length > 0) groups.push({ id: tab.id, title: tab.sectionTitle ?? tab.label, rows, changed });

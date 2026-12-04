@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import type { MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
 import NativeStepper from "./NativeStepper";
@@ -65,20 +66,38 @@ function Row({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeH
   );
 }
 
+// One group at a time behind plain text tabs. "Included" always comes first:
+// everything already on the item, with its normal controls.
 export default function NativeCustomizeGroupList({ groups, handlers }: { groups: CustomizeGroup[]; handlers: CustomizeHandlers }) {
+  // A restaurant group already called "Included" folds into the Included tab.
+  const isIncludedGroup = (group: CustomizeGroup) => group.title.trim().toLowerCase() === "included";
+  const includedRows = groups.flatMap((group) => group.rows.filter((row) => row.included || isIncludedGroup(group)));
+  const tabs = [
+    ...(includedRows.length ? [{ id: "__included", title: "Included", rows: includedRows, changed: groups.some((g) => g.changed && (isIncludedGroup(g) || g.rows.some((r) => r.included))) }] : []),
+    ...groups.filter((g) => !isIncludedGroup(g)).map((g) => ({ id: g.id, title: g.title, rows: g.rows, changed: g.changed })),
+  ];
+  const [activeId, setActiveId] = useState(tabs[0]?.id);
+  const active = tabs.find((t) => t.id === activeId) ?? tabs[0];
+  if (!active) return null;
+  const isRadio = active.id !== "__included" && active.rows[0]?.control.kind === "radio";
   return (
-    <div className="flex flex-col gap-5 px-5">
-      {groups.map((group) => {
-        const isRadio = group.rows[0]?.control.kind === "radio";
-        return (
-          <div key={group.id}>
-            <p className="pb-1 text-xs font-bold uppercase tracking-[0.08em] text-slate-500">{group.title}</p>
-            <div role={isRadio ? "radiogroup" : "group"} aria-label={group.title}>
-              {group.rows.map((row, index) => <Row key={row.key} row={row} handlers={handlers} first={index === 0} />)}
-            </div>
-          </div>
-        );
-      })}
+    <div className="flex flex-col">
+      <div role="tablist" aria-label="Customize groups" className="flex gap-5 overflow-x-auto border-b border-slate-200 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {tabs.map((tab) => {
+          const on = tab.id === active.id;
+          return (
+            <button key={tab.id} type="button" role="tab" aria-selected={on} onClick={() => setActiveId(tab.id)}
+              className={`relative flex h-11 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap font-heading text-[15px] focus-ring ${on ? "font-bold text-slate-900" : "font-semibold text-slate-500"}`}>
+              {tab.title}
+              {tab.changed ? <span aria-label="changed" className="size-1.5 rounded-full bg-[#2f7a5a]" /> : null}
+              {on ? <span aria-hidden="true" className="absolute inset-x-0 -bottom-px h-[2.5px] rounded-full bg-[#2f7a5a]" /> : null}
+            </button>
+          );
+        })}
+      </div>
+      <div role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title} className="px-5 pt-1">
+        {active.rows.map((row, index) => <Row key={row.key} row={row} handlers={handlers} first={index === 0} />)}
+      </div>
     </div>
   );
 }
