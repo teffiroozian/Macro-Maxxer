@@ -86,7 +86,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
             {scoreLine}
-            <MenuMacros nutrition={shown} mode={mode} columns={2} className="mt-2" />
+            <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />
           </span>
         )}
       </button>
