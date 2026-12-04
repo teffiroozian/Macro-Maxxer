@@ -248,7 +248,8 @@ const MEAL_PROTEIN = 15;
 // A label is only used for the item it is true of. When that item is already
 // featured, the next strength is tried instead of naming a runner-up.
 export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
-  const { rows } = menuRows(menu, defaultView(menu));
+  // Main menu items only: bundles and group items (e.g. "Meal for 4") never feature.
+  const rows = menuRows(menu, defaultView(menu)).rows.filter((item) => !item.bundle);
   const n = getDefaultMenuItemNutrition;
   const best = (items: MenuItem[], value: (item: MenuItem) => number | undefined, lowest = false) => {
     const measured = items.flatMap((item) => { const v = value(item); return v === undefined || !Number.isFinite(v) ? [] : [{ item, v }]; });

@@ -129,7 +129,7 @@ test("featured picks are distinct and each label is true", async () => {
     const picks = featuredPicks(menu);
     assert.ok(picks.length >= 3 && picks.length <= 4, id);
     assert.equal(new Set(picks.map((p) => p.item.id)).size, picks.length);
-    const rows = rowsFor(menu, defaultView(menu));
+    const rows = rowsFor(menu, defaultView(menu)).filter((r) => !r.bundle);
     const most = picks.find((p) => p.label === "Most protein");
     if (most) assert.equal(getDefaultMenuItemNutrition(most.item).protein, Math.max(...rows.map((r) => getDefaultMenuItemNutrition(r).protein ?? 0)));
     const fiber = picks.find((p) => p.label === "Most fiber");
@@ -145,4 +145,14 @@ test("search covers the whole menu and leads with the closest names", () => {
   assert.ok(searchRows(cfa, "lemonade").length > 0);
   assert.deepEqual(searchRows(cfa, "zzzz"), []);
   assert.deepEqual(searchRows(cfa, "  "), []);
+});
+
+test("featured picks skip bundles and group items", async () => {
+  const data = await getRestaurantData("chickfila");
+  const items = data.items.filter(isStandaloneMenuItem);
+  const base = items.find((i) => (getDefaultMenuItemNutrition(i).protein ?? 0) > 20);
+  const bundle = { ...base, id: "meal-for-4", name: "Meal for 4", bundle: { slots: [] }, nutrition: { ...base.nutrition, protein: 999, fiber: 999 } };
+  const menu = createRestaurantMenu("chickfila", [...items, bundle]);
+  assert.ok(menuRows(menu, defaultView(menu)).rows.some((r) => r.id === "meal-for-4"));
+  assert.ok(featuredPicks(menu).every((p) => !p.item.bundle && p.item.id !== "meal-for-4"));
 });
