@@ -104,31 +104,35 @@ test("click-through: every BK item, size and edit gives a real total and a cart 
   assert.deepEqual(problems, []);
 });
 
-test("BK patties can't be taken off: no None, the stepper stops at 1, Extra patty still works", () => {
+test("BK patties can be taken off: None is the item minus the patty's exact calories", () => {
   const item = byName("Whopper");
   const { ing, conf } = setup(item);
   const patty = ing.find(i => i.label === "Whopper® Patty");
-  assert.equal(patty.minQuantity, 1);
-  assert.ok(!portionOptions(patty).some(o => o.count === 0), "no None option");
+  assert.equal(patty.minQuantity, undefined);
+  assert.ok(portionOptions(patty).some(o => o.count === 0), "None is offered");
   const tabs = [{ id: "t", label: "Toppings", selectionMode: "quantity", ingredients: ing }];
   const row = buildCustomizeGroups({ tabs, ingredientCounts: {}, baselineCounts: {}, item, addons: {}, sauceCounts: {}, baselineSauceCounts: {} })[0].rows.find(r => r.key === patty.id);
-  assert.deepEqual([row.control.kind, row.control.min], ["stepper", 1]);
+  assert.equal(row.control.min ?? 0, 0, "stepper goes down to 0");
+  const pattyCalories = patty.nutrition?.calories ?? menu.ingredients.find(i => i.id === patty.id).nutrition.calories;
+  assert.equal(conf({ [patty.id]: 0 }).nutrition.calories, 710 - pattyCalories);
+  assert.equal(conf({ [patty.id]: 0 }).nutrition.calories, 440);
   assert.equal(conf({ [patty.id]: 2 }).nutrition.calories, 980);
-  const marked = menu.ingredients.filter(i => i.minQuantity === 1).length;
-  assert.equal(marked, 36);
+  assert.equal(menu.ingredients.filter(i => i.minQuantity != null).length, 0, "no ingredient has a minimum");
 });
 
-test("King Jr. Meals: the toy is the 0-cal default and one Soft Serve can be added instead", () => {
+test("King Jr. Meals: the toy is the 0-cal default and Soft Serve treats can be added, two cones = +400", () => {
   for (const name of ["Cheeseburger King Jr. Meal", "Hamburger King Jr. Meal", "4 Pc. Chicken Nuggets King Jr. Meal", "6 Pc. Chicken Nuggets King Jr. Meal"]) {
     const b = byName(name);
     const treat = b.bundle.slots.find(s => s.label === "Treat");
     assert.equal(treat?.kind, "addon", name);
+    assert.equal(treat.max, undefined, `${name}: no one-pick limit`);
     const slots = resolveBundleSlots(b.bundle, menu.items);
     const base = defaultBundleSelection(b.bundle.slots);
     assert.equal(bundleTotal(slots, base).calories, b.nutrition.calories, name);
     const cone = stepCount(base, treat, "bk-soft-serve-cone", 1);
     assert.equal(bundleTotal(slots, cone).calories, b.nutrition.calories + 200, name);
-    assert.equal(stepCount(cone, treat, "bk-soft-serve-cup", 1), cone, `${name}: one treat at most`);
+    const twoCones = stepCount(cone, treat, "bk-soft-serve-cone", 1);
+    assert.equal(bundleTotal(slots, twoCones).calories, b.nutrition.calories + 400, `${name}: two cones`);
   }
 });
 

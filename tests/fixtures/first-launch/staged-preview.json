@@ -313064,7 +313064,6 @@
                   "id": "s4",
                   "label": "Treat",
                   "kind": "addon",
-                  "quantity": 1,
                   "options": [
                     {
                       "itemId": "bk-soft-serve-cone"
@@ -313235,7 +313234,6 @@
                   "id": "s4",
                   "label": "Treat",
                   "kind": "addon",
-                  "quantity": 1,
                   "options": [
                     {
                       "itemId": "bk-soft-serve-cone"
@@ -313407,7 +313405,6 @@
                   "id": "s4",
                   "label": "Treat",
                   "kind": "addon",
-                  "quantity": 1,
                   "options": [
                     {
                       "itemId": "bk-soft-serve-cone"
@@ -313578,7 +313575,6 @@
                   "id": "s4",
                   "label": "Treat",
                   "kind": "addon",
-                  "quantity": 1,
                   "options": [
                     {
                       "itemId": "bk-soft-serve-cone"
@@ -314156,9 +314152,20 @@
               "sugars": 0.15
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 0,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -270,
+                "protein": -22,
+                "carbs": -0.43,
+                "totalFat": -20,
+                "satFat": -9,
+                "transFat": -0.5,
+                "cholesterol": -85,
+                "sodium": -70,
+                "fiber": -0.24,
+                "sugars": -0.15
+              },
               "2": {
                 "calories": 270,
                 "protein": 22,
@@ -314913,9 +314920,17 @@
               "sodium": 70
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 14,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -270,
+                "protein": -22,
+                "totalFat": -20,
+                "satFat": -9,
+                "transFat": -0.5,
+                "cholesterol": -85,
+                "sodium": -70
+              },
               "2": {
                 "calories": 270,
                 "protein": 22,
@@ -315734,9 +315749,17 @@
               "sodium": 70
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 29,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -270,
+                "protein": -22,
+                "totalFat": -20,
+                "satFat": -9,
+                "transFat": -0.5,
+                "cholesterol": -85,
+                "sodium": -70
+              },
               "2": {
                 "calories": 270,
                 "protein": 22,
@@ -316501,9 +316524,17 @@
               "sodium": 70
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 43,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -270,
+                "protein": -22,
+                "totalFat": -20,
+                "satFat": -9,
+                "transFat": -0.5,
+                "cholesterol": -85,
+                "sodium": -70
+              },
               "2": {
                 "calories": 270,
                 "protein": 22,
@@ -317275,9 +317306,17 @@
               "sodium": 70
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 57,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -270,
+                "protein": -22,
+                "totalFat": -20,
+                "satFat": -9,
+                "transFat": -0.5,
+                "cholesterol": -85,
+                "sodium": -70
+              },
               "2": {
                 "calories": 270,
                 "protein": 22,
@@ -317990,9 +318029,18 @@
               "sugars": 0.5
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 70,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -230,
+                "protein": -21,
+                "carbs": -8,
+                "totalFat": -13,
+                "satFat": -6,
+                "sodium": -400,
+                "fiber": -4,
+                "sugars": -0.5
+              },
               "2": {
                 "calories": 230,
                 "protein": 21,
@@ -318793,9 +318841,17 @@
               "fiber": 4
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 85,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -230,
+                "protein": -21,
+                "carbs": -8,
+                "totalFat": -13,
+                "satFat": -6,
+                "sodium": -400,
+                "fiber": -4
+              },
               "2": {
                 "calories": 230,
                 "protein": 21,
@@ -319301,9 +319357,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 97,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -320055,9 +320119,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 111,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -320876,9 +320948,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 126,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -321643,9 +321723,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 140,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -322423,9 +322511,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 154,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -323149,9 +323245,17 @@
               "sodium": 210
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 167,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -810,
+                "protein": -66,
+                "totalFat": -60,
+                "satFat": -27,
+                "transFat": -1.5,
+                "cholesterol": -255,
+                "sodium": -210
+              },
               "2": {
                 "calories": 810,
                 "protein": 66,
@@ -323903,9 +324007,17 @@
               "sodium": 210
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 181,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -810,
+                "protein": -66,
+                "totalFat": -60,
+                "satFat": -27,
+                "transFat": -1.5,
+                "cholesterol": -255,
+                "sodium": -210
+              },
               "2": {
                 "calories": 810,
                 "protein": 66,
@@ -324724,9 +324836,17 @@
               "sodium": 210
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 196,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -810,
+                "protein": -66,
+                "totalFat": -60,
+                "satFat": -27,
+                "transFat": -1.5,
+                "cholesterol": -255,
+                "sodium": -210
+              },
               "2": {
                 "calories": 810,
                 "protein": 66,
@@ -325491,9 +325611,17 @@
               "sodium": 210
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 210,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -810,
+                "protein": -66,
+                "totalFat": -60,
+                "satFat": -27,
+                "transFat": -1.5,
+                "cholesterol": -255,
+                "sodium": -210
+              },
               "2": {
                 "calories": 810,
                 "protein": 66,
@@ -326271,9 +326399,17 @@
               "sodium": 140
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 224,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -540,
+                "protein": -44,
+                "totalFat": -40,
+                "satFat": -18,
+                "transFat": -1,
+                "cholesterol": -170,
+                "sodium": -140
+              },
               "2": {
                 "calories": 540,
                 "protein": 44,
@@ -327000,9 +327136,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 237,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -112,
+                "protein": -9.15,
+                "carbs": -0.22,
+                "totalFat": -8.28,
+                "satFat": -3.7,
+                "transFat": -0.23,
+                "cholesterol": -33.64,
+                "sodium": -27.71,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 112,
                 "protein": 9.15,
@@ -327569,9 +327716,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 249,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -224,
+                "protein": -18.3,
+                "carbs": -0.44,
+                "totalFat": -16.56,
+                "satFat": -7.4,
+                "transFat": -0.46,
+                "cholesterol": -67.28,
+                "sodium": -55.42,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 223,
                 "protein": 18.3,
@@ -328217,9 +328375,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 262,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -224,
+                "protein": -18.3,
+                "carbs": -0.44,
+                "totalFat": -16.56,
+                "satFat": -7.4,
+                "transFat": -0.46,
+                "cholesterol": -67.28,
+                "sodium": -55.42,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 223,
                 "protein": 18.3,
@@ -328860,9 +329029,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 276,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -224,
+                "protein": -18.3,
+                "carbs": -0.44,
+                "totalFat": -16.56,
+                "satFat": -7.4,
+                "transFat": -0.46,
+                "cholesterol": -67.28,
+                "sodium": -55.42,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 223,
                 "protein": 18.3,
@@ -329457,9 +329637,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 289,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -224,
+                "protein": -18.3,
+                "carbs": -0.44,
+                "totalFat": -16.56,
+                "satFat": -7.4,
+                "transFat": -0.46,
+                "cholesterol": -67.28,
+                "sodium": -55.42,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 223,
                 "protein": 18.3,
@@ -330117,9 +330308,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 301,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "carbs": -0.22,
+                "totalFat": -8,
+                "satFat": -3.5,
+                "transFat": -0.23,
+                "cholesterol": -35,
+                "sodium": -30,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -330817,9 +331019,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 314,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -112,
+                "protein": -9.15,
+                "carbs": -0.22,
+                "totalFat": -8.28,
+                "satFat": -3.7,
+                "transFat": -0.23,
+                "cholesterol": -33.64,
+                "sodium": -27.71,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 112,
                 "protein": 9.15,
@@ -331584,9 +331797,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 328,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -112,
+                "protein": -9.15,
+                "carbs": -0.22,
+                "totalFat": -8.28,
+                "satFat": -3.7,
+                "transFat": -0.23,
+                "cholesterol": -33.64,
+                "sodium": -27.71,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 112,
                 "protein": 9.15,
@@ -332297,9 +332521,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 341,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -112,
+                "protein": -9.15,
+                "carbs": -0.22,
+                "totalFat": -8.28,
+                "satFat": -3.7,
+                "transFat": -0.23,
+                "cholesterol": -33.64,
+                "sodium": -27.71,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 112,
                 "protein": 9.15,
@@ -333013,9 +333248,16 @@
               "sodium": 30
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 354,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "totalFat": -8,
+                "satFat": -3.5,
+                "cholesterol": -35,
+                "sodium": -30
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -333577,9 +333819,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 367,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -220,
+                "protein": -18,
+                "carbs": -0.44,
+                "totalFat": -16,
+                "satFat": -7,
+                "transFat": -0.46,
+                "cholesterol": -70,
+                "sodium": -60,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 220,
                 "protein": 18,
@@ -334303,9 +334556,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 380,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -112,
+                "protein": -9.15,
+                "carbs": -0.22,
+                "totalFat": -8.28,
+                "satFat": -3.7,
+                "transFat": -0.23,
+                "cholesterol": -33.64,
+                "sodium": -27.71,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 112,
                 "protein": 9.15,
@@ -335029,9 +335293,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 393,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -220,
+                "protein": -18,
+                "carbs": -0.44,
+                "totalFat": -16,
+                "satFat": -7,
+                "transFat": -0.46,
+                "cholesterol": -70,
+                "sodium": -60,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 220,
                 "protein": 18,
@@ -335742,9 +336017,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 406,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "carbs": -0.22,
+                "totalFat": -8,
+                "satFat": -3.5,
+                "transFat": -0.23,
+                "cholesterol": -35,
+                "sodium": -30,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -336448,9 +336734,20 @@
               "sugars": 0.12
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 419,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -220,
+                "protein": -18,
+                "carbs": -0.44,
+                "totalFat": -16,
+                "satFat": -7,
+                "transFat": -0.46,
+                "cholesterol": -70,
+                "sodium": -60,
+                "fiber": -0.2,
+                "sugars": -0.12
+              },
               "2": {
                 "calories": 220,
                 "protein": 18,
@@ -337091,9 +337388,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 432,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "carbs": -0.22,
+                "totalFat": -8,
+                "satFat": -3.5,
+                "transFat": -0.23,
+                "cholesterol": -35,
+                "sodium": -30,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -337764,9 +338072,20 @@
               "sugars": 0.06
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 444,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "carbs": -0.22,
+                "totalFat": -8,
+                "satFat": -3.5,
+                "transFat": -0.23,
+                "cholesterol": -35,
+                "sodium": -30,
+                "fiber": -0.1,
+                "sugars": -0.06
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -338474,9 +338793,16 @@
               "sodium": 40
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 457,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -110,
+                "protein": -9,
+                "totalFat": -8,
+                "satFat": -4,
+                "cholesterol": -35,
+                "sodium": -40
+              },
               "2": {
                 "calories": 110,
                 "protein": 9,
@@ -341305,9 +341631,16 @@
               "sugars": 2
             },
             "maxQuantity": 2,
-            "minQuantity": 1,
             "defaultOrder": 512,
             "nutritionDeltaByCount": {
+              "0": {
+                "calories": -160,
+                "carbs": -4,
+                "totalFat": -16,
+                "satFat": -3,
+                "sodium": -260,
+                "sugars": -2
+              },
               "2": {
                 "calories": 80,
                 "carbs": 2,
@@ -357944,1442 +358277,1414 @@
         {
           "name": "Cheeseburger King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "Hamburger King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "4 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "6 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Texas Whopper®",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Impossible™ Whopper",
           "reasons": [
-            "\"Impossible Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Impossible Whopper Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Impossible™ Texas Whopper®",
           "reasons": [
-            "\"Impossible™ Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Impossible™ Whopper Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Double Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Texas Double Whopper®",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Triple Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Bacon King",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "BBQ Bacon Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Double Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Texas Whopper® Jr.",
           "reasons": [
-            "\"Burger Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Burger Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Bacon Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Bacon Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Burger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Hamburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
+            "\"Whopper Jr Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Spicy Royal Crispy Chicken",
           "reasons": [
-            "\"Spicy Glaze Sauce\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
-          ],
-          "level": 3
-        },
-        {
-          "name": "Small Mello Yello Zero",
-          "reasons": [
-            "no calories on the store menu or bk.com/nutrition; left out of meals and bundles"
-          ],
-          "level": 3
-        },
-        {
-          "name": "Medium Mello Yello Zero",
-          "reasons": [
-            "no calories on the store menu or bk.com/nutrition; left out of meals and bundles"
-          ],
-          "level": 3
-        },
-        {
-          "name": "Large Mello Yello Zero",
-          "reasons": [
-            "no calories on the store menu or bk.com/nutrition; left out of meals and bundles"
-          ],
-          "level": 3
-        },
-        {
-          "name": "Value Mello Yello Zero",
-          "reasons": [
-            "no calories on the store menu or bk.com/nutrition; left out of meals and bundles"
+            "\"Spicy Glaze Sauce\": BK's online ordering offers no None; the app allows removing it (exact subtraction)"
           ],
           "level": 3
         },
         {
           "name": "Whopper with Bacon Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Bacon & Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Bacon Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Bacon & Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Bacon Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper with Bacon & Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Whopper Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Whopper Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Whopper Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Texas Whopper® Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Texas Whopper® Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Impossible™ Texas Whopper® Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon & Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon & Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper with Bacon & Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Double Whopper® Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Double Whopper® Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Double Whopper® Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® with Bacon Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Bacon & Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® with Bacon Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Bacon & Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® with Bacon Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper with Bacon & Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Triple Whopper® Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon King Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon King Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon King Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon & Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon & Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® with Bacon & Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Whopper Jr.® Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Jr. Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Jr. Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Texas Whopper® Jr. Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Double Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Double Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Double Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Rodeo Double Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Rodeo Double Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Rodeo Double Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Chicken Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Chicken Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Chicken Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Chicken Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Chicken Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Chicken Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon and Swiss Royal Crispy Chicken Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon and Swiss Royal Crispy Chicken Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon and Swiss Royal Crispy Chicken Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Original Chicken Sandwich Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Original Chicken Sandwich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Original Chicken Sandwich Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "10 Pc. Chicken Nuggets Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "10 Pc. Chicken Nuggets Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "10 Pc. Chicken Nuggets Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "20 Pc. Chicken Nuggets Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "20 Pc. Chicken Nuggets Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "20 Pc. Chicken Nuggets Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Chicken Fries Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Chicken Fries Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Chicken Fries Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Chicken Fries Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Chicken Fries Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Chicken Fries Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Mozzarella Fries Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Mozzarella Fries Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "8 Pc. Mozzarella Fries Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Mozzarella Fries Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Mozzarella Fries Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "12 Pc. Mozzarella Fries Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Big Fish Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Big Fish Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Big Fish Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "BBQ Bacon Whopper Jr. Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "BBQ Bacon Whopper Jr. Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "BBQ Bacon Whopper Jr. Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon and Cheese Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon and Cheese Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. with Bacon and Cheese Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Whopper Jr. Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Cheeseburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Cheeseburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Cheeseburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Burger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Burger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "RODEO® Burger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Hamburger Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Hamburger Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Hamburger Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Club Original Chicken Sandwich Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Club Original Chicken Sandwich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Club Original Chicken Sandwich Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Wrap Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Wrap Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Royal Crispy Wrap Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Wrap Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Wrap Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Spicy Royal Crispy Wrap Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Honey Mustard Royal Crispy Wrap Meal Small",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Honey Mustard Royal Crispy Wrap Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Honey Mustard Royal Crispy Wrap Meal Large",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Fully Loaded Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Double Sausage, Egg & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon, Sausage, Egg, & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Sausage, Egg & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon, Egg & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Ham, Egg & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Egg & Cheese Croissan'wich Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Fully Loaded Biscuit Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Sausage, Egg & Cheese Biscuit Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Bacon, Egg & Cheese Biscuit Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Ham, Egg, & Cheese Biscuit Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Egg & Cheese Biscuit Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "5 Pc. French Toast Sticks with Syrup Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Egg-Normous Burrito Meal Medium",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Duo",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Trio",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Cheeseburger Meal",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Cheeseburger Meal",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Cheeseburger Meal",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Royal Crispy Wraps Meal",
           "reasons": [
-            "option left out: Small Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Royal Crispy Wraps Meal",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Two Royal Crispy Wraps Meal",
           "reasons": [
-            "option left out: Large Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Cheeseburger King Jr. Meal",
           "reasons": [
-            "option left out: Value Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Hamburger King Jr. Meal",
           "reasons": [
-            "option left out: Value Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "4 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "option left out: Value Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "6 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "option left out: Value Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero"
           ],
           "level": 2
         },
         {
           "name": "Breakfast Burrito Jr. Meals",
           "reasons": [
-            "option left out: Medium Mello Yello Zero"
+            "option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero"
           ],
           "level": 2
         }
