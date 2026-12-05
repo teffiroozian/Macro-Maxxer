@@ -11,6 +11,7 @@ import type { CartItem } from "@/types/cart";
 import type { IngredientItem, MenuItem } from "@/types/menu";
 import ChipotleBuildIsland from "./ChipotleBuildIsland";
 import { nutritionOf, useChipotleBuild, type BuildEntree, type BuildSection, type ChipotleBuild } from "./useChipotleBuild";
+import { ingredientIcon } from "@/lib/foodIcons";
 
 const BAR = 52;
 const TACO_COUNTS: ChipotleTacoCount[] = [1, 3];
@@ -246,7 +247,7 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
         onClick={() => { if (!locked && !full) build.toggle(item); }}
         className={`flex w-full items-center gap-3 rounded-[22px] py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
       >
-        <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
+        <RestaurantItemImage src={ingredientIcon(item.name)} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100 p-2" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
         <span className="block min-w-0 flex-1">
           <span className="block truncate font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{item.name}</span>
           <MenuMacros nutrition={nutrition} className="mt-1.5" />
