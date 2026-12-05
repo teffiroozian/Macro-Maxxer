@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1001268",
+  "productName": "Harvest Nut Granola",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CFA-Toppings_full-res_Harvest-Nut-Granola_.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.654Z",
+    "referenceSha256": "b9aa5566458b76d0e2c8d286e82befbae0532738b31af75e445da3d7be6abd31",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1001268",
+      "name": "Harvest Nut Granola",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CFA-Toppings_full-res_Harvest-Nut-Granola_.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Harvest Nut Granola. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/9c83fe0992068357a7d7120cc1bf2697ec21e91d61e67ddc55f8e8822d84317a.webp",
+  "assetSha256": "9c83fe0992068357a7d7120cc1bf2697ec21e91d61e67ddc55f8e8822d84317a",
+  "originalSha256": "b86694dc05af07ebaaaca1c3c14c571e5d6063a4e84bc2939d02e5be23392fad",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 63130,
+    "format": "webp",
+    "transparent": true
+  }
+}

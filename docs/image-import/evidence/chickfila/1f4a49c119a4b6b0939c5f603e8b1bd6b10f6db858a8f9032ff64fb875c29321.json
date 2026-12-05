@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1009687",
+  "productName": "Toasted Marshmallow Whipped Topping",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/2025_IHA_Tests_Smores_Milkshake-Topping_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.206Z",
+    "referenceSha256": "6a46dae0a837605bc8cbf9291f51bb9b2e8e4f2fdce253d7ce73ff40b901f7bc",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1009687",
+      "name": "Toasted Marshmallow Whipped Topping",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/2025_IHA_Tests_Smores_Milkshake-Topping_Desktop_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Toasted Marshmallow Whipped Topping. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1f4a49c119a4b6b0939c5f603e8b1bd6b10f6db858a8f9032ff64fb875c29321.webp",
+  "assetSha256": "1f4a49c119a4b6b0939c5f603e8b1bd6b10f6db858a8f9032ff64fb875c29321",
+  "originalSha256": "54a5d56c4f0cfb4ca1eee464d9a1d6044320ea95b73e968f1de76ff8b65b0224",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24868,
+    "format": "webp",
+    "transparent": true
+  }
+}

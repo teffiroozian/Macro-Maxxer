@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100371/cfa-item-1000122",
+  "productName": "Chick-fil-A Waffle Potato Fries® · Small",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/Small_Lowered_1217shoot_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.184Z",
+    "referenceSha256": "57acaae8998c33bf522d2418af00bb3622b9fd9ed04497a6327a69c351b9740b",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100371/cfa-item-1000122",
+      "name": "Chick-fil-A Waffle Potato Fries® · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/Small_Lowered_1217shoot_800x800.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000122",
+      "name": "Small Chick-fil-A Waffle Potato Fries®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/Small_Lowered_1217shoot_800x800.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. SMALL waffle fries in the official SHORT RED Chick-fil-A carton with white Chick-fil-A logo, faithfully preserving the small carton shape in image 1, not the tall white medium carton from style image2. Pale golden waffle-cut potato pieces, realistic holes, modest portion. Entire carton visible, no loose fries or sauce.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/4d19d4638f993b09296902dc12c070ce0ee7502be5e64c41b5032f033d546a59.webp",
+  "assetSha256": "4d19d4638f993b09296902dc12c070ce0ee7502be5e64c41b5032f033d546a59",
+  "originalSha256": "6b9e777ee585f8a8aa304ee544bc4b886239330212a25fb86884038284f710f2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 53586,
+    "format": "webp",
+    "transparent": true
+  }
+}

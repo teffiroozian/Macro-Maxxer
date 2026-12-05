@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1004275",
+  "productName": "Crispy Bell Peppers",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CFA-Toppings_full-res_Charred-Tomato-Crispy-Red-Bell-Peppers_.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.667Z",
+    "referenceSha256": "2d3fcd1047be4216b9a5850500f3c5a0f716ed99434e2037451ff11644281d8d",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1004275",
+      "name": "Crispy Bell Peppers",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CFA-Toppings_full-res_Charred-Tomato-Crispy-Red-Bell-Peppers_.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Crispy Bell Peppers. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/2ed5021b73a5caeb41d18b21ed689a23ed58f5bb0164637c1180dce25a157bcc.webp",
+  "assetSha256": "2ed5021b73a5caeb41d18b21ed689a23ed58f5bb0164637c1180dce25a157bcc",
+  "originalSha256": "80d9f5f9f2ab65b229e2e0be07079e2a4933832904ff4367659c077bb41287f7",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 60112,
+    "format": "webp",
+    "transparent": true
+  }
+}

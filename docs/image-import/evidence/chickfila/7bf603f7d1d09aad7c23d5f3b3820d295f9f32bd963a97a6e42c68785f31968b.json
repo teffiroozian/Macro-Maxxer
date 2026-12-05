@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009378",
+  "productName": "Barq’s® Root Beer Float",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Desserts/Menu+Item/CFA+App+%26+Web+800x800+desktop_CARMEL-FLOAT.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.624Z",
+    "referenceSha256": "50e9728639b731ba91fa7889f0bd2232a9ac4fb41167dd2ad48df77837d122ff",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009378",
+      "name": "Barq’s® Root Beer Float",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Desserts/Menu+Item/CFA+App+%26+Web+800x800+desktop_CARMEL-FLOAT.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100442/cfa-item-1009378",
+      "name": "Float · Barq’s Root Beer",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Desserts/Menu+Item/CFA+App+%26+Web+800x800+desktop_CARMEL-FLOAT.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Barq’s® Root Beer Float. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/7bf603f7d1d09aad7c23d5f3b3820d295f9f32bd963a97a6e42c68785f31968b.webp",
+  "assetSha256": "7bf603f7d1d09aad7c23d5f3b3820d295f9f32bd963a97a6e42c68785f31968b",
+  "originalSha256": "7a2074df7d9cbf4b27f6831cd43e8e8ebced0fa9672f463054720265f4a8cb76",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 46400,
+    "format": "webp",
+    "transparent": true
+  }
+}

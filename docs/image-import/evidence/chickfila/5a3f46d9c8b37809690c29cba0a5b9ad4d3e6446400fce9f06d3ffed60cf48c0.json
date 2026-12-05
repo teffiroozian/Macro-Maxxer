@@ -1,0 +1,64 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009362",
+  "productName": "Gallon Pineapple Dragonfruit Sweet Tea",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitTeaGallon_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.784Z",
+    "referenceSha256": "39949a4ee4a7f9d0a879d738e824a32e5b416e3f3af2957416ddb272a5103812",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009362",
+      "name": "Gallon Pineapple Dragonfruit Sweet Tea",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitTeaGallon_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100437/cfa-item-1009362",
+      "name": "Seasonal Gallon Beverages · Sweet Tea",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitTeaGallon_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009363",
+      "name": "Gallon Pineapple Dragonfruit Unsweet Tea",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitTeaGallon_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100437/cfa-item-1009363",
+      "name": "Seasonal Gallon Beverages · Unsweet Tea",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitTeaGallon_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Gallon Pineapple Dragonfruit Sweet Tea. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5a3f46d9c8b37809690c29cba0a5b9ad4d3e6446400fce9f06d3ffed60cf48c0.webp",
+  "assetSha256": "5a3f46d9c8b37809690c29cba0a5b9ad4d3e6446400fce9f06d3ffed60cf48c0",
+  "originalSha256": "977e561138542abaef2f8dbf230bf29878b64f225334c0dab1432821993c8074",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 57972,
+    "format": "webp",
+    "transparent": true
+  }
+}

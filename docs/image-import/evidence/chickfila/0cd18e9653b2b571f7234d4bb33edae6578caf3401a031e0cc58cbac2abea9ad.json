@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000082",
+  "productName": "Bacon, Egg & Cheese Biscuit",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0008_Bacon-Egg-Cheese-Biscuit_620_PDP.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.325Z",
+    "referenceSha256": "31fd379697b408f2ad16843061699ff0e1c9ee781e6861ec91e1eb89c3a2d9af",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000082",
+      "name": "Bacon, Egg & Cheese Biscuit",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0008_Bacon-Egg-Cheese-Biscuit_620_PDP.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Subject: Bacon, Egg & Cheese Biscuit. Bacon, Egg & Cheese Biscuit: folded bacon, egg and American cheese inside flaky biscuit, white paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/0cd18e9653b2b571f7234d4bb33edae6578caf3401a031e0cc58cbac2abea9ad.webp",
+  "assetSha256": "0cd18e9653b2b571f7234d4bb33edae6578caf3401a031e0cc58cbac2abea9ad",
+  "originalSha256": "68517f0326b442b397f6d9b01bc96451ce7132f6c0e6ea3d65ebe976be745660",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 85162,
+    "format": "webp",
+    "transparent": true
+  }
+}

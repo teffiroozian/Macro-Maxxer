@@ -1,0 +1,50 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100360/cfa-item-1007846",
+  "productName": "Grilled Nuggets · 30 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/30ctGrilledNugget_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:23.706Z",
+    "referenceSha256": "41771abb48acb06eb41fd8b87fca3457fa783773f4318b8f6e26021c5bf6b2ef",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100360/cfa-item-1007846",
+      "name": "Grilled Nuggets · 30 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/30ctGrilledNugget_800x800.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007846",
+      "name": "30 ct Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/30ctGrilledNugget_800x800.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Regenerate the supplied OFFICIAL menu photo as a polished photorealistic Macro Maxxer Design A transparent cutout. Image 1 is the authoritative composition reference. LOCK its camera angle, perspective, food positions, natural overlaps, silhouette, plate/tray/paper type, packaging, sauce containers and relative proportions. Keep the same setup recognizable immediately. Improve photographic texture and lighting only. Do not rearrange into a grid, do not switch to overhead, do not flatten or separate pieces to count them. Preserve the advertised serving with natural occlusion as in the reference; composition fidelity takes priority over exposing every piece. Transparent surround, no halo, no scenery, no added objects, full subject uncropped.\nSubject-specific invariants: Thirty grilled nuggets in the SAME loose low mound/scatter on the irregular white paper liner, low three-quarter angle. Retain irregular orientation and overlapping pieces, not rows.",
+  "notes": [
+    "Compared beside official reference on light and dark backgrounds: camera angle, serving arrangement, holder and packaging restored."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/d98545d445459795ad62d9299cf78540f5d40d60423538acd693c92dae436326.webp",
+  "assetSha256": "d98545d445459795ad62d9299cf78540f5d40d60423538acd693c92dae436326",
+  "originalSha256": "d853393cc517a283c7ccc49c7e7caff146f62e7476561bb7785dc8ae388a8402",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 66512,
+    "format": "webp",
+    "transparent": true
+  }
+}

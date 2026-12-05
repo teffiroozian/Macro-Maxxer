@@ -1,0 +1,96 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100423",
+  "productName": "Coca-Cola® Cherry",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.394Z",
+    "referenceSha256": "1f90fcbf0cb9ef36965072b8df344a2d1f5b262715dbd77c55273bbaf21745e3",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100423",
+      "name": "Coca-Cola® Cherry",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000070",
+      "name": "Small Coca-Cola® Cherry",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100423/cfa-item-1000070",
+      "name": "Coca-Cola® Cherry · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000069",
+      "name": "Medium Coca-Cola® Cherry",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100423/cfa-item-1000069",
+      "name": "Coca-Cola® Cherry · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000068",
+      "name": "Large Coca-Cola® Cherry",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100423/cfa-item-1000068",
+      "name": "Coca-Cola® Cherry · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000072",
+      "name": "Small Coca-Cola® Cherry",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/cherryCoke_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Coca-Cola® Cherry. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/bf1238f1febcc3c7b6c3e5e6742d1134ba8bfadfde5fa8443b8fa1151920c4a0.webp",
+  "assetSha256": "bf1238f1febcc3c7b6c3e5e6742d1134ba8bfadfde5fa8443b8fa1151920c4a0",
+  "originalSha256": "313b30d171cf5936b9c5ca7c4d89b450a33cb1cd55ed2e4796378d8551389bdc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 64980,
+    "format": "webp",
+    "transparent": true
+  }
+}

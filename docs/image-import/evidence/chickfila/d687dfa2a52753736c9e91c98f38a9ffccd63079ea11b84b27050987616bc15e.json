@@ -1,0 +1,56 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000343",
+  "productName": "Small Freshly-Brewed Iced Tea Unsweetened",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/Individual/Menu/Drinks/SweetTea.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.679Z",
+    "referenceSha256": "ca0d5d9737863efc7c595b263618e51e8774e24205105bf8a8b2f55b6139677e",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000343",
+      "name": "Small Freshly-Brewed Iced Tea Unsweetened",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Drinks/SweetTea.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000338",
+      "name": "Small Freshly-Brewed Iced Tea Sweetened",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Drinks/SweetTea.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004192",
+      "name": "Small 1/2 Sweet Tea 1/2 Unsweet Tea",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Drinks/SweetTea.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Small Freshly-Brewed Iced Tea Unsweetened. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d687dfa2a52753736c9e91c98f38a9ffccd63079ea11b84b27050987616bc15e.webp",
+  "assetSha256": "d687dfa2a52753736c9e91c98f38a9ffccd63079ea11b84b27050987616bc15e",
+  "originalSha256": "e7a624619127e681567c24c84f19f2988a8e0594322913bb462554d83e76ceca",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65210,
+    "format": "webp",
+    "transparent": true
+  }
+}

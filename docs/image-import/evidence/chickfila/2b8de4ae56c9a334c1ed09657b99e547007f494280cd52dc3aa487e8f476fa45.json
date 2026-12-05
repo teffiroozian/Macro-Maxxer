@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1002844",
+  "productName": "Spicy Breakfast Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/BreakfastSpicyFilet_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.722Z",
+    "referenceSha256": "97edd4be5d245fc7a54bac87015709dbb339e7459b9dd735a690790c9cb8f45e",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1002844",
+      "name": "Spicy Breakfast Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/BreakfastSpicyFilet_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100180/cfa-item-1002844",
+      "name": "Breakfast Proteins · Spicy",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/BreakfastSpicyFilet_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Spicy Breakfast Filet. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/2b8de4ae56c9a334c1ed09657b99e547007f494280cd52dc3aa487e8f476fa45.webp",
+  "assetSha256": "2b8de4ae56c9a334c1ed09657b99e547007f494280cd52dc3aa487e8f476fa45",
+  "originalSha256": "33da0b313576e9e6c12e0ca7c0f29de1bbb6c1a669409e98832c7f8d85485ecb",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 91554,
+    "format": "webp",
+    "transparent": true
+  }
+}

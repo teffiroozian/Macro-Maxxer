@@ -1,0 +1,50 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100361/cfa-item-1009275",
+  "productName": "Chick-fil-A Chick-n-Strips® · 10 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu%20Item/CFA_IHA_Family_Bundle_App_800x800_Strips5.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.158Z",
+    "referenceSha256": "c333e065c58d5442530f5cc8f8d04269488fb152b596c938ae9bcb9e60a98fd4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100361/cfa-item-1009275",
+      "name": "Chick-fil-A Chick-n-Strips® · 10 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu%20Item/CFA_IHA_Family_Bundle_App_800x800_Strips5.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009275",
+      "name": "10 ct Chick-fil-A Chick-n-Strips®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu%20Item/CFA_IHA_Family_Bundle_App_800x800_Strips5.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Regenerate the supplied OFFICIAL menu photo as a polished photorealistic Macro Maxxer Design A transparent cutout. Image 1 is the authoritative composition reference. LOCK its camera angle, perspective, food positions, natural overlaps, silhouette, plate/tray/paper type, packaging, sauce containers and relative proportions. Keep the same setup recognizable immediately. Improve photographic texture and lighting only. Do not rearrange into a grid, do not switch to overhead, do not flatten or separate pieces to count them. Preserve the advertised serving with natural occlusion as in the reference; composition fidelity takes priority over exposing every piece. Transparent surround, no halo, no scenery, no added objects, full subject uncropped.\nSubject-specific invariants: Ten chicken strips in the SAME casually overlapping low pile on red Chick-fil-A printed liner inside the SAME shallow white rectangular box base, viewed from SAME low three-quarter angle. Preserve placement, height, relative scale and branded liner; no flat grid, no new tall tray rim.",
+  "notes": [
+    "Compared beside official reference on light and dark backgrounds: camera angle, serving arrangement, holder and packaging restored."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/402504d9babec981a05e2a8e36e24b294862c9e41940e2a271d6e246965cfda5.webp",
+  "assetSha256": "402504d9babec981a05e2a8e36e24b294862c9e41940e2a271d6e246965cfda5",
+  "originalSha256": "0596fc31c81d993f9aba47df792936825ba31b0f92507ca44ad7743888091bf7",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 77964,
+    "format": "webp",
+    "transparent": true
+  }
+}

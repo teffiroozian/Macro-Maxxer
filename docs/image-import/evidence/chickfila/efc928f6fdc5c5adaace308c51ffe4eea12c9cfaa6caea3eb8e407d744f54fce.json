@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009734",
+  "productName": "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_02_CW-Breakfast_CFA-filet_0152_WebOrdering_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.632Z",
+    "referenceSha256": "ad6f674dde8ccd7489fd32eb6f90cc34ae2afd3dc5b10fb7e1dc80f55283e3f0",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009734",
+      "name": "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_02_CW-Breakfast_CFA-filet_0152_WebOrdering_Desktop_800x800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Original chicken and waffles breakfast sandwich: two golden round waffles, one original golden breaded chicken filet, bacon strips. Only these three components; no cheese and no egg. White deli paper beneath, as reference. Square studio food cutout.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/efc928f6fdc5c5adaace308c51ffe4eea12c9cfaa6caea3eb8e407d744f54fce.webp",
+  "assetSha256": "efc928f6fdc5c5adaace308c51ffe4eea12c9cfaa6caea3eb8e407d744f54fce",
+  "originalSha256": "dfb7e29ac08aff69f05fb4f27fbb5ac66146302a0d63b0cbc9e190462ec4db7e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 73406,
+    "format": "webp",
+    "transparent": true
+  }
+}

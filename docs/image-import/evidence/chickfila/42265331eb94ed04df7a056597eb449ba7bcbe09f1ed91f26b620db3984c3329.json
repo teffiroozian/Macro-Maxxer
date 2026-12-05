@@ -1,0 +1,256 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1004159",
+  "productName": "Small Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.649Z",
+    "referenceSha256": "4e60e01e1dd025d5481f60ead77a90244d61c70543121f2e79514c216727ff35",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1004159",
+      "name": "Small Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100414/cfa-item-1004159",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004158",
+      "name": "Medium Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100414/cfa-item-1004158",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004157",
+      "name": "Large Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100414/cfa-item-1004157",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004164",
+      "name": "Small Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100417/cfa-item-1004164",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004163",
+      "name": "Medium Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100417/cfa-item-1004163",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004162",
+      "name": "Large Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100417/cfa-item-1004162",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004174",
+      "name": "Small Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100416/cfa-item-1004174",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004173",
+      "name": "Medium Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100416/cfa-item-1004173",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004172",
+      "name": "Large Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100416/cfa-item-1004172",
+      "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004169",
+      "name": "Small Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100415/cfa-item-1004169",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004168",
+      "name": "Medium Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100415/cfa-item-1004168",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004167",
+      "name": "Large Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100415/cfa-item-1004167",
+      "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004161",
+      "name": "Small Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004166",
+      "name": "Small Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004176",
+      "name": "Small Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004171",
+      "name": "Small Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Sunjoy_SIMP_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Small Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade). The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/42265331eb94ed04df7a056597eb449ba7bcbe09f1ed91f26b620db3984c3329.webp",
+  "assetSha256": "42265331eb94ed04df7a056597eb449ba7bcbe09f1ed91f26b620db3984c3329",
+  "originalSha256": "d04ea7885df189e0c750863419904648077e91850b2406ee088db05c64cdf6a1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 44112,
+    "format": "webp",
+    "transparent": true
+  }
+}

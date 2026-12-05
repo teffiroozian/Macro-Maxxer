@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1005221",
+  "productName": "Frosted Lemonade w/ Diet Lemonade",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0000_FrostedLemonade.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.582Z",
+    "referenceSha256": "9dc28e3e8230a18c2e7d747b0106300c629b00dd1b825d74b22b3eb86bcee097",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1005221",
+      "name": "Frosted Lemonade w/ Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0000_FrostedLemonade.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100440/cfa-item-1005221",
+      "name": "Frosted Lemonade · Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0000_FrostedLemonade.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Frosted Lemonade w/ Diet Lemonade. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/6b36a2a6a9368bedc1dffa6b134c49bec77308318451a60a46899875b9a2dc0a.webp",
+  "assetSha256": "6b36a2a6a9368bedc1dffa6b134c49bec77308318451a60a46899875b9a2dc0a",
+  "originalSha256": "d756d711b5a7d0c483fae1b103771f154146ce0ac6ee0e1b6e53a6a98b6b4871",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 125224,
+    "format": "webp",
+    "transparent": true
+  }
+}

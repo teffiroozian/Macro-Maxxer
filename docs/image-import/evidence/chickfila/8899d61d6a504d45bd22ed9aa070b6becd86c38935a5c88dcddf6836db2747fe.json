@@ -1,0 +1,56 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1010294",
+  "productName": "Toasted Marshmallow Cream Cold Brew",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/ToastedMarshmallowColdBrew_PDPandDesktop_800x560.webp",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.591Z",
+    "referenceSha256": "53b50852b9a94a3cc57df38bf279a484e5d00a35f7060116a22b9cfb702ab57b",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1010294",
+      "name": "Toasted Marshmallow Cream Cold Brew",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/ToastedMarshmallowColdBrew_PDPandDesktop_800x560.webp",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100385/cfa-item-1010294",
+      "name": "Cream Cold Brew · Toasted Marshmallow",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/ToastedMarshmallowColdBrew_PDPandDesktop_800x560.webp",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100402/cfa-item-1010294",
+      "name": "Cream Cold Brew · Toasted Marshmallow",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/ToastedMarshmallowColdBrew_PDPandDesktop_800x560.webp",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Toasted Marshmallow Cream Cold Brew. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/8899d61d6a504d45bd22ed9aa070b6becd86c38935a5c88dcddf6836db2747fe.webp",
+  "assetSha256": "8899d61d6a504d45bd22ed9aa070b6becd86c38935a5c88dcddf6836db2747fe",
+  "originalSha256": "3d9829c5d13de4b024c2160e237a1aeeacb56a354f5be51201041096de553e04",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 52840,
+    "format": "webp",
+    "transparent": true
+  }
+}

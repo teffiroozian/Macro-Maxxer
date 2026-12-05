@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1004610",
+  "productName": "Grilled Chicken Sandwich",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0009_Final__0026_CFA_PDP_Grilled-Deluxe-Sandwich_1085.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.213Z",
+    "referenceSha256": "7b2811b89f716a238618d3ce562390a576d53dbae3a73a83bc8f31d71fd71c57",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1004610",
+      "name": "Grilled Chicken Sandwich",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0009_Final__0026_CFA_PDP_Grilled-Deluxe-Sandwich_1085.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Grilled Chicken Sandwich. Grilled Chicken Sandwich: grilled filet with dark grill lines, green leaf lettuce, tomato on multigrain bun, white paper; no cheese or bacon.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/0f7d7c1a7aa4870cff2cd173d1eab843c60174d5acf2e42cb7dc00e7f076826e.webp",
+  "assetSha256": "0f7d7c1a7aa4870cff2cd173d1eab843c60174d5acf2e42cb7dc00e7f076826e",
+  "originalSha256": "4f776b9f5103d7519372631b28705c01db432f011a3c4c30997dc6427b83cb7f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 82026,
+    "format": "webp",
+    "transparent": true
+  }
+}

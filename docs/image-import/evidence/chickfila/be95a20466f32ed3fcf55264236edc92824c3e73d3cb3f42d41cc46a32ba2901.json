@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1004303",
+  "productName": "Sliced Egg",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CNY_10532_19_HardboiledEggSliced_Ingredient_RGB_0157_V6_SIMP_800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.383Z",
+    "referenceSha256": "cada16199b9b3cefbd65a98d70612ff61c550c05d0574cf6d0b407fc019beb5c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1004303",
+      "name": "Sliced Egg",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/CNY_10532_19_HardboiledEggSliced_Ingredient_RGB_0157_V6_SIMP_800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Sliced Egg. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/be95a20466f32ed3fcf55264236edc92824c3e73d3cb3f42d41cc46a32ba2901.webp",
+  "assetSha256": "be95a20466f32ed3fcf55264236edc92824c3e73d3cb3f42d41cc46a32ba2901",
+  "originalSha256": "8872acd96b69d4ce25ceba90cede3ca31a9293e604a5f69310037b2deda1a4f6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24954,
+    "format": "webp",
+    "transparent": true
+  }
+}

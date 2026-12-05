@@ -1,0 +1,152 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100411",
+  "productName": "Chick-fil-A® Lemonade",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T01:16:26.756Z",
+    "referenceSha256": "bee6940b554849197ad47861f11cecdd2d2784c3c95a424ada6d0b7c021ed074",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100411",
+      "name": "Chick-fil-A® Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-group-100412",
+      "name": "Chick-fil-A® Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000127",
+      "name": "Small Chick-fil-A® Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100411/cfa-item-1000127",
+      "name": "Chick-fil-A® Lemonade · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000126",
+      "name": "Medium Chick-fil-A® Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100411/cfa-item-1000126",
+      "name": "Chick-fil-A® Lemonade · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000125",
+      "name": "Large Chick-fil-A® Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100411/cfa-item-1000125",
+      "name": "Chick-fil-A® Lemonade · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000132",
+      "name": "Small Chick-fil-A® Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100412/cfa-item-1000132",
+      "name": "Chick-fil-A® Diet Lemonade · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000131",
+      "name": "Medium Chick-fil-A® Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100412/cfa-item-1000131",
+      "name": "Chick-fil-A® Diet Lemonade · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000130",
+      "name": "Large Chick-fil-A® Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100412/cfa-item-1000130",
+      "name": "Chick-fil-A® Diet Lemonade · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000129",
+      "name": "Small Chick-fil-A® Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/lemonade_desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: Chick-fil-A pale cloudy yellow lemonade in the official plain tall clear tumbler filled with ice. Preserve straight glass shape and beverage color, no logo, lid, straw, lemon garnish or invented cup. Full glass including base visible, centered upright occupying 76% canvas height with clear margins. No condensation or droplets. Preserve realistic translucent glass edges.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/18c6d1d1a7d1c50af5d66231e423e4cf821432ef50c0067d7fe1ab47e46292d6.webp",
+  "assetSha256": "18c6d1d1a7d1c50af5d66231e423e4cf821432ef50c0067d7fe1ab47e46292d6",
+  "originalSha256": "828453e86c12c8a03a3d4c824371dd9accc84885230e74788113f8d931dddaa9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 39394,
+    "format": "webp",
+    "transparent": true
+  }
+}

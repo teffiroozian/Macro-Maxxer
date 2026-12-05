@@ -1,0 +1,72 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100429",
+  "productName": "Hi-C® Fruit Punch",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.409Z",
+    "referenceSha256": "c77aff39c66c8ec4adfbd4ac5e0499bef9ba647f552c8b83ed1db914a7f12b6c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100429",
+      "name": "Hi-C® Fruit Punch",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000267",
+      "name": "Medium Hi-C® Fruit Punch",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100429/cfa-item-1000267",
+      "name": "Hi-C® Fruit Punch · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000266",
+      "name": "Large Hi-C® Fruit Punch",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100429/cfa-item-1000266",
+      "name": "Hi-C® Fruit Punch · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0030_%5BFeed%5D_0006s_0010_Drinks_Hi-C-Regular.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Hi-C® Fruit Punch. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/9c4ebbf3a3648234b7097c5d1c94c7d973a053bc3ac59c6426bda6639b181ae1.webp",
+  "assetSha256": "9c4ebbf3a3648234b7097c5d1c94c7d973a053bc3ac59c6426bda6639b181ae1",
+  "originalSha256": "e40bd39818cb53512bbb6ba6d93d00dcebfd30f9e6d6db343ffbee0031c5f7b0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 64046,
+    "format": "webp",
+    "transparent": true
+  }
+}

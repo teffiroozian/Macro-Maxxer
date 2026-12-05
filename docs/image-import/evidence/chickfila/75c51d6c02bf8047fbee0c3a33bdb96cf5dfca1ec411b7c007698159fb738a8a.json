@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1001323",
+  "productName": "Chick-fil-A® Sauce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_CFA-Sauce_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T01:16:27.304Z",
+    "referenceSha256": "89c49583c883a74d44dfbcc1fd6e11819ba7a3b345cb2790d7861004abee8275",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1001323",
+      "name": "Chick-fil-A® Sauce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_CFA-Sauce_Desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: one sealed white rounded rectangular 1 oz Chick-fil-A Sauce dipping tub seen nearly top-down, same red logo and product name as official reference. Preserve branded packaging, readable main label 'Chick-fil-A Sauce', restrained small print without invented slogans. Do not open packet or show loose sauce. Entire container centered, occupies 65% canvas height.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/75c51d6c02bf8047fbee0c3a33bdb96cf5dfca1ec411b7c007698159fb738a8a.webp",
+  "assetSha256": "75c51d6c02bf8047fbee0c3a33bdb96cf5dfca1ec411b7c007698159fb738a8a",
+  "originalSha256": "410daa08830006f469a9bf0b1f77a344a630e3def4f2b4464c26e1e9f39168c8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 96322,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1005749",
+  "productName": "Sweet & Spicy Sriracha Sauce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Sweet-and-Spicy-Sriracha_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.853Z",
+    "referenceSha256": "9ec53e3045a782124e1101f0ae6eba4b5339b46374420e611a82aaf968754dc7",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1005749",
+      "name": "Sweet & Spicy Sriracha Sauce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Sweet-and-Spicy-Sriracha_Desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Sweet & Spicy Sriracha Sauce. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/f469319d17ba988e72332eaa02cc8727599971bd21fb893c2510b00def0f6d9b.webp",
+  "assetSha256": "f469319d17ba988e72332eaa02cc8727599971bd21fb893c2510b00def0f6d9b",
+  "originalSha256": "78cc3e57a3dfa6ff6befe06fc1111a9f115de8b3391964a68ebbb05194031c1f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 53444,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -7,6 +7,8 @@ import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
 import { getImportedRestaurant, getImportedRestaurants } from "@/lib/restaurantImports/catalog";
 import { withRestaurantExperience } from "@/lib/restaurantExperience";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { withRestaurantImages } from "@/lib/restaurantImages";
 
 // gives restaurant data the RestaurantIndexEntry shape
 const restaurantIndex = restaurants as RestaurantIndexEntry[];
@@ -17,8 +19,13 @@ const restaurantIndex = restaurants as RestaurantIndexEntry[];
 // modules. Only production menu JSON and generated runtime adapters belong
 // in this graph.
 const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
-  chickfila: async () =>
-    (await import("@/lib/restaurantBuilders/chickfila/generatedRuntimeAdapter")).CHICKFILA_GENERATED_RUNTIME_MENU,
+  chickfila: async () => {
+    const { CHICKFILA_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/chickfila/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(CHICKFILA_GENERATED_RUNTIME_MENU, "chickfila")
+      : CHICKFILA_GENERATED_RUNTIME_MENU;
+  },
   chipotle: async () =>
     (await import("@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter")).CHIPOTLE_GENERATED_RUNTIME_MENU,
   habit: async () => (await import("@/data/restaurants/habit.json")).default as RestaurantMenu,

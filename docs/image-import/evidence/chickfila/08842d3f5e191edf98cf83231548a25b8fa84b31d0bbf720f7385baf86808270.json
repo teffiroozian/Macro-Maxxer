@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1004564",
+  "productName": "Sausage, Egg & Cheese Muffin",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/SausageEggCheese_Muffin-800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.471Z",
+    "referenceSha256": "a5b0c3724eacf0559ec617082aaabaaa172a3c6d280ae2d0043d029e55ff5956",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1004564",
+      "name": "Sausage, Egg & Cheese Muffin",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/SausageEggCheese_Muffin-800x800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Sausage, Egg & Cheese Muffin. Sausage, Egg & Cheese Muffin: flat browned sausage patty, folded egg, American cheese inside toasted English muffin, white paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/08842d3f5e191edf98cf83231548a25b8fa84b31d0bbf720f7385baf86808270.webp",
+  "assetSha256": "08842d3f5e191edf98cf83231548a25b8fa84b31d0bbf720f7385baf86808270",
+  "originalSha256": "c84bc0dd5aba58b055fdd1926fd8d1330f9df5ee7dd8af5793de61630ed57ea4",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 100806,
+    "format": "webp",
+    "transparent": true
+  }
+}

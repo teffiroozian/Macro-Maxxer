@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100360/cfa-item-1007116",
+  "productName": "Grilled Nuggets · 5 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_GrilledNuggets_5ct_Desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:23.603Z",
+    "referenceSha256": "e593c7f07b1cdb83c4692fa6017b199d23bae286e843e992e80dc28583417c46",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100360/cfa-item-1007116",
+      "name": "Grilled Nuggets · 5 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_GrilledNuggets_5ct_Desktop.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007116",
+      "name": "5 ct Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_GrilledNuggets_5ct_Desktop.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. Exactly FIVE unbreaded grilled chicken nugget pieces with brown parallel grill marks, pale chicken interiors and irregular bite-size shapes on white deli paper. Three back, two front, all clearly visible. No breading or sauces.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/8190b300eaf2a62c371647c53fe39a1a3dc146ec793035b547dacb680052a2a4.webp",
+  "assetSha256": "8190b300eaf2a62c371647c53fe39a1a3dc146ec793035b547dacb680052a2a4",
+  "originalSha256": "afa14fbb59733b5fbea23ca95bebdbdf3439d3efdad095dc72d2785931b891d3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 71740,
+    "format": "webp",
+    "transparent": true
+  }
+}

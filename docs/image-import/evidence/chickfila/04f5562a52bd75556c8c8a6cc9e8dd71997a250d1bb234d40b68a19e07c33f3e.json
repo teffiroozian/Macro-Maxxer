@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100375/cfa-item-1000167",
+  "productName": "Chicken Noodle Soup · Bowl",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/Catering/Sides/Chicken_Noodle_Soup.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.439Z",
+    "referenceSha256": "b94f675f6ecf8bc8689b12f1b4c5a2bdf02ca1b0c26b2be604ebdc414ddcb5c0",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100375/cfa-item-1000167",
+      "name": "Chicken Noodle Soup · Bowl",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Catering/Sides/Chicken_Noodle_Soup.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000167",
+      "name": "Bowl of Chicken Noodle Soup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Catering/Sides/Chicken_Noodle_Soup.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. BOWL size Chicken Noodle Soup: broad shallow white soup bowl on white deli paper as image1, filled with chicken, noodles, carrots, celery and broth. Preserve wider bowl shape rather than the deeper default cup. No crackers, spoon, garnish or invented container.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/04f5562a52bd75556c8c8a6cc9e8dd71997a250d1bb234d40b68a19e07c33f3e.webp",
+  "assetSha256": "04f5562a52bd75556c8c8a6cc9e8dd71997a250d1bb234d40b68a19e07c33f3e",
+  "originalSha256": "b4fdbde96159c1b0ebaee822aed5e535a2dd7ed9dd9da12b9a30237fd9409cf3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43626,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1004302",
+  "productName": "Shredded Monterey Cheddar Cheese",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Salad%20Removal/montereyCheddarShredded.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.333Z",
+    "referenceSha256": "a2a5ee0806e172e07667521a8a7b39d16e81f4defe6ea8e290840ea2138703ca",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1004302",
+      "name": "Shredded Monterey Cheddar Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Salad%20Removal/montereyCheddarShredded.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Shredded Monterey Cheddar Cheese. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/a85fae9007de14b2e2d114b16ad3ce82e48d862db021d4c64d9d3dff65597ef0.webp",
+  "assetSha256": "a85fae9007de14b2e2d114b16ad3ce82e48d862db021d4c64d9d3dff65597ef0",
+  "originalSha256": "8089c21227b5964052ea5e8866eb01e534cf37f0f5e2ca299cd10c36ec77f33e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 64746,
+    "format": "webp",
+    "transparent": true
+  }
+}

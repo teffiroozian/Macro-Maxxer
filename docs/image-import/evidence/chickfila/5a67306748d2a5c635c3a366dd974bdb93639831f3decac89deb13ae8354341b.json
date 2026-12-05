@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1002843",
+  "productName": "Spicy Chicken Biscuit",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0019_%5BFeed%5D_0000s_0019_Breakfast_Biscuit-Spicy-Chicken.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.138Z",
+    "referenceSha256": "fef5c401fe2930f7ff6a504f2536b2a9458173cf544fd9764d20570a62f21ff4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1002843",
+      "name": "Spicy Chicken Biscuit",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0019_%5BFeed%5D_0000s_0019_Breakfast_Biscuit-Spicy-Chicken.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Subject: Spicy Chicken Biscuit. Spicy reddish breaded chicken filet in a golden flaky buttermilk biscuit, no cheese or egg, on white deli paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5a67306748d2a5c635c3a366dd974bdb93639831f3decac89deb13ae8354341b.webp",
+  "assetSha256": "5a67306748d2a5c635c3a366dd974bdb93639831f3decac89deb13ae8354341b",
+  "originalSha256": "2566d3e4b61be5384fd12a371b69c458f426ba7b02e232966680fd9bcb607c99",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 87690,
+    "format": "webp",
+    "transparent": true
+  }
+}

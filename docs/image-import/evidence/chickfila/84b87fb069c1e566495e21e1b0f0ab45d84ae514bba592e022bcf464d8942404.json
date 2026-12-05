@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100169/cfa-item-1005922",
+  "productName": "Hash Brown Scramble Bowl · Sausage",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/HBScrambleSausage_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:26.078Z",
+    "referenceSha256": "945237a2e0be8581f8f7681935ccab7cb53567069986d2c7b8ac68a209ab367e",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100169/cfa-item-1005922",
+      "name": "Hash Brown Scramble Bowl · Sausage",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/HBScrambleSausage_Desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1005922",
+      "name": "Hash Brown Scramble Bowl w/ Sausage",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/HBScrambleSausage_Desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Hash Brown Scramble Bowl with Sausage. Use browned breakfast sausage pieces only as the meat, no chicken or bacon. Keep scrambled eggs, potato hash browns and shredded yellow/white cheese. Match approved parent arrangement and official bowl or open-ended rolled flour tortilla with small salsa cup. Some official variants reuse default chicken photography; the requested variant label takes precedence for the visible meat. Do not include default breaded nuggets unless the variant explicitly calls for them.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/84b87fb069c1e566495e21e1b0f0ab45d84ae514bba592e022bcf464d8942404.webp",
+  "assetSha256": "84b87fb069c1e566495e21e1b0f0ab45d84ae514bba592e022bcf464d8942404",
+  "originalSha256": "44d2b3816ed0b1c7698833d24a6c630ba7acd22777d025ec234426f95a520f27",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 79252,
+    "format": "webp",
+    "transparent": true
+  }
+}

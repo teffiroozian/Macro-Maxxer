@@ -1,0 +1,72 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100441",
+  "productName": "Frosted Sodas",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.475Z",
+    "referenceSha256": "d9d6ad01c9b1698eb5155de005238576f843efbda6a0a41fc8228f7220f4bb80",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100441",
+      "name": "Frosted Sodas",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009402",
+      "name": "Frosted Dr Pepper®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100441/cfa-item-1009402",
+      "name": "Frosted Sodas · Dr Pepper",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009403",
+      "name": "Frosted Diet Dr Pepper®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100441/cfa-item-1009403",
+      "name": "Frosted Sodas · Diet Dr Pepper",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/898067_DP_SpunSoda-800x800-desktop.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Frosted Sodas. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/2abc0f570673a3575b1c0980b6aed404ba82b8c6194efaa32e336f71400fc22e.webp",
+  "assetSha256": "2abc0f570673a3575b1c0980b6aed404ba82b8c6194efaa32e336f71400fc22e",
+  "originalSha256": "b33c7727d3b7e3cde655d0ddb7d248903a657c4a22731627b1d2ac0d587d1e2a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 34232,
+    "format": "webp",
+    "transparent": true
+  }
+}

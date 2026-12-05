@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000056",
+  "productName": "Tomato",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/tomatoes_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.162Z",
+    "referenceSha256": "592a403d4f932b178a035e555f3bf1e0af5bcdf41be8e1993d0266d4dcfe2644",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000056",
+      "name": "Tomato",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/tomatoes_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Tomato. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/00dc685a8cdbb9c483d807b4048f5cbe6582036a1a886a8ca726bbb64eeda82f.webp",
+  "assetSha256": "00dc685a8cdbb9c483d807b4048f5cbe6582036a1a886a8ca726bbb64eeda82f",
+  "originalSha256": "6ecb7f3af663a4cd94370429757e85fd592d2b714ad4438e5e37c24c1d62ce28",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 42600,
+    "format": "webp",
+    "transparent": true
+  }
+}

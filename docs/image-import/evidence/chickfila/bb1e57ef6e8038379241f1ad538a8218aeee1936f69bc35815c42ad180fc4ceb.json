@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1005787",
+  "productName": "Garden Herb Ranch Dressing",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Garden-Herb-Ranch_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.861Z",
+    "referenceSha256": "1ae5d7a681e573898eae22139ca69a194af18ec72ab41c2a7264437d7fd32342",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1005787",
+      "name": "Garden Herb Ranch Dressing",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Garden-Herb-Ranch_desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Garden Herb Ranch Dressing. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/bb1e57ef6e8038379241f1ad538a8218aeee1936f69bc35815c42ad180fc4ceb.webp",
+  "assetSha256": "bb1e57ef6e8038379241f1ad538a8218aeee1936f69bc35815c42ad180fc4ceb",
+  "originalSha256": "cd1ed276dae1f855cf7e55341247f333abb5387b9f6591abf10a9e131d2d33e1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 37900,
+    "format": "webp",
+    "transparent": true
+  }
+}

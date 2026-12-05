@@ -1,0 +1,72 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100436",
+  "productName": "Gallon Beverages",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.441Z",
+    "referenceSha256": "f49d78a7acb1550218e058c0d7a6ac17e54360169f897d35abdb05908919a98c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100436",
+      "name": "Gallon Beverages",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000354",
+      "name": "Gallon Freshly-Brewed Iced Tea Sweetened",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100436/cfa-item-1000354",
+      "name": "Gallon Beverages · Freshly-Brewed Iced Tea Sweetened",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007480",
+      "name": "Gallon Chick-fil-A® Iced Tea (1/2 Sweet Tea, 1/2 Unsweet Tea)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100436/cfa-item-1007480",
+      "name": "Gallon Beverages · Chick-fil-A Iced Tea (1/2 Sweet Tea, 1/2 Unsweet Tea)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Drinks/Drinks%20Desktop/_0000s_0007_PDP_0000s_0010_tea_gallon.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Gallon Beverages. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/9790b5f2625fea9ed2d75cf4479a76ffc3387c3147bcc77c1b17da54374ba75f.webp",
+  "assetSha256": "9790b5f2625fea9ed2d75cf4479a76ffc3387c3147bcc77c1b17da54374ba75f",
+  "originalSha256": "e20e679c5273c4633484d59d4c99968be48d864a1f1327639ca3ae1877ee7c5b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 58228,
+    "format": "webp",
+    "transparent": true
+  }
+}

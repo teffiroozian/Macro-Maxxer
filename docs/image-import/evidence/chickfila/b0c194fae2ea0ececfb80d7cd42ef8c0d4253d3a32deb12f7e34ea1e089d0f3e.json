@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000047",
+  "productName": "Strawberry Syrup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Condiments/StrawberryTopping_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.327Z",
+    "referenceSha256": "62326e85a942931659d668ef0461ed03750ce87de8de0e1e05bc54ad6dca1cc2",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000047",
+      "name": "Strawberry Syrup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Condiments/StrawberryTopping_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Strawberry Syrup. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/b0c194fae2ea0ececfb80d7cd42ef8c0d4253d3a32deb12f7e34ea1e089d0f3e.webp",
+  "assetSha256": "b0c194fae2ea0ececfb80d7cd42ef8c0d4253d3a32deb12f7e34ea1e089d0f3e",
+  "originalSha256": "9b7ed0f1cb8e6a09a867fcbb1216166753a7f34bda7e55ce85c296a7fbf4f63b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 79826,
+    "format": "webp",
+    "transparent": true
+  }
+}

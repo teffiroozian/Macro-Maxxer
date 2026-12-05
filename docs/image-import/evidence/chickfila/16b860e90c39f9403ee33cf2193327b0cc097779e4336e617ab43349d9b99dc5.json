@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1007242",
+  "productName": "Buttery White Bun",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Sandwich_mod/regularBun_mobile.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.512Z",
+    "referenceSha256": "1c8bf6bbf8f0d7cbca7047f9b8ac81c273b91aa14cb4f5edbddbe020b771ea97",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007242",
+      "name": "Buttery White Bun",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Sandwich_mod/regularBun_mobile.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007843",
+      "name": "White Bun (Unbuttered)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Sandwich_mod/regularBun_mobile.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Buttery White Bun. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/16b860e90c39f9403ee33cf2193327b0cc097779e4336e617ab43349d9b99dc5.webp",
+  "assetSha256": "16b860e90c39f9403ee33cf2193327b0cc097779e4336e617ab43349d9b99dc5",
+  "originalSha256": "e728264c62e93032e827069b8f68463cded7bb29fc90bc5469a4d05b11328fc6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 108466,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000058",
+  "productName": "Salt",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/800-saltshaker.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.369Z",
+    "referenceSha256": "f8929f72bc89e8fc20955cafcef1a395db38cd3a39689cecb5fd418aa4e0d6b9",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000058",
+      "name": "Salt",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/800-saltshaker.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Salt. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1fbc6f6fab7ac9eff771733d03e9c599a63c031f3c8728a830175da34f989450.webp",
+  "assetSha256": "1fbc6f6fab7ac9eff771733d03e9c599a63c031f3c8728a830175da34f989450",
+  "originalSha256": "dbefe2f70f70b8007fcb772f26277a93fca25cea050d471d7946d421e8f77f62",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 62268,
+    "format": "webp",
+    "transparent": true
+  }
+}

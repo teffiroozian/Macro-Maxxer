@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1004249",
+  "productName": "Zesty Apple Cider Vinaigrette Dressing",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Zesty-Apple-Cider_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.869Z",
+    "referenceSha256": "890b0a6a04f514963a2d044add7d74b03b4ccd4f7bcc967de731a541bb0557ad",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1004249",
+      "name": "Zesty Apple Cider Vinaigrette Dressing",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Zesty-Apple-Cider_desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Zesty Apple Cider Vinaigrette Dressing. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/f594db7b1fd1b3574f53353f8778bf10b1f5f0964d25ab76d6bf8992a83f05de.webp",
+  "assetSha256": "f594db7b1fd1b3574f53353f8778bf10b1f5f0964d25ab76d6bf8992a83f05de",
+  "originalSha256": "e5e168443ca626a86415a63ede91b794150b0947e3e26019d26386f16d048ac8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 56704,
+    "format": "webp",
+    "transparent": true
+  }
+}

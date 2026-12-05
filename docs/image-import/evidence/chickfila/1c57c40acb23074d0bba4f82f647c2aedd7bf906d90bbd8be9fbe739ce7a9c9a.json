@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1000045",
+  "productName": "Garden Herb Ranch Sauce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Garden-Herb-Ranch_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.839Z",
+    "referenceSha256": "89aba474b53ef0e06a9ab1be279f747b6717590313319885b7cab64db2198a2f",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1000045",
+      "name": "Garden Herb Ranch Sauce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Garden-Herb-Ranch_Desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Garden Herb Ranch Sauce. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1c57c40acb23074d0bba4f82f647c2aedd7bf906d90bbd8be9fbe739ce7a9c9a.webp",
+  "assetSha256": "1c57c40acb23074d0bba4f82f647c2aedd7bf906d90bbd8be9fbe739ce7a9c9a",
+  "originalSha256": "bf84c256ec00ce92bfd6f7e130abc0925421f7831eef25483eaec60b07d6fbdc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 54380,
+    "format": "webp",
+    "transparent": true
+  }
+}

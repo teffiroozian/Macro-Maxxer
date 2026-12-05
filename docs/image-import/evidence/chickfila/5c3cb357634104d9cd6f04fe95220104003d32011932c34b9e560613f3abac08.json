@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1007244",
+  "productName": "Gluten Free Bun",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/gluten_free_bun_800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.549Z",
+    "referenceSha256": "3bf86f31e6293ea6470980fb8f857d6373f6b662aa6860cd3a6e772c1ad8d438",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007244",
+      "name": "Gluten Free Bun",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/gluten_free_bun_800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Gluten Free Bun. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5c3cb357634104d9cd6f04fe95220104003d32011932c34b9e560613f3abac08.webp",
+  "assetSha256": "5c3cb357634104d9cd6f04fe95220104003d32011932c34b9e560613f3abac08",
+  "originalSha256": "e144ee43c257880e74c215b3cee9cb132264f94f63d7883c79131383826058c8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 64554,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1004301",
+  "productName": "Blue Cheese Crumbles",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Salad%20Removal/blueCheeseCrumbles.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.495Z",
+    "referenceSha256": "ef6cc0350373db4c600caa9dc8f1b28935533905307913779b87645de52097b5",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1004301",
+      "name": "Blue Cheese Crumbles",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Salad%20Removal/blueCheeseCrumbles.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Blue Cheese Crumbles. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/c8781ad5c039f0bc09e12e16a369690deac42c9c7a06ca0f1385c573d4f9c1c9.webp",
+  "assetSha256": "c8781ad5c039f0bc09e12e16a369690deac42c9c7a06ca0f1385c573d4f9c1c9",
+  "originalSha256": "aa658929e68aad12d04338dd9540aebaed4ee8605407089f2791bdd1cc2f4e5c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 79286,
+    "format": "webp",
+    "transparent": true
+  }
+}

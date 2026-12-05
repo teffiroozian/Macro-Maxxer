@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1008151",
+  "productName": "Extra Grilled Nuggets",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledNuggets_8ct_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.604Z",
+    "referenceSha256": "6d25014020e753a889413271e9c0697b5c9f6ecdd67592ec52ac0542e7616b2a",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1008151",
+      "name": "Extra Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledNuggets_8ct_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Extra Grilled Nuggets. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate. Specific correction: The reused generated product image has a steeper angle and spreads the nuggets out. Generate a replacement that preserves the official low angle and overlapping arrangement.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/e70d535a63df2017b9bb60366c60ac3cab0080425756f892d1c80ed11407b68a.webp",
+  "assetSha256": "e70d535a63df2017b9bb60366c60ac3cab0080425756f892d1c80ed11407b68a",
+  "originalSha256": "9b11032bccf012eb0105d4271d2e47464dd8951acc00f7ac83a2dc9aa8781696",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65628,
+    "format": "webp",
+    "transparent": true
+  }
+}

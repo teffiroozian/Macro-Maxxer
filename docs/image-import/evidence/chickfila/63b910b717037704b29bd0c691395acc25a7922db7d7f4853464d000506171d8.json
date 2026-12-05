@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1004265",
+  "productName": "Side Salad",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/sideSalad_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.573Z",
+    "referenceSha256": "2e44a1dfcba6bc61f85fdb5c53db6f521c12c656703efdf412297d0c4f5d4079",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1004265",
+      "name": "Side Salad",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/sideSalad_desk.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Side Salad. Side Salad: small white deep bowl of leafy greens, shredded cheese and grape tomatoes, same ingredients and paper as reference; no meat or egg.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/63b910b717037704b29bd0c691395acc25a7922db7d7f4853464d000506171d8.webp",
+  "assetSha256": "63b910b717037704b29bd0c691395acc25a7922db7d7f4853464d000506171d8",
+  "originalSha256": "15f59d51d3a42f789bba3e2126201b8aa35a9bf66a0fe34eb99b3561e50ecd25",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 77940,
+    "format": "webp",
+    "transparent": true
+  }
+}

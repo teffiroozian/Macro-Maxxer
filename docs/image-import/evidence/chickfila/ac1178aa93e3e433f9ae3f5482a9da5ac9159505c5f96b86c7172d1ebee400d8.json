@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1005543",
+  "productName": "Creamy Salsa Dressing",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Creamy-Salsa_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.870Z",
+    "referenceSha256": "ac668de42d23756d2bfd906c77358ba2ebbb378232477b824f18c221fecbb08c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1005543",
+      "name": "Creamy Salsa Dressing",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Dressing/2ozDesk/2oz-Dressing_full-res_Creamy-Salsa_desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Creamy Salsa Dressing. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/ac1178aa93e3e433f9ae3f5482a9da5ac9159505c5f96b86c7172d1ebee400d8.webp",
+  "assetSha256": "ac1178aa93e3e433f9ae3f5482a9da5ac9159505c5f96b86c7172d1ebee400d8",
+  "originalSha256": "6f385c39d9e2da17d3830131ff3b4bfaf8b2ccea3740b5ac4bd314898fef681b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 55124,
+    "format": "webp",
+    "transparent": true
+  }
+}

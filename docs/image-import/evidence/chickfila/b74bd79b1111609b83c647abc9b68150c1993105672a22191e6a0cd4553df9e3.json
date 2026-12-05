@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1007243",
+  "productName": "Multigrain Brioche Bun",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/multigrainBrioche_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.577Z",
+    "referenceSha256": "904ee643abdeeb612159107ce9976a2ce140857ffb21dd41cd5e232a4d49a1b4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007243",
+      "name": "Multigrain Brioche Bun",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/multigrainBrioche_desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Multigrain Brioche Bun. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/b74bd79b1111609b83c647abc9b68150c1993105672a22191e6a0cd4553df9e3.webp",
+  "assetSha256": "b74bd79b1111609b83c647abc9b68150c1993105672a22191e6a0cd4553df9e3",
+  "originalSha256": "27a843c38a396a8d0bac4011ef31e9216833a579dfe82851046b32dbb5b0fc13",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 83596,
+    "format": "webp",
+    "transparent": true
+  }
+}

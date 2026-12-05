@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100373/cfa-item-1006211",
+  "productName": "Mac & Cheese · Large",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacN_cheese_8oz.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.326Z",
+    "referenceSha256": "de625390948f2977d4aa822f748ac3107fe3dc3eccba9dabaa40ba8fbdeae727",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100373/cfa-item-1006211",
+      "name": "Mac & Cheese · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacN_cheese_8oz.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1006211",
+      "name": "Large Mac & Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacN_cheese_8oz.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. LARGE Mac & Cheese, exact visibly larger plain white cylindrical cup and generous fill as image1. Creamy elbow macaroni and lightly baked golden cheese top, paper beneath. Preserve broad large cup proportions, not the default medium.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/f350afbd60da5c411f6086b80857fc6c1df701a3b2b9ce3914eed908006b1915.webp",
+  "assetSha256": "f350afbd60da5c411f6086b80857fc6c1df701a3b2b9ce3914eed908006b1915",
+  "originalSha256": "9d0b1fe8ad5778ce9fad92c584fb4a14119a3adcfead3dbcf6ac36ebcb1b256c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 59944,
+    "format": "webp",
+    "transparent": true
+  }
+}

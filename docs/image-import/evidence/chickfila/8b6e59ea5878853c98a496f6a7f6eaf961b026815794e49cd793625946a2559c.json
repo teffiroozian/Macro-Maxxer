@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1000033",
+  "productName": "Strawberry Jam",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Strawberry_Jam_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.645Z",
+    "referenceSha256": "841a00350289cc2180850d7d1b2dec0baf9206e7c307b13203fee791b6424971",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1000033",
+      "name": "Strawberry Jam",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Strawberry_Jam_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Strawberry Jam. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/8b6e59ea5878853c98a496f6a7f6eaf961b026815794e49cd793625946a2559c.webp",
+  "assetSha256": "8b6e59ea5878853c98a496f6a7f6eaf961b026815794e49cd793625946a2559c",
+  "originalSha256": "90e1225c1fb78815564b18d8afa16d55fd3663ecdfb4ae15282d79cf84adb91c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 63176,
+    "format": "webp",
+    "transparent": true
+  }
+}

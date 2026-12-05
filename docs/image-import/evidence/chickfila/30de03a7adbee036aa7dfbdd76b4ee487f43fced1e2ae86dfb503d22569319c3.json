@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100168/cfa-item-1007832",
+  "productName": "Hash Brown Scramble Burrito · No Meat",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:25.649Z",
+    "referenceSha256": "e9ec37c404ec303a2743d1965cd30b681a8ad2e024402d844a14b5e3d522ace1",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100168/cfa-item-1007832",
+      "name": "Hash Brown Scramble Burrito · No Meat",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007832",
+      "name": "Hash Brown Scramble Burrito w/ No Meat",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Hash Brown Scramble Burrito with No Meat. No meat at all: no chicken, sausage, bacon or meat-like pieces. Only scrambled eggs, potato hash browns and cheese. Keep scrambled eggs, potato hash browns and shredded yellow/white cheese. Match approved parent arrangement and official bowl or open-ended rolled flour tortilla with small salsa cup. Some official variants reuse default chicken photography; the requested variant label takes precedence for the visible meat. Do not include default breaded nuggets unless the variant explicitly calls for them.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/30de03a7adbee036aa7dfbdd76b4ee487f43fced1e2ae86dfb503d22569319c3.webp",
+  "assetSha256": "30de03a7adbee036aa7dfbdd76b4ee487f43fced1e2ae86dfb503d22569319c3",
+  "originalSha256": "7c1c08a9381d7ffe359eb809be738802a2e0aa7b2a80524ccd64b7907d09d653",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 71298,
+    "format": "webp",
+    "transparent": true
+  }
+}
