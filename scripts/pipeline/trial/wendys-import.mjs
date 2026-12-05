@@ -153,6 +153,18 @@ for (const item of items) for (const v of item.variants) {
   const sum = round2(parts.reduce((a, c) => a + c.unit.calories, 0)), pub = v.nutrition.calories;
   if (Math.abs(label.calories(sum) - pub) <= calorieStep(pub)) continue;
   const variant = item.variants.length > 1 ? v.label : undefined;
+  // Engine rule: when Wendy's own service, asked for the full listed recipe, agrees with the ingredient sum and the
+  // standard number does not, the standard number is the stale one (Jr. Cheeseburger Deluxe: 270 = the plain Jr.
+  // Cheeseburger's panel; full recipe 330 = ingredients 331). Use the full-recipe panel, still Wendy's own number.
+  const full = R[`${v.ext}|*`];
+  if (isConflict(pub, sum) && full && !isConflict(full.calories, sum)) {
+    v.nutrition = svc(full); v.nutritionFrom = `full recipe (Wendy's standard-recipe number ${pub} is stale)`;
+    conflicts.push({ item: item.name, variant, what: "calories: published total vs the sum of its recipe's ingredients",
+      a: { source: "nutrition service, standard recipe", value: pub }, b: { source: "nutrition service, full listed recipe", value: full.calories },
+      parts: parts.map(c => `${c.name} ${c.unit.calories}`), kept: `full listed recipe (${full.calories}); ingredients sum to ${sum}`,
+      why: "Wendy's own service gives the full recipe and every 'without X' value about 60 cal above the standard number, which copies the plain Jr. Cheeseburger" });
+    continue;
+  }
   if (isConflict(pub, sum)) conflicts.push({ item: item.name, variant, what: "calories: published total vs the sum of its recipe's ingredients",
     a: { source: "nutrition service, standard recipe", value: pub }, b: { source: "nutrition service, each ingredient's own value, summed", value: sum },
     parts: parts.map(c => `${c.name} ${c.unit.calories}`), kept: "published total",

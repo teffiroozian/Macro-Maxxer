@@ -19,7 +19,7 @@ Evidence retrieved 2026-12-04T01:27:24.846Z. National menu on order.wendys.com; 
 
 ## Conflicts (over 10% or 50 cal)
 
-- **Jr. Cheeseburger Deluxe**, calories: published total vs the sum of its recipe's ingredients: nutrition service, standard recipe 270 vs nutrition service, each ingredient's own value, summed 331. Kept: published total. Parts: American Cheese Slice 39.3, Ketchup 6.8, Mayonnaise 51.8, Sweet Onion 1, Crinkle Cut Pickles 0.6, Tomato 3.9, Mustard 2.8, Lettuce 1.6, Sandwich Bun 113.3, Jr. Hamburger Patty 109.9.
+- **Jr. Cheeseburger Deluxe**, calories: published total vs the sum of its recipe's ingredients: nutrition service, standard recipe 270 vs nutrition service, full listed recipe 330. Kept: full listed recipe (330); ingredients sum to 331. Parts: American Cheese Slice 39.3, Ketchup 6.8, Mayonnaise 51.8, Sweet Onion 1, Crinkle Cut Pickles 0.6, Tomato 3.9, Mustard 2.8, Lettuce 1.6, Sandwich Bun 113.3, Jr. Hamburger Patty 109.9.
 
 ## Smaller differences (published total vs sum of listed ingredients)
 

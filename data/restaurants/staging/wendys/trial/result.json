@@ -1,6 +1,6 @@
 {
   "restaurant": "wendys",
-  "generatedAt": "2026-12-05T06:15:10.504Z",
+  "generatedAt": "2026-12-05T06:26:07.436Z",
   "evidenceRetrievedAt": "2026-12-04T01:27:24.846Z",
   "sources": [
     {
@@ -67,8 +67,8 @@
         "value": 270
       },
       "b": {
-        "source": "nutrition service, each ingredient's own value, summed",
-        "value": 331
+        "source": "nutrition service, full listed recipe",
+        "value": 330
       },
       "parts": [
         "American Cheese Slice 39.3",
@@ -82,8 +82,8 @@
         "Sandwich Bun 113.3",
         "Jr. Hamburger Patty 109.9"
       ],
-      "kept": "published total",
-      "why": "the published number is what Wendy's shows; edits still move the total by each ingredient's own value"
+      "kept": "full listed recipe (330); ingredients sum to 331",
+      "why": "Wendy's own service gives the full recipe and every 'without X' value about 60 cal above the standard number, which copies the plain Jr. Cheeseburger"
     }
   ],
   "minorDiffs": [
@@ -1322,7 +1322,7 @@
           "missing": [],
           "numbers": {
             "calories": {
-              "value": 270,
+              "value": 330,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
@@ -1334,19 +1334,19 @@
               "source": "wendys-nutrition-service"
             },
             "carbs": {
-              "value": 24,
+              "value": 26,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
             },
             "totalFat": {
-              "value": 13,
+              "value": 19,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
             },
             "satFat": {
-              "value": 6,
+              "value": 7,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
@@ -1358,13 +1358,13 @@
               "source": "wendys-nutrition-service"
             },
             "cholesterol": {
-              "value": 35,
+              "value": 45,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
             },
             "sodium": {
-              "value": 570,
+              "value": 710,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
@@ -1376,7 +1376,7 @@
               "source": "wendys-nutrition-service"
             },
             "sugars": {
-              "value": 5,
+              "value": 6,
               "level": "L2",
               "method": "published",
               "source": "wendys-nutrition-service"
