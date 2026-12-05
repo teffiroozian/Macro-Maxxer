@@ -102,3 +102,63 @@ export function stage(restaurant) {
   writeFileSync(path, JSON.stringify({ version: 1, restaurants: [...previous, restaurant] }, null, 2) + "\n");
   return [...previous, restaurant].map(r => r.entry.id);
 }
+
+// ---- Shared by every reader (moved here so each restaurant does not repeat them).
+
+// Two published numbers for the same thing: "match" (equal, or within label rounding of each other), "close" (differ
+// but not a conflict: the higher-ranked source is kept silently) or "conflict" (over 10% or over 50 cal: listed for review).
+export function compareCalories(a, b) {
+  if (!known(a) || !known(b)) return "missing";
+  if (a === b || Math.abs(a - b) <= calorieStep(Math.max(a, b))) return "match";
+  return isConflict(a, b) ? "conflict" : "close";
+}
+
+// Portion rule for ingredient edits (Tef): Light/Easy is about half of Regular, Extra is at least Regular.
+// Returns how to use the restaurant's Light number: "published" (half, within 2% or 1 cal), "calculated" (exactly 0 or
+// exactly double: data-entry error, use half of Regular, see docs/rules/easy-portion-correction.md) or "held" (anything
+// else: not shown, listed for review). Extra: "published" when >= Regular, else "held".
+export function lightRule(regularCal, lightCal) {
+  if (!known(regularCal) || !known(lightCal)) return "missing";
+  if (Math.abs(lightCal - regularCal / 2) <= Math.max(1, 0.02 * regularCal)) return "published";
+  if (regularCal > 0 && (lightCal === 0 || Math.abs(lightCal / regularCal - 2) < 0.02)) return "calculated";
+  return "held";
+}
+export const extraRule = (regularCal, extraCal) => !known(regularCal) || !known(extraCal) ? "missing" : extraCal >= regularCal ? "published" : "held";
+// A panel scaled by k (null stays null), and the difference of two panels (null when either is null).
+export const scale = (n, k) => Object.fromEntries(NUTRIENTS.map(x => [x, known(n?.[x]) ? round2(n[x] * k) : null]));
+export const minus = (a, b) => Object.fromEntries(NUTRIENTS.map(x => [x, known(a?.[x]) && known(b?.[x]) ? round2(a[x] - b[x]) : null]));
+// Sum of panels: a nutrient is known only when every part has it.
+export const sumPanels = (parts) => Object.fromEntries(NUTRIENTS.map(k => [k, parts.every(p => known(p?.[k])) ? round2(parts.reduce((a, p) => a + p[k], 0)) : null]));
+
+// Built-in check, every run: a bundle's card total equals the picker's total for its default picks.
+export function bundleTotalErrors(menuItems) {
+  const byId = new Map(menuItems.map(i => [i.id, i])), errors = [];
+  for (const r of menuItems.filter(i => i.bundle)) {
+    let sum = 0;
+    for (const s of r.bundle.slots) {
+      const pick = s.kind === "fixed" ? s.options[0] : s.options.find(o => o.itemId === s.defaultItemIds[0]);
+      const target = byId.get(pick.itemId);
+      const vid = pick.variantId ?? pick.variantIds?.[0];
+      sum += (vid ? target.variants.find(v => v.id === vid).nutrition : target.nutrition).calories * (s.quantity ?? 1);
+    }
+    if (round2(sum) !== r.nutrition.calories) errors.push(`${r.name}: card ${r.nutrition.calories} vs picker ${sum}`);
+  }
+  return errors;
+}
+
+// Built-in check, every run: each ingredient record's Light/Extra deltas are the ones the reader derived from the source
+// (expect(record) returns { light, extra } calorie deltas, or null to skip), and Extra never takes calories away.
+export function portionErrors(ingredientRecords, expect) {
+  const errors = [];
+  for (const g of ingredientRecords) {
+    const d = g.nutritionDeltaByCount, want = expect(g);
+    if (!want) continue;
+    if (known(want.light) && Math.abs((d[0.5]?.calories ?? NaN) - want.light) > 0.011) errors.push(`${g.id}: Light ${d[0.5]?.calories} is not the source's ${want.light}`);
+    if (known(want.extra) && Math.abs((d[2]?.calories ?? NaN) - want.extra) > 0.011) errors.push(`${g.id}: Extra ${d[2]?.calories} is not the source's ${want.extra}`);
+    if (d[2] && d[1] === undefined && d[2].calories < 0) errors.push(`${g.id}: Extra below regular`);
+  }
+  return errors;
+}
+
+// Completeness tally for the review's score line.
+export const scoreOf = (rows) => Object.fromEntries(["full", "partial", "calories-only", "none"].map(t => [t, rows.filter(v => v.completeness === t).length]));

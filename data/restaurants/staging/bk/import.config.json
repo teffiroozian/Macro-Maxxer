@@ -1,0 +1,215 @@
+{
+  "id": "bk",
+  "name": "Burger King",
+  "sources": {
+    "pdf": {
+      "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf",
+      "linkedFrom": "https://www.bk.com/allergens (redirects to the allergen PDF in the same folder of BK's file host; bk.com links no nutrition PDF)",
+      "namesFromRenderedPage": {
+        "etag": "1d7a32542c8317f4e96f18adea67530e",
+        "note": "pdf.js finds no text for these cells (a font without a text map). Read from the page rendered by pdf.js. Keys: p<page>:<row baseline y>.",
+        "rows": {
+          "p1:481": "BACON KING™ Sandwich",
+          "p1:470": "RODEO® KING™ Sandwich",
+          "p1:458": "Single Quarter Pound KING™ Sandwich",
+          "p1:447": "Double Quarter Pound KING™ Sandwich",
+          "p1:436": "Single STACKER KING™",
+          "p1:424": "Double STACKER KING™",
+          "p1:413": "IMPOSSIBLE™ WHOPPER® Sandwich**",
+          "p1:185": "BIG FISH™ Sandwich",
+          "p2:253": "HERSHEY'S® Chocolate Sundae",
+          "p2:208": "HERSHEY'S® Chocolate Shake",
+          "p3:620": "Egg & Cheese Croissan'wich® Sandwich",
+          "p3:609": "Sausage, Egg & Cheese Croissan'wich® Sandwich",
+          "p3:598": "Ham, Egg & Cheese Croissan'wich® Sandwich",
+          "p3:587": "Bacon, Egg & Cheese Croissan'wich® Sandwich",
+          "p3:574": "Fully Loaded Croissan'wich® Sandwich",
+          "p3:563": "Double Croissan'wich® with Sausage & Bacon Sandwich",
+          "p3:551": "Double Croissan'wich® with Double Sausage Sandwich",
+          "p3:540": "Double Croissan'wich® with Ham & Sausage Sandwich",
+          "p3:477": "EGG-NORMOUS BURRITO™"
+        },
+        "groups": [
+          {
+            "page": 2,
+            "yFrom": 445,
+            "yTo": 300,
+            "section": "KING JR™ MEALS"
+          },
+          {
+            "page": 4,
+            "yFrom": 615,
+            "yTo": 575,
+            "heading": "Coca Cola classic®"
+          },
+          {
+            "page": 4,
+            "yFrom": 560,
+            "yTo": 520,
+            "heading": "Diet Coke®"
+          },
+          {
+            "page": 4,
+            "yFrom": 507,
+            "yTo": 467,
+            "heading": "Sprite®"
+          },
+          {
+            "page": 4,
+            "yFrom": 453,
+            "yTo": 413,
+            "heading": "Dr. Pepper®"
+          },
+          {
+            "page": 4,
+            "yFrom": 399,
+            "yTo": 359,
+            "heading": "Barq's® Root Beer"
+          },
+          {
+            "page": 4,
+            "yFrom": 345,
+            "yTo": 305,
+            "heading": "Cherry Coke®"
+          },
+          {
+            "page": 4,
+            "yFrom": 291,
+            "yTo": 251,
+            "heading": "Fanta® Orange"
+          },
+          {
+            "page": 4,
+            "yFrom": 237,
+            "yTo": 197,
+            "heading": "Hi-C® Fruit Punch"
+          }
+        ]
+      }
+    }
+  },
+  "sampledStore": {
+    "search": "Miami, FL",
+    "note": "bk.com shows no menu until a store is picked. The capture searches the store locator and takes the first result (store 9866, 10 S.W. 8th Street, Miami, FL on 2026-12-05), pickup."
+  },
+  "reader": "bk-store-menu",
+  "sourceType": "bk.com ordering site (store app menu) + bk.com/nutrition, cross-checked against BK's US nutrition PDF (Nov 2022)",
+  "evidence": {
+    "storeMenu": "evidence/store-menu.json",
+    "explorer": "evidence/nutrition-explorer.json",
+    "pdf": "evidence/pdf-rows.json"
+  },
+  "categoryMap": {
+    "Digital Exclusives": null,
+    "Burgers for Breakfast": null,
+    "Breakfast Meals": null,
+    "Breakfast Sandwiches": "Breakfast",
+    "Burritos": "Breakfast",
+    "Breakfast Sides": "Breakfast",
+    "Bundle Deals": null,
+    "Drinks & Coffee": "Drinks & Coffee",
+    "Sweets": "Sweets",
+    "Limited Time Only": null,
+    "Meals": null,
+    "Flame Grilled Burgers": "Burgers",
+    "Chicken & Fish": "Chicken & Fish",
+    "Sides": "Sides",
+    "King Jr. Kids Meals": null,
+    "Condiments": "Sauces & Condiments"
+  },
+  "categoryMapNote": "Keyed by bk.com section name. null = a section whose items live in another section (dedupe by BK entry id, first real section wins) or a section of meals/bundles handled below. Pickers under a section are one item; their sizes and versions are its variants.",
+  "bundleCategories": {
+    "King Jr. Kids Meals": "Kids' Meals",
+    "Meals": "Bundles",
+    "Breakfast Meals": "Bundles",
+    "Bundle Deals": "Bundles",
+    "Limited Time Only": "Bundles",
+    "Digital Exclusives": "Bundles",
+    "Flame Grilled Burgers": "Bundles",
+    "Chicken & Fish": "Bundles",
+    "Breakfast Sandwiches": "Bundles",
+    "Burritos": "Bundles",
+    "Burgers for Breakfast": "Bundles"
+  },
+  "nonFood": [
+    "Toy"
+  ],
+  "nonFoodNote": "0-cal merchandise and toys: never shown, never counted. Also anything BK marks NON_FOOD that has no calories.",
+  "combos": {
+    "attachRule": "A BK combo made of 'Main Item' (one item) + a sides slot + a drinks slot becomes 'Make it a combo' on that item, its Small/Medium/Large sizes merged. Every other combo (two mains, kids' meals, Duo/Trio, Mix n' Match) is a bundle.",
+    "defaultDrink": "Coca-Cola",
+    "sizeNote": "BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default."
+  },
+  "portionNote": "BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.",
+  "pdf": {
+    "match": {
+      "Bacon & Cheese WHOPPER® Sandwich": "Whopper with Bacon & Cheese",
+      "Classic Royal Crispy Chicken Sandwich": "Royal Crispy Chicken",
+      "Chicken Nuggets- 4pc": "4 Pc. Chicken Nuggets",
+      "Chicken Nuggets- 6pc": "6 Pc. Chicken Nuggets",
+      "Chicken Nuggets- 10pc": "10 Pc. Chicken Nuggets",
+      "Chicken Nuggets- 20pc": "20 Pc. Chicken Nuggets",
+      "Chicken Jr.": "Chicken Jr.",
+      "Spicy Chicken Jr.": "Spicy Chicken Jr.",
+      "Mott's® Natural Applesauce": "Mott's® Applesauce",
+      "Fat FREE Milk (8 fl oz)": "Fat Free Milk",
+      "1% Low Fat Chocolate Milk (8 fl oz)": "Chocolate Milk",
+      "OREO® Cookie Shake": "Classic Oreo® Shake",
+      "OREO® Cookie Chocolate Shake": "Chocolate Oreo® Shake",
+      "HERSHEY'S® Chocolate Shake": "Chocolate Shake",
+      "HERSHEY'S® Chocolate Sundae": "HERSHEY'S® Sundae",
+      "Chocolate Chip Cookies (each)": "Chocolate Chip Cookie",
+      "Double Croissan'wich® with Double Sausage Sandwich": "Double Sausage, Egg, & Cheese Croissan'wich",
+      "Double Croissan'wich® with Sausage & Bacon Sandwich": "Bacon, Sausage, Egg, & Cheese Croissan'wich",
+      "Pancake and Sausage platter": "Pancake & Sausage Platter",
+      "French Toast Sticks (3 piece) w/o Syrup": "3 Pc. French Toast Sticks",
+      "French Toast Sticks (5 piece) w/o Syrup": "5 Pc. French Toast Sticks",
+      "Mayonnaise (Packet)": "Mayo Packet",
+      "Strawberry or Grape Jam (packet)": "Strawberry Jelly Packet",
+      "Breakfast Syrup (1 oz)": "Syrup Packet",
+      "Barbecue Dipping Sauce (1 oz)": "BBQ Sauce",
+      "Ranch Dipping Sauce (1 oz)": "Hidden Valley™ Ranch Dipping Sauce",
+      "Buffalo Dipping Sauce (1 oz)": "Buffalo Sauce",
+      "Zesty Onion Ring Dipping Sauce (1 oz)": "Zesty Sauce",
+      "Honey Mustard Dipping Sauce (1oz)": "Honey Mustard Sauce",
+      "Simply Orange Juice® - 11.5 oz.": "Simply® Orange Juice"
+    },
+    "gone": {
+      "Chicken Fries - 9 pc.": "bk.com sells Chicken Fries as 4, 8 and 12 pc.; no 9 pc.",
+      "American Cheese (2 Slices)": "an add-on on bk.com (cheese on sandwiches), not sold alone",
+      "Capri Sun® 100% Apple Juice (6 fl oz)": "not on bk.com's menu today; kids' meals offer Honest Kids® Apple Juice Drink"
+    },
+    "notCompared": [
+      "fl oz$",
+      "^Frozen Coke",
+      "^BK® Café"
+    ],
+    "notComparedNote": "Fountain drinks and coffee are listed by cup size in fl oz; bk.com sells Value/Small/Medium/Large without the fl oz, so a size cannot be matched without guessing.",
+    "matchNote": "PDF row name -> the store menu's item name, where the two name the same thing differently. Rows not listed match by name."
+  },
+  "app": {
+    "brand": "Burger King",
+    "nutritionPage": "https://www.bk.com/nutrition",
+    "storeUrl": "https://www.bk.com/menu",
+    "storeLabel": "Burger King store 9866, 10 S.W. 8th Street, Miami, FL (pickup). Menu and nutrition from bk.com for that store",
+    "categoryOrder": [
+      "Burgers",
+      "Chicken & Fish",
+      "Sides",
+      "Breakfast",
+      "Drinks & Coffee",
+      "Sweets",
+      "Sauces & Condiments",
+      "Kids' Meals",
+      "Bundles"
+    ],
+    "showPartial": true,
+    "ingredientEdits": true
+  },
+  "deeperSources": [
+    "bk.com store app menu (use1-prod-bk-menu.rbictg.com/store/<id>-app-menu.json)",
+    "bk.com/nutrition (Nutrition Explorer)",
+    "BK app"
+  ],
+  "mainDaypart": "Main Menu"
+}
