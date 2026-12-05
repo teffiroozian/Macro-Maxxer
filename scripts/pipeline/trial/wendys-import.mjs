@@ -440,7 +440,7 @@ const restaurant = {
     isMacroFriendly: false, nutritionSourceUrl: cfg.app.nutritionPage,
     nutritionSourceAttribution: `${cfg.name} online ordering menu and Wendy's own nutrition service (the numbers its menu shows). Trial import, not published.`,
     lastUpdated: itemsEv.retrievedAt, description: "Trial import: full nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published." },
-  menu: { hasBuildYourOwn: false, items: menuItems, ingredients: ingredientRecords, addonGroups: {}, customizationRules: { ingredientCategories: editRules } },
+  menu: { hasBuildYourOwn: false, items: menuItems, ingredients: ingredientRecords, addonGroups: {}, customizationRules: { ingredientCategories: editRules }, categoryOrder: order },
   registry: { restaurantId: cfg.id, version: 1, entries },
   reviewSha256: createHash("sha256").update(JSON.stringify(resultItems)).digest("hex"),
   sampledLocation: { kind: "public_menu", label: cfg.app.storeLabel, locationUrl: cfg.app.storeUrl, menuUrl: cfg.app.storeUrl },
