@@ -85,3 +85,27 @@ test("add-ons Wendy's offers as Light/Regular/Extra keep all three (Extra = doub
   const labels = getCustomizationLabels(conf({ [mustard.id]: 2 }).customizations);
   assert.equal(getSelectedIngredientCountsFromCustomizations(ing, labels)[mustard.id], 2);
 });
+
+test("click-through: every Wendy's item, size and edit gives a real total and a cart label that reads back", async () => {
+  const { portionOptions, hasEasyPortion } = await import("../components/native/item/nativeItemModel.ts");
+  const problems = [];
+  for (const item of menu.items.filter(i => !i.sourceOnly && !i.hidden && !i.bundle)) {
+    for (const v of item.variants ?? [{ id: undefined, nutrition: item.nutrition }]) {
+      const { ing, conf } = setup(item, v.id);
+      const base = conf({}).nutrition.calories;
+      if (Math.abs(base - v.nutrition.calories) > 10) problems.push(`${item.name} ${v.label ?? ""}: page ${base} vs card ${v.nutrition.calories}`);
+      const tabs = ((v.id && item.customizationByVariantId?.[v.id]) || item.customization)?.ingredientCategories ?? [];
+      const editable = ing.filter(g => tabs.some(t => t.ingredients.includes(g.id)));
+      const labels = editable.map(g => g.label);
+      labels.forEach((l, i) => labels.indexOf(l) !== i && problems.push(`${item.name}: two edits read "${l}"`));
+      for (const g of editable) for (const c of hasEasyPortion(g) ? portionOptions(g).map(o => o.count) : [0, 1, ...(g.maxQuantity >= 2 ? [2] : [])]) {
+        const picked = conf({ [g.id]: c });
+        if (!Number.isFinite(picked.nutrition.calories) || picked.nutrition.calories < 0) problems.push(`${item.name} ${g.label}=${c}: ${picked.nutrition.calories}`);
+        if (c === g.defaultCount) continue;
+        const back = getSelectedIngredientCountsFromCustomizations(ing, getCustomizationLabels(picked.customizations))[g.id] ?? g.defaultCount;
+        if (back !== c) problems.push(`${item.name} ${g.label}=${c}: cart reads back ${back}`);
+      }
+    }
+  }
+  assert.deepEqual(problems, []);
+});
