@@ -1801,6 +1801,10 @@ export default function ItemRouteModal({
         const changeComboType = (next: "just-item" | "combo-meal") => {
             setComboType(next);
             if (next !== "combo-meal" || comboType === "combo-meal") return;
+            // A side whose own default size is not a combo size (Wendy's Junior fries) starts on the combo's first size.
+            if (selectedComboSide && !selectedComboSide.variants?.some((v) => v.id === selectedComboSideVariantId)) {
+                setSelectedComboSideVariantId(getDefaultVariantId(selectedComboSide));
+            }
             const calories = (drink: MenuItem) =>
                 resolveMenuItemVariantNutrition(drink, drink.variants?.find((v) => v.id === getDefaultVariantId(drink))).calories;
             const lightest = comboDrinks
