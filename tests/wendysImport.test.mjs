@@ -109,3 +109,11 @@ test("click-through: every Wendy's item, size and edit gives a real total and a 
   }
   assert.deepEqual(problems, []);
 });
+
+test("Jr. Cheeseburger Deluxe uses Wendy's full-recipe 330, not the stale 270; no mayo is Wendy's 280", () => {
+  const item = byName("Jr. Cheeseburger Deluxe");
+  const { ing, conf } = setup(item);
+  assert.equal(conf({}).nutrition.calories, 330);
+  const mayo = ing.find(i => i.label === "Mayonnaise");
+  assert.ok(Math.abs(conf({ [mayo.id]: 0 }).nutrition.calories - 280) <= 5);
+});

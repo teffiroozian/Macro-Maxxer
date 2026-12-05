@@ -70294,16 +70294,16 @@
               }
             ],
             "nutrition": {
-              "calories": 270,
+              "calories": 330,
               "protein": 15,
-              "carbs": 24,
-              "totalFat": 13,
-              "satFat": 6,
+              "carbs": 26,
+              "totalFat": 19,
+              "satFat": 7,
               "transFat": 0.5,
-              "cholesterol": 35,
-              "sodium": 570,
+              "cholesterol": 45,
+              "sodium": 710,
               "fiber": 1,
-              "sugars": 5
+              "sugars": 6
             },
             "defaultOrder": 10,
             "source": {
@@ -162446,7 +162446,7 @@
           }
         ]
       },
-      "reviewSha256": "b6d0f984e592cc7b5bfeacd93852397c73ff5d6141113d924bb546685f715014",
+      "reviewSha256": "6f98cc0f32a88ea4114dd756aa9ed249a2c9c415660d250b3f3ce8e7c77500cc",
       "sampledLocation": {
         "kind": "public_menu",
         "label": "Wendy's national online menu (no store selected). Menu and nutrition from order.wendys.com, not live store inventory",
