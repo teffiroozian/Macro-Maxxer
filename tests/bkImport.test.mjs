@@ -1,0 +1,105 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+
+// BK is only in the staged catalog, so this file runs as the staged preview.
+process.env.NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW = "staged";
+
+const { getImportedRestaurant } = await import("../lib/restaurantImports/catalog.ts");
+const { resolvePanelIngredients } = await import("../lib/itemDetails/ingredientResolution.ts");
+const { resolveStandardItemConfiguration } = await import("../lib/cart/standardItemConfiguration.ts");
+const { resolveComboSideOptions, resolveComboDrinkOptions, resolveComboMealConfig } = await import("../lib/comboMeals.ts");
+const { calculateFullComboNutritionTotals } = await import("../lib/menuItemCard/totals.ts");
+const { getSelectedIngredientCountsFromCustomizations } = await import("../lib/menuItemCard/ingredientCountCustomization.ts");
+const { getCustomizationLabels } = await import("../lib/cart/customizationLabels.ts");
+const { resolveBundleSlots, defaultBundleSelection, bundleTotal } = await import("../lib/bundles.ts");
+const { portionOptions, hasEasyPortion } = await import("../components/native/item/nativeItemModel.ts");
+
+const bk = getImportedRestaurant("bk");
+const menu = bk.menu;
+const byName = n => menu.items.find(i => i.name === n);
+const setup = (item, vid) => {
+  const ing = resolvePanelIngredients(item, menu.ingredients, {}, menu.items, item.variants, vid, menu.customizationRules);
+  const conf = (counts) => resolveStandardItemConfiguration({ item, variants: item.variants, selectedVariantId: vid, defaultVariantId: item.defaultVariantId, resolvedIngredients: ing, selectedIngredientCounts: counts, selectedAddons: {}, selectedSauceCounts: {}, comboSides: [], comboDrinks: [], isComboEligibleCategory: false, comboType: "none" });
+  return { ing, conf };
+};
+
+test("BK opens in the staged preview with its own section order", async () => {
+  assert.ok(bk, "bk is in the staged catalog");
+  const { createRestaurantMenu, groupRows, menuRows, defaultView } = await import("../lib/native/restaurantMenu.ts");
+  const restaurantMenu = createRestaurantMenu("bk", menu.items);
+  const view = defaultView(restaurantMenu);
+  const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-04T12:00:00"));
+  assert.deepEqual(groups.map(g => g.title), menu.categoryOrder);
+  assert.ok(groups[0].rows.some(r => r.name === "Whopper"), "Whopper is under Burgers");
+});
+
+test("Mello Yello Zero is left out (bk.com lists 190 cal for a zero-calorie drink)", () => {
+  assert.equal(byName("Mello Yello Zero"), undefined);
+  assert.ok(!JSON.stringify(menu).includes("bk-mello-yello-zero"));
+});
+
+test("Whopper: Make it a combo with fries and a Coca-Cola by default", () => {
+  const item = byName("Whopper");
+  assert.equal(item.nutrition.calories, 710);
+  const config = resolveComboMealConfig("bk", item, menu.items);
+  const sides = resolveComboSideOptions("bk", item, menu.items);
+  const drinks = resolveComboDrinkOptions("bk", item, menu.items);
+  const side = sides.find(s => s.id === config.defaultSideId), drink = drinks.find(d => d.id === config.defaultDrinkId);
+  assert.equal(side?.name, "French Fries");
+  assert.equal(drink?.name, "Coca-Cola");
+  assert.ok(sides.length >= 5 && drinks.length >= 20, "choices offered");
+  assert.ok(!drinks.some(d => d.name === "Mello Yello Zero"));
+  const sideVariant = side.variants[0], drinkVariant = drink.variants[0];
+  const total = calculateFullComboNutritionTotals({ isComboEligibleCategory: true, comboType: "combo-meal", selectedComboSide: side, selectedComboSideVariant: sideVariant, selectedComboDrink: drink, selectedComboDrinkVariant: drinkVariant });
+  assert.equal(total.calories, sideVariant.nutrition.calories + drinkVariant.nutrition.calories);
+});
+
+test("Whopper: Mayo Easy / Extra use BK's own numbers and read back from the cart", () => {
+  const item = byName("Whopper");
+  const { ing, conf } = setup(item);
+  const mayo = ing.find(i => i.label === "Mayo");
+  assert.ok(hasEasyPortion(mayo));
+  assert.deepEqual(portionOptions(mayo).map(o => o.label), ["None", "Easy", "Regular", "Extra"]);
+  assert.equal(conf({}).nutrition.calories, 710);
+  const at = c => conf({ [mayo.id]: c });
+  assert.equal(at(0.5).nutrition.calories, 710 - 79);
+  assert.equal(at(2).nutrition.calories, 710 + 78); // BK's Extra is 1.5x a Regular sauce
+  assert.equal(at(0).nutrition.calories, 710 - 158);
+  for (const [c, label] of [[0.5, "Mayo: Easy"], [2, "Mayo: Extra"]]) {
+    const labels = getCustomizationLabels(at(c).customizations);
+    assert.deepEqual(labels, [label]);
+    assert.equal(getSelectedIngredientCountsFromCustomizations(ing, labels)[mayo.id], c);
+  }
+});
+
+test("bundles: card total = default picks in the picker", () => {
+  const bundles = menu.items.filter(i => i.bundle);
+  assert.ok(bundles.length >= 10);
+  for (const b of bundles) {
+    const slots = resolveBundleSlots(b.bundle, menu.items);
+    assert.equal(bundleTotal(slots, defaultBundleSelection(b.bundle.slots)).calories, b.nutrition.calories, b.name);
+  }
+});
+
+test("click-through: every BK item, size and edit gives a real total and a cart label that reads back", () => {
+  const problems = [];
+  for (const item of menu.items.filter(i => !i.sourceOnly && !i.hidden && !i.bundle)) {
+    for (const v of item.variants ?? [{ id: undefined, nutrition: item.nutrition }]) {
+      const { ing, conf } = setup(item, v.id);
+      const base = conf({}).nutrition.calories;
+      if (Math.abs(base - v.nutrition.calories) > 10) problems.push(`${item.name} ${v.label ?? ""}: page ${base} vs card ${v.nutrition.calories}`);
+      const tabs = ((v.id && item.customizationByVariantId?.[v.id]) || item.customization)?.ingredientCategories ?? [];
+      const editable = ing.filter(g => tabs.some(t => t.ingredients.includes(g.id)));
+      const labels = editable.map(g => g.label);
+      labels.forEach((l, i) => labels.indexOf(l) !== i && problems.push(`${item.name}: two edits read "${l}"`));
+      for (const g of editable) for (const c of hasEasyPortion(g) ? portionOptions(g).map(o => o.count) : [0, 1, ...(g.maxQuantity >= 2 ? [2] : [])]) {
+        const picked = conf({ [g.id]: c });
+        if (!Number.isFinite(picked.nutrition.calories) || picked.nutrition.calories < 0) problems.push(`${item.name} ${g.label}=${c}: ${picked.nutrition.calories}`);
+        if (c === g.defaultCount) continue;
+        const back = getSelectedIngredientCountsFromCustomizations(ing, getCustomizationLabels(picked.customizations))[g.id] ?? g.defaultCount;
+        if (back !== c) problems.push(`${item.name} ${g.label}=${c}: cart reads back ${back}`);
+      }
+    }
+  }
+  assert.deepEqual(problems, []);
+});
