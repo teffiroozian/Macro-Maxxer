@@ -701,8 +701,13 @@ if (cfg.app) {
         return keep === o;
       });
       const refs = options.map(o => o.ref);
-      const strip = ({ itemId, variantId, variantIds, exact, exactByVariant }) => ({ itemId, ...(variantIds ? { variantIds } : variantId ? { variantId } : {}),
-        ...(variantIds ? (exactByVariant ? { exactCaloriesByVariantId: exactByVariant } : {}) : exact !== undefined ? { exactCalories: exact } : {}) });
+      // An option on an item with versions always lists them as variantIds (the app keys each as itemId::variantId),
+      // even when the page offers just one version (the party pack's Soft Taco is the beef one). Fixed slots excepted.
+      const strip = ({ itemId, variantId, variantIds, exact, exactByVariant }) => {
+        const ids = variantIds ?? (variantId ? [variantId] : null);
+        const byVariant = exactByVariant ?? (variantId && exact !== undefined ? { [variantId]: exact } : null);
+        return { itemId, ...(ids ? { variantIds: ids, ...(byVariant ? { exactCaloriesByVariantId: byVariant } : {}) } : exact !== undefined ? { exactCalories: exact } : {}) };
+      };
       const isSide = g.swaps.some(w => sideNames.has(tokens(w[1]))) || (g.sauce && sideNames.size > 0);
       const id = `s${i + 1}`;
       if (isSide) return { id, label: "Add-ons", kind: "addon", options: refs.map(strip), maxPerOption: count };
@@ -710,7 +715,9 @@ if (cfg.app) {
         // A combo drink is optional; like the combo switch, start on the lowest-calorie drink.
         ?? (g.drink && count === 1 && Number(g.min) === 0 ? [...refs].sort((a, b) => a.calories - b.calories)[0] : null);
       const label = g.drink ? (count > 1 ? "Drinks" : "Drink") : (defRef?.name ?? refs[0]?.name ?? "Choice") + nth;
-      if (refs.length === 1 && !g.drink) return { id, label, kind: "fixed", quantity: count, options: refs.map(strip) };
+      // A fixed slot is selected by plain item id in the app, so it keeps one variantId.
+      const stripFixed = ({ itemId, variantId, exact }) => ({ itemId, ...(variantId ? { variantId } : {}), ...(exact !== undefined ? { exactCalories: exact } : {}) });
+      if (refs.length === 1 && !g.drink) return { id, label, kind: "fixed", quantity: count, options: refs.map(stripFixed) };
       if (count === 1) return { id, label, kind: "choice", options: refs.map(strip), ...(defRef ? { defaultItemIds: [defRef.itemId] } : {}) };
       if (whole) return { id, label, kind: "group", quantity: count, options: refs.map(strip), ...(defRef ? { defaultItemIds: [defRef.itemId] } : {}) };
       return { id, label, kind: "mix", quantity: count, options: refs.map(strip), ...(defRef ? { defaultItemIds: Array(count).fill(defRef.itemId) } : {}) };

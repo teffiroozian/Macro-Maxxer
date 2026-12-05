@@ -3731,13 +3731,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -3753,8 +3761,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-20-fl-oz",
-                  "exactCalories": 250
+                  "variantIds": [
+                    "tacobell-pepsi-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-20-fl-oz": 250
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -3762,13 +3774,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -3776,38 +3796,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz",
-                  "exactCalories": 10
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz": 10
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-dr-pepper-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-mug-root-beer-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-starry-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz",
-                  "exactCalories": 50
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz": 50
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz",
-                  "exactCalories": 110
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-20-fl-oz": 110
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -3839,53 +3887,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-20-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-20-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-20-oz",
-                  "exactCalories": 300
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-20-oz": 300
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz",
-                  "exactCalories": 330
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz": 330
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz",
-                  "exactCalories": 130
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz": 130
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -3905,8 +3993,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -3967,13 +4059,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -4620,28 +4720,48 @@
               "options": [
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -7350,13 +7470,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -7372,8 +7500,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -7381,13 +7513,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -7395,38 +7535,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -7458,53 +7626,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -7524,8 +7732,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -7914,13 +8126,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -7936,8 +8156,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -7945,13 +8169,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -7959,38 +8191,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -8022,53 +8282,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -8088,8 +8388,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -8140,13 +8444,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -8299,13 +8611,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -8321,8 +8641,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -8330,13 +8654,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -8344,38 +8676,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -8407,53 +8767,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -8473,8 +8873,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -8497,13 +8901,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -8594,13 +9006,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -8616,8 +9036,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -8625,13 +9049,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -8639,38 +9071,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -8702,53 +9162,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -8768,8 +9268,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -8788,13 +9292,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos-supreme",
@@ -8889,13 +9401,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -8911,8 +9431,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -8920,13 +9444,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -8934,38 +9466,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -8997,53 +9557,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -9063,8 +9663,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -9091,8 +9695,12 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco",
@@ -9100,8 +9708,12 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -9184,13 +9796,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -9206,8 +9826,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-30-fl-oz",
-                  "exactCalories": 380
+                  "variantIds": [
+                    "tacobell-pepsi-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-30-fl-oz": 380
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -9215,13 +9839,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mtn-dew-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -9229,38 +9861,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-30-fl-oz",
-                  "exactCalories": 410
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-30-fl-oz": 410
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz",
-                  "exactCalories": 15
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-30-fl-oz": 15
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-dr-pepper-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-30-fl-oz",
-                  "exactCalories": 360
+                  "variantIds": [
+                    "tacobell-mug-root-beer-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-30-fl-oz": 360
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-30-fl-oz",
-                  "exactCalories": 370
+                  "variantIds": [
+                    "tacobell-starry-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-30-fl-oz": 370
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-30-fl-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-30-fl-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-30-fl-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -9292,53 +9952,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-30oz",
-                  "exactCalories": 120
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-30oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-30oz": 120
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-30-fl-oz",
-                  "exactCalories": 420
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-30-fl-oz": 420
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-30-oz",
-                  "exactCalories": 430
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-30-oz": 430
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz",
-                  "exactCalories": 470
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-30-oz": 470
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-30-oz",
-                  "exactCalories": 170
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-30-oz": 170
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -9358,8 +10058,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -9390,13 +10094,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -9479,13 +10191,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -9501,8 +10221,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-20-fl-oz",
-                  "exactCalories": 250
+                  "variantIds": [
+                    "tacobell-pepsi-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-20-fl-oz": 250
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -9510,13 +10234,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -9524,38 +10256,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz",
-                  "exactCalories": 10
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz": 10
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-dr-pepper-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-mug-root-beer-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-starry-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz",
-                  "exactCalories": 50
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz": 50
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz",
-                  "exactCalories": 110
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-20-fl-oz": 110
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -9587,53 +10347,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-20-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-20-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-20-oz",
-                  "exactCalories": 300
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-20-oz": 300
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz",
-                  "exactCalories": 330
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz": 330
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz",
-                  "exactCalories": 130
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz": 130
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -9653,8 +10453,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -9715,13 +10519,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -9832,13 +10644,21 @@
               "options": [
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-freeze",
-                  "variantId": "tacobell-mtn-dew-baja-blast-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-wild-strawberry-freeze",
-                  "variantId": "tacobell-wild-strawberry-freeze-16-oz",
-                  "exactCalories": 150
+                  "variantIds": [
+                    "tacobell-wild-strawberry-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-wild-strawberry-freeze-16-oz": 150
+                  }
                 },
                 {
                   "itemId": "tacobell-strawberry-passionfruit-agua-refresca",
@@ -9854,8 +10674,12 @@
                 },
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-20-fl-oz",
-                  "exactCalories": 250
+                  "variantIds": [
+                    "tacobell-pepsi-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-20-fl-oz": 250
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -9863,13 +10687,21 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -9877,38 +10709,66 @@
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz",
-                  "exactCalories": 10
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz": 10
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-dr-pepper-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-mug-root-beer-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-starry-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz",
-                  "exactCalories": 50
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz": 50
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz",
-                  "exactCalories": 110
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-20-fl-oz": 110
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -9940,53 +10800,93 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-20-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-20-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz",
-                  "exactCalories": 190
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-freeze-16-oz": 190
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-blast-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz",
-                  "exactCalories": 460
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-blast-dirty-soda-30-oz": 460
+                  }
                 },
                 {
                   "itemId": "tacobell-dirty-soda-with-baja-blast-zero-sugar",
-                  "variantId": "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz",
-                  "exactCalories": 60
+                  "variantIds": [
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dirty-soda-with-baja-blast-zero-sugar-20-oz": 60
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-milk",
-                  "variantId": "tacobell-milk-federal-regional",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-milk-federal-regional"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-milk-federal-regional": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-pepsi-dirty-soda",
-                  "variantId": "tacobell-pepsi-dirty-soda-20-oz",
-                  "exactCalories": 300
+                  "variantIds": [
+                    "tacobell-pepsi-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-dirty-soda-20-oz": 300
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight-dirty-soda",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz",
-                  "exactCalories": 330
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-dirty-soda-20-oz": 330
+                  }
                 },
                 {
                   "itemId": "tacobell-tropicana-original-dirty-lemonade",
-                  "variantId": "tacobell-tropicana-original-dirty-lemonade-20-oz",
-                  "exactCalories": 130
+                  "variantIds": [
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-dirty-lemonade-20-oz": 130
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-freeze",
-                  "variantId": "tacobell-pineapple-freeze-16-oz",
-                  "exactCalories": 160
+                  "variantIds": [
+                    "tacobell-pineapple-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-freeze-16-oz": 160
+                  }
                 },
                 {
                   "itemId": "tacobell-pineapple-citrus-energy",
@@ -10006,8 +10906,12 @@
                 },
                 {
                   "itemId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze",
-                  "variantId": "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz",
-                  "exactCalories": 210
+                  "variantIds": [
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pineapple-dragonfruit-dream-refresca-freeze-16-oz": 210
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -10041,13 +10945,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -21557,8 +22469,12 @@
               "options": [
                 {
                   "itemId": "tacobell-pepsi",
-                  "variantId": "tacobell-pepsi-20-fl-oz",
-                  "exactCalories": 250
+                  "variantIds": [
+                    "tacobell-pepsi-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-20-fl-oz": 250
+                  }
                 },
                 {
                   "itemId": "tacobell-diet-pepsi",
@@ -21566,33 +22482,57 @@
                 },
                 {
                   "itemId": "tacobell-pepsi-zero-sugar",
-                  "variantId": "tacobell-pepsi-zero-sugar-16-fl-oz",
-                  "exactCalories": 0
+                  "variantIds": [
+                    "tacobell-pepsi-zero-sugar-16-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-pepsi-zero-sugar-16-fl-oz": 0
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew",
-                  "variantId": "tacobell-mtn-dew-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast",
-                  "variantId": "tacobell-mtn-dew-baja-blast-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-20-fl-oz": 280
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-baja-blast-zero-sugar",
-                  "variantId": "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz",
-                  "exactCalories": 10
+                  "variantIds": [
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mtn-dew-baja-blast-zero-sugar-20-fl-oz": 10
+                  }
                 },
                 {
                   "itemId": "tacobell-g2-gatorade-fruit-punch",
-                  "variantId": "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz",
-                  "exactCalories": 50
+                  "variantIds": [
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-g2-gatorade-fruit-punch-fruit-punch-20-fl-oz": 50
+                  }
                 },
                 {
                   "itemId": "tacobell-brisk-mango-fiesta",
-                  "variantId": "tacobell-brisk-mango-fiesta-20-fl-oz",
-                  "exactCalories": 110
+                  "variantIds": [
+                    "tacobell-brisk-mango-fiesta-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-brisk-mango-fiesta-20-fl-oz": 110
+                  }
                 },
                 {
                   "itemId": "tacobell-lipton-unsweetened-iced-tea",
@@ -21600,18 +22540,30 @@
                 },
                 {
                   "itemId": "tacobell-mug-root-beer",
-                  "variantId": "tacobell-mug-root-beer-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-mug-root-beer-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mug-root-beer-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-dr-pepper",
-                  "variantId": "tacobell-dr-pepper-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-dr-pepper-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-dr-pepper-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-starry",
-                  "variantId": "tacobell-starry-20-fl-oz",
-                  "exactCalories": 240
+                  "variantIds": [
+                    "tacobell-starry-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-starry-20-fl-oz": 240
+                  }
                 },
                 {
                   "itemId": "tacobell-mtn-dew-zero",
@@ -21619,13 +22571,21 @@
                 },
                 {
                   "itemId": "tacobell-tropicana-original-lemonade",
-                  "variantId": "tacobell-tropicana-original-lemonade-20-oz",
-                  "exactCalories": 80
+                  "variantIds": [
+                    "tacobell-tropicana-original-lemonade-20-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-tropicana-original-lemonade-20-oz": 80
+                  }
                 },
                 {
                   "itemId": "tacobell-mountain-dew-baja-midnight",
-                  "variantId": "tacobell-mountain-dew-baja-midnight-20-fl-oz",
-                  "exactCalories": 280
+                  "variantIds": [
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-mountain-dew-baja-midnight-20-fl-oz": 280
+                  }
                 }
               ]
             }
@@ -22219,13 +23179,21 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-nacho-cheese-doritos-locos-tacos",
@@ -22332,8 +23300,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco",
@@ -22352,8 +23324,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco",
@@ -22440,8 +23416,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco-supreme",
@@ -22460,8 +23440,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco-supreme",
@@ -22548,8 +23532,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco",
@@ -22568,8 +23556,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco",
@@ -22741,8 +23733,12 @@
                 },
                 {
                   "itemId": "tacobell-soft-taco",
-                  "variantId": "tacobell-soft-taco-beef",
-                  "exactCalories": 183.1
+                  "variantIds": [
+                    "tacobell-soft-taco-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-beef": 183.1
+                  }
                 }
               ],
               "defaultItemIds": [
@@ -22837,8 +23833,12 @@
               "options": [
                 {
                   "itemId": "tacobell-soft-taco-supreme",
-                  "variantId": "tacobell-soft-taco-supreme-beef",
-                  "exactCalories": 203.92
+                  "variantIds": [
+                    "tacobell-soft-taco-supreme-beef"
+                  ],
+                  "exactCaloriesByVariantId": {
+                    "tacobell-soft-taco-supreme-beef": 203.92
+                  }
                 },
                 {
                   "itemId": "tacobell-crunchy-taco-supreme",
