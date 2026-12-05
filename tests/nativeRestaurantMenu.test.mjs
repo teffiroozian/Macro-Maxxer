@@ -6,7 +6,7 @@ import { getDefaultMenuItemNutrition } from "../lib/nutrition.ts";
 import { getRestaurantData } from "../lib/restaurants.ts";
 import {
   applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreGoals, featuredPicks, filterChips, groupRows, isNarrowed,
-  menuCategories, menuRows, nutritionControls, presetCount, rankText, reconcile, rowKey, rowTitle, searchRows, selectedPreset,
+  isSideSection, menuCategories, menuRows, nutritionControls, presetCount, rankText, reconcile, rowKey, rowTitle, searchRows, selectedPreset,
 } from "../lib/native/restaurantMenu.ts";
 
 const load = async (id) => {
@@ -24,7 +24,9 @@ test("opens on the restaurant's main menu ranked by highest protein, one row per
   assert.equal(rows.length, pool);
   assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
   assert.equal(selectedPreset(cfa, start.filters).id, "main");
-  assert.deepEqual(groupRows(cfa, menuRows(cfa, { ...start, sort: "default-order" }).rows, "default-order").map((g) => g.title), ["Sandwiches", "Chicken", "Salads", "Wraps", "Breakfast"]);
+  // Chick-fil-A states no chain-wide breakfast hours, so Breakfast keeps its spot at any time of day.
+  const evening = new Date(2026, 11, 4, 19, 0);
+  assert.deepEqual(groupRows(cfa, menuRows(cfa, { ...start, sort: "default-order" }).rows, "default-order", false, evening).map((g) => g.title), ["Breakfast", "Sandwiches", "Wraps", "Chicken", "Salads"]);
   assert.ok(!rows.some((r) => /sauce/i.test(r.name)));
   assert.equal(isNarrowed(cfa, start), false);
 });
@@ -155,4 +157,20 @@ test("featured picks skip bundles and group items", async () => {
   const menu = createRestaurantMenu("chickfila", [...items, bundle]);
   assert.ok(menuRows(menu, defaultView(menu)).rows.some((r) => r.id === "meal-for-4"));
   assert.ok(featuredPicks(menu).every((p) => !p.item.bundle && p.item.id !== "meal-for-4"));
+});
+
+test("outside official breakfast hours, Breakfast moves below the main entrées only", async () => {
+  const data = await getRestaurantData("chickfila");
+  const menu = createRestaurantMenu("chickfila", data.items.filter(isStandaloneMenuItem), undefined, { start: "05:00", end: "10:30", source: "test" });
+  const view = { ...defaultView(menu), sort: "default-order" };
+  const all = { ...view, filters: selectCategoryPreset(view.filters, menu.presets.find((p) => p.id === "all")) };
+  const titles = (when) => groupRows(menu, menuRows(menu, all).rows, "default-order", false, when).map((g) => g.id);
+  const morning = titles(new Date(2026, 11, 4, 8, 0));
+  const evening = titles(new Date(2026, 11, 4, 19, 0));
+  assert.equal(morning[0], "breakfast");
+  const at = evening.indexOf("breakfast");
+  assert.ok(at > 0);
+  assert.ok(evening.slice(0, at).every((id) => !isSideSection(id)), "only main entrées above Breakfast");
+  assert.ok(evening.slice(at + 1).every((id) => isSideSection(id)), "only sides, drinks and treats below");
+  assert.deepEqual([...evening].sort(), [...morning].sort());
 });

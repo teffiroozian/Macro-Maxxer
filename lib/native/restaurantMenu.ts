@@ -1,3 +1,4 @@
+import { BREAKFAST_HOURS, isOutsideBreakfastHours, type BreakfastHours } from "@/lib/breakfastHours";
 import { getProteinScore } from "@/lib/native/fullMenu";
 import { findRestaurantImage } from "@/lib/restaurantImages";
 import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, type CategoryPreset } from "@/lib/menuSections/categoryPresets";
@@ -45,13 +46,16 @@ export type RestaurantMenu = {
   allIds: string[];
   sizePreference?: string;
   hasFiber: boolean;
+  // Official chain-wide breakfast hours, when the restaurant states them.
+  breakfastHours?: BreakfastHours;
 };
 
-export function createRestaurantMenu(restaurantId: string, items: MenuItem[], sizePreference?: string): RestaurantMenu {
+export function createRestaurantMenu(restaurantId: string, items: MenuItem[], sizePreference?: string, breakfastHours: BreakfastHours | undefined = BREAKFAST_HOURS[restaurantId]): RestaurantMenu {
   const presets = getCategoryPresets(items, restaurantId).filter((preset) => preset.ids.length > 0 || preset.tags?.length);
   const all = presets.find((preset) => preset.id === "all") ?? presets[0] ?? { id: "all" as const, label: "All items", ids: [] };
   return {
     restaurantId,
+    breakfastHours,
     items,
     official: getOfficialRankingItems(items),
     presets,
@@ -85,7 +89,7 @@ export type MenuGroup = { id: string; title: string; rows: MenuItem[] };
 
 // Menu order keeps the restaurant's sections; a ranking is one flat list.
 // keepSections ranks inside each section instead (the long Explore menu).
-export function groupRows(menu: RestaurantMenu, rows: MenuItem[], sort: SortOption, keepSections = false): MenuGroup[] {
+export function groupRows(menu: RestaurantMenu, rows: MenuItem[], sort: SortOption, keepSections = false, now: Date = new Date()): MenuGroup[] {
   if (!rows.length) return [];
   if (!isDefaultOrderSort(sort) && !keepSections) return [{ id: "ranked", title: "", rows }];
   const byCategory = new Map<string, MenuItem[]>();
@@ -95,8 +99,20 @@ export function groupRows(menu: RestaurantMenu, rows: MenuItem[], sort: SortOpti
   }
   // Same order as Explore the menu, so its tabs and the list agree.
   const order = browseOrder(menu);
-  const listed = [...order.filter((id) => byCategory.has(id)), ...[...byCategory.keys()].filter((id) => !order.includes(id))];
+  const listed = breakfastLast(menu, [...order.filter((id) => byCategory.has(id)), ...[...byCategory.keys()].filter((id) => !order.includes(id))], now);
   return listed.map((id) => ({ id, title: getCategoryLabel(id, "menu", menu.restaurantId), rows: byCategory.get(id) ?? [] }));
+}
+
+// Outside a restaurant's official breakfast hours, Breakfast moves below the
+// last main entrée section (still above sides, drinks, treats and sauces).
+function breakfastLast(menu: RestaurantMenu, ids: string[], now: Date): string[] {
+  const at = ids.indexOf("breakfast");
+  if (at < 0 || !isOutsideBreakfastHours(menu.breakfastHours, now)) return ids;
+  const rest = ids.filter((id) => id !== "breakfast");
+  let lastMain = -1;
+  rest.forEach((id, index) => { if (!isSideSection(id)) lastMain = index; });
+  rest.splice(lastMain + 1, 0, "breakfast");
+  return rest;
 }
 
 export function searchRows(menu: RestaurantMenu, query: string): MenuItem[] {
