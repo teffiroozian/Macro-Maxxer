@@ -390,7 +390,7 @@ Default contents: 2280 cal, 96P / 186C / 126F
 
 ## Ingredient edits (customize options)
 
-74 items offer edits: 1647 options across 38 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1641 of 1647 options have full macros. Check: 217 options also appear in the calculator's recipe for the same item. 193 agree with Taco Bell's calories within 5. In 24 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
+80 items offer edits: 1826 options across 38 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1820 of 1826 options have full macros. Check: 259 options also appear in the calculator's recipe for the same item. 227 agree with Taco Bell's calories within 5. In 32 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
 
 - Chalupa Supreme: Cheese
 - Avocado Ranch Chicken Stacker: Cheese
@@ -398,6 +398,14 @@ Default contents: 2280 cal, 96P / 186C / 126F
 - Cheesy Roll Up: Cheese
 - 3 Cheese Chicken Flatbread Melt: Cheese
 - Cheesy Double Beef Burrito: Cheese
+- Cantina Chicken Rolled Quesadilla: Cheese
+- Cantina Chicken Rolled Quesadilla: Chicken
+- Cantina Chicken Burrito: Chicken
+- Cantina Chicken Soft Taco: Chicken
+- Cantina Chicken Crispy Taco: Cheese
+- Cantina Chicken Crispy Taco: Chicken
+- Cantina Chicken Bowl: Chicken
+- Cantina Chicken Bowl: Beans
 - Black Bean Chalupa Supreme: Cheese
 - Black Bean Chalupa Supreme: Beans
 - Black Bean Chalupa Supreme: Cheese

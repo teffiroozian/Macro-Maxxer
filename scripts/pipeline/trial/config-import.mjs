@@ -287,6 +287,17 @@ for (const page of bundlePages) {
 const MODS = { ADD: "add", MINUS: "remove", EASY: "easy", EXTRA: "extra" };
 const optionsEvidence = cfg.evidence.itemOptions ? read(cfg.evidence.itemOptions) : null;
 const optionsByUrl = new Map(Object.values(optionsEvidence?.products ?? {}).map(p => [p.url, p]));
+// A "served with" page (Cantina Chicken Bowl + its salsa packet) carries no customize options of its own; the
+// product inside it does, on its own item page. Those inner pages are kept apart (componentOptions) and stand in
+// for the wrapper's empty options, so the card gets the same edits Taco Bell offers when you open the product.
+const hasOptionGroups = (g) => Object.entries(g ?? {}).some(([k, v]) => k !== "variantOptions" && Array.isArray(v) && v.some(o => o?.[0]));
+const componentEvidence = cfg.evidence.componentOptions ? read(cfg.evidence.componentOptions) : null;
+for (const c of Object.values(componentEvidence?.products ?? {})) {
+  const own = optionsByUrl.get(c.parent);
+  if (!hasOptionGroups(c.g) || (own && hasOptionGroups(own.g))) continue;
+  optionsByUrl.set(c.parent, { ...(own ?? {}), n: own?.n ?? c.n, url: c.parent, g: { ...c.g, ...(own?.g?.variantOptions ? { variantOptions: own.g.variantOptions } : {}) },
+    component: { name: c.n, url: c.url, capturedAt: c.at } });
+}
 const customize = { items: 0, options: 0, edits: 0, ingredients: new Set(), withMacros: 0, unmatched: new Set(), checks: { agree: 0, total: 0, differ: [] } };
 // Taco Bell's own Nutrition Calculator (tacobell.com/nutrition/calculator, a Nutritionix embed) has full
 // nutrition for every ingredient per 100 g and each item's default recipe in grams. An edit's macros are the
@@ -367,7 +378,8 @@ for (const item of items) {
       else customize.checks.differ.push(`${item.name}: ${o.name}`); }
   }
   const all = groups.flatMap(g => g.options);
-  item.customize = { source: "item page (calories) + Nutrition Calculator (macros)", retrievedAt: optionsEvidence.capturedAt,
+  item.customize = { source: page.component ? `item page of ${page.component.name} inside this card (${page.component.url}; calories) + Nutrition Calculator (macros)` : "item page (calories) + Nutrition Calculator (macros)",
+    retrievedAt: page.component?.capturedAt ?? optionsEvidence.capturedAt,
     nutrition: all.every(o => o.ingredient) ? "full" : all.some(o => o.ingredient) ? "partial" : "calories only", groups };
   customize.items++;
   for (const o of all) { customize.options++; customize.edits += Object.keys(o.edits).length; customize.ingredients.add(o.name); if (o.ingredient) customize.withMacros++; }
@@ -1023,7 +1035,7 @@ if (cfg.app) {
   const restaurant = {
     entry: { id: cfg.id, name: `${cfg.name} — Staged Preview`, logo: "/logo.svg", cover: "", menuFile: "lib/restaurantImports/published.json",
       isMacroFriendly: false, nutritionSourceUrl: cfg.app.nutritionPage,
-      nutritionSourceAttribution: `${cfg.name} menu, item pages and the nutrition table linked from its website. Trial import, not published. Ingredient edits are unavailable.`,
+      nutritionSourceAttribution: `${cfg.name} menu, item pages and the nutrition table linked from its website. Ingredient edits (Remove, Easy, Extra, Add) use the calories on each item page, with macros from Taco Bell's Nutrition Calculator. Trial import, not published.`,
       lastUpdated: nut.retrievedAt, description: "Trial import: whole-item nutrition and listed variants. Isolated staged preview; not published." },
     menu: { hasBuildYourOwn: false, items: menuItems, ingredients: ingredientRecords, addonGroups,
       ...(Object.keys(editRules).length ? { customizationRules: { ingredientCategories: editRules } } : {}) },

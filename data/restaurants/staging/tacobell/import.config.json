@@ -9,6 +9,7 @@
     "itemPages": "evidence/item-pages.json",
     "bundlePages": "evidence/bundle-pages.json",
     "itemOptions": "evidence/item-options.json",
+    "componentOptions": "evidence/component-options.json",
     "comboGroups": "evidence/combo-groups.json",
     "calculator": "evidence/nutrition-calculator.json",
     "proteinVersions": "evidence/protein-versions.json"
