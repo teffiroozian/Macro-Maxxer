@@ -65,7 +65,7 @@ export type CustomizeRow = {
   included?: boolean;
   control:
     | { kind: "radio"; selected: boolean }
-    | { kind: "stepper"; count: number; max: number }
+    | { kind: "stepper"; count: number; max: number; min?: number }
     | { kind: "portion"; count: number; options: Array<{ label: string; count: number }> };
   target: CustomizeTarget;
 };
@@ -89,14 +89,15 @@ export function addonSectionTitle(ref: string, label: string) {
   return ref === "dressings" || /dressing/i.test(label) ? "Dressings" : label;
 }
 
-type PortionIngredient = { id?: string; defaultCount: number; maxQuantity?: number; nutrition: Partial<Nutrition>; nutritionDeltaByCount?: Record<number, Partial<Nutrition>> };
+type PortionIngredient = { id?: string; defaultCount: number; maxQuantity?: number; minQuantity?: number; nutrition: Partial<Nutrition>; nutritionDeltaByCount?: Record<number, Partial<Nutrition>> };
 
 export const EASY_COUNT = 0.5;
 export const hasEasyPortion = (ingredient: PortionIngredient) => Boolean(ingredient.nutritionDeltaByCount?.[EASY_COUNT]);
 
 // None, Easy, Regular, plus Extra whenever the restaurant allows a double (included ingredient or add-on).
+// No None when the restaurant won't leave it off (minQuantity).
 export function portionOptions(ingredient: PortionIngredient) {
-  const options = [{ label: "None", count: 0 }, { label: halfPortionLabel(ingredient.id), count: EASY_COUNT }, { label: "Regular", count: 1 }];
+  const options = [{ label: "None", count: 0 }, { label: halfPortionLabel(ingredient.id), count: EASY_COUNT }, { label: "Regular", count: 1 }].filter((o) => o.count > 0 || !ingredient.minQuantity);
   if ((ingredient.maxQuantity ?? 1) >= 2) options.push({ label: "Extra", count: 2 });
   return options;
 }
@@ -133,7 +134,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       } else if (hasEasyPortion(ingredient)) {
         rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count, min: ingredient.minQuantity }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
     });
     if (rows.length > 0) groups.push({ id: tab.id, title: tab.sectionTitle ?? tab.label, rows, changed });

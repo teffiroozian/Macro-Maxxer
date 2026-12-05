@@ -412,6 +412,8 @@ export type IngredientItemBase = {
   contextualNutritionUnits?: IngredientRelationshipNutrition[];
 
   maxQuantity: number;
+  // The restaurant does not let it go below this (e.g. a burger's patty: 1, no None).
+  minQuantity?: number;
   defaultOrder: number;
 
   source?: MenuSourceIdentity;

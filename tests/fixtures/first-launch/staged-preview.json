@@ -313123,6 +313123,20 @@
                   "defaultItemIds": [
                     "bk-honest-kids-apple-juice-drink"
                   ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Treat",
+                  "kind": "addon",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "bk-soft-serve-cone"
+                    },
+                    {
+                      "itemId": "bk-soft-serve-cup"
+                    }
+                  ]
                 }
               ]
             },
@@ -313278,6 +313292,20 @@
                   ],
                   "defaultItemIds": [
                     "bk-honest-kids-apple-juice-drink"
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Treat",
+                  "kind": "addon",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "bk-soft-serve-cone"
+                    },
+                    {
+                      "itemId": "bk-soft-serve-cup"
+                    }
                   ]
                 }
               ]
@@ -313436,6 +313464,20 @@
                   "defaultItemIds": [
                     "bk-honest-kids-apple-juice-drink"
                   ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Treat",
+                  "kind": "addon",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "bk-soft-serve-cone"
+                    },
+                    {
+                      "itemId": "bk-soft-serve-cup"
+                    }
+                  ]
                 }
               ]
             },
@@ -313591,6 +313633,20 @@
                   ],
                   "defaultItemIds": [
                     "bk-honest-kids-apple-juice-drink"
+                  ]
+                },
+                {
+                  "id": "s4",
+                  "label": "Treat",
+                  "kind": "addon",
+                  "quantity": 1,
+                  "options": [
+                    {
+                      "itemId": "bk-soft-serve-cone"
+                    },
+                    {
+                      "itemId": "bk-soft-serve-cup"
+                    }
                   ]
                 }
               ]
@@ -314182,7 +314238,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 270 cal",
                 "extra": "BK Extra (2x) 540 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-regular--tomato-modifier-18",
@@ -314935,7 +314992,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 270 cal",
                 "extra": "BK Extra (2x) 540 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-with-bacon--bacon-modifier-2131",
@@ -315755,7 +315813,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 270 cal",
                 "extra": "BK Extra (2x) 540 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-with-cheese--tomato-modifier-18",
@@ -316521,7 +316580,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 270 cal",
                 "extra": "BK Extra (2x) 540 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-with-bacon-and-cheese--bacon-modifier-2131",
@@ -317294,7 +317354,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 270 cal",
                 "extra": "BK Extra (2x) 540 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-texas-whopper--bacon-modifier-2131",
@@ -318009,7 +318070,8 @@
                 "calories": "BK store menu modifier Modifier_1175: Regular 230 cal",
                 "extra": "BK Extra (2x) 460 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-impossible-whopper--tomato-modifier-18",
@@ -318810,7 +318872,8 @@
                 "calories": "BK store menu modifier Modifier_3245: Regular 230 cal",
                 "extra": "BK Extra (2x) 460 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-impossible-texas-whopper--bacon-modifier-2131",
@@ -319317,7 +319380,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-regular--tomato-modifier-18",
@@ -320070,7 +320134,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-with-bacon--bacon-modifier-2131",
@@ -320890,7 +320955,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-with-cheese--tomato-modifier-18",
@@ -321656,7 +321722,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-with-bacon-and-cheese--bacon-modifier-2131",
@@ -322435,7 +322502,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-texas-double-whopper--bacon-modifier-2131",
@@ -323160,7 +323228,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 810 cal",
                 "extra": "BK Extra (2x) 1620 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-triple-whopper-regular--tomato-modifier-18",
@@ -323913,7 +323982,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 810 cal",
                 "extra": "BK Extra (2x) 1620 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-triple-whopper-with-bacon--bacon-modifier-2131",
@@ -324733,7 +324803,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 810 cal",
                 "extra": "BK Extra (2x) 1620 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-triple-whopper-with-cheese--tomato-modifier-18",
@@ -325499,7 +325570,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 810 cal",
                 "extra": "BK Extra (2x) 1620 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-triple-whopper-with-bacon-and-cheese--bacon-modifier-2131",
@@ -326278,7 +326350,8 @@
                 "calories": "BK store menu modifier Modifier_3243: Regular 540 cal",
                 "extra": "BK Extra (2x) 1080 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-bacon-king--bacon-modifier-2131",
@@ -327009,7 +327082,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 112 cal",
                 "extra": "BK Extra (2x) 224 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-bbq-bacon-whopper-jr--tomato-modifier-21",
@@ -327577,7 +327651,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 224 cal",
                 "extra": "BK Extra (2x) 447 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-jr-regular--tomato-modifier-21",
@@ -328224,7 +328299,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 224 cal",
                 "extra": "BK Extra (2x) 447 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-jr-with-bacon--bacon-modifier-2131",
@@ -328866,7 +328942,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 224 cal",
                 "extra": "BK Extra (2x) 447 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-jr-with-cheese--tomato-modifier-21",
@@ -329462,7 +329539,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 224 cal",
                 "extra": "BK Extra (2x) 447 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-whopper-jr-with-bacon-and-cheese--bacon-modifier-2131",
@@ -330121,7 +330199,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-jr-regular--tomato-modifier-21",
@@ -330820,7 +330899,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 112 cal",
                 "extra": "BK Extra (2x) 224 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-jr-with-bacon--bacon-modifier-2131",
@@ -331586,7 +331666,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 112 cal",
                 "extra": "BK Extra (2x) 224 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-jr-with-cheese--tomato-modifier-21",
@@ -332298,7 +332379,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 112 cal",
                 "extra": "BK Extra (2x) 224 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-whopper-jr-with-bacon-and-cheese--bacon-modifier-2131",
@@ -333009,7 +333091,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-texas-whopper-jr--bacon-modifier-2131",
@@ -333576,7 +333659,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 220 cal",
                 "extra": "BK Extra (2x) 440 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-bacon-double-cheeseburger--bacon-modifier-2131",
@@ -334301,7 +334385,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 112 cal",
                 "extra": "BK Extra (2x) 224 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-bacon-cheeseburger--bacon-modifier-2131",
@@ -335026,7 +335111,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 220 cal",
                 "extra": "BK Extra (2x) 440 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-double-cheeseburger--ketchup-modifier-14",
@@ -335738,7 +335824,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-cheeseburger--ketchup-modifier-14",
@@ -336443,7 +336530,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 220 cal",
                 "extra": "BK Extra (2x) 440 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-rodeo-double-cheeseburger--onion-rings-modifier-46",
@@ -337085,7 +337173,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-rodeo-cheeseburger--onion-rings-modifier-48",
@@ -337757,7 +337846,8 @@
                 "calories": "BK store menu modifier Modifier_3244: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-rodeo-burger--onion-rings-modifier-48",
@@ -338462,7 +338552,8 @@
                 "calories": "BK store menu modifier Modifier_1177: Regular 110 cal",
                 "extra": "BK Extra (2x) 220 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-hamburger--ketchup-modifier-14",
@@ -341301,7 +341392,8 @@
                 "light": "BK Light 80 cal",
                 "extra": "BK Extra (1.5x) 240 cal"
               }
-            }
+            },
+            "minQuantity": 1
           },
           {
             "id": "bk-spicy-royal-crispy-chicken--savory-royal-sauce-modifier-1963",
@@ -357914,175 +358006,175 @@
         {
           "name": "Cheeseburger King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "Hamburger King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "4 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "6 Pc. Chicken Nuggets King Jr. Meal",
           "reasons": [
-            "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+            "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
           ],
           "level": 2
         },
         {
           "name": "Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Texas Whopper®",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Impossible™ Whopper",
           "reasons": [
-            "\"Impossible Whopper Patty\" cannot be removed (no None option)"
+            "\"Impossible Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Impossible™ Texas Whopper®",
           "reasons": [
-            "\"Impossible™ Whopper Patty\" cannot be removed (no None option)"
+            "\"Impossible™ Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Double Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Texas Double Whopper®",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Triple Whopper",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Bacon King",
           "reasons": [
-            "\"Whopper® Patty\" cannot be removed (no None option)"
+            "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "BBQ Bacon Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Double Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Whopper Jr.",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Texas Whopper® Jr.",
           "reasons": [
-            "\"Burger Patty\" cannot be removed (no None option)"
+            "\"Burger Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Bacon Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Bacon Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Double Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Cheeseburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Rodeo Burger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Hamburger",
           "reasons": [
-            "\"Whopper Jr Patty\" cannot be removed (no None option)"
+            "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
         {
           "name": "Spicy Royal Crispy Chicken",
           "reasons": [
-            "\"Spicy Glaze Sauce\" cannot be removed (no None option)"
+            "\"Spicy Glaze Sauce\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
           ],
           "level": 3
         },
@@ -359356,7 +359448,7 @@
         {
           "name": "Mello Yello Zero",
           "reasons": [
-            "Value: 190 cal on a zero-calorie drink (the other sizes have no calories on the site). BK's number, kept; held for review"
+            "Value: bk.com lists 190 cal for a zero-calorie drink (the other sizes have no calories on the site). Left out of the menu, meals and bundles"
           ],
           "level": 2
         }

@@ -52,6 +52,7 @@ function Row({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeH
     );
   }
   const { count, max } = row.control;
+  const min = "min" in row.control ? row.control.min : undefined;
   return (
     <div className={`flex items-center gap-3 py-[10px] ${border}`}>
       {body}
@@ -59,6 +60,7 @@ function Row({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeH
         name={row.name}
         count={count}
         max={max}
+        min={min}
         onDecrement={() => (t.type === "sauce" ? handlers.decrementSauce(t.addon) : t.type === "ingredient" ? handlers.decrementIngredient(t.id) : undefined)}
         onIncrement={() => (t.type === "sauce" ? handlers.incrementSauce(t.addon) : t.type === "ingredient" ? handlers.incrementIngredient(t.id) : undefined)}
       />

@@ -326,6 +326,7 @@ export function resolvePanelIngredientTabs(
           ...ingredient,
           tabLabel: tab,
           maxQuantity: ingredient.ingredientItem?.maxQuantity ?? tabMaxQuantity,
+          minQuantity: ingredient.ingredientItem?.minQuantity,
         }));
     const hasDefaultIngredient = scopedTabIngredients.some((ingredient) => ingredient.defaultCount > 0);
     const ingredients =

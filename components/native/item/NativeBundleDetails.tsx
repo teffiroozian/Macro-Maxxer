@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import restaurantIndex from "@/data/restaurants/index.json";
 import {
   bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
-  optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
+  isSlotFull, optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -39,7 +39,7 @@ function StepButton({ kind, label, disabled, onClick }: { kind: "add" | "remove"
 function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; selection: BundleSelection; onStep: (itemId: string, delta: 1 | -1) => void }) {
   const [expanded, setExpanded] = useState(false);
   const picks = selection[slot.id] ?? {};
-  const full = slot.kind === "mix" && slotPicked(selection, slot.id) >= (slot.quantity ?? 1);
+  const full = isSlotFull(selection, slot);
   const visible = expanded ? slot.resolved : slot.resolved.slice(0, LIST_PREVIEW);
   return (
     <div className="flex flex-col gap-2 px-5">

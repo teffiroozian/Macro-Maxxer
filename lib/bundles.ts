@@ -118,6 +118,10 @@ export function setChoice(selection: BundleSelection, slotId: string, itemId: st
   return { ...selection, [slotId]: { [itemId]: quantity } };
 }
 
+// mix: exactly `quantity`; addon: no cap unless it sets one (BK's Jr treat: at most 1, the toy when none).
+export const isSlotFull = (selection: BundleSelection, slot: BundleSlot) =>
+  (slot.kind === "mix" || (slot.kind === "addon" && slot.quantity !== undefined)) && slotPicked(selection, slot.id) >= (slot.quantity ?? 1);
+
 export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: string, delta: 1 | -1): BundleSelection {
   if (slot.kind === "group" || slot.kind === "choice" || slot.kind === "fixed") return selection;
   const picks = { ...(selection[slot.id] ?? {}) };
@@ -125,7 +129,7 @@ export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: 
   const next = current + delta;
   if (next < 0) return selection;
   if (delta > 0) {
-    if (slot.kind === "mix" && slotPicked(selection, slot.id) >= (slot.quantity ?? 1)) return selection;
+    if (isSlotFull(selection, slot)) return selection;
     if (slot.maxPerOption && next > slot.maxPerOption) return selection;
   }
   if (next === 0) delete picks[itemId]; else picks[itemId] = next;

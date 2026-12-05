@@ -11,8 +11,8 @@ const { resolveComboSideOptions, resolveComboDrinkOptions, resolveComboMealConfi
 const { calculateFullComboNutritionTotals } = await import("../lib/menuItemCard/totals.ts");
 const { getSelectedIngredientCountsFromCustomizations } = await import("../lib/menuItemCard/ingredientCountCustomization.ts");
 const { getCustomizationLabels } = await import("../lib/cart/customizationLabels.ts");
-const { resolveBundleSlots, defaultBundleSelection, bundleTotal } = await import("../lib/bundles.ts");
-const { portionOptions, hasEasyPortion } = await import("../components/native/item/nativeItemModel.ts");
+const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount } = await import("../lib/bundles.ts");
+const { portionOptions, hasEasyPortion, buildCustomizeGroups } = await import("../components/native/item/nativeItemModel.ts");
 
 const bk = getImportedRestaurant("bk");
 const menu = bk.menu;
@@ -92,7 +92,7 @@ test("click-through: every BK item, size and edit gives a real total and a cart 
       const editable = ing.filter(g => tabs.some(t => t.ingredients.includes(g.id)));
       const labels = editable.map(g => g.label);
       labels.forEach((l, i) => labels.indexOf(l) !== i && problems.push(`${item.name}: two edits read "${l}"`));
-      for (const g of editable) for (const c of hasEasyPortion(g) ? portionOptions(g).map(o => o.count) : [0, 1, ...(g.maxQuantity >= 2 ? [2] : [])]) {
+      for (const g of editable) for (const c of hasEasyPortion(g) ? portionOptions(g).map(o => o.count) : [0, 1, ...(g.maxQuantity >= 2 ? [2] : [])].filter(c => c >= (g.minQuantity ?? 0))) {
         const picked = conf({ [g.id]: c });
         if (!Number.isFinite(picked.nutrition.calories) || picked.nutrition.calories < 0) problems.push(`${item.name} ${g.label}=${c}: ${picked.nutrition.calories}`);
         if (c === g.defaultCount) continue;
@@ -102,4 +102,36 @@ test("click-through: every BK item, size and edit gives a real total and a cart 
     }
   }
   assert.deepEqual(problems, []);
+});
+
+test("BK patties can't be taken off: no None, the stepper stops at 1, Extra patty still works", () => {
+  const item = byName("Whopper");
+  const { ing, conf } = setup(item);
+  const patty = ing.find(i => i.label === "Whopper® Patty");
+  assert.equal(patty.minQuantity, 1);
+  assert.ok(!portionOptions(patty).some(o => o.count === 0), "no None option");
+  const tabs = [{ id: "t", label: "Toppings", selectionMode: "quantity", ingredients: ing }];
+  const row = buildCustomizeGroups({ tabs, ingredientCounts: {}, baselineCounts: {}, item, addons: {}, sauceCounts: {}, baselineSauceCounts: {} })[0].rows.find(r => r.key === patty.id);
+  assert.deepEqual([row.control.kind, row.control.min], ["stepper", 1]);
+  assert.equal(conf({ [patty.id]: 2 }).nutrition.calories, 980);
+  const marked = menu.ingredients.filter(i => i.minQuantity === 1).length;
+  assert.equal(marked, 36);
+});
+
+test("King Jr. Meals: the toy is the 0-cal default and one Soft Serve can be added instead", () => {
+  for (const name of ["Cheeseburger King Jr. Meal", "Hamburger King Jr. Meal", "4 Pc. Chicken Nuggets King Jr. Meal", "6 Pc. Chicken Nuggets King Jr. Meal"]) {
+    const b = byName(name);
+    const treat = b.bundle.slots.find(s => s.label === "Treat");
+    assert.equal(treat?.kind, "addon", name);
+    const slots = resolveBundleSlots(b.bundle, menu.items);
+    const base = defaultBundleSelection(b.bundle.slots);
+    assert.equal(bundleTotal(slots, base).calories, b.nutrition.calories, name);
+    const cone = stepCount(base, treat, "bk-soft-serve-cone", 1);
+    assert.equal(bundleTotal(slots, cone).calories, b.nutrition.calories + 200, name);
+    assert.equal(stepCount(cone, treat, "bk-soft-serve-cup", 1), cone, `${name}: one treat at most`);
+  }
+});
+
+test("known gaps don't say Mello Yello Zero was kept", () => {
+  assert.ok(!bk.knownGaps.some(g => /Mello Yello Zero/.test(g.name) && /kept|held for review/.test(g.reasons.join(" "))));
 });
