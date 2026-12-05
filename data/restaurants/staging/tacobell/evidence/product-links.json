@@ -1,0 +1,887 @@
+[
+  {
+    "name": "Large Nacho Fries",
+    "url": "https://www.tacobell.com/food/deals-and-combos/large-nacho-fries?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Nacho Fries",
+    "url": "https://www.tacobell.com/food/deals-and-combos/nacho-fries?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "soft tacos",
+    "url": "https://www.tacobell.com/food/tacos/soft-taco?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "crunchy tacos",
+    "url": "https://www.tacobell.com/food/tacos/crunchy-taco?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Cheesy Gordita Crunch",
+    "url": "https://www.tacobell.com/food/specialties/cheesy-gordita-crunch?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Chalupa Supreme",
+    "url": "https://www.tacobell.com/food/specialties/chalupa-supreme?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Cheesy Bean and Rice Burrito",
+    "url": "https://www.tacobell.com/food/luxe-value-menu/cheesy-bean-and-rice-burrito?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Chicken",
+    "url": "https://www.tacobell.com/food/quesadillas/chicken-quesadilla?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "Spicy Potato Soft Taco",
+    "url": "https://www.tacobell.com/food/luxe-value-menu/spicy-potato-soft-taco?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Crunchwrap Supreme®",
+    "url": "https://www.tacobell.com/food/specialties/crunchwrap-supreme?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Beefy 5-Layer Burrito",
+    "url": "https://www.tacobell.com/food/burritos/beefy-5-layer-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Nachos BellGrande",
+    "url": "https://www.tacobell.com/food/nachos/nachos-bellgrande?store=036165",
+    "category": "Nachos"
+  },
+  {
+    "name": "Cinnamon Twists",
+    "url": "https://www.tacobell.com/food/sweets/cinnamon-twists?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Quesarito",
+    "url": "https://www.tacobell.com/food/specialties/quesarito?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Flamin' Hot® Mini Taco Salad",
+    "url": "https://www.tacobell.com/food/specialties/flamin-hot-mini-taco-salad?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Flamin' Hot® Grilled Cheese Burrito",
+    "url": "https://www.tacobell.com/food/burritos/flamin-hot-grilled-cheese-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Discovery Luxe Box™",
+    "url": "https://www.tacobell.com/food/deals-and-combos/discovery-luxe-box?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Steak & Jalapeño Nacho Fries",
+    "url": "https://www.tacobell.com/food/specialties/steak-and-jalapeno-nacho-fries?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Naked Chicken Chalupa",
+    "url": "https://www.tacobell.com/food/specialties/naked-chicken-chalupa?store=036165",
+    "category": "Featured"
+  },
+  {
+    "name": "Strawberry Dream Refresca",
+    "url": "https://www.tacobell.com/food/drinks/strawberry-dream-refresca-1?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Pineapple Dragonfruit Dream Refresca",
+    "url": "https://www.tacobell.com/food/drinks/pineapple-dragonfruit-dream-refresca?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Pineapple Dragonfruit Dream Refresca Freeze",
+    "url": "https://www.tacobell.com/food/drinks/pineapple-dragonfruit-dream-freeze?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Three Drink Theory Kit",
+    "url": "https://www.tacobell.com/food/deals-and-combos/three-drink-theory-kit?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Pineapple Citrus Energy",
+    "url": "https://www.tacobell.com/food/drinks/pineapple-citrus-energy?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Strawberry Tropics Energy",
+    "url": "https://www.tacobell.com/food/drinks/strawberry-tropics-energy?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Pineapple Freeze",
+    "url": "https://www.tacobell.com/food/drinks/pineapple-freeze?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "tacos",
+    "url": "https://www.tacobell.com/food/tacos?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "nachos",
+    "url": "https://www.tacobell.com/food/nachos?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "Sides and Sweets",
+    "url": "https://www.tacobell.com/food/sides-sweets?store=036165",
+    "category": "Featured"
+  },
+  {
+    "name": "Beefy Potato Loaded Griller",
+    "url": "https://www.tacobell.com/food/specialties/beefy-potato-loaded-griller?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Mini Taco Salad",
+    "url": "https://www.tacobell.com/food/specialties/mini-taco-salad?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Chips and Nacho Supreme Dip",
+    "url": "https://www.tacobell.com/food/deals-and-combos/chips-and-nacho-supreme-dip?store=036165",
+    "category": "Nachos"
+  },
+  {
+    "name": "Avocado Ranch Chicken Stacker",
+    "url": "https://www.tacobell.com/food/specialties/avocado-ranch-chicken-stacker?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Cheesy Roll Up",
+    "url": "https://www.tacobell.com/food/specialties/cheesy-roll-up?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "3 Cheese Chicken Flatbread Melt",
+    "url": "https://www.tacobell.com/food/quesadillas/3-cheese-chicken-flatbread-melt?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Cheesy Fiesta Potatoes",
+    "url": "https://www.tacobell.com/food/specialties/cheesy-fiesta-potatoes?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Cheesy Double Beef Burrito",
+    "url": "https://www.tacobell.com/food/burritos/cheesy-double-beef-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Cantina Chicken Rolled Quesadilla",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-rolled-quesadilla?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "Cantina Chicken Burrito",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Cantina Chicken Soft Taco",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-soft-taco?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Cantina Chicken Crispy Taco",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-crispy-taco?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Cantina Chicken Bowl",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-bowl?store=036165",
+    "category": "Bowls"
+  },
+  {
+    "name": "Cantina Chicken Rolled Quesadilla Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-rolled-quesadilla-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Cantina Chicken Crispy Taco Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-crispy-taco-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Cantina Chicken Burrito Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-burrito-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Avocado Verde Salsa Sauce Packet",
+    "url": "https://www.tacobell.com/food/sides-sweets/cantina-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Mexican Pizza Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/mexican-pizza-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Chicken Quesadilla Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/chicken-quesadilla-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "2 Chicken Chalupas Supreme Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/2-chicken-chalupas-supreme-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Crunchwrap Supreme® Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/crunchwrap-supreme-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "3 Crunchy Tacos Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/3-crunchy-or-soft-tacos-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "3 Crunchy Tacos Supreme® Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/3-crunchy-tacos-supreme-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "3 Doritos® Locos Tacos Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/3-doritos-locos-tacos-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "3 Doritos® Locos Tacos Supreme Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/3-doritos-locos-tacos-supreme-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Supreme Luxe Box™",
+    "url": "https://www.tacobell.com/food/deals-and-combos/supreme-luxe-box?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Classic Luxe Box™",
+    "url": "https://www.tacobell.com/food/deals-and-combos/classic-luxe-box?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Taco Bell drinks",
+    "url": "https://www.tacobell.com/food/drinks?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Quesadilla Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/quesadilla-combo?store=036165",
+    "category": "Boxes & Combos"
+  },
+  {
+    "name": "Soft Taco Supreme®",
+    "url": "https://www.tacobell.com/food/tacos/soft-taco-supreme?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Crunchy Taco Supreme",
+    "url": "https://www.tacobell.com/food/tacos/crunchy-taco-supreme?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Nacho Cheese Doritos® Locos Tacos",
+    "url": "https://www.tacobell.com/food/tacos/nacho-cheese-doritos-locos-tacos?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+    "url": "https://www.tacobell.com/food/tacos/nacho-cheese-doritos-locos-tacos-supreme?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Black Bean Chalupa Supreme",
+    "url": "https://www.tacobell.com/food/specialties/black-bean-chalupa?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Doritos® Cheesy Gordita Crunch - Nacho Cheese",
+    "url": "https://www.tacobell.com/food/tacos/doritos-cheesy-gordita-crunch?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "burritos",
+    "url": "https://www.tacobell.com/food/burritos?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "quesadillas",
+    "url": "https://www.tacobell.com/food/quesadillas?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "breakfast",
+    "url": "https://www.tacobell.com/food/breakfast?store=036165",
+    "category": "Tacos"
+  },
+  {
+    "name": "Grilled Cheese Burrito",
+    "url": "https://www.tacobell.com/food/burritos/grilled-cheese-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Black Bean Grilled Cheese Burrito - Black Beans",
+    "url": "https://www.tacobell.com/food/burritos/blackbean-grilled-cheese-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Bean Burrito",
+    "url": "https://www.tacobell.com/food/burritos/bean-burrito?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Burrito Supreme®",
+    "url": "https://www.tacobell.com/food/burritos/burrito-supreme?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "chicken burritos",
+    "url": "https://www.tacobell.com/food/burritos/shredded-chicken-burrito?store=036165",
+    "category": "Burritos"
+  },
+  {
+    "name": "Mexican Pizza",
+    "url": "https://www.tacobell.com/food/specialties/mexican-pizza?store=036165",
+    "category": "Specialties"
+  },
+  {
+    "name": "Veggie Mexican Pizza",
+    "url": "https://www.tacobell.com/food/specialties/veggie-mexican-pizza?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Black Bean Crunchwrap Supreme",
+    "url": "https://www.tacobell.com/food/specialties/black-bean-crunchwrap-supreme?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Mexican Pizza",
+    "url": "https://www.tacobell.com/food/specialties/mexican-pizza",
+    "category": "Specialties"
+  },
+  {
+    "name": "Crunchwrap Supreme®",
+    "url": "https://www.tacobell.com/food/specialties/crunchwrap-supreme",
+    "category": "Specialties"
+  },
+  {
+    "name": "Chips and Guacamole",
+    "url": "https://www.tacobell.com/food/nachos/chips-and-guacamole?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Chips and Nacho Cheese Sauce",
+    "url": "https://www.tacobell.com/food/nachos/chips-and-nacho-cheese-sauce?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Black Beans",
+    "url": "https://www.tacobell.com/food/sides-sweets/black-beans?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Black Beans and Rice",
+    "url": "https://www.tacobell.com/food/sides-sweets/black-beans-and-rice?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Pintos N Cheese",
+    "url": "https://www.tacobell.com/food/specialties/pintos-n-cheese?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Cinnabon Delights® 2 Pack",
+    "url": "https://www.tacobell.com/food/sweets/cinnabon-delights-2-pack?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Cinnabon Delights® 12 Pack",
+    "url": "https://www.tacobell.com/food/sweets/cinnabon-delights-12-pack?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Mild Sauce Packet",
+    "url": "https://www.tacobell.com/food/sides/mild-sauce-packet?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Hot Sauce Packet",
+    "url": "https://www.tacobell.com/food/sides/hot-sauce-packet?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Fire Sauce Packet",
+    "url": "https://www.tacobell.com/food/sides/fire-sauce-packet?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Diablo Sauce Packet",
+    "url": "https://www.tacobell.com/food/sides/diablo-sauce-packet?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Fritos® Flamin' Hot®",
+    "url": "https://www.tacobell.com/food/sides/fritos-flamin-hot?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Jalapeño Peppers",
+    "url": "https://www.tacobell.com/food/sides/jalapeo-peppers?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Nacho Cheese Sauce",
+    "url": "https://www.tacobell.com/food/sauces/nacho-cheese-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Reduced-Fat Sour Cream",
+    "url": "https://www.tacobell.com/food/sauces/reduced-fat-sour-cream?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Creamy Jalapeño Sauce",
+    "url": "https://www.tacobell.com/food/sauces/creamy-jalapeno-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Guacamole",
+    "url": "https://www.tacobell.com/food/sauces/guacamole?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Chipotle Sauce",
+    "url": "https://www.tacobell.com/food/sauces/chipotle-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Avocado Ranch Sauce",
+    "url": "https://www.tacobell.com/food/sauces/avocado-ranch-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Green Sauce",
+    "url": "https://www.tacobell.com/food/sauces/green-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Spicy Ranch",
+    "url": "https://www.tacobell.com/food/sauces/spicy-ranch?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Red Sauce",
+    "url": "https://www.tacobell.com/food/sauces/red-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Mexican Pizza Sauce",
+    "url": "https://www.tacobell.com/food/sauces/mexican-pizza-sauce?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Cinnamon Twists",
+    "url": "https://www.tacobell.com/food/sides-sweets/cinnamon-twists?store=036165",
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Steak",
+    "url": "https://www.tacobell.com/food/quesadillas/steak-quesadilla?store=036165",
+    "category": "Quesadillas"
+  },
+  {
+    "name": "Cheese Quesadilla",
+    "url": "https://www.tacobell.com/food/quesadillas/cheese-quesadilla?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze",
+    "url": "https://www.tacobell.com/food/drinks/mountain-dew-baja-blast-dirty-soda-freeze?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MOUNTAIN DEW® BAJA BLAST® dirty soda",
+    "url": "https://www.tacobell.com/food/drinks/mountain-dew-baja-blast-dirty-soda?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Dirty Soda with BAJA BLAST® Zero Sugar",
+    "url": "https://www.tacobell.com/food/drinks/dirty-soda-with-mountain-dew-baja-blast-zero-sugar?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda",
+    "url": "https://www.tacobell.com/food/drinks/mountain-dew-baja-midnight-dirty-soda?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "PEPSI® dirty soda",
+    "url": "https://www.tacobell.com/food/drinks/pepsi-dirty-soda?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "TROPICANA® Original dirty lemonade",
+    "url": "https://www.tacobell.com/food/drinks/tropicana-original-dirty-lemonade?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Mountain Dew Baja Midnight™",
+    "url": "https://www.tacobell.com/food/drinks/mountain-dew-baja-midnight?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Strawberry Passionfruit Agua Refresca",
+    "url": "https://www.tacobell.com/food/drinks/strawberry-passionfruit-agua-refresca?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Mango Peach Agua Refresca",
+    "url": "https://www.tacobell.com/food/drinks/mango-peach-agua-refresca?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Dragonfruit Berry Agua Refresca",
+    "url": "https://www.tacobell.com/food/drinks/dragonfruit-berry-agua-refresca?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Wild Strawberry Freeze",
+    "url": "https://www.tacobell.com/food/drinks/wild-strawberry-freeze?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Mountain Dew® Baja Blast™ Freeze",
+    "url": "https://www.tacobell.com/food/drinks/mountain-dew-baja-blast-freeze?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Pepsi®",
+    "url": "https://www.tacobell.com/food/drinks/pepsi?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Diet Pepsi®",
+    "url": "https://www.tacobell.com/food/drinks/diet-pepsi?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Pepsi® Zero Sugar",
+    "url": "https://www.tacobell.com/food/drinks/pepsi-zero-sugar?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MTN DEW®",
+    "url": "https://www.tacobell.com/food/drinks/mtn-dew?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MTN DEW® Zero",
+    "url": "https://www.tacobell.com/food/drinks/mtn-dew-zero?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MTN DEW® Baja Blast®",
+    "url": "https://www.tacobell.com/food/drinks/mtn-dew-baja-blast?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+    "url": "https://www.tacobell.com/food/drinks/mtn-dew-baja-blast-zero-sugar?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Dr Pepper®",
+    "url": "https://www.tacobell.com/food/drinks/dr-pepper?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Mug® Root Beer",
+    "url": "https://www.tacobell.com/food/drinks/mug-root-beer?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Starry®",
+    "url": "https://www.tacobell.com/food/drinks/starry?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "G2 Gatorade® Fruit Punch",
+    "url": "https://www.tacobell.com/food/drinks/g2-gatorade-fruit-punch?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Tropicana® Original Lemonade",
+    "url": "https://www.tacobell.com/food/drinks/tropicana-original-lemonade?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Brisk® Mango Fiesta",
+    "url": "https://www.tacobell.com/food/drinks/brisk-mango-fiesta?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Lipton® Unsweetened Iced Tea",
+    "url": "https://www.tacobell.com/food/drinks/lipton-unsweetened-iced-tea?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Aquafina® Bottled Water",
+    "url": "https://www.tacobell.com/food/drinks/aquafina-bottled-water?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Tropicana® Orange Juice",
+    "url": "https://www.tacobell.com/food/drinks/tropicana-orange-juice?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Milk",
+    "url": "https://www.tacobell.com/food/drinks/milk?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "premium hot coffee",
+    "url": "https://www.tacobell.com/food/drinks/premium-hot-coffee?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Hot Cinnabon Delights® Coffee",
+    "url": "https://www.tacobell.com/food/drinks/cinnabon-delights-coffee-hot?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "regular iced coffee",
+    "url": "https://www.tacobell.com/food/drinks/regular-iced-coffee?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Iced Cinnabon Delights® Coffee",
+    "url": "https://www.tacobell.com/food/drinks/cinnabon-delights-coffee-iced?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Drinks Party Pack",
+    "url": "https://www.tacobell.com/food/deals-and-combos/drinks-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "taco",
+    "url": "https://www.tacobell.com/food/tacos",
+    "category": "Drinks"
+  },
+  {
+    "name": "burrito",
+    "url": "https://www.tacobell.com/food/burritos",
+    "category": "Drinks"
+  },
+  {
+    "name": "Gatorade G2 Fruit Punch",
+    "url": "https://www.tacobell.com/food/drinks/gatorade-g2-fruit-punch?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Iced Cinnabon Delights® Coffee",
+    "url": "https://www.tacobell.com/food/drinks/iced-cinnabon-delights-coffee?store=036165",
+    "category": "Drinks"
+  },
+  {
+    "name": "Doritos® Locos Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/doritos-locos-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Supreme Doritos® Locos Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/supreme-doritos-locos-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Meal for 2",
+    "url": "https://www.tacobell.com/food/party-packs/meal-for-2?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Meal for 4",
+    "url": "https://www.tacobell.com/food/party-packs/meal-for-4?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Veggie Meal for 2",
+    "url": "https://www.tacobell.com/food/party-packs/veggie-meal-for-2?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Taco & Burrito Cravings Pack",
+    "url": "https://www.tacobell.com/food/party-packs/cravings-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Supreme Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/supreme-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Soft Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/soft-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Supreme Soft Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/supreme-soft-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Variety Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/variety-taco-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Supreme Variety Taco Party Pack",
+    "url": "https://www.tacobell.com/food/party-packs/supreme-variety-party-pack?store=036165",
+    "category": "Groups"
+  },
+  {
+    "name": "Taco Party Packs",
+    "url": "https://www.tacobell.com/food/party-packs/taco-party-pack",
+    "category": "Groups"
+  },
+  {
+    "name": "Cravings Packs",
+    "url": "https://www.tacobell.com/food/party-packs/cravings-pack",
+    "category": "Groups"
+  },
+  {
+    "name": "Veggie Bowl",
+    "url": "https://www.tacobell.com/food/bowls/veggie-bowl?store=036165",
+    "category": "Bowls"
+  },
+  {
+    "name": "Spicy Potato Soft Taco",
+    "url": "https://www.tacobell.com/food/cravings-value-menu/spicy-potato-soft-taco?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Veggie Power Menu Bowl",
+    "url": "https://www.tacobell.com/food/specialties/power-menu-bowl-veggie?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "vegetarian options",
+    "url": "https://www.tacobell.com/food/vegetarian?store=036165",
+    "category": "Veggie Cravings"
+  },
+  {
+    "name": "Cantina Chicken Bowl",
+    "url": "https://www.tacobell.com/food/deals-and-combos/cantina-chicken-bowl?store=",
+    "category": "Bowls"
+  },
+  {
+    "name": "Cheesy Toasted Breakfast Burrito Bacon",
+    "url": "https://www.tacobell.com/food/breakfast/cheesy-toasted-burrito-bacon?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Cheesy Toasted Breakfast Burrito",
+    "url": "https://www.tacobell.com/food/breakfast/cheesy-toasted-breakfast-burrito?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Cheesy Toasted Breakfast Burrito Potato",
+    "url": "https://www.tacobell.com/food/breakfast/cheesy-toasted-breakfast-burrito-potato?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Grande Toasted Breakfast Burrito",
+    "url": "https://www.tacobell.com/food/breakfast/grande-toasted-breakfast-burrito-steak?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Grande Toasted Breakfast Burrito Sausage",
+    "url": "https://www.tacobell.com/food/breakfast/grande-toasted-breakfast-burrito-sausage?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Grande Toasted Breakfast Burrito Bacon",
+    "url": "https://www.tacobell.com/food/breakfast/grande-toasted-breakfast-burrito-bacon?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Grande Toasted Breakfast Burrito Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/grande-toasted-breakfast-burrito-combo?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Quesadilla Sausage",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-quesadilla-sausage?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Quesadilla Bacon",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-quesadilla-bacon?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Quesadilla Steak",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-quesadilla-steak?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Quesadilla Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/breakfast-quesadilla-combo?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast California Crunchwrap",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-crunchwrap-california?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Crunchwrap",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-crunchwrap?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Crunchwrap Sausage",
+    "url": "https://www.tacobell.com/food/breakfast/breakfast-crunchwrap-sausage?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Crunchwrap Combo",
+    "url": "https://www.tacobell.com/food/deals-and-combos/breakfast-crunchwrap-combo?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Hash Brown",
+    "url": "https://www.tacobell.com/food/breakfast/hash-brown?store=036165",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Breakfast Salsa",
+    "url": "https://www.tacobell.com/food/sides/breakfast-salsa?store=036165",
+    "category": "Breakfast"
+  }
+]

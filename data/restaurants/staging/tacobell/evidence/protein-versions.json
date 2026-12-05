@@ -1,0 +1,169 @@
+{
+ "source": "https://www.tacobell.com",
+ "store": "036165",
+ "capturedAt": "2026-12-04T00:56:16.240Z",
+ "method": "browser: version item pages /food/specialties/<code> (Next.js page data), product.customizationOptions.proteinOptions",
+ "note": "protein: [name, code, calories, accurateCalorie, modifiers[[type, code, calories, accurateCalorie]], defaultProtein]. Chicken (2270) and Steak (2280) carry the same modifier values on every version page captured.",
+ "products": {
+  "22216": {
+   "n": "Burrito Supreme® - Chicken",
+   "cal": "370",
+   "acc": "369.0677",
+   "protein": [
+    [
+     "Chicken",
+     "2270",
+     "45",
+     "44.4996",
+     [
+      [
+       "ADD",
+       "2270",
+       "45",
+       "44.4996"
+      ],
+      [
+       "MINUS",
+       "2271",
+       "0",
+       "0.0000"
+      ],
+      [
+       "EASY",
+       "2275",
+       "20",
+       "22.2498"
+      ],
+      [
+       "EXTRA",
+       "2273",
+       "90",
+       "88.9993"
+      ]
+     ],
+     1
+    ]
+   ]
+  },
+  "22851": {
+   "n": "Chalupa Supreme - Steak",
+   "cal": "340",
+   "acc": "340.6107",
+   "protein": [
+    [
+     "Steak",
+     "2280",
+     "60",
+     "55.228",
+     [
+      [
+       "ADD",
+       "2280",
+       "60",
+       "55.228"
+      ],
+      [
+       "MINUS",
+       "2281",
+       "0",
+       "0.0000"
+      ],
+      [
+       "EASY",
+       "2285",
+       "25",
+       "27.614"
+      ],
+      [
+       "EXTRA",
+       "2283",
+       "110",
+       "110.456"
+      ]
+     ],
+     1
+    ]
+   ]
+  },
+  "22852": {
+   "n": "Chalupa Supreme - Chicken",
+   "cal": "330",
+   "acc": "329.8824",
+   "protein": [
+    [
+     "Chicken",
+     "2270",
+     "45",
+     "44.4996",
+     [
+      [
+       "ADD",
+       "2270",
+       "45",
+       "44.4996"
+      ],
+      [
+       "MINUS",
+       "2271",
+       "0",
+       "0.0000"
+      ],
+      [
+       "EASY",
+       "2275",
+       "20",
+       "22.2498"
+      ],
+      [
+       "EXTRA",
+       "2273",
+       "90",
+       "88.9993"
+      ]
+     ],
+     1
+    ]
+   ]
+  },
+  "30072": {
+   "n": "Breakfast Crunchwrap - Steak",
+   "cal": "650",
+   "acc": "654.0130",
+   "protein": [
+    [
+     "Steak",
+     "2280",
+     "60",
+     "55.228",
+     [
+      [
+       "ADD",
+       "2280",
+       "60",
+       "55.228"
+      ],
+      [
+       "MINUS",
+       "2281",
+       "0",
+       "0.0000"
+      ],
+      [
+       "EASY",
+       "2285",
+       "25",
+       "27.614"
+      ],
+      [
+       "EXTRA",
+       "2283",
+       "110",
+       "110.456"
+      ]
+     ],
+     1
+    ]
+   ]
+  }
+ }
+}

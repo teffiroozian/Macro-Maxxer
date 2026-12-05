@@ -1,0 +1,1445 @@
+{
+ "source": "https://www.tacobell.com",
+ "store": "036165",
+ "method": "browser: page __NEXT_DATA__ product record; label values from the nutrition label the item page embeds",
+ "scope": "items that failed the menu + nutrition table match",
+ "items": [
+  {
+   "url": "/food/specialties/quesarito",
+   "name": "Quesarito",
+   "code": "26087",
+   "productType": "Standard",
+   "calories": "570",
+   "accurateCalories": "568.4532",
+   "retrievedAt": "2026-12-02T19:55:53.802Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/166964",
+    "labelName": "Quesarito",
+    "retrievedAt": "2026-12-02T19:59:24.571Z",
+    "unrounded": {
+     "calories": 568.4532,
+     "totalFat": 24.2764,
+     "satFat": 11.7444,
+     "transFat": 0.382,
+     "cholesterol": 48.9207,
+     "sodium": 1339.554,
+     "carbs": 67.2734,
+     "fiber": 5.3964,
+     "sugars": 3.9099,
+     "protein": 20.2178
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/discovery-luxe-box",
+   "name": "Discovery Luxe Box™",
+   "code": "29072",
+   "productType": "Combo",
+   "calories": "1430-1710",
+   "accurateCalories": "1431.2361-1712.1861",
+   "retrievedAt": "2026-12-02T19:57:55.578Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "29071",
+     "name": "Flamin' Hot® Grilled Cheese Burrito",
+     "calories": "720",
+     "accurateCalories": "715.7115",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22852",
+     "name": "Chalupa Supreme - Chicken",
+     "calories": "330",
+     "accurateCalories": "329.8824",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 4
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    },
+    {
+     "quantity": 1,
+     "code": "22500",
+     "name": "Chips and Nacho Cheese Sauce",
+     "calories": "220",
+     "accurateCalories": "219.5465",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/three-drink-theory-kit",
+   "name": "Three Drink Theory Kit",
+   "code": "21211",
+   "productType": "Combo",
+   "calories": "680",
+   "accurateCalories": "682.6774",
+   "retrievedAt": "2026-12-02T19:57:55.834Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "3704",
+     "name": "Large MOUNTAIN DEW® BAJA BLAST® dirty soda",
+     "calories": "460",
+     "accurateCalories": "464.2150",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 5
+    },
+    {
+     "quantity": 1,
+     "code": "3821",
+     "name": "Medium Pineapple Citrus Energy",
+     "calories": "50",
+     "accurateCalories": "50.3700",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 2
+    },
+    {
+     "quantity": 1,
+     "code": "3717",
+     "name": "Medium Strawberry Passionfruit Agua Refresca",
+     "calories": "170",
+     "accurateCalories": "168.0924",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-rolled-quesadilla",
+   "name": "Cantina Chicken Rolled Quesadilla",
+   "code": "29158",
+   "productType": "Combo",
+   "calories": "650",
+   "accurateCalories": "651.7424",
+   "retrievedAt": "2026-12-02T19:57:56.092Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "29157",
+     "name": "Cantina Chicken Rolled Quesadilla",
+     "calories": "570",
+     "accurateCalories": "566.0335",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "2743",
+     "name": "Reduced Fat Sour Cream",
+     "calories": "35",
+     "accurateCalories": "36.5383",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 7
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-burrito",
+   "name": "Cantina Chicken Burrito",
+   "code": "23472",
+   "productType": "Combo",
+   "calories": "570",
+   "accurateCalories": "574.5032",
+   "retrievedAt": "2026-12-02T19:57:56.354Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "29102",
+     "name": "Cantina Chicken Burrito",
+     "calories": "530",
+     "accurateCalories": "525.3326",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-soft-taco",
+   "name": "Cantina Chicken Soft Taco",
+   "code": "23470",
+   "productType": "Combo",
+   "calories": "260",
+   "accurateCalories": "256.1243",
+   "retrievedAt": "2026-12-02T19:57:56.617Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "29100",
+     "name": "Cantina Chicken Soft Taco",
+     "calories": "210",
+     "accurateCalories": "206.9537",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-crispy-taco",
+   "name": "Cantina Chicken Crispy Taco",
+   "code": "23471",
+   "productType": "Combo",
+   "calories": "320",
+   "accurateCalories": "318.0373",
+   "retrievedAt": "2026-12-02T19:57:56.880Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "29101",
+     "name": "Cantina Chicken Crispy Taco",
+     "calories": "270",
+     "accurateCalories": "268.8667",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-bowl",
+   "name": "Cantina Chicken Bowl",
+   "code": "23473",
+   "productType": "Combo",
+   "calories": "630",
+   "accurateCalories": "627.6598",
+   "retrievedAt": "2026-12-02T19:57:57.140Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "29104",
+     "name": "Cantina Chicken Bowl",
+     "calories": "580",
+     "accurateCalories": "578.4892",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-rolled-quesadilla-combo",
+   "name": "Cantina Chicken Rolled Quesadilla Combo",
+   "code": "29159",
+   "productType": "Combo",
+   "calories": "820-1240",
+   "accurateCalories": "817.8381-1239.2581",
+   "retrievedAt": "2026-12-02T19:57:57.406Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "29157",
+     "name": "Cantina Chicken Rolled Quesadilla",
+     "calories": "570",
+     "accurateCalories": "566.0335",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "2743",
+     "name": "Reduced Fat Sour Cream",
+     "calories": "35",
+     "accurateCalories": "36.5383",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 7
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-crispy-taco-combo",
+   "name": "Cantina Chicken Crispy Taco Combo",
+   "code": "23478",
+   "productType": "Combo",
+   "calories": "860-1280",
+   "accurateCalories": "855.6211-1277.0411",
+   "retrievedAt": "2026-12-02T19:57:57.675Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 2,
+     "code": "29101",
+     "name": "Cantina Chicken Crispy Taco",
+     "calories": "270",
+     "accurateCalories": "268.8667",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    },
+    {
+     "quantity": 2,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22500",
+     "name": "Chips and Nacho Cheese Sauce",
+     "calories": "220",
+     "accurateCalories": "219.5465",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/cantina-chicken-burrito-combo",
+   "name": "Cantina Chicken Burrito Combo",
+   "code": "23479",
+   "productType": "Combo",
+   "calories": "960-1380",
+   "accurateCalories": "960.1454-1381.5654",
+   "retrievedAt": "2026-12-02T19:57:57.946Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "29102",
+     "name": "Cantina Chicken Burrito",
+     "calories": "530",
+     "accurateCalories": "525.3326",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "23476",
+     "name": "Avocado Verde Salsa Sauce Packet",
+     "calories": "50",
+     "accurateCalories": "49.1706",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    },
+    {
+     "quantity": 1,
+     "code": "22500",
+     "name": "Chips and Nacho Cheese Sauce",
+     "calories": "220",
+     "accurateCalories": "219.5465",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/mexican-pizza-combo",
+   "name": "Mexican Pizza Combo",
+   "code": "22604",
+   "productType": "Combo",
+   "calories": "900-1320",
+   "accurateCalories": "900.5325-1321.9525",
+   "retrievedAt": "2026-12-02T19:57:58.211Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "22303",
+     "name": "Mexican Pizza",
+     "calories": "530",
+     "accurateCalories": "526.7001",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    },
+    {
+     "quantity": 2,
+     "code": "22101",
+     "name": "Crunchy Taco Supreme®",
+     "calories": "190",
+     "accurateCalories": "186.9162",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/chicken-quesadilla-combo",
+   "name": "Chicken Quesadilla Combo",
+   "code": "22607",
+   "productType": "Combo",
+   "calories": "650-1070",
+   "accurateCalories": "652.8830-1074.3030",
+   "retrievedAt": "2026-12-02T19:57:58.480Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "22321",
+     "name": "Chicken Quesadilla",
+     "calories": "490",
+     "accurateCalories": "486.7873",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/2-chicken-chalupas-supreme-combo",
+   "name": "2 Chicken Chalupas Supreme Combo",
+   "code": "23760",
+   "productType": "Combo",
+   "calories": "830-1250",
+   "accurateCalories": "825.8605-1247.2805",
+   "retrievedAt": "2026-12-02T19:57:58.743Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 2,
+     "code": "22852",
+     "name": "Chalupa Supreme - Chicken",
+     "calories": "330",
+     "accurateCalories": "329.8824",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 4
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/crunchwrap-supreme-combo",
+   "name": "Crunchwrap Supreme® Combo",
+   "code": "22609",
+   "productType": "Combo",
+   "calories": "700-1120",
+   "accurateCalories": "700.8314-1122.2514",
+   "retrievedAt": "2026-12-02T19:57:59.006Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "22362",
+     "name": "Crunchwrap Supreme®",
+     "calories": "530",
+     "accurateCalories": "534.7357",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/3-crunchy-or-soft-tacos-combo",
+   "name": "3 Crunchy Tacos Combo",
+   "code": "22608",
+   "productType": "Combo",
+   "calories": "500-920",
+   "accurateCalories": "498.2871-919.7071",
+   "retrievedAt": "2026-12-02T19:57:59.276Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 3,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/3-crunchy-tacos-supreme-combo",
+   "name": "3 Crunchy Tacos Supreme® Combo",
+   "code": "22603",
+   "productType": "Combo",
+   "calories": "560-980",
+   "accurateCalories": "560.7486-982.1686",
+   "retrievedAt": "2026-12-02T19:57:59.553Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 3,
+     "code": "22101",
+     "name": "Crunchy Taco Supreme®",
+     "calories": "190",
+     "accurateCalories": "186.9162",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/3-doritos-locos-tacos-combo",
+   "name": "3 Doritos® Locos Tacos Combo",
+   "code": "22637",
+   "productType": "Combo",
+   "calories": "500-920",
+   "accurateCalories": "499.5177-920.9377",
+   "retrievedAt": "2026-12-02T19:57:59.820Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 3,
+     "code": "22172",
+     "name": "Nacho Cheese Doritos® Locos Tacos",
+     "calories": "170",
+     "accurateCalories": "166.5059",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/3-doritos-locos-tacos-supreme-combo",
+   "name": "3 Doritos® Locos Tacos Supreme Combo",
+   "code": "22701",
+   "productType": "Combo",
+   "calories": "560-980",
+   "accurateCalories": "561.9795-983.3995",
+   "retrievedAt": "2026-12-02T19:58:00.087Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22902",
+     "name": "Large Fountain Drink",
+     "calories": "0-420",
+     "accurateCalories": "0.0000-421.4200",
+     "choice": "drink",
+     "size": "LARGE",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 3,
+     "code": "22173",
+     "name": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+     "calories": "190",
+     "accurateCalories": "187.3265",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/supreme-luxe-box",
+   "name": "Supreme Luxe Box™",
+   "code": "27276",
+   "productType": "Combo",
+   "calories": "1150-1430",
+   "accurateCalories": "1152.0353-1432.9853",
+   "retrievedAt": "2026-12-02T19:58:00.355Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "22852",
+     "name": "Chalupa Supreme - Chicken",
+     "calories": "330",
+     "accurateCalories": "329.8824",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 4
+    },
+    {
+     "quantity": 1,
+     "code": "22167",
+     "name": "Beefy 5-Layer Burrito",
+     "calories": "490",
+     "accurateCalories": "490.8043",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    },
+    {
+     "quantity": 1,
+     "code": "22525",
+     "name": "Cinnamon Twists",
+     "calories": "170",
+     "accurateCalories": "165.2529",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/classic-luxe-box",
+   "name": "Classic Luxe Box™",
+   "code": "27272",
+   "productType": "Combo",
+   "calories": "820-1100",
+   "accurateCalories": "822.1529-1103.1029",
+   "retrievedAt": "2026-12-02T19:58:00.622Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "22167",
+     "name": "Beefy 5-Layer Burrito",
+     "calories": "490",
+     "accurateCalories": "490.8043",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "22100",
+     "name": "Crunchy Taco",
+     "calories": "170",
+     "accurateCalories": "166.0957",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 6
+    },
+    {
+     "quantity": 1,
+     "code": "22525",
+     "name": "Cinnamon Twists",
+     "calories": "170",
+     "accurateCalories": "165.2529",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    }
+   ]
+  },
+  {
+   "url": "/food/nachos/chips-and-guacamole",
+   "name": "Chips and Guacamole",
+   "code": "23318",
+   "productType": "Standard",
+   "calories": "230",
+   "accurateCalories": "233.7531",
+   "retrievedAt": "2026-12-02T19:56:22.864Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/166761",
+    "labelName": "Chips and Guacamole",
+    "retrievedAt": "2026-12-02T19:59:24.823Z",
+    "unrounded": {
+     "calories": 233.7531,
+     "totalFat": 14.8855,
+     "satFat": 2.1032,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 181.1488,
+     "carbs": 22.3008,
+     "fiber": 3.3878,
+     "sugars": 0.3605,
+     "protein": 2.7062
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sides/fritos-flamin-hot",
+   "name": "Fritos® Flamin' Hot®",
+   "code": "3843",
+   "productType": "Standard",
+   "calories": "80",
+   "accurateCalories": "80.9983",
+   "retrievedAt": "2026-12-02T19:56:23.786Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/438506",
+    "labelName": "Flamin\\",
+    "retrievedAt": "2026-12-02T19:59:25.076Z",
+    "unrounded": {
+     "calories": 80.9983,
+     "totalFat": 5.0624,
+     "satFat": 0.7594,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 86.0607,
+     "carbs": 8.0998,
+     "fiber": 0.5062,
+     "sugars": 0.0,
+     "protein": 1.0125
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sides/jalapeo-peppers",
+   "name": "Jalapeño Peppers",
+   "code": "22741",
+   "productType": "Standard",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-02T19:56:24.620Z",
+   "nutritionLabel": null,
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/nacho-cheese-sauce",
+   "name": "Nacho Cheese Sauce",
+   "code": "22746",
+   "productType": "Standard",
+   "calories": "60",
+   "accurateCalories": "57.0395",
+   "retrievedAt": "2026-12-02T19:56:25.545Z",
+   "nutritionLabel": null,
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/reduced-fat-sour-cream",
+   "name": "Reduced-Fat Sour Cream",
+   "code": "22754",
+   "productType": "Standard",
+   "calories": "35",
+   "accurateCalories": "36.5383",
+   "retrievedAt": "2026-12-02T19:56:26.799Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244189",
+    "labelName": "Sour Cream (1.2 oz)",
+    "retrievedAt": "2026-12-02T19:59:25.328Z",
+    "unrounded": {
+     "calories": 36.5383,
+     "totalFat": 2.0256,
+     "satFat": 1.4572,
+     "transFat": 0.0411,
+     "cholesterol": 7.4219,
+     "sodium": 25.2906,
+     "carbs": 3.8258,
+     "fiber": 0.224,
+     "sugars": 1.1652,
+     "protein": 0.7498
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/creamy-jalapeno-sauce",
+   "name": "Creamy Jalapeño Sauce",
+   "code": "22731",
+   "productType": "Standard",
+   "calories": "180",
+   "accurateCalories": "177.3801",
+   "retrievedAt": "2026-12-02T19:56:27.956Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244195",
+    "labelName": "Creamy Jalapeno Sauce 1.5 oz",
+    "retrievedAt": "2026-12-02T19:59:25.592Z",
+    "unrounded": {
+     "calories": 177.3801,
+     "totalFat": 16.8451,
+     "satFat": 2.6335,
+     "transFat": 0.0199,
+     "cholesterol": 9.0079,
+     "sodium": 181.9472,
+     "carbs": 5.62,
+     "fiber": 1.7392,
+     "sugars": 1.4301,
+     "protein": 0.8233
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/guacamole",
+   "name": "Guacamole",
+   "code": "22740",
+   "productType": "Standard",
+   "calories": "70",
+   "accurateCalories": "71.2457",
+   "retrievedAt": "2026-12-02T19:56:28.973Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244190",
+    "labelName": "Guacamole (1.6 oz)",
+    "retrievedAt": "2026-12-02T19:59:25.856Z",
+    "unrounded": {
+     "calories": 71.2457,
+     "totalFat": 6.2505,
+     "satFat": 1.3018,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 108.862,
+     "carbs": 2.9665,
+     "fiber": 1.5604,
+     "sugars": 0.0,
+     "protein": 0.7666
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/chipotle-sauce",
+   "name": "Chipotle Sauce",
+   "code": "22732",
+   "productType": "Standard",
+   "calories": "200",
+   "accurateCalories": "200.6774",
+   "retrievedAt": "2026-12-02T19:56:29.928Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/299109",
+    "labelName": "Creamy Chipotle Sauce (1.5 oz)",
+    "retrievedAt": "2026-12-02T19:59:26.109Z",
+    "unrounded": {
+     "calories": 200.6774,
+     "totalFat": 19.7623,
+     "satFat": 3.0983,
+     "transFat": 0.0156,
+     "cholesterol": 17.6093,
+     "sodium": 208.0358,
+     "carbs": 5.3011,
+     "fiber": 1.314,
+     "sugars": 0.2747,
+     "protein": 0.4023
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/avocado-ranch-sauce",
+   "name": "Avocado Ranch Sauce",
+   "code": "22722",
+   "productType": "Standard",
+   "calories": "220",
+   "accurateCalories": "217.1811",
+   "retrievedAt": "2026-12-02T19:56:30.863Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244198",
+    "labelName": "Avocado Ranch Sauce (1.5 oz)",
+    "retrievedAt": "2026-12-02T19:59:26.440Z",
+    "unrounded": {
+     "calories": 217.1811,
+     "totalFat": 21.6674,
+     "satFat": 3.362,
+     "transFat": 0.0411,
+     "cholesterol": 14.1066,
+     "sodium": 284.0674,
+     "carbs": 4.7002,
+     "fiber": 1.0856,
+     "sugars": 0.6404,
+     "protein": 0.8445
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/green-sauce",
+   "name": "Green Sauce",
+   "code": "22738",
+   "productType": "Standard",
+   "calories": "5",
+   "accurateCalories": "5.4545",
+   "retrievedAt": "2026-12-02T19:56:31.700Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/646137",
+    "labelName": "Green Sauce (1 oz)",
+    "retrievedAt": "2026-12-02T19:59:26.849Z",
+    "unrounded": {
+     "calories": 5.4545,
+     "totalFat": 0.0261,
+     "satFat": 0.0,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 52.8437,
+     "carbs": 1.2247,
+     "fiber": 0.1984,
+     "sugars": 0.4309,
+     "protein": 0.0794
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/spicy-ranch",
+   "name": "Spicy Ranch",
+   "code": "2521",
+   "productType": "Standard",
+   "calories": "200",
+   "accurateCalories": "197.5706",
+   "retrievedAt": "2026-12-02T19:56:32.944Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244197",
+    "labelName": "Spicy Ranch (1.5 oz)",
+    "retrievedAt": "2026-12-02T19:59:27.186Z",
+    "unrounded": {
+     "calories": 197.5706,
+     "totalFat": 19.2791,
+     "satFat": 3.066,
+     "transFat": 0.0553,
+     "cholesterol": 13.6092,
+     "sodium": 193.8595,
+     "carbs": 5.049,
+     "fiber": 1.0432,
+     "sugars": 1.257,
+     "protein": 0.9653
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/red-sauce",
+   "name": "Red Sauce",
+   "code": "22750",
+   "productType": "Standard",
+   "calories": "15",
+   "accurateCalories": "16.9870",
+   "retrievedAt": "2026-12-02T19:56:33.957Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/354341",
+    "labelName": "Red Sauce (1.6 oz)",
+    "retrievedAt": "2026-12-02T19:59:27.439Z",
+    "unrounded": {
+     "calories": 16.987,
+     "totalFat": 0.0,
+     "satFat": 0.0,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 348.9799,
+     "carbs": 3.089,
+     "fiber": 0.8346,
+     "sugars": 0.3901,
+     "protein": 1.1612
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/sauces/mexican-pizza-sauce",
+   "name": "Mexican Pizza Sauce",
+   "code": "22749",
+   "productType": "Standard",
+   "calories": "15",
+   "accurateCalories": "16.6185",
+   "retrievedAt": "2026-12-02T19:56:34.978Z",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/627382",
+    "labelName": "Mexican Pizza Sauce (2 oz)",
+    "retrievedAt": "2026-12-02T19:59:27.782Z",
+    "unrounded": {
+     "calories": 16.6185,
+     "totalFat": 0.0,
+     "satFat": 0.0,
+     "transFat": 0.0,
+     "cholesterol": 0.0,
+     "sodium": 212.7912,
+     "carbs": 3.2545,
+     "fiber": 0.6577,
+     "sugars": 1.3551,
+     "protein": 0.9015
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/drinks/mtn-dew-zero",
+   "name": "MTN DEW® Zero",
+   "code": "1147Main",
+   "productType": "Drink",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-02T19:56:35.873Z",
+   "nutritionLabel": null,
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/drinks-party-pack",
+   "name": "Drinks Party Pack",
+   "code": "21210",
+   "productType": "PartyPack",
+   "calories": "0-1120",
+   "accurateCalories": "0.0000-1123.8000",
+   "retrievedAt": "2026-12-02T19:58:00.906Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 4,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 1,
+     "swapOptions": 15
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/grande-toasted-breakfast-burrito-combo",
+   "name": "Grande Toasted Breakfast Burrito Combo",
+   "code": "30190",
+   "productType": "Combo",
+   "calories": "730-1010",
+   "accurateCalories": "733.4931-1014.4431",
+   "retrievedAt": "2026-12-02T19:58:01.170Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "30186",
+     "name": "Grande Toasted Breakfast Burrito Sausage",
+     "calories": "570",
+     "accurateCalories": "566.1969",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    },
+    {
+     "quantity": 1,
+     "code": "30017",
+     "name": "Hash Brown",
+     "calories": "170",
+     "accurateCalories": "167.2962",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/breakfast-quesadilla-combo",
+   "name": "Breakfast Quesadilla Combo",
+   "code": "32079",
+   "productType": "Combo",
+   "calories": "670-950",
+   "accurateCalories": "666.8219-947.7719",
+   "retrievedAt": "2026-12-02T19:58:01.436Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "30152",
+     "name": "Breakfast Quesadilla Sausage",
+     "calories": "500",
+     "accurateCalories": "499.5257",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    },
+    {
+     "quantity": 1,
+     "code": "30017",
+     "name": "Hash Brown",
+     "calories": "170",
+     "accurateCalories": "167.2962",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/breakfast-crunchwrap-combo",
+   "name": "Breakfast Crunchwrap Combo",
+   "code": "32031",
+   "productType": "Combo",
+   "calories": "830-1110",
+   "accurateCalories": "825.6111-1106.5611",
+   "retrievedAt": "2026-12-02T19:58:01.697Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Medium Fountain Drink",
+     "calories": "0-280",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 39
+    },
+    {
+     "quantity": 1,
+     "code": "30029",
+     "name": "Breakfast Crunchwrap Bacon",
+     "calories": "660",
+     "accurateCalories": "657.7149",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 4
+    },
+    {
+     "quantity": 1,
+     "code": "30046",
+     "name": "Cinnabon Delights® 2 Pack",
+     "calories": "170",
+     "accurateCalories": "167.8962",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 2
+    }
+   ]
+  }
+ ]
+}

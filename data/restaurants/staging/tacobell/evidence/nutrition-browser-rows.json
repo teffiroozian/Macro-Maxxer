@@ -1,0 +1,9610 @@
+{
+  "url": "https://www.nutritionix.com/taco-bell/menu/premium",
+  "linkedFrom": "https://www.tacobell.com/nutrition/info",
+  "method": "browser_rendered",
+  "retrievedAt": "2026-11-26T00:14:56.064Z",
+  "sourceUpdatedAt": "2026-11-24T00:00:00Z",
+  "rows": [
+    {
+      "cells": [
+        "",
+        "Calories\nSort by Calories",
+        "Total Fat (g)\nSort by Total Fat (grams)",
+        "Saturated Fat (g)\nSort by Saturated Fat (grams)",
+        "Trans Fat (g)\nSort by Trans Fat (grams)",
+        "Cholesterol (mg)\nSort by Cholesterol (milligrams)",
+        "Sodium (mg)\nSort by Sodium (milligrams)",
+        "Total Carbohydrates (g)\nSort by Total Carbohydrates (grams)",
+        "Dietary Fiber (g)\nSort by Dietary Fiber (grams)",
+        "Sugars (g)\nSort by Sugars (grams)",
+        "Added Sugars (g)\nSort by Added Sugars (grams)",
+        "Protein (g)\nSort by Protein (grams)"
+      ]
+    },
+    {
+      "cells": [
+        "",
+        "Calories Sort by Calories ",
+        "Total Fat (g)Sort by Total Fat (grams)",
+        "Saturated Fat (g)Sort by Saturated Fat (grams)",
+        "Trans Fat (g)Sort by Trans Fat (grams)",
+        "Cholesterol (mg)Sort by Cholesterol (milligrams)",
+        "Sodium (mg)Sort by Sodium (milligrams)",
+        "Total Carbohydrates (g)Sort by Total Carbohydrates (grams)",
+        "Dietary Fiber (g)Sort by Dietary Fiber (grams)",
+        "Sugars (g)Sort by Sugars (grams)",
+        "Added Sugars (g)Sort by Added Sugars (grams)",
+        "Protein (g)Sort by Protein (grams)"
+      ]
+    },
+    {
+      "cells": [
+        "NEW"
+      ]
+    },
+    {
+      "cells": [
+        "Avocado Ranch Crispy Chicken Burrito\n[more info]",
+        "650",
+        "34",
+        "8",
+        "0",
+        "60",
+        "1,500",
+        "61",
+        "6",
+        "4",
+        "1",
+        "24"
+      ],
+      "id": "z404600-item-646120-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beefy Crunch Burrito\n[more info]",
+        "450",
+        "19",
+        "6",
+        "0",
+        "20",
+        "1,050",
+        "59",
+        "5",
+        "3",
+        "2",
+        "13"
+      ],
+      "id": "z557588-item-198432-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Caramel Apple Empanada\n[more info]",
+        "290",
+        "14",
+        "4.5",
+        "0",
+        "<5",
+        "250",
+        "38",
+        "1",
+        "15",
+        "0",
+        "3"
+      ],
+      "id": "z616650-item-166738-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Gordita Crunch Sliders - Beef\n[more info]",
+        "350",
+        "19",
+        "7",
+        "0",
+        "45",
+        "750",
+        "30",
+        "5",
+        "3",
+        "<1",
+        "15"
+      ],
+      "id": "z321530-item-872851-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Gordita Crunch Sliders - Chicken\n[more info]",
+        "340",
+        "18",
+        "6",
+        "0",
+        "55",
+        "700",
+        "28",
+        "4",
+        "3",
+        "0",
+        "18"
+      ],
+      "id": "z520960-item-853312-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Gordita Crunch Sliders - Steak\n[more info]",
+        "340",
+        "18",
+        "7",
+        "0",
+        "50",
+        "770",
+        "28",
+        "4",
+        "4",
+        "1",
+        "18"
+      ],
+      "id": "z141482-item-872852-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Street Chalupas - Slow Roasted Chicken\n[more info]",
+        "680",
+        "35",
+        "10",
+        "0",
+        "55",
+        "1,090",
+        "67",
+        "6",
+        "4",
+        "0",
+        "25"
+      ],
+      "id": "z876154-item-442480-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Street Chalupas - Steak\n[more info]",
+        "680",
+        "34",
+        "10",
+        "0",
+        "50",
+        "1,160",
+        "67",
+        "6",
+        "5",
+        "<1",
+        "26"
+      ],
+      "id": "z763144-item-535397-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crispy Chicken Strips - 2 piece\n[more info]",
+        "230",
+        "11",
+        "1",
+        "0",
+        "35",
+        "710",
+        "19",
+        "3",
+        "0",
+        "0",
+        "14"
+      ],
+      "id": "z863987-item-781579-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crispy Chicken Strips - 4 piece\n[more info]",
+        "460",
+        "22",
+        "2.5",
+        "0",
+        "75",
+        "1,420",
+        "39",
+        "5",
+        "0",
+        "0",
+        "28"
+      ],
+      "id": "z229882-item-926746-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crispy Chicken Taco - Avocado Ranch\n[more info]",
+        "260",
+        "12",
+        "3.5",
+        "0",
+        "25",
+        "680",
+        "27",
+        "3",
+        "2",
+        "<1",
+        "11"
+      ],
+      "id": "z309009-item-646124-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crispy Chicken Taco - Creamy Chipotle Sauce\n[more info]",
+        "260",
+        "12",
+        "3.5",
+        "0",
+        "30",
+        "670",
+        "27",
+        "3",
+        "2",
+        "<1",
+        "11"
+      ],
+      "id": "z771604-item-781578-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Double Dipping Burritos - Slow Roasted Chicken\n[more info]",
+        "610",
+        "36",
+        "9",
+        "0",
+        "80",
+        "1,210",
+        "44",
+        "5",
+        "3",
+        "1",
+        "25"
+      ],
+      "id": "z479893-item-871758-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Double Dipping Burritos - Steak\n[more info]",
+        "600",
+        "36",
+        "10",
+        "0",
+        "70",
+        "1,340",
+        "43",
+        "4",
+        "5",
+        "3",
+        "26"
+      ],
+      "id": "z143311-item-871757-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Freeze® (16 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z498013-item-313546-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Freeze® (20 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "60",
+        "52",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z265851-item-313547-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Freeze® with Dragonfruit Syrup (16 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "46",
+        "0",
+        "44",
+        "44",
+        "0"
+      ],
+      "id": "z657807-item-313544-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Freeze® with Dragonfruit Syrup (20 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "60",
+        "56",
+        "0",
+        "55",
+        "55",
+        "0"
+      ],
+      "id": "z732899-item-313545-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flamin' Hot Grilled Cheese Burrito\n[more info]",
+        "720",
+        "37",
+        "15",
+        "0",
+        "70",
+        "1,570",
+        "70",
+        "6",
+        "4",
+        "2",
+        "26"
+      ],
+      "id": "z309502-item-719813-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flamin' Hot Mini Taco Salad\n[more info]",
+        "430",
+        "22",
+        "5",
+        "0",
+        "20",
+        "690",
+        "46",
+        "7",
+        "2",
+        "0",
+        "11"
+      ],
+      "id": "z503044-item-1181184-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Naked Chicken Chalupa\n[more info]",
+        "430",
+        "27",
+        "6",
+        "0",
+        "65",
+        "1,180",
+        "28",
+        "5",
+        "<1",
+        "0",
+        "19"
+      ],
+      "id": "z949310-item-361103-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Citrus Energy\n[more info]",
+        "50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "35",
+        "13",
+        "0",
+        "13",
+        "12",
+        "0"
+      ],
+      "id": "z251505-item-1153004-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Citrus Energy Freeze (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "39",
+        "0",
+        "38",
+        "38",
+        "0"
+      ],
+      "id": "z978095-item-1153005-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Citrus Energy Freeze (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "49",
+        "0",
+        "49",
+        "49",
+        "0"
+      ],
+      "id": "z888743-item-1153006-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Dragonfruit Dream Refresca\n[more info]",
+        "330",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "260",
+        "83",
+        "0",
+        "80",
+        "78",
+        "<1"
+      ],
+      "id": "z751404-item-1178743-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Dragonfruit Dream Refresca Freeze (16 oz)\n[more info]",
+        "210",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "55",
+        "52",
+        "0",
+        "49",
+        "47",
+        "<1"
+      ],
+      "id": "z863060-item-1178744-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Dragonfruit Dream Refresca Freeze (20 oz)\n[more info]",
+        "250",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "70",
+        "62",
+        "0",
+        "59",
+        "57",
+        "<1"
+      ],
+      "id": "z995076-item-1178745-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Dream Refresca\n[more info]",
+        "220",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "170",
+        "55",
+        "0",
+        "53",
+        "52",
+        "0"
+      ],
+      "id": "z488617-item-907968-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Freeze™ (16 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z288408-item-293586-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Freeze™ (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "52",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z728759-item-293587-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Passionfruit Freeze™ (16 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "75",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z905914-item-1037735-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Passionfruit Freeze™ (20 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z186693-item-1037736-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Passionfruit Refresca Freeze™ (16 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "75",
+        "42",
+        "0",
+        "42",
+        "41",
+        "0"
+      ],
+      "id": "z535285-item-1090956-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Passionfruit Refresca Freeze™ (20 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "53",
+        "0",
+        "52",
+        "51",
+        "0"
+      ],
+      "id": "z310796-item-1090957-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pretty Pink Baja Blast (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "65",
+        "0",
+        "64",
+        "64",
+        "0"
+      ],
+      "id": "z524323-item-1153313-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pretty Pink Baja Blast (20 oz)\n[more info]",
+        "310",
+        "0",
+        "0",
+        "0",
+        "0",
+        "80",
+        "80",
+        "0",
+        "78",
+        "78",
+        "0"
+      ],
+      "id": "z686508-item-1153314-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pretty Pink Baja Blast (30 oz)\n[more info]",
+        "470",
+        "0",
+        "0",
+        "0",
+        "0",
+        "120",
+        "123",
+        "0",
+        "120",
+        "120",
+        "0"
+      ],
+      "id": "z380592-item-1153315-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pretty Pink Baja Blast Freeze (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "48",
+        "0",
+        "46",
+        "46",
+        "0"
+      ],
+      "id": "z204449-item-1153316-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pretty Pink Baja Blast Freeze (20 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "58",
+        "0",
+        "56",
+        "56",
+        "0"
+      ],
+      "id": "z781120-item-1153317-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Steak and Jalapeño Fries\n[more info]",
+        "470",
+        "29",
+        "3.5",
+        "0",
+        "25",
+        "1,440",
+        "40",
+        "5",
+        "3",
+        "<1",
+        "12"
+      ],
+      "id": "z229421-item-272551-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Dream Refresca\n[more info]",
+        "320",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "270",
+        "82",
+        "0",
+        "79",
+        "79",
+        "0"
+      ],
+      "id": "z934552-item-889510-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Tropics Energy\n[more info]",
+        "50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "35",
+        "13",
+        "0",
+        "13",
+        "13",
+        "0"
+      ],
+      "id": "z625640-item-1153003-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Supreme Nacho Fries\n[more info]",
+        "550",
+        "35",
+        "7",
+        "0",
+        "35",
+        "1,240",
+        "45",
+        "6",
+        "3",
+        "0",
+        "13"
+      ],
+      "id": "z323463-item-964597-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tajín® Cheesy Gordita Crunch\n[more info]",
+        "460",
+        "22",
+        "9",
+        "0",
+        "50",
+        "1,150",
+        "45",
+        "6",
+        "7",
+        "2",
+        "19"
+      ],
+      "id": "z319531-item-1112752-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tajín® Pineapple Strawberry Freeze™ (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "250",
+        "47",
+        "0",
+        "47",
+        "47",
+        "0"
+      ],
+      "id": "z934936-item-1112757-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tajín® Pineapple Strawberry Freeze™ (20 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "270",
+        "58",
+        "0",
+        "57",
+        "57",
+        "0"
+      ],
+      "id": "z585281-item-1112758-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tajín®Taco\n[more info]",
+        "210",
+        "12",
+        "4.5",
+        "0",
+        "25",
+        "690",
+        "16",
+        "4",
+        "3",
+        "2",
+        "8"
+      ],
+      "id": "z858635-item-830305-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "CANTINA CHICKEN MENU"
+      ]
+    },
+    {
+      "cells": [
+        "Avocado Salsa Verde Packet\n[more info]",
+        "50",
+        "5",
+        "1",
+        "0",
+        "0",
+        "70",
+        "<1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z983599-item-441114-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cantina Chicken Bowl\n[more info]",
+        "580",
+        "29",
+        "8",
+        "0",
+        "75",
+        "1,320",
+        "55",
+        "11",
+        "4",
+        "0",
+        "26"
+      ],
+      "id": "z354981-item-423324-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cantina Chicken Burrito\n[more info]",
+        "530",
+        "28",
+        "9",
+        "0",
+        "80",
+        "1,190",
+        "44",
+        "5",
+        "4",
+        "1",
+        "24"
+      ],
+      "id": "z602443-item-423325-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cantina Chicken Crispy Taco\n[more info]",
+        "270",
+        "15",
+        "6",
+        "0",
+        "50",
+        "520",
+        "19",
+        "4",
+        "<1",
+        "0",
+        "15"
+      ],
+      "id": "z816445-item-423320-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cantina Chicken Rolled Quesadilla\n[more info]",
+        "570",
+        "28",
+        "13",
+        "0",
+        "105",
+        "1,410",
+        "46",
+        "5",
+        "3",
+        "1",
+        "33"
+      ],
+      "id": "z947378-item-752915-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cantina Chicken Soft Taco\n[more info]",
+        "210",
+        "10",
+        "3.5",
+        "0",
+        "35",
+        "530",
+        "19",
+        "3",
+        "2",
+        "<1",
+        "12"
+      ],
+      "id": "z187669-item-423323-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "TACOS"
+      ]
+    },
+    {
+      "cells": [
+        "Black Bean Chalupa Supreme® (V)\n[more info]",
+        "340",
+        "17",
+        "3.5",
+        "0",
+        "10",
+        "450",
+        "36",
+        "7",
+        "4",
+        "<1",
+        "10"
+      ],
+      "id": "z146471-item-354869-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chalupa Supreme® - Beef\n[more info]",
+        "350",
+        "20",
+        "5",
+        "0",
+        "25",
+        "570",
+        "32",
+        "4",
+        "3",
+        "<1",
+        "12"
+      ],
+      "id": "z340964-item-166739-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chalupa Supreme® - Chicken\n[more info]",
+        "330",
+        "17",
+        "3.5",
+        "0",
+        "35",
+        "580",
+        "30",
+        "3",
+        "3",
+        "<1",
+        "15"
+      ],
+      "id": "z169987-item-166740-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chalupa Supreme® - Steak\n[more info]",
+        "340",
+        "18",
+        "4.5",
+        "0",
+        "30",
+        "590",
+        "30",
+        "3",
+        "4",
+        "2",
+        "15"
+      ],
+      "id": "z994621-item-166741-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Gordita Crunch\n[more info]",
+        "480",
+        "26",
+        "10",
+        "0",
+        "50",
+        "830",
+        "44",
+        "6",
+        "4",
+        "<1",
+        "20"
+      ],
+      "id": "z140219-item-354902-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crunchy Taco\n[more info]",
+        "170",
+        "9",
+        "4",
+        "0",
+        "25",
+        "310",
+        "13",
+        "3",
+        "0",
+        "0",
+        "7"
+      ],
+      "id": "z922713-item-166772-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crunchy Taco Supreme®\n[more info]",
+        "190",
+        "10",
+        "4.5",
+        "0",
+        "25",
+        "320",
+        "16",
+        "3",
+        "1",
+        "0",
+        "8"
+      ],
+      "id": "z590874-item-166774-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Doritos® Cheesy Gordita Crunch - Nacho Cheese\n[more info]",
+        "480",
+        "26",
+        "10",
+        "0",
+        "50",
+        "890",
+        "43",
+        "5",
+        "4",
+        "1",
+        "20"
+      ],
+      "id": "z613236-item-166811-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Double Stacked Taco\n[more info]",
+        "320",
+        "16",
+        "5",
+        "0",
+        "25",
+        "610",
+        "34",
+        "4",
+        "2",
+        "<1",
+        "10"
+      ],
+      "id": "z361383-item-439526-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nacho Cheese Doritos® Locos Taco\n[more info]",
+        "170",
+        "10",
+        "4",
+        "0",
+        "25",
+        "370",
+        "13",
+        "3",
+        "<1",
+        "0",
+        "7"
+      ],
+      "id": "z454706-item-166781-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nacho Cheese Doritos® Locos Taco Supreme®\n[more info]",
+        "190",
+        "11",
+        "4.5",
+        "0",
+        "30",
+        "380",
+        "15",
+        "3",
+        "2",
+        "0",
+        "8"
+      ],
+      "id": "z940061-item-166779-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Soft Taco - Beef\n[more info]",
+        "180",
+        "8",
+        "4",
+        "0",
+        "25",
+        "500",
+        "18",
+        "3",
+        "1",
+        "<1",
+        "9"
+      ],
+      "id": "z466714-item-166975-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Soft Taco - Chicken\n[more info]",
+        "160",
+        "5",
+        "2.5",
+        "0",
+        "35",
+        "510",
+        "16",
+        "1",
+        "1",
+        "<1",
+        "12"
+      ],
+      "id": "z718353-item-166759-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Soft Taco Supreme® - Beef\n[more info]",
+        "200",
+        "9",
+        "5",
+        "0",
+        "25",
+        "520",
+        "21",
+        "3",
+        "2",
+        "<1",
+        "9"
+      ],
+      "id": "z383369-item-354928-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Soft Taco Supreme® - Chicken\n[more info]",
+        "180",
+        "6",
+        "3.5",
+        "0",
+        "35",
+        "520",
+        "19",
+        "2",
+        "2",
+        "<1",
+        "12"
+      ],
+      "id": "z792595-item-354929-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Spicy Potato Soft Taco (V)\n[more info]",
+        "240",
+        "11",
+        "3",
+        "0",
+        "10",
+        "470",
+        "28",
+        "2",
+        "1",
+        "<1",
+        "5"
+      ],
+      "id": "z915534-item-360539-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "BURRITOS"
+      ]
+    },
+    {
+      "cells": [
+        "Bean Burrito (V)\n[more info]",
+        "360",
+        "10",
+        "4.5",
+        "0",
+        "5",
+        "1,080",
+        "54",
+        "8",
+        "3",
+        "2",
+        "13"
+      ],
+      "id": "z209168-item-288828-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beefy 5-Layer Burrito\n[more info]",
+        "490",
+        "18",
+        "8",
+        "0",
+        "30",
+        "1,290",
+        "65",
+        "7",
+        "4",
+        "2",
+        "17"
+      ],
+      "id": "z553829-item-166718-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Bean Grilled Cheese Burrito\n[more info]",
+        "680",
+        "33",
+        "13",
+        "0",
+        "55",
+        "1,360",
+        "72",
+        "9",
+        "5",
+        "2",
+        "23"
+      ],
+      "id": "z773410-item-384502-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Burrito Supreme® - Beef\n[more info]",
+        "390",
+        "14",
+        "6",
+        "0",
+        "25",
+        "1,160",
+        "52",
+        "8",
+        "4",
+        "2",
+        "16"
+      ],
+      "id": "z459356-item-166727-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Burrito Supreme® - Chicken\n[more info]",
+        "370",
+        "11",
+        "5",
+        "0",
+        "35",
+        "1,170",
+        "49",
+        "6",
+        "4",
+        "2",
+        "19"
+      ],
+      "id": "z550980-item-166728-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Burrito Supreme® - Steak\n[more info]",
+        "380",
+        "12",
+        "6",
+        "0",
+        "30",
+        "1,180",
+        "50",
+        "6",
+        "5",
+        "3",
+        "19"
+      ],
+      "id": "z419487-item-166730-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Bean & Rice Burrito (V)\n[more info]",
+        "400",
+        "16",
+        "3.5",
+        "0",
+        "<5",
+        "950",
+        "56",
+        "6",
+        "3",
+        "2",
+        "9"
+      ],
+      "id": "z744353-item-292244-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Double Beef Burrito\n[more info]",
+        "560",
+        "25",
+        "9",
+        "0",
+        "50",
+        "1,340",
+        "64",
+        "7",
+        "3",
+        "2",
+        "20"
+      ],
+      "id": "z719891-item-198433-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chicken Enchilada Burrito\n[more info]",
+        "370",
+        "11",
+        "5",
+        "0",
+        "40",
+        "1,150",
+        "50",
+        "4",
+        "3",
+        "2",
+        "18"
+      ],
+      "id": "z526131-item-436225-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chili Cheese Burrito (regional)\n[more info]",
+        "380",
+        "17",
+        "9",
+        "0",
+        "40",
+        "970",
+        "41",
+        "4",
+        "2",
+        "1",
+        "15"
+      ],
+      "id": "z865179-item-167116-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grilled Cheese Burrito\n[more info]",
+        "690",
+        "36",
+        "15",
+        "0",
+        "70",
+        "1,480",
+        "68",
+        "7",
+        "4",
+        "2",
+        "25"
+      ],
+      "id": "z191015-item-277318-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grilled Cheese Burrito - Chicken\n[more info]",
+        "670",
+        "33",
+        "13",
+        "0",
+        "80",
+        "1,490",
+        "66",
+        "6",
+        "4",
+        "2",
+        "28"
+      ],
+      "id": "z674844-item-420889-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grilled Cheese Burrito - Steak\n[more info]",
+        "680",
+        "34",
+        "14",
+        "0",
+        "75",
+        "1,500",
+        "66",
+        "6",
+        "5",
+        "2",
+        "28"
+      ],
+      "id": "z558006-item-420881-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "NACHOS"
+      ]
+    },
+    {
+      "cells": [
+        "Chips and Nacho Cheese Sauce (V)\n[more info]",
+        "220",
+        "13",
+        "1.5",
+        "0",
+        "0",
+        "280",
+        "24",
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z538725-item-166763-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Loaded Beef Nachos\n[more info]",
+        "440",
+        "24",
+        "5",
+        "0",
+        "20",
+        "910",
+        "45",
+        "9",
+        "2",
+        "<1",
+        "12"
+      ],
+      "id": "z615930-item-439525-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nachos BellGrande® - Beef\n[more info]",
+        "730",
+        "38",
+        "6",
+        "0",
+        "20",
+        "1,180",
+        "81",
+        "13",
+        "4",
+        "<1",
+        "17"
+      ],
+      "id": "z335198-item-354931-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nachos BellGrande® - Chicken\n[more info]",
+        "710",
+        "35",
+        "5",
+        "0",
+        "30",
+        "1,190",
+        "79",
+        "12",
+        "4",
+        "<1",
+        "20"
+      ],
+      "id": "z924810-item-275310-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nachos BellGrande® - Steak\n[more info]",
+        "720",
+        "36",
+        "5",
+        "0",
+        "25",
+        "1,200",
+        "79",
+        "12",
+        "5",
+        "1",
+        "20"
+      ],
+      "id": "z285881-item-275311-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "QUESADILLAS"
+      ]
+    },
+    {
+      "cells": [
+        "Quesadilla - Cheese (V)\n[more info]",
+        "440",
+        "22",
+        "11",
+        "0",
+        "50",
+        "980",
+        "43",
+        "4",
+        "3",
+        "1",
+        "18"
+      ],
+      "id": "z842263-item-288829-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Quesadilla - Chicken\n[more info]",
+        "490",
+        "23",
+        "11",
+        "0",
+        "75",
+        "1,240",
+        "44",
+        "4",
+        "3",
+        "1",
+        "26"
+      ],
+      "id": "z462467-item-166758-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Quesadilla - Steak\n[more info]",
+        "500",
+        "24",
+        "12",
+        "0",
+        "70",
+        "1,260",
+        "44",
+        "4",
+        "4",
+        "2",
+        "26"
+      ],
+      "id": "z291821-item-166846-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "SPECIALTIES"
+      ]
+    },
+    {
+      "cells": [
+        "3-Cheese Chicken Flatbread Melt\n[more info]",
+        "320",
+        "14",
+        "6",
+        "0",
+        "50",
+        "750",
+        "30",
+        "3",
+        "4",
+        "<1",
+        "20"
+      ],
+      "id": "z800143-item-441180-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Bean Crunchwrap Supreme® (V)\n[more info]",
+        "520",
+        "17",
+        "5",
+        "0",
+        "<5",
+        "1,090",
+        "78",
+        "8",
+        "6",
+        "2",
+        "13"
+      ],
+      "id": "z508306-item-292245-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Roll Up (V)\n[more info]",
+        "170",
+        "8",
+        "5",
+        "0",
+        "25",
+        "420",
+        "18",
+        "1",
+        "1",
+        "<1",
+        "8"
+      ],
+      "id": "z745256-item-288830-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crunchwrap Supreme®\n[more info]",
+        "530",
+        "20",
+        "7",
+        "0",
+        "20",
+        "1,210",
+        "74",
+        "6",
+        "6",
+        "2",
+        "15"
+      ],
+      "id": "z522987-item-166771-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Pizza\n[more info]",
+        "530",
+        "27",
+        "8",
+        "0",
+        "40",
+        "1,000",
+        "51",
+        "8",
+        "3",
+        "<1",
+        "19"
+      ],
+      "id": "z752060-item-166804-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Stacker\n[more info]",
+        "390",
+        "17",
+        "8",
+        "0",
+        "40",
+        "1,060",
+        "43",
+        "4",
+        "3",
+        "2",
+        "17"
+      ],
+      "id": "z491824-item-242452-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Veggie Mexican Pizza (V)\n[more info]",
+        "460",
+        "23",
+        "6",
+        "0",
+        "25",
+        "740",
+        "48",
+        "7",
+        "3",
+        "<1",
+        "14"
+      ],
+      "id": "z121586-item-313286-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "SIDES & SWEETS"
+      ]
+    },
+    {
+      "cells": [
+        "Black Beans & Rice (V)\n[more info]",
+        "160",
+        "4.5",
+        "0",
+        "0",
+        "0",
+        "370",
+        "25",
+        "5",
+        "<1",
+        "0",
+        "4"
+      ],
+      "id": "z386368-item-288835-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Beans (V)\n[more info]",
+        "50",
+        "1.5",
+        "0",
+        "0",
+        "0",
+        "140",
+        "7",
+        "4",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z237715-item-288836-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Fiesta Potatoes (V)\n[more info]",
+        "240",
+        "12",
+        "1.5",
+        "0",
+        "<5",
+        "520",
+        "29",
+        "3",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z613076-item-166751-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (2 Pk) (V)\n[more info]",
+        "170",
+        "11",
+        "3.5",
+        "0",
+        "5",
+        "70",
+        "15",
+        "<1",
+        "9",
+        "9",
+        "2"
+      ],
+      "id": "z612479-item-167371-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (12 Pk - Serves 4) (V)\n[more info]",
+        "1,010",
+        "68",
+        "22",
+        "0",
+        "40",
+        "430",
+        "88",
+        "5",
+        "52",
+        "52",
+        "11"
+      ],
+      "id": "z665739-item-167370-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnamon Twists (V)\n[more info]",
+        "170",
+        "6",
+        "0",
+        "0",
+        "0",
+        "150",
+        "27",
+        "<1",
+        "11",
+        "0",
+        "2"
+      ],
+      "id": "z172503-item-166768-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diablo Sauce Packet (V)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "35",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z380504-item-314997-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Fire Sauce Packet (V)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z228042-item-314996-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hot Sauce Packet (V)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z149369-item-314995-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Large Nacho Fries\n[more info]",
+        "500",
+        "29",
+        "2.5",
+        "0",
+        "0",
+        "1,090",
+        "52",
+        "5",
+        "1",
+        "0",
+        "6"
+      ],
+      "id": "z556426-item-306421-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mild Sauce Packet (V)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "30",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z721063-item-314994-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Nacho Fries\n[more info]",
+        "350",
+        "21",
+        "2",
+        "0",
+        "0",
+        "790",
+        "36",
+        "3",
+        "1",
+        "0",
+        "4"
+      ],
+      "id": "z178168-item-244268-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pintos N Cheese (V)\n[more info]",
+        "170",
+        "6",
+        "3",
+        "0",
+        "10",
+        "680",
+        "19",
+        "7",
+        "1",
+        "<1",
+        "9"
+      ],
+      "id": "z605965-item-288834-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "DRINKS"
+      ]
+    },
+    {
+      "cells": [
+        "Blue Raspberry Freeze™ (16 oz)\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "35",
+        "30",
+        "0",
+        "30",
+        "30",
+        "0"
+      ],
+      "id": "z707519-item-208065-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Raspberry Freeze™ (20 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "38",
+        "0",
+        "38",
+        "38",
+        "0"
+      ],
+      "id": "z960996-item-208066-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ Coffee - Hot\n[more info]",
+        "160",
+        "2",
+        "1.5",
+        "0",
+        "5",
+        "75",
+        "34",
+        "0",
+        "22",
+        "13",
+        "1"
+      ],
+      "id": "z676413-item-169300-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ Coffee - Iced\n[more info]",
+        "160",
+        "2",
+        "1.5",
+        "0",
+        "5",
+        "85",
+        "34",
+        "0",
+        "22",
+        "13",
+        "1"
+      ],
+      "id": "z563299-item-169301-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hot Coffee with Creamer\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "10",
+        "8",
+        "0",
+        "7",
+        "7",
+        "<1"
+      ],
+      "id": "z886792-item-363370-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Iced Coffee with Creamer\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "15",
+        "8",
+        "0",
+        "7",
+        "7",
+        "<1"
+      ],
+      "id": "z666065-item-363371-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lowfat Milk - CA (Regional)\n[more info]",
+        "100",
+        "2",
+        "1.5",
+        "0",
+        "10",
+        "130",
+        "13",
+        "0",
+        "12",
+        "0",
+        "9"
+      ],
+      "id": "z495934-item-216680-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lowfat Milk - Federal (Regional)\n[more info]",
+        "80",
+        "2",
+        "1.5",
+        "0",
+        "10",
+        "100",
+        "10",
+        "0",
+        "9",
+        "0",
+        "7"
+      ],
+      "id": "z630246-item-216679-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z204949-item-195503-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z504748-item-195504-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Orange Juice\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "33",
+        "<1",
+        "28",
+        "28",
+        "2"
+      ],
+      "id": "z930091-item-169302-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Premium Roast Coffee - Hot\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z371926-item-384493-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Premium Roast Coffee - Iced\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z454348-item-384494-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Water\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z944015-item-217837-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Wild Strawberry Freeze™ (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z513356-item-312805-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Wild Strawberry Freeze™ (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z615322-item-312807-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "LIVE MAS CAFE"
+      ]
+    },
+    {
+      "cells": [
+        "Caramel Dulce Churro Chiller (16 oz)\n[more info]",
+        "560",
+        "22",
+        "14",
+        "0.5",
+        "<5",
+        "400",
+        "86",
+        "0",
+        "84",
+        "71",
+        "8"
+      ],
+      "id": "z308946-item-809241-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Caramel Dulce Churro Chiller (20 oz)\n[more info]",
+        "760",
+        "29",
+        "18",
+        "1",
+        "10",
+        "530",
+        "116",
+        "0",
+        "113",
+        "96",
+        "11"
+      ],
+      "id": "z665131-item-809242-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Caramel Dulce Cream Cold Brew (16 oz)\n[more info]",
+        "140",
+        "8",
+        "7",
+        "0",
+        "<5",
+        "50",
+        "18",
+        "0",
+        "14",
+        "14",
+        "1"
+      ],
+      "id": "z822922-item-1112305-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Caramel Dulce Cream Cold Brew (20 oz)\n[more info]",
+        "150",
+        "8",
+        "7",
+        "0",
+        "<5",
+        "50",
+        "18",
+        "0",
+        "14",
+        "14",
+        "2"
+      ],
+      "id": "z689927-item-1112306-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Caramel Coffee - Hot\n[more info]",
+        "200",
+        "2.5",
+        "1.5",
+        "0",
+        "10",
+        "85",
+        "42",
+        "0",
+        "25",
+        "15",
+        "2"
+      ],
+      "id": "z275243-item-646646-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Caramel Coffee - Iced (16 oz)\n[more info]",
+        "290",
+        "11",
+        "6",
+        "0",
+        "0",
+        "180",
+        "43",
+        "0",
+        "28",
+        "13",
+        "3"
+      ],
+      "id": "z400516-item-809253-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Caramel Coffee - Iced (20 oz)\n[more info]",
+        "290",
+        "11",
+        "6",
+        "0",
+        "0",
+        "180",
+        "44",
+        "0",
+        "28",
+        "13",
+        "4"
+      ],
+      "id": "z327378-item-809254-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Caramel Latte Chiller (16 oz)\n[more info]",
+        "480",
+        "18",
+        "11",
+        "0.5",
+        "<5",
+        "290",
+        "70",
+        "0",
+        "53",
+        "34",
+        "6"
+      ],
+      "id": "z213996-item-809247-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Caramel Latte Chiller (19 oz)\n[more info]",
+        "620",
+        "25",
+        "15",
+        "1",
+        "<5",
+        "400",
+        "89",
+        "0",
+        "71",
+        "48",
+        "9"
+      ],
+      "id": "z362803-item-809248-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cold Brew - Black (16 oz)\n[more info]",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z251323-item-1112301-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cold Brew - Black (20 oz)\n[more info]",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z451759-item-1112302-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Berry Agua Refresca\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "45",
+        "0",
+        "43",
+        "40",
+        "0"
+      ],
+      "id": "z640878-item-829823-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Berry Limonada\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "190",
+        "57",
+        "0",
+        "56",
+        "54",
+        "0"
+      ],
+      "id": "z200185-item-829824-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dragonfruit Strawberry Limonada\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "190",
+        "56",
+        "0",
+        "55",
+        "54",
+        "0"
+      ],
+      "id": "z790724-item-889511-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mango Peach Agua Refresca\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "43",
+        "0",
+        "42",
+        "40",
+        "0"
+      ],
+      "id": "z511574-item-829825-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mango Peach Limonada\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "190",
+        "56",
+        "0",
+        "56",
+        "54",
+        "0"
+      ],
+      "id": "z352507-item-829826-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Chocolate Churro Chiller (16 oz)\n[more info]",
+        "500",
+        "21",
+        "13",
+        "0.5",
+        "0",
+        "380",
+        "71",
+        "0",
+        "66",
+        "53",
+        "8"
+      ],
+      "id": "z596847-item-809243-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Chocolate Churro Chiller (20 oz)\n[more info]",
+        "660",
+        "28",
+        "18",
+        "1",
+        "0",
+        "500",
+        "94",
+        "0",
+        "86",
+        "68",
+        "10"
+      ],
+      "id": "z896664-item-809244-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Mocha Coffee - Hot\n[more info]",
+        "170",
+        "3",
+        "1.5",
+        "0",
+        "5",
+        "60",
+        "34",
+        "0",
+        "21",
+        "21",
+        "2"
+      ],
+      "id": "z559765-item-809259-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Mocha Coffee - Iced (16 oz)\n[more info]",
+        "290",
+        "12",
+        "7",
+        "0",
+        "<5",
+        "150",
+        "41",
+        "0",
+        "30",
+        "25",
+        "4"
+      ],
+      "id": "z551314-item-809255-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Mocha Coffee - Iced (20 oz)\n[more info]",
+        "310",
+        "12",
+        "7",
+        "0",
+        "<5",
+        "160",
+        "46",
+        "0",
+        "32",
+        "27",
+        "4"
+      ],
+      "id": "z980167-item-809256-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Mocha Latte Chiller (16 oz)\n[more info]",
+        "480",
+        "19",
+        "12",
+        "0.5",
+        "5",
+        "260",
+        "68",
+        "0",
+        "55",
+        "46",
+        "7"
+      ],
+      "id": "z242599-item-809249-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mexican Mocha Latte Chiller (20 oz)\n[more info]",
+        "620",
+        "26",
+        "16",
+        "1",
+        "5",
+        "370",
+        "87",
+        "0",
+        "72",
+        "59",
+        "9"
+      ],
+      "id": "z305243-item-809250-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pineapple Lime Rockstar Refresca\n[more info]",
+        "60",
+        "0",
+        "0",
+        "0",
+        "0",
+        "30",
+        "14",
+        "0",
+        "14",
+        "14",
+        "0"
+      ],
+      "id": "z405189-item-829828-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Lemonade Frost (16 oz)\n[more info]",
+        "190",
+        "1.5",
+        "1",
+        "0",
+        "0",
+        "140",
+        "48",
+        "0",
+        "47",
+        "46",
+        "<1"
+      ],
+      "id": "z185762-item-809262-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pink Lemonade Frost (20 oz)\n[more info]",
+        "280",
+        "3.5",
+        "2",
+        "0",
+        "0",
+        "200",
+        "67",
+        "0",
+        "66",
+        "63",
+        "1"
+      ],
+      "id": "z999973-item-809263-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Purple Velvet Cream Cold Brew (16 oz)\n[more info]",
+        "120",
+        "7",
+        "7",
+        "0",
+        "<5",
+        "25",
+        "13",
+        "0",
+        "10",
+        "10",
+        "1"
+      ],
+      "id": "z205055-item-1112307-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Purple Velvet Cream Cold Brew (20 oz)\n[more info]",
+        "120",
+        "7",
+        "7",
+        "0",
+        "<5",
+        "30",
+        "13",
+        "0",
+        "10",
+        "10",
+        "1"
+      ],
+      "id": "z794597-item-1112308-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Lime Refresca Freeze (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "51",
+        "0",
+        "49",
+        "49",
+        "0"
+      ],
+      "id": "z953155-item-646138-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Lime Refresca Freeze (20 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "61",
+        "0",
+        "60",
+        "59",
+        "0"
+      ],
+      "id": "z724701-item-648317-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Matcha Chiller (16 oz)\n[more info]",
+        "590",
+        "24",
+        "14",
+        "0.5",
+        "0",
+        "340",
+        "87",
+        "0",
+        "70",
+        "58",
+        "7"
+      ],
+      "id": "z411772-item-809260-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Matcha Chiller (20 oz)\n[more info]",
+        "780",
+        "30",
+        "19",
+        "1",
+        "0",
+        "450",
+        "117",
+        "0",
+        "95",
+        "78",
+        "10"
+      ],
+      "id": "z533249-item-809261-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Passionfruit Agua Refresca\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "43",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z600864-item-829821-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Strawberry Passionfruit Limonada\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "190",
+        "56",
+        "0",
+        "55",
+        "55",
+        "0"
+      ],
+      "id": "z297493-item-829822-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropical Punch Rockstar Refresca\n[more info]",
+        "80",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "20",
+        "0",
+        "19",
+        "19",
+        "0"
+      ],
+      "id": "z238662-item-829827-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Cream Cold Brew (16 oz)\n[more info]",
+        "90",
+        "7",
+        "6",
+        "0",
+        "<5",
+        "25",
+        "7",
+        "0",
+        "4",
+        "4",
+        "1"
+      ],
+      "id": "z539661-item-1112303-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Cream Cold Brew (20 oz)\n[more info]",
+        "140",
+        "11",
+        "10",
+        "0",
+        "5",
+        "40",
+        "10",
+        "0",
+        "7",
+        "7",
+        "1"
+      ],
+      "id": "z530380-item-1112304-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Crema Coffee - Hot\n[more info]",
+        "110",
+        "2",
+        "1",
+        "0",
+        "5",
+        "10",
+        "21",
+        "0",
+        "15",
+        "15",
+        "2"
+      ],
+      "id": "z864360-item-646644-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Crema Coffee - Iced (16 oz)\n[more info]",
+        "240",
+        "11",
+        "7",
+        "0",
+        "<5",
+        "110",
+        "31",
+        "0",
+        "25",
+        "21",
+        "3"
+      ],
+      "id": "z972954-item-809257-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Crema Coffee - Iced (20 oz)\n[more info]",
+        "250",
+        "11",
+        "7",
+        "0",
+        "<5",
+        "115",
+        "32",
+        "0",
+        "25",
+        "21",
+        "3"
+      ],
+      "id": "z322085-item-809258-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Crema Latte Chiller (16 oz)\n[more info]",
+        "430",
+        "19",
+        "11",
+        "0.5",
+        "5",
+        "220",
+        "59",
+        "0",
+        "50",
+        "42",
+        "6"
+      ],
+      "id": "z307102-item-809251-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Crema Latte Chiller (20 oz)\n[more info]",
+        "580",
+        "26",
+        "16",
+        "1",
+        "5",
+        "330",
+        "77",
+        "0",
+        "68",
+        "55",
+        "9"
+      ],
+      "id": "z375131-item-809252-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Wild Strawberry Churro Chiller (16 oz)\n[more info]",
+        "510",
+        "20",
+        "13",
+        "0.5",
+        "0",
+        "350",
+        "77",
+        "0",
+        "69",
+        "57",
+        "7"
+      ],
+      "id": "z776344-item-809245-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Wild Strawberry Churro Chiller (20 oz)\n[more info]",
+        "680",
+        "27",
+        "17",
+        "1",
+        "0",
+        "470",
+        "102",
+        "0",
+        "91",
+        "74",
+        "10"
+      ],
+      "id": "z340898-item-809246-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "LUXE VALUE MENU"
+      ]
+    },
+    {
+      "cells": [
+        "3-Cheese Chicken Flatbread Melt - Value Menu\n[more info]",
+        "320",
+        "14",
+        "6",
+        "0",
+        "50",
+        "750",
+        "30",
+        "3",
+        "4",
+        "<1",
+        "20"
+      ],
+      "id": "z966508-item-467398-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Avocado Ranch Chicken Stacker\n[more info]",
+        "350",
+        "15",
+        "4.5",
+        "0",
+        "35",
+        "890",
+        "40",
+        "3",
+        "3",
+        "1",
+        "16"
+      ],
+      "id": "z543471-item-964760-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beefy Potato Loaded Griller\n[more info]",
+        "480",
+        "23",
+        "6",
+        "0",
+        "25",
+        "1,120",
+        "56",
+        "5",
+        "3",
+        "2",
+        "12"
+      ],
+      "id": "z991824-item-829438-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Bean & Rice Burrito - Value Menu\n[more info]",
+        "400",
+        "16",
+        "3.5",
+        "0",
+        "<5",
+        "950",
+        "56",
+        "6",
+        "3",
+        "2",
+        "9"
+      ],
+      "id": "z963259-item-167052-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Double Beef Burrito - Value Menu\n[more info]",
+        "560",
+        "25",
+        "9",
+        "0",
+        "50",
+        "1,340",
+        "64",
+        "7",
+        "3",
+        "2",
+        "20"
+      ],
+      "id": "z930240-item-467400-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Fiesta Potatoes - Value Menu\n[more info]",
+        "240",
+        "12",
+        "1.5",
+        "0",
+        "<5",
+        "520",
+        "29",
+        "3",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z987098-item-360534-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Roll Up - Value Menu\n[more info]",
+        "170",
+        "8",
+        "5",
+        "0",
+        "25",
+        "420",
+        "18",
+        "1",
+        "1",
+        "<1",
+        "8"
+      ],
+      "id": "z829691-item-167051-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chicken Crunchadilla\n[more info]",
+        "280",
+        "12",
+        "4.5",
+        "0",
+        "40",
+        "650",
+        "27",
+        "2",
+        "2",
+        "<1",
+        "15"
+      ],
+      "id": "z689973-item-948084-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chicken Enchilada Burrito - Value Menu\n[more info]",
+        "370",
+        "11",
+        "5",
+        "0",
+        "40",
+        "1,150",
+        "50",
+        "4",
+        "3",
+        "2",
+        "18"
+      ],
+      "id": "z308169-item-467399-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chips and Nacho Supreme Dip\n[more info]",
+        "360",
+        "19",
+        "4.5",
+        "0",
+        "20",
+        "720",
+        "37",
+        "7",
+        "3",
+        "0",
+        "10"
+      ],
+      "id": "z406481-item-829440-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crispy Chicken Roll Up\n[more info]",
+        "280",
+        "13",
+        "4",
+        "0",
+        "30",
+        "710",
+        "27",
+        "2",
+        "1",
+        "<1",
+        "13"
+      ],
+      "id": "z864234-item-1171509-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Crunchwrap Dipper\n[more info]",
+        "270",
+        "15",
+        "4.5",
+        "0",
+        "20",
+        "610",
+        "26",
+        "2",
+        "2",
+        "<1",
+        "7"
+      ],
+      "id": "z280296-item-1177037-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Double Stacked Taco - Value Menu\n[more info]",
+        "320",
+        "16",
+        "5",
+        "0",
+        "25",
+        "610",
+        "34",
+        "4",
+        "2",
+        "<1",
+        "10"
+      ],
+      "id": "z610968-item-467397-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Loaded Beef Nachos - Value Menu\n[more info]",
+        "440",
+        "24",
+        "5",
+        "0",
+        "20",
+        "910",
+        "45",
+        "9",
+        "2",
+        "<1",
+        "12"
+      ],
+      "id": "z134432-item-467401-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mini Taco Salad\n[more info]",
+        "280",
+        "15",
+        "4",
+        "0",
+        "20",
+        "490",
+        "27",
+        "6",
+        "2",
+        "0",
+        "9"
+      ],
+      "id": "z339904-item-829439-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Spicy Potato Soft Taco - Value Menu\n[more info]",
+        "240",
+        "11",
+        "3",
+        "0",
+        "10",
+        "470",
+        "28",
+        "2",
+        "1",
+        "<1",
+        "5"
+      ],
+      "id": "z426996-item-167055-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "VEGGIE CRAVINGS\n\nTaco Bell is the first QSR restaurant to offer an American Vegetarian Association (AVA) certified vegetarian* menu."
+      ]
+    },
+    {
+      "cells": [
+        "Bean Burrito\n[more info]",
+        "360",
+        "10",
+        "4.5",
+        "0",
+        "5",
+        "1,080",
+        "54",
+        "8",
+        "3",
+        "2",
+        "13"
+      ],
+      "id": "z769820-item-166716-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Bean Chalupa Supreme®\n[more info]",
+        "340",
+        "17",
+        "3.5",
+        "0",
+        "10",
+        "450",
+        "36",
+        "7",
+        "4",
+        "<1",
+        "10"
+      ],
+      "id": "z522274-item-313269-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Bean Crunchwrap Supreme®\n[more info]",
+        "520",
+        "17",
+        "5",
+        "0",
+        "<5",
+        "1,090",
+        "78",
+        "8",
+        "6",
+        "2",
+        "13"
+      ],
+      "id": "z275877-item-275133-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Beans\n[more info]",
+        "50",
+        "1.5",
+        "0",
+        "0",
+        "0",
+        "140",
+        "7",
+        "4",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z904375-item-166945-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Beans & Rice\n[more info]",
+        "160",
+        "4.5",
+        "0",
+        "0",
+        "0",
+        "370",
+        "25",
+        "5",
+        "<1",
+        "0",
+        "4"
+      ],
+      "id": "z201788-item-166722-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheese Quesadilla\n[more info]",
+        "440",
+        "22",
+        "11",
+        "0",
+        "50",
+        "980",
+        "43",
+        "4",
+        "3",
+        "1",
+        "18"
+      ],
+      "id": "z979920-item-166742-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Bean & Rice Burrito\n[more info]",
+        "400",
+        "16",
+        "3.5",
+        "0",
+        "<5",
+        "950",
+        "56",
+        "6",
+        "3",
+        "2",
+        "9"
+      ],
+      "id": "z304761-item-166744-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Fiesta Potatoes\n[more info]",
+        "240",
+        "12",
+        "1.5",
+        "0",
+        "<5",
+        "520",
+        "29",
+        "3",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z962095-item-360540-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Roll Up\n[more info]",
+        "170",
+        "8",
+        "5",
+        "0",
+        "25",
+        "420",
+        "18",
+        "1",
+        "1",
+        "<1",
+        "8"
+      ],
+      "id": "z443382-item-166743-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Chips and Nacho Cheese Sauce\n[more info]",
+        "220",
+        "13",
+        "1.5",
+        "0",
+        "0",
+        "280",
+        "24",
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z347877-item-354896-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (2 Pack)\n[more info]",
+        "170",
+        "11",
+        "3.5",
+        "0",
+        "5",
+        "70",
+        "15",
+        "<1",
+        "9",
+        "9",
+        "2"
+      ],
+      "id": "z646061-item-166766-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (12 Pack - Serves 4)\n[more info]",
+        "1,010",
+        "68",
+        "22",
+        "0",
+        "40",
+        "430",
+        "88",
+        "5",
+        "52",
+        "52",
+        "11"
+      ],
+      "id": "z118695-item-166765-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnamon Twists\n[more info]",
+        "170",
+        "6",
+        "0",
+        "0",
+        "0",
+        "150",
+        "27",
+        "<1",
+        "11",
+        "0",
+        "2"
+      ],
+      "id": "z501656-item-354895-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hash Brown\n[more info]",
+        "170",
+        "11",
+        "1",
+        "0",
+        "0",
+        "330",
+        "14",
+        "2",
+        "<1",
+        "0",
+        "2"
+      ],
+      "id": "z298976-item-166950-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pintos N Cheese\n[more info]",
+        "170",
+        "6",
+        "3",
+        "0",
+        "10",
+        "680",
+        "19",
+        "7",
+        "1",
+        "<1",
+        "9"
+      ],
+      "id": "z214614-item-166816-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Spicy Potato Soft Taco\n[more info]",
+        "240",
+        "11",
+        "3",
+        "0",
+        "10",
+        "470",
+        "28",
+        "2",
+        "1",
+        "<1",
+        "5"
+      ],
+      "id": "z671397-item-166840-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Veggie Bowl\n[more info]",
+        "510",
+        "25",
+        "6",
+        "0",
+        "20",
+        "1,040",
+        "60",
+        "13",
+        "4",
+        "0",
+        "13"
+      ],
+      "id": "z499110-item-166734-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Veggie Mexican Pizza\n[more info]",
+        "460",
+        "23",
+        "6",
+        "0",
+        "25",
+        "740",
+        "48",
+        "7",
+        "3",
+        "<1",
+        "14"
+      ],
+      "id": "z410291-item-467404-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "BREAKFAST (REGIONAL)"
+      ]
+    },
+    {
+      "cells": [
+        "Breakfast California Crunchwrap - Bacon\n[more info]",
+        "640",
+        "37",
+        "12",
+        "0",
+        "135",
+        "1,360",
+        "54",
+        "5",
+        "3",
+        "2",
+        "21"
+      ],
+      "id": "z961403-item-166712-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast California Crunchwrap - Sausage\n[more info]",
+        "700",
+        "44",
+        "15",
+        "0",
+        "140",
+        "1,330",
+        "54",
+        "5",
+        "3",
+        "2",
+        "20"
+      ],
+      "id": "z269140-item-380011-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Crunchwrap - Bacon\n[more info]",
+        "660",
+        "40",
+        "13",
+        "0",
+        "140",
+        "1,370",
+        "54",
+        "5",
+        "3",
+        "2",
+        "21"
+      ],
+      "id": "z470986-item-166711-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Crunchwrap - Sausage Patty\n[more info]",
+        "740",
+        "49",
+        "16",
+        "0",
+        "150",
+        "1,270",
+        "55",
+        "5",
+        "4",
+        "2",
+        "21"
+      ],
+      "id": "z666483-item-420115-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Crunchwrap - Steak\n[more info]",
+        "650",
+        "38",
+        "12",
+        "0",
+        "145",
+        "1,410",
+        "55",
+        "5",
+        "4",
+        "2",
+        "24"
+      ],
+      "id": "z874874-item-166715-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Quesadilla - Bacon\n[more info]",
+        "500",
+        "26",
+        "13",
+        "0",
+        "155",
+        "1,240",
+        "42",
+        "3",
+        "3",
+        "2",
+        "25"
+      ],
+      "id": "z849142-item-208069-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Quesadilla - Sausage\n[more info]",
+        "500",
+        "27",
+        "13",
+        "0",
+        "150",
+        "1,110",
+        "42",
+        "3",
+        "3",
+        "2",
+        "23"
+      ],
+      "id": "z651768-item-208070-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Quesadilla - Steak\n[more info]",
+        "500",
+        "23",
+        "12",
+        "0",
+        "160",
+        "1,290",
+        "43",
+        "3",
+        "4",
+        "2",
+        "28"
+      ],
+      "id": "z100899-item-208071-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breakfast Salsa Packet (V)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "<1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z380392-item-314998-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Toasted Breakfast Burrito - Bacon\n[more info]",
+        "350",
+        "16",
+        "5",
+        "0",
+        "110",
+        "900",
+        "38",
+        "2",
+        "3",
+        "2",
+        "13"
+      ],
+      "id": "z212832-item-282320-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Toasted Breakfast Burrito - Fiesta Potato (V)\n[more info]",
+        "340",
+        "14",
+        "3.5",
+        "0",
+        "95",
+        "770",
+        "44",
+        "3",
+        "3",
+        "1",
+        "9"
+      ],
+      "id": "z440906-item-282321-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cheesy Toasted Breakfast Burrito - Sausage\n[more info]",
+        "350",
+        "17",
+        "6",
+        "0",
+        "105",
+        "770",
+        "38",
+        "2",
+        "3",
+        "2",
+        "10"
+      ],
+      "id": "z134258-item-282319-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (2 Pack) (V)\n[more info]",
+        "170",
+        "11",
+        "3.5",
+        "0",
+        "5",
+        "70",
+        "15",
+        "<1",
+        "9",
+        "9",
+        "2"
+      ],
+      "id": "z694897-item-354898-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ (12 Pack - Serves 4) (V)\n[more info]",
+        "1,010",
+        "68",
+        "22",
+        "0",
+        "40",
+        "430",
+        "88",
+        "5",
+        "52",
+        "52",
+        "11"
+      ],
+      "id": "z194797-item-354899-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ Coffee - Hot\n[more info]",
+        "160",
+        "2",
+        "1.5",
+        "0",
+        "5",
+        "75",
+        "34",
+        "0",
+        "22",
+        "13",
+        "1"
+      ],
+      "id": "z136824-item-169300-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cinnabon® Delights™ Coffee - Iced\n[more info]",
+        "160",
+        "2",
+        "1.5",
+        "0",
+        "5",
+        "85",
+        "34",
+        "0",
+        "22",
+        "13",
+        "1"
+      ],
+      "id": "z819840-item-169301-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grande Toasted Breakfast Burrito - Bacon\n[more info]",
+        "570",
+        "29",
+        "11",
+        "0",
+        "225",
+        "1,310",
+        "52",
+        "4",
+        "3",
+        "2",
+        "23"
+      ],
+      "id": "z425766-item-282326-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grande Toasted Breakfast Burrito - Sausage\n[more info]",
+        "570",
+        "30",
+        "11",
+        "0",
+        "220",
+        "1,180",
+        "52",
+        "4",
+        "3",
+        "2",
+        "21"
+      ],
+      "id": "z763476-item-282327-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Grande Toasted Breakfast Burrito - Steak\n[more info]",
+        "560",
+        "27",
+        "10",
+        "0",
+        "230",
+        "1,360",
+        "53",
+        "4",
+        "4",
+        "2",
+        "26"
+      ],
+      "id": "z118392-item-282325-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hash Brown (V)\n[more info]",
+        "170",
+        "11",
+        "1",
+        "0",
+        "0",
+        "330",
+        "14",
+        "2",
+        "<1",
+        "0",
+        "2"
+      ],
+      "id": "z891288-item-354897-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hash Brown Toasted Breakfast Burrito - Bacon\n[more info]",
+        "580",
+        "31",
+        "10",
+        "0",
+        "130",
+        "1,350",
+        "53",
+        "4",
+        "3",
+        "2",
+        "20"
+      ],
+      "id": "z214900-item-282322-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hash Brown Toasted Breakfast Burrito - Sausage\n[more info]",
+        "580",
+        "32",
+        "10",
+        "0",
+        "125",
+        "1,220",
+        "53",
+        "4",
+        "3",
+        "2",
+        "18"
+      ],
+      "id": "z292196-item-282323-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hash Brown Toasted Breakfast Burrito - Steak\n[more info]",
+        "570",
+        "29",
+        "9",
+        "0",
+        "135",
+        "1,400",
+        "54",
+        "4",
+        "4",
+        "2",
+        "24"
+      ],
+      "id": "z547931-item-282324-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hot Coffee with Creamer\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "10",
+        "8",
+        "0",
+        "7",
+        "7",
+        "<1"
+      ],
+      "id": "z872110-item-363370-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Iced Coffee with Creamer\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "15",
+        "8",
+        "0",
+        "7",
+        "7",
+        "<1"
+      ],
+      "id": "z452094-item-363371-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Orange Juice\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "33",
+        "<1",
+        "28",
+        "28",
+        "2"
+      ],
+      "id": "z927838-item-169302-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Premium Roast Coffee - Hot\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z373140-item-384493-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Premium Roast Coffee - Iced\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z657572-item-384494-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vanilla Creamer\n[more info]",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "3",
+        "3",
+        "0"
+      ],
+      "id": "z388157-item-388308-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "CANTINA MENU\n\nAt participating locations only"
+      ]
+    },
+    {
+      "cells": [
+        "Mad Tasty Grapefruit Sparkling Water\n[more info]",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z620135-item-388823-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mad Tasty Unicorn Tears Sparkling Water\n[more info]",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z514674-item-388821-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mad Tasty Watermelon Kiwi Sparkling Water\n[more info]",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z299284-item-388822-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mad Tasty Yuzu Citrus Sparkling Water\n[more info]",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z448080-item-388820-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z284318-item-195503-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z829925-item-195504-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Prosecco Sparkling Wine (350 mL)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "9",
+        "0",
+        "3",
+        "<1",
+        "0"
+      ],
+      "id": "z444161-item-216629-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Red Wine (6.3 fl oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "5",
+        "0",
+        "1",
+        "<1",
+        "0"
+      ],
+      "id": "z261382-item-216684-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Rum (80 proof)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z429607-item-216631-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tequila (80 proof)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z324875-item-216632-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vodka (80 proof)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z755895-item-216630-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "CANTINA BEER, WINE AND SPIRITS"
+      ]
+    },
+    {
+      "cells": [
+        "Anchor Steam (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z925941-item-363358-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Angel Island IPA (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z886068-item-381771-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Angel Island IPA (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z548710-item-381772-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Angry Orchard (16 oz)\n[more info]",
+        "260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z175427-item-363359-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Angry Orchard - Crisp Apple (12 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "0",
+        "20",
+        "20",
+        "0"
+      ],
+      "id": "z144232-item-390524-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Angry Orchard - Crisp Apple (16 oz)\n[more info]",
+        "260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "33",
+        "0",
+        "27",
+        "27",
+        "0"
+      ],
+      "id": "z670362-item-390525-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Barrio Blonde (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z262993-item-275167-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Barrio Blonde (16 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z407874-item-275168-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beach Bell Beer (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z417534-item-273297-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beach Bell Beer (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z485440-item-273298-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beer - General (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "13",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z235432-item-270780-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Beer - General (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "17",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z203388-item-270822-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bell's Two Hearted Ale (12 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "17",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z740754-item-388816-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bell's Two Hearted Ale (16 oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "22",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z909693-item-388817-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bell Tower Cerveza (12 oz)\n[more info]",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z543802-item-275220-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bell Tower Cerveza (16 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z581116-item-275221-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Abbey - The Rose (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z499679-item-390522-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Black Abbey - The Rose (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "17",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z260065-item-390523-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Belgian White (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z420091-item-270740-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Belgian White (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "19",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z632951-item-270782-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Belgian White (24 oz)\n[more info]",
+        "340",
+        "0",
+        "0",
+        "0",
+        "0",
+        "30",
+        "28",
+        "0",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z582186-item-427270-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Belgian White Bottle (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z565021-item-420794-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Mango Wheat (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "16",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z204932-item-388810-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Moon Mango Wheat (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z818725-item-388811-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Big City Bells Pilsner (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z893009-item-270741-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Big City Bells Pilsner (16 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z471690-item-270783-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Hoptical Illusion IPA (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "18",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z589187-item-273380-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Hoptical Illusion IPA (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "24",
+        "0",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z509748-item-273381-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Toasted Lager (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z306499-item-270742-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Blue Point Toasted Lager (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "20",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z807924-item-270784-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Cherry Blossom and Lime (12 oz)\n[more info]",
+        "90",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z526796-item-390520-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Cherry Blossom and Lime (16 oz)\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z861462-item-390521-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Space Camper Cosmic IPA (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z129094-item-390518-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Space Camper Cosmic IPA (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z775620-item-390519-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Unfiltered Wheat Beer (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z818602-item-390514-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Unfiltered Wheat Beer (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z448288-item-390515-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Unfiltered Wheat Beer 100 (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z503825-item-390516-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Boulevard Unfiltered Wheat Beer 100 (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z148500-item-390517-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breaking Bud (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z504620-item-392203-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Breaking Bud (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z883462-item-392204-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Brooklyn Lager (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "13",
+        "0",
+        "0"
+      ],
+      "id": "z791417-item-280704-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Brooklyn Lager (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "18",
+        "0",
+        "0"
+      ],
+      "id": "z229254-item-280705-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bud Light (12 oz)\n[more info]",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z561620-item-270744-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bud Light (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z199995-item-270786-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bud Light Bottle (16 oz)\n[more info]",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z592405-item-420790-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Bud Light Lime (12 oz)\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z391225-item-1190471-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Budweiser (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z104703-item-270745-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Budweiser (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z424015-item-270787-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Budweiser Bottle (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z201425-item-420791-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Busch Light (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z901208-item-427273-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Calicraft Coast (12 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z454222-item-388818-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Calicraft Coast (16 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z390680-item-388819-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Captain Lawrence Hop Commander (12 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z989364-item-347647-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Cool Kidz IPA (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z457220-item-363360-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Coors (Coors Banquet) (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "12",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z888349-item-270747-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Coors (Coors Banquet) (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "16",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z111041-item-270789-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Coors Light (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "5",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z254000-item-270746-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Coors Light (16 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "7",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z227968-item-270788-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Coors Light (24 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "10",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z976626-item-427271-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Copperhead Red (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z859884-item-275218-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Copperhead Red (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z603520-item-275219-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Extra (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "14",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z657195-item-270749-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Extra (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "19",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z297393-item-270791-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Light (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z312071-item-279954-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Light (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z197037-item-279955-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Premier (12 oz)\n[more info]",
+        "90",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z458632-item-276277-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Corona Premier (16 oz)\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "2",
+        "0",
+        "<1"
+      ],
+      "id": "z253925-item-276278-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dos Equis Lager Especial (12 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z884502-item-280004-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dos Equis Lager Especial (16 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z168592-item-280005-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dos Equis Lager Especial (24 oz)\n[more info]",
+        "260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "22",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z440902-item-1190468-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dos Equis Mexican Pale Ale (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z424003-item-270750-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dos Equis Mexican Pale Ale (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z245134-item-270792-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Elysian Space Dust IPA (16 oz)\n[more info]",
+        "310",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z784834-item-427272-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Elysian Space Dust IPA (24 oz)\n[more info]",
+        "470",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "23",
+        "0",
+        "0",
+        "0",
+        "5"
+      ],
+      "id": "z272563-item-430118-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Estrella Jalisco (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "70",
+        "14",
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "id": "z743553-item-388826-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Estrella Jalisco (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "19",
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "id": "z162833-item-388827-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Fair Winds® Howling Gail (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z724797-item-275216-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Fair Winds® Howling Gail (16 oz)\n[more info]",
+        "300",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z899759-item-275217-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Fat Tire Amber Ale (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z168045-item-273382-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Fat Tire Amber Ale (16 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z635679-item-273383-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Firestone 805 (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "14",
+        "0",
+        "7",
+        "0",
+        "2"
+      ],
+      "id": "z610238-item-270751-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Firestone 805 (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "18",
+        "0",
+        "9",
+        "0",
+        "2"
+      ],
+      "id": "z306095-item-270793-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Firestone 805 (24 oz)\n[more info]",
+        "300",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "27",
+        "0",
+        "14",
+        "0",
+        "3"
+      ],
+      "id": "z860458-item-427267-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Lime Margarita\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "13",
+        "0",
+        "0"
+      ],
+      "id": "z876736-item-422228-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Lime Margarita (Can)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "90",
+        "25",
+        "0",
+        "25",
+        "3",
+        "0"
+      ],
+      "id": "z130360-item-422231-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Mangonada\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "11",
+        "0",
+        "0"
+      ],
+      "id": "z140271-item-422227-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Mojito\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "70",
+        "16",
+        "0",
+        "16",
+        "2",
+        "0"
+      ],
+      "id": "z482574-item-422226-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Pina Colada\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "16",
+        "0",
+        "16",
+        "3",
+        "0"
+      ],
+      "id": "z173756-item-422225-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Prickly Pear Margarita\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "70",
+        "15",
+        "0",
+        "15",
+        "3",
+        "0"
+      ],
+      "id": "z767624-item-422224-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Strawberry Margarita\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "17",
+        "0",
+        "14",
+        "0",
+        "0"
+      ],
+      "id": "z801866-item-422229-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Flybird Strawberry Margarita (Can)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "115",
+        "27",
+        "0",
+        "27",
+        "3",
+        "0"
+      ],
+      "id": "z645395-item-422230-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Four Peaks Kilt Lifter (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z208750-item-273384-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Four Peaks Kilt Lifter (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "19",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z475783-item-273385-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Goose Island IPA (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z817950-item-390250-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Goose Island IPA (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z472777-item-390251-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hamm's Beer (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "12",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z239798-item-1190470-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Baja Blast (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z178060-item-397806-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Baja Blast (24 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z600441-item-397807-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Black Cherry (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z902788-item-397804-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Black Cherry (24 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z394129-item-397805-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Original (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z149369-item-397802-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Original (24 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z657167-item-397803-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Watermelon (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "id": "z251755-item-397808-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hard Mtn Dew - Watermelon (24 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "id": "z423152-item-397809-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Harpoon IPA (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z208039-item-389931-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Harpoon IPA (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z656719-item-389932-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z490805-item-270753-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z646929-item-270795-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken 0.0 (12 oz)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "17",
+        "0",
+        "5",
+        "0",
+        "1"
+      ],
+      "id": "z937829-item-388824-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken 0.0 (16 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "23",
+        "0",
+        "6",
+        "0",
+        "2"
+      ],
+      "id": "z721152-item-388825-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken Bottle (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z312099-item-420792-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken Light (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z977655-item-270754-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Heineken Light (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z525163-item-270796-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hop Commander IPA (12 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z946496-item-312623-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Hop Commander IPA (16 oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z593810-item-312624-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kansas City Dunkel (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z489055-item-392207-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kansas City Dunkel (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z292148-item-392208-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kansas City Helles (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "12",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z806383-item-392205-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kansas City Helles (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "16",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z393272-item-392206-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kona Big Wave Golden Ale (12 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "10",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z856252-item-270756-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Kona Big Wave Golden Ale (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "13",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z937500-item-270798-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lagunitas IPA (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "14",
+        "0",
+        "2",
+        "0",
+        "3"
+      ],
+      "id": "z353940-item-273386-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lagunitas IPA (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "19",
+        "0",
+        "3",
+        "0",
+        "4"
+      ],
+      "id": "z145041-item-273387-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Landshark Lager (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z847219-item-275214-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Landshark Lager (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z488292-item-275215-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Loose Cannon IPA (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "19",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z779300-item-474268-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Loose Cannon IPA (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "25",
+        "0",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z413393-item-474269-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Loose Cannon IPA (24 oz)\n[more info]",
+        "430",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "38",
+        "0",
+        "0",
+        "0",
+        "6"
+      ],
+      "id": "z170283-item-1190469-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Michelob Original Lager (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z608735-item-270757-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Michelob Original Lager (16 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z414601-item-270799-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Michelob Ultra (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z913014-item-270758-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Michelob Ultra (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z727003-item-270800-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Michelob Ultra Bottle (16 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z188520-item-420793-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller Genuine Draft (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z259816-item-270760-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller Genuine Draft (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z910450-item-270802-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller High Life (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z809820-item-270761-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller High Life (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z889110-item-270803-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller Lite (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z497750-item-270759-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller Lite (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z881935-item-270801-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Miller Lite (24 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "6",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z595045-item-1190467-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Chelada (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "590",
+        "24",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z437610-item-384305-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Especial (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "14",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z424972-item-270762-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Especial (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "19",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z218250-item-270804-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Especial (24 oz)\n[more info]",
+        "300",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "28",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z514389-item-427269-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Negra (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "16",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z866535-item-270763-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Modelo Negra (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "21",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z872345-item-270805-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Motorworks Intellectual Property IPA (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "11",
+        "0",
+        "4"
+      ],
+      "id": "z912059-item-270764-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Motorworks Intellectual Property IPA (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24",
+        "0",
+        "15",
+        "0",
+        "5"
+      ],
+      "id": "z147001-item-270806-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Motorworks Pulp Fiction IPA (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "11",
+        "0",
+        "4"
+      ],
+      "id": "z198319-item-270765-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Motorworks Pulp Fiction IPA (16 oz)\n[more info]",
+        "300",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24",
+        "0",
+        "15",
+        "0",
+        "5"
+      ],
+      "id": "z290339-item-270807-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Newcastle Brown Ale (12 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z390368-item-270766-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Newcastle Brown Ale (16 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z822142-item-270808-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "O'Doul's (12 oz)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z825053-item-1190466-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Old Elephant IPA (12 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "17",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z195103-item-283906-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Old Elephant IPA (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "22",
+        "0",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z890463-item-283907-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pabst Blue Ribbon Original (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "12",
+        "0",
+        "4",
+        "0",
+        "1"
+      ],
+      "id": "z967818-item-280036-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pabst Blue Ribbon Original (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "16",
+        "0",
+        "5",
+        "0",
+        "2"
+      ],
+      "id": "z274990-item-280037-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pacifico (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z596988-item-273299-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pacifico (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z895543-item-273300-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Patriot Ale (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z686644-item-275212-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Patriot Ale (16 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "<1"
+      ],
+      "id": "z687260-item-275213-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Revolution Anti Hero (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "20",
+        "1",
+        "1",
+        "0",
+        "3"
+      ],
+      "id": "z489810-item-275169-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Revolution Anti Hero (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "27",
+        "1",
+        "1",
+        "0",
+        "4"
+      ],
+      "id": "z125606-item-275170-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Road 2 Ruin Double IPA (12 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "14",
+        "1",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z860414-item-270767-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Road 2 Ruin Double IPA (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "19",
+        "1",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z638488-item-270809-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Samuel Adams '76 (12 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z883417-item-347648-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Samuel Adams® Winter Lager (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z656336-item-273388-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Samuel Adams® Winter Lager (16 oz)\n[more info]",
+        "260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z165463-item-273389-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sea Hag IPA (12 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "15",
+        "1",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z809335-item-270768-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sea Hag IPA (16 oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "20",
+        "1",
+        "0",
+        "0",
+        "4"
+      ],
+      "id": "z917283-item-270810-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Shock Top Belgian White (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z266384-item-270769-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Shock Top Belgian White (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z292055-item-270811-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sierra Nevada Hazy Little Thing IPA (12 oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z159837-item-406517-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sierra Nevada Hazy Little Thing IPA (16 oz)\n[more info]",
+        "290",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "27",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z108602-item-406518-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sol Cervesa (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z972962-item-280006-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sol Cervesa (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z491813-item-280007-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "St. Archer (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z136119-item-363361-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Stella Artois (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z560473-item-270770-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Stella Artois (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z598623-item-270812-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Stella Artois (24 oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "22",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z278790-item-427268-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sweetwater 420 Extra Pale Ale (12 oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z158729-item-280038-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Sweetwater 420 Extra Pale Ale (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "17",
+        "0",
+        "0",
+        "0",
+        "3"
+      ],
+      "id": "z765703-item-280039-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tampa Bay Reef Donkey (16 oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "14",
+        "1",
+        "0",
+        "0",
+        "2"
+      ],
+      "id": "z803476-item-384471-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tecate Light (12 oz)\n[more info]",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z582668-item-270771-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tecate Light (16 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z427888-item-270813-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tecate Original (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "14",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z917291-item-270772-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tecate Original (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "19",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "id": "z152292-item-270814-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Victoria (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z413827-item-280008-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Victoria (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z263787-item-280009-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Voodoo Ranger Juicy Haze IPA (12 oz)\n[more info]",
+        "230",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z518550-item-381769-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Voodoo Ranger Juicy Haze IPA (16 oz)\n[more info]",
+        "310",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z538410-item-381770-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "White Claw Hard Seltzer (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "2",
+        "2",
+        "0"
+      ],
+      "id": "z642772-item-290648-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Black and Tan (12 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z632552-item-270776-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Black and Tan (16 oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z312922-item-270818-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Golden Pilsner (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z512614-item-270775-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Golden Pilsner (16 oz)\n[more info]",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z995135-item-270817-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Lager (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z188271-item-270773-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Lager (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z569907-item-270815-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Light Lager (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "9",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z995689-item-270774-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Light Lager (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z170973-item-270816-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Porter (12 oz)\n[more info]",
+        "160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z454845-item-270779-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Porter (16 oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "20",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z559273-item-270821-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Premium (12 oz)\n[more info]",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "20",
+        "12",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z964197-item-270777-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Premium (16 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "25",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z718719-item-270819-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Premium Light (12 oz)\n[more info]",
+        "100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "10",
+        "7",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z964412-item-270778-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Yuengling - Premium Light (16 oz)\n[more info]",
+        "130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "15",
+        "9",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z848165-item-270820-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "LAS VEGAS CANTINA MENU\n\nAt participating locations only"
+      ]
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (16 oz)\n[more info]",
+        "150",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "41",
+        "0",
+        "41",
+        "41",
+        "0"
+      ],
+      "id": "z223558-item-195503-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (20 oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z445598-item-195504-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Freeze™ (32 oz)\n[more info]",
+        "310",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "82",
+        "0",
+        "82",
+        "82",
+        "0"
+      ],
+      "id": "z226146-item-216660-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Red Sangria - LV\n[more info]",
+        "330",
+        "0",
+        "0",
+        "0",
+        "0",
+        "35",
+        "28",
+        "0",
+        "24",
+        "24",
+        "0"
+      ],
+      "id": "z628092-item-258041-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Rum (80 proof) - Double - LV\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z500837-item-216674-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Rum (80 proof) - Single - LV\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z329841-item-216673-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tequila (80 proof) - Double - LV\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z618018-item-216676-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tequila (80 proof) - Single - LV\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z390603-item-216675-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vodka (80 proof) - Double - LV\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z976800-item-216672-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Vodka (80 proof) - Single - LV\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z194674-item-216671-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Whiskey (80 proof) - Double - LV\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z201113-item-216678-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Whiskey (80 proof) - Single - LV\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z981962-item-216677-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "DIRTY SODAS"
+      ]
+    },
+    {
+      "cells": [
+        "Brisk® Mango Fiesta Dirty Iced Tea (16 oz)\n[more info]",
+        "140",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "55",
+        "33",
+        "0",
+        "31",
+        "31",
+        "0"
+      ],
+      "id": "z877141-item-1071290-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Brisk® Mango Fiesta Dirty Iced Tea (20 oz)\n[more info]",
+        "160",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "65",
+        "39",
+        "0",
+        "37",
+        "37",
+        "0"
+      ],
+      "id": "z505685-item-1071291-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Brisk® Mango Fiesta Dirty Iced Tea (30 oz)\n[more info]",
+        "210",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "100",
+        "54",
+        "0",
+        "52",
+        "52",
+        "0"
+      ],
+      "id": "z118791-item-1071292-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® Dirty Soda (16 oz)\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "100",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z252583-item-1071293-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® Dirty Soda (20 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "125",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z229408-item-1071294-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® Dirty Soda (30 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "180",
+        "10",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z747296-item-1071295-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® Dirty Soda (16 oz)\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "80",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z283938-item-1071296-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® Dirty Soda (20 oz)\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "100",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z389818-item-1071297-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® Dirty Soda (30 oz)\n[more info]",
+        "45",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "140",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z929567-item-1071298-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® Dirty Soda (16 oz)\n[more info]",
+        "240",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "65",
+        "61",
+        "0",
+        "58",
+        "58",
+        "0"
+      ],
+      "id": "z103300-item-1071299-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® Dirty Soda (20 oz)\n[more info]",
+        "290",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "80",
+        "74",
+        "0",
+        "71",
+        "71",
+        "0"
+      ],
+      "id": "z316618-item-1071300-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® Dirty Soda (30 oz)\n[more info]",
+        "400",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "115",
+        "107",
+        "0",
+        "103",
+        "103",
+        "0"
+      ],
+      "id": "z193465-item-1071301-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Dirty Soda (16 oz)\n[more info]",
+        "270",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "70",
+        "68",
+        "0",
+        "67",
+        "67",
+        "0"
+      ],
+      "id": "z625342-item-1071305-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Dirty Soda (20 oz)\n[more info]",
+        "320",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "85",
+        "83",
+        "0",
+        "81",
+        "81",
+        "0"
+      ],
+      "id": "z712556-item-1071306-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Dirty Soda (30 oz)\n[more info]",
+        "460",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "125",
+        "120",
+        "0",
+        "118",
+        "118",
+        "0"
+      ],
+      "id": "z677948-item-1071307-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Dirty Soda Freeze (16 oz)\n[more info]",
+        "190",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "45",
+        "48",
+        "0",
+        "47",
+        "47",
+        "0"
+      ],
+      "id": "z783103-item-651914-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Dirty Soda Freeze (20 oz)\n[more info]",
+        "230",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "55",
+        "59",
+        "0",
+        "57",
+        "57",
+        "0"
+      ],
+      "id": "z417477-item-651915-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (16 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "70",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z705508-item-1071308-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (20 oz)\n[more info]",
+        "60",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "90",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z915390-item-1071309-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (30 oz)\n[more info]",
+        "60",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "130",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z565926-item-1071310-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Midnight Dirty Soda (16 oz)\n[more info]",
+        "270",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "70",
+        "68",
+        "0",
+        "67",
+        "67",
+        "0"
+      ],
+      "id": "z644436-item-1071311-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Midnight Dirty Soda (20 oz)\n[more info]",
+        "330",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "90",
+        "83",
+        "0",
+        "81",
+        "81",
+        "0"
+      ],
+      "id": "z134506-item-1071312-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Midnight Dirty Soda (30 oz)\n[more info]",
+        "470",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "130",
+        "120",
+        "0",
+        "118",
+        "118",
+        "0"
+      ],
+      "id": "z451175-item-1071313-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Dirty Soda (16 oz)\n[more info]",
+        "270",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "75",
+        "68",
+        "0",
+        "66",
+        "66",
+        "0"
+      ],
+      "id": "z110541-item-1071302-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Dirty Soda (20 oz)\n[more info]",
+        "330",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "90",
+        "82",
+        "0",
+        "80",
+        "80",
+        "0"
+      ],
+      "id": "z281092-item-1071303-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Dirty Soda (30 oz)\n[more info]",
+        "470",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "135",
+        "119",
+        "0",
+        "117",
+        "117",
+        "0"
+      ],
+      "id": "z652059-item-1071304-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer Dirty Soda (16 oz)\n[more info]",
+        "240",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "80",
+        "60",
+        "0",
+        "58",
+        "58",
+        "0"
+      ],
+      "id": "z541124-item-1071317-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer Dirty Soda (20 oz)\n[more info]",
+        "290",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "100",
+        "73",
+        "0",
+        "71",
+        "71",
+        "0"
+      ],
+      "id": "z655862-item-1071318-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer Dirty Soda (30 oz)\n[more info]",
+        "410",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "150",
+        "105",
+        "0",
+        "103",
+        "103",
+        "0"
+      ],
+      "id": "z285489-item-1071319-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Dirty Soda (16 oz)\n[more info]",
+        "250",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "45",
+        "64",
+        "0",
+        "62",
+        "62",
+        "0"
+      ],
+      "id": "z167582-item-1071320-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Dirty Soda (20 oz)\n[more info]",
+        "300",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "55",
+        "78",
+        "0",
+        "76",
+        "76",
+        "0"
+      ],
+      "id": "z194702-item-1071321-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Dirty Soda (30 oz)\n[more info]",
+        "430",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "85",
+        "113",
+        "0",
+        "111",
+        "111",
+        "0"
+      ],
+      "id": "z865573-item-1071322-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry Dirty Soda (16 oz)\n[more info]",
+        "250",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "45",
+        "65",
+        "0",
+        "64",
+        "64",
+        "0"
+      ],
+      "id": "z421915-item-1071323-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry Dirty Soda (20 oz)\n[more info]",
+        "310",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "60",
+        "80",
+        "0",
+        "78",
+        "78",
+        "0"
+      ],
+      "id": "z630751-item-1071324-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry Dirty Soda (30 oz)\n[more info]",
+        "440",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "85",
+        "115",
+        "0",
+        "113",
+        "113",
+        "0"
+      ],
+      "id": "z604722-item-1071325-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar Dirty Soda (16 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "90",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z521468-item-1071326-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar Dirty Soda (20 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "110",
+        "9",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z578948-item-1071327-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar Dirty Soda (30 oz)\n[more info]",
+        "50",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "160",
+        "10",
+        "0",
+        "7",
+        "7",
+        "0"
+      ],
+      "id": "z802313-item-1071328-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® Dirty Soda (16 oz)\n[more info]",
+        "240",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "50",
+        "61",
+        "0",
+        "59",
+        "59",
+        "0"
+      ],
+      "id": "z500060-item-1071329-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® Dirty Soda (20 oz)\n[more info]",
+        "290",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "60",
+        "74",
+        "0",
+        "72",
+        "72",
+        "0"
+      ],
+      "id": "z170846-item-1071330-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® Dirty Soda (30 oz)\n[more info]",
+        "410",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "90",
+        "106",
+        "0",
+        "105",
+        "105",
+        "0"
+      ],
+      "id": "z632006-item-1071331-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana® Dirty Lemonade (16 oz)\n[more info]",
+        "110",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "220",
+        "25",
+        "0",
+        "23",
+        "23",
+        "0"
+      ],
+      "id": "z411525-item-1071332-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana® Dirty Lemonade (20 oz)\n[more info]",
+        "130",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "270",
+        "30",
+        "0",
+        "27",
+        "27",
+        "0"
+      ],
+      "id": "z915514-item-1071333-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana® Dirty Lemonade (30 oz)\n[more info]",
+        "170",
+        "1",
+        "0.5",
+        "0",
+        "<5",
+        "400",
+        "40",
+        "0",
+        "37",
+        "37",
+        "0"
+      ],
+      "id": "z263752-item-1071334-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "FOUNTAIN BEVERAGES (16 OZ)"
+      ]
+    },
+    {
+      "cells": [
+        "Brisk® Mango Iced Tea (16 fl oz)\n[more info]",
+        "90",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "24",
+        "0",
+        "24",
+        "24",
+        "0"
+      ],
+      "id": "z581654-ingredient-33441-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® (16 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z861921-ingredient-33492-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® (16 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "75",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z729335-ingredient-33443-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® (16 fl oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "60",
+        "52",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z564503-ingredient-33444-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "G2 - Fruit Punch (16 fl oz)\n[more info]",
+        "45",
+        "0",
+        "0",
+        "0",
+        "0",
+        "220",
+        "10",
+        "0",
+        "9",
+        "9",
+        "0"
+      ],
+      "id": "z629290-ingredient-33728-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lipton Unsweetened Iced Tea (16 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z456051-ingredient-218354-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Midnight Mtn Dew® Baja Blast™ (16 fl oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "59",
+        "0",
+        "59",
+        "59",
+        "0"
+      ],
+      "id": "z962719-ingredient-294882-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® (16 fl oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "70",
+        "59",
+        "0",
+        "58",
+        "58",
+        "0"
+      ],
+      "id": "z756040-ingredient-33449-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ (16 fl oz)\n[more info]",
+        "220",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "59",
+        "0",
+        "59",
+        "59",
+        "0"
+      ],
+      "id": "z638669-ingredient-33450-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Midnight Zero Sugar (16 oz)\n[more info]",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "90",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z926187-ingredient-621020-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Zero Sugar (16 fl oz)\n[more info]",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z312725-ingredient-44567-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer (16 fl oz)\n[more info]",
+        "190",
+        "0",
+        "0",
+        "0",
+        "0",
+        "75",
+        "51",
+        "0",
+        "51",
+        "51",
+        "0"
+      ],
+      "id": "z908849-ingredient-33453-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® (16 fl oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40",
+        "55",
+        "0",
+        "55",
+        "55",
+        "0"
+      ],
+      "id": "z217525-ingredient-33454-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry (16 fl oz)\n[more info]",
+        "210",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "56",
+        "0",
+        "56",
+        "56",
+        "0"
+      ],
+      "id": "z784763-ingredient-33455-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar (16 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z789945-ingredient-33711-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® (16 fl oz)\n[more info]",
+        "200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "52",
+        "0",
+        "52",
+        "52",
+        "0"
+      ],
+      "id": "z392580-ingredient-110589-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana Original Lemonade (16 oz)\n[more info]",
+        "70",
+        "0",
+        "0",
+        "0",
+        "0",
+        "210",
+        "16",
+        "0",
+        "16",
+        "16",
+        "0"
+      ],
+      "id": "z476824-ingredient-33720-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "FOUNTAIN BEVERAGES (20 OZ)"
+      ]
+    },
+    {
+      "cells": [
+        "Brisk® Mango Iced Tea (20 fl oz)\n[more info]",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "65",
+        "30",
+        "0",
+        "30",
+        "30",
+        "0"
+      ],
+      "id": "z691641-ingredient-33458-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® (20 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z743453-ingredient-33493-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® (20 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z942074-ingredient-33460-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® (20 fl oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "75",
+        "65",
+        "0",
+        "64",
+        "64",
+        "0"
+      ],
+      "id": "z709939-ingredient-33461-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "G2 - Fruit Punch (20 fl oz)\n[more info]",
+        "50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "270",
+        "13",
+        "0",
+        "12",
+        "12",
+        "0"
+      ],
+      "id": "z334320-ingredient-33729-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lipton Unsweetened Iced Tea (20 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "180",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z632237-ingredient-218355-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Midnight Mtn Dew® Baja Blast™ (20 fl oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "74",
+        "0",
+        "74",
+        "74",
+        "0"
+      ],
+      "id": "z340669-ingredient-294883-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® (20 fl oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "73",
+        "0",
+        "73",
+        "73",
+        "0"
+      ],
+      "id": "z695556-ingredient-33466-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ (20 fl oz)\n[more info]",
+        "280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "80",
+        "74",
+        "0",
+        "74",
+        "74",
+        "0"
+      ],
+      "id": "z238370-ingredient-33467-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Midnight Zero Sugar (20 oz)\n[more info]",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "110",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z124014-ingredient-621021-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Zero Sugar (20 fl oz)\n[more info]",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z448857-ingredient-44568-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer (20 fl oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "64",
+        "0",
+        "63",
+        "63",
+        "0"
+      ],
+      "id": "z774006-ingredient-33470-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® (20 fl oz)\n[more info]",
+        "250",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "69",
+        "0",
+        "69",
+        "69",
+        "0"
+      ],
+      "id": "z189991-ingredient-33471-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry (20 fl oz)\n[more info]",
+        "260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "70",
+        "0",
+        "70",
+        "70",
+        "0"
+      ],
+      "id": "z330732-ingredient-33472-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar (20 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "105",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z178909-ingredient-33712-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® (20 fl oz)\n[more info]",
+        "240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "55",
+        "65",
+        "0",
+        "65",
+        "65",
+        "0"
+      ],
+      "id": "z730688-ingredient-110590-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana Original Lemonade (20 oz)\n[more info]",
+        "80",
+        "0",
+        "0",
+        "0",
+        "0",
+        "270",
+        "21",
+        "0",
+        "20",
+        "20",
+        "0"
+      ],
+      "id": "z311557-ingredient-33721-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "FOUNTAIN BEVERAGES (30 OZ)"
+      ]
+    },
+    {
+      "cells": [
+        "Brisk® Mango Iced Tea (30 fl oz)\n[more info]",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "95",
+        "45",
+        "0",
+        "45",
+        "45",
+        "0"
+      ],
+      "id": "z420991-ingredient-33475-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Dr Pepper® (30 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "180",
+        "<1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z916133-ingredient-33494-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Diet Pepsi® (30 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "140",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z828578-ingredient-33477-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Dr Pepper® (30 fl oz)\n[more info]",
+        "360",
+        "0",
+        "0",
+        "0",
+        "0",
+        "110",
+        "98",
+        "0",
+        "96",
+        "96",
+        "0"
+      ],
+      "id": "z472558-ingredient-33478-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "G2 - Fruit Punch (30 fl oz)\n[more info]",
+        "80",
+        "0",
+        "0",
+        "0",
+        "0",
+        "410",
+        "19",
+        "0",
+        "17",
+        "17",
+        "0"
+      ],
+      "id": "z846143-ingredient-33730-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Lipton Unsweetened Iced Tea (30 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "270",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z618602-ingredient-218356-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Midnight Mtn Dew® Baja Blast™ (30 fl oz)\n[more info]",
+        "420",
+        "0",
+        "0",
+        "0",
+        "0",
+        "125",
+        "111",
+        "0",
+        "111",
+        "111",
+        "0"
+      ],
+      "id": "z488712-ingredient-294884-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® (30 fl oz)\n[more info]",
+        "420",
+        "0",
+        "0",
+        "0",
+        "0",
+        "130",
+        "110",
+        "0",
+        "110",
+        "110",
+        "0"
+      ],
+      "id": "z507684-ingredient-33483-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ (30 fl oz)\n[more info]",
+        "420",
+        "0",
+        "0",
+        "0",
+        "0",
+        "120",
+        "111",
+        "0",
+        "111",
+        "111",
+        "0"
+      ],
+      "id": "z841423-ingredient-33484-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast™ Midnight Zero Sugar (30 oz)\n[more info]",
+        "10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "170",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z288592-ingredient-621022-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mtn Dew® Baja Blast Zero Sugar (30 fl oz)\n[more info]",
+        "15",
+        "0",
+        "0",
+        "0",
+        "0",
+        "125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z532288-ingredient-44569-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Mug® Root Beer (30 fl oz)\n[more info]",
+        "360",
+        "0",
+        "0",
+        "0",
+        "0",
+        "140",
+        "96",
+        "0",
+        "95",
+        "95",
+        "0"
+      ],
+      "id": "z587953-ingredient-33488-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® (30 fl oz)\n[more info]",
+        "380",
+        "0",
+        "0",
+        "0",
+        "0",
+        "80",
+        "103",
+        "0",
+        "103",
+        "103",
+        "0"
+      ],
+      "id": "z310283-ingredient-33489-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Wild Cherry (30 fl oz)\n[more info]",
+        "390",
+        "0",
+        "0",
+        "0",
+        "0",
+        "80",
+        "106",
+        "0",
+        "105",
+        "105",
+        "0"
+      ],
+      "id": "z714009-ingredient-33490-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Pepsi® Zero Sugar (30 fl oz)\n[more info]",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "160",
+        "<1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "id": "z965245-ingredient-44570-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Starry® (30 fl oz)\n[more info]",
+        "370",
+        "0",
+        "0",
+        "0",
+        "0",
+        "85",
+        "97",
+        "0",
+        "97",
+        "97",
+        "0"
+      ],
+      "id": "z895474-ingredient-110591-notFromAllergenPage"
+    },
+    {
+      "cells": [
+        "Tropicana Original Lemonade (30oz)\n[more info]",
+        "120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "400",
+        "31",
+        "0",
+        "30",
+        "30",
+        "0"
+      ],
+      "id": "z190143-ingredient-33722-notFromAllergenPage"
+    }
+  ]
+}

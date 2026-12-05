@@ -1,0 +1,719 @@
+{
+ "source": "https://www.tacobell.com",
+ "store": "036165",
+ "method": "browser: page __NEXT_DATA__ product record (productGroups and their swap lists)",
+ "items": [
+  {
+   "url": "/food/deals-and-combos/three-drink-theory-kit",
+   "name": "Three Drink Theory Kit",
+   "code": "21211",
+   "productType": "Combo",
+   "calories": "680",
+   "accurateCalories": "682.6774",
+   "retrievedAt": "2026-12-02T23:18:33.174Z",
+   "description": "Your choice of a Dirty Soda, Taco Bell® Energy, and Agua Refresca.",
+   "slots": [
+    {
+     "count": 1,
+     "default": {
+      "code": "3704",
+      "name": "Large MOUNTAIN DEW® BAJA BLAST® dirty soda",
+      "calories": "460"
+     },
+     "kind": "drink",
+     "options": [
+      {
+       "code": "3704Main",
+       "name": "MOUNTAIN DEW® BAJA BLAST® dirty soda"
+      },
+      {
+       "code": "3707Main",
+       "name": "Dirty Soda with BAJA BLAST® Zero Sugar"
+      },
+      {
+       "code": "3786Main",
+       "name": "PEPSI® dirty soda"
+      },
+      {
+       "code": "3789Main",
+       "name": "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda"
+      },
+      {
+       "code": "3792Main",
+       "name": "TROPICANA® Original dirty lemonade"
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "default": {
+      "code": "3821",
+      "name": "Medium Pineapple Citrus Energy",
+      "calories": "50"
+     },
+     "kind": "drink",
+     "options": [
+      {
+       "code": "3821Main",
+       "name": "Pineapple Citrus Energy"
+      },
+      {
+       "code": "3820Main",
+       "name": "Strawberry Tropics Energy"
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "default": {
+      "code": "3717",
+      "name": "Medium Strawberry Passionfruit Agua Refresca",
+      "calories": "170"
+     },
+     "kind": "drink",
+     "options": [
+      {
+       "code": "3717Main",
+       "name": "Strawberry Passionfruit Agua Refresca"
+      },
+      {
+       "code": "3718Main",
+       "name": "Dragonfruit Berry Agua Refresca"
+      },
+      {
+       "code": "3719Main",
+       "name": "Mango Peach Agua Refresca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/drinks-party-pack",
+   "name": "Drinks Party Pack",
+   "code": "21210",
+   "productType": "PartyPack",
+   "calories": "0-1120",
+   "accurateCalories": "0.0000-1123.8000",
+   "retrievedAt": "2026-12-02T23:18:33.439Z",
+   "description": "Includes four Medium fountain drinks of your choice.",
+   "slots": [
+    {
+     "count": 4,
+     "default": {
+      "code": "22901",
+      "name": "Medium Fountain Drink",
+      "calories": "0-280"
+     },
+     "kind": "drink",
+     "options": [
+      {
+       "code": "1002Main",
+       "name": "Pepsi®"
+      },
+      {
+       "code": "1007Main",
+       "name": "Diet Pepsi®"
+      },
+      {
+       "code": "1107Main",
+       "name": "Pepsi® Zero Sugar"
+      },
+      {
+       "code": "1012Main",
+       "name": "MTN DEW®"
+      },
+      {
+       "code": "1027Main",
+       "name": "MTN DEW® Baja Blast®"
+      },
+      {
+       "code": "1110Main",
+       "name": "MTN DEW® Baja Blast™ Zero Sugar"
+      },
+      {
+       "code": "1099Main",
+       "name": "G2 Gatorade® Fruit Punch"
+      },
+      {
+       "code": "1219Main",
+       "name": "Brisk® Mango Fiesta"
+      },
+      {
+       "code": "1077Main",
+       "name": "Lipton® Unsweetened Iced Tea"
+      },
+      {
+       "code": "1062Main",
+       "name": "Mug® Root Beer"
+      },
+      {
+       "code": "1017Main",
+       "name": "Dr Pepper®"
+      },
+      {
+       "code": "1153Main",
+       "name": "Starry®"
+      },
+      {
+       "code": "1147Main",
+       "name": "MTN DEW® Zero"
+      },
+      {
+       "code": "3077Main",
+       "name": "Tropicana® Original Lemonade"
+      },
+      {
+       "code": "3782Main",
+       "name": "Mountain Dew Baja Midnight™"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/doritos-locos-taco-party-pack",
+   "name": "Doritos® Locos Taco Party Pack",
+   "code": "25990",
+   "productType": "PartyPack",
+   "calories": "170",
+   "accurateCalories": "166.5059",
+   "retrievedAt": "2026-12-02T23:18:34.455Z",
+   "description": "12 Nacho Cheese Doritos® Locos Tacos",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22172",
+      "name": "Nacho Cheese Doritos® Locos Tacos",
+      "calories": "170"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22172",
+       "name": "Nacho Cheese Doritos® Locos Tacos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/supreme-doritos-locos-taco-party-pack",
+   "name": "Supreme Doritos® Locos Taco Party Pack",
+   "code": "25991",
+   "productType": "PartyPack",
+   "calories": "190",
+   "accurateCalories": "187.3265",
+   "retrievedAt": "2026-12-02T23:18:35.858Z",
+   "description": "12 Nacho Cheese Doritos® Locos Supreme Tacos",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22173",
+      "name": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+      "calories": "190"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22173",
+       "name": "Nacho Cheese Doritos® Locos Tacos Supreme®"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/meal-for-2",
+   "name": "Meal for 2",
+   "code": "23218",
+   "productType": "PartyPack",
+   "calories": "180-530",
+   "accurateCalories": "183.0992-534.7357",
+   "retrievedAt": "2026-12-02T23:18:37.002Z",
+   "description": "Includes two Crunchwrap Supremes®, two Bean Burritos, two Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to cart.",
+   "slots": [
+    {
+     "count": 2,
+     "default": {
+      "code": "22362",
+      "name": "Crunchwrap Supreme®",
+      "calories": "530"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22362",
+       "name": "Crunchwrap Supreme®"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22200",
+      "name": "Bean Burrito",
+      "calories": "360"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22200",
+       "name": "Bean Burrito"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22110",
+      "name": "Soft Taco",
+      "calories": "180"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22500",
+      "name": "Chips and Nacho Cheese Sauce",
+      "calories": "220"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22500",
+       "name": "Chips and Nacho Cheese Sauce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/meal-for-4",
+   "name": "Meal for 4",
+   "code": "23220",
+   "productType": "PartyPack",
+   "calories": "180-530",
+   "accurateCalories": "183.0992-534.7357",
+   "retrievedAt": "2026-12-02T23:18:37.943Z",
+   "description": "Includes two Crunchwrap Supremes®, two Chicken Quesadillas, four Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to car",
+   "slots": [
+    {
+     "count": 2,
+     "default": {
+      "code": "22362",
+      "name": "Crunchwrap Supreme®",
+      "calories": "530"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22362",
+       "name": "Crunchwrap Supreme®"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22321",
+      "name": "Chicken Quesadilla",
+      "calories": "490"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22321",
+       "name": "Chicken Quesadilla"
+      }
+     ]
+    },
+    {
+     "count": 4,
+     "default": {
+      "code": "22110",
+      "name": "Soft Taco",
+      "calories": "180"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22500",
+      "name": "Chips and Nacho Cheese Sauce",
+      "calories": "220"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22500",
+       "name": "Chips and Nacho Cheese Sauce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/veggie-meal-for-2",
+   "name": "Veggie Meal for 2",
+   "code": "23219",
+   "productType": "PartyPack",
+   "calories": "220-440",
+   "accurateCalories": "219.5465-442.2876",
+   "retrievedAt": "2026-12-02T23:18:40.218Z",
+   "description": "Includes two Cheese Quesadillas, two Bean Burritos, two Spicy Potato Soft Tacos, and two orders of Chips & Nacho Cheese sauce.Set max quantities to add item to ",
+   "slots": [
+    {
+     "count": 2,
+     "default": {
+      "code": "22320",
+      "name": "Cheese Quesadilla",
+      "calories": "440"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22320",
+       "name": "Cheese Quesadilla"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22200",
+      "name": "Bean Burrito",
+      "calories": "360"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22200",
+       "name": "Bean Burrito"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22259",
+      "name": "Spicy Potato Soft Taco",
+      "calories": "240"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22259",
+       "name": "Spicy Potato Soft Taco"
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "default": {
+      "code": "22500",
+      "name": "Chips and Nacho Cheese Sauce",
+      "calories": "220"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22500",
+       "name": "Chips and Nacho Cheese Sauce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/cravings-pack",
+   "name": "Taco & Burrito Cravings Pack",
+   "code": "60528",
+   "productType": "PartyPack",
+   "calories": "170-490",
+   "accurateCalories": "166.0957-490.8043",
+   "retrievedAt": "2026-12-02T23:18:42.027Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 4,
+     "default": {
+      "code": "22100",
+      "name": "Crunchy Taco",
+      "calories": "170"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22101",
+       "name": "Crunchy Taco Supreme®"
+      },
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      },
+      {
+       "code": "22111",
+       "name": "Soft Taco Supreme®"
+      },
+      {
+       "code": "22172",
+       "name": "Nacho Cheese Doritos® Locos Tacos"
+      },
+      {
+       "code": "22173",
+       "name": "Nacho Cheese Doritos® Locos Tacos Supreme®"
+      },
+      {
+       "code": "22100",
+       "name": "Crunchy Taco"
+      }
+     ]
+    },
+    {
+     "count": 4,
+     "default": {
+      "code": "22167",
+      "name": "Beefy 5-Layer Burrito",
+      "calories": "490"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22167",
+       "name": "Beefy 5-Layer Burrito"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/taco-party-pack",
+   "name": "Taco Party Pack",
+   "code": "22189",
+   "productType": "PartyPack",
+   "calories": "170",
+   "accurateCalories": "166.0957",
+   "retrievedAt": "2026-12-02T23:18:43.772Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22100",
+      "name": "Crunchy Taco",
+      "calories": "170"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      },
+      {
+       "code": "22100",
+       "name": "Crunchy Taco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/supreme-taco-party-pack",
+   "name": "Supreme Taco Party Pack",
+   "code": "21200",
+   "productType": "PartyPack",
+   "calories": "190",
+   "accurateCalories": "186.9162",
+   "retrievedAt": "2026-12-02T23:18:44.973Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22101",
+      "name": "Crunchy Taco Supreme®",
+      "calories": "190"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22111",
+       "name": "Soft Taco Supreme®"
+      },
+      {
+       "code": "22101",
+       "name": "Crunchy Taco Supreme®"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/soft-taco-party-pack",
+   "name": "Soft Taco Party Pack",
+   "code": "22187",
+   "productType": "PartyPack",
+   "calories": "180",
+   "accurateCalories": "183.0992",
+   "retrievedAt": "2026-12-02T23:18:46.339Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22110",
+      "name": "Soft Taco",
+      "calories": "180"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      },
+      {
+       "code": "22100",
+       "name": "Crunchy Taco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/supreme-soft-taco-party-pack",
+   "name": "Supreme Soft Taco Party Pack",
+   "code": "21201",
+   "productType": "PartyPack",
+   "calories": "200",
+   "accurateCalories": "203.9197",
+   "retrievedAt": "2026-12-02T23:18:47.455Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 12,
+     "default": {
+      "code": "22111",
+      "name": "Soft Taco Supreme®",
+      "calories": "200"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22111",
+       "name": "Soft Taco Supreme®"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/variety-taco-party-pack",
+   "name": "Variety Taco Party Pack",
+   "code": "26054",
+   "productType": "PartyPack",
+   "calories": "170",
+   "accurateCalories": "166.0957",
+   "retrievedAt": "2026-12-02T23:18:48.759Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 6,
+     "default": {
+      "code": "22100",
+      "name": "Crunchy Taco",
+      "calories": "170"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22100",
+       "name": "Crunchy Taco"
+      },
+      {
+       "code": "22110",
+       "name": "Soft Taco"
+      }
+     ]
+    },
+    {
+     "count": 6,
+     "default": {
+      "code": "22172",
+      "name": "Nacho Cheese Doritos® Locos Tacos",
+      "calories": "170"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22172",
+       "name": "Nacho Cheese Doritos® Locos Tacos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "/food/party-packs/supreme-variety-party-pack",
+   "name": "Supreme Variety Taco Party Pack",
+   "code": "26055",
+   "productType": "PartyPack",
+   "calories": "190",
+   "accurateCalories": "186.9162",
+   "retrievedAt": "2026-12-02T23:18:50.462Z",
+   "description": "",
+   "slots": [
+    {
+     "count": 6,
+     "default": {
+      "code": "22101",
+      "name": "Crunchy Taco Supreme®",
+      "calories": "190"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22111",
+       "name": "Soft Taco Supreme®"
+      },
+      {
+       "code": "22101",
+       "name": "Crunchy Taco Supreme®"
+      }
+     ]
+    },
+    {
+     "count": 6,
+     "default": {
+      "code": "22173",
+      "name": "Nacho Cheese Doritos® Locos Tacos Supreme®",
+      "calories": "190"
+     },
+     "kind": "food",
+     "options": [
+      {
+       "code": "22173",
+       "name": "Nacho Cheese Doritos® Locos Tacos Supreme®"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

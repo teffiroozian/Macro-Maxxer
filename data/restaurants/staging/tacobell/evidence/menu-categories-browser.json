@@ -1,0 +1,66 @@
+[
+  {
+    "label": "Navigate to Best Sellers category",
+    "url": "https://www.tacobell.com/food/best-sellers?store=036165"
+  },
+  {
+    "label": "Navigate to Featured category",
+    "url": "https://www.tacobell.com/food/featured?store=036165"
+  },
+  {
+    "label": "Navigate to Luxe Value Menu category",
+    "url": "https://www.tacobell.com/food/luxe-value-menu?store=036165"
+  },
+  {
+    "label": "Navigate to Cantina Menu category",
+    "url": "https://www.tacobell.com/food/cantina-menu?store=036165"
+  },
+  {
+    "label": "Navigate to Boxes & Combos category",
+    "url": "https://www.tacobell.com/food/boxes-and-combos?store=036165"
+  },
+  {
+    "label": "Navigate to Tacos category",
+    "url": "https://www.tacobell.com/food/tacos?store=036165"
+  },
+  {
+    "label": "Navigate to Burritos category",
+    "url": "https://www.tacobell.com/food/burritos?store=036165"
+  },
+  {
+    "label": "Navigate to Specialties category",
+    "url": "https://www.tacobell.com/food/specialties?store=036165"
+  },
+  {
+    "label": "Navigate to Snacks & Sweets category",
+    "url": "https://www.tacobell.com/food/snacks-sweets?store=036165"
+  },
+  {
+    "label": "Navigate to Quesadillas category",
+    "url": "https://www.tacobell.com/food/quesadillas?store=036165"
+  },
+  {
+    "label": "Navigate to Drinks category",
+    "url": "https://www.tacobell.com/food/drinks?store=036165"
+  },
+  {
+    "label": "Navigate to Nachos category",
+    "url": "https://www.tacobell.com/food/nachos?store=036165"
+  },
+  {
+    "label": "Navigate to Groups category",
+    "url": "https://www.tacobell.com/food/party-packs?store=036165"
+  },
+  {
+    "label": "Navigate to Veggie Cravings category",
+    "url": "https://www.tacobell.com/food/vegetarian?store=036165"
+  },
+  {
+    "label": "Navigate to Bowls category",
+    "url": "https://www.tacobell.com/food/bowls?store=036165"
+  },
+  {
+    "label": "Navigate to Breakfast category",
+    "url": "https://www.tacobell.com/food/breakfast?store=036165"
+  }
+]

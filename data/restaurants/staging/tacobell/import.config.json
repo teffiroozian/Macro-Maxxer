@@ -1,0 +1,192 @@
+{
+  "id": "tacobell",
+  "name": "Taco Bell",
+  "sourceType": "browser catalog + official nutrition table",
+  "sampledStore": "036165",
+  "evidence": {
+    "catalog": "evidence/catalog-browser.json",
+    "nutrition": "evidence/nutrition-browser-rows.json",
+    "itemPages": "evidence/item-pages.json",
+    "bundlePages": "evidence/bundle-pages.json",
+    "itemOptions": "evidence/item-options.json",
+    "comboGroups": "evidence/combo-groups.json",
+    "calculator": "evidence/nutrition-calculator.json",
+    "proteinVersions": "evidence/protein-versions.json"
+  },
+  "categoryMap": {
+    "tacos": "Tacos",
+    "burritos": "Burritos",
+    "quesadillas": "Quesadillas",
+    "nachos": "Nachos",
+    "specialties": "Specialties",
+    "bowls": "Bowls",
+    "sides": "Sides",
+    "sweets": "Desserts",
+    "sauces": "Sauces",
+    "drinks": "Drinks",
+    "breakfast": "Breakfast",
+    "deals-and-combos": "Combos & Boxes",
+    "sides-sweets": "Sides",
+    "luxe-value-menu": "Combos & Boxes"
+  },
+  "mainCategories": [
+    "Tacos",
+    "Burritos",
+    "Quesadillas",
+    "Nachos",
+    "Specialties",
+    "Bowls"
+  ],
+  "comboPattern": "\\b(combo|box|kit)\\b",
+  "aliases": {
+    "Steak & Jalapeño Nacho Fries": "Steak and Jalapeño Fries",
+    "Avocado Verde Salsa Sauce Packet": "Avocado Salsa Verde Packet",
+    "Black Bean Grilled Cheese Burrito - Black Beans": "Black Bean Grilled Cheese Burrito",
+    "TROPICANA® Original dirty lemonade": "Tropicana® Dirty Lemonade",
+    "G2 Gatorade® Fruit Punch": "G2 - Fruit Punch",
+    "Tropicana® Orange Juice": "Orange Juice",
+    "Premium Hot Coffee": "Premium Roast Coffee - Hot",
+    "Cheesy Toasted Breakfast Burrito Potato": "Cheesy Toasted Breakfast Burrito - Fiesta Potato",
+    "Breakfast Crunchwrap Sausage": "Breakfast Crunchwrap - Sausage Patty",
+    "Breakfast Salsa": "Breakfast Salsa Packet",
+    "MOUNTAIN DEW® BAJA BLAST® dirty soda": "Mtn Dew® Baja Blast™ Dirty Soda",
+    "MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze": "Mtn Dew® Baja Blast™ Dirty Soda Freeze",
+    "Dirty Soda with BAJA BLAST® Zero Sugar": "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda",
+    "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda": "Mtn Dew® Baja Midnight Dirty Soda",
+    "Mountain Dew Baja Midnight™": "Midnight Mtn Dew® Baja Blast™",
+    "Aquafina® Bottled Water": "Water",
+    "Regular Iced Coffee": "Premium Roast Coffee - Iced",
+    "Milk": "Lowfat Milk - Federal (Regional)",
+    "Brisk® Mango Fiesta": "Brisk® Mango Iced Tea",
+    "Cinnabon Delights® 2 Pack": "Cinnabon® Delights™"
+  },
+  "skipUrlSections": {},
+  "bundles": {
+    "category": "Bundles",
+    "placement": "after the regular menu categories, before Other",
+    "drinkSizes": {
+      "MEDIUM": "20",
+      "LARGE": "30",
+      "SMALL": "16"
+    }
+  },
+  "app": {
+    "brand": "Taco Bell",
+    "nutritionPage": "https://www.tacobell.com/nutrition/info",
+    "storeUrl": "https://www.tacobell.com/food?store=036165",
+    "storeLabel": "San Jose, CA (609 Horning Street), store 036165. Menu sampled from this store, not live inventory",
+    "categoryOrder": [
+      "Tacos",
+      "Burritos",
+      "Quesadillas",
+      "Nachos",
+      "Specialties",
+      "Bowls",
+      "Breakfast",
+      "Combos & Boxes",
+      "Sides",
+      "Desserts",
+      "Drinks",
+      "Sauces",
+      "Bundles"
+    ],
+    "showPartial": true,
+    "ingredientEdits": true
+  },
+  "categoryOverrides": {
+    "Nacho Fries": "Sides",
+    "Large Nacho Fries": "Sides",
+    "Chips and Nacho Supreme Dip": "Sides",
+    "Cheesy Bean and Rice Burrito": "Burritos",
+    "Spicy Potato Soft Taco": "Tacos",
+    "Cantina Chicken Rolled Quesadilla": "Quesadillas",
+    "Cantina Chicken Burrito": "Burritos",
+    "Cantina Chicken Soft Taco": "Tacos",
+    "Cantina Chicken Crispy Taco": "Tacos",
+    "Cantina Chicken Bowl": "Bowls"
+  },
+  "combos": {
+    "attachRule": "A combo named '<item> Combo' whose parts include that item once becomes 'Make it a combo' on the item. Everything else stays in Combos & Boxes.",
+    "drinkOptions": [
+      "Pepsi®",
+      "Diet Pepsi®",
+      "Pepsi® Zero Sugar",
+      "MTN DEW®",
+      "MTN DEW® Baja Blast®",
+      "MTN DEW® Baja Blast™ Zero Sugar",
+      "G2 Gatorade® Fruit Punch",
+      "Brisk® Mango Fiesta",
+      "Lipton® Unsweetened Iced Tea",
+      "Mug® Root Beer",
+      "Dr Pepper®",
+      "Starry®",
+      "MTN DEW® Zero",
+      "Tropicana® Original Lemonade",
+      "Mountain Dew Baja Midnight™"
+    ],
+    "drinkOptionsSource": "Fountain drink list on the Drinks Party Pack page (bundle-pages.json). Combo pages offer more (39), not captured yet.",
+    "defaultDrink": "Pepsi®",
+    "category": "Combos & Boxes"
+  },
+  "deeperSources": [
+    "tacobell.com ordering data (item page __NEXT_DATA__, customize screen)",
+    "Taco Bell app",
+    "official allergen or ingredient files linked from tacobell.com"
+  ],
+  "ingredientAliases": {
+    "Lettuce": [
+      "Iceberg Lettuce"
+    ],
+    "Beans": [
+      "Seasoned Refried Beans",
+      "Black Beans"
+    ],
+    "Cheese": [
+      "Cheddar Cheese",
+      "Three Cheese Blend"
+    ],
+    "Chicken": [
+      "Grilled Chicken",
+      "Slow Roasted Shredded Chicken"
+    ],
+    "Potatoes": [
+      "Potato Bites"
+    ],
+    "Fiesta Strips": [
+      "Fiesta Tortilla Strips"
+    ],
+    "Fritos® Flamin' Hot®": [
+      "Flamin' Hot Fritos®"
+    ],
+    "Slow Roasted Chicken": [
+      "Slow Roasted Shredded Chicken"
+    ],
+    "Slow-Roasted Chicken": [
+      "Slow Roasted Shredded Chicken"
+    ],
+    "Egg": [
+      "Eggs (Regional)"
+    ],
+    "Bacon": [
+      "Bacon (Regional)"
+    ],
+    "Hash Brown": [
+      "Hash Browns (Regional)"
+    ],
+    "Sausage Patty": [
+      "Sausage Patty (Regional)"
+    ],
+    "Spicy Ranch": [
+      "Spicy Ranch Sauce"
+    ]
+  },
+  "compositeOptions": {
+    "Supreme": {
+      "parts": [
+        "Reduced-Fat Sour Cream",
+        "Tomatoes"
+      ],
+      "from": "calculator recipes: Crunchy Taco Supreme and Soft Taco Supreme add 14.2 g of each"
+    }
+  }
+}
