@@ -118,212 +118,208 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 - **Ingredient edits: Light portions (317 options)** (L3): BK's own Light value (half of Regular in 317 of 317). The app labels the half portion "Easy"
 - **Extra portions** (L3): BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.
 - **Combo sizes** (L2): BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default.
-- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Texas Whopper®** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Impossible™ Whopper** (L3): "Impossible Whopper Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Impossible™ Texas Whopper®** (L3): "Impossible™ Whopper Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Double Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Texas Double Whopper®** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Triple Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Bacon King** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **BBQ Bacon Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Double Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Texas Whopper® Jr.** (L3): "Burger Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Bacon Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Bacon Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Rodeo Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Rodeo Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Rodeo Burger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Hamburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Spicy Royal Crispy Chicken** (L3): "Spicy Glaze Sauce" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
-- **Small Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
-- **Medium Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
-- **Large Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
-- **Value Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
-- **Whopper with Bacon Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper with Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper with Bacon & Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper with Bacon Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper with Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper with Bacon & Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper with Bacon Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper with Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper with Bacon & Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Texas Whopper® Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Texas Whopper® Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Texas Whopper® Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Impossible™ Whopper Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Impossible™ Whopper Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Impossible™ Whopper Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Impossible™ Texas Whopper® Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Impossible™ Texas Whopper® Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Impossible™ Texas Whopper® Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper with Bacon Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper with Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper with Bacon & Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper with Bacon Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper with Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper with Bacon & Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper with Bacon Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper with Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper with Bacon & Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Texas Double Whopper® Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Texas Double Whopper® Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Texas Double Whopper® Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Triple Whopper® with Bacon Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Triple Whopper with Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Triple Whopper with Bacon & Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Triple Whopper® Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Triple Whopper® with Bacon Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Triple Whopper with Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Triple Whopper with Bacon & Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Triple Whopper® Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Triple Whopper® with Bacon Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Triple Whopper with Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Triple Whopper with Bacon & Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Triple Whopper® Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Bacon King Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Bacon King Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon King Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper Jr.® with Bacon Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper Jr.® with Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper Jr.® with Bacon & Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper Jr.® Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Whopper Jr.® with Bacon Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper Jr.® with Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper Jr.® with Bacon & Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper Jr.® Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Whopper Jr.® with Bacon Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper Jr.® with Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper Jr.® with Bacon & Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Whopper Jr.® Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Texas Whopper® Jr. Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Texas Whopper® Jr. Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Texas Whopper® Jr. Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Bacon Double Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Bacon Double Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon Double Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Rodeo Double Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Rodeo Double Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Rodeo Double Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Royal Crispy Chicken Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Royal Crispy Chicken Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Royal Crispy Chicken Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Spicy Royal Crispy Chicken Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Spicy Royal Crispy Chicken Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Spicy Royal Crispy Chicken Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Bacon and Swiss Royal Crispy Chicken Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Bacon and Swiss Royal Crispy Chicken Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon and Swiss Royal Crispy Chicken Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Original Chicken Sandwich Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Original Chicken Sandwich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Original Chicken Sandwich Meal Large** (L2): option left out: Large Mello Yello Zero
-- **10 Pc. Chicken Nuggets Meal Small** (L2): option left out: Small Mello Yello Zero
-- **10 Pc. Chicken Nuggets Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **10 Pc. Chicken Nuggets Meal Large** (L2): option left out: Large Mello Yello Zero
-- **20 Pc. Chicken Nuggets Meal Small** (L2): option left out: Small Mello Yello Zero
-- **20 Pc. Chicken Nuggets Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **20 Pc. Chicken Nuggets Meal Large** (L2): option left out: Large Mello Yello Zero
-- **8 Pc. Chicken Fries Meal Small** (L2): option left out: Small Mello Yello Zero
-- **8 Pc. Chicken Fries Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **8 Pc. Chicken Fries Meal Large** (L2): option left out: Large Mello Yello Zero
-- **12 Pc. Chicken Fries Meal Small** (L2): option left out: Small Mello Yello Zero
-- **12 Pc. Chicken Fries Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **12 Pc. Chicken Fries Meal Large** (L2): option left out: Large Mello Yello Zero
-- **8 Pc. Mozzarella Fries Meal Small** (L2): option left out: Small Mello Yello Zero
-- **8 Pc. Mozzarella Fries Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **8 Pc. Mozzarella Fries Meal Large** (L2): option left out: Large Mello Yello Zero
-- **12 Pc. Mozzarella Fries Meal Small** (L2): option left out: Small Mello Yello Zero
-- **12 Pc. Mozzarella Fries Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **12 Pc. Mozzarella Fries Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Big Fish Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Big Fish Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Big Fish Meal Large** (L2): option left out: Large Mello Yello Zero
-- **BBQ Bacon Whopper Jr. Meal Small** (L2): option left out: Small Mello Yello Zero
-- **BBQ Bacon Whopper Jr. Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **BBQ Bacon Whopper Jr. Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper Jr. with Bacon Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper Jr. with Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper Jr. with Bacon and Cheese Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper Jr. Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Double Whopper Jr. with Bacon Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper Jr. with Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper Jr. with Bacon and Cheese Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper Jr. Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Whopper Jr. with Bacon Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper Jr. with Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper Jr. with Bacon and Cheese Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Double Whopper Jr. Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Bacon Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Bacon Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **RODEO® Cheeseburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **RODEO® Cheeseburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **RODEO® Cheeseburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **RODEO® Burger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **RODEO® Burger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **RODEO® Burger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Hamburger Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Hamburger Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Hamburger Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Club Original Chicken Sandwich Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Club Original Chicken Sandwich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Club Original Chicken Sandwich Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Royal Crispy Wrap Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Royal Crispy Wrap Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Royal Crispy Wrap Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Spicy Royal Crispy Wrap Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Spicy Royal Crispy Wrap Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Spicy Royal Crispy Wrap Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Honey Mustard Royal Crispy Wrap Meal Small** (L2): option left out: Small Mello Yello Zero
-- **Honey Mustard Royal Crispy Wrap Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Honey Mustard Royal Crispy Wrap Meal Large** (L2): option left out: Large Mello Yello Zero
-- **Fully Loaded Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Double Sausage, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon, Sausage, Egg, & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Sausage, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Ham, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Egg & Cheese Croissan'wich Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Fully Loaded Biscuit Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Sausage, Egg & Cheese Biscuit Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Bacon, Egg & Cheese Biscuit Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Ham, Egg, & Cheese Biscuit Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Egg & Cheese Biscuit Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **5 Pc. French Toast Sticks with Syrup Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Egg-Normous Burrito Meal Medium** (L2): option left out: Medium Mello Yello Zero
-- **Duo** (L2): option left out: Medium Mello Yello Zero
-- **Trio** (L2): option left out: Medium Mello Yello Zero
-- **Two Cheeseburger Meal** (L2): option left out: Small Mello Yello Zero
-- **Two Cheeseburger Meal** (L2): option left out: Medium Mello Yello Zero
-- **Two Cheeseburger Meal** (L2): option left out: Large Mello Yello Zero
-- **Two Royal Crispy Wraps Meal** (L2): option left out: Small Mello Yello Zero
-- **Two Royal Crispy Wraps Meal** (L2): option left out: Medium Mello Yello Zero
-- **Two Royal Crispy Wraps Meal** (L2): option left out: Large Mello Yello Zero
-- **Cheeseburger King Jr. Meal** (L2): option left out: Value Mello Yello Zero
-- **Hamburger King Jr. Meal** (L2): option left out: Value Mello Yello Zero
-- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out: Value Mello Yello Zero
-- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out: Value Mello Yello Zero
-- **Breakfast Burrito Jr. Meals** (L2): option left out: Medium Mello Yello Zero
+- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **Whopper** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Texas Whopper®** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Impossible™ Whopper** (L3): "Impossible Whopper Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Impossible™ Texas Whopper®** (L3): "Impossible™ Whopper Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Double Whopper** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Texas Double Whopper®** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Triple Whopper** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Bacon King** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **BBQ Bacon Whopper Jr.** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Double Whopper Jr.** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Whopper Jr.** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Texas Whopper® Jr.** (L3): "Burger Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Bacon Double Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Bacon Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Double Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Rodeo Double Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Rodeo Cheeseburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Rodeo Burger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Hamburger** (L3): "Whopper Jr Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Spicy Royal Crispy Chicken** (L3): "Spicy Glaze Sauce": BK's online ordering offers no None; the app allows removing it (exact subtraction)
+- **Whopper with Bacon Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper with Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper with Bacon & Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper with Bacon Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper with Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper with Bacon & Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper with Bacon Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper with Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper with Bacon & Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Texas Whopper® Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Texas Whopper® Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Texas Whopper® Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Impossible™ Whopper Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Impossible™ Whopper Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Impossible™ Whopper Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Impossible™ Texas Whopper® Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Impossible™ Texas Whopper® Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Impossible™ Texas Whopper® Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper with Bacon Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper with Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper with Bacon & Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper with Bacon Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper with Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper with Bacon & Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper with Bacon Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper with Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper with Bacon & Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Texas Double Whopper® Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Texas Double Whopper® Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Texas Double Whopper® Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Triple Whopper® with Bacon Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Triple Whopper with Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Triple Whopper with Bacon & Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Triple Whopper® Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Triple Whopper® with Bacon Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Triple Whopper with Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Triple Whopper with Bacon & Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Triple Whopper® Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Triple Whopper® with Bacon Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Triple Whopper with Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Triple Whopper with Bacon & Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Triple Whopper® Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Bacon King Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Bacon King Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon King Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper Jr.® with Bacon Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper Jr.® with Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper Jr.® with Bacon & Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper Jr.® Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Whopper Jr.® with Bacon Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper Jr.® with Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper Jr.® with Bacon & Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper Jr.® Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Whopper Jr.® with Bacon Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper Jr.® with Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper Jr.® with Bacon & Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Whopper Jr.® Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Texas Whopper® Jr. Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Texas Whopper® Jr. Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Texas Whopper® Jr. Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Bacon Double Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Bacon Double Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon Double Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Rodeo Double Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Rodeo Double Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Rodeo Double Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Royal Crispy Chicken Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Royal Crispy Chicken Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Royal Crispy Chicken Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Spicy Royal Crispy Chicken Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Spicy Royal Crispy Chicken Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Spicy Royal Crispy Chicken Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Bacon and Swiss Royal Crispy Chicken Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Bacon and Swiss Royal Crispy Chicken Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon and Swiss Royal Crispy Chicken Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Original Chicken Sandwich Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Original Chicken Sandwich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Original Chicken Sandwich Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **10 Pc. Chicken Nuggets Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **10 Pc. Chicken Nuggets Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **10 Pc. Chicken Nuggets Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **20 Pc. Chicken Nuggets Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **20 Pc. Chicken Nuggets Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **20 Pc. Chicken Nuggets Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **8 Pc. Chicken Fries Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **8 Pc. Chicken Fries Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **8 Pc. Chicken Fries Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **12 Pc. Chicken Fries Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **12 Pc. Chicken Fries Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **12 Pc. Chicken Fries Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **8 Pc. Mozzarella Fries Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **8 Pc. Mozzarella Fries Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **8 Pc. Mozzarella Fries Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **12 Pc. Mozzarella Fries Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **12 Pc. Mozzarella Fries Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **12 Pc. Mozzarella Fries Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Big Fish Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Big Fish Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Big Fish Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **BBQ Bacon Whopper Jr. Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **BBQ Bacon Whopper Jr. Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **BBQ Bacon Whopper Jr. Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper Jr. with Bacon Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper Jr. with Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper Jr. with Bacon and Cheese Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper Jr. Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Double Whopper Jr. with Bacon Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper Jr. with Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper Jr. with Bacon and Cheese Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper Jr. Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Whopper Jr. with Bacon Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper Jr. with Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper Jr. with Bacon and Cheese Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Double Whopper Jr. Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Bacon Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Bacon Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **RODEO® Cheeseburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **RODEO® Cheeseburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **RODEO® Cheeseburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **RODEO® Burger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **RODEO® Burger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **RODEO® Burger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Hamburger Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Hamburger Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Hamburger Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Club Original Chicken Sandwich Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Club Original Chicken Sandwich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Club Original Chicken Sandwich Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Royal Crispy Wrap Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Royal Crispy Wrap Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Royal Crispy Wrap Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Spicy Royal Crispy Wrap Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Spicy Royal Crispy Wrap Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Spicy Royal Crispy Wrap Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Honey Mustard Royal Crispy Wrap Meal Small** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Honey Mustard Royal Crispy Wrap Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Honey Mustard Royal Crispy Wrap Meal Large** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Fully Loaded Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Double Sausage, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon, Sausage, Egg, & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Sausage, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Ham, Egg & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Egg & Cheese Croissan'wich Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Fully Loaded Biscuit Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Sausage, Egg & Cheese Biscuit Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Bacon, Egg & Cheese Biscuit Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Ham, Egg, & Cheese Biscuit Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Egg & Cheese Biscuit Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **5 Pc. French Toast Sticks with Syrup Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Egg-Normous Burrito Meal Medium** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Duo** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Trio** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Two Cheeseburger Meal** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Two Cheeseburger Meal** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Two Cheeseburger Meal** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Two Royal Crispy Wraps Meal** (L2): option left out by the config rule for Mello Yello Zero: Small Mello Yello Zero
+- **Two Royal Crispy Wraps Meal** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
+- **Two Royal Crispy Wraps Meal** (L2): option left out by the config rule for Mello Yello Zero: Large Mello Yello Zero
+- **Cheeseburger King Jr. Meal** (L2): option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero
+- **Hamburger King Jr. Meal** (L2): option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero
+- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero
+- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out by the config rule for Mello Yello Zero: Value Mello Yello Zero
+- **Breakfast Burrito Jr. Meals** (L2): option left out by the config rule for Mello Yello Zero: Medium Mello Yello Zero
 
 ## Not available
 

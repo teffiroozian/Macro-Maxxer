@@ -51,7 +51,9 @@ function itemNutrition(e) {
 const nonFood = (e) => cfg.nonFood.map(norm).includes(norm(nameOf(e))) || (kids(e) && !(fromBk(e.nutrition).calories > 0));
 // Items the config leaves out on purpose (a number on bk.com that is plainly wrong): not shown, not in meals or bundles.
 const excludeRules = new Map((cfg.excludeItems ?? []).map(x => [nameKey(x.name), x]));
-const excluded = (e) => excludeRules.get(nameKey(nameOf(e))) ?? null;
+// A meal slot's sized copy ("Value Mello Yello Zero") is the same item: the size word is dropped before the lookup.
+const excludeRuleFor = (name) => { const k = nameKey(name); return excludeRules.get(k) ?? excludeRules.get(k.replace(/^(small|medium|large|value) /, "")) ?? null; };
+const excluded = (e) => excludeRuleFor(nameOf(e));
 // Sold nowhere at the sampled store: neither for pickup nor for delivery.
 const soldNowhere = (link, e) => [link?.availability, e?.availability].some(a => a?.pickup === false && a?.delivery === false);
 
@@ -188,11 +190,12 @@ function editsFor(item, v) {
       else noCalories.add(`${item.name}: Extra ${gName}`);
     }
     const none = at.get(0);
-    // No None: BK will not sell it without this ingredient, so neither does the app (the record gets minQuantity 1).
-    if (dK > 0 && !none) unsupported.push(`${item.name}: "${gName}" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)`);
+    // No None on BK's online ordering: the app still lets it be removed (the app tracks what people eat, not what
+    // online ordering allows). Removing a default ingredient subtracts its own published number exactly.
+    if (dK > 0 && !none) unsupported.push(`${item.name}: "${gName}": BK's online ordering offers no None; the app allows removing it (exact subtraction)`);
     const base = dK === 0 ? null : portions[countOf(dK)];
     if (dK > 0 && !base) { noCalories.add(`${item.name}: ${gName} (default portion has no calories)`); continue; }
-    out.groups.push({ id: reg.id.split("$")[1], name: gName, unit, portions, notes, defaultCount: countOf(dK), removable: dK === 0 || Boolean(none), base });
+    out.groups.push({ id: reg.id.split("$")[1], name: gName, unit, portions, notes, defaultCount: countOf(dK), base });
   }
   return out;
 }
@@ -242,12 +245,12 @@ function groupOptions(slot, context, misses) {
   for (const o of entriesOf(slot)) {
     const e = E.get(o.entryId); if (!e || !sold(o, e)) continue;
     const t = targetOf(e, context);
-    if (!t) { if (!nonFood(e) && !excluded(e)) misses.push(`${context}: ${nameOf(e)}`); continue; }
+    if (!t) { if (excluded(e)) excludedOptions.push(`${context}: ${nameOf(e)}`); else if (!nonFood(e)) misses.push(`${context}: ${nameOf(e)}`); continue; }
     const vs = byItem.get(t.item) ?? []; if (!vs.includes(t.variant)) vs.push(t.variant); byItem.set(t.item, vs);
   }
   return byItem;
 }
-const comboOf = new Map(), comboMisses = [], comboChecks = [], bundleGroups = new Map(), seenCombos = new Set();
+const comboOf = new Map(), comboMisses = [], excludedOptions = [], comboChecks = [], bundleGroups = new Map(), seenCombos = new Set();
 for (const leaf of comboLeaves) {
   const combo = leaf.combo;
   if (seenCombos.has(combo.id)) continue; seenCombos.add(combo.id);
@@ -286,12 +289,13 @@ for (const g of bundleGroups.values()) {
     for (const combo of g.combos) { const s = slotsOf(combo)[i]; if (!s) continue; for (const [it, vs] of groupOptions(s, name, comboMisses)) { const have = merged.get(it) ?? []; for (const v of vs) if (!have.includes(v)) have.push(v); merged.set(it, have); } }
     const d = defaultsOf(slot)[0], de = d && E.get(d);
     const label = cfg.combos.slotLabels?.[nameOf(slot)] ?? nameOf(slot).replace(/^(Small|Medium|Large|Value) /, "");
-    // BK's default is not food (a toy): the slot starts empty at 0 cal and its food options can be added, at most one.
+    // BK's default is not food (a toy): the slot starts empty at 0 cal and any of its food options can be added, with no limit
+    // on how many (the app tracks what people eat, not what online ordering allows).
     if (de && nonFood(de)) {
       if (!merged.size) { bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is a ${nameOf(de)} (not food, not shown) and nothing else is sold here; the slot is left out`); return; }
       const opts = [...merged].flatMap(([item, variants]) => variants.map(v => `${item.variants.length > 1 ? `${item.name} ${v.label}` : item.name} (${v.nutrition.calories})`));
       const nowhere = [...new Set(g.combos.flatMap(combo => { const s = slotsOf(combo)[i]; return s ? entriesOf(s).filter(o => { const oe = E.get(o.entryId); return oe && !nonFood(oe) && soldNowhere(o, oe); }).map(o => nameOf(E.get(o.entryId))) : []; }))];
-      bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is a ${nameOf(de)} (not food, not shown), so the ${label.toLowerCase()} starts empty at 0 cal; ${opts.join(" or ")} can be added, at most one.${nowhere.length ? ` The ${nowhere.join(", ")} ${nowhere.length > 1 ? "are" : "is"} left out (unavailable for pickup and delivery at this store)` : ""}`);
+      bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is a ${nameOf(de)} (not food, not shown), so the ${label.toLowerCase()} starts empty at 0 cal; ${opts.join(" or ")} can be added (any number; BK's online ordering allows one).${nowhere.length ? ` The ${nowhere.join(", ")} ${nowhere.length > 1 ? "are" : "is"} left out (unavailable for pickup and delivery at this store)` : ""}`);
       slots.push({ label, addon: true, options: [...merged].map(([item, variants]) => ({ item, variants })), def: null });
       return;
     }
@@ -364,11 +368,11 @@ function ingredientRecord(itemId, g, tab, label) {
   const id = `${itemId}--${slug(g.name)}-${g.id.toLowerCase().replace(/[^a-z0-9]+/g, "-")}${g.defaultCount === 0 ? "-add-on" : ""}`;
   if (ingredientIds.has(id)) return id;
   const byCount = {}, base = g.base ?? scale(g.unit, 0);
-  if (g.removable && g.defaultCount !== 0) byCount[0] = D(scale(base, -1));
+  if (g.defaultCount !== 0) byCount[0] = D(scale(base, -1));
   for (const c of [0.5, 1, 2]) if (g.portions[c] && c !== g.defaultCount) byCount[c] = D(minus(g.portions[c], base));
   if (byCount[0.5]) lightSent++; if (byCount[2]) extraSent++;
   const max = byCount[2] ? 2 : 1;
-  ingredientRecords.push({ id, name: label, categories: [tab], nutrition: D(g.unit), maxQuantity: max, ...(g.removable ? {} : { minQuantity: 1 }), defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
+  ingredientRecords.push({ id, name: label, categories: [tab], nutrition: D(g.unit), maxQuantity: max, defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
     source: { trial: { level: "L2", calories: `BK store menu modifier ${g.id}: Regular ${g.unit.calories} cal`,
       ...(byCount[0.5] ? { light: g.notes.light ?? `BK Light ${g.portions[0.5].calories} cal` } : {}),
       ...(byCount[2] ? { extra: `BK Extra (${g.notes.extraMultiplier}x) ${g.portions[2].calories} cal` } : {}) } } });
@@ -458,7 +462,7 @@ for (const b of bundles) {
     const options = s.options.map(o => { const vids = o.variants.map(v => vidOf(o.item, v));
       if (s.def && o.item === s.def.item && vids.length > 1) { const d = vidOf(o.item, s.def.variant); vids.sort((x, y) => (y === d) - (x === d)); }
       return { itemId: idOf.get(o.item), ...(o.item.variants.length > 1 ? (vids.length > 1 ? { variantIds: vids } : { variantId: vids[0] }) : {}) }; });
-    if (s.addon) return { id: `s${i + 1}`, label: s.label, kind: "addon", quantity: 1, options };
+    if (s.addon) return { id: `s${i + 1}`, label: s.label, kind: "addon", options };
     const single = options.length === 1 && !options[0].variantIds;
     return single ? { id: `s${i + 1}`, label: s.label, kind: "fixed", quantity: 1, options } : { id: `s${i + 1}`, label: s.label, kind: "choice", options, defaultItemIds: [idOf.get(s.def.item)] };
   });
@@ -485,6 +489,7 @@ gaps.push({ name: "Extra portions", reasons: [cfg.portionNote], level: 3 });
 gaps.push({ name: "Combo sizes", reasons: [cfg.combos.sizeNote], level: 2 });
 for (const n of bundleNotes) gaps.push({ name: n.split(" – ")[0], reasons: [n.slice(n.indexOf(" – ") + 3)], level: 2 });
 for (const u of [...new Set(unsupported)]) gaps.push({ name: u.split(":")[0], reasons: [u.slice(u.indexOf(":") + 2)], level: 3 });
+for (const m of [...new Set(excludedOptions)]) { const name = m.slice(m.indexOf(":") + 2); gaps.push({ name: m.split(":")[0], reasons: [`option left out by the config rule for ${excludeRuleFor(name).name}: ${name}`], level: 2 }); }
 for (const m of [...new Set(comboMisses)]) gaps.push({ name: m.split(":")[0], reasons: [`option left out: ${m.slice(m.indexOf(":") + 2)}`], level: 2 });
 for (const s of suspect) gaps.push({ name: s.item, reasons: [`${s.variant}: ${s.calories} cal on a zero-calorie drink (${s.siblings || "the other sizes have no calories on the site"}). BK's number, kept; held for review`], level: 2 });
 

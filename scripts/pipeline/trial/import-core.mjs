@@ -90,8 +90,6 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
   }
   for (const g of ingredientRecords) {
     if (!Number.isFinite(g.nutrition.calories) || Object.values(g.nutrition).some(v => !Number.isFinite(v) || v < 0)) errors.push(`${g.id}: bad ingredient nutrition`);
-    // minQuantity 1: the restaurant offers no None, so the record must not offer a removal.
-    if (g.minQuantity && (g.nutritionDeltaByCount?.[0] || g.minQuantity > (g.maxQuantity ?? 1))) errors.push(`${g.id}: minQuantity ${g.minQuantity} but the record can go below it`);
     for (const [count, d] of Object.entries(g.nutritionDeltaByCount ?? {})) if (Object.values(d).some(v => !Number.isFinite(v))) errors.push(`${g.id}: bad delta at ${count}`);
   }
   for (const [ref, g] of Object.entries(addonGroups)) for (const a of g.itemIds) if (!byId.has(a)) errors.push(`add-on group ${ref}: ${a} missing`);
