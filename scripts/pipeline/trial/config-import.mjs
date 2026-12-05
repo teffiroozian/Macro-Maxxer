@@ -566,7 +566,7 @@ if (cfg.app) {
   const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand,
     menu: { itemIds: ids, role: "standalone_product", scope: cfg.app.storeUrl, ...extra }, nutrition, image } });
   const menuItems = [], entries = [], gaps = [], seen = new Set();
-  const ingredientRecords = [], editSkips = [], editRules = {}; let easyLeftOut = 0, easyEmitted = 0, editItems = 0; const fillingItems = [], proteinMisses = [], easyOdd = new Map(); let iceIgnored = 0;
+  const ingredientRecords = [], editSkips = [], editRules = {}; let easyLeftOut = 0, easyEmitted = 0, editItems = 0; const fillingItems = [], proteinMisses = [], easyOdd = new Map(), easyHeld = []; let iceIgnored = 0;
   // Engine-wide rule (Tef, 2026-12-03): anything about ice is ignored. No restaurant publishes its effect and it is never shown.
   const ICE = /\bice\b/i;
   // Ids first, so combos can point at the items they attach to.
@@ -803,11 +803,14 @@ if (cfg.app) {
           // "Easy" is Taco Bell's half portion: count 0.5, with Taco Bell's own calories for it.
           // The restaurant's own Easy number is used when its unrounded calories are half the regular ones. A few
           // options list Easy as 0 or as double (Spicy Ranch, Black Beans, Green Sauce): a plainly wrong portion
-          // number, so Easy is calculated as half the regular value and recorded as calculated (Tef, 2026-12-03).
+          // number, so Easy is calculated as half the regular value and recorded as calculated (Tef, 2026-12-03;
+          // confirmed 2026-12-05: across the item pages 1,308 Easy values are exactly half, 105 are 0, 48 are double,
+          // none anything else). Only exactly 0 or exactly double is corrected; any other odd Easy is held, not shown.
           const ea = Number(easy?.accurateCalories), ra = Number(add.accurateCalories);
           const half = easy && (ra === 0 ? ea === 0 : Math.abs(ea / ra - 0.5) < 0.02);
           let easyNote;
           if (half) { byCount[0.5] = o.included ? delta(easy, 1, add) : delta(easy); easyEmitted++; }
+          else if (easy && !(ea === 0 || Math.abs(ea / ra - 2) < 0.02)) easyHeld.push(`${item.name}: ${o.name} (Easy ${easy.calories} cal, Regular ${add.calories} cal)`);
           else if (easy) {
             const halved = Object.fromEntries(NUTRIENTS.map(k => [k, known(add[k]) ? add[k] / 2 : undefined]));
             halved.calories = add.calories === 0 ? 0 : Math.round(ra / 2); // whole calories, from the unrounded regular value
@@ -1036,6 +1039,7 @@ if (cfg.app) {
   if (customize.items && !cfg.app.ingredientEdits) gaps.push({ name: `Ingredient edits (${customize.items} items, ${customize.options} options)`, reasons: [`captured with full macros for ${customize.withMacros}; not yet sent to the app's edit screen`], level: 2 });
   if (fillingItems.length) gaps.push({ name: `Ingredient edits: protein swaps on ${fillingItems.length} items with fillings`, reasons: [`each version's own filling has Remove, Easy and Extra; swapping to a filling that isn't a version (beans, potatoes) is not offered: ${fillingItems.join(", ")}`], level: 2 });
   if (proteinMisses.length) gaps.push({ name: `Ingredient edits: no protein edits on ${proteinMisses.length} versions`, reasons: [`that version's item page was not captured: ${proteinMisses.join(", ")}`], level: 2 });
+  if (easyHeld.length) gaps.push({ name: `Ingredient edits: "Easy" held on ${easyHeld.length} options`, reasons: [`the item page's Easy is neither half, 0 nor double the regular, so it is held for review: ${easyHeld.join(", ")}`], level: 2 });
   if (easyLeftOut) gaps.push({ name: `Ingredient edits: "Easy" portions (${easyLeftOut} options)`, reasons: [`calculated, not published: the item page lists these Easy portions as 0 or as double the regular, so Easy is half the regular value: ${[...easyOdd].map(([n, c]) => `${n} (${c})`).join(", ")}`], level: 2 });
   if (editSkips.length) gaps.push({ name: `Ingredient edits: ${editSkips.length} items with sizes or fillings`, reasons: [`edits are captured for the default version only, so they are held: ${editSkips.join(", ")}`], level: 2 });
   for (const miss of slotMisses) gaps.push({ name: `${miss.context}: ${miss.option}`, reasons: [`bundle option left out: ${miss.why}`], level: 2 });
