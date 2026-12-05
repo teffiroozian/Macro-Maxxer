@@ -19841,8 +19841,8 @@
         "defaultVariantId": "bk-mello-yello-medium"
       },
       {
-        "id": "bk-mello-yello-zero",
-        "name": "Mello Yello Zero",
+        "id": "bk-powerade",
+        "name": "Powerade®",
         "image": "/logo.svg",
         "category": "Drinks & Coffee",
         "categories": [
@@ -19859,69 +19859,6 @@
           }
         ],
         "nutrition": {
-          "calories": 190,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0.002,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 55.9088,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "defaultOrder": 55,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Burger King",
-            "menu": {
-              "itemIds": [
-                "o3sJ5YAauiy3u5QulKbraD"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.bk.com/menu"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
-              "linkedFrom": "https://www.bk.com/menu",
-              "retrievedAt": "2026-12-05T06:54:41.312Z",
-              "provider": "Burger King store app menu (bk.com)",
-              "panel": "BK entry item_43145",
-              "matchedBy": "store menu entry id"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        }
-      },
-      {
-        "id": "bk-powerade",
-        "name": "Powerade®",
-        "image": "/logo.svg",
-        "category": "Drinks & Coffee",
-        "categories": [
-          "Drinks & Coffee"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Drinks & Coffee",
-            "order": 4,
-            "itemOrder": 56,
-            "sourceUrl": "https://www.bk.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
           "calories": 220,
           "protein": 0.006,
           "carbs": 52.983,
@@ -19933,7 +19870,7 @@
           "fiber": 0,
           "sugars": 52.867
         },
-        "defaultOrder": 56,
+        "defaultOrder": 55,
         "source": {
           "menu": {
             "tags": [],
@@ -20186,7 +20123,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 57,
+            "itemOrder": 56,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20203,7 +20140,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 57,
+        "defaultOrder": 56,
         "source": {
           "menu": {
             "tags": [],
@@ -20456,7 +20393,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 58,
+            "itemOrder": 57,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20473,7 +20410,7 @@
           "fiber": 0,
           "sugars": 8
         },
-        "defaultOrder": 58,
+        "defaultOrder": 57,
         "source": {
           "menu": {
             "tags": [],
@@ -20519,7 +20456,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 59,
+            "itemOrder": 58,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20536,7 +20473,7 @@
           "fiber": 1,
           "sugars": 86
         },
-        "defaultOrder": 59,
+        "defaultOrder": 58,
         "source": {
           "menu": {
             "tags": [],
@@ -20840,7 +20777,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 60,
+            "itemOrder": 59,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20857,7 +20794,7 @@
           "fiber": 0,
           "sugars": 35
         },
-        "defaultOrder": 60,
+        "defaultOrder": 59,
         "source": {
           "menu": {
             "tags": [],
@@ -21059,7 +20996,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 61,
+            "itemOrder": 60,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21076,7 +21013,7 @@
           "fiber": 0,
           "sugars": 34
         },
-        "defaultOrder": 61,
+        "defaultOrder": 60,
         "source": {
           "menu": {
             "tags": [],
@@ -21278,7 +21215,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 62,
+            "itemOrder": 61,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21295,7 +21232,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 62,
+        "defaultOrder": 61,
         "source": {
           "menu": {
             "tags": [],
@@ -21556,7 +21493,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 63,
+            "itemOrder": 62,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21573,7 +21510,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 63,
+        "defaultOrder": 62,
         "source": {
           "menu": {
             "tags": [],
@@ -21834,7 +21771,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 64,
+            "itemOrder": 63,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21851,7 +21788,7 @@
           "fiber": 0,
           "sugars": 20
         },
-        "defaultOrder": 64,
+        "defaultOrder": 63,
         "source": {
           "menu": {
             "tags": [],
@@ -22697,7 +22634,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 65,
+            "itemOrder": 64,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22714,7 +22651,7 @@
           "fiber": 0,
           "sugars": 14
         },
-        "defaultOrder": 65,
+        "defaultOrder": 64,
         "source": {
           "menu": {
             "tags": [],
@@ -22760,7 +22697,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 66,
+            "itemOrder": 65,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22777,7 +22714,7 @@
           "fiber": 0.27,
           "sugars": 26.6
         },
-        "defaultOrder": 66,
+        "defaultOrder": 65,
         "source": {
           "menu": {
             "tags": [],
@@ -22823,7 +22760,7 @@
           {
             "label": "Drinks & Coffee",
             "order": 4,
-            "itemOrder": 67,
+            "itemOrder": 66,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22840,7 +22777,7 @@
           "fiber": 0,
           "sugars": 31
         },
-        "defaultOrder": 67,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -22886,7 +22823,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 68,
+            "itemOrder": 67,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22903,7 +22840,7 @@
           "fiber": 1,
           "sugars": 9
         },
-        "defaultOrder": 68,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -22949,7 +22886,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 69,
+            "itemOrder": 68,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22966,7 +22903,7 @@
           "fiber": 0,
           "sugars": 39
         },
-        "defaultOrder": 69,
+        "defaultOrder": 68,
         "source": {
           "menu": {
             "tags": [],
@@ -23029,7 +22966,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 70,
+            "itemOrder": 69,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23046,7 +22983,7 @@
           "fiber": 0,
           "sugars": 31
         },
-        "defaultOrder": 70,
+        "defaultOrder": 69,
         "source": {
           "menu": {
             "tags": [],
@@ -23107,7 +23044,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 71,
+            "itemOrder": 70,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23124,7 +23061,7 @@
           "fiber": 1,
           "sugars": 22
         },
-        "defaultOrder": 71,
+        "defaultOrder": 70,
         "source": {
           "menu": {
             "tags": [],
@@ -23170,7 +23107,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 72,
+            "itemOrder": 71,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23187,7 +23124,7 @@
           "fiber": 0,
           "sugars": 22
         },
-        "defaultOrder": 72,
+        "defaultOrder": 71,
         "source": {
           "menu": {
             "tags": [],
@@ -23233,7 +23170,7 @@
           {
             "label": "Sweets",
             "order": 5,
-            "itemOrder": 73,
+            "itemOrder": 72,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23250,7 +23187,7 @@
           "fiber": 0,
           "sugars": 22
         },
-        "defaultOrder": 73,
+        "defaultOrder": 72,
         "source": {
           "menu": {
             "tags": [],
@@ -23296,7 +23233,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 74,
+            "itemOrder": 73,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23313,7 +23250,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 74,
+        "defaultOrder": 73,
         "source": {
           "menu": {
             "tags": [],
@@ -23359,7 +23296,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 75,
+            "itemOrder": 74,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23376,7 +23313,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 75,
+        "defaultOrder": 74,
         "source": {
           "menu": {
             "tags": [],
@@ -23422,7 +23359,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 76,
+            "itemOrder": 75,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23439,7 +23376,7 @@
           "fiber": 0,
           "sugars": 8
         },
-        "defaultOrder": 76,
+        "defaultOrder": 75,
         "source": {
           "menu": {
             "tags": [],
@@ -23485,7 +23422,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 77,
+            "itemOrder": 76,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23502,7 +23439,7 @@
           "fiber": 0,
           "sugars": 7
         },
-        "defaultOrder": 77,
+        "defaultOrder": 76,
         "source": {
           "menu": {
             "tags": [],
@@ -23548,7 +23485,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 78,
+            "itemOrder": 77,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23565,7 +23502,7 @@
           "fiber": 0,
           "sugars": 16
         },
-        "defaultOrder": 78,
+        "defaultOrder": 77,
         "source": {
           "menu": {
             "tags": [],
@@ -23611,7 +23548,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 79,
+            "itemOrder": 78,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23628,7 +23565,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 79,
+        "defaultOrder": 78,
         "source": {
           "menu": {
             "tags": [],
@@ -23674,7 +23611,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 80,
+            "itemOrder": 79,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23691,7 +23628,7 @@
           "fiber": 1,
           "sugars": 3
         },
-        "defaultOrder": 80,
+        "defaultOrder": 79,
         "source": {
           "menu": {
             "tags": [],
@@ -23737,7 +23674,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 81,
+            "itemOrder": 80,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23754,7 +23691,7 @@
           "fiber": 0.01,
           "sugars": 17.06
         },
-        "defaultOrder": 81,
+        "defaultOrder": 80,
         "source": {
           "menu": {
             "tags": [],
@@ -23800,7 +23737,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 82,
+            "itemOrder": 81,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23817,7 +23754,7 @@
           "fiber": 0.12,
           "sugars": 1.97
         },
-        "defaultOrder": 82,
+        "defaultOrder": 81,
         "source": {
           "menu": {
             "tags": [],
@@ -23863,7 +23800,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 83,
+            "itemOrder": 82,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23880,7 +23817,7 @@
           "fiber": 0.01,
           "sugars": 0.22
         },
-        "defaultOrder": 83,
+        "defaultOrder": 82,
         "source": {
           "menu": {
             "tags": [],
@@ -23926,7 +23863,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 84,
+            "itemOrder": 83,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23943,7 +23880,7 @@
           "fiber": 0.18,
           "sugars": 0
         },
-        "defaultOrder": 84,
+        "defaultOrder": 83,
         "source": {
           "menu": {
             "tags": [],
@@ -23989,7 +23926,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 85,
+            "itemOrder": 84,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24006,7 +23943,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 85,
+        "defaultOrder": 84,
         "source": {
           "menu": {
             "tags": [],
@@ -24052,7 +23989,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 86,
+            "itemOrder": 85,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24069,7 +24006,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 86,
+        "defaultOrder": 85,
         "source": {
           "menu": {
             "tags": [],
@@ -24115,7 +24052,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 87,
+            "itemOrder": 86,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24132,7 +24069,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 87,
+        "defaultOrder": 86,
         "source": {
           "menu": {
             "tags": [],
@@ -24178,7 +24115,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 88,
+            "itemOrder": 87,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24195,7 +24132,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 88,
+        "defaultOrder": 87,
         "source": {
           "menu": {
             "tags": [],
@@ -24241,7 +24178,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 89,
+            "itemOrder": 88,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24258,7 +24195,7 @@
           "fiber": 0,
           "sugars": 3
         },
-        "defaultOrder": 89,
+        "defaultOrder": 88,
         "source": {
           "menu": {
             "tags": [],
@@ -24304,7 +24241,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 90,
+            "itemOrder": 89,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24321,7 +24258,7 @@
           "fiber": 0,
           "sugars": 0.8
         },
-        "defaultOrder": 90,
+        "defaultOrder": 89,
         "source": {
           "menu": {
             "tags": [],
@@ -24367,7 +24304,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 91,
+            "itemOrder": 90,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24384,7 +24321,7 @@
           "fiber": 0,
           "sugars": 6
         },
-        "defaultOrder": 91,
+        "defaultOrder": 90,
         "source": {
           "menu": {
             "tags": [],
@@ -24430,7 +24367,7 @@
           {
             "label": "Sauces & Condiments",
             "order": 6,
-            "itemOrder": 92,
+            "itemOrder": 91,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24447,7 +24384,7 @@
           "fiber": 0,
           "sugars": 6
         },
-        "defaultOrder": 92,
+        "defaultOrder": 91,
         "source": {
           "menu": {
             "tags": [],
@@ -24493,7 +24430,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 93,
+            "itemOrder": 92,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24510,7 +24447,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 93,
+        "defaultOrder": 92,
         "source": {
           "menu": {
             "tags": [],
@@ -24788,7 +24725,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 94,
+            "itemOrder": 93,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24805,7 +24742,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 94,
+        "defaultOrder": 93,
         "source": {
           "menu": {
             "tags": [],
@@ -25081,7 +25018,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 95,
+            "itemOrder": 94,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25098,7 +25035,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 95,
+        "defaultOrder": 94,
         "source": {
           "menu": {
             "tags": [],
@@ -25374,7 +25311,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 96,
+            "itemOrder": 95,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25391,7 +25328,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 96,
+        "defaultOrder": 95,
         "source": {
           "menu": {
             "tags": [],
@@ -25666,7 +25603,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 97,
+            "itemOrder": 96,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25683,7 +25620,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 97,
+        "defaultOrder": 96,
         "source": {
           "menu": {
             "tags": [],
@@ -25956,7 +25893,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 98,
+            "itemOrder": 97,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25973,7 +25910,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 98,
+        "defaultOrder": 97,
         "source": {
           "menu": {
             "tags": [],
@@ -26248,7 +26185,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 99,
+            "itemOrder": 98,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26265,7 +26202,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 99,
+        "defaultOrder": 98,
         "source": {
           "menu": {
             "tags": [],
@@ -26538,7 +26475,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 100,
+            "itemOrder": 99,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26555,7 +26492,7 @@
           "fiber": 2,
           "sugars": 4
         },
-        "defaultOrder": 100,
+        "defaultOrder": 99,
         "source": {
           "menu": {
             "tags": [],
@@ -26830,7 +26767,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 101,
+            "itemOrder": 100,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26847,7 +26784,7 @@
           "fiber": 3,
           "sugars": 3
         },
-        "defaultOrder": 101,
+        "defaultOrder": 100,
         "source": {
           "menu": {
             "tags": [],
@@ -26912,7 +26849,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 102,
+            "itemOrder": 101,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26929,7 +26866,7 @@
           "fiber": 2,
           "sugars": 3
         },
-        "defaultOrder": 102,
+        "defaultOrder": 101,
         "source": {
           "menu": {
             "tags": [],
@@ -26994,7 +26931,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 103,
+            "itemOrder": 102,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27011,7 +26948,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 103,
+        "defaultOrder": 102,
         "source": {
           "menu": {
             "tags": [],
@@ -27286,7 +27223,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 104,
+            "itemOrder": 103,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27303,7 +27240,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 104,
+        "defaultOrder": 103,
         "source": {
           "menu": {
             "tags": [],
@@ -27576,7 +27513,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 105,
+            "itemOrder": 104,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27593,7 +27530,7 @@
           "fiber": 2,
           "sugars": 3
         },
-        "defaultOrder": 105,
+        "defaultOrder": 104,
         "source": {
           "menu": {
             "tags": [],
@@ -27868,7 +27805,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 106,
+            "itemOrder": 105,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27885,7 +27822,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 106,
+        "defaultOrder": 105,
         "source": {
           "menu": {
             "tags": [],
@@ -28156,7 +28093,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 107,
+            "itemOrder": 106,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28173,7 +28110,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 107,
+        "defaultOrder": 106,
         "source": {
           "menu": {
             "tags": [],
@@ -28234,7 +28171,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 108,
+            "itemOrder": 107,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28251,7 +28188,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 108,
+        "defaultOrder": 107,
         "source": {
           "menu": {
             "tags": [],
@@ -28536,7 +28473,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 109,
+            "itemOrder": 108,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28553,7 +28490,7 @@
           "fiber": 1,
           "sugars": 2
         },
-        "defaultOrder": 109,
+        "defaultOrder": 108,
         "source": {
           "menu": {
             "tags": [],
@@ -28626,7 +28563,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 110,
+            "itemOrder": 109,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28643,7 +28580,7 @@
           "fiber": 5,
           "sugars": 0
         },
-        "defaultOrder": 110,
+        "defaultOrder": 109,
         "source": {
           "menu": {
             "tags": [],
@@ -28845,7 +28782,7 @@
           {
             "label": "Breakfast",
             "order": 3,
-            "itemOrder": 111,
+            "itemOrder": 110,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28862,7 +28799,7 @@
           "fiber": 1,
           "sugars": 27
         },
-        "defaultOrder": 111,
+        "defaultOrder": 110,
         "source": {
           "menu": {
             "tags": [],
@@ -29272,7 +29209,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 112,
+            "itemOrder": 111,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29289,7 +29226,7 @@
           "fiber": 2,
           "sugars": 7
         },
-        "defaultOrder": 112,
+        "defaultOrder": 111,
         "source": {
           "menu": {
             "tags": [],
@@ -29337,7 +29274,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 113,
+            "itemOrder": 112,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29354,7 +29291,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 113,
+        "defaultOrder": 112,
         "source": {
           "menu": {
             "tags": [],
@@ -29390,71 +29327,6 @@
         "sourceOnly": true
       },
       {
-        "id": "bk-value-iced-sweet-tea-item-877",
-        "name": "Value Iced Sweet Tea",
-        "image": "/logo.svg",
-        "category": "Bundles",
-        "categories": [
-          "Bundles"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Bundles",
-            "order": 8,
-            "itemOrder": 114,
-            "sourceUrl": "https://www.bk.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 90,
-          "protein": 0,
-          "carbs": 22,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 22
-        },
-        "defaultOrder": 114,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Burger King",
-            "menu": {
-              "itemIds": [
-                "hidden:item_877"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.bk.com/menu",
-              "trialKind": "bundle-only version"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
-              "linkedFrom": "https://www.bk.com/menu",
-              "retrievedAt": "2026-12-05T06:54:41.312Z",
-              "provider": "Burger King store app menu (bk.com)",
-              "panel": "BK entry item_877",
-              "matchedBy": "store menu entry id"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
         "id": "bk-kids-signature-mango-peach-lemonade-m-105461",
         "name": "Kids Signature Mango Peach Lemonade",
         "image": "/logo.svg",
@@ -29467,7 +29339,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 115,
+            "itemOrder": 113,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29484,7 +29356,7 @@
           "fiber": 0.02,
           "sugars": 37.14
         },
-        "defaultOrder": 115,
+        "defaultOrder": 113,
         "source": {
           "menu": {
             "tags": [],
@@ -29532,7 +29404,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 116,
+            "itemOrder": 114,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29549,7 +29421,7 @@
           "fiber": 2,
           "sugars": 6
         },
-        "defaultOrder": 116,
+        "defaultOrder": 114,
         "source": {
           "menu": {
             "tags": [],
@@ -29597,7 +29469,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 117,
+            "itemOrder": 115,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29614,7 +29486,7 @@
           "fiber": 6,
           "sugars": 1
         },
-        "defaultOrder": 117,
+        "defaultOrder": 115,
         "source": {
           "menu": {
             "tags": [],
@@ -29662,7 +29534,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 118,
+            "itemOrder": 116,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29679,7 +29551,7 @@
           "fiber": 1,
           "sugars": 5
         },
-        "defaultOrder": 118,
+        "defaultOrder": 116,
         "source": {
           "menu": {
             "tags": [],
@@ -29727,7 +29599,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 119,
+            "itemOrder": 117,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29744,7 +29616,7 @@
           "fiber": 1,
           "sugars": 5
         },
-        "defaultOrder": 119,
+        "defaultOrder": 117,
         "source": {
           "menu": {
             "tags": [],
@@ -29793,7 +29665,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 120,
+            "itemOrder": 118,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29810,7 +29682,7 @@
           "fiber": 2,
           "sugars": 77
         },
-        "defaultOrder": 120,
+        "defaultOrder": 118,
         "bundle": {
           "slots": [
             {
@@ -30037,7 +29909,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 121,
+            "itemOrder": 119,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -30054,7 +29926,7 @@
           "fiber": 6,
           "sugars": 78
         },
-        "defaultOrder": 121,
+        "defaultOrder": 119,
         "bundle": {
           "slots": [
             {
@@ -30369,7 +30241,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 122,
+            "itemOrder": 120,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -30386,7 +30258,7 @@
           "fiber": 7,
           "sugars": 14
         },
-        "defaultOrder": 122,
+        "defaultOrder": 120,
         "bundle": {
           "slots": [
             {
@@ -30710,7 +30582,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 123,
+            "itemOrder": 121,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -30727,7 +30599,7 @@
           "fiber": 11,
           "sugars": 49
         },
-        "defaultOrder": 123,
+        "defaultOrder": 121,
         "bundle": {
           "slots": [
             {
@@ -31067,7 +30939,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 124,
+            "itemOrder": 122,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31084,7 +30956,7 @@
           "fiber": 5,
           "sugars": 15
         },
-        "defaultOrder": 124,
+        "defaultOrder": 122,
         "bundle": {
           "slots": [
             {
@@ -31161,7 +31033,8 @@
                   "variantId": "bk-powerade-zero-value"
                 },
                 {
-                  "itemId": "bk-value-iced-sweet-tea-item-877"
+                  "itemId": "bk-sweetened-iced-tea",
+                  "variantId": "bk-sweetened-iced-tea-value"
                 },
                 {
                   "itemId": "bk-kids-signature-mango-peach-lemonade-m-105461"
@@ -31173,6 +31046,20 @@
               ],
               "defaultItemIds": [
                 "bk-honest-kids-apple-juice-drink"
+              ]
+            },
+            {
+              "id": "s4",
+              "label": "Treat",
+              "kind": "addon",
+              "quantity": 1,
+              "options": [
+                {
+                  "itemId": "bk-soft-serve-cone"
+                },
+                {
+                  "itemId": "bk-soft-serve-cup"
+                }
               ]
             }
           ]
@@ -31223,7 +31110,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 125,
+            "itemOrder": 123,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31240,7 +31127,7 @@
           "fiber": 5,
           "sugars": 14
         },
-        "defaultOrder": 125,
+        "defaultOrder": 123,
         "bundle": {
           "slots": [
             {
@@ -31317,7 +31204,8 @@
                   "variantId": "bk-powerade-zero-value"
                 },
                 {
-                  "itemId": "bk-value-iced-sweet-tea-item-877"
+                  "itemId": "bk-sweetened-iced-tea",
+                  "variantId": "bk-sweetened-iced-tea-value"
                 },
                 {
                   "itemId": "bk-kids-signature-mango-peach-lemonade-m-105461"
@@ -31329,6 +31217,20 @@
               ],
               "defaultItemIds": [
                 "bk-honest-kids-apple-juice-drink"
+              ]
+            },
+            {
+              "id": "s4",
+              "label": "Treat",
+              "kind": "addon",
+              "quantity": 1,
+              "options": [
+                {
+                  "itemId": "bk-soft-serve-cone"
+                },
+                {
+                  "itemId": "bk-soft-serve-cup"
+                }
               ]
             }
           ]
@@ -31379,7 +31281,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 126,
+            "itemOrder": 124,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31396,7 +31298,7 @@
           "fiber": 7,
           "sugars": 8
         },
-        "defaultOrder": 126,
+        "defaultOrder": 124,
         "bundle": {
           "slots": [
             {
@@ -31474,7 +31376,8 @@
                   "variantId": "bk-powerade-zero-value"
                 },
                 {
-                  "itemId": "bk-value-iced-sweet-tea-item-877"
+                  "itemId": "bk-sweetened-iced-tea",
+                  "variantId": "bk-sweetened-iced-tea-value"
                 },
                 {
                   "itemId": "bk-kids-signature-mango-peach-lemonade-m-105461"
@@ -31486,6 +31389,20 @@
               ],
               "defaultItemIds": [
                 "bk-honest-kids-apple-juice-drink"
+              ]
+            },
+            {
+              "id": "s4",
+              "label": "Treat",
+              "kind": "addon",
+              "quantity": 1,
+              "options": [
+                {
+                  "itemId": "bk-soft-serve-cone"
+                },
+                {
+                  "itemId": "bk-soft-serve-cup"
+                }
               ]
             }
           ]
@@ -31536,7 +31453,7 @@
           {
             "label": "Kids' Meals",
             "order": 7,
-            "itemOrder": 127,
+            "itemOrder": 125,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31553,7 +31470,7 @@
           "fiber": 9,
           "sugars": 9
         },
-        "defaultOrder": 127,
+        "defaultOrder": 125,
         "bundle": {
           "slots": [
             {
@@ -31630,7 +31547,8 @@
                   "variantId": "bk-powerade-zero-value"
                 },
                 {
-                  "itemId": "bk-value-iced-sweet-tea-item-877"
+                  "itemId": "bk-sweetened-iced-tea",
+                  "variantId": "bk-sweetened-iced-tea-value"
                 },
                 {
                   "itemId": "bk-kids-signature-mango-peach-lemonade-m-105461"
@@ -31642,6 +31560,20 @@
               ],
               "defaultItemIds": [
                 "bk-honest-kids-apple-juice-drink"
+              ]
+            },
+            {
+              "id": "s4",
+              "label": "Treat",
+              "kind": "addon",
+              "quantity": 1,
+              "options": [
+                {
+                  "itemId": "bk-soft-serve-cone"
+                },
+                {
+                  "itemId": "bk-soft-serve-cup"
+                }
               ]
             }
           ]
@@ -31692,7 +31624,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 128,
+            "itemOrder": 126,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31709,7 +31641,7 @@
           "fiber": 5,
           "sugars": 4
         },
-        "defaultOrder": 128,
+        "defaultOrder": 126,
         "bundle": {
           "slots": [
             {
@@ -31969,7 +31901,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 129,
+            "itemOrder": 127,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -31986,7 +31918,7 @@
           "fiber": 6,
           "sugars": 8
         },
-        "defaultOrder": 129,
+        "defaultOrder": 127,
         "bundle": {
           "slots": [
             {
@@ -32093,7 +32025,7 @@
           {
             "label": "Bundles",
             "order": 8,
-            "itemOrder": 130,
+            "itemOrder": 128,
             "sourceUrl": "https://www.bk.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -32110,7 +32042,7 @@
           "fiber": 6,
           "sugars": 10
         },
-        "defaultOrder": 130,
+        "defaultOrder": 128,
         "bundle": {
           "slots": [
             {
@@ -32212,6 +32144,7 @@
           "sugars": 0.15
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 0,
         "nutritionDeltaByCount": {
           "2": {
@@ -32968,6 +32901,7 @@
           "sodium": 70
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 14,
         "nutritionDeltaByCount": {
           "2": {
@@ -33788,6 +33722,7 @@
           "sodium": 70
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 29,
         "nutritionDeltaByCount": {
           "2": {
@@ -34554,6 +34489,7 @@
           "sodium": 70
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 43,
         "nutritionDeltaByCount": {
           "2": {
@@ -35327,6 +35263,7 @@
           "sodium": 70
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 57,
         "nutritionDeltaByCount": {
           "2": {
@@ -36041,6 +35978,7 @@
           "sugars": 0.5
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 70,
         "nutritionDeltaByCount": {
           "2": {
@@ -36843,6 +36781,7 @@
           "fiber": 4
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 85,
         "nutritionDeltaByCount": {
           "2": {
@@ -37350,6 +37289,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 97,
         "nutritionDeltaByCount": {
           "2": {
@@ -38103,6 +38043,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 111,
         "nutritionDeltaByCount": {
           "2": {
@@ -38923,6 +38864,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 126,
         "nutritionDeltaByCount": {
           "2": {
@@ -39689,6 +39631,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 140,
         "nutritionDeltaByCount": {
           "2": {
@@ -40468,6 +40411,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 154,
         "nutritionDeltaByCount": {
           "2": {
@@ -41193,6 +41137,7 @@
           "sodium": 210
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 167,
         "nutritionDeltaByCount": {
           "2": {
@@ -41946,6 +41891,7 @@
           "sodium": 210
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 181,
         "nutritionDeltaByCount": {
           "2": {
@@ -42766,6 +42712,7 @@
           "sodium": 210
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 196,
         "nutritionDeltaByCount": {
           "2": {
@@ -43532,6 +43479,7 @@
           "sodium": 210
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 210,
         "nutritionDeltaByCount": {
           "2": {
@@ -44311,6 +44259,7 @@
           "sodium": 140
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 224,
         "nutritionDeltaByCount": {
           "2": {
@@ -45039,6 +44988,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 237,
         "nutritionDeltaByCount": {
           "2": {
@@ -45607,6 +45557,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 249,
         "nutritionDeltaByCount": {
           "2": {
@@ -46254,6 +46205,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 262,
         "nutritionDeltaByCount": {
           "2": {
@@ -46896,6 +46848,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 276,
         "nutritionDeltaByCount": {
           "2": {
@@ -47492,6 +47445,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 289,
         "nutritionDeltaByCount": {
           "2": {
@@ -48151,6 +48105,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 301,
         "nutritionDeltaByCount": {
           "2": {
@@ -48850,6 +48805,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 314,
         "nutritionDeltaByCount": {
           "2": {
@@ -49616,6 +49572,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 328,
         "nutritionDeltaByCount": {
           "2": {
@@ -50328,6 +50285,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 341,
         "nutritionDeltaByCount": {
           "2": {
@@ -51043,6 +51001,7 @@
           "sodium": 30
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 354,
         "nutritionDeltaByCount": {
           "2": {
@@ -51606,6 +51565,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 367,
         "nutritionDeltaByCount": {
           "2": {
@@ -52331,6 +52291,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 380,
         "nutritionDeltaByCount": {
           "2": {
@@ -53056,6 +53017,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 393,
         "nutritionDeltaByCount": {
           "2": {
@@ -53768,6 +53730,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 406,
         "nutritionDeltaByCount": {
           "2": {
@@ -54473,6 +54436,7 @@
           "sugars": 0.12
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 419,
         "nutritionDeltaByCount": {
           "2": {
@@ -55115,6 +55079,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 432,
         "nutritionDeltaByCount": {
           "2": {
@@ -55787,6 +55752,7 @@
           "sugars": 0.06
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 444,
         "nutritionDeltaByCount": {
           "2": {
@@ -56496,6 +56462,7 @@
           "sodium": 40
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 457,
         "nutritionDeltaByCount": {
           "2": {
@@ -59326,6 +59293,7 @@
           "sugars": 2
         },
         "maxQuantity": 2,
+        "minQuantity": 1,
         "defaultOrder": 512,
         "nutritionDeltaByCount": {
           "2": {
@@ -74366,14 +74334,6 @@
         ]
       },
       {
-        "id": "bk-mello-yello-zero",
-        "kind": "item",
-        "keys": [
-          "src:o3sJ5YAauiy3u5QulKbraD",
-          "name:drinks and coffee/mello yello zero"
-        ]
-      },
-      {
         "id": "bk-powerade",
         "kind": "item",
         "keys": [
@@ -75797,14 +75757,6 @@
         ]
       },
       {
-        "id": "bk-value-iced-sweet-tea-item-877",
-        "kind": "item",
-        "keys": [
-          "src:hidden:item_877",
-          "name:bundles/value iced sweet tea"
-        ]
-      },
-      {
         "id": "bk-kids-signature-mango-peach-lemonade-m-105461",
         "kind": "item",
         "keys": [
@@ -75934,7 +75886,7 @@
       }
     ]
   },
-  "reviewSha256": "a95776dd4f43b75358180b547b94a5fe59aa92673c37c8ffc38a6fcdef0199eb",
+  "reviewSha256": "d54b6da20271f6f287a36b44d57d66f0cd6d4e6bf02a9fb3f38690992d000f24",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Burger King store 9866, 10 S.W. 8th Street, Miami, FL (pickup). Menu and nutrition from bk.com for that store",
@@ -75945,9 +75897,16 @@
     {
       "name": "Mello Yello Zero",
       "reasons": [
-        "no calories for Small, Medium, Large on the store menu or bk.com/nutrition: those sizes left out"
+        "left out: bk.com lists 190 cal for a zero-calorie drink, plainly wrong; its Small, Medium and Large have no calories either"
       ],
       "level": 1
+    },
+    {
+      "name": "Mello Yello Zero",
+      "reasons": [
+        "Value: bk.com lists 190 cal for a zero-calorie drink (the other sizes have no calories on the site). Left out of the menu, meals and bundles"
+      ],
+      "level": 2
     },
     {
       "name": "Ingredient edits: Light portions (317 options)",
@@ -75973,175 +75932,175 @@
     {
       "name": "Cheeseburger King Jr. Meal",
       "reasons": [
-        "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+        "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
       ],
       "level": 2
     },
     {
       "name": "Hamburger King Jr. Meal",
       "reasons": [
-        "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+        "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
       ],
       "level": 2
     },
     {
       "name": "4 Pc. Chicken Nuggets King Jr. Meal",
       "reasons": [
-        "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+        "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
       ],
       "level": 2
     },
     {
       "name": "6 Pc. Chicken Nuggets King Jr. Meal",
       "reasons": [
-        "Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered"
+        "Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)"
       ],
       "level": 2
     },
     {
       "name": "Whopper",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Texas Whopper®",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Impossible™ Whopper",
       "reasons": [
-        "\"Impossible Whopper Patty\" cannot be removed (no None option)"
+        "\"Impossible Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Impossible™ Texas Whopper®",
       "reasons": [
-        "\"Impossible™ Whopper Patty\" cannot be removed (no None option)"
+        "\"Impossible™ Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Double Whopper",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Texas Double Whopper®",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Triple Whopper",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Bacon King",
       "reasons": [
-        "\"Whopper® Patty\" cannot be removed (no None option)"
+        "\"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "BBQ Bacon Whopper Jr.",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Double Whopper Jr.",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Whopper Jr.",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Texas Whopper® Jr.",
       "reasons": [
-        "\"Burger Patty\" cannot be removed (no None option)"
+        "\"Burger Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Bacon Double Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Bacon Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Double Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Rodeo Double Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Rodeo Cheeseburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Rodeo Burger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Hamburger",
       "reasons": [
-        "\"Whopper Jr Patty\" cannot be removed (no None option)"
+        "\"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
     {
       "name": "Spicy Royal Crispy Chicken",
       "reasons": [
-        "\"Spicy Glaze Sauce\" cannot be removed (no None option)"
+        "\"Spicy Glaze Sauce\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)"
       ],
       "level": 3
     },
@@ -77409,13 +77368,6 @@
       "name": "Breakfast Burrito Jr. Meals",
       "reasons": [
         "option left out: Medium Mello Yello Zero"
-      ],
-      "level": 2
-    },
-    {
-      "name": "Mello Yello Zero",
-      "reasons": [
-        "Value: 190 cal on a zero-calorie drink (the other sizes have no calories on the site). BK's number, kept; held for review"
       ],
       "level": 2
     }

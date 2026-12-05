@@ -74,6 +74,7 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
         else if (o.variantIds?.some(id => !hasVariant(o.itemId, id))) errors.push(`${i.id} ${slot.id}: a listed version is missing`);
       }
       if (slot.kind === "fixed" && slot.options.length !== 1) errors.push(`${i.id} ${slot.id}: a fixed slot needs exactly one option`);
+      if (slot.kind === "addon" && slot.defaultItemIds?.length) errors.push(`${i.id} ${slot.id}: an add-on slot starts empty, so it has no default`);
       for (const d of slot.defaultItemIds ?? []) if (!slot.options.some(o => o.itemId === d)) errors.push(`${i.id} ${slot.id}: default ${d} is not an option`);
     }
   }
@@ -89,6 +90,8 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
   }
   for (const g of ingredientRecords) {
     if (!Number.isFinite(g.nutrition.calories) || Object.values(g.nutrition).some(v => !Number.isFinite(v) || v < 0)) errors.push(`${g.id}: bad ingredient nutrition`);
+    // minQuantity 1: the restaurant offers no None, so the record must not offer a removal.
+    if (g.minQuantity && (g.nutritionDeltaByCount?.[0] || g.minQuantity > (g.maxQuantity ?? 1))) errors.push(`${g.id}: minQuantity ${g.minQuantity} but the record can go below it`);
     for (const [count, d] of Object.entries(g.nutritionDeltaByCount ?? {})) if (Object.values(d).some(v => !Number.isFinite(v))) errors.push(`${g.id}: bad delta at ${count}`);
   }
   for (const [ref, g] of Object.entries(addonGroups)) for (const a of g.itemIds) if (!byId.has(a)) errors.push(`add-on group ${ref}: ${a} missing`);
@@ -136,6 +139,7 @@ export function bundleTotalErrors(menuItems) {
   for (const r of menuItems.filter(i => i.bundle)) {
     let sum = 0;
     for (const s of r.bundle.slots) {
+      if (s.kind === "addon") continue; // starts empty: nothing in the card total
       const pick = s.kind === "fixed" ? s.options[0] : s.options.find(o => o.itemId === s.defaultItemIds[0]);
       const target = byId.get(pick.itemId);
       const vid = pick.variantId ?? pick.variantIds?.[0];

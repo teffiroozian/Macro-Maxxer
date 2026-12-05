@@ -4,8 +4,8 @@ Evidence retrieved 2026-12-05T06:54:41.312Z. Menu and nutrition from bk.com's ap
 
 ## Score
 
-- 112 menu items (227 sizes/versions): 227 full panel, 0 partial, 0 calories only, 0 none.
-- 46 items with "Make it a combo"; 11 bundles; 8 bundle-only versions (hidden records).
+- 111 menu items (226 sizes/versions): 226 full panel, 0 partial, 0 calories only, 0 none.
+- 46 items with "Make it a combo"; 11 bundles; 7 bundle-only versions (hidden records).
 - Ingredient edits on 57 items, 726 ingredient records, 317 Light portions, 545 Extra portions.
 
 ## Checks
@@ -38,7 +38,7 @@ Evidence retrieved 2026-12-05T06:54:41.312Z. Menu and nutrition from bk.com's ap
 
 ## Suspect numbers on the site
 
-- **Mello Yello Zero (Value)**: 190 cal on a zero-calorie drink; the other sizes have no calories on the site. Kept as published; for Tef to decide.
+None.
 
 ## Smaller differences (site kept)
 
@@ -113,35 +113,36 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 
 ## Known gaps
 
-- **Mello Yello Zero** (L1): no calories for Small, Medium, Large on the store menu or bk.com/nutrition: those sizes left out
+- **Mello Yello Zero** (L1): left out: bk.com lists 190 cal for a zero-calorie drink, plainly wrong; its Small, Medium and Large have no calories either
+- **Mello Yello Zero** (L2): Value: bk.com lists 190 cal for a zero-calorie drink (the other sizes have no calories on the site). Left out of the menu, meals and bundles
 - **Ingredient edits: Light portions (317 options)** (L3): BK's own Light value (half of Regular in 317 of 317). The app labels the half portion "Easy"
 - **Extra portions** (L3): BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.
 - **Combo sizes** (L2): BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default.
-- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered
-- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered
-- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered
-- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is Toy (not food, hidden); the slot is left out, so the swap to Soft Serve Cone / Soft Serve Cup is not offered
-- **Whopper** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **Texas Whopper®** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **Impossible™ Whopper** (L3): "Impossible Whopper Patty" cannot be removed (no None option)
-- **Impossible™ Texas Whopper®** (L3): "Impossible™ Whopper Patty" cannot be removed (no None option)
-- **Double Whopper** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **Texas Double Whopper®** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **Triple Whopper** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **Bacon King** (L3): "Whopper® Patty" cannot be removed (no None option)
-- **BBQ Bacon Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Double Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Texas Whopper® Jr.** (L3): "Burger Patty" cannot be removed (no None option)
-- **Bacon Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Bacon Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Rodeo Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Rodeo Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Rodeo Burger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Hamburger** (L3): "Whopper Jr Patty" cannot be removed (no None option)
-- **Spicy Royal Crispy Chicken** (L3): "Spicy Glaze Sauce" cannot be removed (no None option)
+- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added, at most one. The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Texas Whopper®** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Impossible™ Whopper** (L3): "Impossible Whopper Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Impossible™ Texas Whopper®** (L3): "Impossible™ Whopper Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Double Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Texas Double Whopper®** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Triple Whopper** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Bacon King** (L3): "Whopper® Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **BBQ Bacon Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Double Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Whopper Jr.** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Texas Whopper® Jr.** (L3): "Burger Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Bacon Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Bacon Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Rodeo Double Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Rodeo Cheeseburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Rodeo Burger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Hamburger** (L3): "Whopper Jr Patty" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
+- **Spicy Royal Crispy Chicken** (L3): "Spicy Glaze Sauce" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)
 - **Small Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
 - **Medium Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
 - **Large Mello Yello Zero** (L3): no calories on the store menu or bk.com/nutrition; left out of meals and bundles
@@ -323,7 +324,6 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 - **4 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out: Value Mello Yello Zero
 - **6 Pc. Chicken Nuggets King Jr. Meal** (L2): option left out: Value Mello Yello Zero
 - **Breakfast Burrito Jr. Meals** (L2): option left out: Medium Mello Yello Zero
-- **Mello Yello Zero** (L2): Value: 190 cal on a zero-calorie drink (the other sizes have no calories on the site). BK's number, kept; held for review
 
 ## Not available
 
@@ -334,6 +334,7 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 
 ## Skipped
 
+- Mello Yello Zero: left out by the config: bk.com lists 190 cal for its Value size, plainly wrong for a zero-calorie drink, and no calories for Small, Medium or Large
 - Preparation-only modifier groups (no nutrition): Cut In Half, Hot Off The Broiler, Plain, Low Carb, Pickle, Bacon, Swiss Cheese, Salt, Sugar Substitute, American Cheese.
-- Ice: 92 drink modifiers ignored.
+- Ice: 91 drink modifiers ignored.
 

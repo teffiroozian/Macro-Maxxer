@@ -1,6 +1,6 @@
 {
   "restaurant": "bk",
-  "generatedAt": "2026-12-05T07:04:08.251Z",
+  "generatedAt": "2026-12-05T07:18:04.838Z",
   "evidenceRetrievedAt": "2026-12-05T06:54:41.312Z",
   "sampledStore": {
     "id": "9866",
@@ -38,13 +38,13 @@
     }
   ],
   "score": {
-    "full": 227,
+    "full": 226,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 112,
-    "variants": 227,
-    "hiddenBundleVersions": 8,
+    "items": 111,
+    "variants": 226,
+    "hiddenBundleVersions": 7,
     "bundles": 11,
     "combos": 46,
     "ingredientRecords": 726,
@@ -2335,14 +2335,7 @@
       "BK® Café Iced Mocha Coffee- 20 fl oz"
     ]
   },
-  "suspect": [
-    {
-      "item": "Mello Yello Zero",
-      "variant": "Value",
-      "calories": 190,
-      "siblings": ""
-    }
-  ],
+  "suspect": [],
   "notAvailable": [
     {
       "what": "Current nutrition PDF",
@@ -2384,29 +2377,34 @@
       "recheck": "never"
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "name": "Mello Yello Zero",
+      "why": "left out by the config: bk.com lists 190 cal for its Value size, plainly wrong for a zero-calorie drink, and no calories for Small, Medium or Large"
+    }
+  ],
   "unsupported": [
-    "Whopper: \"Whopper® Patty\" cannot be removed (no None option)",
-    "Texas Whopper®: \"Whopper® Patty\" cannot be removed (no None option)",
-    "Impossible™ Whopper: \"Impossible Whopper Patty\" cannot be removed (no None option)",
-    "Impossible™ Texas Whopper®: \"Impossible™ Whopper Patty\" cannot be removed (no None option)",
-    "Double Whopper: \"Whopper® Patty\" cannot be removed (no None option)",
-    "Texas Double Whopper®: \"Whopper® Patty\" cannot be removed (no None option)",
-    "Triple Whopper: \"Whopper® Patty\" cannot be removed (no None option)",
-    "Bacon King: \"Whopper® Patty\" cannot be removed (no None option)",
-    "BBQ Bacon Whopper Jr.: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Double Whopper Jr.: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Whopper Jr.: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Texas Whopper® Jr.: \"Burger Patty\" cannot be removed (no None option)",
-    "Bacon Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Bacon Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Rodeo Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Rodeo Cheeseburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Rodeo Burger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Hamburger: \"Whopper Jr Patty\" cannot be removed (no None option)",
-    "Spicy Royal Crispy Chicken: \"Spicy Glaze Sauce\" cannot be removed (no None option)",
+    "Whopper: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Texas Whopper®: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Impossible™ Whopper: \"Impossible Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Impossible™ Texas Whopper®: \"Impossible™ Whopper Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Double Whopper: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Texas Double Whopper®: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Triple Whopper: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Bacon King: \"Whopper® Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "BBQ Bacon Whopper Jr.: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Double Whopper Jr.: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Whopper Jr.: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Texas Whopper® Jr.: \"Burger Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Bacon Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Bacon Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Rodeo Double Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Rodeo Cheeseburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Rodeo Burger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Hamburger: \"Whopper Jr Patty\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
+    "Spicy Royal Crispy Chicken: \"Spicy Glaze Sauce\" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)",
     "Small Mello Yello Zero: no calories on the store menu or bk.com/nutrition; left out of meals and bundles",
     "Medium Mello Yello Zero: no calories on the store menu or bk.com/nutrition; left out of meals and bundles",
     "Large Mello Yello Zero: no calories on the store menu or bk.com/nutrition; left out of meals and bundles",
@@ -2444,7 +2442,7 @@
     "Spicy Royal Crispy Wrap: Pickle (no Regular portion with calories)",
     "Honey Mustard Royal Crispy Wrap: Pickle (no Regular portion with calories)"
   ],
-  "iceIgnored": 92,
+  "iceIgnored": 91,
   "bundleTotals": [
     {
       "name": "Duo",
@@ -13681,85 +13679,6 @@
       ]
     },
     {
-      "name": "Mello Yello Zero",
-      "category": "Drinks & Coffee",
-      "hidden": false,
-      "variants": [
-        {
-          "entryId": "item_43145",
-          "completeness": "full",
-          "missing": [],
-          "from": "store menu",
-          "numbers": {
-            "calories": {
-              "value": 190,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "protein": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "carbs": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "totalFat": {
-              "value": 0.002,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "satFat": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "cholesterol": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "sodium": {
-              "value": 55.9088,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "fiber": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "sugars": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            }
-          },
-          "edits": {
-            "ingredients": [],
-            "selections": []
-          }
-        }
-      ]
-    },
-    {
       "name": "Powerade®",
       "category": "Drinks & Coffee",
       "hidden": false,
@@ -20822,81 +20741,6 @@
       ]
     },
     {
-      "name": "Value Iced Sweet Tea",
-      "category": "Bundles",
-      "hidden": true,
-      "variants": [
-        {
-          "entryId": "item_877",
-          "completeness": "full",
-          "missing": [],
-          "from": "store menu",
-          "numbers": {
-            "calories": {
-              "value": 90,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "protein": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "carbs": {
-              "value": 22,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "totalFat": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "satFat": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "cholesterol": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "sodium": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "fiber": {
-              "value": 0,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            },
-            "sugars": {
-              "value": 22,
-              "level": "L2",
-              "method": "published",
-              "source": "store menu"
-            }
-          }
-        }
-      ]
-    },
-    {
       "name": "Kids Signature Mango Peach Lemonade",
       "category": "Kids' Meals",
       "hidden": true,
@@ -21627,11 +21471,19 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
-            "Value Iced Sweet Tea",
+            "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
           ],
           "default": "Honest Kids® Apple Juice Drink"
+        },
+        {
+          "label": "Treat",
+          "options": [
+            "Soft Serve Cone",
+            "Soft Serve Cup"
+          ],
+          "default": "none (add-on, starts empty)"
         }
       ]
     },
@@ -21677,11 +21529,19 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
-            "Value Iced Sweet Tea",
+            "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
           ],
           "default": "Honest Kids® Apple Juice Drink"
+        },
+        {
+          "label": "Treat",
+          "options": [
+            "Soft Serve Cone",
+            "Soft Serve Cup"
+          ],
+          "default": "none (add-on, starts empty)"
         }
       ]
     },
@@ -21727,11 +21587,19 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
-            "Value Iced Sweet Tea",
+            "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
           ],
           "default": "Honest Kids® Apple Juice Drink"
+        },
+        {
+          "label": "Treat",
+          "options": [
+            "Soft Serve Cone",
+            "Soft Serve Cup"
+          ],
+          "default": "none (add-on, starts empty)"
         }
       ]
     },
@@ -21777,11 +21645,19 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
-            "Value Iced Sweet Tea",
+            "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
           ],
           "default": "Honest Kids® Apple Juice Drink"
+        },
+        {
+          "label": "Treat",
+          "options": [
+            "Soft Serve Cone",
+            "Soft Serve Cup"
+          ],
+          "default": "none (add-on, starts empty)"
         }
       ]
     },

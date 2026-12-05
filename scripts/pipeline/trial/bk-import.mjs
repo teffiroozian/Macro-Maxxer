@@ -49,6 +49,11 @@ function itemNutrition(e) {
   return { n, from };
 }
 const nonFood = (e) => cfg.nonFood.map(norm).includes(norm(nameOf(e))) || (kids(e) && !(fromBk(e.nutrition).calories > 0));
+// Items the config leaves out on purpose (a number on bk.com that is plainly wrong): not shown, not in meals or bundles.
+const excludeRules = new Map((cfg.excludeItems ?? []).map(x => [nameKey(x.name), x]));
+const excluded = (e) => excludeRules.get(nameKey(nameOf(e))) ?? null;
+// Sold nowhere at the sampled store: neither for pickup nor for delivery.
+const soldNowhere = (link, e) => [link?.availability, e?.availability].some(a => a?.pickup === false && a?.delivery === false);
 
 // ---- 1. Walk the menu: sections -> items, pickers (sizes, versions, combo sizes) and combos.
 const items = [], itemByEntry = new Map(), skipped = [], comboLeaves = [], unsold = [];
@@ -88,6 +93,7 @@ for (const sectionLink of mainFirst) {
     if (!sold(link, e)) { unsold.push(nameOf(e)); continue; }
     if (e.type === "COMBO") { comboLeaves.push({ combo: e, picker: null, section: sName }); continue; }
     if (nonFood(e)) { if (!skipped.some(s => s.name === nameOf(e))) skipped.push({ name: nameOf(e), why: "not food (0-cal merchandise or toy)" }); continue; }
+    if (excluded(e)) { if (!skipped.some(s => s.name === nameOf(e))) skipped.push({ name: nameOf(e), why: `left out by the config: ${excluded(e).why}` }); continue; }
     const leaves = e.type === "PICKER" ? leavesOf(e) : [{ e, path: [] }];
     for (const l of leaves.filter(l => l.e.type === "COMBO")) comboLeaves.push({ combo: l.e, picker: e, section: sName });
     const itemLeaves = leaves.filter(l => l.e.type === "ITEM" && !itemByEntry.has(l.e.id));
@@ -182,7 +188,8 @@ function editsFor(item, v) {
       else noCalories.add(`${item.name}: Extra ${gName}`);
     }
     const none = at.get(0);
-    if (dK > 0 && !none) unsupported.push(`${item.name}: "${gName}" cannot be removed (no None option)`);
+    // No None: BK will not sell it without this ingredient, so neither does the app (the record gets minQuantity 1).
+    if (dK > 0 && !none) unsupported.push(`${item.name}: "${gName}" cannot be removed: BK offers no None, so the app offers none either (minQuantity 1)`);
     const base = dK === 0 ? null : portions[countOf(dK)];
     if (dK > 0 && !base) { noCalories.add(`${item.name}: ${gName} (default portion has no calories)`); continue; }
     out.groups.push({ id: reg.id.split("$")[1], name: gName, unit, portions, notes, defaultCount: countOf(dK), removable: dK === 0 || Boolean(none), base });
@@ -199,10 +206,18 @@ for (const it of items) for (const v of it.variants) {
 
 // ---- 3. Combos and bundles.
 const hiddenItems = [];
+// A combo slot's own copy of an item under another entry id: identical nutrition (every nutrient BK gives, calories
+// above zero) to exactly one standalone menu version is that item (BK's Jr Treats cone and cup are the menu's).
+function twinOf(n) {
+  if (!(n.calories > 0)) return null;
+  const same = (a, b) => NUTRIENTS.every(k => known(a[k]) === known(b[k]) && (!known(a[k]) || a[k] === b[k]));
+  const hits = items.flatMap(it => it.variants.filter(v => same(v.nutrition, n)).map(v => ({ item: it, variant: v })));
+  return hits.length === 1 ? hits[0] : null;
+}
 function targetOf(e, context) {
-  if (nonFood(e)) return null;
-  const hit = itemByEntry.get(e.id) ?? byName.get(nameKey(nameOf(e)));
+  if (nonFood(e) || excluded(e)) return null;
   const { n, from } = itemNutrition(e);
+  const hit = itemByEntry.get(e.id) ?? byName.get(nameKey(nameOf(e))) ?? twinOf(n);
   // A meal's copy of a drink can lack the calorie field its menu twin has from bk.com/nutrition (a 0-cal drink): the
   // same name with the same published nutrients is the same drink.
   const sameNutrients = (a, b) => NUTRIENTS.filter(k => k !== "calories").every(k => !known(a[k]) || !known(b[k]) || a[k] === b[k]);
@@ -227,7 +242,7 @@ function groupOptions(slot, context, misses) {
   for (const o of entriesOf(slot)) {
     const e = E.get(o.entryId); if (!e || !sold(o, e)) continue;
     const t = targetOf(e, context);
-    if (!t) { if (!nonFood(e)) misses.push(`${context}: ${nameOf(e)}`); continue; }
+    if (!t) { if (!nonFood(e) && !excluded(e)) misses.push(`${context}: ${nameOf(e)}`); continue; }
     const vs = byItem.get(t.item) ?? []; if (!vs.includes(t.variant)) vs.push(t.variant); byItem.set(t.item, vs);
   }
   return byItem;
@@ -270,13 +285,22 @@ for (const g of bundleGroups.values()) {
     const merged = new Map();
     for (const combo of g.combos) { const s = slotsOf(combo)[i]; if (!s) continue; for (const [it, vs] of groupOptions(s, name, comboMisses)) { const have = merged.get(it) ?? []; for (const v of vs) if (!have.includes(v)) have.push(v); merged.set(it, have); } }
     const d = defaultsOf(slot)[0], de = d && E.get(d);
-    if (de && nonFood(de)) { bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is ${nameOf(de)} (not food, hidden); the slot is left out, so the swap to ${[...merged.keys()].map(x => x.name).join(" / ") || "nothing"} is not offered`); return; }
+    const label = cfg.combos.slotLabels?.[nameOf(slot)] ?? nameOf(slot).replace(/^(Small|Medium|Large|Value) /, "");
+    // BK's default is not food (a toy): the slot starts empty at 0 cal and its food options can be added, at most one.
+    if (de && nonFood(de)) {
+      if (!merged.size) { bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is a ${nameOf(de)} (not food, not shown) and nothing else is sold here; the slot is left out`); return; }
+      const opts = [...merged].flatMap(([item, variants]) => variants.map(v => `${item.variants.length > 1 ? `${item.name} ${v.label}` : item.name} (${v.nutrition.calories})`));
+      const nowhere = [...new Set(g.combos.flatMap(combo => { const s = slotsOf(combo)[i]; return s ? entriesOf(s).filter(o => { const oe = E.get(o.entryId); return oe && !nonFood(oe) && soldNowhere(o, oe); }).map(o => nameOf(E.get(o.entryId))) : []; }))];
+      bundleNotes.push(`${name} – ${nameOf(slot)}: BK's default is a ${nameOf(de)} (not food, not shown), so the ${label.toLowerCase()} starts empty at 0 cal; ${opts.join(" or ")} can be added, at most one.${nowhere.length ? ` The ${nowhere.join(", ")} ${nowhere.length > 1 ? "are" : "is"} left out (unavailable for pickup and delivery at this store)` : ""}`);
+      slots.push({ label, addon: true, options: [...merged].map(([item, variants]) => ({ item, variants })), def: null });
+      return;
+    }
     if (!merged.size) return;
     let def = de ? targetOf(de, name) : null, how = "BK's default";
     if (!def || !merged.has(def.item)) { const [it, vs] = [...merged][0]; def = { item: it, variant: vs[0] }; how = "no BK default; first option"; bundleNotes.push(`${name} – ${nameOf(slot)}: ${how} (${it.name})`); }
-    slots.push({ label: nameOf(slot).replace(/^(Small|Medium|Large|Value) /, ""), options: [...merged].map(([item, variants]) => ({ item, variants })), def });
+    slots.push({ label, options: [...merged].map(([item, variants]) => ({ item, variants })), def });
   });
-  const total = sumPanels(slots.map(s => s.def.variant.nutrition));
+  const total = sumPanels(slots.filter(s => s.def).map(s => s.def.variant.nutrition));
   const bk = fromBk(first.nutrition).calories;
   bundleChecks.push({ name, bk, sum: total.calories, result: compareCalories(bk, total.calories) });
   bundles.push({ key: g.key, name, category, slots, total, url: SITE, sizes: g.combos.map(nameOf) });
@@ -299,7 +323,8 @@ for (const r of pdfRows) {
   const t = mapped ? pdfIndex.get(nameKey(mapped)) : pdfIndex.get(pdfClean(r.name)) ?? pdfIndex.get(nameKey(r.name));
   if (!t) {
     const listed = anyByName.get(nameKey(mapped ?? "")) ?? anyByName.get(pdfClean(r.name));
-    const why = cfg.pdf.gone?.[r.name] ?? (listed ? `listed on bk.com as "${nameOf(listed)}" but not sold for pickup at the sampled store` : "not on bk.com's menu today");
+    const ex = listed && excluded(listed);
+    const why = cfg.pdf.gone?.[r.name] ?? (ex ? `left out by the config: ${ex.why}` : listed ? `listed on bk.com as "${nameOf(listed)}" but not sold for pickup at the sampled store` : "not on bk.com's menu today");
     cross.pdfOnly.push({ name: r.name, calories: r.values.calories.value, why }); continue;
   }
   const pdf = r.values.calories.value;
@@ -343,7 +368,7 @@ function ingredientRecord(itemId, g, tab, label) {
   for (const c of [0.5, 1, 2]) if (g.portions[c] && c !== g.defaultCount) byCount[c] = D(minus(g.portions[c], base));
   if (byCount[0.5]) lightSent++; if (byCount[2]) extraSent++;
   const max = byCount[2] ? 2 : 1;
-  ingredientRecords.push({ id, name: label, categories: [tab], nutrition: D(g.unit), maxQuantity: max, defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
+  ingredientRecords.push({ id, name: label, categories: [tab], nutrition: D(g.unit), maxQuantity: max, ...(g.removable ? {} : { minQuantity: 1 }), defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
     source: { trial: { level: "L2", calories: `BK store menu modifier ${g.id}: Regular ${g.unit.calories} cal`,
       ...(byCount[0.5] ? { light: g.notes.light ?? `BK Light ${g.portions[0.5].calories} cal` } : {}),
       ...(byCount[2] ? { extra: `BK Extra (${g.notes.extraMultiplier}x) ${g.portions[2].calories} cal` } : {}) } } });
@@ -431,25 +456,27 @@ for (const b of bundles) {
   const itemId = `${cfg.id}-${slug(b.name)}`, position = order.indexOf(b.category);
   const slots = b.slots.map((s, i) => {
     const options = s.options.map(o => { const vids = o.variants.map(v => vidOf(o.item, v));
-      if (o.item === s.def.item && vids.length > 1) { const d = vidOf(o.item, s.def.variant); vids.sort((x, y) => (y === d) - (x === d)); }
+      if (s.def && o.item === s.def.item && vids.length > 1) { const d = vidOf(o.item, s.def.variant); vids.sort((x, y) => (y === d) - (x === d)); }
       return { itemId: idOf.get(o.item), ...(o.item.variants.length > 1 ? (vids.length > 1 ? { variantIds: vids } : { variantId: vids[0] }) : {}) }; });
+    if (s.addon) return { id: `s${i + 1}`, label: s.label, kind: "addon", quantity: 1, options };
     const single = options.length === 1 && !options[0].variantIds;
     return single ? { id: `s${i + 1}`, label: s.label, kind: "fixed", quantity: 1, options } : { id: `s${i + 1}`, label: s.label, kind: "choice", options, defaultItemIds: [idOf.get(s.def.item)] };
   });
-  bundleTotals.push({ name: b.name, calories: b.total.calories, picks: b.slots.map(s => `${s.def.item.name}${s.def.item.variants.length > 1 ? ` ${s.def.variant.label}` : ""} ${s.def.variant.nutrition.calories}`) });
+  bundleTotals.push({ name: b.name, calories: b.total.calories, picks: b.slots.filter(s => s.def).map(s => `${s.def.item.name}${s.def.item.variants.length > 1 ? ` ${s.def.variant.label}` : ""} ${s.def.variant.nutrition.calories}`) });
   menuItems.push({ id: itemId, name: b.name, image: "/logo.svg", category: b.category, categories: [b.category], servingType: "single", portionScope: "individual",
     navigationCategories: [{ label: b.category, order: position, itemOrder: menuItems.length, sourceUrl: SITE, orderEvidence: "source_sequence" }],
     nutrition: panel(b.total), defaultOrder: menuItems.length, bundle: { slots },
     source: source([b.key], { trialKind: "bundle" }, { method: "calculated", url: storeEv.url, linkedFrom: SITE, retrievedAt: storeEv.retrievedAt, panel: "sum of default contents", matchedBy: "bundle slots" }) });
   entries.push({ id: itemId, kind: "item", keys: [`src:${b.key}`, `name:${norm(b.category)}/${norm(b.name)}`] });
   resultItems.push({ name: b.name, category: b.category, bundle: true, sizes: b.sizes, total: { calories: b.total.calories, level: "L2", method: "calculated: sum of default picks" },
-    slots: b.slots.map(s => ({ label: s.label, options: s.options.map(o => o.item.name + (o.variants.length > 1 ? ` (${o.variants.map(v => v.label).join("/")})` : "")), default: s.def.item.name })) });
+    slots: b.slots.map(s => ({ label: s.label, options: s.options.map(o => o.item.name + (o.variants.length > 1 ? ` (${o.variants.map(v => v.label).join("/")})` : "")), default: s.def ? s.def.item.name : "none (add-on, starts empty)" })) });
 }
 
 // ---- 6. Built-in checks every run.
 const builtIn = [...bundleTotalErrors(menuItems), ...portionErrors(ingredientRecords, g => expected.get(g.id) ?? null)];
 
 // ---- 7. Known gaps for the app.
+for (const x of cfg.excludeItems ?? []) for (const g of x.gaps) gaps.push({ name: x.name, reasons: [g.reason], level: g.level });
 for (const l of leftOut) gaps.push({ name: l.name, reasons: [l.all ? "no calories on the store menu or bk.com/nutrition: not shown" : `no calories for ${l.labels.join(", ")} on the store menu or bk.com/nutrition: those sizes left out`], level: 1 });
 if (lightSent) gaps.push({ name: `Ingredient edits: Light portions (${lightSent} options)`, reasons: [`BK's own Light value (half of Regular in ${portion.light.published} of ${portion.light.published + portion.light.calculated.length + portion.light.held.length}). The app labels the half portion "Easy"`], level: 3 });
 for (const x of portion.light.calculated) gaps.push({ name: x.split(":")[0], reasons: [`Light calculated as half of Regular: ${x.slice(x.indexOf(":") + 2)}`], level: 3 });
