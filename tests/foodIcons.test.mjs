@@ -6,7 +6,13 @@ import { matchFoodIcon, ingredientIcon, FOOD_ICON_FALLBACK } from "../lib/foodIc
 const json = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), "utf8"));
 const names = new Set();
 for (const r of json("tests/fixtures/first-launch/staged-preview.json").restaurants) for (const i of r.menu.ingredients ?? []) names.add(i.name);
-for (const f of ["chipotle", "chickfila"]) { const d = json(`data/restaurants/${f}.json`); for (const i of d.ingredients ?? d.menu?.ingredients ?? []) names.add(i.name); }
+for (const f of ["chipotle", "chickfila"]) {
+  const d = json(`data/restaurants/${f}.json`);
+  for (const i of d.ingredients ?? d.menu?.ingredients ?? []) names.add(i.name);
+  // Add-on groups (sauce packets, condiments, dressings) point at menu items.
+  const items = new Map((d.items ?? []).map((i) => [i.id, i.name]));
+  for (const g of Object.values(d.addonGroups ?? {})) for (const id of g.itemIds ?? []) names.add(items.get(id) ?? id);
+}
 
 test("every known ingredient name gets a shared icon whose file exists", () => {
   const missing = [...names].filter((n) => !matchFoodIcon(n));

@@ -158,7 +158,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
         return {
           key: addon.id ?? addon.name,
           name: addon.name,
-          image: addon.image && addon.image !== "none" ? addon.image : undefined,
+          image: ingredientIcon(addon.name),
           macros: scaleMacros(toMacros(addon.nutrition), Math.max(count, 1)),
           plus: true,
           // The group-wide cap is enforced by the existing increment handler; reflect it here.
@@ -175,7 +175,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const rows = group.items.map<CustomizeRow>((addon) => ({
         key: addon.id ?? addon.name,
         name: addon.name,
-        image: addon.image && addon.image !== "none" ? addon.image : undefined,
+        image: ingredientIcon(addon.name),
         macros: toMacros(addon.nutrition),
         plus: true,
         control: { kind: "radio", selected: active === addon.name },
@@ -233,11 +233,11 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
     if (addonGroupUsesQuantitySelection(ref)) {
       group.items.forEach((addon) => {
         const count = s.sauceCounts[addon.name] ?? 0;
-        if (count > 0) sauces.push({ key: addon.id ?? addon.name, name: addon.name, image: addon.image && addon.image !== "none" ? addon.image : undefined, macros: scaleMacros(toMacros(addon.nutrition), count), prefix: count > 1 ? `${count}× ` : undefined });
+        if (count > 0) sauces.push({ key: addon.id ?? addon.name, name: addon.name, image: ingredientIcon(addon.name), macros: scaleMacros(toMacros(addon.nutrition), count), prefix: count > 1 ? `${count}× ` : undefined });
       });
     } else {
       const addon = s.selectedAddons[ref];
-      if (addon && addon.name !== "None") added.push({ key: addon.id ?? addon.name, name: addon.name, image: addon.image && addon.image !== "none" ? addon.image : undefined, macros: toMacros(addon.nutrition) });
+      if (addon && addon.name !== "None") added.push({ key: addon.id ?? addon.name, name: addon.name, image: ingredientIcon(addon.name), macros: toMacros(addon.nutrition) });
     }
   });
   return { added, removed, sauces };

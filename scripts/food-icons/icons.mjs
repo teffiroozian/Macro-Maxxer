@@ -32,7 +32,7 @@ export const TINTS = {
   sauce: { ketchup: "#D93A2B", mustard: "#F2C230", mayo: "#F4EBC8", bbq: "#6B2E1A", ranch: "#F7F4EC", "honey-mustard": "#E3A531", buffalo: "#E0662A", "hot-sauce": "#C7361E", "sweet-sour": "#F08A24", "sweet-chili": "#E2513C", tartar: "#EEE8CF", marinara: "#B8322A", harissa: "#A3261E", "green-sauce": "#5FA83A", "creamy-dressing": "#EFE4C2", vinaigrette: "#C98B2E", tahini: "#D9C29A", "cheese-sauce": "#F3B31B", "sour-cream": "#FBFAF5", tzatziki: "#E4EEDA", "spicy-mayo": "#EE8A4E", generic: "#C9A27E" },
   soda: { cola: "#5A2E1B", "lemon-lime": "#7CC144", orange: "#F28C28", "root-beer": "#3E1F12", "fruit-punch": "#D7263D", lemonade: "#F6E27A", generic: "#3D7BD9" },
   shake: { vanilla: "#F5EBD3", chocolate: "#6B3E26", strawberry: "#F3A0B4", generic: "#EADFCB" },
-  syrup: { caramel: "#B8732E", chocolate: "#4A2A1A", vanilla: "#EBD9A3", peppermint: "#E8546A", strawberry: "#E3405A", generic: "#C98B2E" },
+  syrup: { caramel: "#B8732E", chocolate: "#4A2A1A", vanilla: "#EBD9A3", peppermint: "#E8546A", strawberry: "#E3405A", grape: "#6B2D7A", generic: "#C98B2E" },
   milk: { white: "#F3F1EA", chocolate: "#8A5636" },
 };
 
