@@ -3,6 +3,7 @@ import type { ResolvedIngredientTab } from "@/lib/itemDetails/ingredientResoluti
 import type { MenuItem, ResolvedAddonGroups } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { halfPortionLabel } from "@/lib/portionLabels";
+import { ingredientIcon } from "@/lib/foodIcons";
 
 export type Macros = { calories: number; protein: number; carbs: number; totalFat: number };
 export type MacroKey = keyof Macros;
@@ -128,7 +129,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const baseline = s.baselineCounts[ingredient.id] ?? ingredient.defaultCount;
       if (count !== baseline) changed = true;
       const unit = toMacros(ingredient.nutrition);
-      const image = ingredient.icon && ingredient.icon !== "none" ? ingredient.icon : undefined;
+      const image = ingredientIcon(ingredient.label);
       if (tab.selectionMode === "single") {
         rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else if (hasEasyPortion(ingredient)) {
@@ -205,7 +206,7 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
       const count = s.ingredientCounts[ingredient.id] ?? ingredient.defaultCount;
       const diff = count - ingredient.defaultCount;
       if (diff === 0) return;
-      const image = ingredient.icon && ingredient.icon !== "none" ? ingredient.icon : undefined;
+      const image = ingredientIcon(ingredient.label);
       const unit = toMacros(ingredient.nutrition);
       if (tab.selectionMode === "single") {
         if (count > 0) {

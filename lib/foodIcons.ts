@@ -1,0 +1,154 @@
+// Shared food icons (public/icons/food, drawn by scripts/food-icons). An ingredient
+// gets its icon from keywords in its name, so one icon set serves every restaurant.
+// Rules run in order and the first match wins: put specific names before general ones.
+
+const BASE = "/icons/food/";
+export const FOOD_ICON_FALLBACK = `${BASE}dot.svg`;
+
+type Rule = [icon: string, pattern: RegExp];
+
+const RULES: Rule[] = [
+  // Things whose name also contains a food word ("Creamy Jalapeño Sauce", "Honey Butter Spread").
+  // Words that would otherwise hit a broader rule ("Potato Bun", "Applewood Smoked Bacon").
+  ["bun", /\bbun\b|\brolls?\b|brioche|english muffin/],
+  ["bacon", /bacon/],
+  ["croutons", /crouton/],
+  ["butter", /\bbutter(y)? spread\b|\bbutter\b/],
+  ["sweetener", /sweetener|splenda|stevia/],
+  ["sugar-packet", /\bsugar packet|^sugar$|cane sugar|pure sugar|raw sugar/],
+  ["salt-pepper", /^salt$|sea salt|salt (&|and) (black )?pepper|salt packet|pepper packet|^pepper$|black pepper/],
+  ["crackers", /saltine|cracker/],
+  ["creamer", /creamer|half (and|&) half/],
+  ["milk-chocolate", /chocolate milk/],
+  ["milk-white", /\bmilk\b/],
+  ["water", /\bwater\b/],
+  ["juice", /juice|fruit punch|lemonade/],
+  // Syrups and drizzles (coffee, shakes, desserts).
+  ["syrup-caramel", /caramel (syrup|sauce|drizzle)|caramel$/],
+  ["syrup-chocolate", /chocolate (syrup|sauce|drizzle)|hershey|fudge|brownie batter sauce|mocha/],
+  ["syrup-vanilla", /vanilla (syrup|sauce)|vanilla creamer/],
+  ["syrup-peppermint", /peppermint/],
+  ["syrup-strawberry", /strawberry (puree|syrup|sauce)/],
+  ["syrup-generic", /\bsyrup\b|\bpuree\b|drizzle/],
+  // Sauces, dressings and dips: one cup, tinted.
+  ["sauce-honey-mustard", /honey mustard/],
+  ["sauce-sweet-sour", /sweet (&|and|n) sour/],
+  ["sauce-sweet-chili", /sweet chili/],
+  ["sauce-buffalo", /buffalo/],
+  ["sauce-bbq", /\bbbq\b|barbecue|bar-b-q/],
+  ["sauce-ketchup", /ketchup|catsup/],
+  ["sauce-mustard", /mustard/],
+  ["sauce-ranch", /ranch/],
+  ["sauce-tartar", /tartar/],
+  ["sauce-marinara", /marinara|pizza sauce|red sauce|picante|enchilada sauce/],
+  ["sauce-harissa", /harissa(?! honey chicken)/],
+  ["sauce-green-sauce", /green sauce|skhug|chimichurri|salsa verde|pesto|avocado verde/],
+  ["sauce-cheese-sauce", /cheese sauce|queso|nacho cheese/],
+  ["sauce-sour-cream", /sour cream/],
+  ["sauce-tzatziki", /tzatziki|yogurt dill|yogurt sauce/],
+  ["sauce-tahini", /tahini/],
+  ["hummus", /hummus|eggplant dip|baba|\bdip\b(?! cup)|\bspread\b/],
+  ["sauce-vinaigrette", /vinaigrette|balsamic|italian dressing/],
+  ["sauce-hot-sauce", /hot sauce|hot dipping sauce|cholula|tabasco|sriracha|diablo|fire sauce/],
+  ["sauce-spicy-mayo", /spicy (mayo|sauce)|creamy spicy|chipotle (sauce|mayo)|creamy jalape|zesty|savory royal|lava/],
+  ["sauce-mayo", /\bmayo|mayonnaise|aioli/],
+  ["sauce-creamy-dressing", /caesar|goddess|creamy|garlic dressing|signature (dipping )?sauce|gravy|dressing|salsa dressing/],
+  ["pico-de-gallo", /tomato salsa|pico/],
+  ["corn", /corn salsa/],
+  ["sauce-green-sauce", /tomatillo-green|green chili|cilantro lime/],
+  ["sauce-hot-sauce", /red chili|tomatillo-red/],
+  ["whipped-cream", /whipped/],
+  ["sauce-generic", /\bsauce\b|\bsalsa\b/],
+  ["sauce-sour-cream", /supreme/],
+  // Produce.
+  ["red-onion", /pickled onion|red onion/],
+  ["onion-rings", /onion ring/],
+  ["crispy-onions", /crispy onion|fried onion|onion straw/],
+  ["onion", /\bonions?\b/],
+  ["pickles", /pickle/],
+  ["jalapeno", /jalape|chile pepper|chili pepper|banana pepper|pepperoncini/],
+  ["guacamole", /guac/],
+  ["avocado", /avocado/],
+  ["pico-de-gallo", /pico/],
+  ["cucumber", /cucumber/],
+  ["tomato", /tomato/],
+  ["cabbage", /cabbage|slaw/],
+  ["spinach", /spinach|kale|power greens|super greens/],
+  ["lettuce", /lettuce|romaine|salad blend|greens|arugula|spring mix|iceberg/],
+  ["taco", /crispy corn tortilla|taco shell|hard shell/],
+  ["corn", /\bcorn\b/],
+  ["olives", /olive/],
+  ["broccoli", /broccoli/],
+  ["eggplant", /eggplant/],
+  ["berries", /berr(y|ies)|cherr(y|ies)|\bfruit\b/],
+  ["roasted-veggies", /bell pepper|vegetable|veggie|pepper(s)? (and|&) onion|fajita veg/],
+  ["herbs", /chive|cilantro|parsley|herb|scallion|green onion/],
+  ["apple", /\bapples?\b/],
+  ["hash-brown", /hash ?brown/],
+  ["fries", /\bfries\b|french fry/],
+  ["potato", /potato/],
+  // Proteins.
+  ["plant-patty", /impossible|beyond|plant[- ]based|veggie patty/],
+  ["sausage-patty", /sausage/],
+  ["nuggets", /nugget/],
+  ["tenders", /tender|strips?\b(?=.*chicken)|chicken strip/],
+  ["tenders", /chick-n-strip/],
+  ["grilled-chicken", /grilled (breakfast )?fill?et/],
+  ["crispy-chicken", /\bfill?et\b|crispy chicken|fried chicken|chicken fillet|classic fillet|spicy chicken|chicken patty|breakfast chicken|\bfillet\b/],
+  ["patty", /\bpatt(y|ies)\b|\bburger\b|whopper/],
+  ["grilled-chicken", /chicken/],
+  ["steak", /steak|carne asada/],
+  ["ground-beef", /seasoned beef|ground beef|\bbeef\b|barbacoa/],
+  ["meatballs", /meatball/],
+  ["lamb", /lamb|gyro|shawarma|carnitas|al pastor|\bpork\b/],
+  ["sofritas", /sofritas|tofu/],
+  ["salmon", /salmon|fish|tuna/],
+  ["falafel", /falafel/],
+  ["ham", /\bham\b/],
+  ["chili", /\bchili\b(?! lime)/],
+  ["lentils", /lentil/],
+  ["beans", /\bbeans?\b/],
+  ["egg", /\beggs?\b/],
+  // Dairy.
+  ["swiss-cheese", /swiss/],
+  ["crumbled-cheese", /feta|crumble(d|s)? (cheese|feta)|blue cheese|cotija|goat cheese/],
+  ["shredded-cheese", /shredded|three[- ]cheese|cheese blend|asiago|parmesan|mozzarella|monterey|cheddar/],
+  ["cheese-slice", /cheese/],
+  // Breads and grains.
+  ["biscuit", /biscuit/],
+  ["croissant", /croissant/],
+  ["french-toast", /french toast/],
+  ["pita", /\bpita\b|flatbread|naan/],
+  ["tortilla-strips", /tortilla strip|fiesta strip|chip|fritos|doritos/],
+  ["tortilla", /tortilla|taco shell|wrap\b/],
+  ["saffron-rice", /saffron|basmati|yellow rice/],
+  ["brown-rice", /brown rice/],
+  ["rice", /\brice\b/],
+  // Sweets.
+  ["cookie-crumbles", /oreo|cookies? (and|&|n) cream|cookie crumb/],
+  ["cookie-dough", /cookie dough/],
+  ["sugar-cookie", /sugar cookie/],
+  ["cookie", /cookie/],
+  ["brownie", /brownie/],
+  ["toffee", /toffee|heath|butterfinger/],
+  ["nuts", /pepita|\bnuts?\b|granola|pecan|walnut|almond|peanut|cashew/],
+  ["sugar-packet", /\bsugar\b/],
+];
+
+export function normalizeFoodName(name: string): string {
+  return name.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[®™©]/g, "")
+    .replace(/[^a-z0-9&'+-]+/g, " ").replace(/\s+/g, " ").trim();
+}
+
+export function matchFoodIcon(name: string): string | undefined {
+  const n = normalizeFoodName(name);
+  if (!n) return undefined;
+  for (const [icon, pattern] of RULES) if (pattern.test(n)) return `${BASE}${icon}.svg`;
+  return undefined;
+}
+
+// Ingredient rows: shared icon when the name matches, else a colored dot. Restaurant
+// ingredient photos are replaced on purpose so every row uses the same icon style.
+export function ingredientIcon(name: string): string {
+  return matchFoodIcon(name) ?? FOOD_ICON_FALLBACK;
+}
