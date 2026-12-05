@@ -45,5 +45,7 @@ test("Easy chip shows only with a 0.5 key, in None, Easy, Regular, Extra order",
   assert.equal(hasEasyPortion(listed), true);
   assert.equal(hasEasyPortion(unlisted), false);
   assert.deepEqual(portionOptions(listed).map((o) => o.label), ["None", "Easy", "Regular", "Extra"]);
-  assert.deepEqual(portionOptions({ ...listed, defaultCount: 0 }).map((o) => o.label), ["None", "Easy", "Regular"]);
+  // An add-on keeps Extra when the restaurant allows a double (Tef, 2026-12-04); a single-max add-on stops at Regular.
+  assert.deepEqual(portionOptions({ ...listed, defaultCount: 0 }).map((o) => o.label), ["None", "Easy", "Regular", "Extra"]);
+  assert.deepEqual(portionOptions({ ...listed, defaultCount: 0, maxQuantity: 1 }).map((o) => o.label), ["None", "Easy", "Regular"]);
 });

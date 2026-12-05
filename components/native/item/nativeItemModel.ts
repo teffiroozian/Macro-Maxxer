@@ -94,10 +94,10 @@ type PortionIngredient = { id?: string; defaultCount: number; maxQuantity?: numb
 export const EASY_COUNT = 0.5;
 export const hasEasyPortion = (ingredient: PortionIngredient) => Boolean(ingredient.nutritionDeltaByCount?.[EASY_COUNT]);
 
-// None, Easy, Regular, Extra for included ingredients; None, Easy, Regular for add-ons.
+// None, Easy, Regular, plus Extra whenever the restaurant allows a double (included ingredient or add-on).
 export function portionOptions(ingredient: PortionIngredient) {
   const options = [{ label: "None", count: 0 }, { label: halfPortionLabel(ingredient.id), count: EASY_COUNT }, { label: "Regular", count: 1 }];
-  if (ingredient.defaultCount >= 1 && (ingredient.maxQuantity ?? 1) >= 2) options.push({ label: "Extra", count: 2 });
+  if ((ingredient.maxQuantity ?? 1) >= 2) options.push({ label: "Extra", count: 2 });
   return options;
 }
 

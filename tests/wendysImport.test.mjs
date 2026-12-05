@@ -72,3 +72,16 @@ test("bundles: card total = default picks in the picker", () => {
     assert.equal(bundleTotal(slots, defaultBundleSelection(b.bundle.slots)).calories, b.nutrition.calories, b.name);
   }
 });
+
+test("add-ons Wendy's offers as Light/Regular/Extra keep all three (Extra = double)", async () => {
+  const { portionOptions } = await import("../components/native/item/nativeItemModel.ts");
+  const item = byName("Baconator®");
+  const { ing, conf } = setup(item);
+  const mustard = ing.find(i => i.label === "Mustard" && i.defaultCount === 0);
+  assert.ok(mustard, "mustard is an add-on");
+  assert.deepEqual(portionOptions(mustard).map(o => o.label), ["None", "Light", "Regular", "Extra"]);
+  const base = conf({}).nutrition.calories, one = conf({ [mustard.id]: 1 }).nutrition.calories, two = conf({ [mustard.id]: 2 }).nutrition.calories;
+  assert.ok(two - base >= one - base, `extra ${two - base} vs regular ${one - base}`);
+  const labels = getCustomizationLabels(conf({ [mustard.id]: 2 }).customizations);
+  assert.equal(getSelectedIngredientCountsFromCustomizations(ing, labels)[mustard.id], 2);
+});
