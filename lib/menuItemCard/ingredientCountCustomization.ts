@@ -29,10 +29,12 @@ export function incrementIngredientCountWithinCategoryLimit({
   return { ...ingredientCounts, [ingredientId]: current + 1 };
 }
 
-export function formatIngredientCountCustomizationLabel(ingredientName: string, count: number, ingredientId?: string) {
+// portion: the ingredient is picked as None / Easy (Light) / Regular / Extra, so a double reads "Extra", as on its chip.
+export function formatIngredientCountCustomizationLabel(ingredientName: string, count: number, ingredientId?: string, portion = false) {
   if (count === 0) return `${ingredientName}: Removed`;
   // Half portion: "Lettuce: Easy" (Taco Bell) or "Mayonnaise: Light" (Wendy's), the restaurant's own word, not "0.5x".
   if (count === 0.5) return `${ingredientName}: ${halfPortionLabel(ingredientId)}`;
+  if (portion && count === 2) return `${ingredientName}: Extra`;
   return `${ingredientName}: ${count}x`;
 }
 

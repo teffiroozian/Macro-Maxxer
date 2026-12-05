@@ -474,4 +474,6 @@ export type RestaurantMenu = {
   addonGroups?: RestaurantAddonGroups;
   customizationRules?: RestaurantCustomizationRules;
   builderConfig?: RestaurantBuilderConfig;
+  // The restaurant's own section order, written by the import engine from its config.
+  categoryOrder?: string[];
 };

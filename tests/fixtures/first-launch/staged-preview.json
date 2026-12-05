@@ -154256,7 +154256,21 @@
               "allowNone": true
             }
           }
-        }
+        },
+        "categoryOrder": [
+          "Hamburgers",
+          "Chicken & Nuggets",
+          "Tenders",
+          "Fries & Sides",
+          "Salads",
+          "Frosty",
+          "Bakery",
+          "Coffee",
+          "Drinks",
+          "Breakfast",
+          "Kids' Meals",
+          "Bundles"
+        ]
       },
       "registry": {
         "restaurantId": "wendys",

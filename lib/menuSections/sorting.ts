@@ -10,6 +10,7 @@ import {
 } from "@/lib/nutrition";
 import { isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import { MCDONALDS_MENU_SECTION_ORDER } from "@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
+import { getImportedRestaurant } from "@/lib/restaurantImports/catalog";
 
 export type CategoryMode = "menu" | "ingredients";
 
@@ -247,7 +248,10 @@ const MENU_SECTION_ORDERS: Record<string, readonly string[]> = {
   starbucks: STARBUCKS_MENU_SECTION_ORDER,
   mcdonalds: MCDONALDS_MENU_SECTION_ORDER,
 };
-export const hasDeclaredMenuOrder = (restaurantId: string) => restaurantId in MENU_SECTION_ORDERS;
+// An imported restaurant carries its own section order (menu.categoryOrder) from the import config.
+const menuSectionOrder = (restaurantId: string): readonly string[] | undefined =>
+  MENU_SECTION_ORDERS[restaurantId] ?? getImportedRestaurant(restaurantId)?.menu.categoryOrder?.map(normalizeCategory);
+export const hasDeclaredMenuOrder = (restaurantId: string) => Boolean(menuSectionOrder(restaurantId));
 
 // Section names as the restaurant's website writes them, where ours differ.
 const RESTAURANT_SECTION_LABELS: Record<string, Record<string, string>> = {
@@ -281,7 +285,7 @@ export function applyRestaurantMenuSectionOrder(
         left.localeCompare(right),
     );
   }
-  const restaurantOrder = mode === "menu" ? MENU_SECTION_ORDERS[restaurantId] : undefined;
+  const restaurantOrder = mode === "menu" ? menuSectionOrder(restaurantId) : undefined;
   if (!restaurantOrder) return sections;
   const priority = new Map<string, number>(restaurantOrder.map((section, index) => [section, index]));
   priority.set("other", Number.MAX_SAFE_INTEGER);

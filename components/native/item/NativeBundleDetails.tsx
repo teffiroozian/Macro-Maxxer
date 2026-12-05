@@ -280,7 +280,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
             const selectedId = Object.keys(selection[slot.id] ?? {})[0];
             const count = new Set(slot.resolved.map((o) => o.groupId)).size;
             return (
-              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${count} choices`}>
+              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${count} ${count === 1 ? "choice" : "choices"}`}>
                 <VariantChoiceRows slot={slot} selectedId={selectedId} onSelect={(id) => setSelection((s) => setChoice(s, slot.id, id))} />
               </NativeSectionCard>
             );
@@ -289,7 +289,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
             const entries: ChoiceEntry[] = slot.resolved.map((o) => ({ id: o.id, label: optionLabel(o), image: o.item.image, presentation: o.item.imagePresentation, macros: toMacros(o.nutrition) }));
             const selectedId = Object.keys(selection[slot.id] ?? {})[0];
             return (
-              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${slot.resolved.length} choices`}>
+              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={`${slot.resolved.length} ${slot.resolved.length === 1 ? "choice" : "choices"}`}>
                 <NativeChoiceSet label={slot.label} entries={entries} selectedId={selectedId} onSelect={(id) => setSelection((s) => setChoice(s, slot.id, id))} />
               </NativeSectionCard>
             );

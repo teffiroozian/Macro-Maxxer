@@ -133,7 +133,7 @@ export function buildIngredientCustomizationLabels({
     .flatMap((ingredient) => {
       const ingredientCount = ingredientCounts[ingredient.id] ?? ingredient.defaultCount;
       if (suppressRemovedIngredientCustomizationsInCart && ingredientCount <= 0) return [];
-      return [formatIngredientCountCustomizationLabel(ingredient.label, ingredientCount, ingredient.id)];
+      return [formatIngredientCountCustomizationLabel(ingredient.label, ingredientCount, ingredient.id, Boolean(ingredient.nutritionDeltaByCount?.[0.5]))];
     });
 }
 
@@ -159,6 +159,7 @@ export function buildIngredientCustomizations({
       ingredientId: ingredient.id,
       ingredientLabel: ingredient.label,
       quantity: count,
+      ...(ingredient.nutritionDeltaByCount?.[0.5] ? { portion: true } : {}),
       orderingGroupId,
       orderingOptionId,
     } satisfies CartCustomization];

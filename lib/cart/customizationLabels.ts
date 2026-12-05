@@ -35,6 +35,7 @@ export function getCustomizationLabel(customization: CartCustomization, ingredie
 
   const label = getIngredientName(customization.ingredientId, ingredientsById, customization.ingredientLabel);
   if (customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")) return `${label}: ${halfPortionLabel(customization.ingredientId)}`;
+  if (customization.portion && customization.quantity === 2) return `${label}: Extra`;
   if (customization.action === "remove") return customization.quantity !== undefined && customization.quantity > 0 ? `${label}: ${customization.quantity}x` : `${label}: Removed`;
   if (customization.action === "extra") return customization.quantity !== undefined ? `${label}: ${customization.quantity}x` : `${label}: Extra`;
   if (customization.action === "light") return `${label}: Light`;

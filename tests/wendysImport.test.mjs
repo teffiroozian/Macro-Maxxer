@@ -117,3 +117,13 @@ test("Jr. Cheeseburger Deluxe uses Wendy's full-recipe 330, not the stale 270; n
   const mayo = ing.find(i => i.label === "Mayonnaise");
   assert.ok(Math.abs(conf({ [mayo.id]: 0 }).nutrition.calories - 280) <= 5);
 });
+
+test("a doubled Light/Regular/Extra pick reads Extra in the cart", () => {
+  assert.deepEqual(menu.categoryOrder.slice(0, 3), ["Hamburgers", "Chicken & Nuggets", "Tenders"]);
+  const item = byName("Baconator®");
+  const { ing, conf } = setup(item);
+  const mustard = ing.find(i => i.label === "Mustard");
+  const labels = getCustomizationLabels(conf({ [mustard.id]: 2 }).customizations);
+  assert.deepEqual(labels, ["Mustard: Extra"]);
+  assert.equal(getSelectedIngredientCountsFromCustomizations(ing, labels)[mustard.id], 2);
+});

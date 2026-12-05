@@ -58,6 +58,8 @@ export type CartCustomization = {
   toIngredientId?: string;
   toIngredientLabel?: string;
   quantity?: number;
+  // Picked as None / Easy (Light) / Regular / Extra, so a double reads "Extra", as on its chip.
+  portion?: boolean;
   comboRole?: CartComboRole;
   bundleId?: string;
   orderingGroupId?: string;
