@@ -1,0 +1,95 @@
+{
+  "id": "wendys",
+  "name": "Wendy's",
+  "reader": "wendys-ordering",
+  "sourceType": "ordering site (order.wendys.com) product data + Wendy's NutritionServices API",
+  "sampledStore": "national menu (no store selected)",
+  "evidence": {
+    "categories": "evidence/menu-categories.json",
+    "categoryPages": "evidence/category-pages.json",
+    "productPages": "evidence/product-pages.json",
+    "items": "evidence/nutrition-items.json",
+    "components": "evidence/nutrition-components.json",
+    "removals": "evidence/nutrition-removals.json"
+  },
+  "categoryMap": {
+    "hamburgers": "Hamburgers",
+    "chicken-nuggets-more": "Chicken & Nuggets",
+    "tenders": "Tenders",
+    "fries-sides": "Fries & Sides",
+    "fresh-made-salads": "Salads",
+    "frosty": "Frosty",
+    "bakery": "Bakery",
+    "coffee": "Coffee",
+    "beverages": "Drinks",
+    "croissants": "Breakfast",
+    "biscuits": "Breakfast",
+    "classics": "Breakfast",
+    "breakfast-burrito": "Breakfast",
+    "sides-and-sweets": "Breakfast",
+    "holiday-menu": null,
+    "everyday-value": null,
+    "breakfast-biggie-deals": null,
+    "combos": null,
+    "breakfast-combos": null,
+    "give-something-back": null,
+    "wendys-kids-meal": null,
+    "biggie-deals": null,
+    "breakfast-meal-deals": null
+  },
+  "categoryMapNote": "null = a listing of items that live in another category (dedupe by product id, first real category wins), or a page of combos/bundles handled below.",
+  "bundleCategories": {
+    "holiday-menu": "Bundles",
+    "biggie-deals": "Bundles",
+    "breakfast-meal-deals": "Bundles",
+    "wendys-kids-meal": "Kids' Meals"
+  },
+  "mainCategories": ["Hamburgers", "Chicken & Nuggets", "Tenders", "Salads", "Breakfast"],
+  "nonFood": ["Knit Hat", "Kids' Meal Toy (Age 3+)", "Toddler Toy (Under age 3)", "Physical Frosty® Key Tag"],
+  "nonFoodNote": "0-cal merchandise and toys: never shown, never counted.",
+  "missingVariants": {
+    "31601": {
+      "name": "Cinnabon® Pull-Apart",
+      "variantId": "42545",
+      "externalId": "3442",
+      "evidence": "Product page RSC omits the variant line ($Q101). externalId 3442 (the page's imageId) returns 550 Cal from the nutrition service, the same as the category card."
+    }
+  },
+  "combos": {
+    "attachRule": "TRADITIONAL combos, and NON_TRADITIONAL combos named '<entree> Combo' made of one entree + side + drink, become 'Make it a combo' on the entree. Everything else NON_TRADITIONAL is a bundle.",
+    "defaultDrink": "Coca-Cola®",
+    "sizeNote": "Wendy's combo sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default is Small."
+  },
+  "bundles": {
+    "defaultDrink": "Coca-Cola®",
+    "defaultRule": "A slot with no Wendy's default starts on its first option; a drink slot starts on the default drink in its smallest offered size."
+  },
+  "portionWords": { "half": "Light", "double": "Extra" },
+  "app": {
+    "brand": "Wendy's",
+    "nutritionPage": "https://order.wendys.com/us/en/national/menu",
+    "storeUrl": "https://order.wendys.com/us/en/national/menu",
+    "storeLabel": "Wendy's national online menu (no store selected). Menu and nutrition from order.wendys.com, not live store inventory",
+    "categoryOrder": [
+      "Hamburgers",
+      "Chicken & Nuggets",
+      "Tenders",
+      "Fries & Sides",
+      "Salads",
+      "Frosty",
+      "Bakery",
+      "Coffee",
+      "Drinks",
+      "Breakfast",
+      "Kids' Meals",
+      "Bundles"
+    ],
+    "showPartial": true,
+    "ingredientEdits": true
+  },
+  "deeperSources": [
+    "order.wendys.com product pages (RSC payload)",
+    "Wendy's NutritionServices API (api.app.prd.wendys.digital)",
+    "Wendy's app"
+  ]
+}

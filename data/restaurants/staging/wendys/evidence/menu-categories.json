@@ -1,0 +1,172 @@
+{
+ "url": "https://order.wendys.com/us/en/national/menu",
+ "retrievedAt": "2026-12-04T01:25:33.340Z",
+ "sections": [
+  "Lunch/Dinner",
+  "Breakfast"
+ ],
+ "categories": [
+  {
+   "slug": "combos",
+   "name": "Combos",
+   "daypart": "Lunch/Dinner",
+   "order": 0
+  },
+  {
+   "slug": "holiday-menu",
+   "name": "Holiday Menu",
+   "daypart": "Lunch/Dinner",
+   "order": 1
+  },
+  {
+   "slug": "hamburgers",
+   "name": "Hamburgers",
+   "daypart": "Lunch/Dinner",
+   "order": 2
+  },
+  {
+   "slug": "chicken-nuggets-more",
+   "name": "Chicken, Nuggets & More",
+   "daypart": "Lunch/Dinner",
+   "order": 3
+  },
+  {
+   "slug": "tenders",
+   "name": "Tenders",
+   "daypart": "Lunch/Dinner",
+   "order": 4
+  },
+  {
+   "slug": "fries-sides",
+   "name": "Fries & Sides",
+   "daypart": "Lunch/Dinner",
+   "order": 5
+  },
+  {
+   "slug": "fresh-made-salads",
+   "name": "Fresh-Made Salads",
+   "daypart": "Lunch/Dinner",
+   "order": 6
+  },
+  {
+   "slug": "coffee",
+   "name": "Coffee",
+   "daypart": "Lunch/Dinner",
+   "order": 7
+  },
+  {
+   "slug": "beverages",
+   "name": "Beverages",
+   "daypart": "Lunch/Dinner",
+   "order": 8
+  },
+  {
+   "slug": "give-something-back",
+   "name": "Give Something Back",
+   "daypart": "Lunch/Dinner",
+   "order": 9
+  },
+  {
+   "slug": "frosty",
+   "name": "Frosty®",
+   "daypart": "Lunch/Dinner",
+   "order": 10
+  },
+  {
+   "slug": "bakery",
+   "name": "Bakery",
+   "daypart": "Lunch/Dinner",
+   "order": 11
+  },
+  {
+   "slug": "wendys-kids-meal",
+   "name": "Wendy's Kids' Meal®",
+   "daypart": "Lunch/Dinner",
+   "order": 12
+  },
+  {
+   "slug": "everyday-value",
+   "name": "Everyday Value",
+   "daypart": "Lunch/Dinner",
+   "order": 13
+  },
+  {
+   "slug": "biggie-deals",
+   "name": "Biggie Deals®",
+   "daypart": "Lunch/Dinner",
+   "order": 14
+  },
+  {
+   "slug": "breakfast-combos",
+   "name": "Breakfast Combos",
+   "daypart": "Breakfast",
+   "order": 15
+  },
+  {
+   "slug": "croissants",
+   "name": "Croissants",
+   "daypart": "Breakfast",
+   "order": 16
+  },
+  {
+   "slug": "biscuits",
+   "name": "Biscuits",
+   "daypart": "Breakfast",
+   "order": 17
+  },
+  {
+   "slug": "classics",
+   "name": "Classics",
+   "daypart": "Breakfast",
+   "order": 18
+  },
+  {
+   "slug": "breakfast-burrito",
+   "name": "Breakfast Burrito",
+   "daypart": "Breakfast",
+   "order": 19
+  },
+  {
+   "slug": "sides-and-sweets",
+   "name": "Sides and Sweets",
+   "daypart": "Breakfast",
+   "order": 20
+  },
+  {
+   "slug": "breakfast-meal-deals",
+   "name": "Breakfast Meal Deals",
+   "daypart": "Breakfast",
+   "order": 21
+  },
+  {
+   "slug": "breakfast-biggie-deals",
+   "name": "Breakfast Biggie Deals",
+   "daypart": "Breakfast",
+   "order": 22
+  },
+  {
+   "slug": "coffee",
+   "name": "Coffee",
+   "daypart": "Breakfast",
+   "order": 23
+  },
+  {
+   "slug": "beverages",
+   "name": "Beverages",
+   "daypart": "Breakfast",
+   "order": 24
+  },
+  {
+   "slug": "give-something-back",
+   "name": "Give Something Back",
+   "daypart": "Breakfast",
+   "order": 25
+  },
+  {
+   "slug": "bakery",
+   "name": "Bakery",
+   "daypart": "Breakfast",
+   "order": 26
+  }
+ ]
+}

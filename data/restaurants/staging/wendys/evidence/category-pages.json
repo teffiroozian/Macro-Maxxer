@@ -1,0 +1,4159 @@
+{
+ "combos": {
+  "url": "https://order.wendys.com/us/en/national/menu/combos",
+  "retrievedAt": "2026-12-04T01:25:33.943Z",
+  "products": [
+   {
+    "id": "31009",
+    "name": "Dave's Combo",
+    "imageId": "2488",
+    "slug": "daves-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$7.99",
+    "basePrice": 7.99,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40000",
+     "40001",
+     "40002"
+    ],
+    "defaultVariantId": "40000",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "30968",
+    "name": "Baconator® Combo",
+    "imageId": "2396",
+    "slug": "baconator-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$11.19",
+    "basePrice": 11.19,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40003"
+    ],
+    "defaultVariantId": "40003",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30969",
+    "name": "Son of Baconator® Combo",
+    "imageId": "2402",
+    "slug": "son-of-baconator-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.29",
+    "basePrice": 9.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40004"
+    ],
+    "defaultVariantId": "40004",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30988",
+    "name": "10 PC. Chicken Nugget Combo",
+    "imageId": "1497",
+    "slug": "10-pc-chicken-nugget-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$8.29",
+    "basePrice": 8.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40024",
+     "40181"
+    ],
+    "defaultVariantId": "40024",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "30984",
+    "name": "Classic Chicken Sandwich Combo",
+    "imageId": "2397",
+    "slug": "classic-chicken-sandwich-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.29",
+    "basePrice": 9.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40014"
+    ],
+    "defaultVariantId": "40014",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30983",
+    "name": "Spicy Chicken Sandwich Combo",
+    "imageId": "2398",
+    "slug": "spicy-chicken-sandwich-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.29",
+    "basePrice": 9.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40013"
+    ],
+    "defaultVariantId": "40013",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31437",
+    "name": "Grilled Chicken Wrap Combo",
+    "imageId": "169",
+    "slug": "grilled-chicken-wrap-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.29",
+    "basePrice": 9.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42212"
+    ],
+    "defaultVariantId": "42212",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31102",
+    "name": "Big Bacon Classic® Combo",
+    "imageId": "2490",
+    "slug": "big-bacon-classic-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.99",
+    "basePrice": 9.99,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41674",
+     "41682",
+     "41683"
+    ],
+    "defaultVariantId": "41674",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "31004",
+    "name": "Asiago Ranch Club Sandwich, Classic Combo",
+    "imageId": "2276",
+    "slug": "asiago-ranch-club-sandwich-classic-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$10.29",
+    "basePrice": 10.29,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40011",
+     "40012"
+    ],
+    "defaultVariantId": "40011",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "31826",
+    "name": "3 PC. Tenders Combo",
+    "imageId": "2368",
+    "slug": "3-pc-tenders-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$9.79",
+    "basePrice": 9.79,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42896"
+    ],
+    "defaultVariantId": "42896",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31827",
+    "name": "4 PC. Tenders Combo",
+    "imageId": "2369",
+    "slug": "4-pc-tenders-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$11.59",
+    "basePrice": 11.59,
+    "comboPriceIncrement": 0.6,
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42897"
+    ],
+    "defaultVariantId": "42897",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "holiday-menu": {
+  "url": "https://order.wendys.com/us/en/national/menu/holiday-menu",
+  "retrievedAt": "2026-12-04T01:25:34.292Z",
+  "products": [
+   {
+    "id": "32066",
+    "name": "Wendy's® Holiday Box, Dave's Double®",
+    "imageId": "2703",
+    "slug": "wendys-holiday-box-daves-double",
+    "calorieRange": "$undefined",
+    "priceRange": "$$11.99",
+    "basePrice": 11.99,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43209",
+     "43210",
+     "43211"
+    ],
+    "defaultVariantId": "43209",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "32067",
+    "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets",
+    "imageId": "2704",
+    "slug": "wendys-holiday-box-10-pc-chicken-nuggets",
+    "calorieRange": "$undefined",
+    "priceRange": "$$11.99",
+    "basePrice": 11.99,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43212",
+     "43213"
+    ],
+    "defaultVariantId": "43213",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "32068",
+    "name": "Peppermint Brownie Frosty Fusion®, Vanilla",
+    "imageId": "2700",
+    "slug": "peppermint-brownie-frosty-fusion-vanilla",
+    "calorieRange": "500-890 Cal",
+    "priceRange": "$$4.19 - $5.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43214",
+     "43216",
+     "43217"
+    ],
+    "defaultVariantId": "43214",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32069",
+    "name": "Peppermint Brownie Frosty Fusion®, Chocolate",
+    "imageId": "2701",
+    "slug": "peppermint-brownie-frosty-fusion-chocolate",
+    "calorieRange": "500-890 Cal",
+    "priceRange": "$$4.19 - $5.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43215",
+     "43218",
+     "43219"
+    ],
+    "defaultVariantId": "43215",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32070",
+    "name": "Peppermint Frosty Swirl®, Vanilla",
+    "imageId": "2698",
+    "slug": "peppermint-frosty-swirl-vanilla",
+    "calorieRange": "450-670 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43220",
+     "43222",
+     "43223"
+    ],
+    "defaultVariantId": "43220",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32071",
+    "name": "Peppermint Frosty Swirl®, Chocolate",
+    "imageId": "2699",
+    "slug": "peppermint-frosty-swirl-chocolate",
+    "calorieRange": "450-670 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43221",
+     "43224",
+     "43225"
+    ],
+    "defaultVariantId": "43221",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   }
+  ]
+ },
+ "hamburgers": {
+  "url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+  "retrievedAt": "2026-12-04T01:25:34.636Z",
+  "products": [
+   {
+    "id": "30000",
+    "name": "Dave's Single®",
+    "imageId": "2387",
+    "slug": "daves-single",
+    "calorieRange": "560 Cal",
+    "priceRange": "$$7.11",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40000"
+    ],
+    "defaultVariantId": "40000",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30001",
+    "name": "Dave's Double®",
+    "imageId": "2388",
+    "slug": "daves-double",
+    "calorieRange": "810 Cal",
+    "priceRange": "$$6.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40001"
+    ],
+    "defaultVariantId": "40001",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30002",
+    "name": "Dave's Triple®",
+    "imageId": "2389",
+    "slug": "daves-triple",
+    "calorieRange": "1,100 Cal",
+    "priceRange": "$$7.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40002"
+    ],
+    "defaultVariantId": "40002",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30003",
+    "name": "Baconator®",
+    "imageId": "2390",
+    "slug": "baconator",
+    "calorieRange": "890 Cal",
+    "priceRange": "$$7.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40003"
+    ],
+    "defaultVariantId": "40003",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30004",
+    "name": "Son of Baconator®",
+    "imageId": "2400",
+    "slug": "son-of-baconator",
+    "calorieRange": "590 Cal",
+    "priceRange": "$$5.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40004"
+    ],
+    "defaultVariantId": "40004",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31071",
+    "name": "Big Bacon Classic®",
+    "imageId": "2399",
+    "slug": "big-bacon-classic",
+    "calorieRange": "600 Cal",
+    "priceRange": "$$6.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41674"
+    ],
+    "defaultVariantId": "41674",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31076",
+    "name": "Big Bacon Classic® Double",
+    "imageId": "2403",
+    "slug": "big-bacon-classic-double",
+    "calorieRange": "850 Cal",
+    "priceRange": "$$7.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41682"
+    ],
+    "defaultVariantId": "41682",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31077",
+    "name": "Big Bacon Classic® Triple",
+    "imageId": "2404",
+    "slug": "big-bacon-classic-triple",
+    "calorieRange": "1,140 Cal",
+    "priceRange": "$$9.09",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41683"
+    ],
+    "defaultVariantId": "41683",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30847",
+    "name": "Bacon Double Stack™",
+    "imageId": "2258",
+    "slug": "bacon-double-stack-tm",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41423"
+    ],
+    "defaultVariantId": "41423",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30006",
+    "name": "Jr. Bacon Cheeseburger",
+    "imageId": "2260",
+    "slug": "jr-bacon-cheeseburger",
+    "calorieRange": "350 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40006"
+    ],
+    "defaultVariantId": "40006",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30007",
+    "name": "Jr. Cheeseburger Deluxe",
+    "imageId": "2261",
+    "slug": "jr-cheeseburger-deluxe",
+    "calorieRange": "270 Cal",
+    "priceRange": "$$2.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40007"
+    ],
+    "defaultVariantId": "40007",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30008",
+    "name": "Jr. Cheeseburger",
+    "imageId": "2259",
+    "slug": "jr-cheeseburger",
+    "calorieRange": "270 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40008"
+    ],
+    "defaultVariantId": "40008",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30005",
+    "name": "Double Stack™",
+    "imageId": "2262",
+    "slug": "double-stack-tm",
+    "calorieRange": "380 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40005"
+    ],
+    "defaultVariantId": "40005",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30009",
+    "name": "Jr. Hamburger",
+    "imageId": "150",
+    "slug": "jr-hamburger",
+    "calorieRange": "230 Cal",
+    "priceRange": "$$1.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40009"
+    ],
+    "defaultVariantId": "40009",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "chicken-nuggets-more": {
+  "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more",
+  "retrievedAt": "2026-12-04T01:25:34.969Z",
+  "products": [
+   {
+    "id": "31047",
+    "name": "Nuggs Party Pack",
+    "imageId": "954",
+    "slug": "nuggs-party-pack",
+    "calorieRange": "2,260/2,340 Cal",
+    "priceRange": "$$19.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "41644",
+     "41654"
+    ],
+    "defaultVariantId": "41644",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   },
+   {
+    "id": "30095",
+    "name": "10 PC. Spicy Chicken Nuggets",
+    "imageId": "944",
+    "slug": "10-pc-spicy-chicken-nuggets",
+    "calorieRange": "470 Cal",
+    "priceRange": "$$4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40181"
+    ],
+    "defaultVariantId": "40181",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30023",
+    "name": "6 PC. Spicy Chicken Nuggets",
+    "imageId": "943",
+    "slug": "6-pc-spicy-chicken-nuggets",
+    "calorieRange": "280 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40023"
+    ],
+    "defaultVariantId": "40023",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30021",
+    "name": "4 PC. Spicy Chicken Nuggets",
+    "imageId": "942",
+    "slug": "4-pc-spicy-chicken-nuggets",
+    "calorieRange": "190 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40021"
+    ],
+    "defaultVariantId": "40021",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30014",
+    "name": "Classic Chicken Sandwich",
+    "imageId": "2391",
+    "slug": "classic-chicken-sandwich",
+    "calorieRange": "550 Cal",
+    "priceRange": "$$5.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40014"
+    ],
+    "defaultVariantId": "40014",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30013",
+    "name": "Spicy Chicken Sandwich",
+    "imageId": "2392",
+    "slug": "spicy-chicken-sandwich",
+    "calorieRange": "560 Cal",
+    "priceRange": "$$4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40013"
+    ],
+    "defaultVariantId": "40013",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31423",
+    "name": "Grilled Chicken Wrap",
+    "imageId": "1798",
+    "slug": "grilled-chicken-wrap",
+    "calorieRange": "410 Cal",
+    "priceRange": "$$5.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42212"
+    ],
+    "defaultVariantId": "42212",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30011",
+    "name": "Asiago Ranch Club Sandwich, Classic",
+    "imageId": "2253",
+    "slug": "asiago-ranch-club-sandwich-classic",
+    "calorieRange": "670 Cal",
+    "priceRange": "$$6.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40011"
+    ],
+    "defaultVariantId": "40011",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30012",
+    "name": "Asiago Ranch Club Sandwich, Spicy",
+    "imageId": "2306",
+    "slug": "asiago-ranch-club-sandwich-spicy",
+    "calorieRange": "680 Cal",
+    "priceRange": "$$6.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40012"
+    ],
+    "defaultVariantId": "40012",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30374",
+    "name": "Crispy Chicken BLT",
+    "imageId": "2263",
+    "slug": "crispy-chicken-blt",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$2.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40660"
+    ],
+    "defaultVariantId": "40660",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30016",
+    "name": "Crispy Chicken Sandwich",
+    "imageId": "2264",
+    "slug": "crispy-chicken-sandwich",
+    "calorieRange": "340 Cal",
+    "priceRange": "$$2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40016"
+    ],
+    "defaultVariantId": "40016",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30024",
+    "name": "10 PC. Chicken Nuggets",
+    "imageId": "727",
+    "slug": "10-pc-chicken-nuggets",
+    "calorieRange": "430 Cal",
+    "priceRange": "$$4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40024"
+    ],
+    "defaultVariantId": "40024",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "32065",
+    "name": "6 PC. Chicken Nuggets",
+    "imageId": "726",
+    "slug": "6-pc-chicken-nuggets",
+    "calorieRange": "260 Cal",
+    "priceRange": "$$1.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "43206"
+    ],
+    "defaultVariantId": "43206",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30635",
+    "name": "4 PC. Chicken Nuggets",
+    "imageId": "725",
+    "slug": "4-pc-chicken-nuggets",
+    "calorieRange": "170 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "41071"
+    ],
+    "defaultVariantId": "41071",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "tenders": {
+  "url": "https://order.wendys.com/us/en/national/menu/tenders",
+  "retrievedAt": "2026-12-04T01:25:35.379Z",
+  "products": [
+   {
+    "id": "31818",
+    "name": "3 PC. Tenders",
+    "imageId": "2365",
+    "slug": "3-pc-tenders",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$5.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42896"
+    ],
+    "defaultVariantId": "42896",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31819",
+    "name": "4 PC. Tenders",
+    "imageId": "2366",
+    "slug": "4-pc-tenders",
+    "calorieRange": "560 Cal",
+    "priceRange": "$$7.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42897"
+    ],
+    "defaultVariantId": "42897",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "fries-sides": {
+  "url": "https://order.wendys.com/us/en/national/menu/fries-sides",
+  "retrievedAt": "2026-12-04T01:25:35.731Z",
+  "products": [
+   {
+    "id": "30032",
+    "name": "French Fries",
+    "imageId": "165",
+    "slug": "french-fries",
+    "calorieRange": "210-470 Cal",
+    "priceRange": "$$1.19 - $3.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40053",
+     "40054",
+     "40055",
+     "40056"
+    ],
+    "defaultVariantId": "40054",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30039",
+    "name": "Baconator Fries",
+    "imageId": "217",
+    "slug": "baconator-fries",
+    "calorieRange": "450 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40068"
+    ],
+    "defaultVariantId": "40068",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30611",
+    "name": "Chili Cheese Fries",
+    "imageId": "455",
+    "slug": "chili-cheese-fries",
+    "calorieRange": "510 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41040"
+    ],
+    "defaultVariantId": "41040",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30934",
+    "name": "Cheese Fries",
+    "imageId": "723",
+    "slug": "cheese-fries",
+    "calorieRange": "470 Cal",
+    "priceRange": "$$2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41586"
+    ],
+    "defaultVariantId": "41586",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30036",
+    "name": "Chili",
+    "imageId": "170",
+    "slug": "chili",
+    "calorieRange": "280/370 Cal",
+    "priceRange": "$$3.39 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40060",
+     "40061"
+    ],
+    "defaultVariantId": "40060",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30107",
+    "name": "Sour Cream and Chive Baked Potato",
+    "imageId": "174",
+    "slug": "sour-cream-and-chive-baked-potato",
+    "calorieRange": "300 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40186"
+    ],
+    "defaultVariantId": "40186",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30469",
+    "name": "Plain Baked Potato",
+    "imageId": "176",
+    "slug": "plain-baked-potato",
+    "calorieRange": "270 Cal",
+    "priceRange": "$$2.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40744"
+    ],
+    "defaultVariantId": "40744",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30104",
+    "name": "Bacon Cheese Baked Potato",
+    "imageId": "171",
+    "slug": "bacon-cheese-baked-potato",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40183"
+    ],
+    "defaultVariantId": "40183",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30106",
+    "name": "Chili & Cheese Baked Potato",
+    "imageId": "175",
+    "slug": "chili-cheese-baked-potato",
+    "calorieRange": "490 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40185"
+    ],
+    "defaultVariantId": "40185",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30105",
+    "name": "Cheese Baked Potato",
+    "imageId": "172",
+    "slug": "cheese-baked-potato",
+    "calorieRange": "440 Cal",
+    "priceRange": "$$3.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40184"
+    ],
+    "defaultVariantId": "40184",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30515",
+    "name": "Apple Bites",
+    "imageId": "449",
+    "slug": "apple-bites",
+    "calorieRange": "35 Cal",
+    "priceRange": "$$0.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40808"
+    ],
+    "defaultVariantId": "40808",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30635",
+    "name": "4 PC. Chicken Nuggets",
+    "imageId": "725",
+    "slug": "4-pc-chicken-nuggets",
+    "calorieRange": "170 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "41071"
+    ],
+    "defaultVariantId": "41071",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30023",
+    "name": "6 PC. Spicy Chicken Nuggets",
+    "imageId": "943",
+    "slug": "6-pc-spicy-chicken-nuggets",
+    "calorieRange": "280 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40023"
+    ],
+    "defaultVariantId": "40023",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30021",
+    "name": "4 PC. Spicy Chicken Nuggets",
+    "imageId": "942",
+    "slug": "4-pc-spicy-chicken-nuggets",
+    "calorieRange": "190 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "40021"
+    ],
+    "defaultVariantId": "40021",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "fresh-made-salads": {
+  "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads",
+  "retrievedAt": "2026-12-04T01:25:36.237Z",
+  "products": [
+   {
+    "id": "31419",
+    "name": "Parmesan Caesar Salad",
+    "imageId": "1323",
+    "slug": "parmesan-caesar-salad",
+    "calorieRange": "520 Cal",
+    "priceRange": "$$7.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42208"
+    ],
+    "defaultVariantId": "42208",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31484",
+    "name": "Cobb Salad",
+    "imageId": "1770",
+    "slug": "cobb-salad",
+    "calorieRange": "660 Cal",
+    "priceRange": "$$8.19",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42314"
+    ],
+    "defaultVariantId": "42314",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31421",
+    "name": "Apple Pecan Salad",
+    "imageId": "1321",
+    "slug": "apple-pecan-salad",
+    "calorieRange": "510 Cal",
+    "priceRange": "$$8.19",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42210"
+    ],
+    "defaultVariantId": "42210",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31720",
+    "name": "Taco Salad",
+    "imageId": "2147",
+    "slug": "taco-salad",
+    "calorieRange": "610 Cal",
+    "priceRange": "$$8.19",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": true,
+    "availableVariantIds": [
+     "42656"
+    ],
+    "defaultVariantId": "42656",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "coffee": {
+  "url": "https://order.wendys.com/us/en/national/menu/coffee",
+  "retrievedAt": "2026-12-04T01:25:36.647Z",
+  "products": [
+   {
+    "id": "31466",
+    "name": "Regular Hot Coffee",
+    "imageId": "205",
+    "slug": "regular-hot-coffee",
+    "calorieRange": "5 Cal",
+    "priceRange": "$$1.39 - $1.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42281",
+     "42282",
+     "42283"
+    ],
+    "defaultVariantId": "42282",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31784",
+    "name": "Cold Brew",
+    "imageId": "535",
+    "slug": "cold-brew",
+    "calorieRange": "20-40 Cal",
+    "priceRange": "$$2.29 - $3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42812",
+     "42813",
+     "42814"
+    ],
+    "defaultVariantId": "42812",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31785",
+    "name": "Vanilla Cold Brew with Cream",
+    "imageId": "2233",
+    "slug": "vanilla-cold-brew-with-cream",
+    "calorieRange": "120-270 Cal",
+    "priceRange": "$$2.29 - $3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42815",
+     "42816",
+     "42817"
+    ],
+    "defaultVariantId": "42815",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31786",
+    "name": "Caramel Cold Brew with Cream",
+    "imageId": "2232",
+    "slug": "caramel-cold-brew-with-cream",
+    "calorieRange": "120-270 Cal",
+    "priceRange": "$$2.29 - $3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42818",
+     "42819",
+     "42820"
+    ],
+    "defaultVariantId": "42818",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31787",
+    "name": "Chocolate Cold Brew with Cream",
+    "imageId": "2234",
+    "slug": "chocolate-cold-brew-with-cream",
+    "calorieRange": "120-280 Cal",
+    "priceRange": "$$2.29 - $3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42821",
+     "42822",
+     "42823"
+    ],
+    "defaultVariantId": "42821",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31790",
+    "name": "Cold Brew with Cream and Sugar",
+    "imageId": "2235",
+    "slug": "cold-brew-with-cream-and-sugar",
+    "calorieRange": "110-270 Cal",
+    "priceRange": "$$2.29 - $3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42831",
+     "42833",
+     "42834"
+    ],
+    "defaultVariantId": "42831",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   }
+  ]
+ },
+ "beverages": {
+  "url": "https://order.wendys.com/us/en/national/menu/beverages",
+  "retrievedAt": "2026-12-04T01:25:36.986Z",
+  "products": [
+   {
+    "id": "31974",
+    "name": "Watermelon Lemonade",
+    "imageId": "2515",
+    "slug": "watermelon-lemonade",
+    "calorieRange": "220-420 Cal",
+    "priceRange": "$$2.39 - $2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43095",
+     "43096",
+     "43097"
+    ],
+    "defaultVariantId": "43095",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31296",
+    "name": "Pineapple Mango Lemonade",
+    "imageId": "1368",
+    "slug": "pineapple-mango-lemonade",
+    "calorieRange": "230-420 Cal",
+    "priceRange": "$$2.89 - $3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41950",
+     "41951",
+     "41952"
+    ],
+    "defaultVariantId": "41950",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30283",
+    "name": "All-Natural Lemonade",
+    "imageId": "196",
+    "slug": "all-natural-lemonade",
+    "calorieRange": "190-330 Cal",
+    "priceRange": "$$2.89 - $3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40389",
+     "40390",
+     "40391"
+    ],
+    "defaultVariantId": "40389",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30287",
+    "name": "Strawberry Lemonade",
+    "imageId": "200",
+    "slug": "strawberry-lemonade",
+    "calorieRange": "230-430 Cal",
+    "priceRange": "$$2.89 - $3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40405",
+     "40406",
+     "40407"
+    ],
+    "defaultVariantId": "40405",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31978",
+    "name": "Sprite® Watermelon",
+    "imageId": "2517",
+    "slug": "sprite-watermelon",
+    "calorieRange": "170-370 Cal",
+    "priceRange": "$$2.39 - $2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43104",
+     "43107",
+     "43108"
+    ],
+    "defaultVariantId": "43104",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31979",
+    "name": "Watermelon Sparkling Energy",
+    "imageId": "2533",
+    "slug": "watermelon-sparkling-energy",
+    "calorieRange": "190/280 Cal",
+    "priceRange": "$$3.29 - $3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43109",
+     "43110"
+    ],
+    "defaultVariantId": "43109",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31874",
+    "name": "Pineapple Citrus Sparkling Energy",
+    "imageId": "2328",
+    "slug": "pineapple-citrus-sparkling-energy",
+    "calorieRange": "160/230 Cal",
+    "priceRange": "$$3.29 - $3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42948",
+     "42954"
+    ],
+    "defaultVariantId": "42948",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30277",
+    "name": "Coca-Cola®",
+    "imageId": "181",
+    "slug": "coca-cola",
+    "calorieRange": "180-320 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40365",
+     "40366",
+     "40367"
+    ],
+    "defaultVariantId": "40365",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30474",
+    "name": "Coca-Cola® Zero Sugar",
+    "imageId": "183",
+    "slug": "coca-cola-zero-sugar",
+    "calorieRange": "0 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40749",
+     "40751",
+     "40752"
+    ],
+    "defaultVariantId": "40749",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30278",
+    "name": "Diet Coke®",
+    "imageId": "182",
+    "slug": "diet-coke",
+    "calorieRange": "0 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40369",
+     "40370",
+     "40371"
+    ],
+    "defaultVariantId": "40369",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30280",
+    "name": "Sprite®",
+    "imageId": "184",
+    "slug": "sprite",
+    "calorieRange": "160-300 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40377",
+     "40378",
+     "40379"
+    ],
+    "defaultVariantId": "40377",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30279",
+    "name": "Dr Pepper®",
+    "imageId": "192",
+    "slug": "dr-pepper",
+    "calorieRange": "170-310 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40373",
+     "40374",
+     "40375"
+    ],
+    "defaultVariantId": "40373",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31541",
+    "name": "Diet Dr Pepper®",
+    "imageId": "423",
+    "slug": "diet-dr-pepper",
+    "calorieRange": "0 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42423",
+     "42424",
+     "42425"
+    ],
+    "defaultVariantId": "42423",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30476",
+    "name": "Barq's® Root Beer",
+    "imageId": "194",
+    "slug": "barqs-root-beer",
+    "calorieRange": "180-330 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40754",
+     "40756",
+     "40757"
+    ],
+    "defaultVariantId": "40754",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30281",
+    "name": "Fanta® Orange",
+    "imageId": "193",
+    "slug": "fanta-orange",
+    "calorieRange": "180-320 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40381",
+     "40382",
+     "40383"
+    ],
+    "defaultVariantId": "40381",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30284",
+    "name": "Minute Maid® Light Lemonade",
+    "imageId": "197",
+    "slug": "minute-maid-light-lemonade",
+    "calorieRange": "10-15 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40393",
+     "40394",
+     "40395"
+    ],
+    "defaultVariantId": "40393",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30282",
+    "name": "Hi-C® Flashin' Fruit Punch®",
+    "imageId": "195",
+    "slug": "hi-c-flashin-fruit-punch",
+    "calorieRange": "200-370 Cal",
+    "priceRange": "$$2.29 - $3.29",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40385",
+     "40386",
+     "40387"
+    ],
+    "defaultVariantId": "40385",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31466",
+    "name": "Regular Hot Coffee",
+    "imageId": "205",
+    "slug": "regular-hot-coffee",
+    "calorieRange": "5 Cal",
+    "priceRange": "$$1.39 - $1.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42281",
+     "42282",
+     "42283"
+    ],
+    "defaultVariantId": "42282",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30343",
+    "name": "Pure Life® Bottled Water",
+    "imageId": "216",
+    "slug": "pure-life-bottled-water",
+    "calorieRange": "0 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40495"
+    ],
+    "defaultVariantId": "40495",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30050",
+    "name": "Milk",
+    "imageId": "214",
+    "slug": "milk",
+    "calorieRange": "90 Cal",
+    "priceRange": "$$1.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40155"
+    ],
+    "defaultVariantId": "40155",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30051",
+    "name": "Chocolate Milk",
+    "imageId": "215",
+    "slug": "chocolate-milk",
+    "calorieRange": "140 Cal",
+    "priceRange": "$$1.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40156"
+    ],
+    "defaultVariantId": "40156",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30794",
+    "name": "Honest Kids® Fruit Punch",
+    "imageId": "563",
+    "slug": "honest-kids-fruit-punch",
+    "calorieRange": "35 Cal",
+    "priceRange": "$$0.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41327"
+    ],
+    "defaultVariantId": "41327",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30861",
+    "name": "Simply Orange® Juice",
+    "imageId": "829",
+    "slug": "simply-orange-juice",
+    "calorieRange": "160 Cal",
+    "priceRange": "$$2.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41431"
+    ],
+    "defaultVariantId": "41431",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "give-something-back": {
+  "url": "https://order.wendys.com/us/en/national/menu/give-something-back",
+  "retrievedAt": "2026-12-04T01:25:37.559Z",
+  "products": [
+   {
+    "id": "31062",
+    "name": "Physical Frosty® Key Tag",
+    "imageId": "1138",
+    "slug": "physical-frosty-key-tag",
+    "calorieRange": "0 Cal",
+    "priceRange": "$$3.00",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": true,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41661"
+    ],
+    "defaultVariantId": "41661",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "frosty": {
+  "url": "https://order.wendys.com/us/en/national/menu/frosty",
+  "retrievedAt": "2026-12-04T01:25:37.986Z",
+  "products": [
+   {
+    "id": "30053",
+    "name": "Classic Chocolate Frosty®",
+    "imageId": "179",
+    "slug": "classic-chocolate-frosty",
+    "calorieRange": "190-510 Cal",
+    "priceRange": "$$1.39 - $3.19",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40163",
+     "40165",
+     "40164",
+     "40166"
+    ],
+    "defaultVariantId": "40165",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30054",
+    "name": "Vanilla Frosty®",
+    "imageId": "180",
+    "slug": "vanilla-frosty",
+    "calorieRange": "190-510 Cal",
+    "priceRange": "$$1.39 - $3.19",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40167",
+     "40168",
+     "40169",
+     "40170"
+    ],
+    "defaultVariantId": "40168",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32068",
+    "name": "Peppermint Brownie Frosty Fusion®, Vanilla",
+    "imageId": "2700",
+    "slug": "peppermint-brownie-frosty-fusion-vanilla",
+    "calorieRange": "500-890 Cal",
+    "priceRange": "$$4.19 - $5.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43214",
+     "43216",
+     "43217"
+    ],
+    "defaultVariantId": "43214",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32069",
+    "name": "Peppermint Brownie Frosty Fusion®, Chocolate",
+    "imageId": "2701",
+    "slug": "peppermint-brownie-frosty-fusion-chocolate",
+    "calorieRange": "500-890 Cal",
+    "priceRange": "$$4.19 - $5.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43215",
+     "43218",
+     "43219"
+    ],
+    "defaultVariantId": "43215",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31972",
+    "name": "Cookie Dough Frosty Fusion®, Vanilla",
+    "imageId": "2508",
+    "slug": "cookie-dough-frosty-fusion-vanilla",
+    "calorieRange": "540-930 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43089",
+     "43090",
+     "43091"
+    ],
+    "defaultVariantId": "43089",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31973",
+    "name": "Cookie Dough Frosty Fusion®, Chocolate",
+    "imageId": "2509",
+    "slug": "cookie-dough-frosty-fusion-chocolate",
+    "calorieRange": "540-930 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43092",
+     "43093",
+     "43094"
+    ],
+    "defaultVariantId": "43092",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31759",
+    "name": "OREO® Brownie Vanilla Frosty Fusion™",
+    "imageId": "2189",
+    "slug": "oreo-brownie-vanilla-frosty-fusion-tm",
+    "calorieRange": "500-820 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42741",
+     "42742",
+     "42743"
+    ],
+    "defaultVariantId": "42741",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31755",
+    "name": "Caramel Crunch Vanilla Frosty Fusion™",
+    "imageId": "2187",
+    "slug": "caramel-crunch-vanilla-frosty-fusion-tm",
+    "calorieRange": "410-740 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42729",
+     "42730",
+     "42731"
+    ],
+    "defaultVariantId": "42729",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32070",
+    "name": "Peppermint Frosty Swirl®, Vanilla",
+    "imageId": "2698",
+    "slug": "peppermint-frosty-swirl-vanilla",
+    "calorieRange": "450-670 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43220",
+     "43222",
+     "43223"
+    ],
+    "defaultVariantId": "43220",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "32071",
+    "name": "Peppermint Frosty Swirl®, Chocolate",
+    "imageId": "2699",
+    "slug": "peppermint-frosty-swirl-chocolate",
+    "calorieRange": "450-670 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "43221",
+     "43224",
+     "43225"
+    ],
+    "defaultVariantId": "43221",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31778",
+    "name": "Brownie Batter Vanilla Frosty Swirl™",
+    "imageId": "2183",
+    "slug": "brownie-batter-vanilla-frosty-swirl-tm",
+    "calorieRange": "480-680 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42792",
+     "42793",
+     "42794"
+    ],
+    "defaultVariantId": "42792",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31779",
+    "name": "Strawberry Vanilla Frosty Swirl™",
+    "imageId": "2179",
+    "slug": "strawberry-vanilla-frosty-swirl-tm",
+    "calorieRange": "350-550 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42795",
+     "42796",
+     "42797"
+    ],
+    "defaultVariantId": "42795",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31780",
+    "name": "Caramel Vanilla Frosty Swirl™",
+    "imageId": "2181",
+    "slug": "caramel-vanilla-frosty-swirl-tm",
+    "calorieRange": "370-560 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42798",
+     "42801",
+     "42802"
+    ],
+    "defaultVariantId": "42798",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31760",
+    "name": "OREO® Brownie Chocolate Frosty Fusion™",
+    "imageId": "2190",
+    "slug": "oreo-brownie-chocolate-frosty-fusion-tm",
+    "calorieRange": "500-820 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42744",
+     "42745",
+     "42746"
+    ],
+    "defaultVariantId": "42744",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31756",
+    "name": "Caramel Crunch Chocolate Frosty Fusion™",
+    "imageId": "2188",
+    "slug": "caramel-crunch-chocolate-frosty-fusion-tm",
+    "calorieRange": "410-740 Cal",
+    "priceRange": "$$3.99 - $4.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42732",
+     "42734",
+     "42733"
+    ],
+    "defaultVariantId": "42732",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31781",
+    "name": "Brownie Batter Chocolate Frosty Swirl™",
+    "imageId": "2184",
+    "slug": "brownie-batter-chocolate-frosty-swirl-tm",
+    "calorieRange": "480-680 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42803",
+     "42804",
+     "42805"
+    ],
+    "defaultVariantId": "42803",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31782",
+    "name": "Strawberry Chocolate Frosty Swirl™",
+    "imageId": "2180",
+    "slug": "strawberry-chocolate-frosty-swirl-tm",
+    "calorieRange": "350-550 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42806",
+     "42807",
+     "42808"
+    ],
+    "defaultVariantId": "42806",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31783",
+    "name": "Caramel Chocolate Frosty Swirl™",
+    "imageId": "2182",
+    "slug": "caramel-chocolate-frosty-swirl-tm",
+    "calorieRange": "370-560 Cal",
+    "priceRange": "$$2.99 - $3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42809",
+     "42810",
+     "42811"
+    ],
+    "defaultVariantId": "42809",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   }
+  ]
+ },
+ "bakery": {
+  "url": "https://order.wendys.com/us/en/national/menu/bakery",
+  "retrievedAt": "2026-12-04T01:25:38.314Z",
+  "products": [
+   {
+    "id": "31601",
+    "name": "Cinnabon® Pull-Apart",
+    "imageId": "1982",
+    "slug": "cinnabon-pull-apart",
+    "calorieRange": "550 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42545"
+    ],
+    "defaultVariantId": "42545",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30058",
+    "name": "Chocolate Chunk Cookie",
+    "imageId": "451",
+    "slug": "chocolate-chunk-cookie",
+    "calorieRange": "330 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40177"
+    ],
+    "defaultVariantId": "40177",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30059",
+    "name": "Sugar Cookie",
+    "imageId": "453",
+    "slug": "sugar-cookie",
+    "calorieRange": "330 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40178"
+    ],
+    "defaultVariantId": "40178",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "wendys-kids-meal": {
+  "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal",
+  "retrievedAt": "2026-12-04T01:25:38.731Z",
+  "products": [
+   {
+    "id": "31653",
+    "name": "Kids' 4PC Nuggets",
+    "imageId": "185",
+    "slug": "kids-4pc-nuggets",
+    "calorieRange": "260-630 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 4.39,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40441"
+    ],
+    "defaultVariantId": "40441",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31020",
+    "name": "Kids' 4 PC. Spicy Nuggets",
+    "imageId": "953",
+    "slug": "kids-4-pc-spicy-nuggets",
+    "calorieRange": "260-640 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 4.39,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41617"
+    ],
+    "defaultVariantId": "41617",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31021",
+    "name": "Kids' Hamburger",
+    "imageId": "2288",
+    "slug": "kids-hamburger",
+    "calorieRange": "$undefined",
+    "priceRange": "$$3.99",
+    "basePrice": 3.99,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40643"
+    ],
+    "defaultVariantId": "40643",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31022",
+    "name": "Kids' Cheeseburger",
+    "imageId": "2289",
+    "slug": "kids-cheeseburger",
+    "calorieRange": "$undefined",
+    "priceRange": "$$4.29",
+    "basePrice": 4.29,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40644"
+    ],
+    "defaultVariantId": "40644",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31895",
+    "name": "Kids' 2 PC. Tenders",
+    "imageId": "2367",
+    "slug": "kids-2-pc-tenders",
+    "calorieRange": "$undefined",
+    "priceRange": "$$3.49",
+    "basePrice": 3.49,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42988"
+    ],
+    "defaultVariantId": "42988",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "everyday-value": {
+  "url": "https://order.wendys.com/us/en/national/menu/everyday-value",
+  "retrievedAt": "2026-12-04T01:25:39.062Z",
+  "products": [
+   {
+    "id": "30008",
+    "name": "Jr. Cheeseburger",
+    "imageId": "2259",
+    "slug": "jr-cheeseburger",
+    "calorieRange": "270 Cal",
+    "priceRange": "$$1.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40008"
+    ],
+    "defaultVariantId": "40008",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30007",
+    "name": "Jr. Cheeseburger Deluxe",
+    "imageId": "2261",
+    "slug": "jr-cheeseburger-deluxe",
+    "calorieRange": "270 Cal",
+    "priceRange": "$$2.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40007"
+    ],
+    "defaultVariantId": "40007",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30006",
+    "name": "Jr. Bacon Cheeseburger",
+    "imageId": "2260",
+    "slug": "jr-bacon-cheeseburger",
+    "calorieRange": "350 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40006"
+    ],
+    "defaultVariantId": "40006",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30005",
+    "name": "Double Stack™",
+    "imageId": "2262",
+    "slug": "double-stack-tm",
+    "calorieRange": "380 Cal",
+    "priceRange": "$$2.89",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40005"
+    ],
+    "defaultVariantId": "40005",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30847",
+    "name": "Bacon Double Stack™",
+    "imageId": "2258",
+    "slug": "bacon-double-stack-tm",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$3.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41423"
+    ],
+    "defaultVariantId": "41423",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30016",
+    "name": "Crispy Chicken Sandwich",
+    "imageId": "2264",
+    "slug": "crispy-chicken-sandwich",
+    "calorieRange": "340 Cal",
+    "priceRange": "$$2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40016"
+    ],
+    "defaultVariantId": "40016",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30374",
+    "name": "Crispy Chicken BLT",
+    "imageId": "2263",
+    "slug": "crispy-chicken-blt",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$2.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40660"
+    ],
+    "defaultVariantId": "40660",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30009",
+    "name": "Jr. Hamburger",
+    "imageId": "150",
+    "slug": "jr-hamburger",
+    "calorieRange": "230 Cal",
+    "priceRange": "$$1.59",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40009"
+    ],
+    "defaultVariantId": "40009",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "biggie-deals": {
+  "url": "https://order.wendys.com/us/en/national/menu/biggie-deals",
+  "retrievedAt": "2026-12-04T01:25:39.422Z",
+  "products": [
+   {
+    "id": "31936",
+    "name": "Biggie Bites",
+    "imageId": "2422",
+    "slug": "biggie-bites",
+    "calorieRange": "$undefined",
+    "priceRange": "$$4.00",
+    "basePrice": 4,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42841",
+     "42840",
+     "42839",
+     "42843",
+     "42859",
+     "42844",
+     "43038",
+     "43037",
+     "43036",
+     "42846",
+     "42847",
+     "42848",
+     "42849",
+     "42850",
+     "42851",
+     "42858",
+     "42856",
+     "42852",
+     "42854"
+    ],
+    "defaultVariantId": "42839",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "31807",
+    "name": "Jr. Cheeseburger Biggie Bag®",
+    "imageId": "2290",
+    "slug": "jr-cheeseburger-biggie-bag",
+    "calorieRange": "$undefined",
+    "priceRange": "$$5.00",
+    "basePrice": 5,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40008"
+    ],
+    "defaultVariantId": "40008",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31933",
+    "name": "Crispy Chicken Biggie Bag®",
+    "imageId": "1763",
+    "slug": "crispy-chicken-biggie-bag",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.00",
+    "basePrice": 6,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40016"
+    ],
+    "defaultVariantId": "40016",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31935",
+    "name": "Double Stack™ Biggie Bag®",
+    "imageId": "1762",
+    "slug": "double-stack-tm-biggie-bag",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.00",
+    "basePrice": 6,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40005"
+    ],
+    "defaultVariantId": "40005",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31934",
+    "name": "Jr. Bacon Cheeseburger Biggie Bag®",
+    "imageId": "1761",
+    "slug": "jr-bacon-cheeseburger-biggie-bag",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.00",
+    "basePrice": 6,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40006"
+    ],
+    "defaultVariantId": "40006",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31932",
+    "name": "Biggie Bundle",
+    "imageId": "2423",
+    "slug": "biggie-bundle",
+    "calorieRange": "$undefined",
+    "priceRange": "$$8.00",
+    "basePrice": 8,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42840",
+     "42842",
+     "42839",
+     "42841"
+    ],
+    "defaultVariantId": "42841",
+    "dayparts": [
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "FLAVOR"
+   }
+  ]
+ },
+ "breakfast-combos": {
+  "url": "https://order.wendys.com/us/en/national/menu/breakfast-combos",
+  "retrievedAt": "2026-12-04T01:25:39.891Z",
+  "products": [
+   {
+    "id": "31616",
+    "name": "Maple Bacon Chicken Croissant Combo",
+    "imageId": "835",
+    "slug": "maple-bacon-chicken-croissant-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.69",
+    "basePrice": 6.69,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42555"
+    ],
+    "defaultVariantId": "42555",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31038",
+    "name": "Sausage, Egg & Swiss Croissant Combo",
+    "imageId": "836",
+    "slug": "sausage-egg-swiss-croissant-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.19",
+    "basePrice": 6.19,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41426"
+    ],
+    "defaultVariantId": "41426",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31039",
+    "name": "Bacon, Egg & Swiss Croissant Combo",
+    "imageId": "837",
+    "slug": "bacon-egg-swiss-croissant-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.19",
+    "basePrice": 6.19,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41425"
+    ],
+    "defaultVariantId": "41425",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31598",
+    "name": "Breakfast Burrito, Bacon Combo",
+    "imageId": "1980",
+    "slug": "breakfast-burrito-bacon-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.59",
+    "basePrice": 6.59,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42540"
+    ],
+    "defaultVariantId": "42540",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31647",
+    "name": "Breakfast Burrito, Sausage Combo",
+    "imageId": "2054",
+    "slug": "breakfast-burrito-sausage-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.59",
+    "basePrice": 6.59,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42573"
+    ],
+    "defaultVariantId": "42573",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31615",
+    "name": "Honey Buddy Chicken Biscuit Combo",
+    "imageId": "838",
+    "slug": "honey-buddy-chicken-biscuit-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$5.99",
+    "basePrice": 5.99,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42556"
+    ],
+    "defaultVariantId": "42556",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31041",
+    "name": "Sausage, Egg & Cheese Biscuit Combo",
+    "imageId": "839",
+    "slug": "sausage-egg-cheese-biscuit-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$5.89",
+    "basePrice": 5.89,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41168"
+    ],
+    "defaultVariantId": "41168",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31042",
+    "name": "Bacon, Egg & Cheese Biscuit Combo",
+    "imageId": "840",
+    "slug": "bacon-egg-cheese-biscuit-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$5.89",
+    "basePrice": 5.89,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41167"
+    ],
+    "defaultVariantId": "41167",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31524",
+    "name": "Egg & Cheese Biscuit Combo",
+    "imageId": "1827",
+    "slug": "egg-cheese-biscuit-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$5.19",
+    "basePrice": 5.19,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42392"
+    ],
+    "defaultVariantId": "42392",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31043",
+    "name": "Breakfast Baconator® Combo",
+    "imageId": "2279",
+    "slug": "breakfast-baconator-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.69",
+    "basePrice": 6.69,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41430"
+    ],
+    "defaultVariantId": "41430",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31445",
+    "name": "Homestyle French Toast Sticks, 6 PC Combo",
+    "imageId": "1705",
+    "slug": "homestyle-french-toast-sticks-6-pc-combo",
+    "calorieRange": "$undefined",
+    "priceRange": "$$6.19",
+    "basePrice": 6.19,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42227"
+    ],
+    "defaultVariantId": "42227",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "croissants": {
+  "url": "https://order.wendys.com/us/en/national/menu/croissants",
+  "retrievedAt": "2026-12-04T01:25:40.307Z",
+  "products": [
+   {
+    "id": "31613",
+    "name": "Maple Bacon Chicken Croissant",
+    "imageId": "823",
+    "slug": "maple-bacon-chicken-croissant",
+    "calorieRange": "540 Cal",
+    "priceRange": "$$4.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42555"
+    ],
+    "defaultVariantId": "42555",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30856",
+    "name": "Sausage, Egg & Swiss Croissant ",
+    "imageId": "824",
+    "slug": "sausage-egg-swiss-croissant",
+    "calorieRange": "590 Cal",
+    "priceRange": "$$3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41426"
+    ],
+    "defaultVariantId": "41426",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30855",
+    "name": "Bacon, Egg & Swiss Croissant ",
+    "imageId": "825",
+    "slug": "bacon-egg-swiss-croissant",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41425"
+    ],
+    "defaultVariantId": "41425",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "biscuits": {
+  "url": "https://order.wendys.com/us/en/national/menu/biscuits",
+  "retrievedAt": "2026-12-04T01:25:40.738Z",
+  "products": [
+   {
+    "id": "30702",
+    "name": "Sausage, Egg & Cheese Biscuit",
+    "imageId": "439",
+    "slug": "sausage-egg-cheese-biscuit",
+    "calorieRange": "590 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41168"
+    ],
+    "defaultVariantId": "41168",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30701",
+    "name": "Bacon, Egg & Cheese Biscuit",
+    "imageId": "438",
+    "slug": "bacon-egg-cheese-biscuit",
+    "calorieRange": "420 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41167"
+    ],
+    "defaultVariantId": "41167",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31523",
+    "name": "Egg & Cheese Biscuit",
+    "imageId": "1685",
+    "slug": "egg-cheese-biscuit",
+    "calorieRange": "370 Cal",
+    "priceRange": "$$2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42392"
+    ],
+    "defaultVariantId": "42392",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31614",
+    "name": "Honey Buddy Chicken Biscuit",
+    "imageId": "440",
+    "slug": "honey-buddy-chicken-biscuit",
+    "calorieRange": "490 Cal",
+    "priceRange": "$$3.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42556"
+    ],
+    "defaultVariantId": "42556",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30862",
+    "name": "Honey Butter Biscuit",
+    "imageId": "827",
+    "slug": "honey-butter-biscuit",
+    "calorieRange": "330 Cal",
+    "priceRange": "$$1.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41432"
+    ],
+    "defaultVariantId": "41432",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30700",
+    "name": "Sausage Gravy & Biscuit",
+    "imageId": "437",
+    "slug": "sausage-gravy-biscuit",
+    "calorieRange": "410 Cal",
+    "priceRange": "$$2.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41166"
+    ],
+    "defaultVariantId": "41166",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30711",
+    "name": "Sausage Biscuit",
+    "imageId": "448",
+    "slug": "sausage-biscuit",
+    "calorieRange": "470 Cal",
+    "priceRange": "$$1.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41179"
+    ],
+    "defaultVariantId": "41179",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "classics": {
+  "url": "https://order.wendys.com/us/en/national/menu/classics",
+  "retrievedAt": "2026-12-04T01:25:41.690Z",
+  "products": [
+   {
+    "id": "30860",
+    "name": "Breakfast Baconator®",
+    "imageId": "2256",
+    "slug": "breakfast-baconator",
+    "calorieRange": "630 Cal",
+    "priceRange": "$$4.49",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41430"
+    ],
+    "defaultVariantId": "41430",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31443",
+    "name": "Homestyle French Toast Sticks, 4 PC",
+    "imageId": "1712",
+    "slug": "homestyle-french-toast-sticks-4-pc",
+    "calorieRange": "460 Cal",
+    "priceRange": "$$2.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42226"
+    ],
+    "defaultVariantId": "42226",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31444",
+    "name": "Homestyle French Toast Sticks, 6 PC",
+    "imageId": "1713",
+    "slug": "homestyle-french-toast-sticks-6-pc",
+    "calorieRange": "630 Cal",
+    "priceRange": "$$3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42227"
+    ],
+    "defaultVariantId": "42227",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "breakfast-burrito": {
+  "url": "https://order.wendys.com/us/en/national/menu/breakfast-burrito",
+  "retrievedAt": "2026-12-04T01:25:42.357Z",
+  "products": [
+   {
+    "id": "31599",
+    "name": "Breakfast Burrito, Bacon",
+    "imageId": "1979",
+    "slug": "breakfast-burrito-bacon",
+    "calorieRange": "700 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42540"
+    ],
+    "defaultVariantId": "42540",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31644",
+    "name": "Breakfast Burrito, Sausage",
+    "imageId": "2053",
+    "slug": "breakfast-burrito-sausage",
+    "calorieRange": "820 Cal",
+    "priceRange": "$$4.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42573"
+    ],
+    "defaultVariantId": "42573",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "sides-and-sweets": {
+  "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets",
+  "retrievedAt": "2026-12-04T01:25:42.777Z",
+  "products": [
+   {
+    "id": "31601",
+    "name": "Cinnabon® Pull-Apart",
+    "imageId": "1982",
+    "slug": "cinnabon-pull-apart",
+    "calorieRange": "550 Cal",
+    "priceRange": "$$3.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42545"
+    ],
+    "defaultVariantId": "42545",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31443",
+    "name": "Homestyle French Toast Sticks, 4 PC",
+    "imageId": "1712",
+    "slug": "homestyle-french-toast-sticks-4-pc",
+    "calorieRange": "460 Cal",
+    "priceRange": "$$2.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42226"
+    ],
+    "defaultVariantId": "42226",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31444",
+    "name": "Homestyle French Toast Sticks, 6 PC",
+    "imageId": "1713",
+    "slug": "homestyle-french-toast-sticks-6-pc",
+    "calorieRange": "630 Cal",
+    "priceRange": "$$3.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42227"
+    ],
+    "defaultVariantId": "42227",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30709",
+    "name": "Seasoned Potatoes",
+    "imageId": "446",
+    "slug": "seasoned-potatoes",
+    "calorieRange": "280-510 Cal",
+    "priceRange": "$$1.59 - $2.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41175",
+     "41176",
+     "41177"
+    ],
+    "defaultVariantId": "41175",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "SIZE"
+   },
+   {
+    "id": "30515",
+    "name": "Apple Bites",
+    "imageId": "449",
+    "slug": "apple-bites",
+    "calorieRange": "35 Cal",
+    "priceRange": "$$0.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "40808"
+    ],
+    "defaultVariantId": "40808",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30862",
+    "name": "Honey Butter Biscuit",
+    "imageId": "827",
+    "slug": "honey-butter-biscuit",
+    "calorieRange": "330 Cal",
+    "priceRange": "$$1.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41432"
+    ],
+    "defaultVariantId": "41432",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30711",
+    "name": "Sausage Biscuit",
+    "imageId": "448",
+    "slug": "sausage-biscuit",
+    "calorieRange": "470 Cal",
+    "priceRange": "$$1.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41179"
+    ],
+    "defaultVariantId": "41179",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30861",
+    "name": "Simply Orange® Juice",
+    "imageId": "829",
+    "slug": "simply-orange-juice",
+    "calorieRange": "160 Cal",
+    "priceRange": "$$2.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41431"
+    ],
+    "defaultVariantId": "41431",
+    "dayparts": [
+     "BREAKFAST",
+     "LUNCH"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ },
+ "breakfast-meal-deals": {
+  "url": "https://order.wendys.com/us/en/national/menu/breakfast-meal-deals",
+  "retrievedAt": "2026-12-04T01:25:43.214Z",
+  "products": [
+   {
+    "id": "31472",
+    "name": "Breakfast Biggie Bundles",
+    "imageId": "1747",
+    "slug": "breakfast-biggie-bundles",
+    "calorieRange": "$undefined",
+    "priceRange": "$$3.00",
+    "basePrice": 3,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": true,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41179",
+     "42178",
+     "42332",
+     "42392"
+    ],
+    "defaultVariantId": "41179",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "SIZE"
+   }
+  ]
+ },
+ "breakfast-biggie-deals": {
+  "url": "https://order.wendys.com/us/en/national/menu/breakfast-biggie-deals",
+  "retrievedAt": "2026-12-04T01:25:43.693Z",
+  "products": [
+   {
+    "id": "30711",
+    "name": "Sausage Biscuit",
+    "imageId": "448",
+    "slug": "sausage-biscuit",
+    "calorieRange": "470 Cal",
+    "priceRange": "$$1.79",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41179"
+    ],
+    "defaultVariantId": "41179",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31523",
+    "name": "Egg & Cheese Biscuit",
+    "imageId": "1685",
+    "slug": "egg-cheese-biscuit",
+    "calorieRange": "370 Cal",
+    "priceRange": "$$2.99",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42392"
+    ],
+    "defaultVariantId": "42392",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30862",
+    "name": "Honey Butter Biscuit",
+    "imageId": "827",
+    "slug": "honey-butter-biscuit",
+    "calorieRange": "330 Cal",
+    "priceRange": "$$1.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41432"
+    ],
+    "defaultVariantId": "41432",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "30700",
+    "name": "Sausage Gravy & Biscuit",
+    "imageId": "437",
+    "slug": "sausage-gravy-biscuit",
+    "calorieRange": "410 Cal",
+    "priceRange": "$$2.39",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "41166"
+    ],
+    "defaultVariantId": "41166",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   },
+   {
+    "id": "31443",
+    "name": "Homestyle French Toast Sticks, 4 PC",
+    "imageId": "1712",
+    "slug": "homestyle-french-toast-sticks-4-pc",
+    "calorieRange": "460 Cal",
+    "priceRange": "$$2.69",
+    "basePrice": 0,
+    "comboPriceIncrement": "$undefined",
+    "isLimitedTimeOffer": false,
+    "isCombo": false,
+    "isFreestyle": false,
+    "hasRequiredModifiers": false,
+    "availableVariantIds": [
+     "42226"
+    ],
+    "defaultVariantId": "42226",
+    "dayparts": [
+     "BREAKFAST"
+    ],
+    "variantSelectionStyle": "NONE"
+   }
+  ]
+ }
+}
