@@ -36,6 +36,24 @@
       "retrievedAt": "2026-12-03",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "bk": {
+      "path": "/restaurants/bk/brand/logo.svg",
+      "sourcePath": "/restaurants/bk/brand/logo-source.svg",
+      "sourceUrl": "https://www.bk.com/",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Burger King Logo. Navigate to Home\"), class and style removed",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "canes": {
+      "path": "/restaurants/canes/brand/logo.svg",
+      "sourcePath": "/restaurants/canes/brand/logo-source.png",
+      "sourceUrl": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+      "sourceLocator": "Site header logo image (\"Raising Cane's Logo\") on https://www.raisingcanes.com/home/, 1000 × 1000 PNG with alpha",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }
