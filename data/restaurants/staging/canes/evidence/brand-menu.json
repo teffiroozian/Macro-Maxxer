@@ -1,0 +1,41 @@
+{
+ "url": "https://www.raisingcanes.com/menu/",
+ "retrievedAt": "2026-12-05T08:05:00Z",
+ "how": "raisingcanes.com/menu read in a real browser (the site answers scripted clients with 403). The page's calorie text per item, as printed. Its links: 'PDF of Allergen And Nutritional Information' -> raisingcanes.com/allergens (the PDF), 'PDF of Menu' -> raisingcanes.com/full-menu, 'Order Now' -> order.raisingcanes.com.",
+ "sections": [
+  { "name": "Combos", "items": [
+   { "name": "The Box Combo®", "contents": "4 Chicken Fingers, Crinkle-Cut Fries, One Cane’s Sauce®, Texas Toast, Coleslaw, Regular Fountain Drink/Tea (22 oz.)", "calories": "1290 - 1720 Cal" },
+   { "name": "The Caniac™ Combo", "contents": "6 Chicken Fingers, Crinkle-Cut Fries, 2 Cane’s Sauce®, Texas Toast, Coleslaw, Large Fountain Drink/Tea (32 oz.)", "calories": "1840 - 2470 Cal" },
+   { "name": "The 3 Finger Combo®", "contents": "3 Chicken Fingers, Crinkle-Cut Fries, One Cane’s Sauce®, Texas Toast, Regular Fountain Drink/Tea (22 oz.)", "calories": "1050 - 1480 Cal" },
+   { "name": "The Sandwich Combo", "contents": "3 Chicken Fingers, Cane’s Sauce®, Lettuce, Toasted Bun, Crinkle-Cut Fries, Regular Fountain Drink/Tea (22 oz.)", "calories": "1140 - 1570 Cal" },
+   { "name": "The Kids Combo", "contents": "2 Chicken Fingers, Crinkle-Cut Fries, One Cane’s Sauce®, Kids Size Drink (12 oz.)", "calories": "650 - 880 Cal" } ] },
+  { "name": "Tailgates™", "items": [
+   { "name": "25-Finger Tailgate™", "contents": "Feeds 6 to 8 people. Includes 8 Cane’s Sauce®", "calories": "190 Cal/1.5 oz. Sauce; 130 Cal/Chicken Finger" },
+   { "name": "50-Finger Tailgate™", "contents": "Feeds 13 to 15 people. Includes 16 Cane’s Sauce®", "calories": "190 Cal/1.5 oz. Sauce; 130 Cal/Chicken Finger" },
+   { "name": "75-Finger Tailgate™", "contents": "Feeds 20 to 22 people. Includes 25 Cane’s Sauce®", "calories": "190 Cal/1.5 oz. Sauce; 130 Cal/Chicken Finger" },
+   { "name": "100-Finger Tailgate™", "contents": "Feeds 27 to 29 people. Includes 33 Cane’s Sauce®", "calories": "190 Cal/1.5 oz. Sauce; 130 Cal/Chicken Finger" } ] },
+  { "name": "Extras", "items": [
+   { "name": "Chicken Finger", "calories": "130 Cal per finger" },
+   { "name": "Crinkle-Cut Fries", "calories": "400 Cal per serving" },
+   { "name": "Cane's Sauce®", "calories": "190 Cal per serving" },
+   { "name": "Texas Toast", "calories": "150 Cal per slice" },
+   { "name": "Coleslaw", "calories": "100 Cal per serving" },
+   { "name": "Sandwich", "calories": "780 Cal per sandwich" } ] },
+  { "name": "Drinks", "items": [
+   { "name": "Lemonade", "calories": "290 Cal per 22 fl. oz.", "note": "Freshly-squeezed daily. (Costs extra with any combo)" },
+   { "name": "Sweet Tea", "calories": "230 Cal per 22 fl. oz." },
+   { "name": "Unsweet Tea", "calories": "0 Cal per 22 fl. oz." },
+   { "name": "Half Tea / Half Lemonade", "calories": "260 Cal per 22 fl. oz.", "note": "(Costs extra with any combo)" },
+   { "name": "Fountain Drink", "calories": "0 - 430 Cal per 22 fl. oz. (Coca-Cola Products)" },
+   { "name": "Jug Lemonade", "calories": "1750 Cal per 1 gallon" },
+   { "name": "Jug Sweet Tea", "calories": "1380 Cal per 1 gallon" },
+   { "name": "Jug Unsweet Tea", "calories": "0 Cal per 1 gallon" } ] }
+ ],
+ "allergensPage": {
+  "url": "https://www.raisingcanes.com/allergens/",
+  "embeds": [
+   "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+   "https://raisingcanes.cdn.prismic.io/raisingcanes/dXjp_GvmkJvHn6tK_AllergenNutritionInfo_ALL-SPANISH_DIGITAL_8.26.pdf"
+  ]
+ }
+}

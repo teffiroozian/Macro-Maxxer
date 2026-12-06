@@ -1,0 +1,5740 @@
+{
+  "restaurant": "canes",
+  "generatedAt": "2026-12-06T03:49:43.538Z",
+  "evidenceRetrievedAt": {
+    "pdf": "2026-12-05T08:34:12.093Z",
+    "orderSite": "2026-12-05T08:12:00Z",
+    "brandMenu": "2026-12-05T08:05:00Z"
+  },
+  "sampledStore": {
+    "id": 123418,
+    "name": "Raising Cane's® #1",
+    "extref": "0001",
+    "streetaddress": "3313 Highland Road",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "handoff": "pickup"
+  },
+  "sources": [
+    {
+      "id": "canes-order-site",
+      "level": "L2",
+      "what": "order.raisingcanes.com store menu and product pages: menu, sizes, combo contents, options, calories",
+      "url": "https://order.raisingcanes.com/location/raising-canes-1/menu"
+    },
+    {
+      "id": "canes-pdf-2026-08",
+      "level": "L1",
+      "what": "Raising Cane's Allergen & Nutritional Information (WEB), August 2026",
+      "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf"
+    },
+    {
+      "id": "canes-brand-menu",
+      "level": "cross-check",
+      "what": "raisingcanes.com/menu",
+      "url": "https://www.raisingcanes.com/menu/"
+    }
+  ],
+  "score": {
+    "full": 55,
+    "partial": 0,
+    "calories-only": 0,
+    "none": 0,
+    "items": 24,
+    "sizes": 55,
+    "combos": 5,
+    "tailgates": 6,
+    "bundles": 11,
+    "hiddenCalculatedParts": 2,
+    "ingredientRecords": 4,
+    "itemsWithEdits": 1
+  },
+  "checks": {
+    "siteVsPdf": {
+      "agree": 31,
+      "siteKept": 8,
+      "conflict": 15,
+      "siteOnly": 1
+    },
+    "derived": [
+      {
+        "name": "Combo Fries",
+        "from": "3 Finger Combo",
+        "calories": 320,
+        "check": "Box Combo",
+        "checkCalories": 320,
+        "result": "match",
+        "protein": [
+          6,
+          7
+        ],
+        "carbs": [
+          40,
+          40
+        ],
+        "totalFat": [
+          17.5,
+          17.5
+        ]
+      },
+      {
+        "name": "Combo Fries",
+        "from": "3 Finger Combo",
+        "calories": 320,
+        "check": "Sandwich Combo",
+        "checkCalories": 320,
+        "result": "match",
+        "protein": [
+          6,
+          5
+        ],
+        "carbs": [
+          40,
+          41
+        ],
+        "totalFat": [
+          17.5,
+          16
+        ]
+      }
+    ],
+    "bundleVsSource": [
+      {
+        "name": "The Box Combo",
+        "food": 1280,
+        "pdf": 1270,
+        "site": 1290,
+        "vsPdf": "match",
+        "vsSite": "match"
+      },
+      {
+        "name": "The 3 Finger Combo",
+        "food": 1050,
+        "pdf": 1050,
+        "site": 1050,
+        "vsPdf": "match",
+        "vsSite": "match"
+      },
+      {
+        "name": "The Caniac Combo",
+        "food": 1830,
+        "pdf": 1810,
+        "site": 1840,
+        "vsPdf": "close",
+        "vsSite": "match"
+      },
+      {
+        "name": "The Sandwich Combo",
+        "food": 1130,
+        "pdf": 1130,
+        "site": 1140,
+        "vsPdf": "match",
+        "vsSite": "match"
+      },
+      {
+        "name": "The Kids Combo",
+        "food": 640,
+        "pdf": 640,
+        "site": 650,
+        "vsPdf": "match",
+        "vsSite": "match"
+      },
+      {
+        "name": "25-Finger Tailgate",
+        "food": 4770,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      },
+      {
+        "name": "50-Finger Tailgate",
+        "food": 9540,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      },
+      {
+        "name": "75-Finger Tailgate",
+        "food": 14500,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      },
+      {
+        "name": "100-Finger Tailgate",
+        "food": 19270,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      },
+      {
+        "name": "200-Finger Tailgate",
+        "food": 38540,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      },
+      {
+        "name": "300-Finger Tailgate",
+        "food": 57810,
+        "pdf": null,
+        "site": null,
+        "vsPdf": "—",
+        "vsSite": "—"
+      }
+    ],
+    "brandMenu": [
+      {
+        "brand": "The Box Combo®",
+        "printed": 1290,
+        "ours": 1280,
+        "what": "The Box Combo without a drink",
+        "result": "match"
+      },
+      {
+        "brand": "The Caniac™ Combo",
+        "printed": 1840,
+        "ours": 1830,
+        "what": "The Caniac Combo without a drink",
+        "result": "match"
+      },
+      {
+        "brand": "The 3 Finger Combo®",
+        "printed": 1050,
+        "ours": 1050,
+        "what": "The 3 Finger Combo without a drink",
+        "result": "match"
+      },
+      {
+        "brand": "The Sandwich Combo",
+        "printed": 1140,
+        "ours": 1130,
+        "what": "The Sandwich Combo without a drink",
+        "result": "match"
+      },
+      {
+        "brand": "The Kids Combo",
+        "printed": 650,
+        "ours": 640,
+        "what": "The Kids Combo without a drink",
+        "result": "match"
+      },
+      {
+        "brand": "Chicken Finger",
+        "printed": 130,
+        "ours": 130,
+        "what": "Chicken Finger",
+        "result": "match"
+      },
+      {
+        "brand": "Crinkle-Cut Fries",
+        "printed": 400,
+        "ours": 420,
+        "what": "Crinkle-Cut Fries",
+        "result": "close"
+      },
+      {
+        "brand": "Cane's Sauce®",
+        "printed": 190,
+        "ours": 190,
+        "what": "Cane's Sauce",
+        "result": "match"
+      },
+      {
+        "brand": "Texas Toast",
+        "printed": 150,
+        "ours": 150,
+        "what": "Texas Toast",
+        "result": "match"
+      },
+      {
+        "brand": "Coleslaw",
+        "printed": 100,
+        "ours": 100,
+        "what": "Coleslaw",
+        "result": "match"
+      },
+      {
+        "brand": "Sandwich",
+        "printed": 780,
+        "ours": 810,
+        "what": "Chicken Sandwich",
+        "result": "close"
+      },
+      {
+        "brand": "Lemonade",
+        "printed": 290,
+        "ours": 290,
+        "what": "Lemonade (Regular)",
+        "result": "match"
+      },
+      {
+        "brand": "Sweet Tea",
+        "printed": 230,
+        "ours": 230,
+        "what": "Sweet Tea (Regular)",
+        "result": "match"
+      },
+      {
+        "brand": "Unsweet Tea",
+        "printed": 0,
+        "ours": 0,
+        "what": "Unsweet Tea (Regular)",
+        "result": "match"
+      },
+      {
+        "brand": "Half Tea / Half Lemonade",
+        "printed": 260,
+        "ours": 260,
+        "what": "Half Sweet Tea / Half Lemonade (Regular)",
+        "result": "match"
+      },
+      {
+        "brand": "Jug Lemonade",
+        "printed": 1750,
+        "ours": 1750,
+        "what": "Lemonade (Gallon Jug)",
+        "result": "match"
+      },
+      {
+        "brand": "Jug Sweet Tea",
+        "printed": 1380,
+        "ours": 1380,
+        "what": "Sweet Tea (Gallon Jug)",
+        "result": "match"
+      },
+      {
+        "brand": "Jug Unsweet Tea",
+        "printed": 0,
+        "ours": 0,
+        "what": "Unsweet Tea (Gallon Jug)",
+        "result": "match"
+      }
+    ],
+    "light": {
+      "published": 0,
+      "calculated": [],
+      "held": []
+    },
+    "extra": {
+      "published": 1,
+      "held": []
+    },
+    "includedOver": [],
+    "builtIn": [],
+    "appErrors": []
+  },
+  "conflicts": [
+    {
+      "item": "Coca-Cola (Kids)",
+      "pdf": 150,
+      "site": 230,
+      "gap": 80,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Coca-Cola (Regular)",
+      "pdf": 280,
+      "site": 430,
+      "gap": 150,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Coca-Cola (Large)",
+      "pdf": 410,
+      "site": 630,
+      "gap": 220,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Sprite (Kids)",
+      "pdf": 140,
+      "site": 230,
+      "gap": 90,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Sprite (Regular)",
+      "pdf": 260,
+      "site": 430,
+      "gap": 170,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Sprite (Large)",
+      "pdf": 380,
+      "site": 630,
+      "gap": 250,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Barq's Root Beer (Kids)",
+      "pdf": 150,
+      "site": 230,
+      "gap": 80,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Barq's Root Beer (Regular)",
+      "pdf": 280,
+      "site": 430,
+      "gap": 150,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Barq's Root Beer (Large)",
+      "pdf": 410,
+      "site": 630,
+      "gap": 220,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Fanta Orange (Kids)",
+      "pdf": 150,
+      "site": 230,
+      "gap": 80,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Fanta Orange (Regular)",
+      "pdf": 280,
+      "site": 430,
+      "gap": 150,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Fanta Orange (Large)",
+      "pdf": 410,
+      "site": 630,
+      "gap": 220,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Hi-C Fruit Punch (Kids)",
+      "pdf": 160,
+      "site": 230,
+      "gap": 70,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Hi-C Fruit Punch (Regular)",
+      "pdf": 300,
+      "site": 430,
+      "gap": 130,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    },
+    {
+      "item": "Hi-C Fruit Punch (Large)",
+      "pdf": 430,
+      "site": 630,
+      "gap": 200,
+      "kept": "pdf",
+      "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+    }
+  ],
+  "siteKept": [
+    {
+      "item": "Coleslaw (Regular)",
+      "pdf": 90,
+      "site": 100,
+      "result": "match"
+    },
+    {
+      "item": "Lemonade (Gallon Jug)",
+      "pdf": 1700,
+      "site": 1750,
+      "result": "close"
+    },
+    {
+      "item": "Sweet Tea (Gallon Jug)",
+      "pdf": 1360,
+      "site": 1380,
+      "result": "close"
+    },
+    {
+      "item": "Half Sweet Tea / Half Unsweet Tea (Kids)",
+      "pdf": 60,
+      "site": 65,
+      "result": "match"
+    },
+    {
+      "item": "Half Sweet Tea / Half Lemonade (Large)",
+      "pdf": 380,
+      "site": 370,
+      "result": "match"
+    },
+    {
+      "item": "Half Unsweet Tea / Half Lemonade (Kids)",
+      "pdf": 80,
+      "site": 75,
+      "result": "match"
+    },
+    {
+      "item": "Half Unsweet Tea / Half Lemonade (Regular)",
+      "pdf": 150,
+      "site": 140,
+      "result": "match"
+    },
+    {
+      "item": "Half Unsweet Tea / Half Lemonade (Large)",
+      "pdf": 210,
+      "site": 200,
+      "result": "match"
+    }
+  ],
+  "siteOnly": [
+    {
+      "item": "Bottled Water (16.9 oz)",
+      "site": 0
+    }
+  ],
+  "pdfOnly": [
+    {
+      "name": "Box Combo - The Posty Way",
+      "section": "COMBINATION MEALS",
+      "calories": 1730,
+      "why": "a limited combo (51 oz serving) not on this store's ordering menu"
+    },
+    {
+      "name": "Kid’s Combo (Louisville, KY)",
+      "section": "COMBINATION MEALS",
+      "calories": 600,
+      "why": "the Louisville, KY version of the Kids Combo; the sampled store is in Baton Rouge"
+    },
+    {
+      "name": "Kid’s Combo (Maryland)",
+      "section": "COMBINATION MEALS",
+      "calories": 400,
+      "why": "the Maryland version of the Kids Combo; the sampled store is in Baton Rouge"
+    },
+    {
+      "name": "Coca-Cola Cherry - Kid's",
+      "section": "DRINKS",
+      "calories": 160,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Coca-Cola Cherry - Regular",
+      "section": "DRINKS",
+      "calories": 290,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Coca-Cola Cherry - Large",
+      "section": "DRINKS",
+      "calories": 430,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Mountain Dew - Kid's",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Mountain Dew - Regular",
+      "section": "DRINKS",
+      "calories": 10,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Mountain Dew - Large",
+      "section": "DRINKS",
+      "calories": 10,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Pepsi - Kid's",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Pepsi - Regular",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Diet Pepsi - Large",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Fanta Fruit Punch - Kid's",
+      "section": "DRINKS",
+      "calories": 230,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Fanta Fruit Punch - Regular",
+      "section": "DRINKS",
+      "calories": 430,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Fanta Fruit Punch - Large",
+      "section": "DRINKS",
+      "calories": 630,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Gatorade Fruit Punch - Kid’s",
+      "section": "DRINKS",
+      "calories": 80,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Gatorade Fruit Punch - Regular",
+      "section": "DRINKS",
+      "calories": 150,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Gatorade Fruit Punch - Large",
+      "section": "DRINKS",
+      "calories": 220,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mello Yello - Kid's",
+      "section": "DRINKS",
+      "calories": 160,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mello Yello - Regular",
+      "section": "DRINKS",
+      "calories": 300,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mello Yello - Large",
+      "section": "DRINKS",
+      "calories": 440,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mountain Dew - Kid’s",
+      "section": "DRINKS",
+      "calories": 170,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mountain Dew - Regular",
+      "section": "DRINKS",
+      "calories": 310,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mountain Dew - Large",
+      "section": "DRINKS",
+      "calories": 450,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mug Root Beer - Kid’s",
+      "section": "DRINKS",
+      "calories": 140,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mug Root Beer - Regular",
+      "section": "DRINKS",
+      "calories": 260,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Mug Root Beer - Large",
+      "section": "DRINKS",
+      "calories": 380,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Orange Crush - Kid’s",
+      "section": "DRINKS",
+      "calories": 160,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Orange Crush - Regular",
+      "section": "DRINKS",
+      "calories": 300,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Orange Crush - Large",
+      "section": "DRINKS",
+      "calories": 440,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi - Kid’s",
+      "section": "DRINKS",
+      "calories": 150,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi - Regular",
+      "section": "DRINKS",
+      "calories": 280,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi - Large",
+      "section": "DRINKS",
+      "calories": 410,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi Zero - Kid's",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi Zero - Regular",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pepsi Zero - Large",
+      "section": "DRINKS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pibb Xtra - Kid's",
+      "section": "DRINKS",
+      "calories": 140,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pibb Xtra - Regular",
+      "section": "DRINKS",
+      "calories": 260,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Pibb Xtra - Large",
+      "section": "DRINKS",
+      "calories": 380,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Powerade Mtn Berry Blast - Kid's",
+      "section": "DRINKS",
+      "calories": 90,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Powerade Mtn Berry Blast - Regular",
+      "section": "DRINKS",
+      "calories": 160,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Powerade Mtn Berry Blast - Large",
+      "section": "DRINKS",
+      "calories": 230,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Starry - Kid’s",
+      "section": "DRINKS",
+      "calories": 150,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Starry - Regular",
+      "section": "DRINKS",
+      "calories": 270,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Starry - Large",
+      "section": "DRINKS",
+      "calories": 390,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Tropicana Fruit Punch - Kid's",
+      "section": "DRINKS",
+      "calories": 170,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Tropicana Fruit Punch - Regular",
+      "section": "DRINKS",
+      "calories": 310,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Tropicana Fruit Punch - Large",
+      "section": "DRINKS",
+      "calories": 450,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Honey Mustard",
+      "section": "CONDIMENTS",
+      "calories": 140,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Louisiana Hot Sauce Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Kraft Mayonnaise Packet",
+      "section": "CONDIMENTS",
+      "calories": 90,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Sugar Packet",
+      "section": "CONDIMENTS",
+      "calories": 10,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Splenda Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Equal Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Sweet 'N Low Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Iodized Salt Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Black Pepper Packet",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "not sold at the sampled store (not on its order.raisingcanes.com menu)"
+    },
+    {
+      "name": "Lemon Wedge",
+      "section": "CONDIMENTS",
+      "calories": 0,
+      "why": "a garnish, not sold"
+    }
+  ],
+  "bundleTotals": [
+    {
+      "name": "The Box Combo",
+      "calories": 1560,
+      "food": 1280,
+      "picks": [
+        "4 x Chicken Finger 130",
+        "Cane's Sauce 190",
+        "Combo Fries 320",
+        "Texas Toast 150",
+        "Coleslaw 100",
+        "Coca-Cola Regular 280"
+      ]
+    },
+    {
+      "name": "The 3 Finger Combo",
+      "calories": 1330,
+      "food": 1050,
+      "picks": [
+        "3 x Chicken Finger 130",
+        "Cane's Sauce 190",
+        "Combo Fries 320",
+        "Texas Toast 150",
+        "Coca-Cola Regular 280"
+      ]
+    },
+    {
+      "name": "The Caniac Combo",
+      "calories": 2240,
+      "food": 1830,
+      "picks": [
+        "6 x Chicken Finger 130",
+        "2 x Cane's Sauce 190",
+        "Crinkle-Cut Fries 420",
+        "Texas Toast 150",
+        "Coleslaw 100",
+        "Coca-Cola Large 410"
+      ]
+    },
+    {
+      "name": "The Sandwich Combo",
+      "calories": 1410,
+      "food": 1130,
+      "picks": [
+        "Chicken Sandwich 810",
+        "Combo Fries 320",
+        "Coca-Cola Regular 280"
+      ]
+    },
+    {
+      "name": "The Kids Combo",
+      "calories": 790,
+      "food": 640,
+      "picks": [
+        "2 x Chicken Finger 130",
+        "Cane's Sauce 190",
+        "Kids Fries 190",
+        "Coca-Cola Kids 150"
+      ]
+    },
+    {
+      "name": "25-Finger Tailgate",
+      "calories": 4770,
+      "food": 4770,
+      "picks": [
+        "25 x Chicken Finger 130",
+        "8 x Cane's Sauce 190"
+      ]
+    },
+    {
+      "name": "50-Finger Tailgate",
+      "calories": 9540,
+      "food": 9540,
+      "picks": [
+        "50 x Chicken Finger 130",
+        "16 x Cane's Sauce 190"
+      ]
+    },
+    {
+      "name": "75-Finger Tailgate",
+      "calories": 14500,
+      "food": 14500,
+      "picks": [
+        "75 x Chicken Finger 130",
+        "25 x Cane's Sauce 190"
+      ]
+    },
+    {
+      "name": "100-Finger Tailgate",
+      "calories": 19270,
+      "food": 19270,
+      "picks": [
+        "100 x Chicken Finger 130",
+        "33 x Cane's Sauce 190"
+      ]
+    },
+    {
+      "name": "200-Finger Tailgate",
+      "calories": 38540,
+      "food": 38540,
+      "picks": [
+        "200 x Chicken Finger 130",
+        "66 x Cane's Sauce 190"
+      ]
+    },
+    {
+      "name": "300-Finger Tailgate",
+      "calories": 57810,
+      "food": 57810,
+      "picks": [
+        "300 x Chicken Finger 130",
+        "99 x Cane's Sauce 190"
+      ]
+    }
+  ],
+  "ingredientNames": [
+    "Cane's Sauce",
+    "Chicken Finger",
+    "Chicken Fingers",
+    "Chicken Sandwich",
+    "Coleslaw",
+    "Combo Fries",
+    "Crinkle-Cut Fries",
+    "Kids Fries",
+    "Texas Toast",
+    "Toasted Bun & Lettuce"
+  ],
+  "items": [
+    {
+      "name": "Chicken Finger",
+      "category": "Chicken",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "fiber"
+          ],
+          "from": "PDF",
+          "pdfRow": "Chicken Finger",
+          "pdfCalories": 130,
+          "siteCalories": 130,
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chicken Sandwich",
+      "category": "Chicken",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Chicken Sandwich",
+          "pdfCalories": 810,
+          "siteCalories": 810,
+          "numbers": {
+            "calories": {
+              "value": 810,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 68,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 120,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 1650,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "ingredients": [
+          "Chicken Fingers (3): None/Regular",
+          "Cane's Sauce: None/Regular/Extra",
+          "Toasted Bun & Lettuce: None/Regular (calculated)"
+        ],
+        "addOns": [
+          "Chicken Finger"
+        ]
+      }
+    },
+    {
+      "name": "Crinkle-Cut Fries",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Crinkle-Cut Fries",
+          "pdfCalories": 420,
+          "siteCalories": 420,
+          "numbers": {
+            "calories": {
+              "value": 420,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 320,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Texas Toast",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "cholesterol"
+          ],
+          "from": "PDF",
+          "pdfRow": "Texas Toast",
+          "pdfCalories": 150,
+          "siteCalories": 150,
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 4.5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 300,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coleslaw",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "cholesterol"
+          ],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Coleslaw",
+          "pdfCalories": 90,
+          "siteCalories": 100,
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 310,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cane's Sauce",
+      "category": "Sauces & Condiments",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "fiber"
+          ],
+          "from": "PDF",
+          "pdfRow": "Cane's Sauce",
+          "pdfCalories": 190,
+          "siteCalories": 190,
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 18,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 570,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ketchup",
+      "category": "Sauces & Condiments",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Ketchup (Dip N Squeeze Cup)",
+          "pdfCalories": 35,
+          "siteCalories": 35,
+          "numbers": {
+            "calories": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lemonade",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Lemonade - Kid's",
+          "pdfCalories": 160,
+          "siteCalories": 160,
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Lemonade - Regular",
+          "pdfCalories": 290,
+          "siteCalories": 290,
+          "numbers": {
+            "calories": {
+              "value": 290,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 73,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Lemonade - Large",
+          "pdfCalories": 420,
+          "siteCalories": 420,
+          "numbers": {
+            "calories": {
+              "value": 420,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 111,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 107,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Gallon Jug",
+          "completeness": "full",
+          "missing": [
+            "fiber"
+          ],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Lemonade - Jug",
+          "pdfCalories": 1700,
+          "siteCalories": 1750,
+          "numbers": {
+            "calories": {
+              "value": 1750,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 442,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 427,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sweet Tea - Kid's",
+          "pdfCalories": 130,
+          "siteCalories": 130,
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sweet Tea - Regular",
+          "pdfCalories": 230,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sweet Tea - Large",
+          "pdfCalories": 340,
+          "siteCalories": 340,
+          "numbers": {
+            "calories": {
+              "value": 340,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Gallon Jug",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Sweet Tea - Jug",
+          "pdfCalories": 1360,
+          "siteCalories": 1380,
+          "numbers": {
+            "calories": {
+              "value": 1380,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 352,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 351,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unsweet Tea",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Unsweet Tea - Kid's",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Unsweet Tea - Regular",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Unsweet Tea - Large",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Gallon Jug",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Unsweet Tea - Jug",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Half Sweet Tea / Half Unsweet Tea",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Half Sweet/Half Unsweet - Kid's",
+          "pdfCalories": 60,
+          "siteCalories": 65,
+          "numbers": {
+            "calories": {
+              "value": 65,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 16,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 16,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Half Sweet/Half Unsweet- Regular",
+          "pdfCalories": 120,
+          "siteCalories": 120,
+          "numbers": {
+            "calories": {
+              "value": 120,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Half Sweet/Half Unsweet- Large",
+          "pdfCalories": 170,
+          "siteCalories": 170,
+          "numbers": {
+            "calories": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 44,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 44,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Half Sweet Tea / Half Lemonade",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Half Sweet/Half Lemonade - Kid's",
+          "pdfCalories": 140,
+          "siteCalories": 140,
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 37,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Half Sweet/Half Lemonade - Regular",
+          "pdfCalories": 260,
+          "siteCalories": 260,
+          "numbers": {
+            "calories": {
+              "value": 260,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 68,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Half Sweet/Half Lemonade - Large",
+          "pdfCalories": 380,
+          "siteCalories": 370,
+          "numbers": {
+            "calories": {
+              "value": 370,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 99,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 97,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Half Unsweet Tea / Half Lemonade",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Half Unsweet/Half Lemonade - Kid's",
+          "pdfCalories": 80,
+          "siteCalories": 75,
+          "numbers": {
+            "calories": {
+              "value": 75,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Half Unsweet/Half Lemonade - Regular",
+          "pdfCalories": 150,
+          "siteCalories": 140,
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 37,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "ordering site calories + PDF nutrients",
+          "pdfRow": "Half Unsweet/Half Lemonade - Large",
+          "pdfCalories": 210,
+          "siteCalories": 200,
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "carbs": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            },
+            "sugars": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site calories + PDF nutrients"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola - Kid's",
+          "pdfCalories": 150,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola - Regular",
+          "pdfCalories": 280,
+          "siteCalories": 430,
+          "numbers": {
+            "calories": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 77,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 77,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola - Large",
+          "pdfCalories": 410,
+          "siteCalories": 630,
+          "numbers": {
+            "calories": {
+              "value": 410,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 111,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 111,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Diet Coke - Kid's",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Diet Coke - Regular",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Diet Coke - Large",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coke Zero",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola Zero - Kid's",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola Zero - Regular",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Coca-Cola Zero - Large",
+          "pdfCalories": 0,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sprite",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sprite - Kid's",
+          "pdfCalories": 140,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sprite - Regular",
+          "pdfCalories": 260,
+          "siteCalories": 430,
+          "numbers": {
+            "calories": {
+              "value": 260,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Sprite - Large",
+          "pdfCalories": 380,
+          "siteCalories": 630,
+          "numbers": {
+            "calories": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 101,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 101,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Dr Pepper - Kid's",
+          "pdfCalories": 140,
+          "siteCalories": 140,
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Dr Pepper - Regular",
+          "pdfCalories": 260,
+          "siteCalories": 260,
+          "numbers": {
+            "calories": {
+              "value": 260,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 72,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Dr Pepper - Large",
+          "pdfCalories": 380,
+          "siteCalories": 380,
+          "numbers": {
+            "calories": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 104,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 115,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 102,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Barq's Root Beer",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Barq’s Root Beer - Kid's",
+          "pdfCalories": 150,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Barq’s Root Beer - Regular",
+          "pdfCalories": 280,
+          "siteCalories": 430,
+          "numbers": {
+            "calories": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 77,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 77,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Barq’s Root Beer - Large",
+          "pdfCalories": 410,
+          "siteCalories": 630,
+          "numbers": {
+            "calories": {
+              "value": 410,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 112,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 112,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fanta Orange",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Fanta Orange - Kid's",
+          "pdfCalories": 150,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Fanta Orange - Regular",
+          "pdfCalories": 280,
+          "siteCalories": 430,
+          "numbers": {
+            "calories": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Fanta Orange - Large",
+          "pdfCalories": 410,
+          "siteCalories": 630,
+          "numbers": {
+            "calories": {
+              "value": 410,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 111,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hi-C Fruit Punch",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Kids",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Hi-C Flashin Fruit Punch - Kid's",
+          "pdfCalories": 160,
+          "siteCalories": 230,
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 44,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Hi-C Flashin Fruit Punch - Regular",
+          "pdfCalories": 300,
+          "siteCalories": 430,
+          "numbers": {
+            "calories": {
+              "value": 300,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 81,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 79,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Hi-C Flashin Fruit Punch - Large",
+          "pdfCalories": 430,
+          "siteCalories": 630,
+          "numbers": {
+            "calories": {
+              "value": 430,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 118,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 115,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bottled Water",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "ordering site",
+          "pdfCalories": null,
+          "siteCalories": 0,
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "ordering site"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "1% Milk",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Milk 1% Box",
+          "pdfCalories": 110,
+          "siteCalories": 110,
+          "numbers": {
+            "calories": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 2.5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 1.5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF",
+          "pdfRow": "Apple Juice Drink Pouch",
+          "pdfCalories": 35,
+          "siteCalories": 35,
+          "numbers": {
+            "calories": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "carbs": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sodium": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Combo Fries",
+      "category": "Combos",
+      "hidden": true,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "cholesterol",
+            "fiber"
+          ],
+          "from": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast",
+          "pdfCalories": null,
+          "siteCalories": null,
+          "numbers": {
+            "calories": {
+              "value": 320,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "protein": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "carbs": {
+              "value": 40,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "totalFat": {
+              "value": 17.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "sodium": {
+              "value": 260,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"3 Finger Combo\" less 3 Chicken Finger, 1 Cane's Sauce, 1 Texas Toast"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Fries",
+      "category": "Combos",
+      "hidden": true,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "fiber"
+          ],
+          "from": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce",
+          "pdfCalories": null,
+          "siteCalories": null,
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "carbs": {
+              "value": 24,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "cholesterol": {
+              "value": 5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "sodium": {
+              "value": 160,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Kid’s Combo\" less 2 Chicken Finger, 1 Cane's Sauce"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Box Combo",
+      "category": "Combos",
+      "bundle": true,
+      "total": {
+        "calories": 1560,
+        "rounded": 1560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 4,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        },
+        {
+          "label": "Fries",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Combo Fries"
+          ],
+          "default": "Combo Fries"
+        },
+        {
+          "label": "Texas Toast",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Texas Toast"
+          ],
+          "default": "Texas Toast"
+        },
+        {
+          "label": "Coleslaw",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Coleslaw"
+          ],
+          "default": "Coleslaw"
+        },
+        {
+          "label": "Drink",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "Lemonade (Regular/Large)",
+            "Sweet Tea (Regular/Large)",
+            "Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Lemonade (Regular/Large)",
+            "Half Unsweet Tea / Half Lemonade (Regular/Large)",
+            "Coca-Cola (Regular/Large)",
+            "Diet Coke (Regular/Large)",
+            "Coke Zero (Regular/Large)",
+            "Dr Pepper (Regular/Large)",
+            "Sprite (Regular/Large)",
+            "Barq's Root Beer (Regular/Large)",
+            "Hi-C Fruit Punch (Regular/Large)",
+            "Fanta Orange (Regular/Large)",
+            "Bottled Water"
+          ],
+          "default": "Coca-Cola"
+        },
+        {
+          "label": "Extra Cane's Sauce",
+          "kind": "addon",
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "none (add-on, starts empty)"
+        }
+      ]
+    },
+    {
+      "name": "The 3 Finger Combo",
+      "category": "Combos",
+      "bundle": true,
+      "total": {
+        "calories": 1330,
+        "rounded": 1330,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 3,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        },
+        {
+          "label": "Fries",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Combo Fries"
+          ],
+          "default": "Combo Fries"
+        },
+        {
+          "label": "Texas Toast",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Texas Toast"
+          ],
+          "default": "Texas Toast"
+        },
+        {
+          "label": "Drink",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "Lemonade (Regular/Large)",
+            "Sweet Tea (Regular/Large)",
+            "Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Lemonade (Regular/Large)",
+            "Half Unsweet Tea / Half Lemonade (Regular/Large)",
+            "Coca-Cola (Regular/Large)",
+            "Diet Coke (Regular/Large)",
+            "Coke Zero (Regular/Large)",
+            "Dr Pepper (Regular/Large)",
+            "Sprite (Regular/Large)",
+            "Barq's Root Beer (Regular/Large)",
+            "Hi-C Fruit Punch (Regular/Large)",
+            "Fanta Orange (Regular/Large)",
+            "Bottled Water"
+          ],
+          "default": "Coca-Cola"
+        },
+        {
+          "label": "Extra Cane's Sauce",
+          "kind": "addon",
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "none (add-on, starts empty)"
+        }
+      ]
+    },
+    {
+      "name": "The Caniac Combo",
+      "category": "Combos",
+      "bundle": true,
+      "total": {
+        "calories": 2240,
+        "rounded": 2240,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 6,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 2,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        },
+        {
+          "label": "Fries",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Crinkle-Cut Fries"
+          ],
+          "default": "Crinkle-Cut Fries"
+        },
+        {
+          "label": "Texas Toast",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Texas Toast"
+          ],
+          "default": "Texas Toast"
+        },
+        {
+          "label": "Coleslaw",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Coleslaw"
+          ],
+          "default": "Coleslaw"
+        },
+        {
+          "label": "Drink",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "Lemonade (Large)",
+            "Sweet Tea (Large)",
+            "Unsweet Tea (Large)",
+            "Half Sweet Tea / Half Unsweet Tea (Large)",
+            "Half Sweet Tea / Half Lemonade (Large)",
+            "Half Unsweet Tea / Half Lemonade (Large)",
+            "Coca-Cola (Large)",
+            "Diet Coke (Large)",
+            "Coke Zero (Large)",
+            "Dr Pepper (Large)",
+            "Sprite (Large)",
+            "Barq's Root Beer (Large)",
+            "Hi-C Fruit Punch (Large)",
+            "Fanta Orange (Large)",
+            "Bottled Water"
+          ],
+          "default": "Coca-Cola"
+        },
+        {
+          "label": "Extra Cane's Sauce",
+          "kind": "addon",
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "none (add-on, starts empty)"
+        }
+      ]
+    },
+    {
+      "name": "The Sandwich Combo",
+      "category": "Combos",
+      "bundle": true,
+      "total": {
+        "calories": 1410,
+        "rounded": 1410,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Chicken Sandwich"
+          ],
+          "default": "Chicken Sandwich"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "Combo Fries",
+            "Texas Toast",
+            "Coleslaw",
+            "Cane's Sauce"
+          ],
+          "default": "Combo Fries"
+        },
+        {
+          "label": "Drink",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "Lemonade (Regular/Large)",
+            "Sweet Tea (Regular/Large)",
+            "Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Unsweet Tea (Regular/Large)",
+            "Half Sweet Tea / Half Lemonade (Regular/Large)",
+            "Half Unsweet Tea / Half Lemonade (Regular/Large)",
+            "Coca-Cola (Regular/Large)",
+            "Diet Coke (Regular/Large)",
+            "Coke Zero (Regular/Large)",
+            "Dr Pepper (Regular/Large)",
+            "Sprite (Regular/Large)",
+            "Barq's Root Beer (Regular/Large)",
+            "Hi-C Fruit Punch (Regular/Large)",
+            "Fanta Orange (Regular/Large)",
+            "Bottled Water"
+          ],
+          "default": "Coca-Cola"
+        },
+        {
+          "label": "Extra Cane's Sauce",
+          "kind": "addon",
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "none (add-on, starts empty)"
+        }
+      ]
+    },
+    {
+      "name": "The Kids Combo",
+      "category": "Combos",
+      "bundle": true,
+      "total": {
+        "calories": 790,
+        "rounded": 790,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 2,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        },
+        {
+          "label": "Fries",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Kids Fries"
+          ],
+          "default": "Kids Fries"
+        },
+        {
+          "label": "Drink",
+          "kind": "choice",
+          "quantity": 1,
+          "options": [
+            "1% Milk",
+            "Lemonade (Kids)",
+            "Sweet Tea (Kids)",
+            "Unsweet Tea (Kids)",
+            "Half Sweet Tea / Half Unsweet Tea (Kids)",
+            "Half Sweet Tea / Half Lemonade (Kids)",
+            "Half Unsweet Tea / Half Lemonade (Kids)",
+            "Coca-Cola (Kids)",
+            "Diet Coke (Kids)",
+            "Coke Zero (Kids)",
+            "Dr Pepper (Kids)",
+            "Sprite (Kids)",
+            "Barq's Root Beer (Kids)",
+            "Hi-C Fruit Punch (Kids)",
+            "Fanta Orange (Kids)",
+            "Apple Juice",
+            "Bottled Water"
+          ],
+          "default": "Coca-Cola"
+        }
+      ]
+    },
+    {
+      "name": "25-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 4770,
+        "rounded": 4770,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 25,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 8,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    },
+    {
+      "name": "50-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 9540,
+        "rounded": 9540,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 50,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 16,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    },
+    {
+      "name": "75-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 14500,
+        "rounded": 14500,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 75,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 25,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    },
+    {
+      "name": "100-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 19270,
+        "rounded": 19270,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 100,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 33,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    },
+    {
+      "name": "200-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 38540,
+        "rounded": 38540,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 200,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 66,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    },
+    {
+      "name": "300-Finger Tailgate",
+      "category": "Tailgates",
+      "bundle": true,
+      "total": {
+        "calories": 57810,
+        "rounded": 57810,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Chicken Fingers",
+          "kind": "fixed",
+          "quantity": 300,
+          "options": [
+            "Chicken Finger"
+          ],
+          "default": "Chicken Finger"
+        },
+        {
+          "label": "Cane's Sauce",
+          "kind": "fixed",
+          "quantity": 99,
+          "options": [
+            "Cane's Sauce"
+          ],
+          "default": "Cane's Sauce"
+        }
+      ]
+    }
+  ]
+}

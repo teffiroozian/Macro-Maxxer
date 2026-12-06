@@ -1,0 +1,1025 @@
+{
+  "id": "canes",
+  "name": "Raising Cane's",
+  "sources": {
+    "pdf": {
+      "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+      "linkedFrom": "https://www.raisingcanes.com/allergens/ (embedded; also linked from raisingcanes.com/menu as 'PDF of Allergen And Nutritional Information')",
+      "title": "Allergen & Nutritional Information (WEB), August 2026"
+    },
+    "orderSite": {
+      "url": "https://order.raisingcanes.com/location/raising-canes-1/menu",
+      "linkedFrom": "https://www.raisingcanes.com/menu/ ('Order Now')",
+      "note": "Cane's own ordering site (an Olo store front). Answers scripted clients with 403: read in a real browser, see capture-canes.mjs."
+    },
+    "brandMenu": {
+      "url": "https://www.raisingcanes.com/menu/"
+    }
+  },
+  "sampledStore": {
+    "search": "Baton Rouge, LA",
+    "note": "order.raisingcanes.com shows no menu until a store is picked. Searched Baton Rouge, LA and took the first result: Raising Cane's #1, 3313 Highland Road, Baton Rouge, LA 70802 (Olo restaurant 123418), pickup, on 2026-12-05."
+  },
+  "reader": "canes-pdf-and-order-site",
+  "sourceType": "Cane's nutrition PDF (August 2026, full panel) + order.raisingcanes.com (live calories, sizes, combo contents and options) + raisingcanes.com/menu (cross-check)",
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "orderMenu": "evidence/order-menu.json",
+    "orderProducts": "evidence/order-products.json",
+    "brandMenu": "evidence/brand-menu.json"
+  },
+  "nonFood": [
+    "Plush",
+    "Fundraiser"
+  ],
+  "nonFoodNote": "Plush toys and the hidden fundraiser product: never shown, never counted.",
+  "sourceRule": "Numbers: the PDF gives the full panel for every item and size. The ordering site gives calories only. Where both give calories and they differ by no more than 10% and 50 cal, the ordering site's calories are kept (live) with the PDF's other nutrients. A bigger gap is a conflict: listed with both numbers, and the PDF is kept (see conflictKeep).",
+  "conflictKeep": {
+    "keep": "pdf",
+    "why": "the ordering site's numbers for Coke, Sprite, Barq's, Fanta Orange and Hi-C are the same for all five (Kids 230, Regular 430, Large 630) and equal the PDF's Fanta Fruit Punch row, a drink this store does not sell: a copied placeholder. The PDF is dated August 2026, is linked from raisingcanes.com, and agrees with the brand menu page's 'Fountain Drink 0 - 430 Cal per 22 fl. oz.'"
+  },
+  "items": [
+    {
+      "name": "Chicken Finger",
+      "category": "Chicken",
+      "sizes": [
+        {
+          "label": "1 Finger",
+          "pdf": "Chicken Finger",
+          "site": [
+            "Chicken Finger"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chicken Sandwich",
+      "category": "Chicken",
+      "sizes": [
+        {
+          "label": "Sandwich",
+          "pdf": "Chicken Sandwich",
+          "site": [
+            "Sandwich"
+          ]
+        }
+      ],
+      "recipe": {
+        "parts": [
+          {
+            "item": "Chicken Finger",
+            "quantity": 3,
+            "label": "Chicken Fingers (3)"
+          },
+          {
+            "item": "Cane's Sauce",
+            "quantity": 1,
+            "label": "Cane's Sauce",
+            "extra": "Cane's Sauce"
+          },
+          {
+            "rest": true,
+            "label": "Toasted Bun & Lettuce"
+          }
+        ],
+        "addOns": [
+          {
+            "item": "Chicken Finger",
+            "label": "Chicken Finger"
+          }
+        ],
+        "note": "3 Chicken Fingers, Cane's Sauce and lettuce on a toasted bun (order.raisingcanes.com). Cane's publishes the bun and lettuce only together, inside the sandwich: their number is the sandwich less 3 fingers and 1 sauce (calculated)."
+      }
+    },
+    {
+      "name": "Crinkle-Cut Fries",
+      "category": "Sides",
+      "sizes": [
+        {
+          "label": "Regular",
+          "pdf": "Crinkle-Cut Fries",
+          "site": [
+            "Crinkle-Cut Fries"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Texas Toast",
+      "category": "Sides",
+      "sizes": [
+        {
+          "label": "1 Slice",
+          "pdf": "Texas Toast",
+          "site": [
+            "Texas Toast"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coleslaw",
+      "category": "Sides",
+      "sizes": [
+        {
+          "label": "Regular",
+          "pdf": "Coleslaw",
+          "site": [
+            "Coleslaw"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cane's Sauce",
+      "category": "Sauces & Condiments",
+      "sizes": [
+        {
+          "label": "1.5 oz",
+          "pdf": "Cane's Sauce",
+          "site": [
+            "Cane's Sauce®"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ketchup",
+      "category": "Sauces & Condiments",
+      "sizes": [
+        {
+          "label": "1 Cup",
+          "pdf": "Ketchup (Dip N Squeeze Cup)",
+          "site": [
+            "Ketchup"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lemonade",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Lemonade - Kid's",
+          "site": [
+            "Kids Drink",
+            "Lemonade",
+            "low"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Lemonade - Regular",
+          "site": [
+            "Lemonade",
+            "Regular"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Lemonade - Large",
+          "site": [
+            "Lemonade",
+            "Large"
+          ]
+        },
+        {
+          "label": "Gallon Jug",
+          "pdf": "Lemonade - Jug",
+          "site": [
+            "Jug Lemonade"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Sweet Tea - Kid's",
+          "site": [
+            "Kids Drink",
+            "Sweet Tea",
+            "low"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Sweet Tea - Regular",
+          "site": [
+            "Sweet Tea",
+            "Regular"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Sweet Tea - Large",
+          "site": [
+            "Sweet Tea",
+            "Large"
+          ]
+        },
+        {
+          "label": "Gallon Jug",
+          "pdf": "Sweet Tea - Jug",
+          "site": [
+            "Jug Sweet Tea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unsweet Tea",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Unsweet Tea - Kid's",
+          "site": [
+            "Kids Drink",
+            "Unsweet Tea"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Unsweet Tea - Regular",
+          "site": [
+            "Unsweet Tea",
+            "Regular"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Unsweet Tea - Large",
+          "site": [
+            "Unsweet Tea",
+            "Large"
+          ]
+        },
+        {
+          "label": "Gallon Jug",
+          "pdf": "Unsweet Tea - Jug",
+          "site": [
+            "Jug Unsweet Tea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Half Sweet Tea / Half Unsweet Tea",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Half Sweet/Half Unsweet - Kid's",
+          "site": [
+            "The Kids Combo",
+            "Half Unsweet Tea / Half Sweet Tea",
+            "low"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Half Sweet/Half Unsweet- Regular",
+          "site": [
+            "Half Unsweet Tea / Half Sweet Tea",
+            "Regular"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Half Sweet/Half Unsweet- Large",
+          "site": [
+            "Half Unsweet Tea / Half Sweet Tea",
+            "Large"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Half Sweet Tea / Half Lemonade",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Half Sweet/Half Lemonade - Kid's",
+          "site": [
+            "Kids Drink",
+            "Half Tea / Half Lemonade",
+            "high"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Half Sweet/Half Lemonade - Regular",
+          "site": [
+            "Half Tea / Half Lemonade",
+            "Regular",
+            "high"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Half Sweet/Half Lemonade - Large",
+          "site": [
+            "Half Tea / Half Lemonade",
+            "Large",
+            "high"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Half Unsweet Tea / Half Lemonade",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "Kids",
+          "pdf": "Half Unsweet/Half Lemonade - Kid's",
+          "site": [
+            "Kids Drink",
+            "Half Tea / Half Lemonade",
+            "low"
+          ]
+        },
+        {
+          "label": "Regular",
+          "pdf": "Half Unsweet/Half Lemonade - Regular",
+          "site": [
+            "Half Tea / Half Lemonade",
+            "Regular",
+            "low"
+          ]
+        },
+        {
+          "label": "Large",
+          "pdf": "Half Unsweet/Half Lemonade - Large",
+          "site": [
+            "Half Tea / Half Lemonade",
+            "Large",
+            "low"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Coke",
+        "pdf": "Coca-Cola"
+      }
+    },
+    {
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Diet Coke",
+        "pdf": "Diet Coke"
+      }
+    },
+    {
+      "name": "Coke Zero",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Coke Zero",
+        "pdf": "Coca-Cola Zero"
+      }
+    },
+    {
+      "name": "Sprite",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Sprite",
+        "pdf": "Sprite"
+      }
+    },
+    {
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Dr Pepper",
+        "pdf": "Dr Pepper"
+      }
+    },
+    {
+      "name": "Barq's Root Beer",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Barqs Root Beer",
+        "pdf": "Barq’s Root Beer"
+      }
+    },
+    {
+      "name": "Fanta Orange",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Fanta Orange",
+        "pdf": "Fanta Orange"
+      }
+    },
+    {
+      "name": "Hi-C Fruit Punch",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": {
+        "site": "Hi-C Fruit Punch",
+        "pdf": "Hi-C Flashin Fruit Punch"
+      }
+    },
+    {
+      "name": "Bottled Water",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "16.9 oz",
+          "pdf": null,
+          "site": [
+            "Bottled Water",
+            "16.9 ounce"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1% Milk",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "8 fl oz Box",
+          "pdf": "Milk 1% Box",
+          "site": [
+            "Kids Drink",
+            "Milk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Drinks",
+      "drink": true,
+      "sizes": [
+        {
+          "label": "6 fl oz Pouch",
+          "pdf": "Apple Juice Drink Pouch",
+          "site": [
+            "Kids Drink",
+            "Juice"
+          ]
+        }
+      ]
+    }
+  ],
+  "fountainSizes": [
+    {
+      "label": "Kids",
+      "pdfSuffix": "Kid's",
+      "site": [
+        "Kids Drink",
+        "low"
+      ]
+    },
+    {
+      "label": "Regular",
+      "pdfSuffix": "Regular",
+      "site": [
+        "Fountain Drink",
+        "low"
+      ]
+    },
+    {
+      "label": "Large",
+      "pdfSuffix": "Large",
+      "site": [
+        "Fountain Drink",
+        "high"
+      ]
+    }
+  ],
+  "sizeNote": "Kids = 12 fl oz, Regular = 22 fl oz, Large = 32 fl oz, Gallon Jug = 1 gallon (PDF serving sizes). Kids sizes are sold as the Kids Drink and in the Kids Combo. Drinks are listed excluding ice; ice is never shown.",
+  "derived": [
+    {
+      "name": "Combo Fries",
+      "from": "3 Finger Combo",
+      "minus": [
+        [
+          "Chicken Finger",
+          3
+        ],
+        [
+          "Cane's Sauce",
+          1
+        ],
+        [
+          "Texas Toast",
+          1
+        ]
+      ],
+      "checkWith": [
+        {
+          "combo": "Box Combo",
+          "minus": [
+            [
+              "Chicken Finger",
+              4
+            ],
+            [
+              "Cane's Sauce",
+              1
+            ],
+            [
+              "Texas Toast",
+              1
+            ],
+            [
+              "Coleslaw",
+              1
+            ]
+          ]
+        },
+        {
+          "combo": "Sandwich Combo",
+          "minus": [
+            [
+              "Chicken Sandwich",
+              1
+            ]
+          ]
+        }
+      ],
+      "why": "The fries in the Box, 3 Finger and Sandwich Combos are a smaller portion than Crinkle-Cut Fries sold alone (420 cal): the PDF's combo totals each leave 320 cal for them. Cane's publishes no row for it, so it is calculated from Cane's own combo row."
+    },
+    {
+      "name": "Kids Fries",
+      "from": "Kid’s Combo",
+      "minus": [
+        [
+          "Chicken Finger",
+          2
+        ],
+        [
+          "Cane's Sauce",
+          1
+        ]
+      ],
+      "why": "The Kids Combo's fries: the PDF's Kids Combo total less 2 fingers and 1 sauce (190 cal). Calculated from Cane's own combo row."
+    }
+  ],
+  "combos": {
+    "defaultDrink": "Coca-Cola",
+    "defaultDrinkNote": "Cane's sets no default drink (the site requires a pick). Coca-Cola, as for Burger King and Wendy's.",
+    "drinks": [
+      "Lemonade",
+      "Sweet Tea",
+      "Unsweet Tea",
+      "Half Sweet Tea / Half Unsweet Tea",
+      "Half Sweet Tea / Half Lemonade",
+      "Half Unsweet Tea / Half Lemonade",
+      "Coca-Cola",
+      "Diet Coke",
+      "Coke Zero",
+      "Dr Pepper",
+      "Sprite",
+      "Barq's Root Beer",
+      "Hi-C Fruit Punch",
+      "Fanta Orange",
+      "Bottled Water"
+    ],
+    "kidsDrinks": [
+      "1% Milk",
+      "Lemonade",
+      "Sweet Tea",
+      "Unsweet Tea",
+      "Half Sweet Tea / Half Unsweet Tea",
+      "Half Sweet Tea / Half Lemonade",
+      "Half Unsweet Tea / Half Lemonade",
+      "Coca-Cola",
+      "Diet Coke",
+      "Coke Zero",
+      "Dr Pepper",
+      "Sprite",
+      "Barq's Root Beer",
+      "Hi-C Fruit Punch",
+      "Fanta Orange",
+      "Apple Juice",
+      "Bottled Water"
+    ],
+    "list": [
+      {
+        "name": "The Box Combo",
+        "category": "Combos",
+        "site": "The Box Combo®",
+        "pdf": "Box Combo",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 4
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce"
+          },
+          {
+            "label": "Fries",
+            "item": "Combo Fries"
+          },
+          {
+            "label": "Texas Toast",
+            "item": "Texas Toast"
+          },
+          {
+            "label": "Coleslaw",
+            "item": "Coleslaw"
+          },
+          {
+            "label": "Drink",
+            "drinks": "drinks",
+            "sizes": [
+              "Regular",
+              "Large"
+            ]
+          },
+          {
+            "label": "Extra Cane's Sauce",
+            "addon": [
+              "Cane's Sauce"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The 3 Finger Combo",
+        "category": "Combos",
+        "site": "The 3 Finger Combo®",
+        "pdf": "3 Finger Combo",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 3
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce"
+          },
+          {
+            "label": "Fries",
+            "item": "Combo Fries"
+          },
+          {
+            "label": "Texas Toast",
+            "item": "Texas Toast"
+          },
+          {
+            "label": "Drink",
+            "drinks": "drinks",
+            "sizes": [
+              "Regular",
+              "Large"
+            ]
+          },
+          {
+            "label": "Extra Cane's Sauce",
+            "addon": [
+              "Cane's Sauce"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Caniac Combo",
+        "category": "Combos",
+        "site": "The Caniac Combo®",
+        "pdf": "Caniac Combo",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 6
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 2
+          },
+          {
+            "label": "Fries",
+            "item": "Crinkle-Cut Fries"
+          },
+          {
+            "label": "Texas Toast",
+            "item": "Texas Toast"
+          },
+          {
+            "label": "Coleslaw",
+            "item": "Coleslaw"
+          },
+          {
+            "label": "Drink",
+            "drinks": "drinks",
+            "sizes": [
+              "Large"
+            ]
+          },
+          {
+            "label": "Extra Cane's Sauce",
+            "addon": [
+              "Cane's Sauce"
+            ]
+          }
+        ],
+        "note": "The Caniac's fries are a full order: the PDF's Caniac total less its other parts leaves 410 cal, within label rounding of Crinkle-Cut Fries (420). Its drink is the Large (32 oz); the site offers no Bottled Water with it."
+      },
+      {
+        "name": "The Sandwich Combo",
+        "category": "Combos",
+        "site": "The Sandwich Combo",
+        "pdf": "Sandwich Combo",
+        "slots": [
+          {
+            "label": "Sandwich",
+            "item": "Chicken Sandwich"
+          },
+          {
+            "label": "Side",
+            "choice": [
+              "Combo Fries",
+              "Texas Toast",
+              "Coleslaw",
+              "Cane's Sauce"
+            ],
+            "default": "Combo Fries"
+          },
+          {
+            "label": "Drink",
+            "drinks": "drinks",
+            "sizes": [
+              "Regular",
+              "Large"
+            ]
+          },
+          {
+            "label": "Extra Cane's Sauce",
+            "addon": [
+              "Cane's Sauce"
+            ]
+          }
+        ],
+        "note": "The site's 'Customize Your Sandwich Combo' is a required pick of one side: Fries, Toast, Slaw or Sauce, each a published item."
+      },
+      {
+        "name": "The Kids Combo",
+        "category": "Combos",
+        "site": "The Kids Combo",
+        "pdf": "Kid’s Combo",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 2
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce"
+          },
+          {
+            "label": "Fries",
+            "item": "Kids Fries"
+          },
+          {
+            "label": "Drink",
+            "drinks": "kidsDrinks",
+            "sizes": [
+              "Kids",
+              "8 fl oz Box",
+              "6 fl oz Pouch",
+              "16.9 oz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "25-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "25-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 25
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 8
+          }
+        ]
+      },
+      {
+        "name": "50-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "50-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 50
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 16
+          }
+        ]
+      },
+      {
+        "name": "75-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "75-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 75
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 25
+          }
+        ]
+      },
+      {
+        "name": "100-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "100-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 100
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 33
+          }
+        ]
+      },
+      {
+        "name": "200-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "200-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 200
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 66
+          }
+        ]
+      },
+      {
+        "name": "300-Finger Tailgate",
+        "category": "Tailgates",
+        "site": "300-Finger Tailgate™",
+        "slots": [
+          {
+            "label": "Chicken Fingers",
+            "item": "Chicken Finger",
+            "quantity": 300
+          },
+          {
+            "label": "Cane's Sauce",
+            "item": "Cane's Sauce",
+            "quantity": 99
+          }
+        ]
+      }
+    ],
+    "tailgateNote": "Each Tailgate is its fingers plus its individual 1.5 oz sauces (the site's numbers: 130 cal per finger, 190 per sauce). The 'Family-Style, Large Sauce To Share' cup (50-finger and up) has no published number: the individual sauces are the version shown. The '100 Xtra Fingers' add-on (100-finger and up) prints no calories and is left out.",
+    "removalNote": "The site's 'No Slaw / No Toast / No Fries' picks print only the removed part's calories and do not say what replaces it, so no swap is offered; any part of a combo can still be removed in the app (exact subtraction of that part)."
+  },
+  "pdf": {
+    "notOnStoreMenu": {
+      "Box Combo - The Posty Way": "a limited combo (51 oz serving) not on this store's ordering menu",
+      "Kid’s Combo (Louisville, KY)": "the Louisville, KY version of the Kids Combo; the sampled store is in Baton Rouge",
+      "Kid’s Combo (Maryland)": "the Maryland version of the Kids Combo; the sampled store is in Baton Rouge"
+    },
+    "notCompared": [
+      "^Lemon Wedge$"
+    ]
+  },
+  "brandMenu": {
+    "note": "raisingcanes.com/menu prints calories for some items: a cross-check only (the ordering site and the PDF outrank it).",
+    "match": {
+      "Chicken Finger": [
+        "Chicken Finger"
+      ],
+      "Crinkle-Cut Fries": [
+        "Crinkle-Cut Fries"
+      ],
+      "Cane's Sauce®": [
+        "Cane's Sauce"
+      ],
+      "Texas Toast": [
+        "Texas Toast"
+      ],
+      "Coleslaw": [
+        "Coleslaw"
+      ],
+      "Sandwich": [
+        "Chicken Sandwich"
+      ],
+      "Lemonade": [
+        "Lemonade",
+        "Regular"
+      ],
+      "Sweet Tea": [
+        "Sweet Tea",
+        "Regular"
+      ],
+      "Unsweet Tea": [
+        "Unsweet Tea",
+        "Regular"
+      ],
+      "Half Tea / Half Lemonade": [
+        "Half Sweet Tea / Half Lemonade",
+        "Regular"
+      ],
+      "Jug Lemonade": [
+        "Lemonade",
+        "Gallon Jug"
+      ],
+      "Jug Sweet Tea": [
+        "Sweet Tea",
+        "Gallon Jug"
+      ],
+      "Jug Unsweet Tea": [
+        "Unsweet Tea",
+        "Gallon Jug"
+      ],
+      "The Box Combo®": [
+        "combo",
+        "The Box Combo"
+      ],
+      "The Caniac™ Combo": [
+        "combo",
+        "The Caniac Combo"
+      ],
+      "The 3 Finger Combo®": [
+        "combo",
+        "The 3 Finger Combo"
+      ],
+      "The Sandwich Combo": [
+        "combo",
+        "The Sandwich Combo"
+      ],
+      "The Kids Combo": [
+        "combo",
+        "The Kids Combo"
+      ]
+    }
+  },
+  "app": {
+    "brand": "Raising Cane's",
+    "nutritionPage": "https://www.raisingcanes.com/allergens/",
+    "storeUrl": "https://order.raisingcanes.com/location/raising-canes-1/menu",
+    "storeLabel": "Raising Cane's #1, 3313 Highland Road, Baton Rouge, LA (pickup). Menu from order.raisingcanes.com for that store; nutrition from Cane's August 2026 PDF",
+    "categoryOrder": [
+      "Combos",
+      "Tailgates",
+      "Chicken",
+      "Sides",
+      "Sauces & Condiments",
+      "Drinks"
+    ],
+    "showPartial": true,
+    "ingredientEdits": true
+  }
+}
