@@ -3378,7 +3378,17 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-recipe-mini-yeast-rolls",
+          "label": "Mini Yeast Rolls"
+        },
+        {
+          "id": "cfa-recipe-crispy-nuggets",
+          "label": "Crispy Nuggets"
+        }
+      ]
     },
     {
       "id": "cfa-item-1005312",
@@ -4621,7 +4631,17 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007280",
+          "label": "Buttery Biscuit"
+        },
+        {
+          "id": "cfa-recipe-chick-fil-a-breakfast-filet",
+          "label": "Chick-fil-A® Breakfast Filet"
+        }
+      ]
     },
     {
       "id": "cfa-item-1000082",
@@ -4725,7 +4745,13 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007280",
+          "label": "Buttery Biscuit"
+        }
+      ]
     },
     {
       "id": "cfa-item-1000089",
@@ -4829,7 +4855,17 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007280",
+          "label": "Buttery Biscuit"
+        },
+        {
+          "id": "cfa-recipe-sausage",
+          "label": "Sausage"
+        }
+      ]
     },
     {
       "id": "cfa-item-1004568",
@@ -4933,7 +4969,17 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007279",
+          "label": "English Muffin"
+        },
+        {
+          "id": "cfa-recipe-chick-fil-a-breakfast-filet",
+          "label": "Chick-fil-A® Breakfast Filet"
+        }
+      ]
     },
     {
       "id": "cfa-item-1004565",
@@ -5037,7 +5083,13 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007279",
+          "label": "English Muffin"
+        }
+      ]
     },
     {
       "id": "cfa-item-1004564",
@@ -5141,7 +5193,17 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-modifier-1007279",
+          "label": "English Muffin"
+        },
+        {
+          "id": "cfa-recipe-sausage",
+          "label": "Sausage"
+        }
+      ]
     },
     {
       "id": "cfa-group-100171",
@@ -14487,7 +14549,13 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-recipe-roasted-nut-blend",
+          "label": "Roasted Nut Blend"
+        }
+      ]
     },
     {
       "id": "cfa-group-100377",
@@ -33572,7 +33640,13 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-recipe-roasted-nut-blend",
+          "label": "Roasted Nut Blend"
+        }
+      ]
     },
     {
       "id": "cfa-group-100500",
@@ -50191,7 +50265,13 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "informationalIngredients": [
+        {
+          "id": "cfa-recipe-roasted-nut-blend",
+          "label": "Roasted Nut Blend"
+        }
+      ]
     },
     {
       "id": "cfa-addon-1000062",

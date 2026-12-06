@@ -8,7 +8,7 @@ import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
-import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
+import NativeOrderBar from "@/components/native/order/NativeOrderBar";
 import { useFavoriteRestaurants, useOrderHistory, useSavedMeals } from "@/hooks/useHomeCollections";
 import { trackAddToCart } from "@/lib/analytics";
 import { getCartItemAddToCartAnalytics } from "@/lib/cart/itemAccessors";
@@ -71,7 +71,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   useLayoutEffect(() => { if (!exploring) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
-  const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
+  const { dismissLastAddedPreview } = useCart();
   const { favorites, toggle: toggleFavorite } = useFavoriteRestaurants();
   const savedMeals = useSavedMeals();
   const orderHistory = useOrderHistory();
@@ -99,8 +99,6 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const [yours, setYours] = useState<YoursTab | null>(null);
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState("");
-  const [notice, setNotice] = useState<SavedNotice | null>(null);
-  const noticeId = useRef(0);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const menuTop = useRef<HTMLDivElement>(null);
@@ -109,7 +107,6 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const { compact, pinned } = useRestaurantScroll(bar, menuTop);
   const closeSheet = useCallback(() => setSheet(null), []);
   const closeYours = useCallback(() => setYours(null), []);
-  const closeNotice = useCallback(() => setNotice(null), []);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -143,7 +140,8 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const setSort = (sort: SortOption) => change({ ...view, sort, goal: null });
   const reset = () => change({ ...defaultView(menu), filters: { ...defaultView(menu).filters, ...displayOf(view.filters) } });
   const pickGoal = (goal: GoalId) => {
-    if (view.goal === goal) return change({ ...view, filters: clearNutrition(view.filters), sort: "default-order", goal: null });
+    // Clearing a goal goes back to the menu's own default ranking, never an unranked "menu order".
+    if (view.goal === goal) return change({ ...view, filters: clearNutrition(view.filters), sort: defaultView(menu).sort, goal: null });
     const next = applyGoal(menu, view, goal);
     setViewState({ ...next, filters: reconcile(menu, next.filters) });
     toMenu();
@@ -170,10 +168,6 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const chips = filterChips(view.filters);
   const action = !hasCategories(view.filters) ? "Choose a category" : result.rows.length ? `Show ${result.rows.length} item${result.rows.length === 1 ? "" : "s"}` : "No items match";
 
-  const say = (message: string, undo?: () => void) => {
-    noticeId.current += 1;
-    setNotice({ id: noticeId.current, text: message, undo });
-  };
 
   const source = (row: MenuItem) => {
     const item = byId.get(row.id ?? row.name) ?? row;
@@ -188,7 +182,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     const { item, variant } = source(row);
     void openPreview(id, item, variant?.id);
   };
-  const addOne = (row: MenuItem, title: string) => {
+  const addOne = (row: MenuItem) => {
     const match = inCart(row);
     if (match) {
       updateQuantity(match.id, match.quantity + 1, { markAsJustAdded: true });
@@ -197,29 +191,23 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
       return;
     }
     const { item, variant } = source(row);
-    const before = cartItems;
     const added: CartItem = {
       id: crypto.randomUUID(),
       restaurantId: id,
       itemId: item.id ?? item.name,
       ...buildStandardCartItemPayload({ item, selectedVariant: variant, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, variant) }),
     };
-    requestAddItem(added, ({ replaced }) => confirmAdded(title, [added], before, replaced));
+    requestAddItem(added, confirmAdded);
   };
-  const confirmAdded = (label: string, added: CartItem[], before: CartItem[], replaced: boolean) => {
-    // This page confirms with its own notice instead of the Just added sheet.
+  const confirmAdded = () => {
+    // The order bar shows the add (count, totals, a "+cal" chip); the trash on the card or
+    // in the bar's review takes it back, so there's no Undo toast or Just added sheet.
     dismissLastAddedPreview();
-    say(`${label} added to order`, () => {
-      added.forEach((item) => removeItem(item.id));
-      if (replaced) before.forEach(addItem);
-      dismissLastAddedPreview();
-    });
   };
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    const before = cartItems;
     closeYours();
-    requestAddItems(added, ({ replaced }) => confirmAdded(label, added, before, replaced));
+    requestAddItems(added, confirmAdded);
   };
 
   // iOS only opens the keyboard when focus lands inside the tap itself.
@@ -251,7 +239,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
           onBack={() => { if (window.history.length > 1) router.back(); else router.replace(pathname, { scroll: false }); }}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
+        <NativeOrderBar />
       </>
     );
   }
@@ -315,7 +303,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
                     <li key={rowKey(row)} className="min-w-0">
                       <MenuItemCard
                         item={row} title={title} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
-                        onOpen={() => openItem(row)} onAdd={() => addOne(row, title)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
+                        onOpen={() => openItem(row)} onAdd={() => addOne(row)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
                       />
                     </li>
                   );
@@ -342,7 +330,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
 
       {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
-      {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
+      <NativeOrderBar />
     </>
   );
 }

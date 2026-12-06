@@ -31,11 +31,10 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
         <button type="button" aria-label={`Edit ${name}`} aria-busy={loading} disabled={loading} onClick={onEdit} className={action}>
           {loading ? <LoaderCircle size={16} strokeWidth={2.3} className="animate-spin motion-reduce:animate-none" aria-hidden="true" /> : <Pencil size={16} strokeWidth={2.3} aria-hidden="true" />}Edit
         </button>
-        <button type="button" aria-label={`Remove ${name}`} onClick={onRemove} className={action}>
-          <Trash2 size={16} strokeWidth={2.3} aria-hidden="true" />Remove
-        </button>
         <div className="ml-auto flex shrink-0 items-center rounded-full bg-slate-100 dark:bg-surface-hover">
-          <button type="button" aria-label={`One fewer ${name}`} disabled={item.quantity <= 1} onClick={() => onQuantity(item.quantity - 1)} className={step}><Minus size={14} strokeWidth={3} aria-hidden="true" /></button>
+          <button type="button" aria-label={item.quantity <= 1 ? `Remove ${name}` : `One fewer ${name}`} onClick={() => (item.quantity <= 1 ? onRemove() : onQuantity(item.quantity - 1))} className={step}>
+            {item.quantity <= 1 ? <Trash2 size={14} strokeWidth={2.4} aria-hidden="true" /> : <Minus size={14} strokeWidth={3} aria-hidden="true" />}
+          </button>
           <span aria-live="polite" aria-label={`${name}, quantity ${item.quantity}`} className="min-w-5 text-center text-base font-bold tabular-nums">{item.quantity}</span>
           <button type="button" aria-label={`One more ${name}`} onClick={() => onQuantity(item.quantity + 1)} className={step}><Plus size={14} strokeWidth={3} aria-hidden="true" /></button>
         </div>

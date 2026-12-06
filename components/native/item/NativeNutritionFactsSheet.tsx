@@ -14,7 +14,8 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition, ti
   useEffect(() => {
     if (!open) return;
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    closeRef.current?.focus();
+    // preventScroll: the sheet is still off-screen, and a plain focus scrolls the page behind it to reach the button.
+    closeRef.current?.focus({ preventScroll: true });
     const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") { event.stopPropagation(); onClose(); } };
     document.addEventListener("keydown", onKey);
     return () => { document.removeEventListener("keydown", onKey); previous?.focus({ preventScroll: true }); };

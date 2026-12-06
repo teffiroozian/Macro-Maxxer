@@ -23,7 +23,7 @@ export default function MenuMacros({ nutrition, mode = "standard", columns = 4, 
           const known = typeof value === "number" && Number.isFinite(value);
           return (
             <span key={key} className="flex min-w-0 flex-col items-center text-center">
-              <span className={`block font-heading text-[10.5px] font-bold leading-[13px] tabular-nums ${known ? macroColorTokens[key].valueClassName : "text-slate-400"}`}>{known ? `${Math.round(value).toLocaleString("en-US")}${key === "calories" ? "" : "g"}` : "—"}</span>
+              <span className={`block font-heading text-[12px] font-bold leading-[15px] tabular-nums ${known ? macroColorTokens[key].valueClassName : "text-slate-400"}`}>{known ? `${Math.round(value).toLocaleString("en-US")}${key === "calories" ? "" : "g"}` : "—"}</span>
               <span className="block text-[9px] leading-[12px] text-slate-500 dark:text-slate-400">{TILE_LABELS[key]}</span>
             </span>
           );

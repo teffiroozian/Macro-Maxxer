@@ -1,25 +1,33 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { isUsableImageSource } from "@/lib/productImageFallback";
+import { useCallback, useMemo, useRef, useState } from "react";
 import restaurantIndex from "@/data/restaurants/index.json";
 import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResolution";
-import { CORE_NUTRITION_KEYS, resolveMenuItemVariantNutrition, sumNutritionWithCoverage } from "@/lib/nutrition";
+import { CORE_NUTRITION_KEYS, getProteinPer100Calories, resolveMenuItemVariantNutrition, sumNutritionWithCoverage } from "@/lib/nutrition";
+import { addonGroupUsesQuantitySelection } from "@/lib/addonGroups";
+import { ingredientIcon } from "@/lib/foodIcons";
+import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { NO_DRINK_OPTION, NO_SIDE_OPTION } from "@/lib/comboMeals";
 import { getDefaultVariantId } from "@/lib/menuItemCalculations";
-import { NativeCompareButton, optionsTitle } from "./NativeChoiceLayout";
+import { NativeDiffToggle, optionsTitle } from "./NativeChoiceLayout";
 import NativeComboPicker from "./NativeComboPicker";
-import NativeCustomizeGroupList, { type CustomizeHandlers } from "./NativeCustomizeGroup";
+import type { CustomizeHandlers } from "./NativeCustomizeGroup";
+import NativeCustomizePage from "./NativeCustomizePage";
+import NativeExtrasPanel from "./NativeExtrasPanel";
+import NativeFactsCard from "./NativeFactsCard";
+import { NativeEditButton, NativeIngredientsGrid, NativeResetLink } from "./NativeIngredientsCard";
 import NativeItemHero from "./NativeItemHero";
-import NativeMealDetails from "./NativeMealDetails";
 import NativeMealTypePicker from "./NativeMealTypePicker";
 import NativeNutritionFactsSheet from "./NativeNutritionFactsSheet";
 import NativeOrderIsland, { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
+import { byLayer } from "./ingredientLayers";
 import NativeSectionCard from "./NativeSectionCard";
 import NativeVariantRail from "./NativeVariantRail";
 import {
-  buildCustomizeGroups, buildMealAdjustments, toMacros,
-  type CustomizeState, type MealRow,
+  buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, ingredientResets, toMacros,
+  type CustomizeGroup, type CustomizeRow, type CustomizeState, type IngredientTile, type MealRow,
 } from "./nativeItemModel";
 
 export type NativeItemComboState = {
@@ -76,16 +84,45 @@ export type NativeItemDetailsProps = {
   onBack: () => void;
 };
 
+function variantCustomizeGroup(item: MenuItem, variants: ItemVariant[], selectedId: string | undefined, initialId: string | undefined, ingredients: IngredientItem[] | undefined): CustomizeGroup {
+  const none = variants.find((v) => /^no\b/i.test(v.label));
+  const base = none ? toMacros(resolveMenuItemVariantNutrition(item, none, NaN)) : undefined;
+  const rows = variants.map<CustomizeRow>((variant) => {
+    const total = toMacros(resolveMenuItemVariantNutrition(item, variant, NaN));
+    const macros = base ? (Object.fromEntries(Object.entries(total).map(([k, v]) => [k, Math.max(0, v - base[k as keyof typeof base])])) as typeof total) : total;
+    const label = variant.label.toLowerCase();
+    const ingredient = ingredients?.find((i) => (i.name ?? "").toLowerCase().includes(label));
+    return {
+      key: `variant:${variant.id}`, name: variant.label, macros,
+      // The chosen cheese is on the item, so it also lists under Included.
+      included: variant.id === selectedId && variant !== none,
+      image: variant === none ? undefined : ingredient?.image ?? ingredientIcon(variant.label),
+      control: { kind: "radio", selected: variant.id === selectedId },
+      target: { type: "variant", id: variant.id },
+    };
+  });
+  return { id: "__variant", title: optionsTitle(item, variants), rows, changed: selectedId !== initialId };
+}
+
 export default function NativeItemDetails(p: NativeItemDetailsProps) {
   const { item, combo } = p;
   const [factsOpen, setFactsOpen] = useState(false);
+  const [customizeOpen, setCustomizeOpen] = useState(false);
+  // Which tab Customize opens on: Edit opens Included, a tile opens its own tab.
+  const [customizeTab, setCustomizeTab] = useState({ id: "__included", seq: 0 });
+  const customizeTrigger = useRef<HTMLElement | null>(null);
+  const openCustomize = (tabId = "__included") => {
+    customizeTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    setCustomizeTab((t) => ({ id: tabId, seq: t.seq + 1 }));
+    setCustomizeOpen(true);
+  };
   const [compareOptions, setCompareOptions] = useState(false);
   const factsTrigger = useRef<HTMLElement | null>(null);
   // Snapshot of the starting configuration (the saved cart item when editing).
   const [baselineCounts] = useState(() => ({ ...p.ingredientCounts }));
   const [baselineSauceCounts] = useState(() => ({ ...p.sauceCounts }));
   const [baselineAddonNames] = useState(() => Object.fromEntries(Object.entries(p.selectedAddons).map(([k, v]) => [k, v?.name])));
-  const [savedMacros] = useState(() => toMacros(p.nutrition));
+  const [initialVariantId] = useState(() => p.selectedVariantId);
 
   const logo = (restaurantIndex as { id: string; logo: string }[]).find((r) => r.id === p.restaurantId)?.logo;
 
@@ -97,10 +134,80 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     tabs, item, addons: p.addons, ingredientCounts: p.ingredientCounts, baselineCounts,
     selectedAddons: p.selectedAddons, sauceCounts: p.sauceCounts, baselineAddonNames, baselineSauceCounts,
   };
-  const groups = buildCustomizeGroups(state);
+  const baseGroups = buildCustomizeGroups(state);
+  // Component variants (Chick-fil-A's cheese or protein) change what's inside the item, so they're
+  // an ingredient choice, not a product option: a tab in Customize, priced against the "No …" variant,
+  // and a tile in the Ingredients grid. Sizes and counts stay product options.
+  const variantTitle = p.variants && p.variants.length >= 2 && item.variantGroupKind === "component" ? optionsTitle(item, p.variants) : undefined;
+  const variantsAsCustomize = variantTitle === "Cheese" || variantTitle === "Protein";
+  const groups = variantsAsCustomize ? [variantCustomizeGroup(item, p.variants!, p.selectedVariantId, initialVariantId, p.ingredients), ...baseGroups] : baseGroups;
   const adjustments = buildMealAdjustments(state);
+  // Ingredients live on the Customize page; sauces, condiments and dressings get their own sheet.
+  const addonRefs = new Set(item.addonRefs ?? []);
+  // Restaurant "modifier" packs (Cobb Salad Modifiers: crispy bell peppers) are toppings to the
+  // eater, so they join the Toppings tab instead of getting a tab of their own.
+  const isPack = (g: CustomizeGroup) => addonRefs.has(g.id) && /modifier/i.test(g.title);
+  const packs = groups.filter(isPack);
+  let ingredientGroups = groups.filter((g) => !addonRefs.has(g.id));
+  if (packs.length) {
+    const packRows = packs.flatMap((g) => g.rows.filter((r) => r.name !== "None"));
+    const packChanged = packs.some((g) => g.changed);
+    const toppings = ingredientGroups.find((g) => /topping/i.test(g.title));
+    ingredientGroups = toppings
+      ? ingredientGroups.map((g) => (g === toppings ? { ...g, rows: [...g.rows, ...packRows], changed: g.changed || packChanged } : g))
+      : [...ingredientGroups, { id: packs[0].id, title: "Toppings", rows: packRows, changed: packChanged }];
+  }
+  // Two tabs can't share a name: a second "Protein" (Extra Salad Proteins) becomes "Extra protein".
+  const seenTitles = new Set<string>();
+  ingredientGroups = ingredientGroups.map((g) => {
+    const key = g.title.trim().toLowerCase();
+    if (!seenTitles.has(key)) { seenTitles.add(key); return g; }
+    return { ...g, title: `Extra ${key}` };
+  });
+  const extrasGroups = orderExtras(groups.filter((g) => addonRefs.has(g.id) && !isPack(g)));
+  // Items you dip (nuggets, strips) have nothing else to customize: their sauces stay on the page.
+  const dipGroup = ingredientGroups.length === 0 ? extrasGroups.find((g) => addonGroupUsesQuantitySelection(g.id)) : undefined;
+  // Dressings get the same on-page card (with salt, pepper and other condiments beside them).
+  const isDressing = (g: CustomizeGroup) => /dressing/i.test(g.title);
+  const isCondiment = (g: CustomizeGroup) => /condiment|salt|pepper/i.test(g.title);
+  const pageExtras = dipGroup ? extrasGroups : extrasGroups.some(isDressing) ? extrasGroups.filter((g) => isDressing(g) || isCondiment(g)) : [];
+  const pageExtrasTitle = extrasLabel(pageExtras.map((g) => g.title));
+  // Everything else (sauces on a sandwich) is the last Customize tab (sauce is the bottom layer).
+  const customizeExtras = extrasGroups.filter((g) => !pageExtras.includes(g));
+  const customizeGroups = [...ingredientGroups, ...customizeExtras.map((g) => ({ ...g, title: extrasTabLabel(g.title) }))];
 
-  const showVariants = Boolean(p.variants && p.variants.length >= 2 && (!item.hideVariantSelector || item.variantGroupKind === "component"));
+  // What's on the item, for the Ingredients grid; the cheese choice joins it as a swappable tile.
+  const defaultVariantId = getDefaultVariantId(item);
+  let tiles: IngredientTile[] = withFixedIngredients(buildIngredientTiles(tabs, p.ingredientCounts), tabs, item.ingredients, p.ingredients);
+  if (variantsAsCustomize) {
+    const chosen = p.variants!.find((v) => v.id === p.selectedVariantId);
+    const standard = p.variants!.find((v) => v.id === defaultVariantId);
+    const isNone = (v?: ItemVariant) => !v || /^no\b/i.test(v.label);
+    const cheese = !isNone(chosen) ? { variant: chosen!, status: chosen!.id === defaultVariantId ? "default" as const : isNone(standard) ? "added" as const : "swapped" as const }
+      : !isNone(standard) ? { variant: standard!, status: "removed" as const } : undefined;
+    if (cheese) tiles.push({ key: `variant:${cheese.variant.id}`, name: cheese.variant.label, image: ingredientIcon(cheese.variant.label), status: cheese.status, tabId: "__variant" });
+  }
+  // Sauces you add show up as added parts, and open the sauces tab.
+  // Packs count as toppings, so they open the Toppings tab.
+  const packTab = ingredientGroups.find((g) => /topping/i.test(g.title))?.id;
+  [...customizeExtras, ...packs].forEach((g) => g.rows.forEach((r) => {
+    const on = r.control.kind === "stepper" ? r.control.count > 0 : r.control.kind === "radio" && r.control.selected && r.target.type === "addon" && r.target.addon;
+    if (on) tiles.push({ key: `extra:${g.id}:${r.key}`, name: r.control.kind === "stepper" && r.control.count > 1 ? `${r.name} ×${r.control.count}` : r.name, image: r.image ?? "", status: "added", tabId: packs.includes(g) ? packTab ?? g.id : g.id });
+  }));
+  // Parts nobody can change still show under Included, without a control.
+  const fixedParts = tiles.filter((t) => !t.tabId).map((t) => ({ key: t.key, name: t.name, image: t.image }));
+  // Same stacking order as the Included tab: bun, cheese, protein, toppings, sauce.
+  tiles = byLayer(tiles, (t) => t.name, (t) => (t.key.startsWith("variant:") ? variantTitle ?? "" : ""));
+  const resets = ingredientResets(tabs, p.ingredientCounts);
+  const variantChanged = variantsAsCustomize && Boolean(defaultVariantId) && p.selectedVariantId !== defaultVariantId;
+  const ingredientsChanged = resets.length > 0 || variantChanged;
+  const resetIngredients = () => {
+    resets.forEach((r) => p.customizeHandlers.setIngredientCount(r.id, r.count));
+    if (variantChanged && defaultVariantId) p.onSelectVariant(defaultVariantId);
+  };
+  const handlers: CustomizeHandlers = { ...p.customizeHandlers, selectVariant: p.onSelectVariant };
+
+  const showVariants = !variantsAsCustomize && Boolean(p.variants && p.variants.length >= 2 && (!item.hideVariantSelector || item.variantGroupKind === "component"));
   const isCombo = combo.eligible && combo.comboType === "combo-meal";
 
   const mealRows: MealRow[] = [];
@@ -123,10 +230,12 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     key, coverage.coverage[key] === "complete" ? listedTotal[key] : coverage.totals[key],
   ])) as typeof listedTotal);
   const perItemCoverage = { ...coverage, totals: perItem };
-  const baselineMacros = p.isEditing ? savedMacros : toMacros(p.baseNutrition);
-  const title = `${item.name}${isCombo ? " Meal" : ""}`;
+  // Counts lead the name ("3 ct Chick-n-Strips® Meal"); other variants (sizes, styles) stay as "w/ …" below it.
+  const countMatch = p.selectedVariant && !variantsAsCustomize ? /^(\d+)\s*(ct|count|pc|pcs|piece|pieces)\b/i.exec(p.selectedVariant.label.trim()) : null;
+  const countPrefix = countMatch ? `${countMatch[1]} ${/^p/i.test(countMatch[2]) ? "pc" : "ct"} ` : "";
+  const title = `${countPrefix}${item.name}${isCombo ? " Meal" : ""}`;
   const subtitle = [
-    p.selectedVariant ? `w/ ${p.selectedVariant.label}` : "",
+    p.selectedVariant && !variantsAsCustomize && !countMatch ? `w/ ${p.selectedVariant.label}` : "",
     isCombo && !combo.selectedBundle
       ? [`${combo.selectedSideVariant && (combo.selectedSide?.variants?.length ?? 0) > 1 ? `${combo.selectedSideVariant.label} ` : ""}${combo.selectedSide?.name ?? ""}`.trim(), combo.selectedDrink?.name].filter(Boolean).join(" · ")
       : "",
@@ -143,39 +252,59 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     ? entreeCalories + (combo.bundles.length && !combo.sides.length ? lightest(combo.bundles) : lightest(combo.sides, NO_SIDE_OPTION.id) + lightest(combo.drinks, NO_DRINK_OPTION.id))
     : undefined;
 
-  const sections: { key: string; title: string; aside?: string; action?: React.ReactNode; node: React.ReactNode }[] = [];
+  // Layered combo photo only when the entrée and at least one of side/drink have real product art.
+  const comboSideImage = combo.selectedSideVariant?.image ?? combo.selectedSide?.image;
+  const comboDrinkImage = combo.selectedDrinkVariant?.image ?? combo.selectedDrink?.image;
+  const comboHero = isCombo && !combo.selectedBundle && isUsableImageSource(p.image)
+    && (isUsableImageSource(comboSideImage) || isUsableImageSource(comboDrinkImage))
+    ? { sideImage: isUsableImageSource(comboSideImage) ? comboSideImage : undefined, drinkImage: isUsableImageSource(comboDrinkImage) ? comboDrinkImage : undefined, bowl: /\bbowl\b/i.test(item.name) }
+    : undefined;
+
+  // Bowls are wide and flat, so they get drawn larger next to the sandwiches.
+  const isBowl = /\bbowl\b/i.test(item.name);
+  const sections: { key: string; title: string; aside?: string; action?: React.ReactNode; sub?: React.ReactNode; node: React.ReactNode }[] = [];
   if (showVariants) {
     const optionsLabel = optionsTitle(item, p.variants!);
     sections.push({
       key: "options", title: optionsLabel,
-      action: <NativeCompareButton on={compareOptions} onToggle={() => setCompareOptions((v) => !v)} />,
+      sub: <NativeDiffToggle on={compareOptions} onToggle={() => setCompareOptions((v) => !v)} />,
       node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} label={optionsLabel} compare={compareOptions} />,
     });
   }
   if (combo.eligible) {
-    sections.push({ key: "meal", title: "Make it a Meal?", node: <NativeMealTypePicker comboType={combo.comboType} onChange={combo.onComboTypeChange} itemImage={p.image} sideImage={combo.selectedSideVariant?.image ?? combo.selectedSide?.image} drinkImage={combo.selectedDrinkVariant?.image ?? combo.selectedDrink?.image} entreeCalories={entreeCalories} comboMinCalories={comboMinCalories} /> });
-    if (isCombo) {
-      sections.push({ key: "sidedrink", title: "Side & Drink", node: (
-        <NativeComboPicker
-          sides={combo.sides} drinks={combo.drinks} bundles={combo.bundles}
-          sideProps={{ selectedId: combo.selectedSideId, selectedVariantId: combo.selectedSideVariantId, onSelect: combo.onSelectSide, onSelectVariant: combo.onSelectSideVariant }}
-          drinkProps={{ selectedId: combo.selectedDrinkId, selectedVariantId: combo.selectedDrinkVariantId, onSelect: combo.onSelectDrink, onSelectVariant: combo.onSelectDrinkVariant }}
-          selectedBundleId={combo.selectedBundleId} onSelectBundle={combo.onSelectBundle}
-        />) });
-    }
+    // Side and drink open inside the same card once the combo is picked.
+    sections.push({ key: "meal", title: "Combo Option", node: (
+      <>
+        <NativeMealTypePicker comboType={combo.comboType} onChange={combo.onComboTypeChange} itemImage={p.image} sideImage={combo.selectedSideVariant?.image ?? combo.selectedSide?.image} drinkImage={combo.selectedDrinkVariant?.image ?? combo.selectedDrink?.image} entreeCalories={entreeCalories} comboMinCalories={comboMinCalories} bowl={isBowl} />
+        {isCombo ? (
+          <div className="pt-6">
+            <NativeComboPicker
+              sides={combo.sides} drinks={combo.drinks} bundles={combo.bundles}
+              sideProps={{ selectedId: combo.selectedSideId, selectedVariantId: combo.selectedSideVariantId, onSelect: combo.onSelectSide, onSelectVariant: combo.onSelectSideVariant }}
+              drinkProps={{ selectedId: combo.selectedDrinkId, selectedVariantId: combo.selectedDrinkVariantId, onSelect: combo.onSelectDrink, onSelectVariant: combo.onSelectDrinkVariant }}
+              selectedBundleId={combo.selectedBundleId} onSelectBundle={combo.onSelectBundle}
+            />
+          </div>
+        ) : null}
+      </>
+    ) });
   }
-  if (groups.length > 0) {
-    sections.push({ key: "customize", title: "Customize", node: <NativeCustomizeGroupList groups={groups} handlers={p.customizeHandlers} /> });
+  if (tiles.length > 0 || customizeGroups.length > 0) {
+    sections.push({
+      key: "ingredients", title: "Ingredients",
+      action: customizeGroups.length > 0 ? <NativeEditButton onClick={() => openCustomize()} /> : undefined,
+      sub: ingredientsChanged ? <NativeResetLink onReset={resetIngredients} /> : undefined,
+      node: <NativeIngredientsGrid tiles={tiles} onOpenTab={customizeGroups.length > 0 ? openCustomize : undefined} />,
+    });
   }
-  sections.push({ key: "details", title: "Meal Details", node: (
-    <NativeMealDetails
-      nutrition={p.nutrition} baseline={baselineMacros} quantity={p.quantity} isEditing={p.isEditing}
-      main={{ key: "main", name: mainName, image: p.image, macros: mainMacros }} coverage={perItemCoverage}
-      mealRows={mealRows} adjustments={adjustments}
-      onOpenFacts={() => { factsTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setFactsOpen(true); }}
-      onRemove={p.onRemove}
-    />) });
+  if (pageExtras.length) {
+    sections.push({ key: "dip", title: pageExtrasTitle, node: <NativeExtrasPanel title={pageExtrasTitle} groups={pageExtras} handlers={handlers} /> });
+  }
+  const openFacts = () => { factsTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setFactsOpen(true); };
+  const scorable = canScoreProtein(perItemCoverage);
+  const proteinScore = scorable ? getProteinPer100Calories(perItem.protein, perItem.calories) : undefined;
 
+  const closeCustomize = useCallback(() => { setCustomizeOpen(false); window.setTimeout(() => customizeTrigger.current?.focus({ preventScroll: true }), 0); }, []);
   const closeFacts = () => { setFactsOpen(false); window.setTimeout(() => factsTrigger.current?.focus({ preventScroll: true }), 0); };
 
   return (
@@ -188,17 +317,23 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
       <div className="h-full overflow-y-auto overscroll-contain pb-[calc(178px+var(--safe-area-bottom))]">
         <NativeItemHero
           image={p.image} presentation={item.imagePresentation} title={title} subtitle={subtitle}
-          restaurantName={p.restaurantName} restaurantLogo={logo} editing={p.isEditing} macros={perItem}
+          combo={comboHero}
+          restaurantName={p.restaurantName} restaurantLogo={logo} editing={p.isEditing} macros={perItem} proteinScore={proteinScore}
         />
         {sections.map((section, index) => (
-          <NativeSectionCard key={section.key} step={index + 1} title={section.title} aside={section.aside} action={section.action}>{section.node}</NativeSectionCard>
+          <NativeSectionCard key={section.key} step={index + 1} title={section.title} aside={section.aside} action={section.action} sub={section.sub}
+            collapsible>{section.node}</NativeSectionCard>
         ))}
+        <NativeSectionCard step={sections.length + 1} title="Nutrition Facts" collapsible>
+          <NativeFactsCard nutrition={p.nutrition} onOpen={openFacts} />
+        </NativeSectionCard>
       </div>
       <NativeOrderIsland
         perItem={perItem} coverage={perItemCoverage} quantity={p.quantity}
         onQuantityChange={(next) => p.onQuantityChange(Math.min(MAX_ORDER_QUANTITY, Math.max(1, next)))}
-        label={p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit}
+        label={p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit} onRemove={p.onRemove}
       />
+      <NativeCustomizePage open={customizeOpen} title={title} groups={customizeGroups} handlers={handlers} onClose={closeCustomize} initialTab={customizeTab} fixed={fixedParts} />
       <NativeNutritionFactsSheet open={factsOpen} onClose={closeFacts} nutrition={p.nutrition} title={title} subtitle={subtitle} />
     </div>
   );

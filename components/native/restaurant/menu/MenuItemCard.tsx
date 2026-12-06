@@ -1,4 +1,4 @@
-import { Minus, Plus } from "lucide-react";
+import { Minus, Plus, Trash2 } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { addCircle, card } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
@@ -42,7 +42,7 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
   return (
     <span className="flex h-11 items-center">
       <span className={`flex h-9 items-center overflow-hidden rounded-full text-accent-strong ${raised ? "bg-white shadow-[0_2px_8px_rgba(15,23,42,0.18)] dark:bg-surface-hover" : "bg-accent-soft"}`}>
-        <button type="button" aria-label={`One fewer ${title}`} onClick={onRemove} className={step}><Minus size={15} strokeWidth={3} aria-hidden="true" /></button>
+        <button type="button" aria-label={quantity === 1 ? `Remove ${title}` : `One fewer ${title}`} onClick={onRemove} className={step}>{quantity === 1 ? <Trash2 size={15} strokeWidth={2.4} aria-hidden="true" /> : <Minus size={15} strokeWidth={3} aria-hidden="true" />}</button>
         <span aria-live="polite" aria-label={`${quantity} in your order`} className="min-w-3.5 text-center text-[15px] font-bold tabular-nums">{quantity}</span>
         <button type="button" aria-label={`One more ${title}`} onClick={onAdd} className={step}><Plus size={15} strokeWidth={3} aria-hidden="true" /></button>
       </span>

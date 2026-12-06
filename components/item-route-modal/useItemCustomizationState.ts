@@ -11,6 +11,19 @@ import { getSelectedIngredientCountsFromCustomizations } from "@/lib/menuItemCar
 import { getCustomizationLabels } from "@/lib/cart/customizationLabels";
 import { getCartItemVariantId } from "@/lib/cart/itemAccessors";
 import type { ComboMealConfig } from "@/types/menu";
+import { NO_DRINK_OPTION, NO_SIDE_OPTION } from "@/lib/comboMeals";
+import { getDefaultVariantId } from "@/lib/menuItemCalculations";
+import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+
+// Lowest-calorie real choice (never "No side"/"No drink"), so a combo starts with a full picture.
+function lightestId(options: MenuItem[], noneId: string): string | undefined {
+  const calories = (option: MenuItem) =>
+    resolveMenuItemVariantNutrition(option, option.variants?.find((v) => v.id === getDefaultVariantId(option))).calories;
+  const lightest = options
+    .filter((option) => (option.id ?? option.name) !== noneId && typeof calories(option) === "number")
+    .sort((a, b) => (calories(a) ?? 0) - (calories(b) ?? 0))[0];
+  return lightest ? (lightest.id ?? lightest.name) : undefined;
+}
 
 type UseItemCustomizationStateParams = {
   item: MenuItem;
@@ -24,6 +37,8 @@ type UseItemCustomizationStateParams = {
   comboDrinks: MenuItem[];
   comboBundles?: MenuItem[];
   initialVariantId?: string;
+  // iOS app: with no restaurant default side or drink, start on the lowest-calorie one.
+  defaultToLightestSide?: boolean;
 };
 
 export function useItemCustomizationState({
@@ -38,6 +53,7 @@ export function useItemCustomizationState({
   comboDrinks,
   comboBundles = [],
   initialVariantId,
+  defaultToLightestSide = false,
 }: UseItemCustomizationStateParams) {
   const variants = item.variants?.length ? item.variants : null;
   const defaultVariantId = useMemo(() => {
@@ -94,13 +110,15 @@ export function useItemCustomizationState({
     const side = comboSides.find((option) =>
       option.id === structuredComboSelections.side?.itemId || option.name === parsedInitialComboCustomization.sideName
     );
-    return side ? (side.id ?? side.name) : comboConfig?.defaultSideId;
+    if (side) return side.id ?? side.name;
+    return comboConfig?.defaultSideId ?? (defaultToLightestSide && !editingCartItem ? lightestId(comboSides, NO_SIDE_OPTION.id) : undefined);
   });
   const [selectedComboDrinkId, setSelectedComboDrinkId] = useState<string | undefined>(() => {
     const drink = comboDrinks.find((option) =>
       option.id === structuredComboSelections.drink?.itemId || option.name === parsedInitialComboCustomization.drinkName
     );
-    return drink ? (drink.id ?? drink.name) : comboConfig?.defaultDrinkId;
+    if (drink) return drink.id ?? drink.name;
+    return comboConfig?.defaultDrinkId ?? (defaultToLightestSide && !editingCartItem ? lightestId(comboDrinks, NO_DRINK_OPTION.id) : undefined);
   });
   const [selectedComboSideVariantId, setSelectedComboSideVariantId] = useState<string | undefined>(() => {
     const side = comboSides.find((option) =>

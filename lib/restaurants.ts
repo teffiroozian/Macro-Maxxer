@@ -112,7 +112,9 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
 
   // pulling important pieces out of the menu
   // Items without listed calories are hidden entirely: calories are required to show an item.
-  const items = (menu.items ?? []).filter((item) => item.addonEligible || hasListedCalories(item.nutrition) || (item.variants ?? []).some((variant) => hasListedCalories(variant.nutrition))).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
+  // Meal containers (sourceOnly + comboConfig) have no calories of their own but must stay in
+  // the list: they're how an entrée finds its official sides and drinks (resolveLinkedComboConfig).
+  const items = (menu.items ?? []).filter((item) => item.addonEligible || (item.sourceOnly && item.comboConfig) || hasListedCalories(item.nutrition) || (item.variants ?? []).some((variant) => hasListedCalories(variant.nutrition))).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
   const ingredients = menu.ingredients ?? [];
   const addonGroups = menu.addonGroups ?? {};
   const hasBuildYourOwn = menu.hasBuildYourOwn ?? false;

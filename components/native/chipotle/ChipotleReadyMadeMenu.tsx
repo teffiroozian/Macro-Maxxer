@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { ChevronDown, ChevronUp, Droplet, Drumstick, Flame, Leaf, Wheat, X, Zap, type LucideIcon } from "lucide-react";
+import { Droplet, Drumstick, Flame, Leaf, Wheat, X, Zap } from "lucide-react";
+import { NativeSectionSort, type SortChoice } from "@/components/native/NativeSectionSort";
 import MenuControlsBar from "@/components/native/restaurant/menu/MenuControlsBar";
 import type { MenuLayout } from "@/components/native/restaurant/menu/MenuDisplaySheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
@@ -22,7 +23,7 @@ const LAYOUT_KEY = "native-full-menu-layout";
 // Per-section sorts a person chose, per restaurant.
 const SECTION_SORT_KEY = "native-section-sorts:";
 // Fixed directions, no flip: each option says which way it ranks.
-const SECTION_SORTS: { value: SortOption; label: string; Icon: LucideIcon }[] = [
+const SECTION_SORTS: SortChoice<SortOption>[] = [
   { value: "highest-protein-score", label: "High Protein Score", Icon: Zap },
   { value: "highest-protein", label: "High protein", Icon: Drumstick },
   { value: "lowest-calories", label: "Lowest calories", Icon: Flame },
@@ -61,7 +62,6 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
   // The long Explore menu: each section may rank by its own sort.
   const [overrides, setOverrides] = useState<Record<string, SortOption>>({});
   const [openSort, setOpenSort] = useState<string | null>(null);
-  const [sortMenu, setSortMenu] = useState<string | null>(null);
   useEffect(() => {
     if (!anchored) return;
     const frame = requestAnimationFrame(() => {
@@ -151,49 +151,15 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
       {groups.map((group) => (
         <div key={group.id} data-menu-group={anchored ? group.id : undefined} className="px-[18px] pb-3.5">
           {group.title && groups.length > 1 ? (
-            <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span>
-              {anchored ? (
+            anchored ? (
+              <NativeSectionSort title={group.title} count={group.rows.length} open={openSort === group.id} onToggle={() => setOpenSort(openSort === group.id ? null : group.id)}
+                value={group.sort} options={SECTION_SORTS.filter((option) => option.value !== "highest-fiber" || menu.hasFiber)} label={sortLabel(group.sort)}
+                onChange={(value) => saveOverrides({ ...overrides, [group.id]: value })}
                 // Green when this section ranks differently from the menu.
-                <button type="button" aria-expanded={openSort === group.id} aria-label={`Sort ${group.title}, ${sortLabel(group.sort)}`} onClick={() => { setSortMenu(null); setOpenSort(openSort === group.id ? null : group.id); }}
-                  className={`-ml-1 flex size-8 cursor-pointer items-center justify-center rounded-full focus-ring ${group.sort !== view.sort ? "text-accent-strong" : "text-slate-400"}`}>
-                  {openSort === group.id ? <ChevronUp size={15} strokeWidth={3} aria-hidden="true" /> : <ChevronDown size={15} strokeWidth={3} aria-hidden="true" />}
-                </button>
-              ) : null}
-            </h3>
-          ) : null}
-          {anchored ? (
-            // Opens and closes by animating a fixed height (the row is always 42px),
-            // which every WebKit animates both ways, so the list slides instead of jumping.
-            <div inert={openSort !== group.id} className={`transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${openSort === group.id ? "h-[42px] opacity-100" : "h-0 opacity-0"} ${sortMenu === group.id ? "overflow-visible" : "overflow-hidden"}`}>
-            <div>
-            <div className="relative flex items-center gap-2 px-0.5 pb-2.5">
-              <span className="text-[13px] text-slate-500">Sort</span>
-              <button type="button" aria-haspopup="listbox" aria-expanded={sortMenu === group.id} onClick={() => setSortMenu(sortMenu === group.id ? null : group.id)}
-                className="flex h-8 cursor-pointer items-center gap-1.5 rounded-[10px] border border-slate-200 bg-white px-2.5 text-[13px] font-semibold text-slate-900 focus-ring dark:border-divider dark:bg-surface-card dark:text-slate-50">
-                {sortLabel(group.sort)}<ChevronDown size={11} strokeWidth={3} className="text-slate-500" aria-hidden="true" />
-              </button>
-              {sortMenu === group.id ? (
-                <>
-                  <div aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => setSortMenu(null)} />
-                  <div role="radiogroup" aria-label={`Sort ${group.title}`} className="native-menu-pop absolute left-9 top-full z-10 -mt-1 w-[232px] rounded-[18px] bg-white px-3 py-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
-                    {SECTION_SORTS.filter((option) => option.value !== "highest-fiber" || menu.hasFiber).map(({ value, label, Icon }) => {
-                      const on = value === group.sort;
-                      return (
-                        <button key={value} type="button" role="radio" aria-checked={on}
-                          onClick={() => { setSortMenu(null); saveOverrides({ ...overrides, [group.id]: value }); }}
-                          className="flex h-11 w-full cursor-pointer items-center gap-2.5 border-t border-slate-100 text-left first:border-t-0 focus-ring dark:border-divider">
-                          <Icon size={18} strokeWidth={on ? 2.4 : 2.1} className={`shrink-0 ${on ? "text-accent-strong" : "text-slate-500 dark:text-slate-400"}`} aria-hidden="true" />
-                          <span className={`min-w-0 flex-1 truncate text-[14px] ${on ? "font-bold text-slate-900 dark:text-slate-50" : "font-medium text-slate-700 dark:text-slate-200"}`}>{label}</span>
-                          <span aria-hidden="true" className={`size-[18px] shrink-0 rounded-full ${on ? "border-[6px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
-                        </button>
-                      );
-                    })}
-                  </div>
-                </>
-              ) : null}
-            </div>
-            </div>
-            </div>
+                highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" />
+            ) : (
+              <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span></h3>
+            )
           ) : null}
           <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
             {group.rows.map((row, index) => {

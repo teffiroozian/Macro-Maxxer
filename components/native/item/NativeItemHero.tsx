@@ -1,16 +1,20 @@
 import Image from "next/image";
+import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import type { ItemImagePresentation } from "@/types/menu";
+import NativeComboHero from "./NativeComboHero";
 import NativeImageWell from "./NativeImageWell";
 import { formatMacro, MACRO_KEYS, MACRO_LABELS, type Macros } from "./nativeItemModel";
 
-export default function NativeItemHero({ image, presentation, title, subtitle, restaurantName, restaurantLogo, editing, macros }: {
-  image?: string; presentation?: ItemImagePresentation; title: string; subtitle?: string;
-  restaurantName: string; restaurantLogo?: string; editing: boolean; macros: Macros;
+export default function NativeItemHero({ image, presentation, combo, title, subtitle, restaurantName, restaurantLogo, editing, macros, proteinScore }: {
+  image?: string; presentation?: ItemImagePresentation; combo?: { sideImage?: string; drinkImage?: string; bowl?: boolean }; title: string; subtitle?: string;
+  restaurantName: string; restaurantLogo?: string; editing: boolean; macros: Macros; proteinScore?: number;
 }) {
   return (
     <div className="rounded-b-[28px] bg-white">
-      <NativeImageWell src={image} presentation={presentation} className="h-[330px] bg-[#eef2f6] px-8 pb-[46px] pt-[62px]" />
+      {combo
+        ? <NativeComboHero itemImage={image} sideImage={combo.sideImage} drinkImage={combo.drinkImage} bowl={combo.bowl} className="h-[330px] bg-[#eef2f6] px-5 pb-[30px] pt-[50px]" />
+        : <NativeImageWell src={image} presentation={presentation} className="h-[330px] bg-[#eef2f6] px-5 pb-[30px] pt-[50px]" />}
       <div className="relative -mt-7 flex flex-col items-center gap-2 rounded-t-[28px] bg-white px-5 pb-[26px] pt-6 text-center">
         <div className="flex items-center gap-[7px]">
           {restaurantLogo ? (
@@ -21,6 +25,7 @@ export default function NativeItemHero({ image, presentation, title, subtitle, r
         </div>
         <h1 className="font-heading text-[25px] font-bold leading-[1.15] tracking-[-0.025em] text-slate-900 [text-wrap:balance]">{title}</h1>
         {subtitle ? <p className="text-sm text-slate-500">{subtitle}</p> : null}
+        {proteinScore !== undefined ? <span className="mt-0.5" role="img" aria-label={`Protein Score ${proteinScore.toFixed(1)} grams of protein per 100 calories`}><NativeProteinScorePill score={proteinScore} /></span> : null}
         <div className="flex w-full pt-3" aria-label="Nutrition per item">
           {MACRO_KEYS.map((key, index) => (
             <div key={key} className={`flex flex-1 flex-col items-center gap-[6px] px-4 ${index > 0 ? "border-l border-[#e9edf2]" : ""}`}>

@@ -225,6 +225,8 @@ function resolveLinkedComboConfig(item: MenuItem, menuItems: MenuItem[] | undefi
   return menuItems?.find((menuItem) => menuItem.comboConfig?.entreeItemId === item.id)?.comboConfig;
 }
 
+const IN_N_OUT_COMBO_ENTREE_IDS = new Set(["in-n-out-double-double", "in-n-out-cheeseburger", "in-n-out-hamburger"]);
+
 export function resolveComboMealConfig(
   restaurantId: string,
   item: MenuItem,
@@ -237,6 +239,21 @@ export function resolveComboMealConfig(
     const variantMealMap = generatedConfig.mealItemIdByEntreeVariantId;
     if (variantMealMap && selectedVariantId && !variantMealMap[selectedVariantId]) return undefined;
     return generatedConfig;
+  }
+
+  // PREVIEW: In-N-Out's numbered combos (#1–#3) are a burger + fries + drink.
+  // Lets the combo hero composite be reviewed on real approved images.
+  if (restaurantId === "in-n-out" && IN_N_OUT_COMBO_ENTREE_IDS.has(item.id)) {
+    return {
+      entreeItemId: item.id,
+      sideOptions: ["in-n-out-french-fries"],
+      defaultSideId: "in-n-out-french-fries",
+      defaultDrinkId: "in-n-out-coca-cola",
+      drinkOptions: (menuItems ?? [])
+        .filter((menuItem) => menuItem.categories.some((category) => normalizeCategory(category) === "drinks"))
+        .sort(compareByDefaultOrder)
+        .map(itemKey),
+    };
   }
 
   // Generated Chick-fil-A records must be eligible only when the official

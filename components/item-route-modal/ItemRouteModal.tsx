@@ -327,6 +327,7 @@ export default function ItemRouteModal({
         comboDrinks: initialComboDrinks,
         comboBundles: initialComboBundles,
         initialVariantId,
+        defaultToLightestSide: IS_CAPACITOR_BUILD,
     });
     const comboConfig = useMemo(
         () => resolveComboMealConfig(restaurantId, item, menuItems, selectedVariantId),

@@ -7,9 +7,12 @@ import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros, type Macros } from 
 
 export const MAX_ORDER_QUANTITY = 9;
 
-export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit }: {
+export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit, onRemove }: {
   perItem: Macros; coverage?: NutritionCoverageTotals; quantity: number; onQuantityChange: (next: number) => void; label: string; disabled: boolean; onSubmit: () => void;
+  // Editing an item already in the order: at one, the minus is a trash can that takes it out.
+  onRemove?: () => void;
 }) {
+  const removes = quantity <= 1 && Boolean(onRemove);
   const total = scaleMacros(perItem, quantity);
   return (
     <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
@@ -31,8 +34,10 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity} items</p> : null}
       <div className="flex gap-1.5">
         <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900">
-          <button type="button" onClick={() => onQuantityChange(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">
-            <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
+          <button type="button" onClick={() => (removes ? onRemove!() : onQuantityChange(quantity - 1))} disabled={quantity <= 1 && !removes} aria-label={removes ? "Remove from order" : "Decrease quantity"} className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">
+            {removes
+              ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              : <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>}
           </button>
           <span className="min-w-4 text-center text-[17px] font-bold tabular-nums" aria-label={`Quantity ${quantity}`}>{quantity}</span>
           <button type="button" onClick={() => onQuantityChange(quantity + 1)} disabled={quantity >= MAX_ORDER_QUANTITY} aria-label="Increase quantity" className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">

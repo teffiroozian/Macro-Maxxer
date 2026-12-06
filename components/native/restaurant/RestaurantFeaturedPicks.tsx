@@ -1,3 +1,5 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
 import { Drumstick, Flame, Leaf, Sunrise, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { card, pressable } from "@/components/native/saved/savedStyles";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
@@ -17,11 +19,56 @@ const ICONS: Record<PickReason, { Icon: LucideIcon; color: string }> = {
   calories: { Icon: Flame, color: "text-slate-900 dark:text-slate-50" },
 };
 
+// Dots under the cards. The dot for the card in view stretches into a green bar, and it
+// follows the swipe itself (no timer), so the change slides smoothly from card to card.
+function PickDots({ count, position, onPick }: { count: number; position: number; onPick: (index: number) => void }) {
+  return (
+    <div className="flex items-center justify-center gap-1.5 pb-1 pt-2.5">
+      {Array.from({ length: count }, (_, index) => {
+        const weight = Math.max(0, 1 - Math.abs(position - index));
+        return (
+          <button key={index} type="button" aria-label={`Show pick ${index + 1} of ${count}`} aria-current={Math.round(position) === index ? "true" : undefined} onClick={() => onPick(index)}
+            className="relative flex h-6 cursor-pointer items-center focus-ring">
+            <span className="relative block h-1.5 overflow-hidden rounded-full bg-slate-300 dark:bg-control" style={{ width: 6 + 16 * weight }}>
+              <span className="absolute inset-0 rounded-full bg-accent-strong" style={{ opacity: weight }} />
+            </span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: FeaturedPick[]; onOpen: (item: MenuItem) => void }) {
+  const list = useRef<HTMLUListElement>(null);
+  const [position, setPosition] = useState(0);
+  useEffect(() => {
+    const el = list.current;
+    if (!el) return;
+    let frame = 0;
+    // Scroll progress across the whole strip, mapped onto the cards, so the last card counts
+    // as reached even though it can't snap all the way to the left edge.
+    const update = () => {
+      frame = 0;
+      const max = el.scrollWidth - el.clientWidth;
+      setPosition(max > 0 ? (el.scrollLeft / max) * (picks.length - 1) : 0);
+    };
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    el.addEventListener("scroll", onScroll, { passive: true });
+    update();
+    return () => { el.removeEventListener("scroll", onScroll); if (frame) cancelAnimationFrame(frame); };
+  }, [picks.length]);
+  const pick = (index: number) => {
+    const el = list.current;
+    if (!el) return;
+    const max = el.scrollWidth - el.clientWidth;
+    const smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left: picks.length > 1 ? (max * index) / (picks.length - 1) : 0, behavior: smooth ? "smooth" : "auto" });
+  };
   if (!picks.length) return null;
   return (
     <RestaurantPanel id="restaurant-picks" title="Featured picks" bleed>
-      <ul className="-mt-1 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3 pb-2 pt-3.5 [scroll-padding:0_12px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <ul ref={list} className="-mt-1 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3 pb-2 pt-3.5 [scroll-padding:0_12px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {picks.map(({ item, reason, label }) => {
           const { Icon, color } = ICONS[reason];
           const title = rowTitle(item, false);
@@ -43,6 +90,7 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
           );
         })}
       </ul>
+      {picks.length > 1 ? <PickDots count={picks.length} position={position} onPick={pick} /> : null}
     </RestaurantPanel>
   );
 }

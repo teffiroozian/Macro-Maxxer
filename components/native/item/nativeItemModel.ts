@@ -55,7 +55,9 @@ export function calorieShares(m: Macros) {
 export type CustomizeTarget =
   | { type: "ingredient"; id: string; idsInTab: string[] }
   | { type: "sauce"; addon: MenuItem }
-  | { type: "addon"; ref: string; addon: MenuItem | null };
+  | { type: "addon"; ref: string; addon: MenuItem | null }
+  // A component variant shown as a customize choice (Chick-fil-A cheese).
+  | { type: "variant"; id: string };
 export type CustomizeRow = {
   key: string;
   name: string;
@@ -116,9 +118,11 @@ export function ingredientAmountMacros(ingredient: PortionIngredient, count: num
 
 export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
   const groups: CustomizeGroup[] = [];
-  const seen = new Set<string>();
 
   s.tabs.forEach((tab) => {
+    // Dedupe within a tab only: an ingredient already in "Included" still shows as the
+    // selected choice in its own tab (Buns lists the English Muffin it comes with).
+    const seen = new Set<string>();
     const idsInTab = tab.ingredients.map((i) => i.id);
     const rows: CustomizeRow[] = [];
     let changed = false;
@@ -247,3 +251,98 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
 export const DAILY_VALUES = { totalFat: 78, satFat: 20, cholesterol: 300, sodium: 2300, carbs: 275, fiber: 28, protein: 50 } as const;
 export const percentDV = (value: number | undefined, daily: number) =>
   typeof value === "number" && Number.isFinite(value) ? `${Math.round((value / daily) * 100)}%` : "";
+
+// What's on the item right now, for the Ingredients grid. Status marks how it differs from
+// the restaurant default: a swapped-in single choice, an added extra, or a removed default.
+export type IngredientTileStatus = "default" | "swapped" | "added" | "removed";
+// origin: the ingredient this tile stands in for (a swapped-in bun stands in for the default bun).
+// tabId: the Customize tab a tap opens (none for parts nobody can change).
+export type IngredientTile = { key: string; name: string; image: string; status: IngredientTileStatus; origin?: string; tabId?: string };
+
+export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Record<string, number>): IngredientTile[] {
+  type Ingredient = ResolvedIngredientTab["ingredients"][number];
+  const count = (i: Ingredient) => counts[i.id] ?? i.defaultCount;
+  // An ingredient can sit in "Included" and in its own choice tab (Buns): judge it by the choice tab.
+  const singleTab = new Map<string, ResolvedIngredientTab>();
+  tabs.forEach((tab) => { if (tab.selectionMode === "single") tab.ingredients.forEach((i) => { if (!singleTab.has(i.id)) singleTab.set(i.id, tab); }); });
+  const firstTab = new Map<string, string>();
+  tabs.forEach((tab) => tab.ingredients.forEach((i) => { if (!firstTab.has(i.id)) firstTab.set(i.id, tab.id); }));
+  const tiles: IngredientTile[] = [];
+  const seen = new Set<string>();
+  tabs.forEach((tab) => tab.ingredients.forEach((i) => {
+    if (i.isNoneOption || seen.has(i.id)) return;
+    seen.add(i.id);
+    const on = count(i) > 0;
+    const choice = singleTab.get(i.id);
+    const tabId = i.isReadOnly ? undefined : choice?.id ?? (i.defaultCount > 0 ? "__included" : firstTab.get(i.id));
+    const tile = (status: IngredientTileStatus) => tiles.push({ key: i.id, name: i.label, image: ingredientIcon(i.label), status, tabId });
+    if (choice) {
+      const options = choice.ingredients.filter((o) => !o.isNoneOption);
+      const hasDefault = options.some((o) => o.defaultCount > 0);
+      if (on) tile(i.defaultCount > 0 ? "default" : hasDefault ? "swapped" : "added");
+      else if (i.defaultCount > 0) {
+        // The default was swapped out: show its replacement in the default's place.
+        const replacement = options.find((o) => count(o) > 0 && !seen.has(o.id));
+        if (!replacement) { if (!options.some((o) => count(o) > 0)) tile("removed"); return; }
+        seen.add(replacement.id);
+        tiles.push({ key: replacement.id, name: replacement.label, image: ingredientIcon(replacement.label), status: "swapped", origin: i.id, tabId });
+      }
+      return;
+    }
+    if (on) tile(i.defaultCount > 0 ? "default" : "added");
+    else if (i.defaultCount > 0) tile("removed");
+  }));
+  return tiles;
+}
+
+// Every ingredient the item is made with, in the item's own order. Ones nobody can change
+// (no customize tab holds them) still show, just for information.
+export function withFixedIngredients(tiles: IngredientTile[], tabs: ResolvedIngredientTab[], ingredientIds: string[] | undefined, defs: Array<{ id?: string; name?: string }> | undefined): IngredientTile[] {
+  const order = ingredientIds ?? [];
+  if (order.length === 0) return tiles;
+  const inTabs = new Set(tabs.flatMap((tab) => tab.ingredients.map((i) => i.id)));
+  const fixed = order.flatMap((id): IngredientTile[] => {
+    if (inTabs.has(id)) return [];
+    const name = defs?.find((d) => d.id === id)?.name;
+    return name ? [{ key: id, name, image: ingredientIcon(name), status: "default" }] : [];
+  });
+  if (fixed.length === 0) return tiles;
+  const rank = (t: IngredientTile) => { const at = order.indexOf(t.origin ?? t.key); return at < 0 ? order.length : at; };
+  return [...tiles, ...fixed].map((t, i) => ({ t, i })).sort((a, b) => rank(a.t) - rank(b.t) || a.i - b.i).map(({ t }) => t);
+}
+
+// Ingredients whose count differs from the restaurant default, for "Reset to default".
+export function ingredientResets(tabs: ResolvedIngredientTab[], counts: Record<string, number>) {
+  const resets: Array<{ id: string; count: number }> = [];
+  const seen = new Set<string>();
+  tabs.forEach((tab) => tab.ingredients.forEach((i) => {
+    if (seen.has(i.id) || i.isReadOnly) return;
+    seen.add(i.id);
+    const count = counts[i.id] ?? i.defaultCount;
+    if (count !== i.defaultCount) resets.push({ id: i.id, count: i.defaultCount });
+  }));
+  return resets;
+}
+
+// "Dipping sauces & condiments", "Dressings & condiments"… from the item's add-on group titles.
+// "Dipping sauces" is the word everywhere, whatever the restaurant calls its sauce group.
+export const extrasTabLabel = (title: string) => (/sauce/i.test(title) ? "Dipping sauces" : /dressing/i.test(title) ? "Dressings" : /condiment|salt|pepper/i.test(title) ? "Condiments" : title);
+// Dipping sauces lead, then dressings, then condiments and anything else, in the restaurant's order.
+const extrasRank = (title: string) => (/sauce/i.test(title) ? 0 : /dressing/i.test(title) ? 1 : 2);
+export const orderExtras = <T extends { title: string }>(groups: T[]) =>
+  groups.map((g, i) => ({ g, i })).sort((a, b) => extrasRank(a.g.title) - extrasRank(b.g.title) || a.i - b.i).map(({ g }) => g);
+export function extrasLabel(titles: string[]) {
+  const words = [...new Set(titles.map(extrasTabLabel))];
+  let [first] = words;
+  const rest = words.slice(1);
+  // Title case, like the other card titles: "Dipping Sauces & Condiments".
+  const title = (w: string) => w.replace(/\b\w/g, (c) => c.toUpperCase());
+  const tail = rest.map(title);
+  if (!first) return "";
+  first = title(first);
+  return tail.length <= 1 ? [first, ...tail].join(" & ") : `${[first, ...tail.slice(0, -1)].join(", ")} & ${tail[tail.length - 1]}`;
+}
+
+// A row's macros for one unit, so sorting doesn't reshuffle rows as their counts change.
+export const unitRowMacros = (row: CustomizeRow): Macros =>
+  row.control.kind === "stepper" && row.control.count > 1 ? scaleMacros(row.macros, 1 / row.control.count) : row.macros;

@@ -275,7 +275,7 @@ export default function CartIconDropdown({
         {countLabel}
       </button> : null}
 
-      {variant === "sheet" ? (isOpen && lastAddedItem && (mobileViewport || IS_CAPACITOR_BUILD) && typeof document !== "undefined" ? createPortal(
+      {variant === "sheet" ? (isOpen && lastAddedItem && mobileViewport && !IS_CAPACITOR_BUILD && typeof document !== "undefined" ? createPortal(
         <div
           data-cart-icon-dropdown
           aria-hidden={!isOpen}
