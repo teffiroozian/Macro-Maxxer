@@ -16,6 +16,7 @@ const BRAND_COLORS: Record<string, string> = {
   tacobell: "#682A8D",
   bk: "#D62300",
   canes: "#D71C2E",
+  fiveguys: "#D21033",
 };
 export const DEFAULT_COVER_COLOR = "#0F172A";
 export const brandCoverColor = (restaurantId: string) => BRAND_COLORS[restaurantId] ?? DEFAULT_COVER_COLOR;

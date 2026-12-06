@@ -54,6 +54,15 @@
       "retrievedAt": "2026-12-06",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "fiveguys": {
+      "path": "/restaurants/fiveguys/brand/logo.svg",
+      "sourcePath": "/restaurants/fiveguys/brand/logo-source.svg",
+      "sourceUrl": "https://www.fiveguys.com/wp-content/uploads/2024/11/logo-five-guys-square.svg",
+      "sourceLocator": "Square logo linked from the fiveguys.com page head (logo-five-guys-square.svg, 140 × 140 red tile with the white wordmark)",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

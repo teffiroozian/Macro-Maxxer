@@ -60,3 +60,20 @@ test("Raising Cane's: every ingredient and item name gets a real icon", () => {
   assert.equal(icon("French Toast Sticks"), "french-toast");
   assert.equal(icon("Coca-Cola Zero Sugar"), "soda-cola");
 });
+
+test("Five Guys: every ingredient and item name gets a real icon", () => {
+  const fg = json("tests/fixtures/first-launch/staged-preview.json").restaurants.find((r) => r.entry.id === "fiveguys").menu;
+  for (const n of [...fg.ingredients.map((i) => i.name), ...fg.items.map((i) => i.name)]) {
+    const icon = ingredientIcon(n);
+    assert.notEqual(icon, FOOD_ICON_FALLBACK, n);
+    assert.ok(existsSync(new URL(`../public${icon}`, import.meta.url)), n);
+  }
+  const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
+  const expected = {
+    Hamburger: "burger", "Little Bacon Cheeseburger": "burger", "Hot Dog": "hot-dog", "Bacon Cheese Dog": "hot-dog", "Egg & Bacon": "breakfast-sandwich",
+    "Bacon, Egg & Cheese": "breakfast-sandwich", BLT: "bacon", "Beef Patties (2)": "patty", Milkshake: "shake-vanilla", "Grilled Mushrooms": "mushroom",
+    Bananas: "banana", "Green Peppers": "roasted-veggies", Relish: "pickles", "Peanut Butter": "nuts", Coffee: "coffee", Chocolate: "syrup-chocolate",
+    "Malt Vinegar": "sauce-vinaigrette", "Banana Peppers": "jalapeno", "Whopper": "patty", "Hamburger Patty": "patty",
+  };
+  for (const [n, id] of Object.entries(expected)) assert.equal(icon(n), id, n);
+});
