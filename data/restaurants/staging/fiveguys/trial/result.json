@@ -1,0 +1,3446 @@
+{
+  "restaurant": "fiveguys",
+  "generatedAt": "2026-12-06T22:47:40.965Z",
+  "evidenceRetrievedAt": {
+    "pdf": "2026-12-06T22:42:03.071Z",
+    "brandMenu": "2026-12-06T22:41:55.445Z"
+  },
+  "sources": [
+    {
+      "id": "fiveguys-pdf-2026-09",
+      "level": "L1",
+      "what": "Five Guys Nutrition & Allergen Information - USA (Nutrition & Allergen - USA - 9-1-2026)",
+      "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf"
+    },
+    {
+      "id": "fiveguys-brand-menu",
+      "level": "cross-check",
+      "what": "fiveguys.com/menu pages",
+      "url": "https://www.fiveguys.com/menu/"
+    }
+  ],
+  "score": {
+    "full": 30,
+    "partial": 3,
+    "calories-only": 5,
+    "none": 0,
+    "items": 34,
+    "sizes": 38,
+    "ingredientRecords": 372,
+    "itemsWithEdits": 22
+  },
+  "checks": {
+    "brandMenu": [
+      {
+        "brand": "Hamburger",
+        "printed": 840,
+        "ours": 844,
+        "shown": 840,
+        "result": "match"
+      },
+      {
+        "brand": "Cheeseburger",
+        "printed": 980,
+        "ours": 984,
+        "shown": 980,
+        "result": "match"
+      },
+      {
+        "brand": "Bacon Burger",
+        "printed": 920,
+        "ours": 917,
+        "shown": 920,
+        "result": "match"
+      },
+      {
+        "brand": "Bacon Cheeseburger",
+        "printed": 1060,
+        "ours": 1057,
+        "shown": 1060,
+        "result": "match"
+      },
+      {
+        "brand": "Little Hamburger",
+        "printed": 540,
+        "ours": 542,
+        "shown": 540,
+        "result": "match"
+      },
+      {
+        "brand": "Little Cheeseburger",
+        "printed": 610,
+        "ours": 612,
+        "shown": 610,
+        "result": "match"
+      },
+      {
+        "brand": "Little Bacon Burger",
+        "printed": 620,
+        "ours": 615,
+        "shown": 620,
+        "result": "match"
+      },
+      {
+        "brand": "Little Bacon Cheeseburger",
+        "printed": 690,
+        "ours": 685,
+        "shown": 690,
+        "result": "match"
+      },
+      {
+        "brand": "Hot Dog",
+        "printed": 520,
+        "ours": 500,
+        "shown": 500,
+        "result": "close"
+      },
+      {
+        "brand": "Cheese Dog",
+        "printed": 590,
+        "ours": 570,
+        "shown": 570,
+        "result": "close"
+      },
+      {
+        "brand": "Bacon Dog",
+        "printed": 600,
+        "ours": 573,
+        "shown": 570,
+        "result": "close"
+      },
+      {
+        "brand": "Bacon Cheese Dog",
+        "printed": 670,
+        "ours": 643,
+        "shown": 640,
+        "result": "close"
+      },
+      {
+        "brand": "Veggie Sandwich",
+        "printed": 265,
+        "ours": 271,
+        "shown": 270,
+        "result": "match"
+      },
+      {
+        "brand": "Cheese Veggie Sandwich",
+        "printed": 415,
+        "ours": 411,
+        "shown": 410,
+        "result": "match"
+      },
+      {
+        "brand": "Egg Sandwich",
+        "printed": 400,
+        "ours": 400,
+        "shown": 400,
+        "result": "match"
+      },
+      {
+        "brand": "Egg & Cheese",
+        "printed": 540,
+        "ours": 540,
+        "shown": 540,
+        "result": "match"
+      },
+      {
+        "brand": "Five Guys Style (range)",
+        "printed": "530-1100",
+        "ours": "526-1314",
+        "result": "match / conflict"
+      },
+      {
+        "brand": "Cajun Style (range)",
+        "printed": "530-1100",
+        "ours": "540-1328",
+        "result": "match / conflict"
+      },
+      {
+        "brand": "Topping: Mayo",
+        "printed": 110,
+        "ours": 111,
+        "shown": 110,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Lettuce",
+        "printed": 5,
+        "ours": 3,
+        "shown": 0,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Pickles",
+        "printed": 5,
+        "ours": 0,
+        "shown": 0,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Tomatoes",
+        "printed": 10,
+        "ours": 8,
+        "shown": 10,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Grilled Onions",
+        "printed": 10,
+        "ours": 11,
+        "shown": 10,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Onions",
+        "printed": 10,
+        "ours": 11,
+        "shown": 10,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Grilled Mushrooms",
+        "printed": 20,
+        "ours": 6,
+        "shown": 5,
+        "result": "conflict"
+      },
+      {
+        "brand": "Topping: Jalapeño Peppers",
+        "printed": 5,
+        "ours": 3,
+        "shown": 0,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Green Peppers",
+        "printed": 5,
+        "ours": 3,
+        "shown": 0,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Ketchup",
+        "printed": 30,
+        "ours": 30,
+        "shown": 30,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Mustard",
+        "printed": 0,
+        "ours": 0,
+        "shown": 0,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Relish",
+        "printed": 15,
+        "ours": 16,
+        "shown": 15,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: BBQ Sauce",
+        "printed": 50,
+        "ours": 49,
+        "shown": 50,
+        "result": "match"
+      },
+      {
+        "brand": "Topping: Hot Sauce",
+        "printed": 40,
+        "ours": 0,
+        "shown": 0,
+        "result": "conflict"
+      },
+      {
+        "brand": "Topping: A.1. Sauce",
+        "printed": 15,
+        "ours": 15,
+        "shown": 15,
+        "result": "match"
+      }
+    ],
+    "suppliers": [
+      "Hot Dog: Hot Dog (Supplier H) (280 cal) over Hot Dog (Supplier K) (260 cal)",
+      "Bacon: Bacon (2 pieces) (Supplier D) (73 cal) over Bacon (2 pieces) (Supplier S) (70 cal)",
+      "American Cheese: Cheese (1 slice) (Supplier S) (70 cal) over Cheese (1 slice) (Supplier K) (70 cal)",
+      "Mayo: Mayonnaise (Supplier K) (111 cal) over Mayonnaise (Supplier S) (103 cal)",
+      "Pickles: Pickles (Supplier M) (0 cal) over Pickles (Supplier B) (0 cal)",
+      "Whipped Cream: Whipped Cream (Supplier S) (7 cal) over Whipped Cream (Supplier A) (6 cal)"
+    ],
+    "builtIn": [],
+    "appErrors": []
+  },
+  "pending": [
+    {
+      "name": "Grilled Cheese",
+      "calories": 470
+    },
+    {
+      "name": "Patty Melt",
+      "calories": 790
+    },
+    {
+      "name": "BLT",
+      "calories": 600
+    },
+    {
+      "name": "Egg & Bacon",
+      "calories": 560
+    },
+    {
+      "name": "Bacon, Egg & Cheese",
+      "calories": 700
+    }
+  ],
+  "pdfOnly": [
+    {
+      "id": "MEAT|Bacon (1 piece) (Supplier D)",
+      "name": "Bacon (1 piece) (Supplier D)",
+      "section": "MEAT",
+      "calories": 36,
+      "why": "no menu item uses a single piece"
+    },
+    {
+      "id": "MEAT|Mini Patty",
+      "name": "Mini Patty",
+      "section": "MEAT",
+      "calories": 163,
+      "why": "Mini burgers are not on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "BUN|Mini Bun",
+      "name": "Mini Bun",
+      "section": "BUN",
+      "calories": 120,
+      "why": "Mini burgers are not on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style",
+      "name": "Mini Five Guys Style",
+      "section": "FRIES - COOKED IN 100% PEANUT OIL",
+      "calories": 405,
+      "why": "Mini fries are not on fiveguys.com's US menu pages (sizes there: Little to Large)"
+    },
+    {
+      "id": "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style#2",
+      "name": "Mini Five Guys Style",
+      "section": "FRIES - COOKED IN 100% PEANUT OIL",
+      "calories": 413,
+      "why": "the PDF's second 'Mini Five Guys Style' row sits in the Cajun block (likely Mini Cajun Style); Mini fries are not on the US menu pages"
+    },
+    {
+      "id": "TOPPINGS|Cheese (1/2 slice) (Supplier S)",
+      "name": "Cheese (1/2 slice) (Supplier S)",
+      "section": "TOPPINGS",
+      "calories": 35,
+      "why": "no menu item uses a half slice"
+    },
+    {
+      "id": "MINI MILKSHAKES|Mini Vanilla Shake Base",
+      "name": "Mini Vanilla Shake Base",
+      "section": "MINI MILKSHAKES",
+      "calories": 250,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES|Whipped Cream (Supplier S)",
+      "name": "Whipped Cream (Supplier S)",
+      "section": "MINI MILKSHAKES",
+      "calories": 4,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES|Whipped Cream (Supplier A)",
+      "name": "Whipped Cream (Supplier A)",
+      "section": "MINI MILKSHAKES",
+      "calories": 3,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Blackberry Sauce",
+      "name": "Blackberry Sauce",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 40,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Bacon (2 pieces)",
+      "name": "Bacon (2 pieces)",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 35,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Banana Marinade",
+      "name": "Banana Marinade",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 87,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Chocolate",
+      "name": "Chocolate",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 66,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Coffee",
+      "name": "Coffee",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 13,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Oreo® Crème",
+      "name": "Oreo® Crème",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 160,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Oreo® Cookie Pieces",
+      "name": "Oreo® Cookie Pieces",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 60,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Peanut Butter",
+      "name": "Peanut Butter",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 161,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Reese’s® Peanut Butter Cup",
+      "name": "Reese’s® Peanut Butter Cup",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 75,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Salted Caramel",
+      "name": "Salted Caramel",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 77,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "MINI MILKSHAKES MIX-INS|Strawberry",
+      "name": "Strawberry",
+      "section": "MINI MILKSHAKES MIX-INS",
+      "calories": 53,
+      "why": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+    },
+    {
+      "id": "OTHER ITEMS|Fry Sauce Bulk",
+      "name": "Fry Sauce Bulk",
+      "section": "OTHER ITEMS",
+      "calories": 80,
+      "why": "the packaged Fry Sauce (PC) is the one served to order"
+    },
+    {
+      "id": "OTHER ITEMS|Liquid Butter Flavored Oil",
+      "name": "Liquid Butter Flavored Oil",
+      "section": "OTHER ITEMS",
+      "calories": 120,
+      "why": "a cooking ingredient, not sold"
+    },
+    {
+      "id": "OTHER ITEMS|Chives Seasoning",
+      "name": "Chives Seasoning",
+      "section": "OTHER ITEMS",
+      "calories": 0,
+      "why": "a cooking ingredient, not sold"
+    },
+    {
+      "id": "OTHER ITEMS|Lemons (1 slice)",
+      "name": "Lemons (1 slice)",
+      "section": "OTHER ITEMS",
+      "calories": 3,
+      "why": "a garnish, not sold"
+    }
+  ],
+  "items": [
+    {
+      "name": "Hamburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")",
+          "numbers": {
+            "calories": {
+              "value": 844,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "protein": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "totalFat": {
+              "value": 42,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "satFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "transFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "cholesterol": {
+              "value": 125,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "sodium": {
+              "value": 410,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patties (2)"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Cheeseburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 984,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "protein": {
+              "value": 45,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 54,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 1070,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patties (2)",
+          "American Cheese (2 slices)"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Bacon Burger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 917,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 45,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 47,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 136,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 623,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patties (2)",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Bacon Cheeseburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 1057,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 51,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 59,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 28,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 176,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 1283,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patties (2)",
+          "American Cheese (2 slices)",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Little Hamburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")",
+          "numbers": {
+            "calories": {
+              "value": 542,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "protein": {
+              "value": 23,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "totalFat": {
+              "value": 25,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "cholesterol": {
+              "value": 65,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "sodium": {
+              "value": 360,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patty"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Little Cheeseburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 612,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "protein": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 36,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 31,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 14.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 85,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 690,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patty",
+          "American Cheese"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Little Bacon Burger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 615,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 13,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 76,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 573,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patty",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Little Bacon Cheeseburger",
+      "category": "Burgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 685,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 32,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 36,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 36,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 16.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 96,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 903,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patty",
+          "American Cheese",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Hot Dog",
+      "category": "Dogs",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")",
+          "numbers": {
+            "calories": {
+              "value": 500,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "protein": {
+              "value": 17,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "totalFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "satFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "cholesterol": {
+              "value": 60,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "sodium": {
+              "value": 1090,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Hot Dog"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Cheese Dog",
+      "category": "Dogs",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 570,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 17.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 1420,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Hot Dog",
+          "American Cheese"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Bacon Dog",
+      "category": "Dogs",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 573,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 23,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 38,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 71,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 1303,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Hot Dog",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Bacon Cheese Dog",
+      "category": "Dogs",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
+          "numbers": {
+            "calories": {
+              "value": 643,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 44,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 19.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 91,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 1633,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Hot Dog",
+          "American Cheese",
+          "Bacon"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Veggie Sandwich",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "partial",
+          "missing": [
+            "protein",
+            "fiber",
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")",
+          "numbers": {
+            "calories": {
+              "value": 271,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "carbs": {
+              "value": 42,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "cholesterol": {
+              "value": 5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "sodium": {
+              "value": 368,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Grilled Onions",
+          "Grilled Mushrooms",
+          "Green Peppers",
+          "Lettuce",
+          "Tomatoes"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Pickles",
+          "Onions",
+          "Jalapeño Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Cheese Veggie Sandwich",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "partial",
+          "missing": [
+            "protein",
+            "fiber",
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 411,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 44,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 45,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 1028,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Grilled Onions",
+          "Grilled Mushrooms",
+          "Green Peppers",
+          "Lettuce",
+          "Tomatoes",
+          "American Cheese (2 slices)"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Pickles",
+          "Onions",
+          "Jalapeño Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Grilled Cheese",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "fiveguys.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 470,
+              "level": "L1",
+              "method": "published",
+              "source": "fiveguys.com menu page (calories only)"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Patty Melt",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "fiveguys.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 790,
+              "level": "L1",
+              "method": "published",
+              "source": "fiveguys.com menu page (calories only)"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "BLT",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "fiveguys.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 600,
+              "level": "L1",
+              "method": "published",
+              "source": "fiveguys.com menu page (calories only)"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Egg Sandwich",
+      "category": "Breakfast",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "carbs": {
+              "value": 36,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "satFat": {
+              "value": 6.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "cholesterol": {
+              "value": 405,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "sodium": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Eggs (2)"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Egg & Cheese",
+      "category": "Breakfast",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 540,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "protein": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 31,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 13.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 445,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 1100,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Bun",
+          "Eggs (2)",
+          "American Cheese (2 slices)"
+        ],
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Egg & Bacon",
+      "category": "Breakfast",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "fiveguys.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 560,
+              "level": "L1",
+              "method": "published",
+              "source": "fiveguys.com menu page (calories only)"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Bacon, Egg & Cheese",
+      "category": "Breakfast",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "fiveguys.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 700,
+              "level": "L1",
+              "method": "published",
+              "source": "fiveguys.com menu page (calories only)"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Toppings": [
+          "Mayo",
+          "Lettuce",
+          "Pickles",
+          "Tomatoes",
+          "Grilled Onions",
+          "Onions",
+          "Grilled Mushrooms",
+          "Jalapeño Peppers",
+          "Green Peppers",
+          "Ketchup",
+          "Mustard",
+          "Relish",
+          "BBQ Sauce",
+          "Hot Sauce",
+          "A.1. Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Five Guys Style Fries",
+      "category": "Fries",
+      "variants": [
+        {
+          "label": "Little",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Little Five Guys Style\"",
+          "pdfRow": "Little Five Guys Style",
+          "numbers": {
+            "calories": {
+              "value": 526,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "protein": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "carbs": {
+              "value": 72,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "totalFat": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "sodium": {
+              "value": 531,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "fiber": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Five Guys Style\""
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Regular Five Guys Style\"",
+          "pdfRow": "Regular Five Guys Style",
+          "numbers": {
+            "calories": {
+              "value": 953,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "carbs": {
+              "value": 131,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "totalFat": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "satFat": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "sodium": {
+              "value": 962,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "fiber": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            },
+            "sugars": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Five Guys Style\""
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Large Five Guys Style\"",
+          "pdfRow": "Large Five Guys Style",
+          "numbers": {
+            "calories": {
+              "value": 1314,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "carbs": {
+              "value": 181,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "totalFat": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "satFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "sodium": {
+              "value": 1327,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "fiber": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Five Guys Style\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cajun Style Fries",
+      "category": "Fries",
+      "variants": [
+        {
+          "label": "Little",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Little Cajun Style\"",
+          "pdfRow": "Little Cajun Style",
+          "numbers": {
+            "calories": {
+              "value": 540,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "protein": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "carbs": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "totalFat": {
+              "value": 28,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "sodium": {
+              "value": 862,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "fiber": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Little Cajun Style\""
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Regular Cajun Style\"",
+          "pdfRow": "Regular Cajun Style",
+          "numbers": {
+            "calories": {
+              "value": 967,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "carbs": {
+              "value": 134,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "totalFat": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "satFat": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "sodium": {
+              "value": 1293,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "fiber": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            },
+            "sugars": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Regular Cajun Style\""
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Large Cajun Style\"",
+          "pdfRow": "Large Cajun Style",
+          "numbers": {
+            "calories": {
+              "value": 1328,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "carbs": {
+              "value": 184,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "totalFat": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "satFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "sodium": {
+              "value": 1658,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "fiber": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Large Cajun Style\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Milkshake",
+      "category": "Milkshakes",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")",
+          "numbers": {
+            "calories": {
+              "value": 531,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "protein": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "carbs": {
+              "value": 66,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "totalFat": {
+              "value": 26.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "satFat": {
+              "value": 17,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "cholesterol": {
+              "value": 101,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "sodium": {
+              "value": 317,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 65,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Vanilla Shake Base\" + 1 x Whipped Cream (Supplier S)\")"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Ingredients": [
+          "Vanilla Shake Base",
+          "Whipped Cream"
+        ],
+        "Mix-ins": [
+          "Bananas",
+          "Bacon",
+          "Blackberry",
+          "Chocolate",
+          "Coffee",
+          "Oreo Cookie Pieces",
+          "Oreo Crème",
+          "Peanut Butter",
+          "Reese's Peanut Butter Cups",
+          "Salted Caramel",
+          "Strawberries"
+        ]
+      }
+    },
+    {
+      "name": "Cheese Sauce",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "transFat"
+          ],
+          "from": "PDF \"Cheese Sauce\"",
+          "pdfRow": "Cheese Sauce",
+          "numbers": {
+            "calories": {
+              "value": 92,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "carbs": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "totalFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "sodium": {
+              "value": 622,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Five Guys Sauce",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "partial",
+          "missing": [
+            "protein",
+            "fiber"
+          ],
+          "from": "PDF \"Five Guys Sauce\"",
+          "pdfRow": "Five Guys Sauce",
+          "numbers": {
+            "calories": {
+              "value": 169,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "carbs": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "satFat": {
+              "value": 2.8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "sodium": {
+              "value": 300,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fry Sauce",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Fry Sauce PC\"",
+          "pdfRow": "Fry Sauce PC",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "carbs": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "totalFat": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "sodium": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Fry Sauce PC\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Malt Vinegar",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Malt Vinegar (1tbs)\"",
+          "pdfRow": "Malt Vinegar (1tbs)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "sodium": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Malt Vinegar (1tbs)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Peanuts",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Bulk Peanuts (1oz.)\"",
+          "pdfRow": "Bulk Peanuts (1oz.)",
+          "numbers": {
+            "calories": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "protein": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "carbs": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "totalFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "sodium": {
+              "value": 180,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Bulk Peanuts (1oz.)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cajun Peanuts",
+      "category": "Sauces & Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Cajun Peanuts\"",
+          "pdfRow": "Cajun Peanuts",
+          "numbers": {
+            "calories": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "protein": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "carbs": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "totalFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "sodium": {
+              "value": 180,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cajun Peanuts\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Low Fat Milk",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Low Fat Milk\"",
+          "pdfRow": "Low Fat Milk",
+          "numbers": {
+            "calories": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "protein": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "carbs": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "totalFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            },
+            "sugars": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Low Fat Milk\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Milk",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Chocolate Milk\"",
+          "pdfRow": "Chocolate Milk",
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "protein": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "totalFat": {
+              "value": 2.5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "satFat": {
+              "value": 1.5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "sodium": {
+              "value": 180,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            },
+            "sugars": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Chocolate Milk\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Apple Juice\"",
+          "pdfRow": "Apple Juice",
+          "numbers": {
+            "calories": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "carbs": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "sodium": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Apple Juice\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orange Juice Blend",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "PDF \"Orange Juice Blend\"",
+          "pdfRow": "Orange Juice Blend",
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "sodium": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            },
+            "sugars": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Orange Juice Blend\""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

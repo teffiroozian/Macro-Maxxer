@@ -1,0 +1,742 @@
+{
+  "id": "fiveguys",
+  "name": "Five Guys",
+  "sources": {
+    "pdf": {
+      "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+      "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+      "title": "Nutrition & Allergen Information - USA, 9-1-2026"
+    },
+    "brandMenu": {
+      "url": "https://www.fiveguys.com/menu/",
+      "sections": [
+        "burgers",
+        "dogs",
+        "sandwiches",
+        "fries",
+        "shakes",
+        "drinks",
+        "toppings"
+      ]
+    },
+    "orderSite": {
+      "url": "https://order.fiveguys.com/",
+      "linkedFrom": "https://www.fiveguys.com/menu/ ('Order Now')",
+      "note": "Five Guys' own ordering site (Olo). Behind a Cloudflare human check: read in a real browser after a person passes it."
+    }
+  },
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "brandMenu": "evidence/brand-menu.json"
+  },
+  "nonFood": [
+    "gift card",
+    "catering",
+    "utensil",
+    "napkin"
+  ],
+  "reader": "scripts/pipeline/trial/fiveguys-import.mjs",
+  "sourceType": "Per-part nutrition PDF plus the brand menu pages; every made-to-order item is the sum of its parts.",
+  "supplierRule": "Where the PDF lists a part from two suppliers, the higher-calorie row is used (the cautious number). It is also the one fiveguys.com's own item numbers are built from: Bacon Burger 920 and Little Bacon Burger 620 need Supplier D bacon (73), Mayo 110 is Supplier K (111). Cheese: both 70 cal; Supplier S is used because Supplier K prints carbs as '<1'.",
+  "parts": {
+    "bun": {
+      "pdf": "BUN|Hamburger Bun",
+      "label": "Bun"
+    },
+    "dogBun": {
+      "pdf": "BUN|Hot Dog Buns",
+      "label": "Bun"
+    },
+    "patty": {
+      "pdf": "MEAT|Hamburger Patty",
+      "label": "Beef Patty"
+    },
+    "dog": {
+      "pdf": "MEAT|Hot Dog (Supplier H)",
+      "label": "Hot Dog",
+      "alt": "MEAT|Hot Dog (Supplier K)"
+    },
+    "bacon": {
+      "pdf": "MEAT|Bacon (2 pieces) (Supplier D)",
+      "label": "Bacon",
+      "alt": "MEAT|Bacon (2 pieces) (Supplier S)"
+    },
+    "cheese": {
+      "pdf": "TOPPINGS|Cheese (1 slice) (Supplier S)",
+      "label": "American Cheese",
+      "alt": "TOPPINGS|Cheese (1 slice) (Supplier K)"
+    },
+    "eggs": {
+      "pdf": "OTHER ITEMS|Eggs (2)",
+      "label": "Eggs"
+    },
+    "mayo": {
+      "pdf": "TOPPINGS|Mayonnaise (Supplier K)",
+      "label": "Mayo",
+      "alt": "TOPPINGS|Mayonnaise (Supplier S)"
+    },
+    "lettuce": {
+      "pdf": "TOPPINGS|Lettuce",
+      "label": "Lettuce"
+    },
+    "pickles": {
+      "pdf": "TOPPINGS|Pickles (Supplier M)",
+      "label": "Pickles",
+      "alt": "TOPPINGS|Pickles (Supplier B)"
+    },
+    "tomatoes": {
+      "pdf": "TOPPINGS|Tomatoes",
+      "label": "Tomatoes"
+    },
+    "grilledOnions": {
+      "pdf": "TOPPINGS|Onions / Grilled Onions",
+      "label": "Grilled Onions"
+    },
+    "onions": {
+      "pdf": "TOPPINGS|Onions / Grilled Onions",
+      "label": "Onions"
+    },
+    "mushrooms": {
+      "pdf": "TOPPINGS|Grilled Mushrooms",
+      "label": "Grilled Mushrooms"
+    },
+    "jalapenos": {
+      "pdf": "TOPPINGS|Jalapeño Peppers",
+      "label": "Jalapeño Peppers"
+    },
+    "greenPeppers": {
+      "pdf": "TOPPINGS|Green Peppers",
+      "label": "Green Peppers"
+    },
+    "ketchup": {
+      "pdf": "TOPPINGS|Ketchup",
+      "label": "Ketchup"
+    },
+    "mustard": {
+      "pdf": "TOPPINGS|Mustard",
+      "label": "Mustard"
+    },
+    "relish": {
+      "pdf": "TOPPINGS|Relish",
+      "label": "Relish"
+    },
+    "bbq": {
+      "pdf": "TOPPINGS|BBQ Sauce",
+      "label": "BBQ Sauce"
+    },
+    "hotSauce": {
+      "pdf": "TOPPINGS|Hot Sauce",
+      "label": "Hot Sauce"
+    },
+    "a1": {
+      "pdf": "TOPPINGS|A.1.® Sauce",
+      "label": "A.1. Sauce"
+    },
+    "shakeBase": {
+      "pdf": "MILKSHAKES|Vanilla Shake Base",
+      "label": "Vanilla Shake Base"
+    },
+    "whippedCream": {
+      "pdf": "MILKSHAKES|Whipped Cream (Supplier S)",
+      "label": "Whipped Cream",
+      "alt": "MILKSHAKES|Whipped Cream (Supplier A)"
+    }
+  },
+  "toppings": [
+    "mayo",
+    "lettuce",
+    "pickles",
+    "tomatoes",
+    "grilledOnions",
+    "onions",
+    "mushrooms",
+    "jalapenos",
+    "greenPeppers",
+    "ketchup",
+    "mustard",
+    "relish",
+    "bbq",
+    "hotSauce",
+    "a1"
+  ],
+  "toppingsNote": "The 15 free toppings in fiveguys.com/menu/toppings order. Every one can go on any burger, dog or sandwich; each starts off and adds one published serving.",
+  "mixIns": [
+    {
+      "pdf": "MIX-INS|Banana Marinade",
+      "label": "Bananas"
+    },
+    {
+      "pdf": "MIX-INS|Bacon (2 pieces)",
+      "label": "Bacon"
+    },
+    {
+      "pdf": "MIX-INS|Blackberry Sauce",
+      "label": "Blackberry"
+    },
+    {
+      "pdf": "MIX-INS|Chocolate",
+      "label": "Chocolate"
+    },
+    {
+      "pdf": "MIX-INS|Coffee",
+      "label": "Coffee"
+    },
+    {
+      "pdf": "MIX-INS|Oreo® Cookie Pieces",
+      "label": "Oreo Cookie Pieces"
+    },
+    {
+      "pdf": "MIX-INS|Oreo® Crème",
+      "label": "Oreo Crème"
+    },
+    {
+      "pdf": "MIX-INS|Peanut Butter",
+      "label": "Peanut Butter"
+    },
+    {
+      "pdf": "MIX-INS|Reese’s® Peanut Butter Cup",
+      "label": "Reese's Peanut Butter Cups"
+    },
+    {
+      "pdf": "MIX-INS|Salted Caramel",
+      "label": "Salted Caramel"
+    },
+    {
+      "pdf": "MIX-INS|Strawberry",
+      "label": "Strawberries"
+    }
+  ],
+  "items": [
+    {
+      "name": "Hamburger",
+      "category": "Burgers",
+      "brand": "Hamburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          2,
+          "Beef Patties (2)"
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Cheeseburger",
+      "category": "Burgers",
+      "brand": "Cheeseburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          2,
+          "Beef Patties (2)"
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Bacon Burger",
+      "category": "Burgers",
+      "brand": "Bacon Burger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          2,
+          "Beef Patties (2)"
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Bacon Cheeseburger",
+      "category": "Burgers",
+      "brand": "Bacon Cheeseburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          2,
+          "Beef Patties (2)"
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Little Hamburger",
+      "category": "Burgers",
+      "brand": "Little Hamburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Little Cheeseburger",
+      "category": "Burgers",
+      "brand": "Little Cheeseburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          1
+        ],
+        [
+          "cheese",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Little Bacon Burger",
+      "category": "Burgers",
+      "brand": "Little Bacon Burger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          1
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Little Bacon Cheeseburger",
+      "category": "Burgers",
+      "brand": "Little Bacon Cheeseburger",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          1
+        ],
+        [
+          "cheese",
+          1
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Hot Dog",
+      "category": "Dogs",
+      "brand": "Hot Dog",
+      "parts": [
+        [
+          "dogBun",
+          1
+        ],
+        [
+          "dog",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Cheese Dog",
+      "category": "Dogs",
+      "brand": "Cheese Dog",
+      "parts": [
+        [
+          "dogBun",
+          1
+        ],
+        [
+          "dog",
+          1
+        ],
+        [
+          "cheese",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Bacon Dog",
+      "category": "Dogs",
+      "brand": "Bacon Dog",
+      "parts": [
+        [
+          "dogBun",
+          1
+        ],
+        [
+          "dog",
+          1
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Bacon Cheese Dog",
+      "category": "Dogs",
+      "brand": "Bacon Cheese Dog",
+      "parts": [
+        [
+          "dogBun",
+          1
+        ],
+        [
+          "dog",
+          1
+        ],
+        [
+          "cheese",
+          1
+        ],
+        [
+          "bacon",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Veggie Sandwich",
+      "category": "Sandwiches",
+      "brand": "Veggie Sandwich",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "grilledOnions",
+          1
+        ],
+        [
+          "mushrooms",
+          1
+        ],
+        [
+          "greenPeppers",
+          1
+        ],
+        [
+          "lettuce",
+          1
+        ],
+        [
+          "tomatoes",
+          1
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Cheese Veggie Sandwich",
+      "category": "Sandwiches",
+      "brand": "Cheese Veggie Sandwich",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "grilledOnions",
+          1
+        ],
+        [
+          "mushrooms",
+          1
+        ],
+        [
+          "greenPeppers",
+          1
+        ],
+        [
+          "lettuce",
+          1
+        ],
+        [
+          "tomatoes",
+          1
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Grilled Cheese",
+      "category": "Sandwiches",
+      "brand": "Grilled Cheese",
+      "pending": "recipe",
+      "toppings": true
+    },
+    {
+      "name": "Patty Melt",
+      "category": "Sandwiches",
+      "brand": "Patty Melt",
+      "pending": "recipe",
+      "toppings": true
+    },
+    {
+      "name": "BLT",
+      "category": "Sandwiches",
+      "brand": "BLT",
+      "pending": "recipe",
+      "toppings": true
+    },
+    {
+      "name": "Egg Sandwich",
+      "category": "Breakfast",
+      "brand": "Egg Sandwich",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "eggs",
+          1,
+          "Eggs (2)"
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Egg & Cheese",
+      "category": "Breakfast",
+      "brand": "Egg & Cheese",
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "eggs",
+          1,
+          "Eggs (2)"
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ]
+      ],
+      "toppings": true
+    },
+    {
+      "name": "Egg & Bacon",
+      "category": "Breakfast",
+      "brand": "Egg & Bacon",
+      "pending": "recipe",
+      "toppings": true
+    },
+    {
+      "name": "Bacon, Egg & Cheese",
+      "category": "Breakfast",
+      "brand": "Bacon, Egg & Cheese",
+      "pending": "recipe",
+      "toppings": true
+    },
+    {
+      "name": "Five Guys Style Fries",
+      "category": "Fries",
+      "brandRange": "Five Guys Style",
+      "sizes": [
+        [
+          "Little",
+          "FRIES - COOKED IN 100% PEANUT OIL|Little Five Guys Style"
+        ],
+        [
+          "Regular",
+          "FRIES - COOKED IN 100% PEANUT OIL|Regular Five Guys Style"
+        ],
+        [
+          "Large",
+          "FRIES - COOKED IN 100% PEANUT OIL|Large Five Guys Style"
+        ]
+      ]
+    },
+    {
+      "name": "Cajun Style Fries",
+      "category": "Fries",
+      "brandRange": "Cajun Style",
+      "sizes": [
+        [
+          "Little",
+          "FRIES - COOKED IN 100% PEANUT OIL|Little Cajun Style"
+        ],
+        [
+          "Regular",
+          "FRIES - COOKED IN 100% PEANUT OIL|Regular Cajun Style"
+        ],
+        [
+          "Large",
+          "FRIES - COOKED IN 100% PEANUT OIL|Large Cajun Style"
+        ]
+      ]
+    },
+    {
+      "name": "Milkshake",
+      "category": "Milkshakes",
+      "parts": [
+        [
+          "shakeBase",
+          1
+        ],
+        [
+          "whippedCream",
+          1
+        ]
+      ],
+      "mixIns": true
+    },
+    {
+      "name": "Cheese Sauce",
+      "category": "Sauces & Sides",
+      "pdf": "SAUCES|Cheese Sauce"
+    },
+    {
+      "name": "Five Guys Sauce",
+      "category": "Sauces & Sides",
+      "pdf": "SAUCES|Five Guys Sauce"
+    },
+    {
+      "name": "Fry Sauce",
+      "category": "Sauces & Sides",
+      "pdf": "OTHER ITEMS|Fry Sauce PC"
+    },
+    {
+      "name": "Malt Vinegar",
+      "category": "Sauces & Sides",
+      "pdf": "OTHER ITEMS|Malt Vinegar (1tbs)"
+    },
+    {
+      "name": "Peanuts",
+      "category": "Sauces & Sides",
+      "pdf": "PEANUTS|Bulk Peanuts (1oz.)"
+    },
+    {
+      "name": "Cajun Peanuts",
+      "category": "Sauces & Sides",
+      "pdf": "PEANUTS|Cajun Peanuts"
+    },
+    {
+      "name": "Low Fat Milk",
+      "category": "Drinks",
+      "pdf": "DRINKS|Low Fat Milk",
+      "drink": true
+    },
+    {
+      "name": "Chocolate Milk",
+      "category": "Drinks",
+      "pdf": "DRINKS|Chocolate Milk",
+      "drink": true
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Drinks",
+      "pdf": "DRINKS|Apple Juice",
+      "drink": true
+    },
+    {
+      "name": "Orange Juice Blend",
+      "category": "Drinks",
+      "pdf": "DRINKS|Orange Juice Blend",
+      "drink": true
+    }
+  ],
+  "pdf": {
+    "notUsed": {
+      "MEAT|Mini Patty": "Mini burgers are not on fiveguys.com's US menu pages",
+      "BUN|Mini Bun": "Mini burgers are not on fiveguys.com's US menu pages",
+      "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style": "Mini fries are not on fiveguys.com's US menu pages (sizes there: Little to Large)",
+      "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style#2": "the PDF's second 'Mini Five Guys Style' row sits in the Cajun block (likely Mini Cajun Style); Mini fries are not on the US menu pages",
+      "MEAT|Bacon (1 piece) (Supplier D)": "no menu item uses a single piece",
+      "TOPPINGS|Cheese (1/2 slice) (Supplier S)": "no menu item uses a half slice",
+      "OTHER ITEMS|Fry Sauce Bulk": "the packaged Fry Sauce (PC) is the one served to order",
+      "OTHER ITEMS|Liquid Butter Flavored Oil": "a cooking ingredient, not sold",
+      "OTHER ITEMS|Chives Seasoning": "a cooking ingredient, not sold",
+      "OTHER ITEMS|Lemons (1 slice)": "a garnish, not sold"
+    },
+    "miniShakesNote": "MINI MILKSHAKES and its mix-ins: no mini shake on fiveguys.com's US menu pages"
+  },
+  "app": {
+    "brand": "Five Guys",
+    "nutritionPage": "https://www.fiveguys.com/nutritional-allergy-information/",
+    "storeUrl": "https://www.fiveguys.com/menu/",
+    "storeLabel": "Five Guys US menu (fiveguys.com/menu); nutrition from Five Guys' September 2026 US PDF",
+    "categoryOrder": [
+      "Burgers",
+      "Dogs",
+      "Sandwiches",
+      "Breakfast",
+      "Fries",
+      "Milkshakes",
+      "Sauces & Sides",
+      "Drinks"
+    ],
+    "showPartial": true,
+    "ingredientEdits": true
+  },
+  "breakfastNote": "Egg sandwiches: 'Available at select locations' on fiveguys.com.",
+  "bowlNote": "Burger Bowl (any burger, dog or sandwich without the bun, in a bowl): removing the Bun gives it; not a separate item."
+}

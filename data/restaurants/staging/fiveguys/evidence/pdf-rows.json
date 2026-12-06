@@ -1,0 +1,4634 @@
+{
+ "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+ "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+ "retrievedAt": "2026-12-06T22:42:03.071Z",
+ "etag": "\"6a982d71-2a2c4\"",
+ "lastModified": "Wed, 02 Sep 2026 14:06:41 GMT",
+ "contentLength": "172740",
+ "title": "Five Guys Nutrition & Allergen Information - USA",
+ "footer": "Nutrition & Allergen - USA - 9-1-2026",
+ "columns": [
+  "servingGrams",
+  "calories",
+  "caloriesFromFat",
+  "totalFat",
+  "satFat",
+  "transFat",
+  "cholesterol",
+  "sodium",
+  "carbs",
+  "fiber",
+  "sugars",
+  "protein"
+ ],
+ "note": "values: {raw, value} per column; '<1' is value null with lessThan 1; '1-2' is value null with range. servingGrams is the serving size in grams. Rows are in page order; id = 'SECTION|name' (#n when a section repeats a name).",
+ "rows": [
+  {
+   "page": 1,
+   "y": 579,
+   "section": "MEAT",
+   "name": "Bacon (2 pieces) (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "caloriesFromFat": {
+     "raw": "50",
+     "value": 50
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "210",
+     "value": 210
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    }
+   },
+   "id": "MEAT|Bacon (2 pieces) (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 570,
+   "section": "MEAT",
+   "name": "Bacon (2 pieces) (Supplier D)",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "73",
+     "value": 73
+    },
+    "caloriesFromFat": {
+     "raw": "48",
+     "value": 48
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "11",
+     "value": 11
+    },
+    "sodium": {
+     "raw": "213",
+     "value": 213
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    }
+   },
+   "id": "MEAT|Bacon (2 pieces) (Supplier D)"
+  },
+  {
+   "page": 1,
+   "y": 562,
+   "section": "MEAT",
+   "name": "Bacon (1 piece) (Supplier D)",
+   "values": {
+    "servingGrams": {
+     "raw": "7",
+     "value": 7
+    },
+    "calories": {
+     "raw": "36",
+     "value": 36
+    },
+    "caloriesFromFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "totalFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "106",
+     "value": 106
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "id": "MEAT|Bacon (1 piece) (Supplier D)"
+  },
+  {
+   "page": 1,
+   "y": 554,
+   "section": "MEAT",
+   "name": "Mini Patty",
+   "values": {
+    "servingGrams": {
+     "raw": "35",
+     "value": 35
+    },
+    "calories": {
+     "raw": "163",
+     "value": 163
+    },
+    "caloriesFromFat": {
+     "raw": "86",
+     "value": 86
+    },
+    "totalFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "satFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "32",
+     "value": 32
+    },
+    "sodium": {
+     "raw": "27",
+     "value": 27
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "9",
+     "value": 9
+    }
+   },
+   "id": "MEAT|Mini Patty"
+  },
+  {
+   "page": 1,
+   "y": 545,
+   "section": "MEAT",
+   "name": "Hamburger Patty",
+   "values": {
+    "servingGrams": {
+     "raw": "65",
+     "value": 65
+    },
+    "calories": {
+     "raw": "302",
+     "value": 302
+    },
+    "caloriesFromFat": {
+     "raw": "160",
+     "value": 160
+    },
+    "totalFat": {
+     "raw": "17",
+     "value": 17
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "60",
+     "value": 60
+    },
+    "sodium": {
+     "raw": "50",
+     "value": 50
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "16",
+     "value": 16
+    }
+   },
+   "id": "MEAT|Hamburger Patty"
+  },
+  {
+   "page": 1,
+   "y": 537,
+   "section": "MEAT",
+   "name": "Hot Dog (Supplier H)",
+   "values": {
+    "servingGrams": {
+     "raw": "90",
+     "value": 90
+    },
+    "calories": {
+     "raw": "280",
+     "value": 280
+    },
+    "caloriesFromFat": {
+     "raw": "235",
+     "value": 235
+    },
+    "totalFat": {
+     "raw": "26",
+     "value": 26
+    },
+    "satFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "56",
+     "value": 56
+    },
+    "sodium": {
+     "raw": "800",
+     "value": 800
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "11",
+     "value": 11
+    }
+   },
+   "id": "MEAT|Hot Dog (Supplier H)"
+  },
+  {
+   "page": 1,
+   "y": 529,
+   "section": "MEAT",
+   "name": "Hot Dog (Supplier K)",
+   "values": {
+    "servingGrams": {
+     "raw": "90",
+     "value": 90
+    },
+    "calories": {
+     "raw": "260",
+     "value": 260
+    },
+    "caloriesFromFat": {
+     "raw": "220",
+     "value": 220
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "60",
+     "value": 60
+    },
+    "sodium": {
+     "raw": "750",
+     "value": 750
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "11",
+     "value": 11
+    }
+   },
+   "id": "MEAT|Hot Dog (Supplier K)"
+  },
+  {
+   "page": 1,
+   "y": 509,
+   "section": "BUN",
+   "name": "Mini Bun",
+   "values": {
+    "servingGrams": {
+     "raw": "37",
+     "value": 37
+    },
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "caloriesFromFat": {
+     "raw": "40",
+     "value": 40
+    },
+    "totalFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "170",
+     "value": 170
+    },
+    "carbs": {
+     "raw": "20",
+     "value": 20
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "id": "BUN|Mini Bun"
+  },
+  {
+   "page": 1,
+   "y": 501,
+   "section": "BUN",
+   "name": "Hamburger Bun",
+   "values": {
+    "servingGrams": {
+     "raw": "77",
+     "value": 77
+    },
+    "calories": {
+     "raw": "240",
+     "value": 240
+    },
+    "caloriesFromFat": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "310",
+     "value": 310
+    },
+    "carbs": {
+     "raw": "35",
+     "value": 35
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   },
+   "id": "BUN|Hamburger Bun"
+  },
+  {
+   "page": 1,
+   "y": 493,
+   "section": "BUN",
+   "name": "Hot Dog Buns",
+   "values": {
+    "servingGrams": {
+     "raw": "71",
+     "value": 71
+    },
+    "calories": {
+     "raw": "220",
+     "value": 220
+    },
+    "caloriesFromFat": {
+     "raw": "73",
+     "value": 73
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "4",
+     "value": 4
+    },
+    "sodium": {
+     "raw": "290",
+     "value": 290
+    },
+    "carbs": {
+     "raw": "33",
+     "value": 33
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    }
+   },
+   "id": "BUN|Hot Dog Buns"
+  },
+  {
+   "page": 1,
+   "y": 473,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Mini Five Guys Style",
+   "values": {
+    "servingGrams": {
+     "raw": "175",
+     "value": 175
+    },
+    "calories": {
+     "raw": "405",
+     "value": 405
+    },
+    "caloriesFromFat": {
+     "raw": "157",
+     "value": 157
+    },
+    "totalFat": {
+     "raw": "17",
+     "value": 17
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "409",
+     "value": 409
+    },
+    "carbs": {
+     "raw": "55",
+     "value": 55
+    },
+    "fiber": {
+     "raw": "6",
+     "value": 6
+    },
+    "sugars": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style"
+  },
+  {
+   "page": 1,
+   "y": 464,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Little Five Guys Style",
+   "values": {
+    "servingGrams": {
+     "raw": "227",
+     "value": 227
+    },
+    "calories": {
+     "raw": "526",
+     "value": 526
+    },
+    "caloriesFromFat": {
+     "raw": "204",
+     "value": 204
+    },
+    "totalFat": {
+     "raw": "23",
+     "value": 23
+    },
+    "satFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "531",
+     "value": 531
+    },
+    "carbs": {
+     "raw": "72",
+     "value": 72
+    },
+    "fiber": {
+     "raw": "8",
+     "value": 8
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Little Five Guys Style"
+  },
+  {
+   "page": 1,
+   "y": 456,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Regular Five Guys Style",
+   "values": {
+    "servingGrams": {
+     "raw": "411",
+     "value": 411
+    },
+    "calories": {
+     "raw": "953",
+     "value": 953
+    },
+    "caloriesFromFat": {
+     "raw": "370",
+     "value": 370
+    },
+    "totalFat": {
+     "raw": "41",
+     "value": 41
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "962",
+     "value": 962
+    },
+    "carbs": {
+     "raw": "131",
+     "value": 131
+    },
+    "fiber": {
+     "raw": "15",
+     "value": 15
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "15",
+     "value": 15
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Regular Five Guys Style"
+  },
+  {
+   "page": 1,
+   "y": 448,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Large Five Guys Style",
+   "values": {
+    "servingGrams": {
+     "raw": "567",
+     "value": 567
+    },
+    "calories": {
+     "raw": "1314",
+     "value": 1314
+    },
+    "caloriesFromFat": {
+     "raw": "511",
+     "value": 511
+    },
+    "totalFat": {
+     "raw": "57",
+     "value": 57
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1327",
+     "value": 1327
+    },
+    "carbs": {
+     "raw": "181",
+     "value": 181
+    },
+    "fiber": {
+     "raw": "21",
+     "value": 21
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "20",
+     "value": 20
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Large Five Guys Style"
+  },
+  {
+   "page": 1,
+   "y": 439,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Mini Five Guys Style",
+   "values": {
+    "servingGrams": {
+     "raw": "178",
+     "value": 178
+    },
+    "calories": {
+     "raw": "413",
+     "value": 413
+    },
+    "caloriesFromFat": {
+     "raw": "160",
+     "value": 160
+    },
+    "totalFat": {
+     "raw": "17",
+     "value": 17
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "417",
+     "value": 417
+    },
+    "carbs": {
+     "raw": "56",
+     "value": 56
+    },
+    "fiber": {
+     "raw": "6",
+     "value": 6
+    },
+    "sugars": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Mini Five Guys Style#2"
+  },
+  {
+   "page": 1,
+   "y": 431,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Little Cajun Style",
+   "values": {
+    "servingGrams": {
+     "raw": "232",
+     "value": 232
+    },
+    "calories": {
+     "raw": "540",
+     "value": 540
+    },
+    "caloriesFromFat": {
+     "raw": "204",
+     "value": 204
+    },
+    "totalFat": {
+     "raw": "28",
+     "value": 28
+    },
+    "satFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "862",
+     "value": 862
+    },
+    "carbs": {
+     "raw": "75",
+     "value": 75
+    },
+    "fiber": {
+     "raw": "8",
+     "value": 8
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Little Cajun Style"
+  },
+  {
+   "page": 1,
+   "y": 423,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Regular Cajun Style",
+   "values": {
+    "servingGrams": {
+     "raw": "416",
+     "value": 416
+    },
+    "calories": {
+     "raw": "967",
+     "value": 967
+    },
+    "caloriesFromFat": {
+     "raw": "370",
+     "value": 370
+    },
+    "totalFat": {
+     "raw": "41",
+     "value": 41
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1293",
+     "value": 1293
+    },
+    "carbs": {
+     "raw": "134",
+     "value": 134
+    },
+    "fiber": {
+     "raw": "15",
+     "value": 15
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "15",
+     "value": 15
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Regular Cajun Style"
+  },
+  {
+   "page": 1,
+   "y": 414,
+   "section": "FRIES - COOKED IN 100% PEANUT OIL",
+   "name": "Large Cajun Style",
+   "values": {
+    "servingGrams": {
+     "raw": "572",
+     "value": 572
+    },
+    "calories": {
+     "raw": "1328",
+     "value": 1328
+    },
+    "caloriesFromFat": {
+     "raw": "511",
+     "value": 511
+    },
+    "totalFat": {
+     "raw": "57",
+     "value": 57
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1658",
+     "value": 1658
+    },
+    "carbs": {
+     "raw": "184",
+     "value": 184
+    },
+    "fiber": {
+     "raw": "21",
+     "value": 21
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "20",
+     "value": 20
+    }
+   },
+   "id": "FRIES - COOKED IN 100% PEANUT OIL|Large Cajun Style"
+  },
+  {
+   "page": 1,
+   "y": 395,
+   "section": "TOPPINGS",
+   "name": "A.1.® Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "17",
+     "value": 17
+    },
+    "calories": {
+     "raw": "15",
+     "value": 15
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "280",
+     "value": 280
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|A.1.® Sauce"
+  },
+  {
+   "page": 1,
+   "y": 386,
+   "section": "TOPPINGS",
+   "name": "BBQ Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "28",
+     "value": 28
+    },
+    "calories": {
+     "raw": "49",
+     "value": 49
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "400",
+     "value": 400
+    },
+    "carbs": {
+     "raw": "15",
+     "value": 15
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "TOPPINGS|BBQ Sauce"
+  },
+  {
+   "page": 1,
+   "y": 378,
+   "section": "TOPPINGS",
+   "name": "Cheese (1 slice) (Supplier K)",
+   "values": {
+    "servingGrams": {
+     "raw": "19",
+     "value": 19
+    },
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "caloriesFromFat": {
+     "raw": "50",
+     "value": 50
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "3.5",
+     "value": 3.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "300",
+     "value": 300
+    },
+    "carbs": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    }
+   },
+   "id": "TOPPINGS|Cheese (1 slice) (Supplier K)"
+  },
+  {
+   "page": 1,
+   "y": 369,
+   "section": "TOPPINGS",
+   "name": "Cheese (1 slice) (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "19",
+     "value": 19
+    },
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "caloriesFromFat": {
+     "raw": "50",
+     "value": 50
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "3.5",
+     "value": 3.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "330",
+     "value": 330
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "id": "TOPPINGS|Cheese (1 slice) (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 361,
+   "section": "TOPPINGS",
+   "name": "Cheese (1/2 slice) (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "9",
+     "value": 9
+    },
+    "calories": {
+     "raw": "35",
+     "value": 35
+    },
+    "caloriesFromFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "totalFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "165",
+     "value": 165
+    },
+    "carbs": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "2",
+     "value": 2
+    }
+   },
+   "id": "TOPPINGS|Cheese (1/2 slice) (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 353,
+   "section": "TOPPINGS",
+   "name": "Green Peppers",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "3",
+     "value": 3
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1",
+     "value": 1
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Green Peppers"
+  },
+  {
+   "page": 1,
+   "y": 344,
+   "section": "TOPPINGS",
+   "name": "Grilled Mushrooms",
+   "values": {
+    "servingGrams": {
+     "raw": "21",
+     "value": 21
+    },
+    "calories": {
+     "raw": "6",
+     "value": 6
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "50",
+     "value": 50
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Grilled Mushrooms"
+  },
+  {
+   "page": 1,
+   "y": 336,
+   "section": "TOPPINGS",
+   "name": "Hot Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "5",
+     "value": 5
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "200",
+     "value": 200
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Hot Sauce"
+  },
+  {
+   "page": 1,
+   "y": 328,
+   "section": "TOPPINGS",
+   "name": "Jalapeño Peppers",
+   "values": {
+    "servingGrams": {
+     "raw": "11",
+     "value": 11
+    },
+    "calories": {
+     "raw": "3",
+     "value": 3
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Jalapeño Peppers"
+  },
+  {
+   "page": 1,
+   "y": 319,
+   "section": "TOPPINGS",
+   "name": "Ketchup",
+   "values": {
+    "servingGrams": {
+     "raw": "17",
+     "value": 17
+    },
+    "calories": {
+     "raw": "30",
+     "value": 30
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "160",
+     "value": 160
+    },
+    "carbs": {
+     "raw": "5",
+     "value": 5
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Ketchup"
+  },
+  {
+   "page": 1,
+   "y": 311,
+   "section": "TOPPINGS",
+   "name": "Lettuce",
+   "values": {
+    "servingGrams": {
+     "raw": "30",
+     "value": 30
+    },
+    "calories": {
+     "raw": "3",
+     "value": 3
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "3",
+     "value": 3
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Lettuce"
+  },
+  {
+   "page": 1,
+   "y": 303,
+   "section": "TOPPINGS",
+   "name": "Mayonnaise (Supplier K)",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "111",
+     "value": 111
+    },
+    "caloriesFromFat": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "70",
+     "value": 70
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Mayonnaise (Supplier K)"
+  },
+  {
+   "page": 1,
+   "y": 294,
+   "section": "TOPPINGS",
+   "name": "Mayonnaise (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "103",
+     "value": 103
+    },
+    "caloriesFromFat": {
+     "raw": "101",
+     "value": 101
+    },
+    "totalFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "7",
+     "value": 7
+    },
+    "sodium": {
+     "raw": "69",
+     "value": 69
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Mayonnaise (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 286,
+   "section": "TOPPINGS",
+   "name": "Mustard",
+   "values": {
+    "servingGrams": {
+     "raw": "5",
+     "value": 5
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "55",
+     "value": 55
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Mustard"
+  },
+  {
+   "page": 1,
+   "y": 277,
+   "section": "TOPPINGS",
+   "name": "Onions / Grilled Onions",
+   "values": {
+    "servingGrams": {
+     "raw": "26",
+     "value": 26
+    },
+    "calories": {
+     "raw": "11",
+     "value": 11
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1",
+     "value": 1
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Onions / Grilled Onions"
+  },
+  {
+   "page": 1,
+   "y": 269,
+   "section": "TOPPINGS",
+   "name": "Pickles (Supplier M)",
+   "values": {
+    "servingGrams": {
+     "raw": "28",
+     "value": 28
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "260",
+     "value": 260
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Pickles (Supplier M)"
+  },
+  {
+   "page": 1,
+   "y": 261,
+   "section": "TOPPINGS",
+   "name": "Pickles (Supplier B)",
+   "values": {
+    "servingGrams": {
+     "raw": "28",
+     "value": 28
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "240",
+     "value": 240
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Pickles (Supplier B)"
+  },
+  {
+   "page": 1,
+   "y": 252,
+   "section": "TOPPINGS",
+   "name": "Relish",
+   "values": {
+    "servingGrams": {
+     "raw": "15",
+     "value": 15
+    },
+    "calories": {
+     "raw": "16",
+     "value": 16
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "85",
+     "value": 85
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "TOPPINGS|Relish"
+  },
+  {
+   "page": 1,
+   "y": 244,
+   "section": "TOPPINGS",
+   "name": "Tomatoes",
+   "values": {
+    "servingGrams": {
+     "raw": "52",
+     "value": 52
+    },
+    "calories": {
+     "raw": "8",
+     "value": 8
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "3",
+     "value": 3
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "TOPPINGS|Tomatoes"
+  },
+  {
+   "page": 1,
+   "y": 224,
+   "section": "MILKSHAKES",
+   "name": "Vanilla Shake Base",
+   "values": {
+    "servingGrams": {
+     "raw": "315",
+     "value": 315
+    },
+    "calories": {
+     "raw": "524",
+     "value": 524
+    },
+    "caloriesFromFat": {
+     "raw": "230",
+     "value": 230
+    },
+    "totalFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "satFat": {
+     "raw": "16",
+     "value": 16
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "96",
+     "value": 96
+    },
+    "sodium": {
+     "raw": "317",
+     "value": 317
+    },
+    "carbs": {
+     "raw": "65",
+     "value": 65
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "64",
+     "value": 64
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    }
+   },
+   "id": "MILKSHAKES|Vanilla Shake Base"
+  },
+  {
+   "page": 1,
+   "y": 216,
+   "section": "MILKSHAKES",
+   "name": "Whipped Cream (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "7",
+     "value": 7
+    },
+    "calories": {
+     "raw": "7",
+     "value": 7
+    },
+    "caloriesFromFat": {
+     "raw": "15",
+     "value": 15
+    },
+    "totalFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MILKSHAKES|Whipped Cream (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 208,
+   "section": "MILKSHAKES",
+   "name": "Whipped Cream (Supplier A)",
+   "values": {
+    "servingGrams": {
+     "raw": "6",
+     "value": 6
+    },
+    "calories": {
+     "raw": "6",
+     "value": 6
+    },
+    "caloriesFromFat": {
+     "raw": "15",
+     "value": 15
+    },
+    "totalFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MILKSHAKES|Whipped Cream (Supplier A)"
+  },
+  {
+   "page": 1,
+   "y": 188,
+   "section": "MIX-INS",
+   "name": "Blackberry Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "60",
+     "value": 60
+    },
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "20",
+     "value": 20
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "18",
+     "value": 18
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MIX-INS|Blackberry Sauce"
+  },
+  {
+   "page": 1,
+   "y": 179,
+   "section": "MIX-INS",
+   "name": "Bacon (2 pieces)",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "caloriesFromFat": {
+     "raw": "50",
+     "value": 50
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "210",
+     "value": 210
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    }
+   },
+   "id": "MIX-INS|Bacon (2 pieces)"
+  },
+  {
+   "page": 1,
+   "y": 171,
+   "section": "MIX-INS",
+   "name": "Banana Marinade",
+   "values": {
+    "servingGrams": {
+     "raw": "120",
+     "value": 120
+    },
+    "calories": {
+     "raw": "174",
+     "value": 174
+    },
+    "caloriesFromFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "31",
+     "value": 31
+    },
+    "carbs": {
+     "raw": "43",
+     "value": 43
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "33",
+     "value": 33
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "MIX-INS|Banana Marinade"
+  },
+  {
+   "page": 1,
+   "y": 163,
+   "section": "MIX-INS",
+   "name": "Chocolate",
+   "values": {
+    "servingGrams": {
+     "raw": "50",
+     "value": 50
+    },
+    "calories": {
+     "raw": "133",
+     "value": 133
+    },
+    "caloriesFromFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "totalFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "30",
+     "value": 30
+    },
+    "carbs": {
+     "raw": "30",
+     "value": 30
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "22",
+     "value": 22
+    },
+    "protein": {
+     "raw": "2",
+     "value": 2
+    }
+   },
+   "id": "MIX-INS|Chocolate"
+  },
+  {
+   "page": 1,
+   "y": 154,
+   "section": "MIX-INS",
+   "name": "Coffee",
+   "values": {
+    "servingGrams": {
+     "raw": "17",
+     "value": 17
+    },
+    "calories": {
+     "raw": "27",
+     "value": 27
+    },
+    "caloriesFromFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "totalFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "105",
+     "value": 105
+    },
+    "carbs": {
+     "raw": "7",
+     "value": 7
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "MIX-INS|Coffee"
+  },
+  {
+   "page": 1,
+   "y": 146,
+   "section": "MIX-INS",
+   "name": "Oreo® Crème",
+   "values": {
+    "servingGrams": {
+     "raw": "50",
+     "value": 50
+    },
+    "calories": {
+     "raw": "320",
+     "value": 320
+    },
+    "caloriesFromFat": {
+     "raw": "224",
+     "value": 224
+    },
+    "totalFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "48",
+     "value": 48
+    },
+    "carbs": {
+     "raw": "23",
+     "value": 23
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "23",
+     "value": 23
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MIX-INS|Oreo® Crème"
+  },
+  {
+   "page": 1,
+   "y": 138,
+   "section": "MIX-INS",
+   "name": "Oreo® Cookie Pieces",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "caloriesFromFat": {
+     "raw": "46",
+     "value": 46
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "86",
+     "value": 86
+    },
+    "carbs": {
+     "raw": "18",
+     "value": 18
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    }
+   },
+   "id": "MIX-INS|Oreo® Cookie Pieces"
+  },
+  {
+   "page": 1,
+   "y": 129,
+   "section": "MIX-INS",
+   "name": "Peanut Butter",
+   "values": {
+    "servingGrams": {
+     "raw": "50",
+     "value": 50
+    },
+    "calories": {
+     "raw": "322",
+     "value": 322
+    },
+    "caloriesFromFat": {
+     "raw": "250",
+     "value": 250
+    },
+    "totalFat": {
+     "raw": "29",
+     "value": 29
+    },
+    "satFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "218",
+     "value": 218
+    },
+    "carbs": {
+     "raw": "9",
+     "value": 9
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "9",
+     "value": 9
+    }
+   },
+   "id": "MIX-INS|Peanut Butter"
+  },
+  {
+   "page": 1,
+   "y": 121,
+   "section": "MIX-INS",
+   "name": "Reese’s® Peanut Butter Cup",
+   "values": {
+    "servingGrams": {
+     "raw": "28",
+     "value": 28
+    },
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "caloriesFromFat": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "98",
+     "value": 98
+    },
+    "carbs": {
+     "raw": "15",
+     "value": 15
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "14",
+     "value": 14
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "id": "MIX-INS|Reese’s® Peanut Butter Cup"
+  },
+  {
+   "page": 1,
+   "y": 113,
+   "section": "MIX-INS",
+   "name": "Salted Caramel",
+   "values": {
+    "servingGrams": {
+     "raw": "50",
+     "value": 50
+    },
+    "calories": {
+     "raw": "155",
+     "value": 155
+    },
+    "caloriesFromFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "totalFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "satFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "290",
+     "value": 290
+    },
+    "carbs": {
+     "raw": "37",
+     "value": 37
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "28",
+     "value": 28
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "MIX-INS|Salted Caramel"
+  },
+  {
+   "page": 1,
+   "y": 104,
+   "section": "MIX-INS",
+   "name": "Strawberry",
+   "values": {
+    "servingGrams": {
+     "raw": "80",
+     "value": 80
+    },
+    "calories": {
+     "raw": "107",
+     "value": 107
+    },
+    "caloriesFromFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "totalFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "12",
+     "value": 12
+    },
+    "carbs": {
+     "raw": "28",
+     "value": 28
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "24",
+     "value": 24
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "MIX-INS|Strawberry"
+  },
+  {
+   "page": 1,
+   "y": 79,
+   "section": "MINI MILKSHAKES",
+   "name": "Mini Vanilla Shake Base",
+   "values": {
+    "servingGrams": {
+     "raw": "155",
+     "value": 155
+    },
+    "calories": {
+     "raw": "250",
+     "value": 250
+    },
+    "caloriesFromFat": {
+     "raw": "114",
+     "value": 114
+    },
+    "totalFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "48",
+     "value": 48
+    },
+    "sodium": {
+     "raw": "157",
+     "value": 157
+    },
+    "carbs": {
+     "raw": "33",
+     "value": 33
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "32",
+     "value": 32
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    }
+   },
+   "id": "MINI MILKSHAKES|Mini Vanilla Shake Base"
+  },
+  {
+   "page": 1,
+   "y": 71,
+   "section": "MINI MILKSHAKES",
+   "name": "Whipped Cream (Supplier S)",
+   "values": {
+    "servingGrams": {
+     "raw": "4",
+     "value": 4
+    },
+    "calories": {
+     "raw": "4",
+     "value": 4
+    },
+    "caloriesFromFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "totalFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES|Whipped Cream (Supplier S)"
+  },
+  {
+   "page": 1,
+   "y": 62,
+   "section": "MINI MILKSHAKES",
+   "name": "Whipped Cream (Supplier A)",
+   "values": {
+    "servingGrams": {
+     "raw": "3",
+     "value": 3
+    },
+    "calories": {
+     "raw": "3",
+     "value": 3
+    },
+    "caloriesFromFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "totalFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES|Whipped Cream (Supplier A)"
+  },
+  {
+   "page": 2,
+   "y": 721,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Blackberry Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "30",
+     "value": 30
+    },
+    "calories": {
+     "raw": "40",
+     "value": 40
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Blackberry Sauce"
+  },
+  {
+   "page": 2,
+   "y": 713,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Bacon (2 pieces)",
+   "values": {
+    "servingGrams": {
+     "raw": "7",
+     "value": 7
+    },
+    "calories": {
+     "raw": "35",
+     "value": 35
+    },
+    "caloriesFromFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "totalFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "7",
+     "value": 7
+    },
+    "sodium": {
+     "raw": "105",
+     "value": 105
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "2",
+     "value": 2
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Bacon (2 pieces)"
+  },
+  {
+   "page": 2,
+   "y": 704,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Banana Marinade",
+   "values": {
+    "servingGrams": {
+     "raw": "60",
+     "value": 60
+    },
+    "calories": {
+     "raw": "87",
+     "value": 87
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "15",
+     "value": 15
+    },
+    "carbs": {
+     "raw": "21",
+     "value": 21
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "16",
+     "value": 16
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Banana Marinade"
+  },
+  {
+   "page": 2,
+   "y": 696,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Chocolate",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "66",
+     "value": 66
+    },
+    "caloriesFromFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "totalFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "15",
+     "value": 15
+    },
+    "carbs": {
+     "raw": "15",
+     "value": 15
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Chocolate"
+  },
+  {
+   "page": 2,
+   "y": 688,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Coffee",
+   "values": {
+    "servingGrams": {
+     "raw": "8",
+     "value": 8
+    },
+    "calories": {
+     "raw": "13",
+     "value": 13
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "52",
+     "value": 52
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Coffee"
+  },
+  {
+   "page": 2,
+   "y": 679,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Oreo® Crème",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "160",
+     "value": 160
+    },
+    "caloriesFromFat": {
+     "raw": "112",
+     "value": 112
+    },
+    "totalFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "24",
+     "value": 24
+    },
+    "carbs": {
+     "raw": "11",
+     "value": 11
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Oreo® Crème"
+  },
+  {
+   "page": 2,
+   "y": 671,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Oreo® Cookie Pieces",
+   "values": {
+    "servingGrams": {
+     "raw": "12",
+     "value": 12
+    },
+    "calories": {
+     "raw": "60",
+     "value": 60
+    },
+    "caloriesFromFat": {
+     "raw": "23",
+     "value": 23
+    },
+    "totalFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "satFat": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "43",
+     "value": 43
+    },
+    "carbs": {
+     "raw": "9",
+     "value": 9
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "5",
+     "value": 5
+    },
+    "protein": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Oreo® Cookie Pieces"
+  },
+  {
+   "page": 2,
+   "y": 662,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Peanut Butter",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "161",
+     "value": 161
+    },
+    "caloriesFromFat": {
+     "raw": "125",
+     "value": 125
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "109",
+     "value": 109
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Peanut Butter"
+  },
+  {
+   "page": 2,
+   "y": 654,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Reese’s® Peanut Butter Cup",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "75",
+     "value": 75
+    },
+    "caloriesFromFat": {
+     "raw": "40",
+     "value": 40
+    },
+    "totalFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "1",
+     "value": 1
+    },
+    "sodium": {
+     "raw": "49",
+     "value": 49
+    },
+    "carbs": {
+     "raw": "7",
+     "value": 7
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Reese’s® Peanut Butter Cup"
+  },
+  {
+   "page": 2,
+   "y": 646,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Salted Caramel",
+   "values": {
+    "servingGrams": {
+     "raw": "25",
+     "value": 25
+    },
+    "calories": {
+     "raw": "77",
+     "value": 77
+    },
+    "caloriesFromFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "1",
+     "value": 1
+    },
+    "sodium": {
+     "raw": "145",
+     "value": 145
+    },
+    "carbs": {
+     "raw": "18",
+     "value": 18
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "14",
+     "value": 14
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Salted Caramel"
+  },
+  {
+   "page": 2,
+   "y": 637,
+   "section": "MINI MILKSHAKES MIX-INS",
+   "name": "Strawberry",
+   "values": {
+    "servingGrams": {
+     "raw": "40",
+     "value": 40
+    },
+    "calories": {
+     "raw": "53",
+     "value": 53
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "6",
+     "value": 6
+    },
+    "carbs": {
+     "raw": "14",
+     "value": 14
+    },
+    "fiber": {
+     "raw": "<1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "12",
+     "value": 12
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "MINI MILKSHAKES MIX-INS|Strawberry"
+  },
+  {
+   "page": 2,
+   "y": 618,
+   "section": "DRINKS",
+   "name": "Chocolate Milk",
+   "values": {
+    "servingGrams": {
+     "raw": "245",
+     "value": 245
+    },
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "180",
+     "value": 180
+    },
+    "carbs": {
+     "raw": "23",
+     "value": 23
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "22",
+     "value": 22
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "id": "DRINKS|Chocolate Milk"
+  },
+  {
+   "page": 2,
+   "y": 609,
+   "section": "DRINKS",
+   "name": "Low Fat Milk",
+   "values": {
+    "servingGrams": {
+     "raw": "213",
+     "value": 213
+    },
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "90",
+     "value": 90
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   },
+   "id": "DRINKS|Low Fat Milk"
+  },
+  {
+   "page": 2,
+   "y": 601,
+   "section": "DRINKS",
+   "name": "Apple Juice",
+   "values": {
+    "servingGrams": {
+     "raw": "177",
+     "value": 177
+    },
+    "calories": {
+     "raw": "35",
+     "value": 35
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "15",
+     "value": 15
+    },
+    "carbs": {
+     "raw": "9",
+     "value": 9
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "DRINKS|Apple Juice"
+  },
+  {
+   "page": 2,
+   "y": 593,
+   "section": "DRINKS",
+   "name": "Orange Juice Blend",
+   "values": {
+    "servingGrams": {
+     "raw": "300",
+     "value": 300
+    },
+    "calories": {
+     "raw": "140",
+     "value": 140
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "5",
+     "value": 5
+    },
+    "carbs": {
+     "raw": "34",
+     "value": 34
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "33",
+     "value": 33
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    }
+   },
+   "id": "DRINKS|Orange Juice Blend"
+  },
+  {
+   "page": 2,
+   "y": 573,
+   "section": "SAUCES",
+   "name": "Cheese Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "90",
+     "value": 90
+    },
+    "calories": {
+     "raw": "92",
+     "value": 92
+    },
+    "caloriesFromFat": {
+     "raw": "62",
+     "value": 62
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "622",
+     "value": 622
+    },
+    "carbs": {
+     "raw": "7",
+     "value": 7
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    }
+   },
+   "id": "SAUCES|Cheese Sauce"
+  },
+  {
+   "page": 2,
+   "y": 564,
+   "section": "SAUCES",
+   "name": "Five Guys Sauce",
+   "values": {
+    "servingGrams": {
+     "raw": "35",
+     "value": 35
+    },
+    "calories": {
+     "raw": "169",
+     "value": 169
+    },
+    "caloriesFromFat": {
+     "raw": "141",
+     "value": 141
+    },
+    "totalFat": {
+     "raw": "15",
+     "value": 15
+    },
+    "satFat": {
+     "raw": "2.8",
+     "value": 2.8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "300",
+     "value": 300
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "SAUCES|Five Guys Sauce"
+  },
+  {
+   "page": 2,
+   "y": 545,
+   "section": "PEANUTS",
+   "name": "Bulk Peanuts (1oz.)",
+   "values": {
+    "servingGrams": {
+     "raw": "30",
+     "value": 30
+    },
+    "calories": {
+     "raw": "170",
+     "value": 170
+    },
+    "caloriesFromFat": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "180",
+     "value": 180
+    },
+    "carbs": {
+     "raw": "5",
+     "value": 5
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   },
+   "id": "PEANUTS|Bulk Peanuts (1oz.)"
+  },
+  {
+   "page": 2,
+   "y": 536,
+   "section": "PEANUTS",
+   "name": "Cajun Peanuts",
+   "values": {
+    "servingGrams": {
+     "raw": "30",
+     "value": 30
+    },
+    "calories": {
+     "raw": "170",
+     "value": 170
+    },
+    "caloriesFromFat": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "180",
+     "value": 180
+    },
+    "carbs": {
+     "raw": "5",
+     "value": 5
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   },
+   "id": "PEANUTS|Cajun Peanuts"
+  },
+  {
+   "page": 2,
+   "y": 517,
+   "section": "OTHER ITEMS",
+   "name": "Fry Sauce Bulk",
+   "values": {
+    "servingGrams": {
+     "raw": "28",
+     "value": 28
+    },
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "caloriesFromFat": {
+     "raw": "58",
+     "value": 58
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "8",
+     "value": 8
+    },
+    "sodium": {
+     "raw": "294",
+     "value": 294
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "OTHER ITEMS|Fry Sauce Bulk"
+  },
+  {
+   "page": 2,
+   "y": 509,
+   "section": "OTHER ITEMS",
+   "name": "Fry Sauce PC",
+   "values": {
+    "servingGrams": {
+     "raw": "35",
+     "value": 35
+    },
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "caloriesFromFat": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "240",
+     "value": 240
+    },
+    "carbs": {
+     "raw": "5",
+     "value": 5
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "OTHER ITEMS|Fry Sauce PC"
+  },
+  {
+   "page": 2,
+   "y": 501,
+   "section": "OTHER ITEMS",
+   "name": "Malt Vinegar (1tbs)",
+   "values": {
+    "servingGrams": {
+     "raw": "15",
+     "value": 15
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "2",
+     "value": 2
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "OTHER ITEMS|Malt Vinegar (1tbs)"
+  },
+  {
+   "page": 2,
+   "y": 493,
+   "section": "OTHER ITEMS",
+   "name": "Eggs (2)",
+   "values": {
+    "servingGrams": {
+     "raw": "105",
+     "value": 105
+    },
+    "calories": {
+     "raw": "160",
+     "value": 160
+    },
+    "caloriesFromFat": {
+     "raw": "87",
+     "value": 87
+    },
+    "totalFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "satFat": {
+     "raw": "3.5",
+     "value": 3.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "400",
+     "value": 400
+    },
+    "sodium": {
+     "raw": "130",
+     "value": 130
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "13",
+     "value": 13
+    }
+   },
+   "id": "OTHER ITEMS|Eggs (2)"
+  },
+  {
+   "page": 2,
+   "y": 485,
+   "section": "OTHER ITEMS",
+   "name": "Liquid Butter Flavored Oil",
+   "values": {
+    "servingGrams": {
+     "raw": "14",
+     "value": 14
+    },
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "caloriesFromFat": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "110",
+     "value": 110
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "OTHER ITEMS|Liquid Butter Flavored Oil"
+  },
+  {
+   "page": 2,
+   "y": 477,
+   "section": "OTHER ITEMS",
+   "name": "Chives Seasoning",
+   "values": {
+    "servingGrams": {
+     "raw": "1-2",
+     "value": null,
+     "range": [
+      1,
+      2
+     ]
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "id": "OTHER ITEMS|Chives Seasoning"
+  },
+  {
+   "page": 2,
+   "y": 469,
+   "section": "OTHER ITEMS",
+   "name": "Lemons (1 slice)",
+   "values": {
+    "servingGrams": {
+     "raw": "10",
+     "value": 10
+    },
+    "calories": {
+     "raw": "3",
+     "value": 3
+    },
+    "caloriesFromFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "fiber": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "sugars": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    },
+    "protein": {
+     "raw": "< 1",
+     "value": null,
+     "lessThan": 1
+    }
+   },
+   "id": "OTHER ITEMS|Lemons (1 slice)"
+  }
+ ]
+}

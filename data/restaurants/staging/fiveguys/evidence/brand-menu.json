@@ -1,0 +1,321 @@
+{
+ "url": "https://www.fiveguys.com/menu/",
+ "retrievedAt": "2026-12-06T22:41:55.445Z",
+ "how": "fiveguys.com/menu/<section>/ fetched as HTML; each product card's name, description and printed calories, and the page's order.fiveguys.com links, in page order.",
+ "sections": [
+  {
+   "name": "burgers",
+   "url": "https://www.fiveguys.com/menu/burgers/",
+   "items": [
+    {
+     "name": "Hamburger",
+     "description": "Fresh, 100% beef patties hot off the grill and placed on a soft, toasted sesame seed bun. Add as many toppings as you want.",
+     "calories": "840 Cal"
+    },
+    {
+     "name": "Bacon Burger",
+     "description": "Fresh, 100% beef patties hot off the grill, layered with strips of crispy Applewood smoked bacon and placed on a soft, toasted sesame seed bun. Add as many toppings as you want.",
+     "calories": "920 Cal"
+    },
+    {
+     "name": "Bacon Cheeseburger",
+     "description": "Fresh, 100% beef patties hot off the grill with American-style cheese and crispy Applewood smoked bacon. Placed on a soft, toasted sesame seed bun. Add as many toppings as you want.",
+     "calories": "1060 Cal"
+    },
+    {
+     "name": "Cheeseburger",
+     "description": "American-style cheese melted between fresh, 100% beef patties and placed on a soft, toasted sesame seed bun. Add as many toppings as you want.",
+     "calories": "980 Cal"
+    },
+    {
+     "name": "Little Hamburger",
+     "description": "A fresh, 100% beef patty hot off the grill. Add as many toppings as you want.",
+     "calories": "540 Cal"
+    },
+    {
+     "name": "Little Cheeseburger",
+     "description": "A fresh, 100% beef patty hot off the grill with American-style cheese. Add as many toppings as you want.",
+     "calories": "610 Cal"
+    },
+    {
+     "name": "Little Bacon Burger",
+     "description": "A fresh, 100% beef patty hot off the grill with strips of crispy Applewood smoked bacon on top. Add as many toppings as you want.",
+     "calories": "620 Cal"
+    },
+    {
+     "name": "Little Bacon Cheeseburger",
+     "description": "A fresh, 100% beef patty hot off the grill with American-style cheese and strips of crispy Applewood smoked bacon on top. Add as many toppings as you want.",
+     "calories": "690 Cal"
+    }
+   ],
+   "orderLinks": [
+    "https://order.fiveguys.com/DL/menu/burgers/87072",
+    "https://order.fiveguys.com/DL/menu/burgers/87076",
+    "https://order.fiveguys.com/DL/menu/burgers/87078",
+    "https://order.fiveguys.com/DL/menu/burgers/87074",
+    "https://order.fiveguys.com/DL/menu/burgers/87073",
+    "https://order.fiveguys.com/DL/menu/burgers/87075",
+    "https://order.fiveguys.com/DL/menu/burgers/87077",
+    "https://order.fiveguys.com/DL/menu/burgers/87079"
+   ]
+  },
+  {
+   "name": "dogs",
+   "url": "https://www.fiveguys.com/menu/dogs/",
+   "items": [
+    {
+     "name": "Hot Dog",
+     "description": "A simple all-beef dog, grilled to caramelized perfection. Fix it up with any of your favorite toppings.",
+     "calories": "520 Cal"
+    },
+    {
+     "name": "Cheese Dog",
+     "description": "Everything you love about our classic dog, plus a layer of melted American-style cheese and your favorite toppings.",
+     "calories": "590 Cal"
+    },
+    {
+     "name": "Bacon Dog",
+     "description": "All-beef dog plus crispy Applewood smoked bacon for a flavorful duo. Add any of your favorite toppings.",
+     "calories": "600 Cal"
+    },
+    {
+     "name": "Bacon Cheese Dog",
+     "description": "The ultimate way to dress a dog. Applewood smoked bacon, American-style cheese and any of your favorite toppings",
+     "calories": "670 Cal"
+    }
+   ],
+   "orderLinks": [
+    "https://order.fiveguys.com/DL/menu/hot-dogs/87080",
+    "https://order.fiveguys.com/DL/menu/hot-dogs/87082",
+    "https://order.fiveguys.com/DL/menu/hot-dogs/87081",
+    "https://order.fiveguys.com/DL/menu/hot-dogs/87083"
+   ]
+  },
+  {
+   "name": "sandwiches",
+   "url": "https://www.fiveguys.com/menu/sandwiches/",
+   "items": [
+    {
+     "name": "Patty Melt",
+     "description": "A burger patty in between slices of American-style cheese melted on an inside-out sesame seed bun and grilled until golden brown. Add as many toppings as you’d like.",
+     "calories": "790 Cal"
+    },
+    {
+     "name": "Veggie Sandwich",
+     "description": "Freshly grilled onions, mushrooms and green peppers layered with lettuce and tomatoes on a soft, toasted sesame seed bun.",
+     "calories": "265 Cal"
+    },
+    {
+     "name": "Egg & Cheese",
+     "description": "Fresh, cage-free eggs with melted American-style cheese and served on a soft, toasted sesame seed bun with your choice of toppings. Available at select locations.",
+     "calories": "540 Cal"
+    },
+    {
+     "name": "Egg Sandwich",
+     "description": "Fresh, cage-free eggs served on a soft, toasted sesame seed bun with your choice of toppings. Available at select locations.",
+     "calories": "400 Cal"
+    },
+    {
+     "name": "Cheese Veggie Sandwich",
+     "description": "Freshly grilled onions, mushrooms and green peppers layered with lettuce, tomatoes and slices of American-style cheese on a soft, toasted sesame seed bun.",
+     "calories": "415 Cal"
+    },
+    {
+     "name": "Grilled Cheese",
+     "description": "Slices of American-style cheese melted on an inside-out sesame seed bun with toppings of your choice and grilled until golden brown.",
+     "calories": "470 Cal"
+    },
+    {
+     "name": "BLT",
+     "description": "Strips of crispy Applewood smoked bacon from one of America’s last smokehouses, fresh tomato slices, mayo and hand-shredded lettuce on a soft, toasted sesame seed bun.",
+     "calories": "600 Cal"
+    },
+    {
+     "name": "Bacon, Egg & Cheese",
+     "description": "Fresh, cage-free eggs, topped with melted American-style cheese and crispy bacon, served on a soft, toasted sesame seed bun with your choice of toppings. Available at select locations.",
+     "calories": "700 Cal"
+    },
+    {
+     "name": "Egg & Bacon",
+     "description": "Fresh, cage-free eggs topped with crispy bacon and served on a soft, toasted sesame seed bun with your choice of toppings. Available at select locations.",
+     "calories": "560 Cal"
+    }
+   ],
+   "orderLinks": [
+    "https://order.fiveguys.com/DL/menu/sandwiches/821140",
+    "https://order.fiveguys.com/DL/menu/sandwiches/87084",
+    "https://order.fiveguys.com/DL/menu/breakfast/105957",
+    "https://order.fiveguys.com/DL/menu/breakfast/105956",
+    "https://order.fiveguys.com/DL/menu/sandwiches/87086",
+    "https://order.fiveguys.com/DL/menu/sandwiches/87085",
+    "https://order.fiveguys.com/DL/menu/sandwiches/101200",
+    "https://order.fiveguys.com/DL/menu/breakfast/105959",
+    "https://order.fiveguys.com/DL/menu/breakfast/105958"
+   ]
+  },
+  {
+   "name": "fries",
+   "url": "https://www.fiveguys.com/menu/fries/",
+   "items": [
+    {
+     "name": "Cajun Style",
+     "description": "Freshly made boardwalk-style fries cooked in 100% refined peanut oil, with a heavy dose of Cajun spice.",
+     "calories": "530-1100 Cal"
+    },
+    {
+     "name": "Five Guys Style",
+     "description": "Freshly made boardwalk-style fries cooked in 100% refined peanut oil. Lightly salted, always golden.",
+     "calories": "530-1100 Cal"
+    }
+   ],
+   "orderLinks": []
+  },
+  {
+   "name": "shakes",
+   "url": "https://www.fiveguys.com/menu/shakes/",
+   "items": [
+    {
+     "name": "Coffee",
+     "description": "Made with a premium syrup for a rich, bold coffee flavor.",
+     "calories": "27 Cal"
+    },
+    {
+     "name": "Bananas",
+     "description": "Banana marinade with simple syrup.",
+     "calories": "174 Cal"
+    },
+    {
+     "name": "Strawberries",
+     "description": "Strawberry marinade with simple syrup.",
+     "calories": "107 Cal"
+    },
+    {
+     "name": "Oreo® Cookies",
+     "description": "Crushed and oh-so-sweet Oreo* Cookie pieces.",
+     "calories": "120 Cal"
+    },
+    {
+     "name": "Peanut Butter",
+     "description": "Natural, creamy peanut butter with a touch of honey.",
+     "calories": "322 Cal"
+    },
+    {
+     "name": "Bacon",
+     "description": "Crispy, sweet Applewood smoked bits of bacon.",
+     "calories": "70 Cal"
+    },
+    {
+     "name": "Oreo® Crème",
+     "description": "The cream of an Oreo® separated for a sweeter, creamier shake.",
+     "calories": "320 Cal"
+    },
+    {
+     "name": "Salted Caramel",
+     "description": "Sweet and creamy caramel with a savory kick.",
+     "calories": "155 Cal"
+    },
+    {
+     "name": "REESE’S Cups",
+     "description": "REESE’S classic combination of chocolate and peanut butter.",
+     "calories": "150 Cal"
+    },
+    {
+     "name": "Chocolate",
+     "description": "Chocolate and fudge for a double chocolate punch.",
+     "calories": "133 Cal"
+    }
+   ],
+   "orderLinks": [
+    "https://order.fiveguys.com/DL/menu/shakes/105653"
+   ]
+  },
+  {
+   "name": "drinks",
+   "url": "https://www.fiveguys.com/menu/drinks/",
+   "items": [],
+   "orderLinks": []
+  },
+  {
+   "name": "toppings",
+   "url": "https://www.fiveguys.com/menu/toppings/",
+   "items": [
+    {
+     "name": "Mayo",
+     "description": "A thick smooth layer of mayonnaise, always evenly spread.",
+     "calories": "110 Cal"
+    },
+    {
+     "name": "Lettuce",
+     "description": "Torn by hand for optimum freshness and traction to hold toppings.",
+     "calories": "5 Cal"
+    },
+    {
+     "name": "Pickles",
+     "description": "Exactly five pickles, for a salty, briny, and crunchy texture.",
+     "calories": "5 Cal"
+    },
+    {
+     "name": "Tomatoes",
+     "description": "Two slices for an even tomato-to-bite ratio every time. Sliced fresh daily.",
+     "calories": "10 Cal"
+    },
+    {
+     "name": "Grilled Onions",
+     "description": "Freshly chopped by hand and grilled on the flat top for optimal flavor.",
+     "calories": "10 Cal"
+    },
+    {
+     "name": "Onions",
+     "description": "Hand-chopped white onions, and evenly placed on the top bun.",
+     "calories": "10 Cal"
+    },
+    {
+     "name": "Grilled Mushrooms",
+     "description": "Baby portobello mushrooms, grilled until golden for extra taste and body.",
+     "calories": "20 Cal"
+    },
+    {
+     "name": "Jalapeño Peppers",
+     "description": "Fresh, hand-chopped jalapeño peppers for the spiciest bite. Ask to try grilled!",
+     "calories": "5 Cal"
+    },
+    {
+     "name": "Green Peppers",
+     "description": "A row of fresh, thinly sliced green peppers lining the bottom bun.",
+     "calories": "5 Cal"
+    },
+    {
+     "name": "Ketchup",
+     "description": "Top things off with smooth and sweet Heinz ketchup.",
+     "calories": "30 Cal"
+    },
+    {
+     "name": "Mustard",
+     "description": "Classic French’s mustard for a tangy, bold taste.",
+     "calories": "0 Cal"
+    },
+    {
+     "name": "Relish",
+     "description": "Sweet and sour relish. Always delish.",
+     "calories": "15 Cal"
+    },
+    {
+     "name": "Bar-B-Que Sauce",
+     "description": "Rich, smoky Cattlemen’s Brand BBQ sauce.",
+     "calories": "50 Cal"
+    },
+    {
+     "name": "Hot Sauce",
+     "description": "Frank’s Original Hot Sauce–for that extra kick.",
+     "calories": "40 Cal"
+    },
+    {
+     "name": "A1 Sauce",
+     "description": "The classic A1 Original Steak Sauce.",
+     "calories": "15 Cal"
+    }
+   ],
+   "orderLinks": []
+  }
+ ]
+}
