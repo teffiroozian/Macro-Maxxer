@@ -29,7 +29,7 @@ export const milkCarton = (fill) => p("M14 16L18 8H30L34 16Z", shade(fill, -0.15
 const dot = (fill) => c(24, 24, 10, fill);
 
 export const TINTS = {
-  sauce: { ketchup: "#D93A2B", mustard: "#F2C230", mayo: "#F4EBC8", bbq: "#6B2E1A", ranch: "#F7F4EC", "honey-mustard": "#E3A531", buffalo: "#E0662A", "hot-sauce": "#C7361E", "sweet-sour": "#F08A24", "sweet-chili": "#E2513C", tartar: "#EEE8CF", marinara: "#B8322A", harissa: "#A3261E", "green-sauce": "#5FA83A", "creamy-dressing": "#EFE4C2", vinaigrette: "#C98B2E", tahini: "#D9C29A", "cheese-sauce": "#F3B31B", "sour-cream": "#FBFAF5", tzatziki: "#E4EEDA", "spicy-mayo": "#EE8A4E", generic: "#C9A27E" },
+  sauce: { ketchup: "#D93A2B", mustard: "#F2C230", mayo: "#F4EBC8", bbq: "#6B2E1A", ranch: "#F7F4EC", "honey-mustard": "#E3A531", buffalo: "#E0662A", "hot-sauce": "#C7361E", "sweet-sour": "#F08A24", "sweet-chili": "#E2513C", tartar: "#EEE8CF", marinara: "#B8322A", harissa: "#A3261E", "green-sauce": "#5FA83A", "creamy-dressing": "#EFE4C2", vinaigrette: "#C98B2E", tahini: "#D9C29A", "cheese-sauce": "#F3B31B", "sour-cream": "#FBFAF5", tzatziki: "#E4EEDA", "spicy-mayo": "#EE8A4E", canes: "#EBA36F", generic: "#C9A27E" },
   soda: { cola: "#5A2E1B", "lemon-lime": "#7CC144", orange: "#F28C28", "root-beer": "#3E1F12", "fruit-punch": "#D7263D", lemonade: "#F6E27A", generic: "#3D7BD9" },
   shake: { vanilla: "#F5EBD3", chocolate: "#6B3E26", strawberry: "#F3A0B4", generic: "#EADFCB" },
   syrup: { caramel: "#B8732E", chocolate: "#4A2A1A", vanilla: "#EBD9A3", peppermint: "#E8546A", strawberry: "#E3405A", grape: "#6B2D7A", generic: "#C98B2E" },
@@ -102,6 +102,7 @@ export const ICONS = {
   "tortilla-strips": [[8,18,"#F28C28"],[14,28,"#E8B04A"],[20,14,"#E8B04A"],[26,26,"#D7263D"],[30,16,"#F28C28"]].map(([x,y,f], i) => r(x, y, 16, 4, 2, f, ` transform="rotate(${i * 23 - 30} ${x + 8} ${y + 2})"`)).join(""),
   crackers: r(10, 10, 28, 28, 3, "#E8C27A") + [[17,17],[24,17],[31,17],[17,24],[24,24],[31,24],[17,31],[24,31],[31,31]].map(([x,y]) => c(x, y, 1.2, "#C9963F")).join(""),
   "french-toast": r(8, 14, 32, 7, 3, "#D99A45") + r(8, 23, 32, 7, 3, "#C9822A") + r(8, 32, 32, 7, 3, "#D99A45") + r(10, 15, 10, 2, 1, "#F2D7A6") + r(26, 33, 10, 2, 1, "#F2D7A6"),
+  "texas-toast": p("M10 18Q8 9 17 9Q21 6 24 9Q27 6 31 9Q40 9 38 18V38Q38 41 35 41H13Q10 41 10 38Z", "#C9822A") + p("M13 19Q12 13 18 13Q21 10 24 13Q27 10 30 13Q36 13 35 19V36Q35 38 33 38H15Q13 38 13 36Z", "#F2D7A6") + r(18, 20, 12, 9, 2, "#FAE39A") + c(20, 32, 0.9, "#E0A040") + c(29, 33, 0.9, "#E0A040") + c(26, 16, 0.8, "#E0A040"),
   pita: c(24, 26, 16, "#E8C27A") + c(24, 26, 12, "#F2D7A6") + c(19, 21, 1.6, "#D7AE6A") + c(29, 28, 1.8, "#D7AE6A"),
   // ---------- sweets & packets ----------
   cookie: c(24, 24, 17, "#D9A35B") + [[17,17,2.6],[28,15,2.2],[33,26,2.8],[20,29,2.4],[27,33,2],[15,25,1.6],[25,23,1.8]].map(([x,y,rr]) => c(x, y, rr, "#4A2A1A")).join(""),

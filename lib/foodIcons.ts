@@ -11,6 +11,7 @@ const RULES: Rule[] = [
   // Things whose name also contains a food word ("Creamy Jalapeño Sauce", "Honey Butter Spread").
   // Words that would otherwise hit a broader rule ("Potato Bun", "Applewood Smoked Bacon").
   ["bun", /\bbun\b|\brolls?\b|brioche|english muffin/],
+  ["texas-toast", /texas toast/],
   ["bacon", /bacon/],
   ["croutons", /crouton/],
   ["butter", /\bbutter(y)? spread\b|\bbutter\b/],
@@ -22,6 +23,14 @@ const RULES: Rule[] = [
   ["milk-chocolate", /chocolate milk/],
   ["milk-white", /\bmilk\b/],
   ["water", /\bwater\b/],
+  // Teas (a tea/lemonade half-and-half is still a tea) and fountain sodas, before juice.
+  ["iced-tea", /\btea\b/],
+  ["soda-root-beer", /root beer/],
+  ["soda-orange", /fanta orange|orange soda|sunkist|hi-c orange/],
+  ["soda-lemon-lime", /sprite|\b7 ?up\b|lemon-lime|starry|sierra mist/],
+  ["soda-lemonade", /hi-c pink lemonade/],
+  ["soda-fruit-punch", /\bhi-c\b/],
+  ["soda-cola", /coca-cola|\bcoke\b|\bcola\b|pepsi|dr pepper/],
   ["juice", /juice|fruit punch|lemonade/],
   // Syrups and drizzles (coffee, shakes, desserts).
   ["syrup-caramel", /caramel (syrup|sauce|drizzle)|caramel$/],
@@ -33,6 +42,7 @@ const RULES: Rule[] = [
   ["syrup-generic", /^honey$|honey packet|\bjam\b|jelly/],
   ["syrup-generic", /\bsyrup\b|\bpuree\b|drizzle/],
   // Sauces, dressings and dips: one cup, tinted.
+  ["sauce-canes", /cane'?s sauce/],
   ["sauce-honey-mustard", /honey mustard/],
   ["sauce-sweet-sour", /sweet (&|and|n) sour|polynesian/],
   ["sauce-sweet-chili", /sweet chili/],
@@ -96,6 +106,8 @@ const RULES: Rule[] = [
   ["nuggets", /nugget/],
   ["tenders", /tender|strips?\b(?=.*chicken)|chicken strip/],
   ["tenders", /chick-n-strip/],
+  ["chicken-sandwich", /chicken sandwich/],
+  ["tenders", /\bfingers?\b/],
   ["grilled-chicken", /grilled (breakfast )?fill?et/],
   ["crispy-chicken", /\bfill?et\b|crispy chicken|fried chicken|chicken fillet|classic fillet|spicy chicken|chicken patty|breakfast chicken|\bfillet\b/],
   ["patty", /\bpatt(y|ies)\b|\bburger\b|whopper/],

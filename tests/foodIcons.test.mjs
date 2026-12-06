@@ -36,3 +36,27 @@ test("specific names beat the general word in them", () => {
 test("unknown names fall back to the dot", () => {
   assert.equal(ingredientIcon("Mystery Thing"), FOOD_ICON_FALLBACK);
 });
+
+test("Raising Cane's: every ingredient and item name gets a real icon", () => {
+  const canes = json("tests/fixtures/first-launch/staged-preview.json").restaurants.find((r) => r.entry.id === "canes").menu;
+  const all = [...canes.ingredients.map((i) => i.name), ...canes.items.filter((i) => !i.bundle).map((i) => i.name)];
+  for (const n of all) {
+    const icon = ingredientIcon(n);
+    assert.notEqual(icon, FOOD_ICON_FALLBACK, n);
+    assert.ok(existsSync(new URL(`../public${icon}`, import.meta.url)), n);
+  }
+  const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
+  const expected = {
+    "Chicken Finger": "tenders", "Chicken Fingers (3)": "tenders", "Cane's Sauce": "sauce-canes", "Toasted Bun & Lettuce": "bun",
+    "Crinkle-Cut Fries": "fries", "Combo Fries": "fries", "Kids Fries": "fries", "Texas Toast": "texas-toast", "Coleslaw": "cabbage",
+    "Chicken Sandwich": "chicken-sandwich", "Ketchup": "sauce-ketchup", "Lemonade": "juice", "Sweet Tea": "iced-tea", "Unsweet Tea": "iced-tea",
+    "Half Sweet Tea / Half Unsweet Tea": "iced-tea", "Half Sweet Tea / Half Lemonade": "iced-tea", "Half Unsweet Tea / Half Lemonade": "iced-tea",
+    "Coca-Cola": "soda-cola", "Diet Coke": "soda-cola", "Coke Zero": "soda-cola", "Dr Pepper": "soda-cola", "Sprite": "soda-lemon-lime",
+    "Barq's Root Beer": "soda-root-beer", "Fanta Orange": "soda-orange", "Hi-C Fruit Punch": "soda-fruit-punch",
+    "Bottled Water": "water", "1% Milk": "milk-white", "Apple Juice": "juice",
+  };
+  for (const [n, id] of Object.entries(expected)) assert.equal(icon(n), id, n);
+  // The new drink rules don't steal names they shouldn't.
+  assert.equal(icon("French Toast Sticks"), "french-toast");
+  assert.equal(icon("Coca-Cola Zero Sugar"), "soda-cola");
+});
