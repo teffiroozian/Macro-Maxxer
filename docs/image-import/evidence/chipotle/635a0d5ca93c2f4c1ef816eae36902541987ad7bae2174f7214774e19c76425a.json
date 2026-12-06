@@ -1,0 +1,49 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2010",
+  "productName": "22 fl oz Tractor Organic Lemonade",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-organic-lemonade/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ddddff7fe39db97b73bea724c54f3985919c259d876dd6dc70c40a2725ea4a36",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2010",
+      "name": "Organic Lemonade",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2011",
+      "name": "32 fl oz Tractor Organic Lemonade",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Create a plain unbranded fountain drink product photo, a single clear disposable transparent PET cup filled with a chilled fruit beverage and roughly cubical cloudy ice. Color is a very pale pastel lemon yellow throughout, with a slightly cloudy appearance. The first image shows exact drink and plain clear cup geometry and color. The second image is only for gentle studio lighting and transparent cutout appearance, never beverage color. It is important the complete plastic front is completely plain and unprinted. No letters, words, symbols, branding, label, decoration, emblem, stickers, graphics or logos anywhere. No straw, no lid, no external objects. Soft commercial food photography, eye-level to slightly above rim with upright gently tapered perspective. Center it, leave about 10% clean padding above and below. Square actual alpha transparent background with tiny soft contact shadow, no haze or floor, edges clean.",
+  "notes": [
+    "Cup, approximate flavor color and ice follow the reference. Color and ice can vary between servings."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/635a0d5ca93c2f4c1ef816eae36902541987ad7bae2174f7214774e19c76425a.webp",
+  "assetSha256": "635a0d5ca93c2f4c1ef816eae36902541987ad7bae2174f7214774e19c76425a",
+  "originalSha256": "635a0d5ca93c2f4c1ef816eae36902541987ad7bae2174f7214774e19c76425a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 32518,
+    "format": "webp",
+    "transparent": true
+  }
+}

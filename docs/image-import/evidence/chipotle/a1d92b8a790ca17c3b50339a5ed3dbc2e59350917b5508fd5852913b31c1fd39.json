@@ -1,0 +1,49 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2017",
+  "productName": "22 fl oz Tractor Organic Berry Agua Fresca",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-berry-agua-fresca/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "f14f2ed74755ccb9ee645f6b75a405d78b2cc8d2770a85d512203c82212cf474",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2017",
+      "name": "Organic Berry Agua Fresca",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2018",
+      "name": "32 fl oz Tractor Organic Berry Agua Fresca",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Create a plain unbranded fountain drink product photo, a single clear disposable transparent PET cup filled with a chilled fruit beverage and roughly cubical cloudy ice. Color is a soft rose-red at the top and a slightly deeper red toward the bottom. The first image shows exact drink and plain clear cup geometry and color. The second image is only for gentle studio lighting and transparent cutout appearance, never beverage color. It is important the complete plastic front is completely plain and unprinted. No letters, words, symbols, branding, label, decoration, emblem, stickers, graphics or logos anywhere. No straw, no lid, no external objects. Soft commercial food photography, eye-level to slightly above rim with upright gently tapered perspective. Center it, leave about 10% clean padding above and below. Square actual alpha transparent background with tiny soft contact shadow, no haze or floor, edges clean.",
+  "notes": [
+    "Cup, approximate flavor color and ice follow the reference. Color and ice can vary between servings."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/a1d92b8a790ca17c3b50339a5ed3dbc2e59350917b5508fd5852913b31c1fd39.webp",
+  "assetSha256": "a1d92b8a790ca17c3b50339a5ed3dbc2e59350917b5508fd5852913b31c1fd39",
+  "originalSha256": "a1d92b8a790ca17c3b50339a5ed3dbc2e59350917b5508fd5852913b31c1fd39",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 49882,
+    "format": "webp",
+    "transparent": true
+  }
+}

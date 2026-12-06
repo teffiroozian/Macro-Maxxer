@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2101",
+  "productName": "Apple Juice",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2101-nantuckets-nectar-pressed-apple-juice/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a1787b852899f4797af748ccc6ca9a6614475314883ed71470393d5a3c4835fa",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2101",
+      "name": "Apple Juice",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial drink thumbnail for Chipotle Apple Juice. Image 1 is the exact official ordering reference for specific product, recognizable commercial packaging, label spelling, color, geometry, angle and fill. Image 2 is the approved Macro Maxxer beverage style for lighting, framing and alpha only. One the Nantucket Nectars pressed apple juice bottle in image 1, with amber apple juice, purple cap, light blue/white tall printed label and apple motif. Match exact distinctive outline, brand and color. Render front legible 'Nantucket Nectars' and 'Pressed Apple Juice' where large enough. Create an original product studio photo with the front carefully aligned to camera, a subtle new light direction and centered upright square framing. Keep the container fully visible with soft even studio light, subtle short grounding shadow and clean natural textures. Match key readable branding and packaging colors, keep tiny label details understated and avoid invented text blocks. Object occupies 76–82 percent vertical height. Actual clean transparent background including well-defined bottle edge and true-to-glass highlights, clear canvas margins, no backdrop, reflected floor, white fringe, floating droplets, extraneous text or stray pixels.",
+  "notes": [
+    "The exact ordering reference guided packaging, package color, label and beverage identity. Small label text and regional packaging can vary."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/627f87e644d9d87fd98c2b8a6de0eac945947e05974adaf04be934fccfee70d8.webp",
+  "assetSha256": "627f87e644d9d87fd98c2b8a6de0eac945947e05974adaf04be934fccfee70d8",
+  "originalSha256": "627f87e644d9d87fd98c2b8a6de0eac945947e05974adaf04be934fccfee70d8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 61668,
+    "format": "webp",
+    "transparent": true
+  }
+}

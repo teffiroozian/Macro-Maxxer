@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2849",
+  "productName": "Coke Zero",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2849-coke-zero/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a669b9e62116506cc192e4bd1afa7ee5d9c8aaf6f7f3bbc7c09befe2403977d3",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2849",
+      "name": "Coke Zero",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial drink thumbnail for Chipotle Coke Zero. Image 1 is the exact official ordering reference for specific product, recognizable commercial packaging, label spelling, color, geometry, angle and fill. Image 2 is the approved Macro Maxxer beverage style for lighting, framing and alpha only. One plastic contoured Coca-Cola Zero Sugar bottle, with dark cola, black plastic screw cap, and red Coke Zero label with dark lettering and Coca-Cola script as shown. Keep realistic molded foot and shoulder. Create an original product studio photo with the front carefully aligned to camera, a subtle new light direction and centered upright square framing. Keep the container fully visible with soft even studio light, subtle short grounding shadow and clean natural textures. Match key readable branding and packaging colors, keep tiny label details understated and avoid invented text blocks. Object occupies 76–82 percent vertical height. Actual clean transparent background including well-defined bottle edge and true-to-glass highlights, clear canvas margins, no backdrop, reflected floor, white fringe, floating droplets, extraneous text or stray pixels.",
+  "notes": [
+    "The exact ordering reference guided packaging, package color, label and beverage identity. Small label text and regional packaging can vary."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/b8e2851e4c7950f1746572c967dddd28c18ddd34f03b98ffde020e2b6e348faa.webp",
+  "assetSha256": "b8e2851e4c7950f1746572c967dddd28c18ddd34f03b98ffde020e2b6e348faa",
+  "originalSha256": "b8e2851e4c7950f1746572c967dddd28c18ddd34f03b98ffde020e2b6e348faa",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43564,
+    "format": "webp",
+    "transparent": true
+  }
+}

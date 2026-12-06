@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-bowl",
+  "productName": "Bowl",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/burrito-bowl/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "7ac6fe531da24b7ef6385367ab7011b5af250de8ac094c4fe8e9550f747d9cac",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "builder",
+      "id": "chipotle-bowl",
+      "name": "Bowl",
+      "batch": "builders",
+      "matchReason": "Mapped to the exact build-your-own option ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial menu photography for the Chipotle Build Your Own bowl card. Image 1 is the official ordering reference for the food, container, count and grouping. Image 2 is our style reference only for lighting, alpha cutout and soft shadows. Chipotle's elongated oval tan molded-fiber burrito bowl with broad flat rim and low profile. Match its recognizable 45–60 degree overhead view. Based on the ordering reference, an area of white rice around the perimeter with black beans, grilled chicken, vegetables and tomatoes, shredded white cheese and a generous central scoop of guacamole. Keep natural ingredient grouping. No circular dish. Create a fresh composition with a slight natural rotation, all edges of food and holder fully visible. Square frame, clean centered presentation with 10–14% clear padding on the limiting axis, broad soft warm-neutral illumination, natural subdued microcontrast. Keep rice grains short, slightly flat, settled and overlapping with tapered organic edges, never wormlike or glossy. No excessive sharpening, pinprick shine or fake moisture. True transparent alpha outside the subject and a tiny natural contact shadow. No colored background, text, border, logo, checkerboard, props or halo.",
+  "notes": [
+    "Example filling arrangement based on the official ordering thumbnail. Components are customizable."
+  ],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/builders/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/a9bd6b082752a15ffd2351cccef8a081ccbc7690c71ea2aeb8a4338671e9cabf.webp",
+  "assetSha256": "a9bd6b082752a15ffd2351cccef8a081ccbc7690c71ea2aeb8a4338671e9cabf",
+  "originalSha256": "a9bd6b082752a15ffd2351cccef8a081ccbc7690c71ea2aeb8a4338671e9cabf",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 118120,
+    "format": "webp",
+    "transparent": true
+  }
+}

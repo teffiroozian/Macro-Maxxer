@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2021",
+  "productName": "Jarritos Mango",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2021-jarritos-mango/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "7bbf495e3c92a6b45811ff704357a0416804686f8e7551a6f52b9e4c02661df5",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2021",
+      "name": "Jarritos Mango",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial drink thumbnail for Chipotle Jarritos Mango. Image 1 is the exact official ordering reference for specific product, recognizable commercial packaging, label spelling, color, geometry, angle and fill. Image 2 is the approved Macro Maxxer beverage style for lighting, framing and alpha only. One Jarritos clear tall glass soda bottle with rich golden orange mango liquid, green orange white Jarritos print on front, slightly translucent, and silver crown cap. Match bottle ribs and slender neck. 'Jarritos' legible. Create an original product studio photo with the front carefully aligned to camera, a subtle new light direction and centered upright square framing. Keep the container fully visible with soft even studio light, subtle short grounding shadow and clean natural textures. Match key readable branding and packaging colors, keep tiny label details understated and avoid invented text blocks. Object occupies 76–82 percent vertical height. Actual clean transparent background including well-defined bottle edge and true-to-glass highlights, clear canvas margins, no backdrop, reflected floor, white fringe, floating droplets, extraneous text or stray pixels.",
+  "notes": [
+    "The exact ordering reference guided packaging, package color, label and beverage identity. Small label text and regional packaging can vary."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/5f5a00c79607f728c650019345886c2e0c90efef969dc874b7de767eeeca7096.webp",
+  "assetSha256": "5f5a00c79607f728c650019345886c2e0c90efef969dc874b7de767eeeca7096",
+  "originalSha256": "5f5a00c79607f728c650019345886c2e0c90efef969dc874b7de767eeeca7096",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41922,
+    "format": "webp",
+    "transparent": true
+  }
+}

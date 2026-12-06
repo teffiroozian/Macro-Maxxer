@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5500",
+  "productName": "Large Tomatillo-Red Chili Salsa",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5204-tomatillo-red-chili-salsa/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "e3931673f8061e630025d1105a71e50f3b8eb335424bf1d38a3f83f1c2a00368",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5500",
+      "name": "Large Tomatillo-Red Chili Salsa",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Product and existing asset use the same official ordering reference."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/57df47ce0f91cfb4728bd6d4e944463486a94a7a7c8f0deeca9f07e0f9f5f7bc.webp",
+  "assetSha256": "57df47ce0f91cfb4728bd6d4e944463486a94a7a7c8f0deeca9f07e0f9f5f7bc",
+  "originalSha256": "57df47ce0f91cfb4728bd6d4e944463486a94a7a7c8f0deeca9f07e0f9f5f7bc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 44014,
+    "format": "webp",
+    "transparent": true
+  }
+}

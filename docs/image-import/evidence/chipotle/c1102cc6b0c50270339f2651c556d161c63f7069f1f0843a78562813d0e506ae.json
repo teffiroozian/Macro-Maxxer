@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-1125",
+  "productName": "Side of Chicken",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1125-side-of-chicken/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "5192fc41902d33d9dae64c8d782d34f0b7c8c0d437a069e8c0edbf91fc5ab7be",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-1125",
+      "name": "Side of Chicken",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial restaurant menu thumbnail for Chipotle Side of Chicken. Image 1 is the exact ordering photo for food, portion, container, color and grouping. Image 2 is our existing Design A photography example for lighting and cutout style only. Photograph the real Chipotle low round red paper takeout side cup as in image 1, three-quarter from slightly above, open with no lid and correct red/cream color and small round Chipotle mark. Match the true depth and food-to-cup ratio. Food is small chopped, browned grilled chicken thigh pieces with golden-brown char and warm pale interiors. Food sits in the cup up to the rim; nothing outside the cup. Make a fresh composition, with a slightly different chip arrangement or camera orientation. Bright soft diffuse studio illumination, believable understated microcontrast, crisp appetizing food shapes with gentle texture. Avoid artificial tiny specular dots, excessive sharpening, wet glossy surfaces and heavy gritty texture. One centered square framing at 78–85 percent on longest axis, keep entire serving visible and leave even alpha padding. True transparent background with only close soft natural grounding shadow, no backdrop, border, halo, overlay text or stray pixels.",
+  "notes": [
+    "Food and red branded side cup follow the exact reference. Small logo details are illustrative."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/c1102cc6b0c50270339f2651c556d161c63f7069f1f0843a78562813d0e506ae.webp",
+  "assetSha256": "c1102cc6b0c50270339f2651c556d161c63f7069f1f0843a78562813d0e506ae",
+  "originalSha256": "c1102cc6b0c50270339f2651c556d161c63f7069f1f0843a78562813d0e506ae",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 91216,
+    "format": "webp",
+    "transparent": true
+  }
+}

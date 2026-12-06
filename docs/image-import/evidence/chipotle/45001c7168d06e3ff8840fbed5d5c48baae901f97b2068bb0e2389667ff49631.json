@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-4025",
+  "productName": "Tortilla on the Side",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5501-flour-tortilla-burrito-size/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "2025d31b93fe8796758b70232f2f79546c2fcd2e587c8a80e902e80ddf405670",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-4025",
+      "name": "Tortilla on the Side",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Product and existing asset use the same official ordering reference."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/45001c7168d06e3ff8840fbed5d5c48baae901f97b2068bb0e2389667ff49631.webp",
+  "assetSha256": "45001c7168d06e3ff8840fbed5d5c48baae901f97b2068bb0e2389667ff49631",
+  "originalSha256": "45001c7168d06e3ff8840fbed5d5c48baae901f97b2068bb0e2389667ff49631",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 75218,
+    "format": "webp",
+    "transparent": true
+  }
+}

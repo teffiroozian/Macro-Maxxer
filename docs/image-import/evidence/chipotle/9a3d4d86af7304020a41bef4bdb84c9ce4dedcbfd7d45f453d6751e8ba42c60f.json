@@ -1,0 +1,40 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-meal-6ba21999-f6b8-4a83-803a-bf68ef319c5e",
+  "productName": "High Protein-High Fiber Bowl",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/6ba21999-f6b8-4a83-803a-bf68ef319c5e/de55cda5-b30a-46c3-ab4f-9573f36b2052.jpg",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "725fce37854468df40d24364d15da3159a99cab1ab12e9c1e7bab0f2f765f5f6",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-meal-6ba21999-f6b8-4a83-803a-bf68ef319c5e",
+      "name": "High Protein-High Fiber Bowl",
+      "batch": "samples",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A restaurant menu packshot, High Protein-High Fiber Bowl. One shallow taupe molded fiber Chipotle burrito bowl in a slightly overhead front three-quarter view. Show real grilled chicken pieces, light brown rice, black beans, roasted chili-corn salsa, fresh diced tomato salsa, sautéed peppers and onions, and crisp chopped romaine as evidenced, in natural grouped portions. No cutlery, liner or lid. Reference 1 controls genuine product identity, preparation, packaging and food-to-container balance only. Reference 2 is our Macro Maxxer style example: bright subtly warm diffused key light from upper left, soft rendered highlights, crisp believable shapes without over-sharpening or speckled surfaces. Independently arrange an original food photo and omit all staging from the source. Full item centered with generous even 9–11% clear safe padding on all sides in a square. Actual clean alpha transparency with only a very subtle short grounding shadow. No backdrop, ground plane, halo, stray pixels, text or checkerboard.",
+  "notes": [],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/9a3d4d86af7304020a41bef4bdb84c9ce4dedcbfd7d45f453d6751e8ba42c60f.webp",
+  "assetSha256": "9a3d4d86af7304020a41bef4bdb84c9ce4dedcbfd7d45f453d6751e8ba42c60f",
+  "originalSha256": "9a3d4d86af7304020a41bef4bdb84c9ce4dedcbfd7d45f453d6751e8ba42c60f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 59528,
+    "format": "webp",
+    "transparent": true
+  }
+}

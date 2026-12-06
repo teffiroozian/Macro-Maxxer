@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5364",
+  "productName": "Chili Lime Chips & Guacamole",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5364-chili-lime-chips-guacamole/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "b4908d49883958d16e4ad5117cfb1ac83107885ce18ece506911781f354c35e6",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5364",
+      "name": "Chili Lime Chips & Guacamole",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Existing exact product candidate."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/11602d4b9f49c904c884e990ab4bad680d2525f7f9dec9cc89d3993c6a338b8f.webp",
+  "assetSha256": "11602d4b9f49c904c884e990ab4bad680d2525f7f9dec9cc89d3993c6a338b8f",
+  "originalSha256": "11602d4b9f49c904c884e990ab4bad680d2525f7f9dec9cc89d3993c6a338b8f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 141284,
+    "format": "webp",
+    "transparent": true
+  }
+}

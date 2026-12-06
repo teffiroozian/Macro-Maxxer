@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-1030",
+  "productName": "Side of Queso Blanco",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1029-queso-blanco/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "166ff5dc249a5227054f55f97143444c5ee219d02bbc5c029af10b80ed80500f",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-1030",
+      "name": "Side of Queso Blanco",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "The official ordering images show the same cup form and food at different display scales. Used the matching artwork with the regular portion framed smaller than the large portion."
+  ],
+  "kind": "resized_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/f15c2223ff340782b110790c3f498a93c4c29624719ff75963936c25be314ae6.webp",
+  "assetSha256": "f15c2223ff340782b110790c3f498a93c4c29624719ff75963936c25be314ae6",
+  "originalSha256": "1dbdac1ad16fa2e08448f9f40c379227c272371f3a1c748c145ea6361cd9e6e6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 20238,
+    "format": "webp",
+    "transparent": true
+  }
+}
