@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200607",
+  "productName": "Reduced Sugar Low Fat Chocolate Milk Jug",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_3179_ReducedSugarLowFatChocolateMilk_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-low-fat-chocolate-milk-jug.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "cf696c72972483f5416a1500ab25e603afcf272895ed88efc265093ecf9c4356",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200607",
+      "name": "Reduced Sugar Low Fat Chocolate Milk Jug",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One brown rectangular chocolate milk carton, white bent straw leaning left, tan moustache and gold arches. Preserve folds and perspective. Keep Chocolate Milk and logos; remove reduced sugar, low fat, vitamins, volume and nutrition fine print.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/250a1d5900888ae1ed9bc89e0b23dc67677e3f97ceaf44e2367d25bb629ea645.webp",
+  "assetSha256": "250a1d5900888ae1ed9bc89e0b23dc67677e3f97ceaf44e2367d25bb629ea645",
+  "originalSha256": "bca47773dd922c667d08ec30d596b6d9f0850648fff46d6f66610b56ad7f0f8a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 35044,
+    "format": "webp",
+    "transparent": true
+  }
+}

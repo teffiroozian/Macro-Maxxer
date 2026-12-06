@@ -1,0 +1,49 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200066/mcd-item-200066",
+  "productName": "French Fries — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202408_6050_SmallFrenchFries_Standing_1564x1564?wid=1564&hei=1564&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/small-french-fries.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "15462c8e55ecdcddbdb0b70f34bbda72a748e63e8fda3d0fcc476b412e6a5601",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200066/mcd-item-200066",
+      "name": "French Fries · Small",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200066",
+      "name": "French Fries",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of French Fries — Small. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. Preserve the SMALL white paper fries sleeve with red base strip and large yellow Golden Arches, golden thin fries upright and original loose fries lying in front at right. Keep actual reference package silhouette and proportions.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/faa989cb4574d48696d381b9a562fefa706fa2559c754f047673a0eba18b96e7.webp",
+  "assetSha256": "faa989cb4574d48696d381b9a562fefa706fa2559c754f047673a0eba18b96e7",
+  "originalSha256": "22c3cbd2f89d030040a1523ec52f80da33d0f78da3be1c334ad949fb4a6a18d1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 78394,
+    "format": "webp",
+    "transparent": true
+  }
+}

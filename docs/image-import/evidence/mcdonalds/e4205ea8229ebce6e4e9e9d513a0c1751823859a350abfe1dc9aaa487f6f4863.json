@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204498",
+  "productName": "Red Bull® Dragonberry Energizer*",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25351_RedBull_DragonberryEnergizer_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/red-bull-dragonberry-energizer.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "97b7f5da8ad61325364a607b6cddbf812593374a6aa505ddc5c5bb6f070c375f",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-204498",
+      "name": "Red Bull® Dragonberry Energizer",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: Two objects: tall McCafé glass behind left with turquoise bottom half, magenta seeded upper half and ice; upright regular blue/silver Red Bull can overlapping front right, opened pull tab. Preserve precise overlap, color separation and can/glass sizes. Keep Red Bull brand; remove contains caffeine callout, can tagline, volume and nutrition/marketing copy.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/e4205ea8229ebce6e4e9e9d513a0c1751823859a350abfe1dc9aaa487f6f4863.webp",
+  "assetSha256": "e4205ea8229ebce6e4e9e9d513a0c1751823859a350abfe1dc9aaa487f6f4863",
+  "originalSha256": "aca80e2d0b8351ac36476c5662f5460a49942c3171a2e26443d72bb77aea73b3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 134282,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200340",
+  "productName": "Hash Browns",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202211_0035_HashBrowns_Upright_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/hash-browns.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "7b416cf836322a8a1149899d66437d5abb6f486271e5175bd1d475deb60934fa",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200340",
+      "name": "Hash Browns",
+      "batch": "breakfast",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Keep the single hash brown standing inside the original white paper sleeve with yellow arches and red base. Preserve potato silhouette, sleeve height and reference proportions; no added plate.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-breakfast/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/5996cd762f97f4095b23ec505212b4e6639250ac9163238ba2c01f428a06ff11.webp",
+  "assetSha256": "5996cd762f97f4095b23ec505212b4e6639250ac9163238ba2c01f428a06ff11",
+  "originalSha256": "17f57498f6d3edc5e3f83f3e8aed19e3c80dd617378032527aa641a4f7147975",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 53584,
+    "format": "webp",
+    "transparent": true
+  }
+}

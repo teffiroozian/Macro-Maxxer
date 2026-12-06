@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203260",
+  "productName": "McCafé® Iced Black Coffee",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2099_IcedBlackCoffee_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-black-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "592a18f4c89cbd51f11c195f1be2f4aed5377cf88e8792f6278277ec654ecaf0",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-203260",
+      "name": "Iced Black Coffee",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official product photo and controls composition. Apply warm soft studio light from upper left with restrained realistic texture. Preserve camera angle, perspective, glass/handle silhouette, liquid levels and layers, ice, foam, whipped cream swirl, drizzle paths, garnish counts, positions and orientations, logos and all relative proportions. Keep exactly the source objects; do not redesign or add props. Keep recognizable brand marks and product-identifying details. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even when present in reference. Do not leave blank badge shapes. True transparent alpha surround with clean antialiased edges, no matte/white halo or luminous fringe, and a small subtle translucent contact shadow fading to clear. Square centered full product, about 10% clear margin. Use uniform scale only. Composition lock: One tall tapered McCafé glass of very dark iced black coffee with ice visible at top and through liquid. Pale coffee bean cluster at bottom left; preserve exact beans, glass and ice.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/8935696cf8b130b623d7d3ceb541dfb1345ec11e35a1902427131c7e4693296c.webp",
+  "assetSha256": "8935696cf8b130b623d7d3ceb541dfb1345ec11e35a1902427131c7e4693296c",
+  "originalSha256": "76f7db5a4db33e438d1871249780dae051b878a44bb18138a16a06ed20a5a5a6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 80942,
+    "format": "webp",
+    "transparent": true
+  }
+}

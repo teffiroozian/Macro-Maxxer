@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-201157",
+  "productName": "Mayonnaise Packet",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_11668-000__9008_Mayonnaise_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mayonnaise-packet.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "af519db3f34f8cc76a0eae014f29c7bfa79913b9ceaf37a5b3ff723cf03de150",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-201157",
+      "name": "Mayonnaise Packet",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass bowl of thick pale cream mayonnaise with small folded mound on top. Horizontal blue/white Mayonnaise identity graphic behind, name upper left, gold arches and blue droplet upper right, white wave border. Preserve exact graphic dimensions and bowl overlap; no new packet/bottle.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/5c4fa3d8fdc45a861a931a422c1996e2f66ee68f6bdb704cd6f185e32221de07.webp",
+  "assetSha256": "5c4fa3d8fdc45a861a931a422c1996e2f66ee68f6bdb704cd6f185e32221de07",
+  "originalSha256": "10f56619a5d6b3a4cc2e2f6f73103c5a3e5d1bc234bb7a8c054de04334641728",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 37574,
+    "format": "webp",
+    "transparent": true
+  }
+}

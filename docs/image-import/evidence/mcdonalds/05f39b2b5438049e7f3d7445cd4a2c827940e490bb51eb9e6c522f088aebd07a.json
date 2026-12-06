@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204589/mcd-item-204589",
+  "productName": "Mango Pineapple Refresher — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25343_MediumPoppingTropicRefresher_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-refresher-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "bd0a608cb410d7b47da70054c2727b56df9920fb6119a6f4be301f851722c264",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-204589/mcd-item-204589",
+      "name": "Mango Pineapple Refresher · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-204589",
+      "name": "Mango Pineapple Refresher",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204589/mcd-item-204588",
+      "name": "Mango Pineapple Refresher · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204589/mcd-item-204587",
+      "name": "Mango Pineapple Refresher · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tapered McCafé glass of golden yellow mango pineapple refresher, orange-red pearls concentrated at bottom, ice on top. Preserve pearls, ice and gradient; remove contains caffeine callout.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/05f39b2b5438049e7f3d7445cd4a2c827940e490bb51eb9e6c522f088aebd07a.webp",
+  "assetSha256": "05f39b2b5438049e7f3d7445cd4a2c827940e490bb51eb9e6c522f088aebd07a",
+  "originalSha256": "dffc0e3bfe074c12a3a61657071348766d05eeaac853152d26c977efa6266afc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 81728,
+    "format": "webp",
+    "transparent": true
+  }
+}

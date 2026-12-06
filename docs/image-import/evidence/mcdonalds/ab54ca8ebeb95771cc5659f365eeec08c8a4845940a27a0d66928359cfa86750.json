@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204401",
+  "productName": "Ranch Snack Wrap",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25254_RanchSnackWrap_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/ranch-snack-wrap.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "0d7d2c734e2e340cfb04ea15108b1bbfddc8197285122f1c7744ec8443b22088",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-204401",
+      "name": "Ranch Snack Wrap",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of Ranch Snack Wrap. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. One folded flour tortilla wrap angled diagonally as in reference, with the breaded chicken strip end, shredded lettuce, orange shredded cheese and pale ranch sauce visible at the open left end. Preserve the tortilla fold and low diagonal side angle. Omit Protein 17g badge.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/ab54ca8ebeb95771cc5659f365eeec08c8a4845940a27a0d66928359cfa86750.webp",
+  "assetSha256": "ab54ca8ebeb95771cc5659f365eeec08c8a4845940a27a0d66928359cfa86750",
+  "originalSha256": "9f81ba24aec62e921264fc62e1ae96a36361d2998d0f1783d36d3fd928a6f3f3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 72862,
+    "format": "webp",
+    "transparent": true
+  }
+}

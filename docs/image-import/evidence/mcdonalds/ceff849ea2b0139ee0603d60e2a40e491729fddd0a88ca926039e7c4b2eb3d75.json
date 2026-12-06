@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200169",
+  "productName": "Hot Mustard Sauce",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/media-library/menu-items/NR_Ingredient_Condiment_202503_10425-006__0903_HotMustard_2000x2000.png",
+    "sourcePage": "https://corporate.mcdonalds.com/corpmcd/our-stories/media-assets-library/media-article/Hot-Mustard-Dipping-Sauce.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "8bc16df224e2ca8e40b2038b84261636732a57b59e1b798776e55f1a06cce1fe",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200169",
+      "name": "Hot Mustard Sauce",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass bowl of rich golden-orange hot mustard with shallow undulating swirl, front lower left. Pale yellow rectangular identity panel behind right with orange Hot Mustard lettering and gold arches lower right. Preserve exact panel/bowl proportions and overlap from the corporate photo; fit full composition without cropping.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/ceff849ea2b0139ee0603d60e2a40e491729fddd0a88ca926039e7c4b2eb3d75.webp",
+  "assetSha256": "ceff849ea2b0139ee0603d60e2a40e491729fddd0a88ca926039e7c4b2eb3d75",
+  "originalSha256": "2c6801321f071c35fbf80e6cce8946e64bdc2ae3b75ebc172fb17de1977da9a7",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 53504,
+    "format": "webp",
+    "transparent": true
+  }
+}

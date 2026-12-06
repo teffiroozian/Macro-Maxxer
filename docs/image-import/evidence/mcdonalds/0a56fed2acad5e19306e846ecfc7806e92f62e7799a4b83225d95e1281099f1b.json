@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200293",
+  "productName": "Creamy Ranch Sauce",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_Ingredient_Condiment_202203_02861-036__0922_CreamyRanch_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/creamy-ranch-sauce.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c5b63f61d88bfd7a75d42c1d72088a025b03ef4250662a7586edc139aad9e68b",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200293",
+      "name": "Creamy Ranch Sauce",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass bowl of creamy off-white ranch with fine herbs, shallow soft swirl. Flat teal rectangular product identity panel upright behind right, white Ranch lettering and gold arches lower right. Preserve exact panel size, overlap, bowl angle and sauce fill. Targeted correction to input image 1 (generated candidate): remove the blurry pale/dark blemish and transparent hole near the top center of the teal Ranch identity rectangle. Fill that area with perfectly flat opaque teal matching the rest of that rectangle; the whole rectangle must be opaque. Keep white Ranch lettering, arches, panel dimensions, bowl, sauce, lighting and all positions unchanged. Only the area OUTSIDE the bowl and rectangular artwork should be transparent. No new graphic, sticker, badge, text or symbol.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/0a56fed2acad5e19306e846ecfc7806e92f62e7799a4b83225d95e1281099f1b.webp",
+  "assetSha256": "0a56fed2acad5e19306e846ecfc7806e92f62e7799a4b83225d95e1281099f1b",
+  "originalSha256": "697d1723e41c6e4aa311d7b7924549ef67ab67502a4f9622880cea3da8e16c28",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43054,
+    "format": "webp",
+    "transparent": true
+  }
+}

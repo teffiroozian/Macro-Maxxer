@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200876",
+  "productName": "Egg and Cheese Bagel",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202410_4210_EggCheeseBagel_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/egg-and-cheese-bagel.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "d3930187bb9a5c0de023e216c2c4cd82df9d407e466d13840bae080decf26e24",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200876",
+      "name": "Egg and Cheese Bagel",
+      "batch": "breakfast",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Plain bagel containing folded yellow egg, American cheese and sauce; preserve source layers. No meat.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-breakfast/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/f72a5674745643e4665d3825e5351dc38aead58d72aab3af805ea37f690250e2.webp",
+  "assetSha256": "f72a5674745643e4665d3825e5351dc38aead58d72aab3af805ea37f690250e2",
+  "originalSha256": "7c85fdbe38220c42b027310a801886c5741cda75559f23e49e4af67c1692590c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65780,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204709",
+  "productName": "Reduced Sugar Vanilla Swirl with Diet Coke®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25825_Medium_ReducedSugarVanillaSwirl_DietCoke_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-vanilla-swirl-with-diet-coke-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "850da4f47eb19331084236f51c2ceebaa36a074261c7964977e24bb0dc16aa67",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-204709",
+      "name": "Reduced Sugar Vanilla Swirl with Diet Coke®",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official product photo and controls composition. Apply warm soft studio light from upper left with restrained realistic texture. Preserve camera angle, perspective, glass/handle silhouette, liquid levels and layers, ice, foam, whipped cream swirl, drizzle paths, garnish counts, positions and orientations, logos and all relative proportions. Keep exactly the source objects; do not redesign or add props. Keep recognizable brand marks and product-identifying details. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even when present in reference. Do not leave blank badge shapes. True transparent alpha surround with clean antialiased edges, no matte/white halo or luminous fringe, and a small subtle translucent contact shadow fading to clear. Square centered full product, about 10% clear margin. Use uniform scale only. Composition lock: One tapered glass of dark Diet Coke with a thick white vanilla cream cap, white Diet Coke wordmark. Keep exact cream boundary, glass silhouette and ice/liquid appearance. No nutrition or reduced-sugar callout.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/665537166a6d8f3b0df3704a9baf70ea71483a83dd4dc6795ed8ba44e1498975.webp",
+  "assetSha256": "665537166a6d8f3b0df3704a9baf70ea71483a83dd4dc6795ed8ba44e1498975",
+  "originalSha256": "602a44d5d1408b53aed2c1bf6b117cd2868375c84743dc23b3239648cbd68e4f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 90852,
+    "format": "webp",
+    "transparent": true
+  }
+}

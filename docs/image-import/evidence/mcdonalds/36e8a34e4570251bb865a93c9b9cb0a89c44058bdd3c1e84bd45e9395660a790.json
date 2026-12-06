@@ -1,0 +1,68 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203556/mcd-item-203556",
+  "productName": "Hi-C® Orange Lavaburst® — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0621_MediumHi-COrange_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/hi-c-orange-lavaburst-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "f60fa0542d6ae79557c8b9a2ae8b79cc6dee68b633e973465398cfe9eb4bb2a0",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-203556/mcd-item-203556",
+      "name": "Hi-C® Orange Lavaburst® · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-203556",
+      "name": "Hi-C® Orange Lavaburst®",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-203556/mcd-item-203550",
+      "name": "Hi-C® Orange Lavaburst® · Extra Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-203556/mcd-item-203567",
+      "name": "Hi-C® Orange Lavaburst® · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-203556/mcd-item-203553",
+      "name": "Hi-C® Orange Lavaburst® · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tall straight heavy-bottomed glass of vivid orange Hi-C with ice and colored Hi-C Orange Lavaburst logo. Preserve logo and proportions.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/36e8a34e4570251bb865a93c9b9cb0a89c44058bdd3c1e84bd45e9395660a790.webp",
+  "assetSha256": "36e8a34e4570251bb865a93c9b9cb0a89c44058bdd3c1e84bd45e9395660a790",
+  "originalSha256": "4f92601f64f784725505fe8126606fb5ffb3df0576ad7abe0b3a15227c620750",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65544,
+    "format": "webp",
+    "transparent": true
+  }
+}

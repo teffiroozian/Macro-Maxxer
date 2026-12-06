@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200497",
+  "productName": "Daily Double",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202307_5101-999_DailyDouble_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/daily-double.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "366b38307e3bc111819e15bf6d57fb0fb19986fdb627851aa1edf6e592256f7d",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200497",
+      "name": "Daily Double",
+      "batch": "burgers",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one photorealistic Macro Maxxer Design A menu cutout of Daily Double. Image 1 is the exact official McDonald's product reference and is the authority for composition: preserve its camera angle, perspective, bun shape and seed type, exact patty count and cheese slice count, ingredient arrangement, stacking, natural overlaps, silhouette and relative proportions. Preserve any holder only if present; these burger references have no holder. Image 2 is a photographic treatment reference ONLY: use its warm soft studio light from the upper left, restrained highlights and realistic natural food detail; never copy its bowl, ingredients or overhead angle. Center the complete burger in a square image with about 8 percent clear margins. True transparent alpha surround with only a soft translucent grounding shadow fading to clear. No plate, wrapper, added garnish, props, text, watermark or other products. Do not add ingredients or make an exploded stack. Maintain recognizable McDonald's serving proportions. Exactly two thin beef patties, one slice of American cheese between patties, tomato slices, shredded lettuce, slivered onions and mayonnaise under a plain unseeded bun. Preserve the reference's visible tomato and lettuce placement.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-burgers/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/e50eec1abffa44f00ffdc0f81c6d0f0c286598c6a30f2fe901bf0536438c4040.webp",
+  "assetSha256": "e50eec1abffa44f00ffdc0f81c6d0f0c286598c6a30f2fe901bf0536438c4040",
+  "originalSha256": "50c12965d6e8ce4614b06b03dfd8a1755c5aff99e9527cbbaf1c0ffbc0e6bc18",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 103520,
+    "format": "webp",
+    "transparent": true
+  }
+}

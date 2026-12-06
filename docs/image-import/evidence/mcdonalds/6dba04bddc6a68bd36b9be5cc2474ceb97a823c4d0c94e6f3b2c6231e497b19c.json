@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200449",
+  "productName": "Sausage McMuffin®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0078_SausageMcMuffin_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/sausage-mcmuffin.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "4a6a596dc117cd10dcf4fc6d33a7cd7f014e70537b0a42aab3c4e4466821fbea",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200449",
+      "name": "Sausage McMuffin®",
+      "batch": "breakfast",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Keep English muffin with sausage patty and American cheese only; no egg.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-breakfast/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/6dba04bddc6a68bd36b9be5cc2474ceb97a823c4d0c94e6f3b2c6231e497b19c.webp",
+  "assetSha256": "6dba04bddc6a68bd36b9be5cc2474ceb97a823c4d0c94e6f3b2c6231e497b19c",
+  "originalSha256": "75225cfd5b85acd11d013e327bb18ddd16aef157fb51c05d3072ba2e03762cc2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 103748,
+    "format": "webp",
+    "transparent": true
+  }
+}

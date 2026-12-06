@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200181/mcd-item-200181",
+  "productName": "McCafé® Caramel Cappuccino — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1517_MediumCaramelCappuccino_HL_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/caramel-cappuccino-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "85e6080223c17356577c772114e5102dfe438eac7439e72ae311db84751bb397",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200181/mcd-item-200181",
+      "name": "Caramel Cappuccino · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200181",
+      "name": "Caramel Cappuccino",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200181/mcd-item-200386",
+      "name": "Caramel Cappuccino · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200181/mcd-item-200385",
+      "name": "Caramel Cappuccino · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official product photo and controls composition. Apply warm soft studio light from upper left with restrained realistic texture. Preserve camera angle, perspective, glass/handle silhouette, liquid levels and layers, ice, foam, whipped cream swirl, drizzle paths, garnish counts, positions and orientations, logos and all relative proportions. Keep exactly the source objects; do not redesign or add props. Keep recognizable brand marks and product-identifying details. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even when present in reference. Do not leave blank badge shapes. True transparent alpha surround with clean antialiased edges, no matte/white halo or luminous fringe, and a small subtle translucent contact shadow fading to clear. Square centered full product, about 10% clear margin. Use uniform scale only. Composition lock: One clear handled mug with handle left, tan caramel cappuccino and pale foam, McCafé mark; caramel cubes and one dark bean at lower left. Preserve exact cube grouping, foam and mug.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/6ebcba5c44cb2770ce54aec072f275deb207a08e74f1283a506e2dfcfd1a471b.webp",
+  "assetSha256": "6ebcba5c44cb2770ce54aec072f275deb207a08e74f1283a506e2dfcfd1a471b",
+  "originalSha256": "0e3b0ec605688a3e67eb0f662c099a7893d3b3d3e7555a098159ff10cf3ed10b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 70766,
+    "format": "webp",
+    "transparent": true
+  }
+}

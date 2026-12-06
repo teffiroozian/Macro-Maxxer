@@ -1,0 +1,89 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-201038/mcd-item-201038",
+  "productName": "McCafé® Premium Roast Decaf Coffee — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0321_PremiumRoastDecafCoffee_HL_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/coffee-decaf-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "75db61b9792c34a1383296658ab61061973b1c7767db00b58aa588c0cec32dc2",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-201038/mcd-item-201038",
+      "name": "Premium Roast Decaf Coffee · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-201038",
+      "name": "Premium Roast Decaf Coffee",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201038/mcd-item-201459",
+      "name": "Premium Roast Decaf Coffee · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201038/mcd-item-201074",
+      "name": "Premium Roast Decaf Coffee · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200020/mcd-item-200020",
+      "name": "Premium Roast Coffee · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200020",
+      "name": "Premium Roast Coffee",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200020/mcd-item-200543",
+      "name": "Premium Roast Coffee · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200020/mcd-item-200122",
+      "name": "Premium Roast Coffee · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official product photo and controls composition. Apply warm soft studio light from upper left with restrained realistic texture. Preserve camera angle, perspective, glass/handle silhouette, liquid levels and layers, ice, foam, whipped cream swirl, drizzle paths, garnish counts, positions and orientations, logos and all relative proportions. Keep exactly the source objects; do not redesign or add props. Keep recognizable brand marks and product-identifying details. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even when present in reference. Do not leave blank badge shapes. True transparent alpha surround with clean antialiased edges, no matte/white halo or luminous fringe, and a small subtle translucent contact shadow fading to clear. Square centered full product, about 10% clear margin. Use uniform scale only. Composition lock: One clear handled glass mug of dark brown coffee, handle left, thin light rim and white McCafé wordmark. Coffee beans at lower left; keep exact bean grouping and dark liquid level. Current source is decoded-identical for regular and decaf, so this artwork represents both.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/a31d85b16e9803da0d2325f0fe8a70a728f70bce62142ad1d339bfbe8fc2e7d5.webp",
+  "assetSha256": "a31d85b16e9803da0d2325f0fe8a70a728f70bce62142ad1d339bfbe8fc2e7d5",
+  "originalSha256": "115e40a999ddcde74a1fc8f13717ed543dbee324ba31c6ba75302b6d40844897",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 90238,
+    "format": "webp",
+    "transparent": true
+  }
+}

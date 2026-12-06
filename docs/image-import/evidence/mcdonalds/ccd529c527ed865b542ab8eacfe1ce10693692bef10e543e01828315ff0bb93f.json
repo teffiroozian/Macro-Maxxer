@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200107/mcd-item-200107",
+  "productName": "Chocolate Shake — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_201907_1509_MediumChocolateShake_Glass_A1_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/chocolate-shake-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "d8867f3ab82d3c538368efbfbcc192f683fce3cf52b8337141e1cf73b22a4590",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200107/mcd-item-200107",
+      "name": "Chocolate Shake · Small",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200107",
+      "name": "Chocolate Shake",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200107/mcd-item-200052",
+      "name": "Chocolate Shake · Medium",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200107/mcd-item-200058",
+      "name": "Chocolate Shake · Large",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Keep the tall clear glass, yellow Golden Arches mark, chocolate-colored shake and exact whipped-cream peak and rim profile. No straw, lid, cherry or added toppings. Representative appearance shared across the official size pages.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sweets-treats/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/ccd529c527ed865b542ab8eacfe1ce10693692bef10e543e01828315ff0bb93f.webp",
+  "assetSha256": "ccd529c527ed865b542ab8eacfe1ce10693692bef10e543e01828315ff0bb93f",
+  "originalSha256": "a3b7eb7507146c1f0938d81198fb3443a8cdd76d456c608964d775e1b16d2757",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 36948,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -29,8 +29,13 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
   chipotle: async () =>
     (await import("@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter")).CHIPOTLE_GENERATED_RUNTIME_MENU,
   habit: async () => (await import("@/data/restaurants/habit.json")).default as RestaurantMenu,
-  mcdonalds: async () =>
-    (await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter")).MCDONALDS_GENERATED_RUNTIME_MENU,
+  mcdonalds: async () => {
+    const { MCDONALDS_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(MCDONALDS_GENERATED_RUNTIME_MENU, "mcdonalds")
+      : MCDONALDS_GENERATED_RUNTIME_MENU;
+  },
   mod: async () => (await import("@/data/restaurants/mod.json")).default as RestaurantMenu,
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
   panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,

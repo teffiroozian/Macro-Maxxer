@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200101",
+  "productName": "OREO® McFlurry®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_3832_OREOMcFlurry_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mcflurry-with-oreo-cookies.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "beba4b8a8e596bfd2a84a546388774333e3ed611af4fc20d986ceab8c9191555",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200101",
+      "name": "OREO® McFlurry®",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Keep the original clear cylindrical OREO-branded cup, soft serve mixed with dark cookie crumbs, exact irregular top profile and visible cookie distribution, and source blue OREO logo. No extra cookie, spoon, lid or whipped-cream peak.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sweets-treats/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/e6b1b84a7d9a26618dea8c4352c1d3270eba10c6ca38114314246049c47386c8.webp",
+  "assetSha256": "e6b1b84a7d9a26618dea8c4352c1d3270eba10c6ca38114314246049c47386c8",
+  "originalSha256": "f362c1c1e6bd56ec926364e44a3ee7309d561a5a9902272aeaa192888847eef9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 79688,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200155/mcd-item-200155",
+  "productName": "Mango Pineapple Smoothie — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2790_MediumMangoPineappleSmoothie_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-smoothie-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "87171a00ad9efff6d8778eb31ec8f0cabd8856d1550aa8c8b7770b4e70545939",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200155/mcd-item-200155",
+      "name": "Mango Pineapple Smoothie · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200155",
+      "name": "Mango Pineapple Smoothie",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200155/mcd-item-200548",
+      "name": "Mango Pineapple Smoothie · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200155/mcd-item-200547",
+      "name": "Mango Pineapple Smoothie · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tapered McCafé glass of yellow mango pineapple smoothie with rounded surface. Mango wedge and pineapple chunks at bottom left. Preserve exact fruit grouping and glass proportions.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/c8a1dffc071f6a7effe9a23309fb8d40656bedff966e32478ea4dde69d3fb752.webp",
+  "assetSha256": "c8a1dffc071f6a7effe9a23309fb8d40656bedff966e32478ea4dde69d3fb752",
+  "originalSha256": "1929aa6ecb21904d91da6b9bbd4d440987035498547ce3b615b9f5760391046c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 61206,
+    "format": "webp",
+    "transparent": true
+  }
+}

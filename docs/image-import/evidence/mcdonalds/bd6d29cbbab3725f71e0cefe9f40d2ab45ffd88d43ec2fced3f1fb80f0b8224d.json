@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-201248/mcd-item-200982",
+  "productName": "Minute Maid® Premium Orange Juice — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_202212_3582_MediumMinuteMaidPremiumOrangeJuice_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/minute-maid-orange-juice-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "92a2283fd7e491e93031b7ad0ee834e50d66c21740b6253f5a385d301c827e4d",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-201248/mcd-item-200982",
+      "name": "Minute Maid® Premium Orange Juice · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201248/mcd-item-200663",
+      "name": "Minute Maid® Premium Orange Juice · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201248/mcd-item-201248",
+      "name": "Minute Maid® Premium Orange Juice · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-201248",
+      "name": "Minute Maid® Premium Orange Juice",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One gently curved clear Minute Maid orange juice glass, black Minute Maid label and Orange Juice identifier. Preserve outline, liquid and fill level.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/bd6d29cbbab3725f71e0cefe9f40d2ab45ffd88d43ec2fced3f1fb80f0b8224d.webp",
+  "assetSha256": "bd6d29cbbab3725f71e0cefe9f40d2ab45ffd88d43ec2fced3f1fb80f0b8224d",
+  "originalSha256": "287640e8201ed0580d5f26ddc7c79e18685e626889c94b755f65cbc42c66eadf",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 61076,
+    "format": "webp",
+    "transparent": true
+  }
+}

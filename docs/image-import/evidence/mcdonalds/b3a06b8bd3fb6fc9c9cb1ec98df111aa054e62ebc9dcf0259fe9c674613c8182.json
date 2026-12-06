@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200096",
+  "productName": "M&M'S® McFlurry®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202505_3830_MandMMcFlurry_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mm-candy-mcflurry.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "23dd835ba3d4be4066901badfbe95f67a8d938697aace2a2c8094d64b75190e6",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200096",
+      "name": "M&M'S® McFlurry®",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: background-extraction, precise alpha cleanup. Edit ONLY the transparency edge of this exact M&M'S McFlurry image. Remove the pale white/gray haze and glowing fringe outside the physical cup and food silhouette, especially the broad arch-shaped fog behind the top rim, and the detached pale fragments along the left side. Outside the actual glass, ice cream and candy must be fully transparent clear alpha. Keep a narrow natural anti-aliased physical edge and only a small soft neutral contact shadow directly beneath the base. Preserve every food detail, candy position, cup shape and clear glass rim, exact existing M&M'S logo and product-identifying text, camera, size, composition and color. No new elements, no rearrangement, no marketing or nutrition badges. Do not add any background or outline. The full product remains centered on a square transparent canvas.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sweets-treats/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/b3a06b8bd3fb6fc9c9cb1ec98df111aa054e62ebc9dcf0259fe9c674613c8182.webp",
+  "assetSha256": "b3a06b8bd3fb6fc9c9cb1ec98df111aa054e62ebc9dcf0259fe9c674613c8182",
+  "originalSha256": "d97a6c6ea5ac9ceff4e1c61c19bdac1ae8587ee5c1ba60fcd4bc79b3c9c8964f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 62022,
+    "format": "webp",
+    "transparent": true
+  }
+}
