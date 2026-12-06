@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-480-hot",
+  "productName": "Medium Roast - Pike Place® Roast",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/480/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "4e3d2c1311e6134dafae967a4bc95507faff5440b6c90e87e4ba5ae6d2063025",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-480-hot",
+      "name": "Medium Roast - Pike Place® Roast",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/fd16050310ffb73e5e5515260f1e982d96c403dc606f455cd74f5fd06f3c6352.webp",
+  "assetSha256": "fd16050310ffb73e5e5515260f1e982d96c403dc606f455cd74f5fd06f3c6352",
+  "originalSha256": "fd16050310ffb73e5e5515260f1e982d96c403dc606f455cd74f5fd06f3c6352",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 27368,
+    "format": "webp",
+    "transparent": true
+  }
+}

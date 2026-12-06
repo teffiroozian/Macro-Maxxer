@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40517-iced",
+  "productName": "Horchata Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40517/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "43f8196cc610ef5e8a233e74f944362913388baa456c3a29c9691af78148b293",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40517-iced",
+      "name": "Horchata Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Archived official catalog image; absent from current category menu; historical presentation only."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/9ca2d3784734d2b8adc260453c452f491565f4757e608d17f1e531fbe38bee2f.webp",
+  "assetSha256": "9ca2d3784734d2b8adc260453c452f491565f4757e608d17f1e531fbe38bee2f",
+  "originalSha256": "9ca2d3784734d2b8adc260453c452f491565f4757e608d17f1e531fbe38bee2f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 31642,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40992-iced",
+  "productName": "Passionfruit Guava Lemonade Refresher",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40992/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "6c328ab0e5812325b0b1330c3552ed3b37eaa94ee8a62ff33ad335eb7df8ca59",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40992-iced",
+      "name": "Passionfruit Guava Lemonade Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-40993-iced",
+      "name": "Passionfruit Guava Lemonade Energy Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Shares the starbucks-40992-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; product absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/f5ef224f3523642bb5c61d81dab265de6cf4bb5dabdd46a5922adac594744a71.webp",
+  "assetSha256": "f5ef224f3523642bb5c61d81dab265de6cf4bb5dabdd46a5922adac594744a71",
+  "originalSha256": "f5ef224f3523642bb5c61d81dab265de6cf4bb5dabdd46a5922adac594744a71",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41396,
+    "format": "webp",
+    "transparent": true
+  }
+}

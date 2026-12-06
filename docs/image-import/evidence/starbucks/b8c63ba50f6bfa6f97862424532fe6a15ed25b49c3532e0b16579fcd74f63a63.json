@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-873068622-single",
+  "productName": "Pumpkin Cream Cheese Muffin",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/PumpkinCreamCheeseMuffin?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/873068622/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "386417c66c2fdb7c0193f4feb694b2b9efb8afff48b4c750d69aefb5466a7f3b",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-873068622-single",
+      "name": "Pumpkin Cream Cheese Muffin",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/b8c63ba50f6bfa6f97862424532fe6a15ed25b49c3532e0b16579fcd74f63a63.webp",
+  "assetSha256": "b8c63ba50f6bfa6f97862424532fe6a15ed25b49c3532e0b16579fcd74f63a63",
+  "originalSha256": "b8c63ba50f6bfa6f97862424532fe6a15ed25b49c3532e0b16579fcd74f63a63",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41900,
+    "format": "webp",
+    "transparent": true
+  }
+}

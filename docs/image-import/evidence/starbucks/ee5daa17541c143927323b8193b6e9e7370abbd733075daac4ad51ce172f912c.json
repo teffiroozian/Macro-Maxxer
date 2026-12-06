@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122257-single",
+  "productName": "Avocado Spread",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190814_AvocadoSpread?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122257/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "679fdf6d72e7314581b316af03ab5e56bdfae95bb4a14a015bd6157c909d74e6",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122257-single",
+      "name": "Avocado Spread",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/ee5daa17541c143927323b8193b6e9e7370abbd733075daac4ad51ce172f912c.webp",
+  "assetSha256": "ee5daa17541c143927323b8193b6e9e7370abbd733075daac4ad51ce172f912c",
+  "originalSha256": "ee5daa17541c143927323b8193b6e9e7370abbd733075daac4ad51ce172f912c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 33218,
+    "format": "webp",
+    "transparent": true
+  }
+}

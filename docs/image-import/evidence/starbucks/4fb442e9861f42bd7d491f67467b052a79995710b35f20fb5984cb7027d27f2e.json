@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-407-iced",
+  "productName": "Iced Caffè Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedCaffeLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/407/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ae875b27e3ef27221f807512ad9d9f12facb1a9e25d34cf6bcb904b55d534ec1",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-407-iced",
+      "name": "Iced Caffè Latte",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-40491-iced",
+      "name": "Iced Toasted Coconut Latte",
+      "batch": "espresso-drinks",
+      "matchReason": "Shares the starbucks-407-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/4fb442e9861f42bd7d491f67467b052a79995710b35f20fb5984cb7027d27f2e.webp",
+  "assetSha256": "4fb442e9861f42bd7d491f67467b052a79995710b35f20fb5984cb7027d27f2e",
+  "originalSha256": "4fb442e9861f42bd7d491f67467b052a79995710b35f20fb5984cb7027d27f2e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 32350,
+    "format": "webp",
+    "transparent": true
+  }
+}

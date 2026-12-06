@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28498-iced",
+  "productName": "Iced Vanilla Protein Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/28498/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ae875b27e3ef27221f807512ad9d9f12facb1a9e25d34cf6bcb904b55d534ec1",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28498-iced",
+      "name": "Iced Vanilla Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-28500-iced",
+      "name": "Iced Sugar-Free Vanilla Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Shares the starbucks-28498-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/2b026533b4a99a8df6df0213579ff260fe2ad0f42fe449aa4527d330b44da510.webp",
+  "assetSha256": "2b026533b4a99a8df6df0213579ff260fe2ad0f42fe449aa4527d330b44da510",
+  "originalSha256": "2b026533b4a99a8df6df0213579ff260fe2ad0f42fe449aa4527d330b44da510",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 30762,
+    "format": "webp",
+    "transparent": true
+  }
+}

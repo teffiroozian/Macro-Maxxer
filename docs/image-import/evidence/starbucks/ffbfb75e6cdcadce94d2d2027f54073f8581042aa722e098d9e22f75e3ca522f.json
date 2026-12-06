@@ -1,0 +1,56 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28503-hot",
+  "productName": "Protein Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/28503/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "cd2303e46930cfd2f335e5f7975145b86d38e4cdfad8147c8b0f04d3e1bc7ce9",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28503-hot",
+      "name": "Protein Matcha",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-28734-hot",
+      "name": "Caramel Protein Matcha",
+      "batch": "first-three",
+      "matchReason": "Shares the starbucks-28503-hot artwork (same drink or food in another form)."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-34817-hot",
+      "name": "Sugar-Free Caramel Protein Matcha",
+      "batch": "first-three",
+      "matchReason": "Shares the starbucks-28503-hot artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/ffbfb75e6cdcadce94d2d2027f54073f8581042aa722e098d9e22f75e3ca522f.webp",
+  "assetSha256": "ffbfb75e6cdcadce94d2d2027f54073f8581042aa722e098d9e22f75e3ca522f",
+  "originalSha256": "ffbfb75e6cdcadce94d2d2027f54073f8581042aa722e098d9e22f75e3ca522f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 23228,
+    "format": "webp",
+    "transparent": true
+  }
+}

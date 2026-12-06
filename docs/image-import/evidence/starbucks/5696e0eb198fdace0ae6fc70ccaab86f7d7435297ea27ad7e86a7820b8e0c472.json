@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123885-single",
+  "productName": "Egg, Pesto & Mozzarella Sandwich",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/EggPestoMozzarellaSandwich?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2123885/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ab32f4901449b1c5a0ac5807aedeac80f2a4858876efd3b1d4cdc2685a7f7176",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123885-single",
+      "name": "Egg, Pesto & Mozzarella Sandwich",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/5696e0eb198fdace0ae6fc70ccaab86f7d7435297ea27ad7e86a7820b8e0c472.webp",
+  "assetSha256": "5696e0eb198fdace0ae6fc70ccaab86f7d7435297ea27ad7e86a7820b8e0c472",
+  "originalSha256": "5696e0eb198fdace0ae6fc70ccaab86f7d7435297ea27ad7e86a7820b8e0c472",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 35266,
+    "format": "webp",
+    "transparent": true
+  }
+}

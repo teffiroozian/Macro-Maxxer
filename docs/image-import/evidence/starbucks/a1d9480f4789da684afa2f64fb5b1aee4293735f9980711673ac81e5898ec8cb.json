@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40668-iced",
+  "productName": "Iced Orange Cream Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40668/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "e86caaf7f484e66a97d3478ce86722d3d74bdc970d6918b0b21b4d9ab62b80c2",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40668-iced",
+      "name": "Iced Orange Cream Matcha",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; product absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/a1d9480f4789da684afa2f64fb5b1aee4293735f9980711673ac81e5898ec8cb.webp",
+  "assetSha256": "a1d9480f4789da684afa2f64fb5b1aee4293735f9980711673ac81e5898ec8cb",
+  "originalSha256": "a1d9480f4789da684afa2f64fb5b1aee4293735f9980711673ac81e5898ec8cb",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24850,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-873068639-iced",
+  "productName": "Lemonade",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190624_Lemonade?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/873068639/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "628565cef132c6b640910153f72547f1bd69283e0088e24fd2d2f4f66d970088",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-873068639-iced",
+      "name": "Lemonade",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/d661374902a5eabc615242a87ca7eb21bcbd70db71e8e747fba4c4f2ffa09844.webp",
+  "assetSha256": "d661374902a5eabc615242a87ca7eb21bcbd70db71e8e747fba4c4f2ffa09844",
+  "originalSha256": "d661374902a5eabc615242a87ca7eb21bcbd70db71e8e747fba4c4f2ffa09844",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 23696,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40504-iced",
+  "productName": "Mango Dream",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/MangoDream?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/40504/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "adf3f0f1e0337d57580f6918aa45933837e47b0d54a8666282b856d82125a685",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40504-iced",
+      "name": "Mango Dream",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-40496-iced",
+      "name": "Mango Dream Energy Drink",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Shares the starbucks-40504-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/57a3039004a344484d35c3283044f89163296e6d113d5df91da6a34fa5fa78b2.webp",
+  "assetSha256": "57a3039004a344484d35c3283044f89163296e6d113d5df91da6a34fa5fa78b2",
+  "originalSha256": "57a3039004a344484d35c3283044f89163296e6d113d5df91da6a34fa5fa78b2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 27518,
+    "format": "webp",
+    "transparent": true
+  }
+}

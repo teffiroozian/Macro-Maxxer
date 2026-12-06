@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40611-iced",
+  "productName": "Orange Cream Cold Brew",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40611/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "b902baae7eb3112e13d10e298875cdec0bf86313f3e311aea3cd18e9a51961a3",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40611-iced",
+      "name": "Orange Cream Cold Brew",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/791f3f4a6511e7ac0b2299ba6543acbec746bcada56d0a8f51abc45a94c5f926.webp",
+  "assetSha256": "791f3f4a6511e7ac0b2299ba6543acbec746bcada56d0a8f51abc45a94c5f926",
+  "originalSha256": "791f3f4a6511e7ac0b2299ba6543acbec746bcada56d0a8f51abc45a94c5f926",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 31418,
+    "format": "webp",
+    "transparent": true
+  }
+}

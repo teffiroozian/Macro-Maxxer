@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-34819-hot",
+  "productName": "Sugar-Free Caramel Protein Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/34819/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "2843e958a4c9a689816d3f7261920ff95c7eda2d2cbb6723c516d54861ce2851",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-34819-hot",
+      "name": "Sugar-Free Caramel Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/752ead3243ae651e7489c4e7375a37a4978dabd0aa74259b5d8347e52bae8d2c.webp",
+  "assetSha256": "752ead3243ae651e7489c4e7375a37a4978dabd0aa74259b5d8347e52bae8d2c",
+  "originalSha256": "752ead3243ae651e7489c4e7375a37a4978dabd0aa74259b5d8347e52bae8d2c",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29878,
+    "format": "webp",
+    "transparent": true
+  }
+}

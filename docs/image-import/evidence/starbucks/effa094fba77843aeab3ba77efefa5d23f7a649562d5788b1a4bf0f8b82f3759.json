@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40667-iced",
+  "productName": "Orange Cream Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40667/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "0d929e42a1f0e9e3cd8c3dccb63fb18fa7f1aaa7c29b799ed8102d4e287e3b4f",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40667-iced",
+      "name": "Orange Cream Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Archived official catalog image; absent from current category menu; historical presentation only."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/effa094fba77843aeab3ba77efefa5d23f7a649562d5788b1a4bf0f8b82f3759.webp",
+  "assetSha256": "effa094fba77843aeab3ba77efefa5d23f7a649562d5788b1a4bf0f8b82f3759",
+  "originalSha256": "effa094fba77843aeab3ba77efefa5d23f7a649562d5788b1a4bf0f8b82f3759",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 35404,
+    "format": "webp",
+    "transparent": true
+  }
+}

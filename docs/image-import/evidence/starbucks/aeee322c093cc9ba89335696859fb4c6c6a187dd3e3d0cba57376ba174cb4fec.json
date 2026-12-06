@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123365-iced",
+  "productName": "Pistachio Crème Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/2123365/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "491e4d03a3d0c1d3eb707c3cf99107a7ce8b5eb7dbbec27767041dba99224cf8",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123365-iced",
+      "name": "Pistachio Crème Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/aeee322c093cc9ba89335696859fb4c6c6a187dd3e3d0cba57376ba174cb4fec.webp",
+  "assetSha256": "aeee322c093cc9ba89335696859fb4c6c6a187dd3e3d0cba57376ba174cb4fec",
+  "originalSha256": "aeee322c093cc9ba89335696859fb4c6c6a187dd3e3d0cba57376ba174cb4fec",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 34210,
+    "format": "webp",
+    "transparent": true
+  }
+}

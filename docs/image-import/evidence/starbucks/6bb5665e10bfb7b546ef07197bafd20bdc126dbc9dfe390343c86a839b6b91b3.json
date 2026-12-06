@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28243-iced",
+  "productName": "Iced Banana Protein Cream Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/28243/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c0a5e12f741946636f34718346986d883997c8a6d786ccbdecb9aa3f1dd43e07",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28243-iced",
+      "name": "Iced Banana Protein Cream Matcha",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/6bb5665e10bfb7b546ef07197bafd20bdc126dbc9dfe390343c86a839b6b91b3.webp",
+  "assetSha256": "6bb5665e10bfb7b546ef07197bafd20bdc126dbc9dfe390343c86a839b6b91b3",
+  "originalSha256": "6bb5665e10bfb7b546ef07197bafd20bdc126dbc9dfe390343c86a839b6b91b3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 25202,
+    "format": "webp",
+    "transparent": true
+  }
+}

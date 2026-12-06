@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-440-iced",
+  "productName": "Vanilla Bean Crème Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/440/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "61371b83b8f92cf9ed8c0e5adc8970f4a94478994bdd12fc786d3e5e6c222681",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-440-iced",
+      "name": "Vanilla Bean Crème Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/aa4bc6807e0ec2eec1013586cac86ec7038d0ebff61953d5f9c42d01fc616b32.webp",
+  "assetSha256": "aa4bc6807e0ec2eec1013586cac86ec7038d0ebff61953d5f9c42d01fc616b32",
+  "originalSha256": "aa4bc6807e0ec2eec1013586cac86ec7038d0ebff61953d5f9c42d01fc616b32",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29220,
+    "format": "webp",
+    "transparent": true
+  }
+}

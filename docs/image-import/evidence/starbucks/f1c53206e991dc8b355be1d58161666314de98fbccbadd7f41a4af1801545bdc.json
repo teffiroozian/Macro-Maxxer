@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-573-single",
+  "productName": "Tomato & Mozzarella on Focaccia",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20220207_TomatoMozzarellaFocacciaPanini?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/573/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "2c58bf02b898edb9b0799013924ea75e55b5dfca1b402d531800eb8994addc2b",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-573-single",
+      "name": "Tomato & Mozzarella on Focaccia",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/f1c53206e991dc8b355be1d58161666314de98fbccbadd7f41a4af1801545bdc.webp",
+  "assetSha256": "f1c53206e991dc8b355be1d58161666314de98fbccbadd7f41a4af1801545bdc",
+  "originalSha256": "f1c53206e991dc8b355be1d58161666314de98fbccbadd7f41a4af1801545bdc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 91824,
+    "format": "webp",
+    "transparent": true
+  }
+}

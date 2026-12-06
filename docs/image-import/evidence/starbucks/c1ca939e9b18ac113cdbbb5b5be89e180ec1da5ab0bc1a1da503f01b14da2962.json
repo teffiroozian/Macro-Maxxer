@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123827-iced",
+  "productName": "Lavender Crème Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/2123827/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "b04d9e2a5fae0faba33ea590c7a7fe2fee3daa0c8e6fac4ecf23cbd92f088d19",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123827-iced",
+      "name": "Lavender Crème Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/c1ca939e9b18ac113cdbbb5b5be89e180ec1da5ab0bc1a1da503f01b14da2962.webp",
+  "assetSha256": "c1ca939e9b18ac113cdbbb5b5be89e180ec1da5ab0bc1a1da503f01b14da2962",
+  "originalSha256": "c1ca939e9b18ac113cdbbb5b5be89e180ec1da5ab0bc1a1da503f01b14da2962",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 33764,
+    "format": "webp",
+    "transparent": true
+  }
+}

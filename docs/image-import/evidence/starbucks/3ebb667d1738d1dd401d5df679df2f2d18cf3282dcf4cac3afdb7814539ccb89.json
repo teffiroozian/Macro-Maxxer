@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-410-hot",
+  "productName": "Espresso",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190617_Espresso_Single?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/410/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "8718ff36ebf06453a7362b3c3dcecf9a3593e8d327ab9bb42418333d078ca49e",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-410-hot",
+      "name": "Espresso",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/3ebb667d1738d1dd401d5df679df2f2d18cf3282dcf4cac3afdb7814539ccb89.webp",
+  "assetSha256": "3ebb667d1738d1dd401d5df679df2f2d18cf3282dcf4cac3afdb7814539ccb89",
+  "originalSha256": "3ebb667d1738d1dd401d5df679df2f2d18cf3282dcf4cac3afdb7814539ccb89",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 22856,
+    "format": "webp",
+    "transparent": true
+  }
+}

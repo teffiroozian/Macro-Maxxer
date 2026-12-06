@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-34913-iced",
+  "productName": "Iced Lavender Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedLavenderOatmilkLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/34913/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "952a06c4377b27b084e5cdcd453ec971fa54b8b484f00063d26802635da37848",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-34913-iced",
+      "name": "Iced Lavender Latte",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/5e230cdbae639b9ff46d4ca06575369f4cc3b1ce2edac6dab202fff05b5e4d1b.webp",
+  "assetSha256": "5e230cdbae639b9ff46d4ca06575369f4cc3b1ce2edac6dab202fff05b5e4d1b",
+  "originalSha256": "5e230cdbae639b9ff46d4ca06575369f4cc3b1ce2edac6dab202fff05b5e4d1b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 34522,
+    "format": "webp",
+    "transparent": true
+  }
+}

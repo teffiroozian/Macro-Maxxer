@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28499-hot",
+  "productName": "Vanilla Protein Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/28499/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "2c4f41c719cefd97f05607055ad83c9756f566f70e1f0ac9be5cdd578f85d9bb",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28499-hot",
+      "name": "Vanilla Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-28501-hot",
+      "name": "Sugar-Free Vanilla Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Shares the starbucks-28499-hot artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/e03d9c76a767828e1e6ca450b3880781cf36a3e790a58cf24e8f608f3bb72460.webp",
+  "assetSha256": "e03d9c76a767828e1e6ca450b3880781cf36a3e790a58cf24e8f608f3bb72460",
+  "originalSha256": "e03d9c76a767828e1e6ca450b3880781cf36a3e790a58cf24e8f608f3bb72460",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 35932,
+    "format": "webp",
+    "transparent": true
+  }
+}

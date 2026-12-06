@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123222-single",
+  "productName": "Cheese Trio Protein Box",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20221206_CheeseTrioProteinBox?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2123222/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "e0c1d7e0c95d975109cb45df2555864baa08eb5388596654d9a830eeaec3678f",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123222-single",
+      "name": "Cheese Trio Protein Box",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/c5a4e5fdea2e8b01e0b1d888025927e28fc0030319c688dcbbe3267d3d7914bb.webp",
+  "assetSha256": "c5a4e5fdea2e8b01e0b1d888025927e28fc0030319c688dcbbe3267d3d7914bb",
+  "originalSha256": "c5a4e5fdea2e8b01e0b1d888025927e28fc0030319c688dcbbe3267d3d7914bb",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 54940,
+    "format": "webp",
+    "transparent": true
+  }
+}

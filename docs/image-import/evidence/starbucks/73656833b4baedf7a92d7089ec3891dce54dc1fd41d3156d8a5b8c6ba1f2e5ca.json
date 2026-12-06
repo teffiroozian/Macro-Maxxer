@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-408-hot",
+  "productName": "Caffè Mocha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20220607_CaffeMocha?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/408/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "423cd3adafd2620e0ee3523a17c1786bce2f6b5555e03b641caf149bce0994d9",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-408-hot",
+      "name": "Caffè Mocha",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/73656833b4baedf7a92d7089ec3891dce54dc1fd41d3156d8a5b8c6ba1f2e5ca.webp",
+  "assetSha256": "73656833b4baedf7a92d7089ec3891dce54dc1fd41d3156d8a5b8c6ba1f2e5ca",
+  "originalSha256": "73656833b4baedf7a92d7089ec3891dce54dc1fd41d3156d8a5b8c6ba1f2e5ca",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 33712,
+    "format": "webp",
+    "transparent": true
+  }
+}

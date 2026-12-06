@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-427-iced",
+  "productName": "Pumpkin Spice Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/427/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "19f440aae37b737a0a0ea394b736c404bb1bdadc9c1a3eb28ec17b1345f0b1ad",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-427-iced",
+      "name": "Pumpkin Spice Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/bb00682c6b28633a2866b3d2afcce239ab3880895a91777f60223826719ad541.webp",
+  "assetSha256": "bb00682c6b28633a2866b3d2afcce239ab3880895a91777f60223826719ad541",
+  "originalSha256": "bb00682c6b28633a2866b3d2afcce239ab3880895a91777f60223826719ad541",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 57912,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -44,8 +44,13 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
   mod: async () => (await import("@/data/restaurants/mod.json")).default as RestaurantMenu,
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
   panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,
-  starbucks: async () =>
-    (await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter")).STARBUCKS_GENERATED_RUNTIME_MENU,
+  starbucks: async () => {
+    const { STARBUCKS_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(STARBUCKS_GENERATED_RUNTIME_MENU, "starbucks")
+      : STARBUCKS_GENERATED_RUNTIME_MENU;
+  },
   subway: async () => (await import("@/data/restaurants/subway.json")).default as RestaurantMenu,
 };
 

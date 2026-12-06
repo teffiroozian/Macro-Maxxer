@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122274-hot",
+  "productName": "Honey Citrus Mint Tea",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/HoneyCitrusMintTea?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122274/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ac1ae3bf244cd829d1f5d331c905027814b51aebc55804c857005f3dffe80e77",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122274-hot",
+      "name": "Honey Citrus Mint Tea",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/ee3befdacf291696a6a09def106cef3a33244e094df889080f189534b3a6accc.webp",
+  "assetSha256": "ee3befdacf291696a6a09def106cef3a33244e094df889080f189534b3a6accc",
+  "originalSha256": "ee3befdacf291696a6a09def106cef3a33244e094df889080f189534b3a6accc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 28816,
+    "format": "webp",
+    "transparent": true
+  }
+}

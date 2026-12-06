@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-490-iced",
+  "productName": "Cold Milk",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190607_Milk?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/490/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ffd52fb90c7175fc414b6072eacd397685b5727c9e007b41867d1780b6d4a840",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-490-iced",
+      "name": "Cold Milk",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/8124fb822a91aab3e5a6d04526c3930dcacf5a7d6d8c9d0027070c1e64924f4d.webp",
+  "assetSha256": "8124fb822a91aab3e5a6d04526c3930dcacf5a7d6d8c9d0027070c1e64924f4d",
+  "originalSha256": "8124fb822a91aab3e5a6d04526c3930dcacf5a7d6d8c9d0027070c1e64924f4d",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 26614,
+    "format": "webp",
+    "transparent": true
+  }
+}

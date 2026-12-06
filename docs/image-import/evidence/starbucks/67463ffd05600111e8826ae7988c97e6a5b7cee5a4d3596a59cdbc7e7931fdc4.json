@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28576-hot",
+  "productName": "Caramel Protein Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/28576/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "4cc3e994ec3a6c772535adc1c385792c1304040198afc87dbf5fd48d0ff60c8d",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28576-hot",
+      "name": "Caramel Protein Latte",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/67463ffd05600111e8826ae7988c97e6a5b7cee5a4d3596a59cdbc7e7931fdc4.webp",
+  "assetSha256": "67463ffd05600111e8826ae7988c97e6a5b7cee5a4d3596a59cdbc7e7931fdc4",
+  "originalSha256": "67463ffd05600111e8826ae7988c97e6a5b7cee5a4d3596a59cdbc7e7931fdc4",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24794,
+    "format": "webp",
+    "transparent": true
+  }
+}
