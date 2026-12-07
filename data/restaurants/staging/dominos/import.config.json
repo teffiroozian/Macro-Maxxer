@@ -226,7 +226,7 @@
     "estimate": {
       "specialtyNote": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate.",
       "crustNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
-      "customMinToppings": 4,
+      "customMinToppings": 3,
       "customNote": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
     }
   },

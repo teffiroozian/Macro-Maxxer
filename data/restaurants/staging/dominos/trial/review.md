@@ -31,7 +31,7 @@ Slice counts by version: Hand Tossed · Small 10" none, Hand Tossed · Medium 12
 
 ## Estimates the app marks
 
-- Pizza and Domino™ (custom): each topping counts Domino's 1-topping amount; from 4 toppings up the app marks the total Estimated: "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower." A custom build is never matched to a specialty pizza's printed total.
+- Pizza and Domino™ (custom): each topping counts Domino's 1-topping amount; from 3 toppings up the app marks the total Estimated: "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower." A custom build is never matched to a specialty pizza's printed total.
 - Specialty pizzas: Domino's printed total is exact as built; once a topping is edited the app marks it Estimated: "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
 - Specialty pizzas on crusts other than Hand Tossed: always Estimated: "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate."
 
