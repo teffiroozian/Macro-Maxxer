@@ -409029,7 +409029,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 47,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409092,7 +409092,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 48,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409155,7 +409155,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 49,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409218,7 +409218,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 50,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409281,7 +409281,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 51,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409344,7 +409344,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 52,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409407,7 +409407,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 53,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409470,7 +409470,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 54,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409533,7 +409533,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 55,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409596,7 +409596,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 56,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409659,7 +409659,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 57,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409722,7 +409722,7 @@
             "navigationCategories": [
               {
                 "label": "Extras",
-                "order": 9,
+                "order": 10,
                 "itemOrder": 58,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
@@ -409772,6 +409772,885 @@
                 }
               }
             }
+          },
+          {
+            "id": "dominos-coke",
+            "name": "Coke®",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 59,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 240,
+              "protein": 0,
+              "carbs": 65,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 75,
+              "fiber": 0,
+              "sugars": 65
+            },
+            "defaultOrder": 59,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_COKE"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-coke-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 240,
+                  "protein": 0,
+                  "carbs": 65,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 75,
+                  "fiber": 0,
+                  "sugars": 65
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "20BCOKE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-coke-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 811.54,
+                  "protein": 0,
+                  "carbs": 219.79,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 253.61,
+                  "fiber": 0,
+                  "sugars": 219.79
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "2LCOKE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-coke-20-oz-bottle"
+          },
+          {
+            "id": "dominos-diet-coke",
+            "name": "Diet Coke®",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 60,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 66.67,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 60,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_DIET"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/diet-coke/products/original",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-diet-coke-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 0,
+                  "protein": 0,
+                  "carbs": 0,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 66.67,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "20BDCOKE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/diet-coke/products/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-diet-coke-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 0,
+                  "protein": 0,
+                  "carbs": 0,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 225.43,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "2LDCOKE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/diet-coke/products/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-diet-coke-20-oz-bottle"
+          },
+          {
+            "id": "dominos-fanta-orange",
+            "name": "Fanta® Orange",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 61,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 270,
+              "protein": 0,
+              "carbs": 74,
+              "totalFat": 0,
+              "sodium": 80,
+              "sugars": 73
+            },
+            "defaultOrder": 61,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_ORAN"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.coca-cola.com/us/en/brands/fanta/products/orange",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-fanta-orange-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 270,
+                  "protein": 0,
+                  "carbs": 74,
+                  "totalFat": 0,
+                  "sodium": 80,
+                  "sugars": 73
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "20BORNG"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "url": "https://www.coca-cola.com/us/en/brands/fanta/products/orange",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-fanta-orange-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 912.98,
+                  "protein": 0,
+                  "carbs": 250.22,
+                  "totalFat": 0,
+                  "sodium": 270.51,
+                  "sugars": 246.84
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "2LMMORANGE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/fanta/products/orange",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-fanta-orange-20-oz-bottle"
+          },
+          {
+            "id": "dominos-sprite",
+            "name": "Sprite®",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 62,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 233.33,
+              "protein": 0,
+              "carbs": 63.33,
+              "totalFat": 0,
+              "sodium": 108.33,
+              "sugars": 63.33
+            },
+            "defaultOrder": 62,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_SPRITE"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/sprite/products/original",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-sprite-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 233.33,
+                  "protein": 0,
+                  "carbs": 63.33,
+                  "totalFat": 0,
+                  "sodium": 108.33,
+                  "sugars": 63.33
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "20BSPRITE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/sprite/products/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-sprite-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 788.99,
+                  "protein": 0,
+                  "carbs": 214.16,
+                  "totalFat": 0,
+                  "sodium": 366.32,
+                  "sugars": 214.16
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "2LSPRITE"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/sprite/products/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-sprite-20-oz-bottle"
+          },
+          {
+            "id": "dominos-dasani-bottle-water",
+            "name": "Dasani® Bottle Water",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 63,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 63,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_WATER"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.coca-cola.com/us/en/brands/dasani/purified-water",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "dominos-minute-maid-fruit-punch",
+            "name": "Minute Maid® Fruit Punch",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 64,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 275,
+              "protein": 0,
+              "carbs": 75,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 200,
+              "fiber": 0,
+              "sugars": 72.5
+            },
+            "defaultOrder": 64,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_FPUNCH"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-minute-maid-fruit-punch-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 275,
+                  "protein": 0,
+                  "carbs": 75,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 200,
+                  "fiber": 0,
+                  "sugars": 72.5
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "D20BFPN"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-minute-maid-fruit-punch-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 929.89,
+                  "protein": 0,
+                  "carbs": 253.61,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 676.28,
+                  "fiber": 0,
+                  "sugars": 245.15
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "D2LBFPN"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-07",
+                      "provider": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-minute-maid-fruit-punch-20-oz-bottle"
           }
         ],
         "ingredients": [
@@ -473759,6 +474638,7 @@
           "Oven-Baked Pastas",
           "Oven-Baked Sandwiches",
           "Salads",
+          "Drinks",
           "Extras"
         ]
       },
@@ -486336,10 +487216,138 @@
               "src:F_BALVIN",
               "name:extras/balsamic"
             ]
+          },
+          {
+            "id": "dominos-coke",
+            "kind": "item",
+            "keys": [
+              "src:F_COKE",
+              "name:drinks/coke"
+            ]
+          },
+          {
+            "id": "dominos-coke-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-coke/variant-source:20BCOKE",
+              "dominos-coke/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-coke-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-coke/variant-source:2LCOKE",
+              "dominos-coke/variant:2 liter bottle"
+            ]
+          },
+          {
+            "id": "dominos-diet-coke",
+            "kind": "item",
+            "keys": [
+              "src:F_DIET",
+              "name:drinks/diet coke"
+            ]
+          },
+          {
+            "id": "dominos-diet-coke-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-diet-coke/variant-source:20BDCOKE",
+              "dominos-diet-coke/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-diet-coke-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-diet-coke/variant-source:2LDCOKE",
+              "dominos-diet-coke/variant:2 liter bottle"
+            ]
+          },
+          {
+            "id": "dominos-fanta-orange",
+            "kind": "item",
+            "keys": [
+              "src:F_ORAN",
+              "name:drinks/fanta orange"
+            ]
+          },
+          {
+            "id": "dominos-fanta-orange-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-fanta-orange/variant-source:20BORNG",
+              "dominos-fanta-orange/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-fanta-orange-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-fanta-orange/variant-source:2LMMORANGE",
+              "dominos-fanta-orange/variant:2 liter bottle"
+            ]
+          },
+          {
+            "id": "dominos-sprite",
+            "kind": "item",
+            "keys": [
+              "src:F_SPRITE",
+              "name:drinks/sprite"
+            ]
+          },
+          {
+            "id": "dominos-sprite-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-sprite/variant-source:20BSPRITE",
+              "dominos-sprite/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-sprite-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-sprite/variant-source:2LSPRITE",
+              "dominos-sprite/variant:2 liter bottle"
+            ]
+          },
+          {
+            "id": "dominos-dasani-bottle-water",
+            "kind": "item",
+            "keys": [
+              "src:F_WATER",
+              "name:drinks/dasani bottle water"
+            ]
+          },
+          {
+            "id": "dominos-minute-maid-fruit-punch",
+            "kind": "item",
+            "keys": [
+              "src:F_FPUNCH",
+              "name:drinks/minute maid fruit punch"
+            ]
+          },
+          {
+            "id": "dominos-minute-maid-fruit-punch-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-minute-maid-fruit-punch/variant-source:D20BFPN",
+              "dominos-minute-maid-fruit-punch/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-minute-maid-fruit-punch-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-minute-maid-fruit-punch/variant-source:D2LBFPN",
+              "dominos-minute-maid-fruit-punch/variant:2 liter bottle"
+            ]
           }
         ]
       },
-      "reviewSha256": "8982552ae7b1184a88eae79e1129cd3098e417df54512b0d5f68c542e2c6407f",
+      "reviewSha256": "8d6fba640628029fcfe669b5787f94931fd6654fff2518ec530c05d92e759da8",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",
@@ -486378,9 +487386,9 @@
         {
           "name": "Drinks",
           "reasons": [
-            "Domino's publishes no drink numbers (the guide points to the package label): left out"
+            "Domino's publishes no drink numbers (the guide points to the package label): the maker's label from the shared packaged-drinks reference; 2-liter bottles are the label scaled to the whole bottle (calculated)"
           ],
-          "level": 3
+          "level": 1
         },
         {
           "name": "Per-slice logging",

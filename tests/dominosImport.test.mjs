@@ -35,9 +35,9 @@ test("Domino's opens in the staged preview with dominos.com's section order", as
   assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
 });
 
-test("59 items in 214 versions; pizzas come in the 11 crust and size versions store #1100 sells", () => {
-  assert.equal(orderable.length, 59);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 214);
+test("65 items in 225 versions (6 drinks, 11 bottles); pizzas come in the 11 crust and size versions store #1100 sells", () => {
+  assert.equal(orderable.length, 65);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 225);
   for (const n of ["Pizza", "Cheese Pizza", "The People's Pizza - Deluxe", "Wisconsin 6-Cheese"]) assert.equal(byName(n).variants.length, 11, n);
   assert.equal(byName("Pizza").variants.find((v) => v.id === byName("Pizza").defaultVariantId).label, LARGE_HT);
   assert.deepEqual(byName("Hot Buffalo Wings").variants.map((v) => v.label), ["8-Piece", "16-Piece", "32-Piece"]);
@@ -85,8 +85,27 @@ test("sides scale the guide's serving to what Domino's sells", () => {
   assert.equal(cal(w, "8-Piece", { [idOf(w, "8-Piece", "Ranch Dipping Cup")]: 1 }), 520 + 160);
 });
 
-test("no drinks (Domino's publishes none) and no ice options", () => {
-  assert.ok(!menu.items.some((i) => /coke|sprite|fanta|dasani|punch/i.test(i.name)));
+test("drinks come from the makers' labels (shared packaged-drinks reference), whole bottle as sold", () => {
+  const drinks = menu.items.filter((i) => i.category === "Drinks");
+  assert.deepEqual(drinks.map((i) => i.name), ["Coke®", "Diet Coke®", "Fanta® Orange", "Sprite®", "Dasani® Bottle Water", "Minute Maid® Fruit Punch"]);
+  const cal = (name, label) => {
+    const it = drinks.find((i) => i.name === name);
+    const v = it.variants ? it.variants.find((x) => x.label === label) : it;
+    return Math.round(v.nutrition.calories);
+  };
+  assert.equal(cal("Coke®", "20 oz bottle"), 240, "Coca-Cola's own 20 fl oz label");
+  assert.equal(cal("Coke®", "2-liter bottle"), 812, "20 fl oz label scaled to 67.6 fl oz");
+  assert.equal(cal("Fanta® Orange", "20 oz bottle"), 270);
+  assert.equal(cal("Sprite®", "20 oz bottle"), 233);
+  assert.equal(cal("Minute Maid® Fruit Punch", "20 oz bottle"), 275, "2.5 servings of 110 cal, as the label says");
+  assert.equal(cal("Diet Coke®", "2-liter bottle"), 0);
+  assert.equal(cal("Dasani® Bottle Water", "20 oz bottle"), 0);
+  const coke = drinks.find((i) => i.name === "Coke®");
+  assert.match(coke.source.generated.nutrition.url, /^https:\/\/www\.coca-cola\.com\//);
+  assert.ok(menu.categoryOrder.indexOf("Drinks") === menu.categoryOrder.indexOf("Extras") - 1, "Drinks sit just before Extras");
+});
+
+test("no ice options", () => {
   for (const i of menu.items) for (const v of i.variants ?? []) assert.ok(!/\bice\b/i.test(v.label), `${i.name} ${v.label}`);
   assert.ok(!menu.ingredients.some((g) => /\bice\b/i.test(g.name)));
 });
