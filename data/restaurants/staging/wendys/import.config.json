@@ -8,8 +8,8 @@
       "retrievedAt": "2026-12-03"
     },
     "coverColor": {
-      "hex": "#DD1438",
-      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit 242118d1); not traced to a wendys.com file yet. The header logo's red is #CE0324."
+      "hex": "#CE0324",
+      "source": "Red of the Wendy’s header logo (fill #CE0324 in logo-source.svg; same mark on order.wendys.com and wendys.com). The previous #DD1438 does not appear on either site (checked 2026-12-07)."
     }
   },
   "reader": "wendys-ordering",

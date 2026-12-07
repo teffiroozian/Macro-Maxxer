@@ -9,7 +9,7 @@
     },
     "coverColor": {
       "hex": "#D62300",
-      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit f3e52efd, \"BK red\"); not traced to a bk.com file yet. The bk.com header wordmark itself is brown #502314."
+      "source": "bk.com primary button red: the Order Pickup button renders rgb(214, 35, 0) = #D62300 (checked 2026-12-07). The header wordmark itself is brown #502314."
     }
   },
   "sources": {

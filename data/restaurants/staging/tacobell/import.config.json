@@ -8,8 +8,8 @@
       "retrievedAt": "2026-12-03"
     },
     "coverColor": {
-      "hex": "#682A8D",
-      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit 242118d1); not traced to a tacobell.com file yet. The header logo mark's purple is #5D2994."
+      "hex": "#5D2994",
+      "source": "Purple of the header logo mark (tacobell.com sprite symbol #icon-tb-mobile-logo, fill #5D2994), the mark saved as logo-source.svg. The site UI purple is #501098 (its most-used CSS color, also the light header logo). The previous #682A8D does not appear on tacobell.com (checked 2026-12-07)."
     }
   },
   "sourceType": "browser catalog + official nutrition table",
