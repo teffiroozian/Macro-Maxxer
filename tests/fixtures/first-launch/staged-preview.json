@@ -66699,7 +66699,7 @@
         "nutritionSourceAttribution": "Wendy's online ordering menu and Wendy's own nutrition service (the numbers its menu shows). Trial import, not published.",
         "lastUpdated": "2026-12-04T01:27:24.846Z",
         "description": "Trial import: full nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published.",
-        "coverColor": "#DD1438"
+        "coverColor": "#CE0324"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -162672,7 +162672,7 @@
         "nutritionSourceAttribution": "Taco Bell menu, item pages and the nutrition table linked from its website. Ingredient edits (Remove, Easy, Extra, Add) use the calories on each item page, with macros from Taco Bell's Nutrition Calculator. Trial import, not published.",
         "lastUpdated": "2026-11-26T00:14:56.064Z",
         "description": "Trial import: whole-item nutrition and listed variants. Isolated staged preview; not published.",
-        "coverColor": "#682A8D"
+        "coverColor": "#5D2994"
       },
       "menu": {
         "hasBuildYourOwn": false,
