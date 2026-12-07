@@ -94,10 +94,10 @@ test("drinks come from the makers' labels (shared packaged-drinks reference), wh
     return Math.round(v.nutrition.calories);
   };
   assert.equal(cal("Coke®", "20 oz bottle"), 240, "Coca-Cola's own 20 fl oz label");
-  assert.equal(cal("Coke®", "2-liter bottle"), 812, "20 fl oz label scaled to 67.6 fl oz");
+  assert.equal(cal("Coke®", "2-liter bottle"), 810, "20 fl oz label scaled to 67.6 fl oz, label-rounded");
   assert.equal(cal("Fanta® Orange", "20 oz bottle"), 270);
-  assert.equal(cal("Sprite®", "20 oz bottle"), 233);
-  assert.equal(cal("Minute Maid® Fruit Punch", "20 oz bottle"), 275, "2.5 servings of 110 cal, as the label says");
+  assert.equal(cal("Sprite®", "20 oz bottle"), 230);
+  assert.equal(cal("Minute Maid® Fruit Punch", "20 oz bottle"), 280, "2.5 servings of 110 cal (275), label-rounded");
   assert.equal(cal("Diet Coke®", "2-liter bottle"), 0);
   assert.equal(cal("Dasani® Bottle Water", "20 oz bottle"), 0);
   const coke = drinks.find((i) => i.name === "Coke®");

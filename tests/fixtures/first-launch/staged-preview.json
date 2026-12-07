@@ -409895,16 +409895,16 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 811.54,
+                  "calories": 810,
                   "protein": 0,
-                  "carbs": 219.79,
+                  "carbs": 220,
                   "totalFat": 0,
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 253.61,
+                  "sodium": 250,
                   "fiber": 0,
-                  "sugars": 219.79
+                  "sugars": 220
                 },
                 "source": {
                   "menu": {
@@ -409967,7 +409967,7 @@
               "satFat": 0,
               "transFat": 0,
               "cholesterol": 0,
-              "sodium": 66.67,
+              "sodium": 65,
               "fiber": 0,
               "sugars": 0
             },
@@ -410019,7 +410019,7 @@
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 66.67,
+                  "sodium": 65,
                   "fiber": 0,
                   "sugars": 0
                 },
@@ -410070,7 +410070,7 @@
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 225.43,
+                  "sodium": 230,
                   "fiber": 0,
                   "sugars": 0
                 },
@@ -410223,12 +410223,12 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 912.98,
+                  "calories": 910,
                   "protein": 0,
-                  "carbs": 250.22,
+                  "carbs": 250,
                   "totalFat": 0,
-                  "sodium": 270.51,
-                  "sugars": 246.84
+                  "sodium": 270,
+                  "sugars": 247
                 },
                 "source": {
                   "menu": {
@@ -410284,12 +410284,12 @@
               }
             ],
             "nutrition": {
-              "calories": 233.33,
+              "calories": 230,
               "protein": 0,
-              "carbs": 63.33,
+              "carbs": 63,
               "totalFat": 0,
-              "sodium": 108.33,
-              "sugars": 63.33
+              "sodium": 110,
+              "sugars": 63
             },
             "defaultOrder": 62,
             "source": {
@@ -410332,12 +410332,12 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 233.33,
+                  "calories": 230,
                   "protein": 0,
-                  "carbs": 63.33,
+                  "carbs": 63,
                   "totalFat": 0,
-                  "sodium": 108.33,
-                  "sugars": 63.33
+                  "sodium": 110,
+                  "sugars": 63
                 },
                 "source": {
                   "menu": {
@@ -410379,12 +410379,12 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 788.99,
+                  "calories": 790,
                   "protein": 0,
-                  "carbs": 214.16,
+                  "carbs": 214,
                   "totalFat": 0,
-                  "sodium": 366.32,
-                  "sugars": 214.16
+                  "sodium": 370,
+                  "sugars": 214
                 },
                 "source": {
                   "menu": {
@@ -410503,7 +410503,7 @@
               }
             ],
             "nutrition": {
-              "calories": 275,
+              "calories": 280,
               "protein": 0,
               "carbs": 75,
               "totalFat": 0,
@@ -410512,7 +410512,7 @@
               "cholesterol": 0,
               "sodium": 200,
               "fiber": 0,
-              "sugars": 72.5
+              "sugars": 73
             },
             "defaultOrder": 64,
             "source": {
@@ -410555,7 +410555,7 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 275,
+                  "calories": 280,
                   "protein": 0,
                   "carbs": 75,
                   "totalFat": 0,
@@ -410564,7 +410564,7 @@
                   "cholesterol": 0,
                   "sodium": 200,
                   "fiber": 0,
-                  "sugars": 72.5
+                  "sugars": 73
                 },
                 "source": {
                   "menu": {
@@ -410606,16 +410606,16 @@
                   "Drinks"
                 ],
                 "nutrition": {
-                  "calories": 929.89,
+                  "calories": 930,
                   "protein": 0,
-                  "carbs": 253.61,
+                  "carbs": 254,
                   "totalFat": 0,
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 676.28,
+                  "sodium": 680,
                   "fiber": 0,
-                  "sugars": 245.15
+                  "sugars": 245
                 },
                 "source": {
                   "menu": {
@@ -487347,7 +487347,7 @@
           }
         ]
       },
-      "reviewSha256": "8d6fba640628029fcfe669b5787f94931fd6654fff2518ec530c05d92e759da8",
+      "reviewSha256": "8ab4cdb093d331095f8190e00c7e7272cb55ce9e7c24172461e373104dcd5335",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",
