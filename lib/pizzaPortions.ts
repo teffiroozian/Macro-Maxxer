@@ -67,3 +67,12 @@ export function countToppings(
   if (!tab) return 0;
   return new Set(tab.ingredients.filter((i) => (counts[i.id] ?? i.defaultCount) > 0).map((i) => i.id)).size;
 }
+
+// A menu-style view of an item whose default version is cut into slices: one slice's numbers,
+// and the caption with the whole pizza. Undefined for everything else (it shows as before).
+export function defaultSliceView(item: Pick<MenuItem, "variants" | "defaultVariantId">, whole: Nutrition) {
+  const variant = item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
+  const of = sliceCountOf(variant);
+  if (!of) return undefined;
+  return { of, slice: scaleNutrition(whole, 1 / of), caption: sliceCaption(variant, whole.calories) ?? "" };
+}

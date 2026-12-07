@@ -1,3 +1,4 @@
+import { defaultSliceView } from "@/lib/pizzaPortions";
 import type { ContentSearchResult } from "./searchAllContent";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { resolveEffectiveIngredientNutrition } from "@/lib/ingredientNutrition";
@@ -18,7 +19,10 @@ export function nativeResultPresentation(result: ContentSearchResult) {
   const base = variants.find(v => v.id !== variant?.id);
   const source = variant && Number.isFinite(variant.nutritionMultiplier) ? { ...(base?.nutrition ?? item.nutrition), ...variant.nutrition } : variant?.nutrition ?? item.nutrition;
   const missing = (["calories", "protein", "carbs", "totalFat"] as (keyof CoreMacros)[]).filter(key => typeof source?.[key] !== "number" || !Number.isFinite(source[key]));
-  return { name: item.name, image: item.image, imagePresentation: item.imagePresentation, nutrition: getDefaultMenuItemNutrition(item), missing, note: "" };
+  // Pizzas show a slice, with the whole pizza in the caption; ranking still goes by the whole pizza.
+  const whole = getDefaultMenuItemNutrition(item);
+  const slices = defaultSliceView(item, whole);
+  return { name: item.name, image: item.image, imagePresentation: item.imagePresentation, nutrition: slices?.slice ?? whole, missing, note: "", sliceCaption: slices?.caption };
 }
 export function nativeResultKey(result: import("@/types/search").SearchResult) {
   return `${result.kind}:${result.restaurant.id}:${result.kind === "restaurant" ? "" : result.kind === "menu-item" ? result.item.id : result.kind === "builder-entree" ? result.entreeId : result.ingredient.id}`;

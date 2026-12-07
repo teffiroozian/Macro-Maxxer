@@ -75,3 +75,15 @@ test("topping count reads the Toppings tab", () => {
   assert.equal(countToppings(tabs, { pep: 0 }), 0);
   assert.equal(countToppings([], {}), 0);
 });
+
+test("search and featured picks: a pizza shows a slice with the whole pizza in the caption", async () => {
+  const { defaultSliceView } = await import("../lib/pizzaPortions.ts");
+  const zz = item("ExtravaganZZa");
+  const view = defaultSliceView(zz, { calories: 3040, protein: 128, carbs: 288, totalFat: 152 });
+  assert.equal(view.of, 8);
+  assert.equal(view.slice.calories, 380);
+  assert.equal(view.slice.protein, 16);
+  assert.equal(view.caption, 'Large 14" · 3,040 cal whole · 8 slices');
+  const wings = dominos.items.find((i) => /Wings/.test(i.name));
+  assert.equal(defaultSliceView(wings, { calories: 100 }), undefined, "non-pizzas show as before");
+});
