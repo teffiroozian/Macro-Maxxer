@@ -24,7 +24,10 @@ const GOLD = "#E0A040", GOLD_D = "#B97826";
 export const sauceCup = (fill) => p("M8 20H40L36 38Q35.5 40 33 40H15Q12.5 40 12 38Z", "#E8E3D8", EDGE) + p("M10 24H38L37.3 27H10.7Z", "#D9D3C6") + e(24, 20, 16, 5, fill) + e(20, 19, 6, 1.6, shade(fill, 0.3));
 export const sodaCup = (fill) => s("M25 13L30 3", "#E2463A", 3) + p("M12 15H36L33 43H15Z", "#F1EFEA", EDGE) + p("M13.4 25H34.6L33.6 34H14.4Z", fill) + r(10, 11, 28, 4.5, 2, "#CFCBC2");
 export const shakeCup = (fill) => s("M27 10L31 2", "#E2463A", 3) + p("M13 18H35L32.5 43H15.5Z", "#F1EFEA", EDGE) + p("M12 18Q12 9 24 9Q36 9 36 18Z", fill) + c(24, 8, 2.6, "#D7263D") + p("M14.2 26H33.8L33.2 32H14.8Z", fill);
-export const syrupBottle = (fill) => r(21, 3, 6, 3, 1, "#3A3A3C") + r(23, 6, 2, 6, 0.5, "#3A3A3C") + s("M21 4H14", "#3A3A3C", 2.5) + p("M17 16Q17 12 21 12H27Q31 12 31 16V41Q31 44 28 44H20Q17 44 17 41Z", fill) + r(19, 22, 10, 12, 2, "#FFFFFF", ' opacity="0.85"');
+// A diner syrup dispenser: glass jug, metal flip lid with spout, handle (no pump, so it doesn't read as soap).
+export const syrupBottle = (fill) => s("M34 23Q40 23 40 29.5Q40 36 34 36", "#B9BEC3", 3) + p("M14 19H32Q34 19 34 22V39Q34 43 30 43H16Q12 43 12 39V22Q12 19 14 19Z", "#F1EFEA", EDGE) + p("M14 25H32V39Q32 41 30 41H16Q14 41 14 39Z", fill) + e(23, 25, 9, 1.6, shade(fill, 0.25)) + r(15.5, 28, 2.2, 11, 1.1, "#FFFFFF", ' opacity="0.45"') + p("M7 13.5L13 15.5V19H12Q9 17 7 16Z", "#A9AEB3") + p("M11 19Q11 11 23 11Q35 11 35 19Z", "#C3C7CB") + r(28, 7.5, 8, 3.5, 1.75, "#A9AEB3");
+// A short jam jar: lid, clear glass, fruit-colored jam.
+export const jamJar = (fill) => r(12, 7, 24, 7, 2, "#CFCBC2") + r(12, 9.5, 24, 1.5, 0, "#B9B4A9") + p("M14 14H34Q37 14 37 18V40Q37 44 33 44H15Q11 44 11 40V18Q11 14 14 14Z", "#F1EFEA", EDGE) + p("M13 21H35V40Q35 42 33 42H15Q13 42 13 40Z", fill) + e(24, 21, 11, 1.8, shade(fill, 0.25)) + r(15.5, 24, 2.4, 14, 1.2, "#FFFFFF", ' opacity="0.45"');
 export const milkCarton = (fill) => p("M14 16L18 8H30L34 16Z", shade(fill, -0.15)) + r(14, 16, 20, 27, 2, fill, EDGE) + p("M14 16H34", "none") + r(18, 23, 12, 12, 2, "#FFFFFF", ' opacity="0.9"') + r(21, 5, 6, 3, 1, "#3D7BD9");
 const dot = (fill) => c(24, 24, 10, fill);
 
@@ -33,6 +36,7 @@ export const TINTS = {
   soda: { cola: "#5A2E1B", "lemon-lime": "#7CC144", orange: "#F28C28", "root-beer": "#3E1F12", "fruit-punch": "#D7263D", lemonade: "#F6E27A", generic: "#3D7BD9" },
   shake: { vanilla: "#F5EBD3", chocolate: "#6B3E26", strawberry: "#F3A0B4", generic: "#EADFCB" },
   syrup: { caramel: "#B8732E", chocolate: "#4A2A1A", vanilla: "#EBD9A3", peppermint: "#E8546A", strawberry: "#E3405A", grape: "#6B2D7A", generic: "#C98B2E" },
+  jam: { strawberry: "#D7263D", grape: "#6B2D7A", generic: "#B8324A" },
   milk: { white: "#F3F1EA", chocolate: "#8A5636" },
 };
 
@@ -158,6 +162,7 @@ export function allIcons() {
   for (const [k, v] of Object.entries(TINTS.soda)) out[`soda-${k}`] = sodaCup(v);
   for (const [k, v] of Object.entries(TINTS.shake)) out[`shake-${k}`] = shakeCup(v);
   for (const [k, v] of Object.entries(TINTS.syrup)) out[`syrup-${k}`] = syrupBottle(v);
+  for (const [k, v] of Object.entries(TINTS.jam)) out[`jam-${k}`] = jamJar(v);
   for (const [k, v] of Object.entries(TINTS.milk)) out[`milk-${k}`] = milkCarton(v);
   return out;
 }
