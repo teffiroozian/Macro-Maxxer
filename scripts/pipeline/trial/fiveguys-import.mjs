@@ -15,7 +15,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
-  compareCalories, scale, sumPanels, bundleTotalErrors, portionErrors, scoreOf, blank } from "./import-core.mjs";
+  compareCalories, scale, sumPanels, bundleTotalErrors, portionErrors, scoreOf, blank, cellNumber } from "./import-core.mjs";
 
 const dir = resolve("data/restaurants/staging/fiveguys");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
@@ -24,14 +24,14 @@ const pdfEv = read("pdf"), brandEv = read("brandMenu");
 const SITE = cfg.app.storeUrl;
 const key = (s) => norm(String(s).replace(/['’]/g, ""));
 
-// ---- 0. Evidence lookups. A '<1' cell is not a number: null (unknown), like any missing number.
+// ---- 0. Evidence lookups. A '<1' cell counts as 0 (cellNumber); any other unprinted number is null.
 const pdfRows = new Map(pdfEv.rows.map(r => [r.id, r]));
 const pdfUsed = new Set();
 const fromPdf = (id) => {
   const r = pdfRows.get(id);
   if (!r) throw new Error(`PDF has no row "${id}"`);
   pdfUsed.add(id);
-  return Object.fromEntries(NUTRIENTS.map(k => [k, known(r.values[k]?.value) ? r.values[k].value : null]));
+  return Object.fromEntries(NUTRIENTS.map(k => [k, cellNumber(r.values[k])]));
 };
 const brandItems = brandEv.sections.flatMap(s => s.items.map(i => ({ ...i, section: s.name })));
 const brandOf = (name) => brandItems.find(i => key(i.name) === key(name));
@@ -205,7 +205,7 @@ const md = [
   `- Shape: base parts (each removable) plus Toppings that start off; the card is the plain item, as fiveguys.com prints it. ${cfg.bowlNote}`,
   `- Suppliers: ${cfg.supplierRule}`, ...supplierNotes.map(s => `  - ${s}`),
   `- ${cfg.breakfastNote}`,
-  `- '<1' in the PDF is not a number: left blank, so a sum with such a part has that nutrient blank.`, "",
+  `- '<1' in the PDF counts as 0 (a part can be at most 1 g low).`, "",
   `## Calculated recipes (Five Guys prints the calories, not the amounts)`, "",
   `${cfg.calculatedRecipeRule}`, "",
   ...(calculatedRecipes.length ? calculatedRecipes.map(r => `- **${r.name}**: ${r.sum} (shown ${r.shown}) vs fiveguys.com ${r.printed} — ${r.result}. ${r.why}`) : ["None."]), "",

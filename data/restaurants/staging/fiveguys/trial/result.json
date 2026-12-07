@@ -1,6 +1,6 @@
 {
   "restaurant": "fiveguys",
-  "generatedAt": "2026-12-07T19:20:34.281Z",
+  "generatedAt": "2026-12-07T19:31:08.326Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-06T22:42:03.071Z",
     "brandMenu": "2026-12-06T22:41:55.445Z"
@@ -20,8 +20,8 @@
     }
   ],
   "score": {
-    "full": 34,
-    "partial": 4,
+    "full": 38,
+    "partial": 0,
     "calories-only": 0,
     "none": 0,
     "items": 34,
@@ -581,9 +581,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")",
           "numbers": {
             "calories": {
@@ -636,6 +634,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\")"
@@ -771,9 +775,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
@@ -826,6 +828,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 2 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
@@ -961,9 +969,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")",
           "numbers": {
             "calories": {
@@ -1016,6 +1022,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\")"
@@ -1151,9 +1163,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
@@ -1206,6 +1216,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
@@ -1341,9 +1357,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")",
           "numbers": {
             "calories": {
@@ -1396,6 +1410,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\")"
@@ -1531,9 +1551,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
@@ -1589,6 +1607,12 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hot Dog Buns\" + 1 x Hot Dog (Supplier H)\" + 1 x Cheese (1 slice) (Supplier S)\" + 1 x Bacon (2 pieces) (Supplier D)\")"
             }
           }
         }
@@ -1624,16 +1648,18 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "partial",
-          "missing": [
-            "protein",
-            "fiber",
-            "sugars"
-          ],
+          "completeness": "full",
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")",
           "numbers": {
             "calories": {
               "value": 271,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "protein": {
+              "value": 7,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
@@ -1673,6 +1699,18 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
+            },
+            "sugars": {
+              "value": 9,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\")"
             }
           }
         }
@@ -1705,16 +1743,18 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "partial",
-          "missing": [
-            "protein",
-            "fiber",
-            "sugars"
-          ],
+          "completeness": "full",
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")",
           "numbers": {
             "calories": {
               "value": 411,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "protein": {
+              "value": 13,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
@@ -1754,6 +1794,18 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 9,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Onions / Grilled Onions\" + 1 x Grilled Mushrooms\" + 1 x Green Peppers\" + 1 x Lettuce\" + 1 x Tomatoes\" + 2 x Cheese (1 slice) (Supplier S)\")"
             }
           }
         }
@@ -1788,9 +1840,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
@@ -1846,6 +1896,12 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
             }
           }
         }
@@ -1880,9 +1936,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
@@ -1938,6 +1992,12 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
             }
           }
         }
@@ -1972,16 +2032,18 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "partial",
-          "missing": [
-            "protein",
-            "fiber",
-            "sugars"
-          ],
+          "completeness": "full",
+          "missing": [],
           "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
               "value": 581,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "protein": {
+              "value": 25,
               "level": "L1",
               "method": "calculated",
               "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
@@ -2018,6 +2080,18 @@
             },
             "sodium": {
               "value": 1025,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sugars": {
+              "value": 7,
               "level": "L1",
               "method": "calculated",
               "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
@@ -2151,9 +2225,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")",
           "numbers": {
             "calories": {
@@ -2206,6 +2278,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\")"
@@ -2341,9 +2419,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "sugars"
-          ],
+          "missing": [],
           "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
@@ -2396,6 +2472,12 @@
             },
             "fiber": {
               "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
               "level": "L1",
               "method": "calculated",
               "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
@@ -2953,9 +3035,7 @@
       "variants": [
         {
           "completeness": "full",
-          "missing": [
-            "transFat"
-          ],
+          "missing": [],
           "from": "PDF \"Cheese Sauce\"",
           "pdfRow": "Cheese Sauce",
           "numbers": {
@@ -2985,6 +3065,12 @@
             },
             "satFat": {
               "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Cheese Sauce\""
+            },
+            "transFat": {
+              "value": 0,
               "level": "L1",
               "method": "published",
               "source": "PDF \"Cheese Sauce\""
@@ -3022,16 +3108,19 @@
       "category": "Sauces & Sides",
       "variants": [
         {
-          "completeness": "partial",
-          "missing": [
-            "protein",
-            "fiber"
-          ],
+          "completeness": "full",
+          "missing": [],
           "from": "PDF \"Five Guys Sauce\"",
           "pdfRow": "Five Guys Sauce",
           "numbers": {
             "calories": {
               "value": 169,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "protein": {
+              "value": 0,
               "level": "L1",
               "method": "published",
               "source": "PDF \"Five Guys Sauce\""
@@ -3068,6 +3157,12 @@
             },
             "sodium": {
               "value": 300,
+              "level": "L1",
+              "method": "published",
+              "source": "PDF \"Five Guys Sauce\""
+            },
+            "fiber": {
+              "value": 0,
               "level": "L1",
               "method": "published",
               "source": "PDF \"Five Guys Sauce\""

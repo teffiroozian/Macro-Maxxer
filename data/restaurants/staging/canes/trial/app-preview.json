@@ -41,6 +41,7 @@
           "transFat": 0,
           "cholesterol": 35,
           "sodium": 230,
+          "fiber": 0,
           "sugars": 0
         },
         "defaultOrder": 0,
@@ -380,6 +381,7 @@
           "transFat": 0,
           "cholesterol": 10,
           "sodium": 570,
+          "fiber": 0,
           "sugars": 4
         },
         "defaultOrder": 5,
@@ -710,6 +712,7 @@
               "transFat": 0,
               "cholesterol": 0,
               "sodium": 130,
+              "fiber": 0,
               "sugars": 427
             },
             "source": {
@@ -3910,6 +3913,7 @@
           "satFat": 1,
           "transFat": 0,
           "sodium": 260,
+          "fiber": 7,
           "sugars": 0
         },
         "defaultOrder": 24,
@@ -3974,6 +3978,7 @@
           "transFat": 0,
           "cholesterol": 5,
           "sodium": 160,
+          "fiber": 5,
           "sugars": 0
         },
         "defaultOrder": 25,
@@ -4038,6 +4043,7 @@
           "satFat": 11,
           "transFat": 0,
           "sodium": 2435,
+          "fiber": 11,
           "sugars": 93
         },
         "defaultOrder": 26,
@@ -4280,6 +4286,7 @@
           "satFat": 9,
           "transFat": 0,
           "sodium": 1895,
+          "fiber": 9,
           "sugars": 85
         },
         "defaultOrder": 27,
@@ -4511,6 +4518,7 @@
           "satFat": 17,
           "transFat": 0,
           "sodium": 3555,
+          "fiber": 10,
           "sugars": 131
         },
         "defaultOrder": 28,
@@ -4711,6 +4719,7 @@
           "satFat": 7,
           "transFat": 0,
           "sodium": 1985,
+          "fiber": 11,
           "sugars": 90
         },
         "defaultOrder": 29,
@@ -4932,6 +4941,7 @@
           "transFat": 0,
           "cholesterol": 85,
           "sodium": 1230,
+          "fiber": 5,
           "sugars": 46
         },
         "defaultOrder": 30,
@@ -5107,6 +5117,7 @@
           "transFat": 0,
           "cholesterol": 955,
           "sodium": 10310,
+          "fiber": 0,
           "sugars": 32
         },
         "defaultOrder": 31,
@@ -5196,6 +5207,7 @@
           "transFat": 0,
           "cholesterol": 1910,
           "sodium": 20620,
+          "fiber": 0,
           "sugars": 64
         },
         "defaultOrder": 32,
@@ -5285,6 +5297,7 @@
           "transFat": 0,
           "cholesterol": 2875,
           "sodium": 31500,
+          "fiber": 0,
           "sugars": 100
         },
         "defaultOrder": 33,
@@ -5374,6 +5387,7 @@
           "transFat": 0,
           "cholesterol": 3830,
           "sodium": 41810,
+          "fiber": 0,
           "sugars": 132
         },
         "defaultOrder": 34,
@@ -5463,6 +5477,7 @@
           "transFat": 0,
           "cholesterol": 7660,
           "sodium": 83620,
+          "fiber": 0,
           "sugars": 264
         },
         "defaultOrder": 35,
@@ -5552,6 +5567,7 @@
           "transFat": 0,
           "cholesterol": 11490,
           "sodium": 125430,
+          "fiber": 0,
           "sugars": 396
         },
         "defaultOrder": 36,
@@ -5630,6 +5646,7 @@
           "transFat": 0,
           "cholesterol": 105,
           "sodium": 690,
+          "fiber": 0,
           "sugars": 0
         },
         "maxQuantity": 1,
@@ -5644,6 +5661,7 @@
             "transFat": 0,
             "cholesterol": -105,
             "sodium": -690,
+            "fiber": 0,
             "sugars": 0
           }
         },
@@ -5669,6 +5687,7 @@
           "transFat": 0,
           "cholesterol": 10,
           "sodium": 570,
+          "fiber": 0,
           "sugars": 4
         },
         "maxQuantity": 2,
@@ -5683,6 +5702,7 @@
             "transFat": 0,
             "cholesterol": -10,
             "sodium": -570,
+            "fiber": 0,
             "sugars": -4
           },
           "2": {
@@ -5694,6 +5714,7 @@
             "transFat": 0,
             "cholesterol": 10,
             "sodium": 570,
+            "fiber": 0,
             "sugars": 4
           }
         },
@@ -5720,6 +5741,7 @@
           "transFat": 0,
           "cholesterol": 5,
           "sodium": 390,
+          "fiber": 4,
           "sugars": 9
         },
         "maxQuantity": 1,
@@ -5734,6 +5756,7 @@
             "transFat": 0,
             "cholesterol": -5,
             "sodium": -390,
+            "fiber": -4,
             "sugars": -9
           }
         },
@@ -5759,6 +5782,7 @@
           "transFat": 0,
           "cholesterol": 35,
           "sodium": 230,
+          "fiber": 0,
           "sugars": 0
         },
         "maxQuantity": 1,
@@ -5773,6 +5797,7 @@
             "transFat": 0,
             "cholesterol": 35,
             "sodium": 230,
+            "fiber": 0,
             "sugars": 0
           }
         },
@@ -6451,7 +6476,7 @@
       }
     ]
   },
-  "reviewSha256": "e8b53e3fe01c18197d2d81dcebebb3dbd8398e74828fb916552756c90c27dba5",
+  "reviewSha256": "0a44d55a73bf479ac0affb0ad176737dd987adf84b723c6a888a38da17b37782",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Raising Cane's #1, 3313 Highland Road, Baton Rouge, LA (pickup). Menu from order.raisingcanes.com for that store; nutrition from Cane's August 2026 PDF",

@@ -4,7 +4,7 @@ Nutrition from Five Guys' "Five Guys Nutrition & Allergen Information - USA" (Nu
 
 ## Score
 
-- 34 menu items (38 sizes): 34 full panel, 4 partial, 0 calories only, 0 none.
+- 34 menu items (38 sizes): 38 full panel, 0 partial, 0 calories only, 0 none.
 - Edits on 22 items (386 ingredient records): base parts removable, 15 free toppings on every burger, dog and sandwich, 11 free mix-ins on the shake.
 
 ## Checks
@@ -34,7 +34,7 @@ Nutrition from Five Guys' "Five Guys Nutrition & Allergen Information - USA" (Nu
   - Pickles: Pickles (Supplier M) (0 cal) over Pickles (Supplier B) (0 cal)
   - Whipped Cream: Whipped Cream (Supplier S) (7 cal) over Whipped Cream (Supplier A) (6 cal)
 - Egg sandwiches: 'Available at select locations' on fiveguys.com.
-- '<1' in the PDF is not a number: left blank, so a sum with such a part has that nutrient blank.
+- '<1' in the PDF counts as 0 (a part can be at most 1 g low).
 
 ## Calculated recipes (Five Guys prints the calories, not the amounts)
 
@@ -85,10 +85,6 @@ None.
 - **BLT** (L1): calculated recipe (Five Guys publishes no amounts): Five Guys: bacon, tomato slices, mayo and lettuce on a toasted bun, 'exactly six strips of smoked bacon'. Six strips = 3 of the PDF's 'Bacon (2 pieces)' servings. Sum 581 (shown 580) vs fiveguys.com 600: close
 - **Egg & Bacon** (L1): calculated recipe (Five Guys publishes no amounts): Five Guys: eggs and bacon on a toasted bun. The bacon amount is not stated; two 'Bacon (2 pieces)' servings is what fiveguys.com's printed numbers leave for it (Egg & Bacon 560 less Egg Sandwich 400; Bacon, Egg & Cheese 700 less Egg & Cheese 540). Sum 546 (shown 550) vs fiveguys.com 560: match
 - **Bacon, Egg & Cheese** (L1): calculated recipe (Five Guys publishes no amounts): As Egg & Bacon, plus the Egg & Cheese's two slices. Sum 686 (shown 690) vs fiveguys.com 700: match
-- **Veggie Sandwich** (L1): protein, fiber, sugars blank: a part prints '<1'
-- **Cheese Veggie Sandwich** (L1): protein, fiber, sugars blank: a part prints '<1'
-- **BLT** (L1): protein, fiber, sugars blank: a part prints '<1'
-- **Five Guys Sauce** (L1): protein, fiber blank: a part prints '<1'
 - **Fountain drinks and bottled sodas** (L3): Five Guys publishes no nutrition for them (Coca-Cola Freestyle, Dr Pepper, bottles): left out
 - **Light/Easy and Extra portions** (L3): Five Guys publishes one serving per topping: no Light or Extra offered
 

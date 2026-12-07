@@ -143,7 +143,8 @@
           "transFat": 2,
           "cholesterol": 165,
           "sodium": 1070,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 1,
         "source": {
@@ -350,7 +351,8 @@
           "transFat": 2,
           "cholesterol": 176,
           "sodium": 1283,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 3,
         "source": {
@@ -557,7 +559,8 @@
           "transFat": 1,
           "cholesterol": 85,
           "sodium": 690,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 5,
         "source": {
@@ -764,7 +767,8 @@
           "transFat": 1,
           "cholesterol": 96,
           "sodium": 903,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 7,
         "source": {
@@ -971,7 +975,8 @@
           "transFat": 1,
           "cholesterol": 80,
           "sodium": 1420,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 9,
         "source": {
@@ -1178,7 +1183,8 @@
           "transFat": 1,
           "cholesterol": 91,
           "sodium": 1633,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 11,
         "source": {
@@ -1276,12 +1282,15 @@
         ],
         "nutrition": {
           "calories": 271,
+          "protein": 7,
           "carbs": 42,
           "totalFat": 8,
           "satFat": 3,
           "transFat": 0,
           "cholesterol": 5,
-          "sodium": 368
+          "sodium": 368,
+          "fiber": 1,
+          "sugars": 9
         },
         "defaultOrder": 12,
         "source": {
@@ -1378,12 +1387,15 @@
         ],
         "nutrition": {
           "calories": 411,
+          "protein": 13,
           "carbs": 44,
           "totalFat": 20,
           "satFat": 10,
           "transFat": 0,
           "cholesterol": 45,
-          "sodium": 1028
+          "sodium": 1028,
+          "fiber": 1,
+          "sugars": 9
         },
         "defaultOrder": 13,
         "source": {
@@ -1489,7 +1501,8 @@
           "transFat": 0,
           "cholesterol": 55,
           "sodium": 1040,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 14,
         "source": {
@@ -1591,7 +1604,8 @@
           "transFat": 1,
           "cholesterol": 115,
           "sodium": 1090,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 15,
         "source": {
@@ -1688,12 +1702,15 @@
         ],
         "nutrition": {
           "calories": 581,
+          "protein": 25,
           "carbs": 38,
           "totalFat": 34,
           "satFat": 10.5,
           "transFat": 0,
           "cholesterol": 48,
-          "sodium": 1025
+          "sodium": 1025,
+          "fiber": 1,
+          "sugars": 7
         },
         "defaultOrder": 16,
         "source": {
@@ -1899,7 +1916,8 @@
           "transFat": 0,
           "cholesterol": 445,
           "sodium": 1100,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 18,
         "source": {
@@ -2106,7 +2124,8 @@
           "transFat": 0,
           "cholesterol": 467,
           "sodium": 1526,
-          "fiber": 1
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 20,
         "source": {
@@ -2744,6 +2763,7 @@
           "carbs": 7,
           "totalFat": 6,
           "satFat": 3,
+          "transFat": 0,
           "cholesterol": 10,
           "sodium": 622,
           "fiber": 0,
@@ -2802,12 +2822,14 @@
         ],
         "nutrition": {
           "calories": 169,
+          "protein": 0,
           "carbs": 4,
           "totalFat": 15,
           "satFat": 2.8,
           "transFat": 0,
           "cholesterol": 10,
           "sodium": 300,
+          "fiber": 0,
           "sugars": 3
         },
         "defaultOrder": 25,
@@ -3486,7 +3508,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 3,
@@ -3499,7 +3523,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -3558,12 +3584,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -3571,12 +3599,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -3602,6 +3632,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -3616,6 +3647,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -3641,6 +3673,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -3655,6 +3688,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -3715,6 +3749,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -3729,6 +3764,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -3759,7 +3795,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 10,
@@ -3772,7 +3810,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -3913,12 +3953,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -3926,12 +3968,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -4121,7 +4165,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 19,
@@ -4135,7 +4180,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -4200,7 +4246,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 21,
@@ -4213,7 +4261,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -4272,12 +4322,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -4285,12 +4337,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -4316,6 +4370,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -4330,6 +4385,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -4355,6 +4411,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -4369,6 +4426,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -4429,6 +4487,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -4443,6 +4502,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -4473,7 +4533,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 28,
@@ -4486,7 +4548,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -4627,12 +4691,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -4640,12 +4706,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -4916,7 +4984,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 39,
@@ -4929,7 +4999,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -4988,12 +5060,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5001,12 +5075,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5032,6 +5108,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5046,6 +5123,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5071,6 +5149,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5085,6 +5164,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5145,6 +5225,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -5159,6 +5240,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -5189,7 +5271,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 46,
@@ -5202,7 +5286,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -5343,12 +5429,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -5356,12 +5444,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -5551,7 +5641,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 55,
@@ -5565,7 +5656,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -5671,7 +5763,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 58,
@@ -5684,7 +5778,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -5743,12 +5839,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5756,12 +5854,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5787,6 +5887,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5801,6 +5902,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5826,6 +5928,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -5840,6 +5943,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -5900,6 +6004,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -5914,6 +6019,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -5944,7 +6050,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 65,
@@ -5957,7 +6065,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -6098,12 +6208,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -6111,12 +6223,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -6346,7 +6460,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 75,
@@ -6359,7 +6475,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -6418,12 +6536,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -6431,12 +6551,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -6462,6 +6584,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -6476,6 +6599,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -6501,6 +6625,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -6515,6 +6640,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -6575,6 +6701,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -6589,6 +6716,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -6619,7 +6747,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 82,
@@ -6632,7 +6762,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -6773,12 +6905,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -6786,12 +6920,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -6981,7 +7117,8 @@
           "transFat": 0,
           "cholesterol": 20,
           "sodium": 330,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 91,
@@ -6995,7 +7132,8 @@
             "transFat": 0,
             "cholesterol": -20,
             "sodium": -330,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -7060,7 +7198,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 93,
@@ -7073,7 +7213,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -7132,12 +7274,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7145,12 +7289,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -7176,6 +7322,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7190,6 +7337,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -7215,6 +7363,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7229,6 +7378,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -7289,6 +7439,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -7303,6 +7454,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -7333,7 +7485,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 100,
@@ -7346,7 +7500,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -7487,12 +7643,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -7500,12 +7658,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -7776,7 +7936,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 111,
@@ -7789,7 +7951,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -7848,12 +8012,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7861,12 +8027,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -7892,6 +8060,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7906,6 +8075,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -7931,6 +8101,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -7945,6 +8116,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -8005,6 +8177,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -8019,6 +8192,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -8049,7 +8223,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 118,
@@ -8062,7 +8238,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -8203,12 +8381,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -8216,12 +8396,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -8411,7 +8593,8 @@
           "transFat": 0,
           "cholesterol": 20,
           "sodium": 330,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 127,
@@ -8425,7 +8608,8 @@
             "transFat": 0,
             "cholesterol": -20,
             "sodium": -330,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -8531,7 +8715,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 130,
@@ -8544,7 +8730,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -8603,12 +8791,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -8616,12 +8806,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -8647,6 +8839,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -8661,6 +8854,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -8686,6 +8880,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -8700,6 +8895,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -8760,6 +8956,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -8774,6 +8971,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -8804,7 +9002,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 137,
@@ -8817,7 +9017,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -8958,12 +9160,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -8971,12 +9175,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -9206,7 +9412,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 147,
@@ -9219,7 +9427,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -9278,12 +9488,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -9291,12 +9503,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -9322,6 +9536,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -9336,6 +9551,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -9361,6 +9577,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -9375,6 +9592,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -9435,6 +9653,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -9449,6 +9668,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -9479,7 +9699,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 154,
@@ -9492,7 +9714,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -9633,12 +9857,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -9646,12 +9872,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -9841,7 +10069,8 @@
           "transFat": 0,
           "cholesterol": 20,
           "sodium": 330,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 163,
@@ -9855,7 +10084,8 @@
             "transFat": 0,
             "cholesterol": -20,
             "sodium": -330,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -9920,7 +10150,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 165,
@@ -9933,7 +10165,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -9992,12 +10226,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10005,12 +10241,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10036,6 +10274,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10050,6 +10289,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10075,6 +10315,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10089,6 +10330,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10149,6 +10391,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -10163,6 +10406,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -10193,7 +10437,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 172,
@@ -10206,7 +10452,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -10347,12 +10595,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -10360,12 +10610,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -10636,7 +10888,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 183,
@@ -10649,7 +10903,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -10708,12 +10964,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10721,12 +10979,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10752,6 +11012,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10766,6 +11027,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10791,6 +11053,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -10805,6 +11068,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -10865,6 +11129,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -10879,6 +11144,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -10909,7 +11175,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 190,
@@ -10922,7 +11190,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -11063,12 +11333,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -11076,12 +11348,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -11271,7 +11545,8 @@
           "transFat": 0,
           "cholesterol": 20,
           "sodium": 330,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 199,
@@ -11285,7 +11560,8 @@
             "transFat": 0,
             "cholesterol": -20,
             "sodium": -330,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -11391,7 +11667,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 202,
@@ -11404,7 +11682,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -11463,12 +11743,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -11476,12 +11758,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -11507,6 +11791,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -11521,6 +11806,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -11546,6 +11832,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -11560,6 +11847,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -11620,6 +11908,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -11634,6 +11923,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -11664,7 +11954,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 209,
@@ -11677,7 +11969,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -11818,12 +12112,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -11831,12 +12127,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -11985,6 +12283,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -11999,6 +12298,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": -1,
+            "fiber": 0,
             "sugars": -1
           }
         },
@@ -12064,7 +12364,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 219,
@@ -12077,7 +12379,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": -1
+            "sodium": -1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -12101,7 +12405,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 220,
@@ -12114,7 +12420,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": -3
+            "sodium": -3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -12132,12 +12440,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -12145,12 +12455,14 @@
         "nutritionDeltaByCount": {
           "0": {
             "calories": -8,
+            "protein": 0,
             "carbs": -2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": -3,
+            "fiber": 0,
             "sugars": -1
           }
         },
@@ -12258,6 +12570,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -12272,6 +12585,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -12291,6 +12605,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -12305,6 +12620,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -12452,12 +12768,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -12465,12 +12783,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -12619,6 +12939,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -12633,6 +12954,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": -1,
+            "fiber": 0,
             "sugars": -1
           }
         },
@@ -12698,7 +13020,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 235,
@@ -12711,7 +13035,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": -1
+            "sodium": -1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -12735,7 +13061,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 236,
@@ -12748,7 +13076,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": -3
+            "sodium": -3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -12766,12 +13096,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -12779,12 +13111,14 @@
         "nutritionDeltaByCount": {
           "0": {
             "calories": -8,
+            "protein": 0,
             "carbs": -2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": -3,
+            "fiber": 0,
             "sugars": -1
           }
         },
@@ -12810,7 +13144,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 238,
@@ -12824,7 +13159,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -12931,6 +13267,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -12945,6 +13282,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -12964,6 +13302,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -12978,6 +13317,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -13125,12 +13465,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -13138,12 +13480,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -13292,7 +13636,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 250,
@@ -13306,7 +13651,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -13371,7 +13717,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 252,
@@ -13384,7 +13732,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -13443,12 +13793,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -13456,12 +13808,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -13487,6 +13841,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -13501,6 +13856,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -13526,6 +13882,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -13540,6 +13897,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -13600,6 +13958,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -13614,6 +13973,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -13644,7 +14004,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 259,
@@ -13657,7 +14019,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -13798,12 +14162,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -13811,12 +14177,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -14006,7 +14374,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 268,
@@ -14020,7 +14389,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -14085,7 +14455,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 270,
@@ -14098,7 +14470,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -14157,12 +14531,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14170,12 +14546,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -14201,6 +14579,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14215,6 +14594,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -14240,6 +14620,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14254,6 +14635,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -14314,6 +14696,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -14328,6 +14711,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -14358,7 +14742,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 277,
@@ -14371,7 +14757,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -14512,12 +14900,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -14525,12 +14915,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -14719,7 +15111,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 286,
@@ -14732,7 +15126,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": -3
+            "sodium": -3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -14750,12 +15146,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14763,12 +15161,14 @@
         "nutritionDeltaByCount": {
           "0": {
             "calories": -8,
+            "protein": 0,
             "carbs": -2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": -3,
+            "fiber": 0,
             "sugars": -1
           }
         },
@@ -14876,6 +15276,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14890,6 +15291,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -14915,6 +15317,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -14929,6 +15332,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -14989,6 +15393,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -15003,6 +15408,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -15033,7 +15439,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 294,
@@ -15046,7 +15454,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -15187,12 +15597,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -15200,12 +15612,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -15435,7 +15849,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 304,
@@ -15448,7 +15864,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -15507,12 +15925,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -15520,12 +15940,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -15551,6 +15973,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -15565,6 +15988,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -15590,6 +16014,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -15604,6 +16029,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -15664,6 +16090,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -15678,6 +16105,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -15708,7 +16136,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 311,
@@ -15721,7 +16151,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -15862,12 +16294,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -15875,12 +16309,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -16070,7 +16506,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 320,
@@ -16084,7 +16521,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -16149,7 +16587,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 322,
@@ -16162,7 +16602,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -16221,12 +16663,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -16234,12 +16678,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -16265,6 +16711,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -16279,6 +16726,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -16304,6 +16752,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -16318,6 +16767,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -16378,6 +16828,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -16392,6 +16843,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -16422,7 +16874,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 329,
@@ -16435,7 +16889,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -16576,12 +17032,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -16589,12 +17047,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -16865,7 +17325,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 340,
@@ -16878,7 +17340,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -16937,12 +17401,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -16950,12 +17416,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -16981,6 +17449,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -16995,6 +17464,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -17020,6 +17490,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -17034,6 +17505,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -17094,6 +17566,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -17108,6 +17581,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -17138,7 +17612,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 347,
@@ -17151,7 +17627,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -17292,12 +17770,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -17305,12 +17785,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -17500,7 +17982,8 @@
           "transFat": 0,
           "cholesterol": 40,
           "sodium": 660,
-          "fiber": 0
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 356,
@@ -17514,7 +17997,8 @@
             "transFat": 0,
             "cholesterol": -40,
             "sodium": -660,
-            "fiber": 0
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -17620,7 +18104,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 3
+          "sodium": 3,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 359,
@@ -17633,7 +18119,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 3
+            "sodium": 3,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -17692,12 +18180,14 @@
         ],
         "nutrition": {
           "calories": 8,
+          "protein": 0,
           "carbs": 2,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 3,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -17705,12 +18195,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
+            "protein": 0,
             "carbs": 2,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 3,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -17736,6 +18228,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -17750,6 +18243,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -17775,6 +18269,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 1,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -17789,6 +18284,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 1,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -17849,6 +18345,7 @@
         "nutrition": {
           "calories": 3,
           "protein": 0,
+          "carbs": 0,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
@@ -17863,6 +18360,7 @@
           "1": {
             "calories": 3,
             "protein": 0,
+            "carbs": 0,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
@@ -17893,7 +18391,9 @@
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
-          "sodium": 1
+          "sodium": 1,
+          "fiber": 0,
+          "sugars": 0
         },
         "maxQuantity": 1,
         "defaultOrder": 366,
@@ -17906,7 +18406,9 @@
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
-            "sodium": 1
+            "sodium": 1,
+            "fiber": 0,
+            "sugars": 0
           }
         },
         "source": {
@@ -18047,12 +18549,14 @@
         ],
         "nutrition": {
           "calories": 49,
+          "protein": 0,
           "carbs": 15,
           "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 400,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -18060,12 +18564,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
+            "protein": 0,
             "carbs": 15,
             "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 400,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -18248,6 +18754,7 @@
         ],
         "nutrition": {
           "calories": 174,
+          "protein": 0,
           "carbs": 43,
           "totalFat": 0,
           "satFat": 0,
@@ -18262,6 +18769,7 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 174,
+            "protein": 0,
             "carbs": 43,
             "totalFat": 0,
             "satFat": 0,
@@ -18335,6 +18843,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 0,
+          "fiber": 0,
           "sugars": 18
         },
         "maxQuantity": 1,
@@ -18349,6 +18858,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 0,
+            "fiber": 0,
             "sugars": 18
           }
         },
@@ -18408,11 +18918,14 @@
         ],
         "nutrition": {
           "calories": 27,
+          "protein": 0,
           "carbs": 7,
+          "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 105,
+          "fiber": 0,
           "sugars": 1
         },
         "maxQuantity": 1,
@@ -18420,11 +18933,14 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 27,
+            "protein": 0,
             "carbs": 7,
+            "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 105,
+            "fiber": 0,
             "sugars": 1
           }
         },
@@ -18450,6 +18966,7 @@
           "transFat": 0,
           "cholesterol": 0,
           "sodium": 86,
+          "fiber": 0,
           "sugars": 10
         },
         "maxQuantity": 1,
@@ -18464,6 +18981,7 @@
             "transFat": 0,
             "cholesterol": 0,
             "sodium": 86,
+            "fiber": 0,
             "sugars": 10
           }
         },
@@ -18605,7 +19123,10 @@
         ],
         "nutrition": {
           "calories": 155,
+          "protein": 0,
           "carbs": 37,
+          "totalFat": 0,
+          "satFat": 0,
           "transFat": 0,
           "cholesterol": 2,
           "sodium": 290,
@@ -18617,7 +19138,10 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 155,
+            "protein": 0,
             "carbs": 37,
+            "totalFat": 0,
+            "satFat": 0,
             "transFat": 0,
             "cholesterol": 2,
             "sodium": 290,
@@ -18640,7 +19164,9 @@
         ],
         "nutrition": {
           "calories": 107,
+          "protein": 0,
           "carbs": 28,
+          "totalFat": 0,
           "satFat": 0,
           "transFat": 0,
           "cholesterol": 0,
@@ -18653,7 +19179,9 @@
         "nutritionDeltaByCount": {
           "1": {
             "calories": 107,
+            "protein": 0,
             "carbs": 28,
+            "totalFat": 0,
             "satFat": 0,
             "transFat": 0,
             "cholesterol": 0,
@@ -21720,7 +22248,7 @@
       }
     ]
   },
-  "reviewSha256": "05be5cfa7353ecd03e5d50bafffae91346c71b6ac73adaa9ef6e82b0d150c3a6",
+  "reviewSha256": "1111adb294c7a4a5bb934788de54bb0f9349dbc5b51d7abf7e2b16336e81ade5",
   "sampledLocation": {
     "kind": "brand_menu",
     "label": "Five Guys US menu (fiveguys.com/menu); nutrition from Five Guys' September 2026 US PDF",
@@ -21760,34 +22288,6 @@
       "name": "Bacon, Egg & Cheese",
       "reasons": [
         "calculated recipe (Five Guys publishes no amounts): As Egg & Bacon, plus the Egg & Cheese's two slices. Sum 686 (shown 690) vs fiveguys.com 700: match"
-      ],
-      "level": 1
-    },
-    {
-      "name": "Veggie Sandwich",
-      "reasons": [
-        "protein, fiber, sugars blank: a part prints '<1'"
-      ],
-      "level": 1
-    },
-    {
-      "name": "Cheese Veggie Sandwich",
-      "reasons": [
-        "protein, fiber, sugars blank: a part prints '<1'"
-      ],
-      "level": 1
-    },
-    {
-      "name": "BLT",
-      "reasons": [
-        "protein, fiber, sugars blank: a part prints '<1'"
-      ],
-      "level": 1
-    },
-    {
-      "name": "Five Guys Sauce",
-      "reasons": [
-        "protein, fiber blank: a part prints '<1'"
       ],
       "level": 1
     },

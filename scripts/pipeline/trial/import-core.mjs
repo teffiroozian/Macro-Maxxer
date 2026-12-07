@@ -7,6 +7,8 @@ import { resolve } from "node:path";
 export const NUTRIENTS = ["calories", "protein", "carbs", "totalFat", "satFat", "transFat", "cholesterol", "sodium", "fiber", "sugars"];
 export const CORE = ["calories", "protein", "carbs", "totalFat"];
 export const known = (v) => typeof v === "number" && Number.isFinite(v);
+// A printed cell as a number. "<1" (lessThan 1 or less) counts as 0: the label says it rounds to nothing. Anything else unprinted stays null.
+export const cellNumber = (c) => known(c?.value) ? c.value : (known(c?.lessThan) && c.lessThan <= 1 ? 0 : null);
 export const completeness = (n) => !n || !known(n.calories) ? "none" : CORE.every(k => known(n[k])) ? "full"
   : CORE.some(k => k !== "calories" && known(n[k])) ? "partial" : "calories-only";
 export const missingOf = (n) => NUTRIENTS.filter(k => !known(n?.[k]));

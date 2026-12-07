@@ -13,7 +13,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { NUTRIENTS, CORE, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
-  compareCalories, extraRule, scale, minus, sumPanels, bundleTotalErrors, portionErrors, scoreOf } from "./import-core.mjs";
+  compareCalories, extraRule, scale, minus, sumPanels, bundleTotalErrors, portionErrors, scoreOf, cellNumber } from "./import-core.mjs";
 
 const dir = resolve("data/restaurants/staging/canes");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
@@ -29,7 +29,7 @@ const fromPdf = (name) => {
   const r = pdfRows.get(key(name));
   if (!r) throw new Error(`PDF has no row "${name}"`);
   pdfUsed.add(r.name);
-  return { row: r, n: Object.fromEntries(NUTRIENTS.map(k => [k, known(r.values[k]?.value) ? r.values[k].value : null])) };
+  return { row: r, n: Object.fromEntries(NUTRIENTS.map(k => [k, cellNumber(r.values[k])])) };
 };
 const menuProducts = menuEv.categories.flatMap(c => c.products.map(p => ({ ...p, section: c.name })));
 const pageOf = (name) => pagesEv.products.find(p => key(p.name) === key(name));
