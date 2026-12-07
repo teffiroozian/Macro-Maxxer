@@ -2,10 +2,10 @@ import { Minus, Plus, Trash2 } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { addCircle, card } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import { getProteinScore } from "@/lib/native/fullMenu";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
-import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
+import { sizeChoices } from "@/lib/native/linkedSizes";
+import { getDefaultMenuItemNutrition, getProteinPer100Calories, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
@@ -22,6 +22,9 @@ export type MenuCardProps = {
   onOpen: () => void;
   onAdd: () => void;
   onRemove: () => void;
+  // Items with sizes: the size shown, and a size bar under the card to change it.
+  sizeId?: string;
+  onSize?: (id: string) => void;
 };
 
 function Title({ text, query }: { text: string; query?: string }) {
@@ -51,15 +54,17 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
   );
 }
 
-export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove }: MenuCardProps) {
-  const nutrition = getDefaultMenuItemNutrition(item);
+export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize }: MenuCardProps) {
+  const sizes = onSize ? sizeChoices(item) : [];
   // Pizzas cut into slices show a slice's numbers, with the whole pizza and its cut under the name.
-  const defaultVariant = item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
+  const defaultVariant = item.variants?.find((v) => v.id === (sizeId ?? item.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
+  const picked = sizes.length > 0 && sizeId !== undefined && sizeId !== item.defaultVariantId;
+  const nutrition = picked ? resolveMenuItemVariantNutrition(item, defaultVariant) : getDefaultMenuItemNutrition(item);
   const sliceOf = sliceCountOf(defaultVariant);
-  const whole = getDefaultMenuItemNutrition(item, NaN);
+  const whole = picked ? resolveMenuItemVariantNutrition(item, defaultVariant, NaN) : getDefaultMenuItemNutrition(item, NaN);
   const shown = sliceOf ? scaleNutrition(whole, 1 / sliceOf) : whole;
   const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
-  const score = getProteinScore(item);
+  const score = Number.isFinite(whole.protein) && Number.isFinite(whole.calories) ? getProteinPer100Calories(whole.protein as number, whole.calories as number) : undefined;
   const list = layout === "list";
   const label = sliceOf
     ? `${rank ? `Number ${rank}, ` : ""}${title}, per slice ${Math.round(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
@@ -81,8 +86,8 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const scoreLine = score === undefined ? null : <NativeProteinScorePill score={score} short={!list} className="mt-1" />;
 
   return (
-    <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "h-full p-[9px] pb-2.5"}`}>
-      <button type="button" onClick={onOpen} aria-label={label} className={`w-full min-w-0 cursor-pointer rounded-[18px] text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${list ? "flex gap-3.5" : "flex h-full flex-col"}`}>
+    <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "flex h-full flex-col p-[9px] pb-2.5"}`}>
+      <button type="button" onClick={onOpen} aria-label={label} className={`w-full min-w-0 cursor-pointer rounded-[18px] text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`}>
         {photo}
         {list ? (
           <span className="block min-w-0 flex-1 pt-px">
@@ -102,6 +107,23 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
           </span>
         )}
       </button>
+      {sizes.length ? (
+        <>
+          {/* Inset line: it stops short of the card's edges. */}
+          <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
+          <div role="radiogroup" aria-label={`${title} size`} className={`flex gap-0.5 rounded-full bg-[#f1f5f9] p-[3px] dark:bg-surface-hover ${list ? "mt-2.5" : "mt-2"}`}>
+            {sizes.map((size) => {
+              const on = size.id === defaultVariant?.id;
+              return (
+                <button key={size.id} type="button" role="radio" aria-checked={on} onClick={() => onSize?.(size.id)}
+                  className={`min-w-0 flex-1 cursor-pointer truncate rounded-full font-bold transition-colors duration-150 focus-ring ${list ? "px-1 py-[7px] text-[13px]" : "px-0.5 py-1.5 text-[12px]"} ${on ? "bg-white text-slate-900 shadow-[0_1px_3px_rgba(15,23,42,0.14)] dark:bg-control dark:text-slate-50" : "text-slate-500 dark:text-slate-400"}`}>
+                  {size.label.replace(/\bCt\b/g, "ct")}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      ) : null}
       <span className={`absolute ${list ? "right-2 top-[7px]" : "right-3 top-[66px]"}`}><AddControl title={title} quantity={quantity} onAdd={onAdd} onRemove={onRemove} raised={!list} /></span>
     </article>
   );
