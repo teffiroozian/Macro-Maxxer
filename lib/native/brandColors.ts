@@ -19,7 +19,8 @@ const BRAND_COLORS: Record<string, string> = {
   fiveguys: "#D21033",
 };
 export const DEFAULT_COVER_COLOR = "#0F172A";
-export const brandCoverColor = (restaurantId: string) => BRAND_COLORS[restaurantId] ?? DEFAULT_COVER_COLOR;
+// An imported restaurant brings its own color (entry.coverColor, from the import pipeline); it wins over this table.
+export const brandCoverColor = (restaurantId: string, entryColor?: string) => entryColor ?? BRAND_COLORS[restaurantId] ?? DEFAULT_COVER_COLOR;
 
 // True when the color is light enough that the title needs dark text.
 export function isLightCover(color: string) {

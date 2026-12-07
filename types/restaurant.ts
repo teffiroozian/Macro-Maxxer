@@ -9,6 +9,9 @@ export type RestaurantIndexEntry = {
   name: string;
   logo: string;
   cover: string;
+  // Flat cover color for the iOS restaurant page (#RRGGBB), set by the import
+  // pipeline from the restaurant's brand section. Falls back to lib/native/brandColors.ts.
+  coverColor?: string;
   menuFile: string;
   menuSizeSelector?: MenuSizeSelectorCapability;
   // Computed from normalized browse items, never raw records or ranking rows.

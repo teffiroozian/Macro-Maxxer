@@ -63,6 +63,15 @@
       "retrievedAt": "2026-12-06",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "dominos": {
+      "path": "/restaurants/dominos/brand/logo.svg",
+      "sourcePath": "/restaurants/dominos/brand/logo-source.svg",
+      "sourceUrl": "https://www.dominos.com/cms/assets/9ebd918e-98d6-40b8-b023-a9c5f242f99d",
+      "sourceLocator": "Image in the site header home link (\"Domino's logo link, home or home page\") on https://www.dominos.com/; SVG served as image/svg+xml, last modified 9 Sep 2026",
+      "retrievedAt": "2026-12-07",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

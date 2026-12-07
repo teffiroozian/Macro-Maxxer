@@ -126,6 +126,7 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
     name: restaurant.name,
     logo: restaurant.logo,
     cover: restaurant.cover,
+    coverColor: restaurant.coverColor,
     menuFile: restaurant.menuFile,
     menuSizeSelector: restaurant.menuSizeSelector,
     isMacroFriendly: restaurant.isMacroFriendly,

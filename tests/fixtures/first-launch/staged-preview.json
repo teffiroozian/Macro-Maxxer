@@ -66691,14 +66691,15 @@
       "entry": {
         "id": "wendys",
         "name": "Wendy's — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/wendys/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://order.wendys.com/us/en/national/menu",
         "nutritionSourceAttribution": "Wendy's online ordering menu and Wendy's own nutrition service (the numbers its menu shows). Trial import, not published.",
         "lastUpdated": "2026-12-04T01:27:24.846Z",
-        "description": "Trial import: full nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published."
+        "description": "Trial import: full nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published.",
+        "coverColor": "#DD1438"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -162663,14 +162664,15 @@
       "entry": {
         "id": "tacobell",
         "name": "Taco Bell — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/tacobell/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://www.tacobell.com/nutrition/info",
         "nutritionSourceAttribution": "Taco Bell menu, item pages and the nutrition table linked from its website. Ingredient edits (Remove, Easy, Extra, Add) use the calories on each item page, with macros from Taco Bell's Nutrition Calculator. Trial import, not published.",
         "lastUpdated": "2026-11-26T00:14:56.064Z",
-        "description": "Trial import: whole-item nutrition and listed variants. Isolated staged preview; not published."
+        "description": "Trial import: whole-item nutrition and listed variants. Isolated staged preview; not published.",
+        "coverColor": "#682A8D"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -282014,14 +282016,15 @@
       "entry": {
         "id": "bk",
         "name": "Burger King — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/bk/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://www.bk.com/nutrition",
         "nutritionSourceAttribution": "Burger King online ordering menu (bk.com, one store) and bk.com/nutrition. Trial import, not published.",
         "lastUpdated": "2026-12-05T06:54:41.312Z",
-        "description": "Trial import: nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published."
+        "description": "Trial import: nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published.",
+        "coverColor": "#D62300"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -359694,14 +359697,15 @@
       "entry": {
         "id": "canes",
         "name": "Raising Cane's — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/canes/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://www.raisingcanes.com/allergens/",
         "nutritionSourceAttribution": "Raising Cane's nutrition PDF (August 2026) and online ordering menu (order.raisingcanes.com, one store). Trial import, not published.",
         "lastUpdated": "2026-12-05T08:34:12.093Z",
-        "description": "Trial import: nutrition, sizes, ingredient edits, combos and Tailgates. Isolated staged preview; not published."
+        "description": "Trial import: nutrition, sizes, ingredient edits, combos and Tailgates. Isolated staged preview; not published.",
+        "coverColor": "#D71C2E"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -366350,14 +366354,15 @@
       "entry": {
         "id": "fiveguys",
         "name": "Five Guys — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/fiveguys/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://www.fiveguys.com/nutritional-allergy-information/",
         "nutritionSourceAttribution": "Five Guys US Nutrition & Allergen PDF (September 2026), items summed from its parts; menu from fiveguys.com. Trial import, not published.",
         "lastUpdated": "2026-12-06T22:42:03.071Z",
-        "description": "Trial import: burgers, dogs and sandwiches built from Five Guys' published parts, free toppings, fries sizes and shake mix-ins. Isolated staged preview; not published."
+        "description": "Trial import: burgers, dogs and sandwiches built from Five Guys' published parts, free toppings, fries sizes and shake mix-ins. Isolated staged preview; not published.",
+        "coverColor": "#D21033"
       },
       "menu": {
         "hasBuildYourOwn": false,
@@ -388659,14 +388664,15 @@
       "entry": {
         "id": "dominos",
         "name": "Domino's — Staged Preview",
-        "logo": "/logo.svg",
+        "logo": "/restaurants/dominos/brand/logo.svg",
         "cover": "",
         "menuFile": "lib/restaurantImports/published.json",
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://www.dominos.com/content/nutrition",
         "nutritionSourceAttribution": "Domino's Nutrition Guide (October 2026), pizzas summed from its per-part tables; menu from Domino's ordering site, store #1100. Trial import, not published.",
         "lastUpdated": "2026-12-07T19:40:33.099Z",
-        "description": "Trial import: whole pizzas by crust and size built from Domino's per-part tables, specialty pizzas, chicken, breads, desserts, pasta, sandwiches, salads and dipping cups. Isolated staged preview; not published."
+        "description": "Trial import: whole pizzas by crust and size built from Domino's per-part tables, specialty pizzas, chicken, breads, desserts, pasta, sandwiches, salads and dipping cups. Isolated staged preview; not published.",
+        "coverColor": "#0090E2"
       },
       "menu": {
         "hasBuildYourOwn": false,

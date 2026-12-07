@@ -260,7 +260,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           </section>
         ) : (
           <>
-            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
+            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
             <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
               <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
