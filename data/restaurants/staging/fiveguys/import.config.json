@@ -526,22 +526,84 @@
       "name": "Grilled Cheese",
       "category": "Sandwiches",
       "brand": "Grilled Cheese",
-      "pending": "recipe",
-      "toppings": true
+      "toppings": true,
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ],
+        [
+          "mayo",
+          1,
+          "Mayo (grilled in)"
+        ]
+      ],
+      "recipeFrom": "Five Guys: 'Slices of American-style cheese melted on an inside-out sesame seed bun ... grilled' and 'we grill our grilled cheese in mayo' (fiveguys.com/menu/sandwiches). Two slices, as on every Five Guys cheese item; one serving of mayo.",
+      "calculatedRecipe": true
     },
     {
       "name": "Patty Melt",
       "category": "Sandwiches",
       "brand": "Patty Melt",
-      "pending": "recipe",
-      "toppings": true
+      "toppings": true,
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "patty",
+          1
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ],
+        [
+          "mayo",
+          1,
+          "Mayo (grilled in)"
+        ]
+      ],
+      "recipeFrom": "Five Guys: 'A burger patty in between slices of American-style cheese melted on an inside-out sesame seed bun and grilled', i.e. the Grilled Cheese plus a patty (its printed 790 is the Grilled Cheese's 470 plus ~320).",
+      "calculatedRecipe": true
     },
     {
       "name": "BLT",
       "category": "Sandwiches",
       "brand": "BLT",
-      "pending": "recipe",
-      "toppings": true
+      "toppings": true,
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "bacon",
+          3,
+          "Bacon (6 strips)"
+        ],
+        [
+          "lettuce",
+          1
+        ],
+        [
+          "tomatoes",
+          1
+        ],
+        [
+          "mayo",
+          1
+        ]
+      ],
+      "recipeFrom": "Five Guys: bacon, tomato slices, mayo and lettuce on a toasted bun, 'exactly six strips of smoked bacon'. Six strips = 3 of the PDF's 'Bacon (2 pieces)' servings.",
+      "calculatedRecipe": true
     },
     {
       "name": "Egg Sandwich",
@@ -586,15 +648,54 @@
       "name": "Egg & Bacon",
       "category": "Breakfast",
       "brand": "Egg & Bacon",
-      "pending": "recipe",
-      "toppings": true
+      "toppings": true,
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "eggs",
+          1,
+          "Eggs (2)"
+        ],
+        [
+          "bacon",
+          2,
+          "Bacon (4 strips)"
+        ]
+      ],
+      "recipeFrom": "Five Guys: eggs and bacon on a toasted bun. The bacon amount is not stated; two 'Bacon (2 pieces)' servings is what fiveguys.com's printed numbers leave for it (Egg & Bacon 560 less Egg Sandwich 400; Bacon, Egg & Cheese 700 less Egg & Cheese 540).",
+      "calculatedRecipe": true
     },
     {
       "name": "Bacon, Egg & Cheese",
       "category": "Breakfast",
       "brand": "Bacon, Egg & Cheese",
-      "pending": "recipe",
-      "toppings": true
+      "toppings": true,
+      "parts": [
+        [
+          "bun",
+          1
+        ],
+        [
+          "eggs",
+          1,
+          "Eggs (2)"
+        ],
+        [
+          "cheese",
+          2,
+          "American Cheese (2 slices)"
+        ],
+        [
+          "bacon",
+          2,
+          "Bacon (4 strips)"
+        ]
+      ],
+      "recipeFrom": "As Egg & Bacon, plus the Egg & Cheese's two slices.",
+      "calculatedRecipe": true
     },
     {
       "name": "Five Guys Style Fries",
@@ -738,5 +839,6 @@
     "ingredientEdits": true
   },
   "breakfastNote": "Egg sandwiches: 'Available at select locations' on fiveguys.com.",
-  "bowlNote": "Burger Bowl (any burger, dog or sandwich without the bun, in a bowl): removing the Bun gives it; not a separate item."
+  "bowlNote": "Burger Bowl (any burger, dog or sandwich without the bun, in a bowl): removing the Bun gives it; not a separate item.",
+  "calculatedRecipeRule": "Five Guys prints these items' calories but not their amounts. The build is read from Five Guys' own description; each part's number is the PDF's; the amount Five Guys does not state is the one its printed calories leave room for. Kept only when the sum agrees with fiveguys.com's printed calories under the conflict rule (within 10% and 50 cal); marked calculated."
 }

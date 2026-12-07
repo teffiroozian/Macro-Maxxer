@@ -1481,7 +1481,15 @@
           }
         ],
         "nutrition": {
-          "calories": 470
+          "calories": 491,
+          "protein": 13,
+          "carbs": 37,
+          "totalFat": 31,
+          "satFat": 11.5,
+          "transFat": 0,
+          "cholesterol": 55,
+          "sodium": 1040,
+          "fiber": 1
         },
         "defaultOrder": 14,
         "source": {
@@ -1499,12 +1507,12 @@
               "scope": "https://www.fiveguys.com/menu/"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.fiveguys.com/menu/",
-              "linkedFrom": "https://www.fiveguys.com/menu/",
-              "retrievedAt": "2026-12-06T22:41:55.445Z",
-              "provider": "fiveguys.com menu page (calories only)",
-              "panel": "fiveguys.com menu page (calories only)",
+              "method": "calculated",
+              "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+              "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+              "retrievedAt": "2026-12-06T22:42:03.071Z",
+              "provider": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
+              "panel": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
               "matchedBy": "config name map"
             },
             "image": {
@@ -1518,10 +1526,19 @@
         "customization": {
           "ingredientCategories": [
             {
+              "name": "Ingredients",
+              "id": "fiveguys-edits-ingredients",
+              "ingredients": [
+                "fiveguys-grilled-cheese--bun",
+                "fiveguys-grilled-cheese--american-cheese-2-slices",
+                "fiveguys-grilled-cheese--mayo-grilled-in"
+              ],
+              "allowNone": true
+            },
+            {
               "name": "Toppings",
               "id": "fiveguys-edits-toppings",
               "ingredients": [
-                "fiveguys-grilled-cheese--mayo-add-on",
                 "fiveguys-grilled-cheese--lettuce-add-on",
                 "fiveguys-grilled-cheese--pickles-add-on",
                 "fiveguys-grilled-cheese--tomatoes-add-on",
@@ -1541,7 +1558,11 @@
             }
           ]
         },
-        "ingredients": []
+        "ingredients": [
+          "fiveguys-grilled-cheese--bun",
+          "fiveguys-grilled-cheese--american-cheese-2-slices",
+          "fiveguys-grilled-cheese--mayo-grilled-in"
+        ]
       },
       {
         "id": "fiveguys-patty-melt",
@@ -1562,7 +1583,15 @@
           }
         ],
         "nutrition": {
-          "calories": 790
+          "calories": 793,
+          "protein": 29,
+          "carbs": 37,
+          "totalFat": 48,
+          "satFat": 19.5,
+          "transFat": 1,
+          "cholesterol": 115,
+          "sodium": 1090,
+          "fiber": 1
         },
         "defaultOrder": 15,
         "source": {
@@ -1580,12 +1609,12 @@
               "scope": "https://www.fiveguys.com/menu/"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.fiveguys.com/menu/",
-              "linkedFrom": "https://www.fiveguys.com/menu/",
-              "retrievedAt": "2026-12-06T22:41:55.445Z",
-              "provider": "fiveguys.com menu page (calories only)",
-              "panel": "fiveguys.com menu page (calories only)",
+              "method": "calculated",
+              "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+              "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+              "retrievedAt": "2026-12-06T22:42:03.071Z",
+              "provider": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
+              "panel": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
               "matchedBy": "config name map"
             },
             "image": {
@@ -1599,10 +1628,20 @@
         "customization": {
           "ingredientCategories": [
             {
+              "name": "Ingredients",
+              "id": "fiveguys-edits-ingredients",
+              "ingredients": [
+                "fiveguys-patty-melt--bun",
+                "fiveguys-patty-melt--beef-patty",
+                "fiveguys-patty-melt--american-cheese-2-slices",
+                "fiveguys-patty-melt--mayo-grilled-in"
+              ],
+              "allowNone": true
+            },
+            {
               "name": "Toppings",
               "id": "fiveguys-edits-toppings",
               "ingredients": [
-                "fiveguys-patty-melt--mayo-add-on",
                 "fiveguys-patty-melt--lettuce-add-on",
                 "fiveguys-patty-melt--pickles-add-on",
                 "fiveguys-patty-melt--tomatoes-add-on",
@@ -1622,7 +1661,12 @@
             }
           ]
         },
-        "ingredients": []
+        "ingredients": [
+          "fiveguys-patty-melt--bun",
+          "fiveguys-patty-melt--beef-patty",
+          "fiveguys-patty-melt--american-cheese-2-slices",
+          "fiveguys-patty-melt--mayo-grilled-in"
+        ]
       },
       {
         "id": "fiveguys-blt",
@@ -1643,7 +1687,13 @@
           }
         ],
         "nutrition": {
-          "calories": 600
+          "calories": 581,
+          "carbs": 38,
+          "totalFat": 34,
+          "satFat": 10.5,
+          "transFat": 0,
+          "cholesterol": 48,
+          "sodium": 1025
         },
         "defaultOrder": 16,
         "source": {
@@ -1661,12 +1711,12 @@
               "scope": "https://www.fiveguys.com/menu/"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.fiveguys.com/menu/",
-              "linkedFrom": "https://www.fiveguys.com/menu/",
-              "retrievedAt": "2026-12-06T22:41:55.445Z",
-              "provider": "fiveguys.com menu page (calories only)",
-              "panel": "fiveguys.com menu page (calories only)",
+              "method": "calculated",
+              "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+              "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+              "retrievedAt": "2026-12-06T22:42:03.071Z",
+              "provider": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")",
+              "panel": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")",
               "matchedBy": "config name map"
             },
             "image": {
@@ -1680,13 +1730,22 @@
         "customization": {
           "ingredientCategories": [
             {
+              "name": "Ingredients",
+              "id": "fiveguys-edits-ingredients",
+              "ingredients": [
+                "fiveguys-blt--bun",
+                "fiveguys-blt--bacon-6-strips",
+                "fiveguys-blt--lettuce",
+                "fiveguys-blt--tomatoes",
+                "fiveguys-blt--mayo"
+              ],
+              "allowNone": true
+            },
+            {
               "name": "Toppings",
               "id": "fiveguys-edits-toppings",
               "ingredients": [
-                "fiveguys-blt--mayo-add-on",
-                "fiveguys-blt--lettuce-add-on",
                 "fiveguys-blt--pickles-add-on",
-                "fiveguys-blt--tomatoes-add-on",
                 "fiveguys-blt--grilled-onions-add-on",
                 "fiveguys-blt--onions-add-on",
                 "fiveguys-blt--grilled-mushrooms-add-on",
@@ -1703,7 +1762,13 @@
             }
           ]
         },
-        "ingredients": []
+        "ingredients": [
+          "fiveguys-blt--bun",
+          "fiveguys-blt--bacon-6-strips",
+          "fiveguys-blt--lettuce",
+          "fiveguys-blt--tomatoes",
+          "fiveguys-blt--mayo"
+        ]
       },
       {
         "id": "fiveguys-egg-sandwich",
@@ -1929,7 +1994,16 @@
           }
         ],
         "nutrition": {
-          "calories": 560
+          "calories": 546,
+          "protein": 32,
+          "carbs": 36,
+          "totalFat": 29,
+          "satFat": 10.5,
+          "transFat": 0,
+          "cholesterol": 427,
+          "sodium": 866,
+          "fiber": 1,
+          "sugars": 6
         },
         "defaultOrder": 19,
         "source": {
@@ -1947,12 +2021,12 @@
               "scope": "https://www.fiveguys.com/menu/"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.fiveguys.com/menu/",
-              "linkedFrom": "https://www.fiveguys.com/menu/",
-              "retrievedAt": "2026-12-06T22:41:55.445Z",
-              "provider": "fiveguys.com menu page (calories only)",
-              "panel": "fiveguys.com menu page (calories only)",
+              "method": "calculated",
+              "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+              "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+              "retrievedAt": "2026-12-06T22:42:03.071Z",
+              "provider": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
+              "panel": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
               "matchedBy": "config name map"
             },
             "image": {
@@ -1965,6 +2039,16 @@
         },
         "customization": {
           "ingredientCategories": [
+            {
+              "name": "Ingredients",
+              "id": "fiveguys-edits-ingredients",
+              "ingredients": [
+                "fiveguys-egg-and-bacon--bun",
+                "fiveguys-egg-and-bacon--eggs-2",
+                "fiveguys-egg-and-bacon--bacon-4-strips"
+              ],
+              "allowNone": true
+            },
             {
               "name": "Toppings",
               "id": "fiveguys-edits-toppings",
@@ -1989,7 +2073,11 @@
             }
           ]
         },
-        "ingredients": []
+        "ingredients": [
+          "fiveguys-egg-and-bacon--bun",
+          "fiveguys-egg-and-bacon--eggs-2",
+          "fiveguys-egg-and-bacon--bacon-4-strips"
+        ]
       },
       {
         "id": "fiveguys-bacon-egg-and-cheese",
@@ -2010,7 +2098,15 @@
           }
         ],
         "nutrition": {
-          "calories": 700
+          "calories": 686,
+          "protein": 38,
+          "carbs": 38,
+          "totalFat": 41,
+          "satFat": 17.5,
+          "transFat": 0,
+          "cholesterol": 467,
+          "sodium": 1526,
+          "fiber": 1
         },
         "defaultOrder": 20,
         "source": {
@@ -2028,12 +2124,12 @@
               "scope": "https://www.fiveguys.com/menu/"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.fiveguys.com/menu/",
-              "linkedFrom": "https://www.fiveguys.com/menu/",
-              "retrievedAt": "2026-12-06T22:41:55.445Z",
-              "provider": "fiveguys.com menu page (calories only)",
-              "panel": "fiveguys.com menu page (calories only)",
+              "method": "calculated",
+              "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+              "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+              "retrievedAt": "2026-12-06T22:42:03.071Z",
+              "provider": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
+              "panel": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
               "matchedBy": "config name map"
             },
             "image": {
@@ -2046,6 +2142,17 @@
         },
         "customization": {
           "ingredientCategories": [
+            {
+              "name": "Ingredients",
+              "id": "fiveguys-edits-ingredients",
+              "ingredients": [
+                "fiveguys-bacon-egg-and-cheese--bun",
+                "fiveguys-bacon-egg-and-cheese--eggs-2",
+                "fiveguys-bacon-egg-and-cheese--american-cheese-2-slices",
+                "fiveguys-bacon-egg-and-cheese--bacon-4-strips"
+              ],
+              "allowNone": true
+            },
             {
               "name": "Toppings",
               "id": "fiveguys-edits-toppings",
@@ -2070,7 +2177,12 @@
             }
           ]
         },
-        "ingredients": []
+        "ingredients": [
+          "fiveguys-bacon-egg-and-cheese--bun",
+          "fiveguys-bacon-egg-and-cheese--eggs-2",
+          "fiveguys-bacon-egg-and-cheese--american-cheese-2-slices",
+          "fiveguys-bacon-egg-and-cheese--bacon-4-strips"
+        ]
       },
       {
         "id": "fiveguys-five-guys-style-fries",
@@ -13125,10 +13237,90 @@
         }
       },
       {
-        "id": "fiveguys-grilled-cheese--mayo-add-on",
-        "name": "Mayo",
+        "id": "fiveguys-grilled-cheese--bun",
+        "name": "Bun",
         "categories": [
-          "Toppings"
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 7,
+          "carbs": 35,
+          "totalFat": 8,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 6
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 249,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -240,
+            "protein": -7,
+            "carbs": -35,
+            "totalFat": -8,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -5,
+            "sodium": -310,
+            "fiber": -1,
+            "sugars": -6
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Bun\": 240 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-grilled-cheese--american-cheese-2-slices",
+        "name": "American Cheese (2 slices)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 140,
+          "protein": 6,
+          "carbs": 2,
+          "totalFat": 12,
+          "satFat": 7,
+          "transFat": 0,
+          "cholesterol": 40,
+          "sodium": 660,
+          "fiber": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 250,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -140,
+            "protein": -6,
+            "carbs": -2,
+            "totalFat": -12,
+            "satFat": -7,
+            "transFat": 0,
+            "cholesterol": -40,
+            "sodium": -660,
+            "fiber": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "2 x PDF \"Cheese (1 slice) (Supplier S)\": 140 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-grilled-cheese--mayo-grilled-in",
+        "name": "Mayo (grilled in)",
+        "categories": [
+          "Ingredients"
         ],
         "nutrition": {
           "calories": 111,
@@ -13143,17 +13335,17 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 249,
+        "defaultOrder": 251,
         "nutritionDeltaByCount": {
-          "1": {
-            "calories": 111,
+          "0": {
+            "calories": -111,
             "protein": 0,
             "carbs": 0,
-            "totalFat": 11,
-            "satFat": 1.5,
+            "totalFat": -11,
+            "satFat": -1.5,
             "transFat": 0,
-            "cholesterol": 10,
-            "sodium": 70,
+            "cholesterol": -10,
+            "sodium": -70,
             "fiber": 0,
             "sugars": 0
           }
@@ -13182,7 +13374,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 250,
+        "defaultOrder": 252,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -13221,7 +13413,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 251,
+        "defaultOrder": 253,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -13260,7 +13452,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 252,
+        "defaultOrder": 254,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -13298,7 +13490,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 253,
+        "defaultOrder": 255,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -13337,7 +13529,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 254,
+        "defaultOrder": 256,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -13377,7 +13569,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 255,
+        "defaultOrder": 257,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -13417,7 +13609,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 256,
+        "defaultOrder": 258,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -13455,7 +13647,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 257,
+        "defaultOrder": 259,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -13494,7 +13686,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 258,
+        "defaultOrder": 260,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -13535,7 +13727,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 259,
+        "defaultOrder": 261,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -13576,7 +13768,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 260,
+        "defaultOrder": 262,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -13615,7 +13807,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 261,
+        "defaultOrder": 263,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -13654,7 +13846,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 262,
+        "defaultOrder": 264,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -13695,7 +13887,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 263,
+        "defaultOrder": 265,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -13718,10 +13910,131 @@
         }
       },
       {
-        "id": "fiveguys-patty-melt--mayo-add-on",
-        "name": "Mayo",
+        "id": "fiveguys-patty-melt--bun",
+        "name": "Bun",
         "categories": [
-          "Toppings"
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 7,
+          "carbs": 35,
+          "totalFat": 8,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 6
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 266,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -240,
+            "protein": -7,
+            "carbs": -35,
+            "totalFat": -8,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -5,
+            "sodium": -310,
+            "fiber": -1,
+            "sugars": -6
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Bun\": 240 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-patty-melt--beef-patty",
+        "name": "Beef Patty",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 302,
+          "protein": 16,
+          "carbs": 0,
+          "totalFat": 17,
+          "satFat": 8,
+          "transFat": 1,
+          "cholesterol": 60,
+          "sodium": 50,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 267,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -302,
+            "protein": -16,
+            "carbs": 0,
+            "totalFat": -17,
+            "satFat": -8,
+            "transFat": -1,
+            "cholesterol": -60,
+            "sodium": -50,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Patty\": 302 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-patty-melt--american-cheese-2-slices",
+        "name": "American Cheese (2 slices)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 140,
+          "protein": 6,
+          "carbs": 2,
+          "totalFat": 12,
+          "satFat": 7,
+          "transFat": 0,
+          "cholesterol": 40,
+          "sodium": 660,
+          "fiber": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 268,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -140,
+            "protein": -6,
+            "carbs": -2,
+            "totalFat": -12,
+            "satFat": -7,
+            "transFat": 0,
+            "cholesterol": -40,
+            "sodium": -660,
+            "fiber": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "2 x PDF \"Cheese (1 slice) (Supplier S)\": 140 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-patty-melt--mayo-grilled-in",
+        "name": "Mayo (grilled in)",
+        "categories": [
+          "Ingredients"
         ],
         "nutrition": {
           "calories": 111,
@@ -13736,17 +14049,17 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 264,
+        "defaultOrder": 269,
         "nutritionDeltaByCount": {
-          "1": {
-            "calories": 111,
+          "0": {
+            "calories": -111,
             "protein": 0,
             "carbs": 0,
-            "totalFat": 11,
-            "satFat": 1.5,
+            "totalFat": -11,
+            "satFat": -1.5,
             "transFat": 0,
-            "cholesterol": 10,
-            "sodium": 70,
+            "cholesterol": -10,
+            "sodium": -70,
             "fiber": 0,
             "sugars": 0
           }
@@ -13775,7 +14088,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 265,
+        "defaultOrder": 270,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -13814,7 +14127,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 266,
+        "defaultOrder": 271,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -13853,7 +14166,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 267,
+        "defaultOrder": 272,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -13891,7 +14204,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 268,
+        "defaultOrder": 273,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -13930,7 +14243,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 269,
+        "defaultOrder": 274,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -13970,7 +14283,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 270,
+        "defaultOrder": 275,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -14010,7 +14323,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 271,
+        "defaultOrder": 276,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -14048,7 +14361,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 272,
+        "defaultOrder": 277,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -14087,7 +14400,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 273,
+        "defaultOrder": 278,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -14128,7 +14441,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 274,
+        "defaultOrder": 279,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -14169,7 +14482,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 275,
+        "defaultOrder": 280,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -14208,7 +14521,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 276,
+        "defaultOrder": 281,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -14247,7 +14560,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 277,
+        "defaultOrder": 282,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -14288,7 +14601,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 278,
+        "defaultOrder": 283,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -14311,10 +14624,166 @@
         }
       },
       {
-        "id": "fiveguys-blt--mayo-add-on",
+        "id": "fiveguys-blt--bun",
+        "name": "Bun",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 7,
+          "carbs": 35,
+          "totalFat": 8,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 6
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 284,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -240,
+            "protein": -7,
+            "carbs": -35,
+            "totalFat": -8,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -5,
+            "sodium": -310,
+            "fiber": -1,
+            "sugars": -6
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Bun\": 240 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-blt--bacon-6-strips",
+        "name": "Bacon (6 strips)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 219,
+          "protein": 18,
+          "carbs": 0,
+          "totalFat": 15,
+          "satFat": 6,
+          "transFat": 0,
+          "cholesterol": 33,
+          "sodium": 639,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 285,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -219,
+            "protein": -18,
+            "carbs": 0,
+            "totalFat": -15,
+            "satFat": -6,
+            "transFat": 0,
+            "cholesterol": -33,
+            "sodium": -639,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "3 x PDF \"Bacon (2 pieces) (Supplier D)\": 219 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-blt--lettuce",
+        "name": "Lettuce",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 3,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 3
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 286,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -3,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -3
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Lettuce\": 3 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-blt--tomatoes",
+        "name": "Tomatoes",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 8,
+          "carbs": 2,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 3,
+          "sugars": 1
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 287,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -8,
+            "carbs": -2,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -3,
+            "sugars": -1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Tomatoes\": 8 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-blt--mayo",
         "name": "Mayo",
         "categories": [
-          "Toppings"
+          "Ingredients"
         ],
         "nutrition": {
           "calories": 111,
@@ -14329,17 +14798,17 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 279,
+        "defaultOrder": 288,
         "nutritionDeltaByCount": {
-          "1": {
-            "calories": 111,
+          "0": {
+            "calories": -111,
             "protein": 0,
             "carbs": 0,
-            "totalFat": 11,
-            "satFat": 1.5,
+            "totalFat": -11,
+            "satFat": -1.5,
             "transFat": 0,
-            "cholesterol": 10,
-            "sodium": 70,
+            "cholesterol": -10,
+            "sodium": -70,
             "fiber": 0,
             "sugars": 0
           }
@@ -14348,43 +14817,6 @@
           "trial": {
             "level": "L1",
             "calories": "PDF \"Mayonnaise (Supplier K)\": 111 cal"
-          }
-        }
-      },
-      {
-        "id": "fiveguys-blt--lettuce-add-on",
-        "name": "Lettuce",
-        "categories": [
-          "Toppings"
-        ],
-        "nutrition": {
-          "calories": 3,
-          "protein": 0,
-          "carbs": 1,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 3
-        },
-        "maxQuantity": 1,
-        "defaultOrder": 280,
-        "nutritionDeltaByCount": {
-          "1": {
-            "calories": 3,
-            "protein": 0,
-            "carbs": 1,
-            "totalFat": 0,
-            "satFat": 0,
-            "transFat": 0,
-            "cholesterol": 0,
-            "sodium": 3
-          }
-        },
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "PDF \"Lettuce\": 3 cal"
           }
         }
       },
@@ -14407,7 +14839,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 281,
+        "defaultOrder": 289,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -14430,43 +14862,6 @@
         }
       },
       {
-        "id": "fiveguys-blt--tomatoes-add-on",
-        "name": "Tomatoes",
-        "categories": [
-          "Toppings"
-        ],
-        "nutrition": {
-          "calories": 8,
-          "carbs": 2,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 3,
-          "sugars": 1
-        },
-        "maxQuantity": 1,
-        "defaultOrder": 282,
-        "nutritionDeltaByCount": {
-          "1": {
-            "calories": 8,
-            "carbs": 2,
-            "totalFat": 0,
-            "satFat": 0,
-            "transFat": 0,
-            "cholesterol": 0,
-            "sodium": 3,
-            "sugars": 1
-          }
-        },
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "PDF \"Tomatoes\": 8 cal"
-          }
-        }
-      },
-      {
         "id": "fiveguys-blt--grilled-onions-add-on",
         "name": "Grilled Onions",
         "categories": [
@@ -14484,7 +14879,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 283,
+        "defaultOrder": 290,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -14523,7 +14918,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 284,
+        "defaultOrder": 291,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -14563,7 +14958,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 285,
+        "defaultOrder": 292,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -14603,7 +14998,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 286,
+        "defaultOrder": 293,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -14641,7 +15036,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 287,
+        "defaultOrder": 294,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -14680,7 +15075,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 288,
+        "defaultOrder": 295,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -14721,7 +15116,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 289,
+        "defaultOrder": 296,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -14762,7 +15157,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 290,
+        "defaultOrder": 297,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -14801,7 +15196,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 291,
+        "defaultOrder": 298,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -14840,7 +15235,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 292,
+        "defaultOrder": 299,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -14881,7 +15276,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 293,
+        "defaultOrder": 300,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -14922,7 +15317,7 @@
           "sugars": 6
         },
         "maxQuantity": 1,
-        "defaultOrder": 294,
+        "defaultOrder": 301,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -240,
@@ -14963,7 +15358,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 295,
+        "defaultOrder": 302,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -160,
@@ -15004,7 +15399,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 296,
+        "defaultOrder": 303,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 111,
@@ -15043,7 +15438,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 297,
+        "defaultOrder": 304,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -15082,7 +15477,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 298,
+        "defaultOrder": 305,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -15121,7 +15516,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 299,
+        "defaultOrder": 306,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -15159,7 +15554,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 300,
+        "defaultOrder": 307,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -15198,7 +15593,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 301,
+        "defaultOrder": 308,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -15238,7 +15633,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 302,
+        "defaultOrder": 309,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -15278,7 +15673,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 303,
+        "defaultOrder": 310,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -15316,7 +15711,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 304,
+        "defaultOrder": 311,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -15355,7 +15750,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 305,
+        "defaultOrder": 312,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -15396,7 +15791,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 306,
+        "defaultOrder": 313,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -15437,7 +15832,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 307,
+        "defaultOrder": 314,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -15476,7 +15871,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 308,
+        "defaultOrder": 315,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -15515,7 +15910,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 309,
+        "defaultOrder": 316,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -15556,7 +15951,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 310,
+        "defaultOrder": 317,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -15597,7 +15992,7 @@
           "sugars": 6
         },
         "maxQuantity": 1,
-        "defaultOrder": 311,
+        "defaultOrder": 318,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -240,
@@ -15638,7 +16033,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 312,
+        "defaultOrder": 319,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -160,
@@ -15678,7 +16073,7 @@
           "fiber": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 313,
+        "defaultOrder": 320,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -140,
@@ -15718,7 +16113,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 314,
+        "defaultOrder": 321,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 111,
@@ -15757,7 +16152,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 315,
+        "defaultOrder": 322,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -15796,7 +16191,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 316,
+        "defaultOrder": 323,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -15835,7 +16230,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 317,
+        "defaultOrder": 324,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -15873,7 +16268,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 318,
+        "defaultOrder": 325,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -15912,7 +16307,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 319,
+        "defaultOrder": 326,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -15952,7 +16347,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 320,
+        "defaultOrder": 327,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -15992,7 +16387,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 321,
+        "defaultOrder": 328,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16030,7 +16425,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 322,
+        "defaultOrder": 329,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16069,7 +16464,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 323,
+        "defaultOrder": 330,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -16110,7 +16505,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 324,
+        "defaultOrder": 331,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -16151,7 +16546,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 325,
+        "defaultOrder": 332,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -16190,7 +16585,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 326,
+        "defaultOrder": 333,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -16229,7 +16624,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 327,
+        "defaultOrder": 334,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -16270,7 +16665,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 328,
+        "defaultOrder": 335,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -16293,6 +16688,129 @@
         }
       },
       {
+        "id": "fiveguys-egg-and-bacon--bun",
+        "name": "Bun",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 7,
+          "carbs": 35,
+          "totalFat": 8,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 6
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 336,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -240,
+            "protein": -7,
+            "carbs": -35,
+            "totalFat": -8,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -5,
+            "sodium": -310,
+            "fiber": -1,
+            "sugars": -6
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Bun\": 240 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-egg-and-bacon--eggs-2",
+        "name": "Eggs (2)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 160,
+          "protein": 13,
+          "carbs": 1,
+          "totalFat": 11,
+          "satFat": 3.5,
+          "transFat": 0,
+          "cholesterol": 400,
+          "sodium": 130,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 337,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -160,
+            "protein": -13,
+            "carbs": -1,
+            "totalFat": -11,
+            "satFat": -3.5,
+            "transFat": 0,
+            "cholesterol": -400,
+            "sodium": -130,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Eggs (2)\": 160 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-egg-and-bacon--bacon-4-strips",
+        "name": "Bacon (4 strips)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 146,
+          "protein": 12,
+          "carbs": 0,
+          "totalFat": 10,
+          "satFat": 4,
+          "transFat": 0,
+          "cholesterol": 22,
+          "sodium": 426,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 338,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -146,
+            "protein": -12,
+            "carbs": 0,
+            "totalFat": -10,
+            "satFat": -4,
+            "transFat": 0,
+            "cholesterol": -22,
+            "sodium": -426,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "2 x PDF \"Bacon (2 pieces) (Supplier D)\": 146 cal"
+          }
+        }
+      },
+      {
         "id": "fiveguys-egg-and-bacon--mayo-add-on",
         "name": "Mayo",
         "categories": [
@@ -16311,7 +16829,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 329,
+        "defaultOrder": 339,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 111,
@@ -16350,7 +16868,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 330,
+        "defaultOrder": 340,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16389,7 +16907,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 331,
+        "defaultOrder": 341,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -16428,7 +16946,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 332,
+        "defaultOrder": 342,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -16466,7 +16984,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 333,
+        "defaultOrder": 343,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -16505,7 +17023,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 334,
+        "defaultOrder": 344,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -16545,7 +17063,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 335,
+        "defaultOrder": 345,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -16585,7 +17103,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 336,
+        "defaultOrder": 346,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16623,7 +17141,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 337,
+        "defaultOrder": 347,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16662,7 +17180,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 338,
+        "defaultOrder": 348,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -16703,7 +17221,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 339,
+        "defaultOrder": 349,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -16744,7 +17262,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 340,
+        "defaultOrder": 350,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -16783,7 +17301,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 341,
+        "defaultOrder": 351,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -16822,7 +17340,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 342,
+        "defaultOrder": 352,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -16863,7 +17381,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 343,
+        "defaultOrder": 353,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -16886,6 +17404,168 @@
         }
       },
       {
+        "id": "fiveguys-bacon-egg-and-cheese--bun",
+        "name": "Bun",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 7,
+          "carbs": 35,
+          "totalFat": 8,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 6
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 354,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -240,
+            "protein": -7,
+            "carbs": -35,
+            "totalFat": -8,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -5,
+            "sodium": -310,
+            "fiber": -1,
+            "sugars": -6
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Hamburger Bun\": 240 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--eggs-2",
+        "name": "Eggs (2)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 160,
+          "protein": 13,
+          "carbs": 1,
+          "totalFat": 11,
+          "satFat": 3.5,
+          "transFat": 0,
+          "cholesterol": 400,
+          "sodium": 130,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 355,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -160,
+            "protein": -13,
+            "carbs": -1,
+            "totalFat": -11,
+            "satFat": -3.5,
+            "transFat": 0,
+            "cholesterol": -400,
+            "sodium": -130,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF \"Eggs (2)\": 160 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--american-cheese-2-slices",
+        "name": "American Cheese (2 slices)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 140,
+          "protein": 6,
+          "carbs": 2,
+          "totalFat": 12,
+          "satFat": 7,
+          "transFat": 0,
+          "cholesterol": 40,
+          "sodium": 660,
+          "fiber": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 356,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -140,
+            "protein": -6,
+            "carbs": -2,
+            "totalFat": -12,
+            "satFat": -7,
+            "transFat": 0,
+            "cholesterol": -40,
+            "sodium": -660,
+            "fiber": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "2 x PDF \"Cheese (1 slice) (Supplier S)\": 140 cal"
+          }
+        }
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--bacon-4-strips",
+        "name": "Bacon (4 strips)",
+        "categories": [
+          "Ingredients"
+        ],
+        "nutrition": {
+          "calories": 146,
+          "protein": 12,
+          "carbs": 0,
+          "totalFat": 10,
+          "satFat": 4,
+          "transFat": 0,
+          "cholesterol": 22,
+          "sodium": 426,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 357,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -146,
+            "protein": -12,
+            "carbs": 0,
+            "totalFat": -10,
+            "satFat": -4,
+            "transFat": 0,
+            "cholesterol": -22,
+            "sodium": -426,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "2 x PDF \"Bacon (2 pieces) (Supplier D)\": 146 cal"
+          }
+        }
+      },
+      {
         "id": "fiveguys-bacon-egg-and-cheese--mayo-add-on",
         "name": "Mayo",
         "categories": [
@@ -16904,7 +17584,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 344,
+        "defaultOrder": 358,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 111,
@@ -16943,7 +17623,7 @@
           "sodium": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 345,
+        "defaultOrder": 359,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -16982,7 +17662,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 346,
+        "defaultOrder": 360,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -17021,7 +17701,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 347,
+        "defaultOrder": 361,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 8,
@@ -17059,7 +17739,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 348,
+        "defaultOrder": 362,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -17098,7 +17778,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 349,
+        "defaultOrder": 363,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 11,
@@ -17138,7 +17818,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 350,
+        "defaultOrder": 364,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 6,
@@ -17178,7 +17858,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 351,
+        "defaultOrder": 365,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -17216,7 +17896,7 @@
           "sodium": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 352,
+        "defaultOrder": 366,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 3,
@@ -17255,7 +17935,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 353,
+        "defaultOrder": 367,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 30,
@@ -17296,7 +17976,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 354,
+        "defaultOrder": 368,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -17337,7 +18017,7 @@
           "sugars": 3
         },
         "maxQuantity": 1,
-        "defaultOrder": 355,
+        "defaultOrder": 369,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 16,
@@ -17376,7 +18056,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 356,
+        "defaultOrder": 370,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 49,
@@ -17415,7 +18095,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 357,
+        "defaultOrder": 371,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 0,
@@ -17456,7 +18136,7 @@
           "sugars": 2
         },
         "maxQuantity": 1,
-        "defaultOrder": 358,
+        "defaultOrder": 372,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 15,
@@ -17497,7 +18177,7 @@
           "sugars": 64
         },
         "maxQuantity": 1,
-        "defaultOrder": 359,
+        "defaultOrder": 373,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -524,
@@ -17538,7 +18218,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 360,
+        "defaultOrder": 374,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -7,
@@ -17578,7 +18258,7 @@
           "sugars": 33
         },
         "maxQuantity": 1,
-        "defaultOrder": 361,
+        "defaultOrder": 375,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 174,
@@ -17618,7 +18298,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 362,
+        "defaultOrder": 376,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 70,
@@ -17658,7 +18338,7 @@
           "sugars": 18
         },
         "maxQuantity": 1,
-        "defaultOrder": 363,
+        "defaultOrder": 377,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 80,
@@ -17698,7 +18378,7 @@
           "sugars": 22
         },
         "maxQuantity": 1,
-        "defaultOrder": 364,
+        "defaultOrder": 378,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 133,
@@ -17736,7 +18416,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 365,
+        "defaultOrder": 379,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 27,
@@ -17773,7 +18453,7 @@
           "sugars": 10
         },
         "maxQuantity": 1,
-        "defaultOrder": 366,
+        "defaultOrder": 380,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 120,
@@ -17813,7 +18493,7 @@
           "sugars": 23
         },
         "maxQuantity": 1,
-        "defaultOrder": 367,
+        "defaultOrder": 381,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 320,
@@ -17854,7 +18534,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 368,
+        "defaultOrder": 382,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 322,
@@ -17895,7 +18575,7 @@
           "sugars": 14
         },
         "maxQuantity": 1,
-        "defaultOrder": 369,
+        "defaultOrder": 383,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 150,
@@ -17933,7 +18613,7 @@
           "sugars": 28
         },
         "maxQuantity": 1,
-        "defaultOrder": 370,
+        "defaultOrder": 384,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 155,
@@ -17969,7 +18649,7 @@
           "sugars": 24
         },
         "maxQuantity": 1,
-        "defaultOrder": 371,
+        "defaultOrder": 385,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 107,
@@ -19886,10 +20566,24 @@
         ]
       },
       {
-        "id": "fiveguys-grilled-cheese--mayo-add-on",
+        "id": "fiveguys-grilled-cheese--bun",
         "kind": "ingredient",
         "keys": [
-          "fiveguys-grilled-cheese/ingredient:mayo:add-on"
+          "fiveguys-grilled-cheese/ingredient:bun"
+        ]
+      },
+      {
+        "id": "fiveguys-grilled-cheese--american-cheese-2-slices",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-grilled-cheese/ingredient:american-cheese-2-slices"
+        ]
+      },
+      {
+        "id": "fiveguys-grilled-cheese--mayo-grilled-in",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-grilled-cheese/ingredient:mayo-grilled-in"
         ]
       },
       {
@@ -19999,10 +20693,31 @@
         ]
       },
       {
-        "id": "fiveguys-patty-melt--mayo-add-on",
+        "id": "fiveguys-patty-melt--bun",
         "kind": "ingredient",
         "keys": [
-          "fiveguys-patty-melt/ingredient:mayo:add-on"
+          "fiveguys-patty-melt/ingredient:bun"
+        ]
+      },
+      {
+        "id": "fiveguys-patty-melt--beef-patty",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-patty-melt/ingredient:beef-patty"
+        ]
+      },
+      {
+        "id": "fiveguys-patty-melt--american-cheese-2-slices",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-patty-melt/ingredient:american-cheese-2-slices"
+        ]
+      },
+      {
+        "id": "fiveguys-patty-melt--mayo-grilled-in",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-patty-melt/ingredient:mayo-grilled-in"
         ]
       },
       {
@@ -20112,17 +20827,38 @@
         ]
       },
       {
-        "id": "fiveguys-blt--mayo-add-on",
+        "id": "fiveguys-blt--bun",
         "kind": "ingredient",
         "keys": [
-          "fiveguys-blt/ingredient:mayo:add-on"
+          "fiveguys-blt/ingredient:bun"
         ]
       },
       {
-        "id": "fiveguys-blt--lettuce-add-on",
+        "id": "fiveguys-blt--bacon-6-strips",
         "kind": "ingredient",
         "keys": [
-          "fiveguys-blt/ingredient:lettuce:add-on"
+          "fiveguys-blt/ingredient:bacon-6-strips"
+        ]
+      },
+      {
+        "id": "fiveguys-blt--lettuce",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-blt/ingredient:lettuce"
+        ]
+      },
+      {
+        "id": "fiveguys-blt--tomatoes",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-blt/ingredient:tomatoes"
+        ]
+      },
+      {
+        "id": "fiveguys-blt--mayo",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-blt/ingredient:mayo"
         ]
       },
       {
@@ -20130,13 +20866,6 @@
         "kind": "ingredient",
         "keys": [
           "fiveguys-blt/ingredient:pickles:add-on"
-        ]
-      },
-      {
-        "id": "fiveguys-blt--tomatoes-add-on",
-        "kind": "ingredient",
-        "keys": [
-          "fiveguys-blt/ingredient:tomatoes:add-on"
         ]
       },
       {
@@ -20486,6 +21215,27 @@
         ]
       },
       {
+        "id": "fiveguys-egg-and-bacon--bun",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-egg-and-bacon/ingredient:bun"
+        ]
+      },
+      {
+        "id": "fiveguys-egg-and-bacon--eggs-2",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-egg-and-bacon/ingredient:eggs-2"
+        ]
+      },
+      {
+        "id": "fiveguys-egg-and-bacon--bacon-4-strips",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-egg-and-bacon/ingredient:bacon-4-strips"
+        ]
+      },
+      {
         "id": "fiveguys-egg-and-bacon--mayo-add-on",
         "kind": "ingredient",
         "keys": [
@@ -20596,6 +21346,34 @@
         "keys": [
           "src:bacon-egg-and-cheese",
           "name:breakfast/bacon egg and cheese"
+        ]
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--bun",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-bacon-egg-and-cheese/ingredient:bun"
+        ]
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--eggs-2",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-bacon-egg-and-cheese/ingredient:eggs-2"
+        ]
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--american-cheese-2-slices",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-bacon-egg-and-cheese/ingredient:american-cheese-2-slices"
+        ]
+      },
+      {
+        "id": "fiveguys-bacon-egg-and-cheese--bacon-4-strips",
+        "kind": "ingredient",
+        "keys": [
+          "fiveguys-bacon-egg-and-cheese/ingredient:bacon-4-strips"
         ]
       },
       {
@@ -20942,7 +21720,7 @@
       }
     ]
   },
-  "reviewSha256": "d1f94cef749dca80145fb59797fe5ffabbe24fdf551bad78deaac5c2856dcf58",
+  "reviewSha256": "05be5cfa7353ecd03e5d50bafffae91346c71b6ac73adaa9ef6e82b0d150c3a6",
   "sampledLocation": {
     "kind": "brand_menu",
     "label": "Five Guys US menu (fiveguys.com/menu); nutrition from Five Guys' September 2026 US PDF",
@@ -20953,37 +21731,37 @@
     {
       "name": "Grilled Cheese",
       "reasons": [
-        "calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"
+        "calculated recipe (Five Guys publishes no amounts): Five Guys: 'Slices of American-style cheese melted on an inside-out sesame seed bun ... grilled' and 'we grill our grilled cheese in mayo' (fiveguys.com/menu/sandwiches). Two slices, as on every Five Guys cheese item; one serving of mayo. Sum 491 (shown 490) vs fiveguys.com 470: close"
       ],
-      "level": 2
+      "level": 1
     },
     {
       "name": "Patty Melt",
       "reasons": [
-        "calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"
+        "calculated recipe (Five Guys publishes no amounts): Five Guys: 'A burger patty in between slices of American-style cheese melted on an inside-out sesame seed bun and grilled', i.e. the Grilled Cheese plus a patty (its printed 790 is the Grilled Cheese's 470 plus ~320). Sum 793 (shown 790) vs fiveguys.com 790: match"
       ],
-      "level": 2
+      "level": 1
     },
     {
       "name": "BLT",
       "reasons": [
-        "calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"
+        "calculated recipe (Five Guys publishes no amounts): Five Guys: bacon, tomato slices, mayo and lettuce on a toasted bun, 'exactly six strips of smoked bacon'. Six strips = 3 of the PDF's 'Bacon (2 pieces)' servings. Sum 581 (shown 580) vs fiveguys.com 600: close"
       ],
-      "level": 2
+      "level": 1
     },
     {
       "name": "Egg & Bacon",
       "reasons": [
-        "calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"
+        "calculated recipe (Five Guys publishes no amounts): Five Guys: eggs and bacon on a toasted bun. The bacon amount is not stated; two 'Bacon (2 pieces)' servings is what fiveguys.com's printed numbers leave for it (Egg & Bacon 560 less Egg Sandwich 400; Bacon, Egg & Cheese 700 less Egg & Cheese 540). Sum 546 (shown 550) vs fiveguys.com 560: match"
       ],
-      "level": 2
+      "level": 1
     },
     {
       "name": "Bacon, Egg & Cheese",
       "reasons": [
-        "calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"
+        "calculated recipe (Five Guys publishes no amounts): As Egg & Bacon, plus the Egg & Cheese's two slices. Sum 686 (shown 690) vs fiveguys.com 700: match"
       ],
-      "level": 2
+      "level": 1
     },
     {
       "name": "Veggie Sandwich",
@@ -20994,6 +21772,13 @@
     },
     {
       "name": "Cheese Veggie Sandwich",
+      "reasons": [
+        "protein, fiber, sugars blank: a part prints '<1'"
+      ],
+      "level": 1
+    },
+    {
+      "name": "BLT",
       "reasons": [
         "protein, fiber, sugars blank: a part prints '<1'"
       ],

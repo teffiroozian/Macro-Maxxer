@@ -1,6 +1,6 @@
 {
   "restaurant": "fiveguys",
-  "generatedAt": "2026-12-06T22:47:40.965Z",
+  "generatedAt": "2026-12-07T19:20:34.281Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-06T22:42:03.071Z",
     "brandMenu": "2026-12-06T22:41:55.445Z"
@@ -20,13 +20,13 @@
     }
   ],
   "score": {
-    "full": 30,
-    "partial": 3,
-    "calories-only": 5,
+    "full": 34,
+    "partial": 4,
+    "calories-only": 0,
     "none": 0,
     "items": 34,
     "sizes": 38,
-    "ingredientRecords": 372,
+    "ingredientRecords": 386,
     "itemsWithEdits": 22
   },
   "checks": {
@@ -130,6 +130,27 @@
         "result": "match"
       },
       {
+        "brand": "Grilled Cheese",
+        "printed": 470,
+        "ours": 491,
+        "shown": 490,
+        "result": "close"
+      },
+      {
+        "brand": "Patty Melt",
+        "printed": 790,
+        "ours": 793,
+        "shown": 790,
+        "result": "match"
+      },
+      {
+        "brand": "BLT",
+        "printed": 600,
+        "ours": 581,
+        "shown": 580,
+        "result": "close"
+      },
+      {
         "brand": "Egg Sandwich",
         "printed": 400,
         "ours": 400,
@@ -141,6 +162,20 @@
         "printed": 540,
         "ours": 540,
         "shown": 540,
+        "result": "match"
+      },
+      {
+        "brand": "Egg & Bacon",
+        "printed": 560,
+        "ours": 546,
+        "shown": 550,
+        "result": "match"
+      },
+      {
+        "brand": "Bacon, Egg & Cheese",
+        "printed": 700,
+        "ours": 686,
+        "shown": 690,
         "result": "match"
       },
       {
@@ -272,28 +307,7 @@
     "builtIn": [],
     "appErrors": []
   },
-  "pending": [
-    {
-      "name": "Grilled Cheese",
-      "calories": 470
-    },
-    {
-      "name": "Patty Melt",
-      "calories": 790
-    },
-    {
-      "name": "BLT",
-      "calories": 600
-    },
-    {
-      "name": "Egg & Bacon",
-      "calories": 560
-    },
-    {
-      "name": "Bacon, Egg & Cheese",
-      "calories": 700
-    }
-  ],
+  "pending": [],
   "pdfOnly": [
     {
       "id": "MEAT|Bacon (1 piece) (Supplier D)",
@@ -1773,32 +1787,76 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "calories-only",
+          "completeness": "full",
           "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
             "sugars"
           ],
-          "from": "fiveguys.com menu page (calories only)",
+          "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
-              "value": 470,
+              "value": 491,
               "level": "L1",
-              "method": "published",
-              "source": "fiveguys.com menu page (calories only)"
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "protein": {
+              "value": 13,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "totalFat": {
+              "value": 31,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "satFat": {
+              "value": 11.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "cholesterol": {
+              "value": 55,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sodium": {
+              "value": 1040,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
             }
           }
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Bun",
+          "American Cheese (2 slices)",
+          "Mayo (grilled in)"
+        ],
         "Toppings": [
-          "Mayo",
           "Lettuce",
           "Pickles",
           "Tomatoes",
@@ -1821,32 +1879,77 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "calories-only",
+          "completeness": "full",
           "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
             "sugars"
           ],
-          "from": "fiveguys.com menu page (calories only)",
+          "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
-              "value": 790,
+              "value": 793,
               "level": "L1",
-              "method": "published",
-              "source": "fiveguys.com menu page (calories only)"
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "totalFat": {
+              "value": 48,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "satFat": {
+              "value": 19.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "cholesterol": {
+              "value": 115,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sodium": {
+              "value": 1090,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Hamburger Patty\" + 2 x Cheese (1 slice) (Supplier S)\" + 1 x Mayonnaise (Supplier K)\")"
             }
           }
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Bun",
+          "Beef Patty",
+          "American Cheese (2 slices)",
+          "Mayo (grilled in)"
+        ],
         "Toppings": [
-          "Mayo",
           "Lettuce",
           "Pickles",
           "Tomatoes",
@@ -1869,35 +1972,69 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "calories-only",
+          "completeness": "partial",
           "missing": [
             "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
             "fiber",
             "sugars"
           ],
-          "from": "fiveguys.com menu page (calories only)",
+          "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")",
           "numbers": {
             "calories": {
-              "value": 600,
+              "value": 581,
               "level": "L1",
-              "method": "published",
-              "source": "fiveguys.com menu page (calories only)"
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "totalFat": {
+              "value": 34,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "satFat": {
+              "value": 10.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "cholesterol": {
+              "value": 48,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
+            },
+            "sodium": {
+              "value": 1025,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 3 x Bacon (2 pieces) (Supplier D)\" + 1 x Lettuce\" + 1 x Tomatoes\" + 1 x Mayonnaise (Supplier K)\")"
             }
           }
         }
       ],
       "edits": {
-        "Toppings": [
-          "Mayo",
+        "Ingredients": [
+          "Bun",
+          "Bacon (6 strips)",
           "Lettuce",
-          "Pickles",
           "Tomatoes",
+          "Mayo"
+        ],
+        "Toppings": [
+          "Pickles",
           "Grilled Onions",
           "Onions",
           "Grilled Mushrooms",
@@ -2106,30 +2243,79 @@
       "category": "Breakfast",
       "variants": [
         {
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "fiveguys.com menu page (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
-              "value": 560,
+              "value": 546,
               "level": "L1",
-              "method": "published",
-              "source": "fiveguys.com menu page (calories only)"
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 32,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 36,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 10.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 427,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 866,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
             }
           }
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Bun",
+          "Eggs (2)",
+          "Bacon (4 strips)"
+        ],
         "Toppings": [
           "Mayo",
           "Lettuce",
@@ -2154,30 +2340,76 @@
       "category": "Breakfast",
       "variants": [
         {
-          "completeness": "calories-only",
+          "completeness": "full",
           "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
             "sugars"
           ],
-          "from": "fiveguys.com menu page (calories only)",
+          "from": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")",
           "numbers": {
             "calories": {
-              "value": 700,
+              "value": 686,
               "level": "L1",
-              "method": "published",
-              "source": "fiveguys.com menu page (calories only)"
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "protein": {
+              "value": 38,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "totalFat": {
+              "value": 41,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "satFat": {
+              "value": 17.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "cholesterol": {
+              "value": 467,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "sodium": {
+              "value": 1526,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated recipe: sum of PDF parts (1 x Hamburger Bun\" + 1 x Eggs (2)\" + 2 x Cheese (1 slice) (Supplier S)\" + 2 x Bacon (2 pieces) (Supplier D)\")"
             }
           }
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Bun",
+          "Eggs (2)",
+          "American Cheese (2 slices)",
+          "Bacon (4 strips)"
+        ],
         "Toppings": [
           "Mayo",
           "Lettuce",

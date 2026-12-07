@@ -52,7 +52,7 @@ for (const [id, p] of Object.entries(cfg.parts)) {
 }
 
 // ---- 2. Items.
-const items = [], brandChecks = [], pendings = [];
+const items = [], brandChecks = [], pendings = [], calculatedRecipes = [];
 for (const c of cfg.items) {
   const item = { name: c.name, category: c.category, cfg: c, drink: Boolean(c.drink) };
   if (c.sizes) {
@@ -75,7 +75,14 @@ for (const c of cfg.items) {
   }
   if (c.brand && !c.pending) {
     const b = parseCal(brandOf(c.brand)?.calories), ours = item.variants[0].n.calories;
-    if (b) brandChecks.push({ brand: c.brand, printed: b.low, ours: round2(ours), shown: label.calories(ours), result: compareCalories(b.low, label.calories(ours)) });
+    const result = b ? compareCalories(b.low, label.calories(ours)) : "missing";
+    if (b) brandChecks.push({ brand: c.brand, printed: b.low, ours: round2(ours), shown: label.calories(ours), result });
+    // A recipe Five Guys does not spell out is kept only when it lands on Five Guys' own printed number (config.calculatedRecipeRule).
+    if (c.calculatedRecipe) {
+      if (!["match", "close"].includes(result)) throw new Error(`${c.name}: calculated recipe ${ours} vs fiveguys.com ${b?.low} (${result}): not kept`);
+      item.variants[0].from = `calculated recipe: ${item.variants[0].from.replace(/^calculated: /, "")}`;
+      calculatedRecipes.push({ name: c.name, sum: round2(ours), shown: label.calories(ours), printed: b.low, result, why: c.recipeFrom });
+    }
   }
   // Engine rule: a zero-calorie drink has zero macros.
   if (item.drink) for (const v of item.variants) if (v.n.calories === 0) for (const k of NUTRIENTS) if (!known(v.n[k]) && k !== "sodium") v.n[k] = 0;
@@ -152,6 +159,7 @@ const pdfOnly = pdfEv.rows.filter(r => !pdfUsed.has(r.id) && !Object.values(cfg.
 const unexplained = pdfOnly.filter(p => !p.why);
 if (unexplained.length) builtIn.push(`PDF rows neither used nor explained: ${unexplained.map(p => p.id).join(", ")}`);
 const gaps = [];
+for (const r of calculatedRecipes) gaps.push({ name: r.name, reasons: [`calculated recipe (Five Guys publishes no amounts): ${r.why} Sum ${r.sum} (shown ${r.shown}) vs fiveguys.com ${r.printed}: ${r.result}`], level: 1 });
 for (const p of pendings) gaps.push({ name: p.name, reasons: ["calories only, from fiveguys.com's menu page: Five Guys publishes neither the build nor the amounts (the ordering site, which shows the build, sits behind a human check)"], level: 2 });
 for (const it of resultItems) for (const v of it.variants) if (v.completeness !== "full" && !pendings.some(p => p.name === it.name)) gaps.push({ name: it.name + (v.label ? ` (${v.label})` : ""), reasons: [`${v.missing.join(", ")} blank: a part prints '<1'`], level: 1 });
 gaps.push({ name: "Fountain drinks and bottled sodas", reasons: ["Five Guys publishes no nutrition for them (Coca-Cola Freestyle, Dr Pepper, bottles): left out"], level: 3 });
@@ -198,6 +206,9 @@ const md = [
   `- Suppliers: ${cfg.supplierRule}`, ...supplierNotes.map(s => `  - ${s}`),
   `- ${cfg.breakfastNote}`,
   `- '<1' in the PDF is not a number: left blank, so a sum with such a part has that nutrient blank.`, "",
+  `## Calculated recipes (Five Guys prints the calories, not the amounts)`, "",
+  `${cfg.calculatedRecipeRule}`, "",
+  ...(calculatedRecipes.length ? calculatedRecipes.map(r => `- **${r.name}**: ${r.sum} (shown ${r.shown}) vs fiveguys.com ${r.printed} — ${r.result}. ${r.why}`) : ["None."]), "",
   `## Calories only (build not published)`, "",
   ...(pendings.length ? pendings.map(p => `- ${p.name}: ${dash(p.calories)} cal from fiveguys.com`) : ["None."]), "",
   `## Left out`, "",
