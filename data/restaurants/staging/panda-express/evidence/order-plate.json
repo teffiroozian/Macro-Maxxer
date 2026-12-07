@@ -1,0 +1,145 @@
+{
+ "url": "https://www.pandaexpress.com/menu (Plate page of the ordering site)",
+ "store": "Lake & Del Mar, CA",
+ "retrievedAt": "2026-11-26T00:15:40Z",
+ "file": "order-plate.html",
+ "sha256": "127f52394c2b126506d44a9193e33a0ccc03299d2c228be19944a6a040809eb6",
+ "steps": [
+  {
+   "title": "Choose a Base, or Get Half and Half",
+   "options": [
+    {
+     "name": "White Steamed Rice",
+     "calories": 570,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Fried Rice",
+     "calories": 610,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Chow Mein",
+     "calories": 520,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Super Greens",
+     "calories": 180,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Quinoa Fried Rice",
+     "calories": 600,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    }
+   ]
+  },
+  {
+   "title": "Choose Two Entrées",
+   "options": [
+    {
+     "name": "Cantonese BBQ Brisket",
+     "calories": 410,
+     "premium": true,
+     "new": true,
+     "upcharge": 2.25
+    },
+    {
+     "name": "Grilled Mandarin Salmon",
+     "calories": 190,
+     "premium": true,
+     "new": true,
+     "upcharge": 3
+    },
+    {
+     "name": "Honey Walnut Shrimp",
+     "calories": 340,
+     "premium": true,
+     "new": false,
+     "upcharge": 1.75
+    },
+    {
+     "name": "Black Pepper Sirloin Steak",
+     "calories": 200,
+     "premium": true,
+     "new": false,
+     "upcharge": 1.75
+    },
+    {
+     "name": "Mushroom Chicken",
+     "calories": 180,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Kung Pao Chicken",
+     "calories": 270,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "String Bean Chicken Breast",
+     "calories": 210,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "The Original Orange Chicken",
+     "calories": 560,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Grilled Teriyaki Chicken",
+     "calories": 280,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Broccoli Beef",
+     "calories": 190,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Beijing Beef",
+     "calories": 480,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Eggplant Tofu",
+     "calories": 340,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    },
+    {
+     "name": "Super Greens",
+     "calories": 45,
+     "premium": false,
+     "new": false,
+     "upcharge": null
+    }
+   ]
+  }
+ ]
+}

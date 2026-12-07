@@ -1,0 +1,134 @@
+{
+  "id": "panda-express",
+  "name": "Panda Express",
+  "sources": {
+    "nutrition": {
+      "url": "https://www.pandaexpress.com/nutritioninformation",
+      "retrievedAt": "2026-11-26T00:13:22Z",
+      "method": "official browser-rendered nutrition table, saved from a real browser session (the site's DataDome check blocks automated fetches)"
+    },
+    "order": {
+      "url": "https://www.pandaexpress.com/menu (Plate page of the ordering site)",
+      "store": "Lake & Del Mar, CA",
+      "retrievedAt": "2026-11-26T00:15:40Z"
+    }
+  },
+  "evidence": {
+    "nutrition": "evidence/nutrition.json",
+    "order": "evidence/order-plate.json"
+  },
+  "reader": "scripts/pipeline/trial/panda-import.mjs",
+  "app": {
+    "brand": "Panda Express",
+    "storeUrl": "https://www.pandaexpress.com/menu",
+    "nutritionPage": "https://www.pandaexpress.com/nutritioninformation",
+    "storeLabel": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
+    "categoryOrder": [
+      "Bowls & Plates",
+      "Panda Cub Meal",
+      "Entrées",
+      "Bases",
+      "Appetizers",
+      "Soup",
+      "Drinks",
+      "Sauces & More"
+    ],
+    "showPartial": false,
+    "ingredientEdits": false
+  },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.pandaexpress.com/menu",
+      "assetUrl": "https://www.pandaexpress.com/assets/images/logo_drupal.svg",
+      "sourceLocator": "Header logo on Panda's ordering site (img.logo, alt \"Panda Express Chinese Kitchen\", data-cy=header-panda-icon), served as image/svg+xml",
+      "retrievedAt": "2026-12-07"
+    },
+    "coverColor": {
+      "hex": "#CE202E",
+      "source": "Red of the logo mark (fill #CE202E in logo-source.svg, Panda's header logo)."
+    }
+  },
+  "meals": {
+    "about": "Panda's Plate page: Step 1 'Choose a Base, or Get Half and Half', Step 2 'Choose Two Entrées'. A Bowl has one entrée, a Plate two, a Bigger Plate three; an entrée can be picked more than once. Each entrée and the base are Panda's standard portions from the nutrition table (the portion a bowl or plate is built from).",
+    "list": [
+      {
+        "name": "Bowl",
+        "entrees": 1
+      },
+      {
+        "name": "Plate",
+        "entrees": 2
+      },
+      {
+        "name": "Bigger Plate",
+        "entrees": 3
+      }
+    ],
+    "defaultBase": "White Steamed Rice",
+    "defaultEntree": "The Original Orange Chicken",
+    "halfRule": "Half and Half: two halves of a base in place of one full base. Panda publishes the full base only, so a half is calculated as exactly half of it (Panda serves the two halves in the space of one base)."
+  },
+  "cubMeals": {
+    "about": "Panda Cub Meal: the nutrition table lists each of the three meals part by part (kids-size base, kids-size entrée, Tree Top Apple Crisps, a kids drink). The base is one of the two listed; the drink is the juice or water.",
+    "list": [
+      {
+        "name": "The Original Orange Chicken Cub Meal",
+        "section": "The Original Orange Chicken® Cub Meal",
+        "entree": "The Original Orange Chicken®",
+        "bases": [
+          "White Steamed Rice",
+          "Super Greens"
+        ]
+      },
+      {
+        "name": "Grilled Teriyaki Chicken Cub Meal",
+        "section": "Grilled Teriyaki Chicken Cub Meal",
+        "entree": "Grilled Teriyaki Chicken",
+        "bases": [
+          "Chow Mein",
+          "Super Greens"
+        ]
+      },
+      {
+        "name": "Broccoli Beef Cub Meal",
+        "section": "Broccoli Beef Cub Meal",
+        "entree": "Broccoli Beef",
+        "bases": [
+          "White Steamed Rice",
+          "Super Greens"
+        ]
+      }
+    ],
+    "fruit": "Tree Top Apple Crisps",
+    "drinks": [
+      "Water",
+      "Honest Kid’s Appley Ever After Juice"
+    ],
+    "defaultDrink": "Water"
+  },
+  "entreeSections": [
+    "Vegetables",
+    "Chicken",
+    "Chicken Breast",
+    "Beef",
+    "Seafood"
+  ],
+  "names": {
+    "Super Greens (Entree)": "Super Greens (Entrée)",
+    "Chicken Potsticker": "Chicken Potstickers (3 pc)",
+    "Cream Cheese Rangoon": "Cream Cheese Rangoon (3 pc)",
+    "Vegetable Spring Roll": "Vegetable Spring Rolls (2 pc)",
+    "Fortune Cookies": "Fortune Cookie",
+    "Honest Kid’s Appley Ever After Juice": "Honest Kids Appley Ever After Juice"
+  },
+  "drinkDefaultSize": "22",
+  "leftOut": {
+    "Fountain & Panda Crafted Beverages / Panda Crafted Beverages": "Panda prints a range (140-240 cal) for the whole line and no macros: left out.",
+    "Fountain & Panda Crafted Beverages / Fanta Strawberry (TX Only)": "Texas-only recipe of Fanta Strawberry; the national one is kept."
+  },
+  "orderOnly": {
+    "Cantonese BBQ Brisket": "New premium entrée on the ordering site (410 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it.",
+    "Grilled Mandarin Salmon": "New premium entrée on the ordering site (190 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+  },
+  "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda."
+}
