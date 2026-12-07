@@ -1,6 +1,17 @@
 {
   "id": "wendys",
   "name": "Wendy's",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://order.wendys.com/us/en/national/menu",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
+      "retrievedAt": "2026-12-03"
+    },
+    "coverColor": {
+      "hex": "#DD1438",
+      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit 242118d1); not traced to a wendys.com file yet. The header logo's red is #CE0324."
+    }
+  },
   "reader": "wendys-ordering",
   "sourceType": "ordering site (order.wendys.com) product data + Wendy's NutritionServices API",
   "sampledStore": "national menu (no store selected)",

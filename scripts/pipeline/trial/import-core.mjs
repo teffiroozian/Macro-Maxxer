@@ -2,6 +2,7 @@
 // import.config.json; anything here applies to all of them.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { applyBrand } from "./brand.mjs";
 
 // Every nutrient is tracked on its own. A missing number is null, never 0.
 export const NUTRIENTS = ["calories", "protein", "carbs", "totalFat", "satFat", "transFat", "cholesterol", "sodium", "fiber", "sugars"];
@@ -99,7 +100,9 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
 }
 
 // Adds the restaurant to the dev-only staged preview catalog. Never the published one.
+// Built-in check: stops unless the restaurant has its logo and cover color (see brand.mjs).
 export function stage(restaurant) {
+  restaurant = applyBrand(restaurant);
   const path = resolve("tests/fixtures/first-launch/staged-preview.json");
   const previous = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")).restaurants.filter(r => r.entry.id !== restaurant.entry.id) : [];
   writeFileSync(path, JSON.stringify({ version: 1, restaurants: [...previous, restaurant] }, null, 2) + "\n");

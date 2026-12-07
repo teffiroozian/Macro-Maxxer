@@ -1,6 +1,18 @@
 {
   "id": "canes",
   "name": "Raising Cane's",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.raisingcanes.com/home/",
+      "assetUrl": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+      "sourceLocator": "Site header logo image (\"Raising Cane's Logo\") on https://www.raisingcanes.com/home/, 1000 × 1000 PNG with alpha",
+      "retrievedAt": "2026-12-06"
+    },
+    "coverColor": {
+      "hex": "#D71C2E",
+      "source": "Red sampled from the logo PNG (logo-source.png), recorded in the iOS app commit f3e52efd"
+    }
+  },
   "sources": {
     "pdf": {
       "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",

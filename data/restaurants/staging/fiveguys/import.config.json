@@ -1,6 +1,18 @@
 {
   "id": "fiveguys",
   "name": "Five Guys",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.fiveguys.com/",
+      "assetUrl": "https://www.fiveguys.com/wp-content/uploads/2024/11/logo-five-guys-square.svg",
+      "sourceLocator": "Square logo linked from the fiveguys.com page head (logo-five-guys-square.svg, 140 × 140 red tile with the white wordmark)",
+      "retrievedAt": "2026-12-06"
+    },
+    "coverColor": {
+      "hex": "#D21033",
+      "source": "Red tile of the logo mark (fill #D21033 in logo-source.svg)"
+    }
+  },
   "sources": {
     "pdf": {
       "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",

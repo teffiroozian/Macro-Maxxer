@@ -1,6 +1,18 @@
 {
   "id": "dominos",
   "name": "Domino's",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.dominos.com/",
+      "assetUrl": "https://www.dominos.com/cms/assets/9ebd918e-98d6-40b8-b023-a9c5f242f99d",
+      "sourceLocator": "Image in the site header home link (\"Domino's logo link, home or home page\") on https://www.dominos.com/; SVG served as image/svg+xml, last modified 9 Sep 2026",
+      "retrievedAt": "2026-12-07"
+    },
+    "coverColor": {
+      "hex": "#0090E2",
+      "source": "Blue of the logo mark (fill #0090e2 in logo-source.svg). dominos.com sets the header logo on a #0090E2 tile and its --gradient-red-blue token runs #0090e2 to red. The older brand blue #006491 does not appear on the current site."
+    }
+  },
   "sources": {
     "pdf": {
       "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",

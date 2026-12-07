@@ -1,6 +1,17 @@
 {
   "id": "tacobell",
   "name": "Taco Bell",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.tacobell.com/",
+      "sourceLocator": "Inline SVG sprite symbol #icon-tb-mobile-logo used by the site header home link",
+      "retrievedAt": "2026-12-03"
+    },
+    "coverColor": {
+      "hex": "#682A8D",
+      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit 242118d1); not traced to a tacobell.com file yet. The header logo mark's purple is #5D2994."
+    }
+  },
   "sourceType": "browser catalog + official nutrition table",
   "sampledStore": "036165",
   "evidence": {

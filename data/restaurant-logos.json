@@ -1,0 +1,77 @@
+{
+  "_note": "Restaurant identification marks only. Logo usage is tracked separately from product photography permissions and is pending legal review before publication. logo.svg is the unmodified source mark centered on a square white tile; logo-source.svg is the mark as retrieved.",
+  "logos": {
+    "cava": {
+      "path": "/restaurants/cava/brand/logo.svg",
+      "sourcePath": "/restaurants/cava/brand/logo-source.svg",
+      "sourceUrl": "https://cava.com/",
+      "sourceLocator": "Inline SVG in the site header home link (fill set to black, inline style removed)",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "in-n-out": {
+      "path": "/restaurants/in-n-out/brand/logo.svg",
+      "sourcePath": "/restaurants/in-n-out/brand/logo-source.svg",
+      "sourceUrl": "https://www.in-n-out.com/ResourcePackages/INNOUT/content/images/logo-2021.svg?package=INNOUT",
+      "sourceLocator": "Site header logo on https://www.in-n-out.com/",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "tacobell": {
+      "path": "/restaurants/tacobell/brand/logo.svg",
+      "sourcePath": "/restaurants/tacobell/brand/logo-source.svg",
+      "sourceUrl": "https://www.tacobell.com/",
+      "sourceLocator": "Inline SVG sprite symbol #icon-tb-mobile-logo used by the site header home link",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "wendys": {
+      "path": "/restaurants/wendys/brand/logo.svg",
+      "sourcePath": "/restaurants/wendys/brand/logo-source.svg",
+      "sourceUrl": "https://order.wendys.com/us/en/national/menu",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "bk": {
+      "path": "/restaurants/bk/brand/logo.svg",
+      "sourcePath": "/restaurants/bk/brand/logo-source.svg",
+      "sourceUrl": "https://www.bk.com/",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Burger King Logo. Navigate to Home\"), class and style removed",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "canes": {
+      "path": "/restaurants/canes/brand/logo.svg",
+      "sourcePath": "/restaurants/canes/brand/logo-source.png",
+      "sourceUrl": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+      "sourceLocator": "Site header logo image (\"Raising Cane's Logo\") on https://www.raisingcanes.com/home/, 1000 × 1000 PNG with alpha",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "fiveguys": {
+      "path": "/restaurants/fiveguys/brand/logo.svg",
+      "sourcePath": "/restaurants/fiveguys/brand/logo-source.svg",
+      "sourceUrl": "https://www.fiveguys.com/wp-content/uploads/2024/11/logo-five-guys-square.svg",
+      "sourceLocator": "Square logo linked from the fiveguys.com page head (logo-five-guys-square.svg, 140 × 140 red tile with the white wordmark)",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "dominos": {
+      "path": "/restaurants/dominos/brand/logo.svg",
+      "sourcePath": "/restaurants/dominos/brand/logo-source.svg",
+      "sourceUrl": "https://www.dominos.com/cms/assets/9ebd918e-98d6-40b8-b023-a9c5f242f99d",
+      "sourceLocator": "Image in the site header home link (\"Domino's logo link, home or home page\") on https://www.dominos.com/; SVG served as image/svg+xml, last modified 9 Sep 2026",
+      "retrievedAt": "2026-12-07",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    }
+  }
+}

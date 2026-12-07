@@ -1118,9 +1118,7 @@ if (cfg.app) {
   for (const l of comboLinks.linked) console.log(`  + ${l}`);
   for (const l of comboLinks.skipped) console.log(`  - ${l}`);
   if (process.argv.includes("--stage")) {
-    const path = resolve("tests/fixtures/first-launch/staged-preview.json");
-    const previous = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")).restaurants.filter(r => r.entry.id !== cfg.id) : [];
-    writeFileSync(path, JSON.stringify({ version: 1, restaurants: [...previous, restaurant] }, null, 2) + "\n");
-    console.log(`staged preview now holds: ${[...previous, restaurant].map(r => r.entry.id).join(", ")}`);
+    const { stage } = await import("./import-core.mjs");
+    console.log(`staged preview now holds: ${stage(restaurant).join(", ")}`);
   }
 }

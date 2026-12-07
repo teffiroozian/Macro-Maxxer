@@ -1,6 +1,17 @@
 {
   "id": "bk",
   "name": "Burger King",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.bk.com/",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Burger King Logo. Navigate to Home\"), class and style removed",
+      "retrievedAt": "2026-12-06"
+    },
+    "coverColor": {
+      "hex": "#D62300",
+      "source": "Carried over from the iOS app (lib/native/brandColors.ts, commit f3e52efd, \"BK red\"); not traced to a bk.com file yet. The bk.com header wordmark itself is brown #502314."
+    }
+  },
   "sources": {
     "pdf": {
       "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf",
