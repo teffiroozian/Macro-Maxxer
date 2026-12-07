@@ -390368,7 +390368,7 @@
             ],
             "defaultVariantId": "dominos-pizza-hand-tossed-large-14",
             "estimate": {
-              "minToppings": 4,
+              "minToppings": 3,
               "toppingTab": "Toppings",
               "note": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
             },
@@ -391199,7 +391199,7 @@
               }
             },
             "estimate": {
-              "minToppings": 4,
+              "minToppings": 3,
               "toppingTab": "Toppings",
               "note": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
             },

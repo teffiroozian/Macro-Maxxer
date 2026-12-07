@@ -49,7 +49,7 @@ test("menu caption: size, whole pizza and cut", () => {
   assert.equal(sliceCaption(variant(zz, 'Hand Tossed · Small 10"'), 1600), undefined);
 });
 
-test("estimated: specialty once edited, custom from 4 toppings, specialty off Hand Tossed always", () => {
+test("estimated: specialty once edited, custom from 3 toppings, specialty off Hand Tossed always", () => {
   const zz = item("ExtravaganZZa"), pizza = item("Pizza");
   const ht = variant(zz, 'Hand Tossed · Large 14"'), ny = variant(zz, 'New York Style · Large 14"');
   assert.equal(estimateFor(zz, ht, { edited: false, toppings: 9 }).estimated, false, "as Domino's built it, the printed total is exact");
@@ -58,10 +58,10 @@ test("estimated: specialty once edited, custom from 4 toppings, specialty off Ha
   assert.equal(estimateFor(zz, ny, { edited: false, toppings: 9 }).estimated, true, "other crusts are calculated");
 
   const byo = variant(pizza, 'Hand Tossed · Large 14"');
-  assert.equal(estimateFor(pizza, byo, { edited: true, toppings: 3 }).estimated, false);
-  const four = estimateFor(pizza, byo, { edited: true, toppings: 4 });
-  assert.equal(four.estimated, true);
-  assert.match(four.note, /1-topping pizza/);
+  assert.equal(estimateFor(pizza, byo, { edited: true, toppings: 2 }).estimated, false);
+  const three = estimateFor(pizza, byo, { edited: true, toppings: 3 });
+  assert.equal(three.estimated, true);
+  assert.match(three.note, /1-topping pizza/);
   assert.equal(estimateFor(item("Cheese Pizza"), byo, { edited: true, toppings: 0 }).estimated, false);
 });
 
