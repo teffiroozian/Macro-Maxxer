@@ -66,12 +66,16 @@ test("shake mix-ins: 11, each adds its number; whipped cream comes off", () => {
   assert.equal(cal(s, { [idOf(s, "Whipped Cream")]: 0 }), 524);
 });
 
-test("calories-only items keep their macros blank, never 0", () => {
-  for (const n of ["Grilled Cheese", "Patty Melt", "BLT", "Egg & Bacon", "Bacon, Egg & Cheese"]) {
+test("sandwiches Five Guys prints only calories for are built from its parts, close to its printed number", () => {
+  const expected = { "Grilled Cheese": [491, 470], "Patty Melt": [793, 790], BLT: [581, 600], "Egg & Bacon": [546, 560], "Bacon, Egg & Cheese": [686, 700] };
+  for (const [n, [sum, printed]] of Object.entries(expected)) {
     const i = byName(n);
-    assert.ok(i.nutrition.calories > 0, n);
-    for (const k of ["protein", "carbs", "totalFat"]) assert.equal(i.nutrition[k], undefined, `${n} ${k}`);
+    assert.equal(i.nutrition.calories, sum, n);
+    assert.ok(Math.abs(sum - printed) <= 50 && Math.abs(sum - printed) <= 0.1 * printed, `${n} within the conflict rule of fiveguys.com`);
+    assert.ok(Number.isFinite(i.nutrition.carbs) && Number.isFinite(i.nutrition.totalFat), n);
   }
+  const gc = byName("Grilled Cheese");
+  assert.equal(cal(gc, { [idOf(gc, "Mayo (grilled in)")]: 0 }), 491 - 111);
 });
 
 test("no ice options anywhere", () => {
