@@ -1,0 +1,725 @@
+{
+  "id": "dominos",
+  "name": "Domino's",
+  "sources": {
+    "pdf": {
+      "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+      "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+      "title": "Domino's Nutrition Guide, October 2026 (NutritionGuide_October 2026_9-9-26.pdf)"
+    },
+    "store": {
+      "id": "1100",
+      "label": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",
+      "locatorUrl": "https://order.dominos.com/power/store-locator?s=&c=48105&type=Carryout",
+      "menuUrl": "https://order.dominos.com/power/store/1100/menu?lang=en&structured=true",
+      "why": "Domino's own ordering backend (the one dominos.com orders through), store nearest Domino's Ann Arbor headquarters."
+    },
+    "brandMenu": {
+      "url": "https://www.dominos.com/menu",
+      "note": "Read in a browser 2026-12-07: section order (Build Your Pizza, Build Your Own Domino, Specialty Pizzas, Breads, Chicken, Desserts, Oven-Baked Pastas, Oven-Baked Sandwiches, Salads, Drinks, Extras) and specialty descriptions. No calories printed."
+    }
+  },
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "store": "evidence/store-menu.json"
+  },
+  "pdf": {
+    "specialtyPage": 16,
+    "skipPages": [
+      1,
+      19,
+      21,
+      22
+    ],
+    "skipWhy": {
+      "1": "cover and contents, no table",
+      "19": "a second copy of page 18's side tables printed over each other (two text layers); every clean row on it repeats page 18 exactly",
+      "21": "allergen table, no nutrition",
+      "22": "allergen table in Spanish, no nutrition"
+    }
+  },
+  "reader": "scripts/pipeline/trial/dominos-import.mjs",
+  "sourceType": "Per-part pizza nutrition PDF (per serving, one table per size and crust) plus one store menu from Domino’s ordering backend; pizzas are whole pizzas summed from their parts.",
+  "app": {
+    "brand": "Domino's",
+    "storeUrl": "https://www.dominos.com/menu",
+    "nutritionPage": "https://www.dominos.com/content/nutrition",
+    "storeLabel": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",
+    "categoryOrder": [
+      "Build Your Pizza",
+      "Build Your Own Domino™",
+      "Specialty Pizzas",
+      "Breads",
+      "Chicken",
+      "Desserts",
+      "Oven-Baked Pastas",
+      "Oven-Baked Sandwiches",
+      "Salads",
+      "Extras"
+    ],
+    "showPartial": false,
+    "ingredientEdits": true
+  },
+  "servingModel": "One item is one whole pizza (what Domino's sells): each printed serving (‘1/8 of Pizza’, ‘1/6’, ‘1/3’ ...) times its denominator. Sizes and crusts are the item’s versions, as Domino's ordering site lists them for the sampled store. The guide prints servings, not slices, and Domino's publishes no slice count, so no per-slice item is made.",
+  "pizza": {
+    "pizzaProduct": "S_PIZZA",
+    "dominoProduct": "P_DOMINO",
+    "defaultVersion": "14SCREEN",
+    "crusts": {
+      "HANDTOSS": {
+        "label": "Hand Tossed",
+        "row": "Hand Tossed"
+      },
+      "THIN": {
+        "label": "Crunchy Thin Crust",
+        "row": "Crunchy Thin"
+      },
+      "BK": {
+        "label": "New York Style",
+        "row": "New York Style"
+      },
+      "NPAN": {
+        "label": "Handmade Pan",
+        "row": "Pan Pizza"
+      },
+      "PSC": {
+        "label": "Parmesan Stuffed Crust",
+        "row": "Parmesan Stuffed Crust"
+      },
+      "GLUTENF": {
+        "label": "Gluten Free Crust",
+        "row": "Gluten Free"
+      },
+      "DOMINO": {
+        "label": "Domino™",
+        "row": "Domino"
+      }
+    },
+    "sizes": {
+      "10": "Small 10\"",
+      "12": "Medium 12\"",
+      "14": "Large 14\"",
+      "16": "X-Large 16\"",
+      "PERS": "Personal"
+    },
+    "tables": {
+      "HANDTOSS|10": "10\" Small Hand Tossed Pizza",
+      "HANDTOSS|12": "12\" Medium Hand Tossed Pizza",
+      "HANDTOSS|14": "14\" Large Hand Tossed and Crunchy Thin Pizza",
+      "HANDTOSS|16": "16\" Extra Large Hand Tossed Pizza",
+      "THIN|10": "10\" Small Crunchy Thin Crust Pizza",
+      "THIN|12": "12\" Medium Crunchy Thin Crust Pizza",
+      "THIN|14": "14\" Large Hand Tossed and Crunchy Thin Pizza",
+      "BK|12": "12\" Medium New York Style Pizza",
+      "BK|14": "14\" Large New York Style Pizza",
+      "BK|16": "16\" Extra Large New York Style Pizza",
+      "NPAN|12": "12\" Medium Pan Pizza",
+      "PSC|12": "12\" Medium Parmesan Stuffed Crust Pizza",
+      "GLUTENF|10": "10\" Small Gluten Free Pizza",
+      "DOMINO|PERS": "Personal Domino™ Pizza"
+    },
+    "seasonings": {
+      "GOB": {
+        "label": "Garlic Crust Seasoning",
+        "rows": [
+          "CRUST|Garlic Oil Blend",
+          "POST BAKE|Garlic Oil Blend"
+        ]
+      },
+      "PARM": {
+        "label": "Parmesan Crust Seasoning",
+        "rows": [
+          "CRUST|Parmesan"
+        ]
+      }
+    },
+    "sauces": {
+      "X": {
+        "label": "Robust Inspired Tomato Sauce",
+        "row": "Pizza Sauce"
+      },
+      "Bq": {
+        "label": "Honey BBQ Sauce",
+        "row": "Honey BBQ"
+      },
+      "Xw": {
+        "label": "Garlic Parmesan Sauce",
+        "row": "Garlic Parm (White Sauce)"
+      },
+      "Xf": {
+        "label": "Alfredo Sauce",
+        "row": "Alfredo Sauce"
+      },
+      "Rd": {
+        "label": "Ranch",
+        "row": "Ranch"
+      }
+    },
+    "cheese": {
+      "label": "Cheese",
+      "only": "CHEESE ONLY PIZZA",
+      "with": "CHEESE PIZZA ALONG WITH OTHER TOPPINGS",
+      "regular": [
+        "Regular Cheese",
+        "Normal Cheese"
+      ],
+      "light": "Light Cheese",
+      "extra": "Extra Cheese",
+      "extraTopping": "Extra Cheese"
+    },
+    "toppingSection": "1 TOPPING PIZZA (additional toppings will change nutrition values)",
+    "toppings": {
+      "P": "Pepperoni",
+      "S": "Italian Sausage",
+      "B": "Beef",
+      "H": "Ham",
+      "K": "Bacon",
+      "Du": "Premium Chicken",
+      "Pm": "Philly Steak",
+      "Ac": "American Cheese",
+      "E": "Cheddar Cheese Blend",
+      "Fe": "Feta Cheese",
+      "Cs": "Shredded Parmesan Asiago",
+      "Cp": "Shredded Provolone Cheese",
+      "Ht": "Hot Buffalo Sauce",
+      "F": "Garlic*",
+      "G": "Green Peppers",
+      "J": "Jalapeno Peppers",
+      "Z": "Banana Peppers",
+      "M": "Mushrooms",
+      "O": "Onions",
+      "R": "Black Olives",
+      "V": "Green Olives*",
+      "N": "Pineapple",
+      "Si": "Spinach",
+      "Td": "Diced Tomatoes"
+    },
+    "toppingSectionsAlso": [
+      "POST BAKE"
+    ],
+    "byoDefaultTopping": "P",
+    "byoNote": "Domino's prints two cheese amounts: one for a cheese-only pizza and a smaller one for a pizza with toppings, and each topping as it sits on a 1-topping pizza. So a plain cheese pizza is its own item (Cheese Pizza, cheese-only amounts), and ‘Pizza’ is the topped pizza: the topped-pizza cheese, at least one topping, starting with Pepperoni (Domino's 1-topping pizza). A version whose store default already carries a topping (New York Style and Handmade Pan come with provolone) uses the topped-pizza cheese in both.",
+    "specialtyRule": "Domino's prints each specialty pizza per serving for Hand Tossed only (S 1/4, M 1/5, L 1/8, XL 1/8 of the pizza). The build from parts uses 1-topping amounts, which Domino's says shrink when toppings are added, so the build is kept only when it agrees with the printed total under the conflict rule (within 10% and 50 cal); otherwise the printed total is kept. Other crusts have no printed total: printed Hand Tossed total of that size, adjusted part by part (crust, seasoning, sauce, cheese, each topping) by the difference between Domino's per-part numbers for the two tables; marked calculated.",
+    "specialtyEdits": "Specialty pizzas: every part can come off. Domino's does not print how much of each topping sits on a multi-topping pizza, so the cheese and toppings share of the card (card less crust, seasoning and sauce) is split in proportion to Domino's 1-topping numbers (calculated). No add-ons or swaps: the 1-topping numbers would overstate a topping added to an already topped pizza."
+  },
+  "specialty": [
+    {
+      "code": "S_PIZSH",
+      "pdf": "Sweet Heat Smokehouse"
+    },
+    {
+      "code": "S_ZZ",
+      "pdf": "ExtravaganZZa"
+    },
+    {
+      "code": "S_PIZSC",
+      "pdf": "Spicy Chicken Bacon Ranch"
+    },
+    {
+      "code": "S_DX",
+      "pdf": "The People's Pizza – Deluxe"
+    },
+    {
+      "code": "S_MX",
+      "pdf": "MeatZZa"
+    },
+    {
+      "code": "S_PIZUH",
+      "pdf": "Honolulu Hawaiian"
+    },
+    {
+      "code": "S_PIZPH",
+      "pdf": "Philly Cheese Steak"
+    },
+    {
+      "code": "S_PIZPV",
+      "pdf": "Pacific Veggie"
+    },
+    {
+      "code": "S_PIZPX",
+      "pdf": "Ultimate Pepperoni"
+    },
+    {
+      "code": "S_PIZCK",
+      "pdf": "Memphis BBQ Chicken"
+    },
+    {
+      "code": "S_PIZCZ",
+      "pdf": "Wisconsin 6 Cheese"
+    },
+    {
+      "code": "S_PISPF",
+      "pdf": "Spinach & Feta"
+    }
+  ],
+  "specialtySizes": {
+    "10": "S",
+    "12": "M",
+    "14": "L",
+    "16": "XL"
+  },
+  "sides": [
+    {
+      "code": "F_GBITES",
+      "category": "Breads",
+      "pdf": "Garlic Bread Bites",
+      "per": 4,
+      "counts": {
+        "B16GBIT": 16,
+        "B32GBIT": 32
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "F_PBITES",
+      "category": "Breads",
+      "pdf": "Parmesan Bread Bites",
+      "per": 4,
+      "counts": {
+        "B16PBIT": 16,
+        "B32PBIT": 32
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "F_SCBRD",
+      "category": "Breads",
+      "pdf": "Stuffed Cheesy Bread",
+      "per": 1,
+      "counts": {
+        "B8PCSCB": 8
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "F_SPBRD",
+      "category": "Breads",
+      "pdf": "Pepperoni Stuffed Cheesy Bread",
+      "per": 1,
+      "counts": {
+        "B8PCSPP": 8
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "F_SSBRD",
+      "category": "Breads",
+      "pdf": "Spinach & Feta Stuffed Cheesy Bread",
+      "per": 1,
+      "counts": {
+        "B8PCSSF": 8
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "F_SBBRD",
+      "category": "Breads",
+      "pdf": "Bacon & Jalapeno Stuffed Cheesy Bread",
+      "per": 1,
+      "counts": {
+        "B8PCSBJ": 8
+      },
+      "cups": "Bread"
+    },
+    {
+      "code": "S_SCCBT",
+      "category": "Chicken",
+      "pdf": "Crispy Bacon & Tomato Loaded Chicken",
+      "per": 8,
+      "counts": {
+        "CKRGCBT": 12
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_SCCHB",
+      "category": "Chicken",
+      "pdf": "Classic Hot Buffalo Loaded Chicken",
+      "per": 8,
+      "counts": {
+        "CKRGHTB": 12
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_SCSJP",
+      "category": "Chicken",
+      "pdf": "Spicy Jalapeno & Pineapple Loaded Chicken",
+      "per": 8,
+      "counts": {
+        "CKRGSJP": 12
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_SCSBBQ",
+      "category": "Chicken",
+      "pdf": "Sweet BBQ Bacon Loaded Chicken",
+      "per": 8,
+      "counts": {
+        "CKRGSBQ": 12
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_HOTWINGS",
+      "category": "Chicken",
+      "pdf": "Hot Buffalo Wings",
+      "per": 4,
+      "counts": {
+        "W08PHOTW": 8,
+        "W16PHOTW": 16,
+        "W32PHOTW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_BBQW",
+      "category": "Chicken",
+      "pdf": "Honey BBQ Wings",
+      "per": 4,
+      "counts": {
+        "W08PBBQW": 8,
+        "W16PBBQW": 16,
+        "W32PBBQW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_PLNWINGS",
+      "category": "Chicken",
+      "pdf": "Plain Wings (No sauce)",
+      "per": 4,
+      "counts": {
+        "W08PPLNW": 8,
+        "W16PPLNW": 16,
+        "W32PPLNW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_SMANG",
+      "category": "Chicken",
+      "pdf": "Sweet Mango Habanero Wings",
+      "per": 4,
+      "counts": {
+        "W08PMANW": 8,
+        "W16PMANW": 16,
+        "W32PMANW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_GPRMWING",
+      "category": "Chicken",
+      "pdf": "Garlic Parmesan Wings",
+      "per": 4,
+      "counts": {
+        "W08PGPMW": 8,
+        "W16PGPMW": 16,
+        "W32PGPMW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "S_BONELESS",
+      "category": "Chicken",
+      "pdf": "Boneless Chicken",
+      "per": 3,
+      "counts": {
+        "W08PBNLW": 8,
+        "W16PBNLW": 16,
+        "W32PBNLW": 32
+      },
+      "cups": "Wings"
+    },
+    {
+      "code": "F_LAVA",
+      "category": "Desserts",
+      "parts": [
+        [
+          "Chocolate Lava Cake",
+          3
+        ]
+      ]
+    },
+    {
+      "code": "F_SMORES",
+      "category": "Desserts",
+      "parts": [
+        [
+          "S'mores Lava Cake",
+          3
+        ]
+      ]
+    },
+    {
+      "code": "F_LAV2SMO1",
+      "category": "Desserts",
+      "parts": [
+        [
+          "Chocolate Lava Cake",
+          2
+        ],
+        [
+          "S'mores Lava Cake",
+          1
+        ]
+      ]
+    },
+    {
+      "code": "F_LAV1SMO2",
+      "category": "Desserts",
+      "parts": [
+        [
+          "Chocolate Lava Cake",
+          1
+        ],
+        [
+          "S'mores Lava Cake",
+          2
+        ]
+      ]
+    },
+    {
+      "code": "F_CBITES",
+      "category": "Desserts",
+      "pdf": "Cinnamon Bread Bites",
+      "per": 4,
+      "counts": {
+        "B16CBIT": 16,
+        "B32CBIT": 32
+      },
+      "included": [
+        [
+          "Sweet Icing",
+          "Icing Dipping Cup"
+        ]
+      ]
+    },
+    {
+      "code": "F_MRBRWNE",
+      "category": "Desserts",
+      "pdf": "Marbled Cookie Brownie",
+      "per": 1,
+      "counts": {
+        "MARBRWNE": 9
+      }
+    },
+    {
+      "code": "S_5CHSMAC",
+      "category": "Oven-Baked Pastas",
+      "pdf": "5-Cheese Mac & Cheese",
+      "per": 1,
+      "counts": {
+        "PINPAS5CMC": 1
+      }
+    },
+    {
+      "code": "S_BUFFALO",
+      "category": "Oven-Baked Pastas",
+      "pdf": "Spicy Buffalo 5-Cheese Mac & Cheese",
+      "per": 1,
+      "counts": {
+        "PINPASBUFF": 1
+      }
+    },
+    {
+      "code": "S_ALFR",
+      "category": "Oven-Baked Pastas",
+      "pdf": "Chicken Alfredo",
+      "per": 1,
+      "counts": {
+        "PINPASCA": 1
+      }
+    },
+    {
+      "code": "S_PHIL",
+      "category": "Oven-Baked Sandwiches",
+      "pdf": "Philly Cheese Steak",
+      "section": "OVEN-BAKED SANDWICHES",
+      "per": 0.5,
+      "counts": {
+        "PSANSAPH": 1
+      },
+      "name": "Philly Cheese Steak Sandwich"
+    },
+    {
+      "code": "S_CHIKK",
+      "category": "Oven-Baked Sandwiches",
+      "pdf": "Chicken Bacon Ranch",
+      "section": "OVEN-BAKED SANDWICHES",
+      "per": 0.5,
+      "counts": {
+        "PSANSACB": 1
+      },
+      "name": "Chicken Bacon Ranch Sandwich"
+    },
+    {
+      "code": "S_ITALIAN",
+      "category": "Oven-Baked Sandwiches",
+      "pdf": "Italian",
+      "section": "OVEN-BAKED SANDWICHES",
+      "per": 0.5,
+      "counts": {
+        "PSANSAITAL": 1
+      },
+      "name": "Italian Sandwich"
+    },
+    {
+      "code": "S_CHIKP",
+      "category": "Oven-Baked Sandwiches",
+      "pdf": "Chicken Parm",
+      "section": "OVEN-BAKED SANDWICHES",
+      "per": 0.5,
+      "counts": {
+        "PSANSACP": 1
+      },
+      "name": "Chicken Parm Sandwich"
+    },
+    {
+      "code": "S_BUFC",
+      "category": "Oven-Baked Sandwiches",
+      "pdf": "Buffalo Chicken",
+      "section": "OVEN-BAKED SANDWICHES",
+      "per": 0.5,
+      "counts": {
+        "PSANSABC": 1
+      },
+      "name": "Buffalo Chicken Sandwich"
+    },
+    {
+      "code": "F_GARDEN",
+      "category": "Salads",
+      "pdf": "Classic Garden Salad",
+      "per": 1,
+      "counts": {
+        "PPSGARSA": 1
+      },
+      "dressing": "RANCHPK",
+      "name": "Classic Garden Salad"
+    },
+    {
+      "code": "F_CCAESAR",
+      "category": "Salads",
+      "pdf": "Chicken Caesar Salad",
+      "per": 1,
+      "counts": {
+        "PPSCSRSA": 1
+      },
+      "dressing": "CAESAR",
+      "name": "Chicken Caesar Salad"
+    }
+  ],
+  "cups": {
+    "SIDSLICE": "Slice Sauce",
+    "SIDMAR": "Marinara",
+    "SIDGAR": "Garlic",
+    "SIDRAN": "Ranch",
+    "Bd": "Blue Cheese",
+    "HOTCUP": "Hot Buffalo",
+    "SMHAB": "Sweet Mango Habanero",
+    "BBQC": "Honey BBQ",
+    "SIDICE": "Sweet Icing"
+  },
+  "cupProducts": {
+    "F_SIDSLICE": "SIDSLICE",
+    "F_SIDMAR": "SIDMAR",
+    "F_SIDGAR": "SIDGAR",
+    "F_SIDRAN": "SIDRAN",
+    "F_Bd": "Bd",
+    "F_HOTCUP": "HOTCUP",
+    "F_SMHAB": "SMHAB",
+    "F_BBQC": "BBQC",
+    "F_SIDICE": "SIDICE"
+  },
+  "dressings": {
+    "rule": "The guide lists each dressing from two suppliers (Marzetti and Ken's); the higher-calorie row is used, as for Five Guys (the cautious number). Domino's ordering site does not say which supplier a store uses.",
+    "RANCHPK": {
+      "label": "Ranch Dressing",
+      "product": "F_RANCHPK",
+      "rows": [
+        "Marzetti Garden Ranch Dressing",
+        "Ken's Ranch Dressing"
+      ]
+    },
+    "CAESAR": {
+      "label": "Caesar Dressing",
+      "product": "F_CAESAR",
+      "rows": [
+        "Marzetti Cardini Caesar Dressing",
+        "Ken's Caesar Dressing"
+      ]
+    },
+    "BALVIN": {
+      "label": "Balsamic Dressing",
+      "product": "F_BALVIN",
+      "rows": [
+        "Marzetti Balsamic Vinaigrette Dressing",
+        "Ken's Lite Balsamic with Olive Oil"
+      ]
+    }
+  },
+  "nonFood": [
+    "F_STJUDE",
+    "F_SIDPAR",
+    "F_SIDRED"
+  ],
+  "leftOutProducts": {
+    "F_COKE": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_DIET": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_ORAN": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_SPRITE": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_WATER": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_FPUNCH": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
+    "F_SIDPAR": "Parmesan Cheese Packets: free packets, no number in the guide",
+    "F_SIDRED": "Red Pepper Packets: free packets, no number in the guide",
+    "F_STJUDE": "St. Jude donation, not food"
+  },
+  "pdfNotUsed": [
+    {
+      "match": "^8\" Extra Small",
+      "why": "8\" Extra Small Hand Tossed is marked select markets and is not on the sampled store's menu"
+    },
+    {
+      "match": "^10\" Small Crunchy Thin",
+      "why": "Small Crunchy Thin is not on the sampled store's menu (Crunchy Thin there: Medium and Large)"
+    },
+    {
+      "match": "^Hand Tossed Breakfast Pizzas",
+      "why": "Breakfast pizzas are marked variance (select markets) and are not on the sampled store's menu"
+    },
+    {
+      "match": "^Domino's Hoagies",
+      "why": "Hoagies are marked variance (select markets) and are not on the sampled store's menu"
+    },
+    {
+      "match": "\\|(Anchovies|BBQ Chicken Topping|Chorizo|Fresh Diced Tomatoes|Fresh Sliced Tomatoes|Green Chile Peppers)\\*",
+      "why": "topping marked select markets (*) and not offered by the sampled store"
+    },
+    {
+      "match": "\\|Nacho Cheese Dipping Cup",
+      "why": "not on the sampled store's menu"
+    },
+    {
+      "match": "\\|Mild Buffalo Wings",
+      "why": "not on the sampled store's menu"
+    },
+    {
+      "match": "\\|Ken's ",
+      "why": "second supplier of a dressing (the higher-calorie Marzetti row is used)"
+    },
+    {
+      "match": "^16\" Extra Large Hand Tossed Pizza",
+      "why": "X-Large Hand Tossed is not on the sampled store's menu (X-Large there: New York Style only); its numbers are used only as the base for X-Large New York Style specialty pizzas"
+    },
+    {
+      "match": "^Specialty Pizzas\\|.*\\|XL$",
+      "why": "X-Large Hand Tossed specialty totals: used only as the base for X-Large New York Style specialty pizzas"
+    },
+    {
+      "match": "^(12\" Medium New York Style|14\" Large New York Style|16\" Extra Large New York Style|12\" Medium Pan|Personal Domino™) Pizza\\|CHEESE ONLY PIZZAS?\\|",
+      "why": "cheese-only amounts for a crust whose store default already carries provolone (New York Style, Handmade Pan, Domino™): even its plain pizza is a pizza with a topping, so the topped-pizza cheese rows are used (for New York Style the two tables are identical)"
+    }
+  ]
+}
