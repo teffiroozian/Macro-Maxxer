@@ -25,12 +25,12 @@ test("specific names beat the general word in them", () => {
   assert.equal(icon("Crinkle Cut Pickles"), "pickles");
   assert.equal(icon("Salt-Brined Pickles"), "pickles");
   assert.equal(icon("Applewood Smoked Bacon"), "bacon");
-  assert.equal(icon("Potato Bun"), "bun");
-  assert.equal(icon("Crispy Chicken Patty"), "crispy-chicken");
+  assert.equal(icon("Potato Bun"), "bun-potato");
+  assert.equal(icon("Crispy Chicken Patty"), "chicken-crispy");
   assert.equal(icon("Honey Mustard Dipping Sauce"), "sauce-honey-mustard");
-  assert.equal(icon("Creamy Jalapeño Sauce"), "sauce-spicy-mayo");
-  assert.equal(icon("Jalapeño Peppers"), "jalapeno");
-  assert.equal(icon("Pickled Onions"), "red-onion");
+  assert.equal(icon("Creamy Jalapeño Sauce"), "sauce-creamy-jalapeno");
+  assert.equal(icon("Jalapeño Peppers"), "pepper-jalapeno-sliced");
+  assert.equal(icon("Pickled Onions"), "onion-pickled");
 });
 
 test("unknown names fall back to the dot", () => {
@@ -47,8 +47,8 @@ test("Raising Cane's: every ingredient and item name gets a real icon", () => {
   }
   const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
   const expected = {
-    "Chicken Finger": "tenders", "Chicken Fingers (3)": "tenders", "Cane's Sauce": "sauce-canes", "Toasted Bun & Lettuce": "bun",
-    "Crinkle-Cut Fries": "fries", "Combo Fries": "fries", "Kids Fries": "fries", "Texas Toast": "texas-toast", "Coleslaw": "cabbage",
+    "Chicken Finger": "chicken-tender", "Chicken Fingers (3)": "chicken-tender", "Cane's Sauce": "sauce-canes", "Toasted Bun & Lettuce": "bun",
+    "Crinkle-Cut Fries": "fries", "Combo Fries": "fries", "Kids Fries": "fries", "Texas Toast": "texas-toast", "Coleslaw": "cabbage-slaw",
     "Chicken Sandwich": "chicken-sandwich", "Ketchup": "sauce-ketchup", "Lemonade": "juice", "Sweet Tea": "iced-tea", "Unsweet Tea": "iced-tea",
     "Half Sweet Tea / Half Unsweet Tea": "iced-tea", "Half Sweet Tea / Half Lemonade": "iced-tea", "Half Unsweet Tea / Half Lemonade": "iced-tea",
     "Coca-Cola": "soda-cola", "Diet Coke": "soda-cola", "Coke Zero": "soda-cola", "Dr Pepper": "soda-cola", "Sprite": "soda-lemon-lime",
@@ -72,8 +72,30 @@ test("Five Guys: every ingredient and item name gets a real icon", () => {
   const expected = {
     Hamburger: "burger", "Little Bacon Cheeseburger": "burger", "Hot Dog": "hot-dog", "Bacon Cheese Dog": "hot-dog", "Egg & Bacon": "breakfast-sandwich",
     "Bacon, Egg & Cheese": "breakfast-sandwich", BLT: "bacon", "Beef Patties (2)": "patty", Milkshake: "shake-vanilla", "Grilled Mushrooms": "mushroom",
-    Bananas: "banana", "Green Peppers": "roasted-veggies", Relish: "pickles", "Peanut Butter": "nuts", Coffee: "coffee", Chocolate: "syrup-chocolate",
-    "Malt Vinegar": "sauce-vinaigrette", "Banana Peppers": "jalapeno", "Whopper": "patty", "Hamburger Patty": "patty",
+    Bananas: "banana", "Green Peppers": "pepper-green", Relish: "pickles-relish", "Peanut Butter": "nuts", Coffee: "coffee", Chocolate: "syrup-chocolate",
+    "Malt Vinegar": "sauce-vinaigrette", "Banana Peppers": "pepper-banana", "Whopper": "patty", "Hamburger Patty": "patty",
   };
   for (const [n, id] of Object.entries(expected)) assert.equal(icon(n), id, n);
+});
+
+test("foods that look different get different icons", () => {
+  const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
+  const expected = {
+    "Slivered Onions": "onion-slivered", "No Slivered Onions": "onion-slivered", "Extra Diced Onions": "onion-diced", "Sweet Onion": "onion-diced",
+    "Grilled Onions": "onion-grilled", "Red Onion": "onion-red", "Pickled Onions": "onion-pickled", "Crispy Onions": "onion-crispy", Onions: "onion",
+    "Spicy Filet": "chicken-crispy-spicy", "Spicy Breakfast Filet": "chicken-crispy-spicy", "Spicy Chicken Fillet": "chicken-crispy-spicy",
+    "Chick-fil-A® Filet": "chicken-crispy", "Grilled Filet": "chicken-grilled", "Grilled Nuggets": "chicken-nugget-grilled",
+    "Crispy Nuggets": "chicken-nugget", "Spicy Chicken Nugget": "chicken-nugget-spicy", "Fish Filet Patty": "fish-fillet",
+    Carnitas: "pork-carnitas", "Beef Barbacoa": "beef-barbacoa", "Chicken al Pastor": "chicken-al-pastor", Chicken: "chicken-chopped",
+    "Banana Peppers": "pepper-banana", "Green Peppers": "pepper-green", "Shredded Lettuce": "lettuce-shredded", "Pepper Jack Cheese": "cheese-pepper-jack",
+    "Colby Jack Cheese": "cheese-colby-jack", "Sausage Gravy": "sauce-gravy", "Remove Egg Patty": "egg-folded", "Sesame Seed Bun": "bun-sesame",
+    "Big Mac Sauce": "sauce-big-mac", "Extra Mac Sauce": "sauce-big-mac", "Polynesian Sauce": "sauce-polynesian", "Chick-fil-A Sauce": "sauce-chick-fil-a",
+    "Honey BBQ Dipping Sauce (add-on)": "sauce-bbq-honey", "Picante Sauce": "sauce-picante", "Avocado Ranch Sauce": "sauce-ranch-avocado",
+  };
+  for (const [n, id] of Object.entries(expected)) assert.equal(icon(n), id, n);
+  // McDonald's whole-item helper rows aren't ingredients.
+  assert.equal(matchFoodIcon("Extra for Big Mac®"), undefined);
+  // A key with no drawing shows its nearest drawn parent.
+  assert.equal(matchFoodIcon("x", "chicken.nugget.honey"), "/icons/food/chicken-nugget.svg");
+  assert.equal(matchFoodIcon("x", "sauce.ranch.chipotle"), "/icons/food/sauce-ranch.svg");
 });

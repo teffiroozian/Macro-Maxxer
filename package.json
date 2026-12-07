@@ -35,7 +35,9 @@
     "validate:mcdonalds": "node --import tsx scripts/validate/mcdonalds.ts",
     "audit:mcdonalds-customization": "node --import tsx scripts/audit/mcdonalds-customization-coverage.ts",
     "validate:starbucks": "node --import tsx scripts/validate/starbucks.ts",
-    "review:chick-fil-a": "node --import tsx scripts/review/chick-fil-a.ts"
+    "review:chick-fil-a": "node --import tsx scripts/review/chick-fil-a.ts",
+    "icons:build": "node scripts/food-icons/build.mjs",
+    "icons:report": "node --import tsx scripts/food-icons/report.mjs"
   },
   "dependencies": {
     "@capacitor/core": "^8.5.2",
