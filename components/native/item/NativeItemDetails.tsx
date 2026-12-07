@@ -17,6 +17,7 @@ import type { CustomizeHandlers } from "./NativeCustomizeGroup";
 import NativeCustomizePage from "./NativeCustomizePage";
 import NativeExtrasPanel from "./NativeExtrasPanel";
 import NativeFactsCard from "./NativeFactsCard";
+import { buildFactsParts } from "./factsParts";
 import { NativeEditButton, NativeIngredientsGrid, NativeResetLink } from "./NativeIngredientsCard";
 import NativeItemHero from "./NativeItemHero";
 import NativeMealTypePicker from "./NativeMealTypePicker";
@@ -28,7 +29,7 @@ import NativeSlicePicker, { EstimateNote, WholePizzaButton } from "./NativeSlice
 import { scaleNutrition, slicesLabel, type EstimateState } from "@/lib/pizzaPortions";
 import NativeVariantRail from "./NativeVariantRail";
 import {
-  buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, ingredientResets, toMacros,
+  buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, mergeSameTabs, ingredientResets, toMacros,
   type CustomizeGroup, type CustomizeRow, type CustomizeState, type IngredientTile, type MealRow,
 } from "./nativeItemModel";
 
@@ -169,7 +170,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     if (!seenTitles.has(key)) { seenTitles.add(key); return g; }
     return { ...g, title: `Extra ${key}` };
   });
-  const extrasGroups = orderExtras(groups.filter((g) => addonRefs.has(g.id) && !isPack(g)));
+  const extrasGroups = mergeSameTabs(orderExtras(groups.filter((g) => addonRefs.has(g.id) && !isPack(g))));
   // Items you dip (nuggets, strips) have nothing else to customize: their sauces stay on the page.
   const dipGroup = ingredientGroups.length === 0 ? extrasGroups.find((g) => addonGroupUsesQuantitySelection(g.id)) : undefined;
   // Dressings get the same on-page card (with salt, pepper and other condiments beside them).
@@ -314,6 +315,10 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   if (pageExtras.length) {
     sections.push({ key: "dip", title: pageExtrasTitle, node: <NativeExtrasPanel title={pageExtrasTitle} groups={pageExtras} handlers={handlers} /> });
   }
+  const factsParts = buildFactsParts({
+    item, restaurantName: p.restaurantName, total: p.nutrition, addons: p.addons, sauceCounts: p.sauceCounts,
+    ...(isCombo ? { side: combo.selectedSide, sideVariant: combo.selectedSideVariant, drink: combo.selectedDrink, drinkVariant: combo.selectedDrinkVariant, bundle: combo.selectedBundle } : {}),
+  });
   // Nutrition Facts follow the slices picked: that share of the pizza as built.
   const factsNutrition = partial ? scaleNutrition(p.nutrition, partial.slices / partial.of) : p.nutrition;
   const factsSubtitle = partial ? [subtitle, `${partial.slices} of ${partial.of} slices`].filter(Boolean).join(" · ") : subtitle;
@@ -353,7 +358,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
         label={partial ? `${p.isEditing ? "Update" : "Add"} ${slicesLabel(partial.slices)}` : p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit} onRemove={p.onRemove}
       />
       <NativeCustomizePage open={customizeOpen} title={title} groups={customizeGroups} handlers={handlers} onClose={closeCustomize} initialTab={customizeTab} fixed={fixedParts} />
-      <NativeNutritionFactsSheet open={factsOpen} onClose={closeFacts} nutrition={factsNutrition} title={title} subtitle={factsSubtitle} />
+      <NativeNutritionFactsSheet open={factsOpen} onClose={closeFacts} nutrition={factsNutrition} title={title} subtitle={factsSubtitle} parts={factsParts} />
     </div>
   );
 }

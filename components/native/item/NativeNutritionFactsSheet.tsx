@@ -2,12 +2,22 @@
 import { useEffect, useRef, useState } from "react";
 import { DAILY_VALUES, percentDV } from "./nativeItemModel";
 import type { Nutrition } from "@/types/nutrition";
+import type { FactsPart } from "./factsParts";
 
 type Row = { label: string; value: number | undefined; unit: string; dv?: number; bold?: boolean; sub?: boolean };
 
-export default function NativeNutritionFactsSheet({ open, onClose, nutrition, title, subtitle }: {
+export default function NativeNutritionFactsSheet({ open, onClose, nutrition: total, title, subtitle, parts = [] }: {
   open: boolean; onClose: () => void; nutrition: Nutrition; title: string; subtitle?: string;
+  // Whole meal first, then each part. Fewer than two: no tabs, the label shows the total.
+  parts?: FactsPart[];
 }) {
+  const [partKey, setPartKey] = useState<string | undefined>(undefined);
+  // Each opening starts on the whole meal.
+  useEffect(() => { if (open) setPartKey(undefined); }, [open]);
+  const part = parts.length > 1 ? parts.find((x) => x.key === partKey) ?? parts[0] : undefined;
+  const nutrition = part?.nutrition ?? total;
+  const isWhole = !part || part === parts[0];
+  const servingSize = part ? (isWhole ? `${part.count} items` : part.count > 1 ? `${part.count} items` : "1 item") : "1 item";
   const [drag, setDrag] = useState(0);
   const startY = useRef<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -54,12 +64,28 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition, ti
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2 2 8 8M10 2l-8 8" stroke="#475569" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
+          {parts.length > 1 ? (
+            <div role="tablist" aria-label="Show nutrition for" className="-mx-5 mt-4 overflow-x-auto px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <div className="flex w-max min-w-full gap-0.5 rounded-full bg-[#eef2f6] p-1">
+                {parts.map((x) => {
+                  const on = x === part;
+                  const Icon = x.icon;
+                  return (
+                    <button key={x.key} type="button" role="tab" aria-selected={on} onClick={() => setPartKey(x.key)}
+                      className={`flex flex-[1_0_auto] items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-[13px] py-2 text-[13.5px] font-bold transition-colors focus-ring ${on ? "bg-white text-slate-900 shadow-[0_1px_3px_rgba(15,23,42,0.14)]" : "text-slate-500 active:text-slate-700"}`}>
+                      <Icon size={17} strokeWidth={2.1} aria-hidden="true" className="shrink-0" />{x.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ) : null}
         </div>
         <div className="overflow-y-auto px-5 pb-[34px] pt-1.5">
           <div className="rounded-[20px] px-4 pb-4 pt-[14px] shadow-[0_0_0_1.5px_#0f172a]">
-            <div className="flex justify-between text-[13px] font-bold text-slate-900"><span>Serving size</span><span>1 item</span></div>
+            <div className="flex justify-between text-[13px] font-bold text-slate-900"><span>Serving size</span><span>{servingSize}</span></div>
             <div className="my-2 h-2 bg-slate-900" />
-            <p className="text-[11.5px] font-bold text-slate-900">Amount per item</p>
+            <p className="text-[11.5px] font-bold text-slate-900">{isWhole && part ? "Amount per meal" : "Amount per item"}</p>
             <div className="flex items-end justify-between border-b-[5px] border-slate-900 pb-1">
               <span className="text-[22px] font-extrabold text-slate-900">Calories</span>
               <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{Math.round(nutrition.calories ?? 0).toLocaleString("en-US")}</span>

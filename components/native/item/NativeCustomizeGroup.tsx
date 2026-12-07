@@ -152,10 +152,7 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
               return (
                 <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>
                   <RowArt name={entry.part.name} image={entry.part.image} />
-                  <span className="flex min-w-0 flex-1 flex-col gap-1 text-left">
-                    <span className="text-[14.5px] font-bold text-slate-900">{entry.part.name}</span>
-                    <span className="text-[12px] font-medium text-slate-400">Always included</span>
-                  </span>
+                  <span className="min-w-0 flex-1 text-left text-[14.5px] font-bold text-slate-900">{entry.part.name}</span>
                 </div>
               );
             }

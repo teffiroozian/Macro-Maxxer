@@ -331,6 +331,21 @@ export const extrasTabLabel = (title: string) => (/sauce/i.test(title) ? "Dippin
 const extrasRank = (title: string) => (/sauce/i.test(title) ? 0 : /dressing/i.test(title) ? 1 : 2);
 export const orderExtras = <T extends { title: string }>(groups: T[]) =>
   groups.map((g, i) => ({ g, i })).sort((a, b) => extrasRank(a.g.title) - extrasRank(b.g.title) || a.i - b.i).map(({ g }) => g);
+// Two add-on groups that land on the same tab name ("Condiments" and "Salt & Pepper" both read
+// "Condiments") become one tab, so the segmented control never shows the same word twice.
+export function mergeSameTabs(groups: CustomizeGroup[]): CustomizeGroup[] {
+  const byLabel = new Map<string, CustomizeGroup>();
+  for (const g of groups) {
+    const label = extrasTabLabel(g.title).toLowerCase();
+    const prev = byLabel.get(label);
+    if (!prev) { byLabel.set(label, g); continue; }
+    const keys = new Set(prev.rows.map((r) => r.key));
+    const names = new Set(prev.rows.map((r) => r.name));
+    const rows = g.rows.filter((r) => !keys.has(r.key) && !(r.name === "None" && names.has("None")));
+    byLabel.set(label, { ...prev, rows: [...prev.rows, ...rows], changed: prev.changed || g.changed });
+  }
+  return [...byLabel.values()];
+}
 export function extrasLabel(titles: string[]) {
   const words = [...new Set(titles.map(extrasTabLabel))];
   let [first] = words;
