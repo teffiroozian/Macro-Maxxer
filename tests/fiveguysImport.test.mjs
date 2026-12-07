@@ -84,11 +84,12 @@ test("no ice options anywhere", () => {
   for (const i of menu.items) for (const v of i.variants ?? []) assert.ok(!/ice/i.test(v.label), `${i.name} ${v.label}`);
 });
 
+// Five Guys prints "<1" for a macro under 1 g; that counts as 0. So a part under 5 cal (jalapeños, 3 cal) can rightly show 0 for all three.
 test("missing macros are never shown as 0", () => {
   const problems = [];
   const check = (where, n) => {
     if (!n) return;
-    for (const [k, v] of Object.entries(n)) if (v === 0 && k !== "transFat" && n.calories > 0 && ["protein", "carbs", "totalFat"].every((m) => n[m] === 0)) problems.push(`${where}: ${k}=0 on a ${n.calories} cal item`);
+    for (const [k, v] of Object.entries(n)) if (v === 0 && k !== "transFat" && n.calories >= 5 && ["protein", "carbs", "totalFat"].every((m) => n[m] === 0)) problems.push(`${where}: ${k}=0 on a ${n.calories} cal item`);
     if (typeof n.calories !== "number" || !Number.isFinite(n.calories)) problems.push(`${where}: calories ${n.calories}`);
   };
   for (const i of menu.items) { check(i.name, i.nutrition); for (const v of i.variants ?? []) check(`${i.name} ${v.label}`, v.nutrition); }
