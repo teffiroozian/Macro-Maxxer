@@ -120,18 +120,24 @@ const pizzaVersion = (v, cheeseMode, recipe, opts) => {
   const built = buildParts(v.crust, v.size, recipe, cheeseMode);
   if (built.missing.length) throw new Error(`${v.label}: ${built.missing.join(", ")}`);
   return { label: v.label, code: v.code, n: built.n, from: `calculated: sum of PDF parts (${built.parts.map(p => p.label).join(", ")}), each serving x ${built.k}`, method: "calculated",
-    parts: built.parts, table: built.table, tabs: editsFor(v, built, cheeseMode, opts) };
+    parts: built.parts, table: built.table, crust: v.crust, tabs: editsFor(v, built, cheeseMode, opts) };
 };
 
+// Slices: the guide's serving for the crust and size table, when it's a real cut (1/8, 1/6); otherwise none.
+const sliceCount = (table, crust) => { if (PZ.slices.noSliceCrusts.includes(crust)) return null; const d = table ? den(table) : null; return d && PZ.slices.cuts.includes(d) ? d : null; };
+// Estimate rules the app applies: a custom pizza from N toppings up (each topping counts its 1-topping amount),
+// a specialty pizza once edited (its toppings share Domino's printed total), a specialty on a non-Hand Tossed crust always.
+const customEstimate = { minToppings: PZ.estimate.customMinToppings, toppingTab: "Toppings", note: PZ.estimate.customNote };
+const specialtyEstimate = { whenEdited: true, note: PZ.estimate.specialtyNote };
 // 2a. Cheese Pizza and Pizza (Build Your Pizza), Domino™.
 const cheeseModeOf = (recipe) => hasToppings(recipe) ? "with" : "only";
 items.push({ name: "Cheese Pizza", category: "Build Your Pizza", key: `${PZ.pizzaProduct}/cheese`, defaultCode: PZ.defaultVersion,
   versions: pizzaVersions.map(v => pizzaVersion(v, cheeseModeOf(v.recipe), v.recipe, { sauceSwap: true, cheesePortion: true, toppingAddOns: false })) });
 items.push({ name: "Pizza", category: "Build Your Pizza", key: PZ.pizzaProduct, defaultCode: PZ.defaultVersion,
-  versions: pizzaVersions.map(v => pizzaVersion(v, "with", [...v.recipe, [PZ.byoDefaultTopping, 1]], { sauceSwap: true, cheesePortion: true, toppingAddOns: true, minToppings: 1 })) });
+  versions: pizzaVersions.map(v => pizzaVersion(v, "with", [...v.recipe, [PZ.byoDefaultTopping, 1]], { sauceSwap: true, cheesePortion: true, toppingAddOns: true, minToppings: 1 })), estimate: customEstimate });
 const domino = versionsOf(PZ.dominoProduct);
 items.push({ name: product(PZ.dominoProduct).Name, category: "Build Your Own Domino™", key: PZ.dominoProduct,
-  versions: domino.map(v => ({ ...pizzaVersion(v, cheeseModeOf(v.recipe), v.recipe, { sauceSwap: true, cheesePortion: true, toppingAddOns: true, minToppings: 1 }), label: "Personal" })) });
+  versions: domino.map(v => ({ ...pizzaVersion(v, cheeseModeOf(v.recipe), v.recipe, { sauceSwap: true, cheesePortion: true, toppingAddOns: true, minToppings: 1 }), label: "Personal" })), estimate: customEstimate });
 
 // 2b. Specialty pizzas: printed Hand Tossed totals, checked against the build; other crusts adjusted part by part.
 const htRecipe = (code, size) => (versionsOf(code).find(v => v.crust === "HANDTOSS" && v.size === size) ?? versionsOf(code).find(v => v.crust === "HANDTOSS" && v.size === "14")).recipe;
@@ -181,9 +187,9 @@ for (const s of cfg.specialty) {
       tabs.push({ name: "Toppings", parts: scaled.filter(p => p.role === "topping").map(p => ({ ...p, kind: "default" })) });
     } else checks.noEdits.push(`${name} ${v.label}: removing every part would leave ${bad.join(", ") || "a negative share"} below zero; no edits`);
     calculatedNotes.push({ name, version: v.label, kShare: round2(kShare) });
-    return { label: v.label, code: v.code, n, from, method, parts: built.parts, table: built.table, tabs, crustPart: built.parts[0], editTotal: sumPanels([built.parts[0], ...fixed.filter(p => p.role !== "crust"), ...scaled].map(p => p.n)) };
+    return { label: v.label, code: v.code, n, from, method, estimated: v.crust !== "HANDTOSS", crust: v.crust, parts: built.parts, table: built.table, tabs, crustPart: built.parts[0], editTotal: sumPanels([built.parts[0], ...fixed.filter(p => p.role !== "crust"), ...scaled].map(p => p.n)) };
   });
-  items.push({ name, category: "Specialty Pizzas", key: s.code, defaultCode: product(s.code).Tags.DefaultVariant, versions, specialty: true });
+  items.push({ name, category: "Specialty Pizzas", key: s.code, defaultCode: product(s.code).Tags.DefaultVariant, versions, specialty: true, estimate: specialtyEstimate });
 }
 
 // 2c. Sides, chicken, desserts, pasta, sandwiches, salads.
@@ -268,9 +274,11 @@ for (const it of items) {
   const multi = it.versions.length > 1, vid = (v) => `${itemId}-${slug(v.label)}`;
   if (multi) {
     rec.variants = it.versions.map(v => { entries.push({ id: vid(v), kind: "variant", keys: [`${itemId}/variant-source:${v.code}`, `${itemId}/variant:${norm(v.label)}`] });
-      return { id: vid(v), label: v.label, image: "/logo.svg", categories: [it.category], nutrition: panel(v.n), source: source([v.code], {}, nsOf(v)) }; });
+      const slices = sliceCount(v.table, v.crust);
+      return { id: vid(v), label: v.label, image: "/logo.svg", categories: [it.category], nutrition: panel(v.n), ...(slices ? { slices } : {}), ...(v.estimated ? { nutritionEstimated: true, estimateNote: PZ.estimate.crustNote } : {}), source: source([v.code], {}, nsOf(v)) }; });
     rec.defaultVariantId = vid(first);
   }
+  if (it.estimate) rec.estimate = it.estimate;
   if (cfg.app.ingredientEdits) {
     const shared = !multi || it.versions.every(v => v.tabs === it.versions[0].tabs);
     const per = shared ? [{ v: first, c: customization(itemId, first.tabs) }] : it.versions.map(v => ({ v, c: customization(vid(v), v.tabs) }));
@@ -360,6 +368,12 @@ const md = [
   `- Edits on ${editItems} items (${ingredientRecords.length} ingredient records). No bundles (Domino's sells no combo meals; deals are coupons).`, "",
   `## Serving model`, "", cfg.servingModel, "",
   `Pizza versions at store ${cfg.sources.store.id}: ${pizzaVersions.map(v => v.label).join(", ")}. Serving in the guide: ${[...new Set(pizzaVersions.map(v => `${v.label} 1/${den(tableOf(v.crust, v.size))}`))].join(", ")}.`, "",
+  `## Slices`, "", cfg.pizza.slices.rule, "",
+  `Slice counts by version: ${[...new Set(pizzaVersions.map(v => `${v.label} ${sliceCount(tableOf(v.crust, v.size), v.crust) ?? "none"}`))].join(", ")}. A slice is that fraction of the pizza as built, edits included.`, "",
+  `## Estimates the app marks`, "",
+  `- Pizza and Domino™ (custom): each topping counts Domino's 1-topping amount; from ${customEstimate.minToppings} toppings up the app marks the total Estimated: "${customEstimate.note}" A custom build is never matched to a specialty pizza's printed total.`,
+  `- Specialty pizzas: Domino's printed total is exact as built; once a topping is edited the app marks it Estimated: "${specialtyEstimate.note}"`,
+  `- Specialty pizzas on crusts other than Hand Tossed: always Estimated: "${PZ.estimate.crustNote}"`, "",
   `## Pizza shape`, "", cfg.pizza.byoNote, "",
   `- Each version: crust + seasoning (Hand Tossed and Parmesan Stuffed come with Garlic Crust Seasoning, Parmesan Stuffed also Parmesan) + sauce + cheese + toppings, each the guide's serving times the denominator.`,
   `- Sauce: a choice of the five sauces Domino's prints, or none. Cheese: Light / Regular / Extra from the guide's own cheese rows. Toppings: every topping the store offers, at the guide's 1-topping number.`, "",

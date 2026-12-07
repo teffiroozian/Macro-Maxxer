@@ -212,7 +212,23 @@
     "byoDefaultTopping": "P",
     "byoNote": "Domino's prints two cheese amounts: one for a cheese-only pizza and a smaller one for a pizza with toppings, and each topping as it sits on a 1-topping pizza. So a plain cheese pizza is its own item (Cheese Pizza, cheese-only amounts), and ‘Pizza’ is the topped pizza: the topped-pizza cheese, at least one topping, starting with Pepperoni (Domino's 1-topping pizza). A version whose store default already carries a topping (New York Style and Handmade Pan come with provolone) uses the topped-pizza cheese in both.",
     "specialtyRule": "Domino's prints each specialty pizza per serving for Hand Tossed only (S 1/4, M 1/5, L 1/8, XL 1/8 of the pizza). The build from parts uses 1-topping amounts, which Domino's says shrink when toppings are added, so the build is kept only when it agrees with the printed total under the conflict rule (within 10% and 50 cal); otherwise the printed total is kept. Other crusts have no printed total: printed Hand Tossed total of that size, adjusted part by part (crust, seasoning, sauce, cheese, each topping) by the difference between Domino's per-part numbers for the two tables; marked calculated.",
-    "specialtyEdits": "Specialty pizzas: every part can come off. Domino's does not print how much of each topping sits on a multi-topping pizza, so the cheese and toppings share of the card (card less crust, seasoning and sauce) is split in proportion to Domino's 1-topping numbers (calculated). No add-ons or swaps: the 1-topping numbers would overstate a topping added to an already topped pizza."
+    "specialtyEdits": "Specialty pizzas: every part can come off. Domino's does not print how much of each topping sits on a multi-topping pizza, so the cheese and toppings share of the card (card less crust, seasoning and sauce) is split in proportion to Domino's 1-topping numbers (calculated). No add-ons or swaps: the 1-topping numbers would overstate a topping added to an already topped pizza.",
+    "slices": {
+      "rule": "Slices per pizza come from the nutrition guide serving of the crust and size table when it is a real cut: 1/8 (Hand Tossed Medium, Large and X-Large, Handmade Pan, Parmesan Stuffed Crust) and 1/6 (New York Style, which dominos.com describes as \"cut into six big, foldable slices\"). Other servings (Small Hand Tossed and Gluten Free 1/3, Personal 1/2) are portions, not slices, so those versions get no slice count and no slice picker. Crunchy Thin gets none at any size: its own tables print quarters, and its Large shares the Hand Tossed table, so the 1/8 there says nothing about how Thin is cut.",
+      "cuts": [
+        6,
+        8
+      ],
+      "noSliceCrusts": [
+        "THIN"
+      ]
+    },
+    "estimate": {
+      "specialtyNote": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate.",
+      "crustNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
+      "customMinToppings": 4,
+      "customNote": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
+    }
   },
   "specialty": [
     {
