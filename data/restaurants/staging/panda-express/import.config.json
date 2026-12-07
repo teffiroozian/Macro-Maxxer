@@ -26,8 +26,8 @@
     "categoryOrder": [
       "Bowls & Plates",
       "Panda Cub Meal",
-      "Entrées",
-      "Bases",
+      "Entrées · Plate Portion",
+      "Bases · Plate Portion",
       "Appetizers",
       "Soup",
       "Drinks",
@@ -130,5 +130,9 @@
     "Cantonese BBQ Brisket": "New premium entrée on the ordering site (410 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it.",
     "Grilled Mandarin Salmon": "New premium entrée on the ordering site (190 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
   },
-  "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda."
+  "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda.",
+  "portionSections": [
+    "Entrées · Plate Portion",
+    "Bases · Plate Portion"
+  ]
 }

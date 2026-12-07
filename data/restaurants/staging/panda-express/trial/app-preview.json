@@ -18,14 +18,14 @@
         "id": "panda-express-eggplant-tofu",
         "name": "Eggplant Tofu",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 0,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -80,14 +80,14 @@
         "id": "panda-express-super-greens-entree",
         "name": "Super Greens (Entrée)",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 1,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -142,14 +142,14 @@
         "id": "panda-express-black-pepper-chicken",
         "name": "Black Pepper Chicken",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 2,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -204,14 +204,14 @@
         "id": "panda-express-kung-pao-chicken",
         "name": "Kung Pao Chicken",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 3,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -266,14 +266,14 @@
         "id": "panda-express-grilled-teriyaki-chicken",
         "name": "Grilled Teriyaki Chicken",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 4,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -328,14 +328,14 @@
         "id": "panda-express-mushroom-chicken",
         "name": "Mushroom Chicken",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 5,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -390,14 +390,14 @@
         "id": "panda-express-the-original-orange-chicken",
         "name": "The Original Orange Chicken",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 6,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -452,14 +452,14 @@
         "id": "panda-express-honey-sesame-chicken-breast",
         "name": "Honey Sesame Chicken Breast",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 7,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -514,14 +514,14 @@
         "id": "panda-express-string-bean-chicken-breast",
         "name": "String Bean Chicken Breast",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 8,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -576,14 +576,14 @@
         "id": "panda-express-sweetfire-chicken-breast",
         "name": "SweetFire Chicken Breast",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 9,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -638,14 +638,14 @@
         "id": "panda-express-beijing-beef",
         "name": "Beijing Beef",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 10,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -700,14 +700,14 @@
         "id": "panda-express-broccoli-beef",
         "name": "Broccoli Beef",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 11,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -762,14 +762,14 @@
         "id": "panda-express-black-pepper-sirloin-steak",
         "name": "Black Pepper Sirloin Steak",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 12,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -824,14 +824,14 @@
         "id": "panda-express-honey-walnut-shrimp",
         "name": "Honey Walnut Shrimp",
         "image": "/logo.svg",
-        "category": "Entrées",
+        "category": "Entrées · Plate Portion",
         "categories": [
-          "Entrées"
+          "Entrées · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Entrées",
+            "label": "Entrées · Plate Portion",
             "order": 2,
             "itemOrder": 13,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -886,14 +886,14 @@
         "id": "panda-express-chow-mein",
         "name": "Chow Mein",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 14,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -948,14 +948,14 @@
         "id": "panda-express-chow-fun",
         "name": "Chow Fun",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 15,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1010,14 +1010,14 @@
         "id": "panda-express-fried-rice",
         "name": "Fried Rice",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 16,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1072,14 +1072,14 @@
         "id": "panda-express-white-steamed-rice",
         "name": "White Steamed Rice",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 17,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1134,14 +1134,14 @@
         "id": "panda-express-quinoa-fried-rice",
         "name": "Quinoa Fried Rice",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 18,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1196,14 +1196,14 @@
         "id": "panda-express-super-greens",
         "name": "Super Greens",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 19,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1258,14 +1258,14 @@
         "id": "panda-express-chow-mein-half",
         "name": "Chow Mein (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 20,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1322,14 +1322,14 @@
         "id": "panda-express-chow-fun-half",
         "name": "Chow Fun (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 21,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1386,14 +1386,14 @@
         "id": "panda-express-fried-rice-half",
         "name": "Fried Rice (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 22,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1450,14 +1450,14 @@
         "id": "panda-express-white-steamed-rice-half",
         "name": "White Steamed Rice (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 23,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1514,14 +1514,14 @@
         "id": "panda-express-quinoa-fried-rice-half",
         "name": "Quinoa Fried Rice (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 24,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -1578,14 +1578,14 @@
         "id": "panda-express-super-greens-half",
         "name": "Super Greens (half)",
         "image": "/logo.svg",
-        "category": "Bases",
+        "category": "Bases · Plate Portion",
         "categories": [
-          "Bases"
+          "Bases · Plate Portion"
         ],
         "servingType": "single",
         "navigationCategories": [
           {
-            "label": "Bases",
+            "label": "Bases · Plate Portion",
             "order": 3,
             "itemOrder": 25,
             "sourceUrl": "https://www.pandaexpress.com/menu",
@@ -9448,8 +9448,8 @@
     "categoryOrder": [
       "Bowls & Plates",
       "Panda Cub Meal",
-      "Entrées",
-      "Bases",
+      "Entrées · Plate Portion",
+      "Bases · Plate Portion",
       "Appetizers",
       "Soup",
       "Drinks",
@@ -9465,7 +9465,7 @@
         "kind": "item",
         "keys": [
           "src:eggplant-tofu",
-          "name:entrees/eggplant tofu"
+          "name:entrees plate portion/eggplant tofu"
         ]
       },
       {
@@ -9473,7 +9473,7 @@
         "kind": "item",
         "keys": [
           "src:super-greens-entree",
-          "name:entrees/super greens entree"
+          "name:entrees plate portion/super greens entree"
         ]
       },
       {
@@ -9481,7 +9481,7 @@
         "kind": "item",
         "keys": [
           "src:black-pepper-chicken",
-          "name:entrees/black pepper chicken"
+          "name:entrees plate portion/black pepper chicken"
         ]
       },
       {
@@ -9489,7 +9489,7 @@
         "kind": "item",
         "keys": [
           "src:kung-pao-chicken",
-          "name:entrees/kung pao chicken"
+          "name:entrees plate portion/kung pao chicken"
         ]
       },
       {
@@ -9497,7 +9497,7 @@
         "kind": "item",
         "keys": [
           "src:grilled-teriyaki-chicken",
-          "name:entrees/grilled teriyaki chicken"
+          "name:entrees plate portion/grilled teriyaki chicken"
         ]
       },
       {
@@ -9505,7 +9505,7 @@
         "kind": "item",
         "keys": [
           "src:mushroom-chicken",
-          "name:entrees/mushroom chicken"
+          "name:entrees plate portion/mushroom chicken"
         ]
       },
       {
@@ -9513,7 +9513,7 @@
         "kind": "item",
         "keys": [
           "src:the-original-orange-chicken",
-          "name:entrees/the original orange chicken"
+          "name:entrees plate portion/the original orange chicken"
         ]
       },
       {
@@ -9521,7 +9521,7 @@
         "kind": "item",
         "keys": [
           "src:honey-sesame-chicken-breast",
-          "name:entrees/honey sesame chicken breast"
+          "name:entrees plate portion/honey sesame chicken breast"
         ]
       },
       {
@@ -9529,7 +9529,7 @@
         "kind": "item",
         "keys": [
           "src:string-bean-chicken-breast",
-          "name:entrees/string bean chicken breast"
+          "name:entrees plate portion/string bean chicken breast"
         ]
       },
       {
@@ -9537,7 +9537,7 @@
         "kind": "item",
         "keys": [
           "src:sweetfire-chicken-breast",
-          "name:entrees/sweetfire chicken breast"
+          "name:entrees plate portion/sweetfire chicken breast"
         ]
       },
       {
@@ -9545,7 +9545,7 @@
         "kind": "item",
         "keys": [
           "src:beijing-beef",
-          "name:entrees/beijing beef"
+          "name:entrees plate portion/beijing beef"
         ]
       },
       {
@@ -9553,7 +9553,7 @@
         "kind": "item",
         "keys": [
           "src:broccoli-beef",
-          "name:entrees/broccoli beef"
+          "name:entrees plate portion/broccoli beef"
         ]
       },
       {
@@ -9561,7 +9561,7 @@
         "kind": "item",
         "keys": [
           "src:black-pepper-sirloin-steak",
-          "name:entrees/black pepper sirloin steak"
+          "name:entrees plate portion/black pepper sirloin steak"
         ]
       },
       {
@@ -9569,7 +9569,7 @@
         "kind": "item",
         "keys": [
           "src:honey-walnut-shrimp",
-          "name:entrees/honey walnut shrimp"
+          "name:entrees plate portion/honey walnut shrimp"
         ]
       },
       {
@@ -9577,7 +9577,7 @@
         "kind": "item",
         "keys": [
           "src:chow-mein",
-          "name:bases/chow mein"
+          "name:bases plate portion/chow mein"
         ]
       },
       {
@@ -9585,7 +9585,7 @@
         "kind": "item",
         "keys": [
           "src:chow-fun",
-          "name:bases/chow fun"
+          "name:bases plate portion/chow fun"
         ]
       },
       {
@@ -9593,7 +9593,7 @@
         "kind": "item",
         "keys": [
           "src:fried-rice",
-          "name:bases/fried rice"
+          "name:bases plate portion/fried rice"
         ]
       },
       {
@@ -9601,7 +9601,7 @@
         "kind": "item",
         "keys": [
           "src:white-steamed-rice",
-          "name:bases/white steamed rice"
+          "name:bases plate portion/white steamed rice"
         ]
       },
       {
@@ -9609,7 +9609,7 @@
         "kind": "item",
         "keys": [
           "src:quinoa-fried-rice",
-          "name:bases/quinoa fried rice"
+          "name:bases plate portion/quinoa fried rice"
         ]
       },
       {
@@ -9617,7 +9617,7 @@
         "kind": "item",
         "keys": [
           "src:super-greens",
-          "name:bases/super greens"
+          "name:bases plate portion/super greens"
         ]
       },
       {
@@ -9625,7 +9625,7 @@
         "kind": "item",
         "keys": [
           "src:chow-mein-half",
-          "name:bases/chow mein half"
+          "name:bases plate portion/chow mein half"
         ]
       },
       {
@@ -9633,7 +9633,7 @@
         "kind": "item",
         "keys": [
           "src:chow-fun-half",
-          "name:bases/chow fun half"
+          "name:bases plate portion/chow fun half"
         ]
       },
       {
@@ -9641,7 +9641,7 @@
         "kind": "item",
         "keys": [
           "src:fried-rice-half",
-          "name:bases/fried rice half"
+          "name:bases plate portion/fried rice half"
         ]
       },
       {
@@ -9649,7 +9649,7 @@
         "kind": "item",
         "keys": [
           "src:white-steamed-rice-half",
-          "name:bases/white steamed rice half"
+          "name:bases plate portion/white steamed rice half"
         ]
       },
       {
@@ -9657,7 +9657,7 @@
         "kind": "item",
         "keys": [
           "src:quinoa-fried-rice-half",
-          "name:bases/quinoa fried rice half"
+          "name:bases plate portion/quinoa fried rice half"
         ]
       },
       {
@@ -9665,7 +9665,7 @@
         "kind": "item",
         "keys": [
           "src:super-greens-half",
-          "name:bases/super greens half"
+          "name:bases plate portion/super greens half"
         ]
       },
       {
@@ -10656,7 +10656,7 @@
       }
     ]
   },
-  "reviewSha256": "8195517a9b6cc007ce6501317fb0127b2d48de1ef28a8bedb58490cf8ff6f1f0",
+  "reviewSha256": "bff944df2fd519352916fe5dda29ae385c2f37ee754bb2d0cf2e7ca2470b04ab",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",

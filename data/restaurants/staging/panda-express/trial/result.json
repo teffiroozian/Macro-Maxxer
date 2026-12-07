@@ -1,6 +1,6 @@
 {
   "restaurant": "panda-express",
-  "generatedAt": "2026-12-07T22:55:10.619Z",
+  "generatedAt": "2026-12-07T23:26:14.419Z",
   "evidenceRetrievedAt": {
     "nutrition": "2026-11-26T00:13:22Z",
     "order": "2026-11-26T00:15:40Z"
@@ -230,7 +230,7 @@
   "items": [
     {
       "name": "Eggplant Tofu",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.1",
       "variants": [
@@ -305,7 +305,7 @@
     },
     {
       "name": "Super Greens (Entrée)",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "3.5",
       "variants": [
@@ -380,7 +380,7 @@
     },
     {
       "name": "Black Pepper Chicken",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.3",
       "variants": [
@@ -455,7 +455,7 @@
     },
     {
       "name": "Kung Pao Chicken",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.7",
       "variants": [
@@ -530,7 +530,7 @@
     },
     {
       "name": "Grilled Teriyaki Chicken",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.1",
       "variants": [
@@ -605,7 +605,7 @@
     },
     {
       "name": "Mushroom Chicken",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "5.7",
       "variants": [
@@ -680,7 +680,7 @@
     },
     {
       "name": "The Original Orange Chicken",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.2",
       "variants": [
@@ -755,7 +755,7 @@
     },
     {
       "name": "Honey Sesame Chicken Breast",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.2",
       "variants": [
@@ -830,7 +830,7 @@
     },
     {
       "name": "String Bean Chicken Breast",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "5.6",
       "variants": [
@@ -905,7 +905,7 @@
     },
     {
       "name": "SweetFire Chicken Breast",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "5.8",
       "variants": [
@@ -980,7 +980,7 @@
     },
     {
       "name": "Beijing Beef",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "5.6",
       "variants": [
@@ -1055,7 +1055,7 @@
     },
     {
       "name": "Broccoli Beef",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "6.3",
       "variants": [
@@ -1130,7 +1130,7 @@
     },
     {
       "name": "Black Pepper Sirloin Steak",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "5.9",
       "variants": [
@@ -1205,7 +1205,7 @@
     },
     {
       "name": "Honey Walnut Shrimp",
-      "category": "Entrées",
+      "category": "Entrées · Plate Portion",
       "hidden": false,
       "portion": "4.4",
       "variants": [
@@ -1280,7 +1280,7 @@
     },
     {
       "name": "Chow Mein",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "12",
       "variants": [
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "Chow Fun",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "12",
       "variants": [
@@ -1430,7 +1430,7 @@
     },
     {
       "name": "Fried Rice",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "12",
       "variants": [
@@ -1505,7 +1505,7 @@
     },
     {
       "name": "White Steamed Rice",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "12",
       "variants": [
@@ -1580,7 +1580,7 @@
     },
     {
       "name": "Quinoa Fried Rice",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "12",
       "variants": [
@@ -1655,7 +1655,7 @@
     },
     {
       "name": "Super Greens",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": false,
       "portion": "10",
       "variants": [
@@ -1730,7 +1730,7 @@
     },
     {
       "name": "Chow Mein (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {
@@ -1804,7 +1804,7 @@
     },
     {
       "name": "Chow Fun (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {
@@ -1878,7 +1878,7 @@
     },
     {
       "name": "Fried Rice (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {
@@ -1952,7 +1952,7 @@
     },
     {
       "name": "White Steamed Rice (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {
@@ -2026,7 +2026,7 @@
     },
     {
       "name": "Quinoa Fried Rice (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {
@@ -2100,7 +2100,7 @@
     },
     {
       "name": "Super Greens (half)",
-      "category": "Bases",
+      "category": "Bases · Plate Portion",
       "hidden": true,
       "variants": [
         {

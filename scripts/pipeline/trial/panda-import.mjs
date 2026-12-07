@@ -24,6 +24,8 @@ const nutEv = read("nutrition"), orderEv = read("order");
 const SITE = cfg.app.storeUrl;
 const clean = (s) => s.replace(/[®™]/g, "").replace(/\*+/g, "").trim();
 const key = (s) => norm(clean(String(s)).replace(/['’]/g, ""));
+// Entrées and bases are Panda's bowl/plate portion; the section name says so (à la carte sizes are not published).
+const [ENTREES, BASES] = cfg.portionSections;
 const display = (raw) => cfg.names[clean(raw)] ?? clean(raw);
 
 // ---- 0. Table rows. A '<1' cell counts as 0 (cellNumber); anything else unprinted is null.
@@ -41,12 +43,12 @@ const take = (r) => { used.add(r.id); return { n: panelOf(r), from: `nutrition t
 const items = [];
 const add = (it) => { items.push(it); return it; };
 const single = (name, category, t, extra = {}) => add({ name, category, variants: [{ label: name, ...t }], ...extra });
-const entrees = cfg.entreeSections.flatMap(s => rowsIn(s)).map(r => single(display(r.name), "Entrées", take(r), { portion: r.values.portion }));
-const bases = rowsIn("Base").map(r => single(display(r.name), "Bases", take(r), { portion: r.values.portion }));
+const entrees = cfg.entreeSections.flatMap(s => rowsIn(s)).map(r => single(display(r.name), ENTREES, take(r), { portion: r.values.portion }));
+const bases = rowsIn("Base").map(r => single(display(r.name), BASES, take(r), { portion: r.values.portion }));
 const byKey = new Map();
 for (const it of items) byKey.set(key(it.name), it);
 // Half of a base (Half and Half): calculated, never sold alone.
-const halves = bases.map(b => add({ name: `${b.name} (half)`, category: "Bases", hidden: true, of: b,
+const halves = bases.map(b => add({ name: `${b.name} (half)`, category: BASES, hidden: true, of: b,
   variants: [{ label: `${b.name} (half)`, n: scale(b.variants[0].n, 0.5), from: `calculated: half of ${b.variants[0].from}` }] }));
 for (const r of rowsIn("Appetizers")) single(display(r.name), "Appetizers", take(r), { portion: r.values.portion });
 // Soup: one item, Cup and Bowl.
