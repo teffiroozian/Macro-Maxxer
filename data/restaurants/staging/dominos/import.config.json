@@ -67,6 +67,7 @@
       "Oven-Baked Pastas",
       "Oven-Baked Sandwiches",
       "Salads",
+      "Drinks",
       "Extras"
     ],
     "showPartial": false,
@@ -694,12 +695,6 @@
     "F_SIDRED"
   ],
   "leftOutProducts": {
-    "F_COKE": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
-    "F_DIET": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
-    "F_ORAN": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
-    "F_SPRITE": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
-    "F_WATER": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
-    "F_FPUNCH": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number",
     "F_SIDPAR": "Parmesan Cheese Packets: free packets, no number in the guide",
     "F_SIDRED": "Red Pepper Packets: free packets, no number in the guide",
     "F_STJUDE": "St. Jude donation, not food"
@@ -748,6 +743,56 @@
     {
       "match": "^(12\" Medium New York Style|14\" Large New York Style|16\" Extra Large New York Style|12\" Medium Pan|Personal Domino™) Pizza\\|CHEESE ONLY PIZZAS?\\|",
       "why": "cheese-only amounts for a crust whose store default already carries provolone (New York Style, Handmade Pan, Domino™): even its plain pizza is a pizza with a topping, so the topped-pizza cheese rows are used (for New York Style the two tables are identical)"
+    }
+  ],
+  "packagedDrinks": [
+    {
+      "code": "F_COKE",
+      "ref": "coca-cola-original",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_DIET",
+      "ref": "diet-coke",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_ORAN",
+      "ref": "fanta-orange",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_SPRITE",
+      "ref": "sprite",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_WATER",
+      "ref": "dasani",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_FPUNCH",
+      "ref": "minute-maid-fruit-punch",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
     }
   ]
 }

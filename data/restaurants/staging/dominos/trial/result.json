@@ -1,6 +1,6 @@
 {
   "restaurant": "dominos",
-  "generatedAt": "2026-12-07T22:07:21.284Z",
+  "generatedAt": "2026-12-07T22:22:18.826Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-07T19:40:33.099Z",
     "store": "2026-12-07T19:40:34.376Z"
@@ -22,12 +22,12 @@
     }
   ],
   "score": {
-    "full": 214,
+    "full": 225,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 59,
-    "sizes": 214,
+    "items": 65,
+    "sizes": 225,
     "ingredientRecords": 1525,
     "itemsWithEdits": 34
   },
@@ -2344,36 +2344,6 @@
     }
   ],
   "storeLeftOut": [
-    {
-      "code": "F_COKE",
-      "name": "Coke®",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
-    {
-      "code": "F_DIET",
-      "name": "Diet Coke®",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
-    {
-      "code": "F_ORAN",
-      "name": "Fanta® Orange",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
-    {
-      "code": "F_SPRITE",
-      "name": "Sprite®",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
-    {
-      "code": "F_WATER",
-      "name": "Dasani® Bottle Water",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
-    {
-      "code": "F_FPUNCH",
-      "name": "Minute Maid® Fruit Punch",
-      "why": "Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number"
-    },
     {
       "code": "F_SIDPAR",
       "name": "Parmesan Cheese Packets",
@@ -17953,6 +17923,724 @@
               "level": "L1",
               "method": "published",
               "source": "PDF \"Marzetti Balsamic Vinaigrette Dressing\" (higher of Marzetti Balsamic Vinaigrette Dressing 130 / Ken's Lite Balsamic with Olive Oil 100)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coke®",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "20BCOKE",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "2LCOKE",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 811.54,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 219.79,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 253.61,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 219.79,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Diet Coke®",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "20BDCOKE",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 66.67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "2LDCOKE",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 225.43,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fanta® Orange",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "20BORNG",
+          "completeness": "full",
+          "missing": [
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "fiber"
+          ],
+          "from": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 270,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 74,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 73,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "2LMMORANGE",
+          "completeness": "full",
+          "missing": [
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "fiber"
+          ],
+          "from": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 912.98,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 250.22,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 270.51,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 246.84,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sprite®",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "20BSPRITE",
+          "completeness": "full",
+          "missing": [
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "fiber"
+          ],
+          "from": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 233.33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 63.33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 108.33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 63.33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "2LSPRITE",
+          "completeness": "full",
+          "missing": [
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "fiber"
+          ],
+          "from": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 788.99,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 214.16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 366.32,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 214.16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dasani® Bottle Water",
+      "category": "Drinks",
+      "variants": [
+        {
+          "storeCode": "BOTTLWATER",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Minute Maid® Fruit Punch",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "D20BFPN",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 275,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 75,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 72.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "D2LBFPN",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 929.89,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 253.61,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 676.28,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 245.15,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
             }
           }
         }

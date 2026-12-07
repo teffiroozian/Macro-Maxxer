@@ -4,7 +4,7 @@ Nutrition from "Domino's Nutrition Guide, October 2026" (NutritionGuide_October 
 
 ## Score
 
-- 59 menu items in 214 versions (sizes and crusts): 214 full panel, 0 partial, 0 calories only, 0 none.
+- 65 menu items in 225 versions (sizes and crusts): 225 full panel, 0 partial, 0 calories only, 0 none.
   - Build Your Pizza: 2 items, 22 versions
   - Build Your Own Domino™: 1 items, 1 versions
   - Specialty Pizzas: 12 items, 132 versions
@@ -14,6 +14,7 @@ Nutrition from "Domino's Nutrition Guide, October 2026" (NutritionGuide_October 
   - Oven-Baked Pastas: 3 items, 3 versions
   - Oven-Baked Sandwiches: 5 items, 5 versions
   - Salads: 2 items, 2 versions
+  - Drinks: 6 items, 11 versions
   - Extras: 12 items, 12 versions
 - Edits on 34 items (1525 ingredient records). No bundles (Domino's sells no combo meals; deals are coupons).
 
@@ -165,14 +166,24 @@ Domino's prints two cheese amounts: one for a cheese-only pizza and a smaller on
 - Pieces: wings per 4, boneless per 3, Loaded Chicken per 8, bread bites per 4, stuffed cheesy bread and brownie per piece, sandwiches per half, all scaled to the pieces sold. Lava cake trios are the sum of the cakes in them.
 - Examples (shown = label rounding): Large Hand Tossed Cheese Pizza 2280; Large Hand Tossed Pizza with Pepperoni 2360; Medium Hand Tossed Cheese Pizza 1600.
 
+## Drinks
+
+Domino's prints no drink numbers (its guide points to the package label). Each drink is the maker's own label from data/packaged-drinks.json (shared by every restaurant that resells the same bottle), sized to what store 1100 sells: the whole bottle. A label printed for that bottle is used as printed; otherwise it is scaled by volume (calculated).
+
+- Coke® 20 oz bottle: 240 cal (published; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
+- Coke® 2-liter bottle: 811.54 cal (calculated; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
+- Diet Coke® 20 oz bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
+- Diet Coke® 2-liter bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
+- Fanta® Orange 20 oz bottle: 270 cal (published; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
+- Fanta® Orange 2-liter bottle: 912.98 cal (calculated; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
+- Sprite® 20 oz bottle: 233.33 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
+- Sprite® 2-liter bottle: 788.99 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
+- Dasani® Bottle Water 20 oz bottle: 0 cal (published; The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/dasani/purified-water, read 2026-12-07)
+- Minute Maid® Fruit Punch 20 oz bottle: 275 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
+- Minute Maid® Fruit Punch 2-liter bottle: 929.89 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
+
 ## Left out
 
-- Coke® (F_COKE): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
-- Diet Coke® (F_DIET): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
-- Fanta® Orange (F_ORAN): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
-- Sprite® (F_SPRITE): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
-- Dasani® Bottle Water (F_WATER): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
-- Minute Maid® Fruit Punch (F_FPUNCH): Drinks: the guide says drink nutrition is on the package label; Domino's publishes no number
 - Parmesan Cheese Packets (F_SIDPAR): Parmesan Cheese Packets: free packets, no number in the guide
 - Red Pepper Packets (F_SIDRED): Red Pepper Packets: free packets, no number in the guide
 - St. Jude Donation (F_STJUDE): St. Jude donation, not food
@@ -192,7 +203,7 @@ Domino's prints two cheese amounts: one for a cheese-only pizza and a smaller on
 - **Specialty pizza edits** (L1): Specialty pizzas: every part can come off. Domino's does not print how much of each topping sits on a multi-topping pizza, so the cheese and toppings share of the card (card less crust, seasoning and sauce) is split in proportion to Domino's 1-topping numbers (calculated). No add-ons or swaps: the 1-topping numbers would overstate a topping added to an already topped pizza.
 - **Toppings beyond the first** (L1): Domino's prints each topping as on a 1-topping pizza and says more toppings change the numbers: each added topping uses its 1-topping number (can read a little high)
 - **Light / Extra toppings and sauce** (L3): Domino's prints Light and Extra for cheese only: no Light/Extra for toppings or sauce
-- **Drinks** (L3): Domino's publishes no drink numbers (the guide points to the package label): left out
+- **Drinks** (L1): Domino's publishes no drink numbers (the guide points to the package label): the maker's label from the shared packaged-drinks reference; 2-liter bottles are the label scaled to the whole bottle (calculated)
 - **Per-slice logging** (L2): items are whole pizzas: the guide prints servings (1/3 to 1/8 of a pizza), not slices, and Domino's publishes no slice count
 - **Pieces not a multiple of the printed serving** (L1): Loaded Chicken – Crispy Bacon & Tomato: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Classic Hot Buffalo: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Spicy Jalapeno - Pineapple: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Sweet BBQ Bacon: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Boneless Chicken (8-Piece): the guide prints 3 pieces, Domino's sells 8 pieces: 2.67 x the serving; Boneless Chicken (16-Piece): the guide prints 3 pieces, Domino's sells 16 pieces: 5.33 x the serving; Boneless Chicken (32-Piece): the guide prints 3 pieces, Domino's sells 32 pieces: 10.67 x the serving
 

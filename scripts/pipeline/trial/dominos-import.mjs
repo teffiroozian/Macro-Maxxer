@@ -11,6 +11,7 @@
 //
 // Shape: one item = one whole pizza (servings x their denominator); sizes and crusts are versions (config.servingModel).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { drinkVersions } from "./packaged-drinks.mjs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
@@ -230,11 +231,21 @@ for (const [pc, cup] of Object.entries(cfg.cupProducts)) { const r = cupRow(cup)
 for (const k of Object.keys(cfg.dressings).filter(k => k !== "rule")) { const d = dressing(k), pc = cfg.dressings[k].product;
   items.push({ name: product(pc).Name, category: "Extras", key: pc, versions: [{ label: product(pc).Name, code: product(pc).Variants[0], n: d.n, from: d.from, method: "published", tabs: [] }] }); }
 
+// 2d. Drinks: Domino's prints none (its guide points to the label), so the maker's label from the shared
+// packaged-drinks reference, sized to the bottle the store sells (the whole bottle).
+const drinkNotes = [];
+for (const d of cfg.packagedDrinks ?? []) {
+  const p = product(d.code);
+  const versions = drinkVersions(d, p.Variants, (code) => M.Variants[code].SizeCode, (code, x) => x.container.label);
+  items.push({ name: p.Name, category: "Drinks", key: d.code, defaultCode: p.Variants[0], versions });
+  for (const v of versions) drinkNotes.push(`${p.Name} ${v.label}: ${round2(v.n.calories)} cal (${v.method}; ${v.from}; ${v.url}, read ${v.retrievedAt})`);
+}
+
 // ---- 3. App format (ImportedRestaurant).
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
-const nsOf = (v) => ({ method: v.method, url: pdfEv.url, linkedFrom: pdfEv.linkedFrom, retrievedAt: pdfEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: "store menu product code + config row map" });
+const nsOf = (v) => ({ method: v.method, url: v.url ?? pdfEv.url, linkedFrom: v.url ? "packaged-drinks reference (maker's label)" : pdfEv.linkedFrom, retrievedAt: v.retrievedAt ?? pdfEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: "store menu product code + config row map" });
 const menuItems = [], ingredientRecords = [], ingredientIds = new Set(), entries = [], editRules = {}, resultItems = [];
 const expected = new Map();
 let editItems = 0;
@@ -327,7 +338,7 @@ gaps.push({ name: "Specialty pizzas on crusts other than Hand Tossed", reasons: 
 gaps.push({ name: "Specialty pizza edits", reasons: [cfg.pizza.specialtyEdits], level: 1 });
 gaps.push({ name: "Toppings beyond the first", reasons: ["Domino's prints each topping as on a 1-topping pizza and says more toppings change the numbers: each added topping uses its 1-topping number (can read a little high)"], level: 1 });
 gaps.push({ name: "Light / Extra toppings and sauce", reasons: ["Domino's prints Light and Extra for cheese only: no Light/Extra for toppings or sauce"], level: 3 });
-gaps.push({ name: "Drinks", reasons: ["Domino's publishes no drink numbers (the guide points to the package label): left out"], level: 3 });
+gaps.push({ name: "Drinks", reasons: ["Domino's publishes no drink numbers (the guide points to the package label): the maker's label from the shared packaged-drinks reference; 2-liter bottles are the label scaled to the whole bottle (calculated)"], level: 1 });
 gaps.push({ name: "Per-slice logging", reasons: ["items are whole pizzas: the guide prints servings (1/3 to 1/8 of a pizza), not slices, and Domino's publishes no slice count"], level: 2 });
 gaps.push({ name: "Pieces not a multiple of the printed serving", reasons: scaledNotes, level: 1 });
 
@@ -395,6 +406,8 @@ const md = [
   ...scaledNotes.map(x => `- ${x} (calculated).`),
   `- Pieces: wings per 4, boneless per 3, Loaded Chicken per 8, bread bites per 4, stuffed cheesy bread and brownie per piece, sandwiches per half, all scaled to the pieces sold. Lava cake trios are the sum of the cakes in them.`,
   `- Examples (shown = label rounding): Large Hand Tossed Cheese Pizza ${shown("Cheese Pizza", "Hand Tossed · Large 14\"")}; Large Hand Tossed Pizza with Pepperoni ${shown("Pizza", "Hand Tossed · Large 14\"")}; Medium Hand Tossed Cheese Pizza ${shown("Cheese Pizza", "Hand Tossed · Medium 12\"")}.`, "",
+  `## Drinks`, "", `Domino's prints no drink numbers (its guide points to the package label). Each drink is the maker's own label from data/packaged-drinks.json (shared by every restaurant that resells the same bottle), sized to what store ${cfg.sources.store.id} sells: the whole bottle. A label printed for that bottle is used as printed; otherwise it is scaled by volume (calculated).`, "",
+  ...drinkNotes.map(x => `- ${x}`), "",
   `## Left out`, "",
   ...storeLeftOut.map(x => `- ${x.name} (${x.code}): ${x.why}`),
   ...Object.entries(pdfOnly.reduce((a, p) => { (a[p.why] ??= []).push(p); return a; }, {})).map(([why, ps]) => `- ${ps.length} guide rows — ${why}: ${[...new Set(ps.map(p => p.table === SIDES ? p.name : p.table))].slice(0, 12).join("; ")}`), "",
