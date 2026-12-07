@@ -101,6 +101,20 @@ export type ItemVariant = {
   canonicalItemId?: string;
   // Parent-variant -> ingredient nutrition selected by an official source tag.
   ingredientNutritionContexts?: IngredientNutritionContexts;
+  // A pizza cut into this many slices (from the restaurant's own serving). No slice picker without it.
+  slices?: number;
+  // This version's numbers are worked out, not printed (a specialty pizza on another crust).
+  nutritionEstimated?: boolean;
+  estimateNote?: string;
+};
+
+// When an item's total becomes our estimate: once edited (a specialty pizza sharing a printed total),
+// or from a number of toppings up (a custom pizza counting each topping's 1-topping amount).
+export type MenuItemEstimate = {
+  whenEdited?: boolean;
+  minToppings?: number;
+  toppingTab?: string;
+  note: string;
 };
 
 // group of extra items that can be added to a menu item
@@ -307,6 +321,7 @@ export type BundleConfig = { slots: BundleSlot[] };
 
 export type MenuItem = {
   bundle?: BundleConfig;
+  estimate?: MenuItemEstimate;
   portionScope?: "individual" | "shareable";
   navigationCategories?: NavigationCategory[];
   importClassification?: ImportClassification;

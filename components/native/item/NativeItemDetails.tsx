@@ -24,6 +24,8 @@ import NativeNutritionFactsSheet from "./NativeNutritionFactsSheet";
 import NativeOrderIsland, { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
 import { byLayer } from "./ingredientLayers";
 import NativeSectionCard from "./NativeSectionCard";
+import NativeSlicePicker, { EstimateNote, WholePizzaButton } from "./NativeSlicePicker";
+import { scaleNutrition, slicesLabel, type EstimateState } from "@/lib/pizzaPortions";
 import NativeVariantRail from "./NativeVariantRail";
 import {
   buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, ingredientResets, toMacros,
@@ -71,6 +73,9 @@ export type NativeItemDetailsProps = {
   nutrition: Nutrition;
   quantity: number;
   onQuantityChange: (next: number) => void;
+  // A pizza cut into slices: how many of them (picked = of is the whole pizza).
+  slices?: { of: number; picked: number; onPick: (slices: number) => void };
+  estimate?: EstimateState;
   isEditing: boolean;
   combo: NativeItemComboState;
   ingredientCounts: Record<string, number>;
@@ -271,6 +276,15 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
       node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} label={optionsLabel} compare={compareOptions} />,
     });
   }
+  const slices = p.slices;
+  const partial = slices && slices.picked < slices.of ? { slices: slices.picked, of: slices.of } : undefined;
+  if (slices) {
+    sections.push({
+      key: "portion", title: "How much?",
+      action: <WholePizzaButton on={!partial} onClick={() => slices.onPick(slices.of)} />,
+      node: <NativeSlicePicker of={slices.of} picked={slices.picked} onPick={(n) => slices.onPick(Math.min(slices.of, Math.max(1, n)))} />,
+    });
+  }
   if (combo.eligible) {
     // Side and drink open inside the same card once the combo is picked.
     sections.push({ key: "meal", title: "Combo Option", node: (
@@ -300,6 +314,9 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   if (pageExtras.length) {
     sections.push({ key: "dip", title: pageExtrasTitle, node: <NativeExtrasPanel title={pageExtrasTitle} groups={pageExtras} handlers={handlers} /> });
   }
+  // Nutrition Facts follow the slices picked: that share of the pizza as built.
+  const factsNutrition = partial ? scaleNutrition(p.nutrition, partial.slices / partial.of) : p.nutrition;
+  const factsSubtitle = partial ? [subtitle, `${partial.slices} of ${partial.of} slices`].filter(Boolean).join(" · ") : subtitle;
   const openFacts = () => { factsTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setFactsOpen(true); };
   const scorable = canScoreProtein(perItemCoverage);
   const proteinScore = scorable ? getProteinPer100Calories(perItem.protein, perItem.calories) : undefined;
@@ -320,21 +337,23 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
           combo={comboHero}
           restaurantName={p.restaurantName} restaurantLogo={logo} editing={p.isEditing} macros={perItem} proteinScore={proteinScore}
         />
+        {p.estimate?.estimated ? <EstimateNote note={p.estimate.note} /> : null}
         {sections.map((section, index) => (
           <NativeSectionCard key={section.key} step={index + 1} title={section.title} aside={section.aside} action={section.action} sub={section.sub}
             collapsible>{section.node}</NativeSectionCard>
         ))}
         <NativeSectionCard step={sections.length + 1} title="Nutrition Facts" collapsible>
-          <NativeFactsCard nutrition={p.nutrition} onOpen={openFacts} />
+          <NativeFactsCard nutrition={factsNutrition} onOpen={openFacts} />
         </NativeSectionCard>
       </div>
       <NativeOrderIsland
         perItem={perItem} coverage={perItemCoverage} quantity={p.quantity}
         onQuantityChange={(next) => p.onQuantityChange(Math.min(MAX_ORDER_QUANTITY, Math.max(1, next)))}
-        label={p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit} onRemove={p.onRemove}
+        portion={partial} estimated={p.estimate?.estimated}
+        label={partial ? `${p.isEditing ? "Update" : "Add"} ${slicesLabel(partial.slices)}` : p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit} onRemove={p.onRemove}
       />
       <NativeCustomizePage open={customizeOpen} title={title} groups={customizeGroups} handlers={handlers} onClose={closeCustomize} initialTab={customizeTab} fixed={fixedParts} />
-      <NativeNutritionFactsSheet open={factsOpen} onClose={closeFacts} nutrition={p.nutrition} title={title} subtitle={subtitle} />
+      <NativeNutritionFactsSheet open={factsOpen} onClose={closeFacts} nutrition={factsNutrition} title={title} subtitle={factsSubtitle} />
     </div>
   );
 }

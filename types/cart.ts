@@ -71,8 +71,12 @@ export type CartCustomization = {
   nutritionSnapshot?: Nutrition;
 };
 
+// Part of a pizza: nutritionPerItem is already this share of the whole.
+export type CartSlicePortion = { slices: number; of: number };
+
 export type StandardCartSelection = {
   nutritionEstimated?: boolean;
+  portion?: CartSlicePortion;
   type: "standard";
   variantId?: string;
   variantLabel?: string;

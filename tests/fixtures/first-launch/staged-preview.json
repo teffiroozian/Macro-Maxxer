@@ -388810,6 +388810,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -388861,6 +388862,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -388912,6 +388914,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -388963,6 +388966,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389116,6 +389120,7 @@
                   "fiber": 6,
                   "sugars": 12
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389167,6 +389172,7 @@
                   "fiber": 12,
                   "sugars": 18
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389218,6 +389224,7 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389860,6 +389867,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389911,6 +389919,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -389962,6 +389971,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -390013,6 +390023,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -390166,6 +390177,7 @@
                   "fiber": 6,
                   "sugars": 12
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -390217,6 +390229,7 @@
                   "fiber": 12,
                   "sugars": 18
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -390268,6 +390281,7 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -390353,6 +390367,11 @@
               }
             ],
             "defaultVariantId": "dominos-pizza-hand-tossed-large-14",
+            "estimate": {
+              "minToppings": 4,
+              "toppingTab": "Toppings",
+              "note": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
+            },
             "customizationByVariantId": {
               "dominos-pizza-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -391179,6 +391198,11 @@
                 }
               }
             },
+            "estimate": {
+              "minToppings": 4,
+              "toppingTab": "Toppings",
+              "note": "Domino’s lists toppings as on a 1-topping pizza, so heavily topped pizzas may come in lower."
+            },
             "customization": {
               "ingredientCategories": [
                 {
@@ -391381,6 +391405,7 @@
                   "fiber": 5,
                   "sugars": 50
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391432,6 +391457,7 @@
                   "fiber": 8,
                   "sugars": 72
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391483,6 +391509,9 @@
                   "fiber": 5,
                   "sugars": 50
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391534,6 +391563,9 @@
                   "fiber": 5,
                   "sugars": 50
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391585,6 +391617,8 @@
                   "fiber": 1,
                   "sugars": 50
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391636,6 +391670,8 @@
                   "fiber": 0,
                   "sugars": 64
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391687,6 +391723,9 @@
                   "fiber": 3,
                   "sugars": 48
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391738,6 +391777,9 @@
                   "fiber": 6,
                   "sugars": 84
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391789,6 +391831,9 @@
                   "fiber": 14,
                   "sugars": 82
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391840,6 +391885,8 @@
                   "fiber": 4,
                   "sugars": 38
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -391874,6 +391921,10 @@
               }
             ],
             "defaultVariantId": "dominos-sweet-heat-smokehouse-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-sweet-heat-smokehouse-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -392575,6 +392626,7 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392626,6 +392678,7 @@
                   "fiber": 16,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392677,6 +392730,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392728,6 +392784,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392779,6 +392838,8 @@
                   "fiber": 10,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392830,6 +392891,8 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392881,6 +392944,9 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392932,6 +392998,9 @@
                   "fiber": 20,
                   "sugars": 24
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -392983,6 +393052,9 @@
                   "fiber": 18,
                   "sugars": 34
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -393034,6 +393106,8 @@
                   "fiber": 8,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -393068,6 +393142,10 @@
               }
             ],
             "defaultVariantId": "dominos-extravaganzza-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-extravaganzza-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -393841,6 +393919,7 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -393892,6 +393971,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -393943,6 +394023,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -393994,6 +394077,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394045,6 +394131,8 @@
                   "fiber": 1,
                   "sugars": 15
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394096,6 +394184,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394147,6 +394237,9 @@
                   "fiber": 3,
                   "sugars": 19
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394198,6 +394291,9 @@
                   "fiber": 6,
                   "sugars": 26
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394249,6 +394345,9 @@
                   "fiber": 6,
                   "sugars": 22
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394300,6 +394399,8 @@
                   "fiber": 4,
                   "sugars": 14
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -394334,6 +394435,10 @@
               }
             ],
             "defaultVariantId": "dominos-spicy-chicken-bacon-ranch-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-spicy-chicken-bacon-ranch-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -395011,6 +395116,7 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395062,6 +395168,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395113,6 +395220,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395164,6 +395274,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395215,6 +395328,8 @@
                   "fiber": 10,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395266,6 +395381,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395317,6 +395434,9 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395368,6 +395488,9 @@
                   "fiber": 12,
                   "sugars": 24
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395419,6 +395542,9 @@
                   "fiber": 12,
                   "sugars": 34
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395470,6 +395596,8 @@
                   "fiber": 4,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -395504,6 +395632,10 @@
               }
             ],
             "defaultVariantId": "dominos-the-people-s-pizza-deluxe-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-the-people-s-pizza-deluxe-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -396205,6 +396337,7 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396256,6 +396389,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396307,6 +396441,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396358,6 +396495,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396409,6 +396549,8 @@
                   "fiber": 5,
                   "sugars": 7
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396460,6 +396602,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396511,6 +396655,9 @@
                   "fiber": 3,
                   "sugars": 11
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396562,6 +396709,9 @@
                   "fiber": 12,
                   "sugars": 18
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396613,6 +396763,9 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396664,6 +396817,8 @@
                   "fiber": 4,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -396698,6 +396853,10 @@
               }
             ],
             "defaultVariantId": "dominos-meatzza-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-meatzza-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -397338,6 +397497,7 @@
                   "fiber": 5,
                   "sugars": 25
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397389,6 +397549,7 @@
                   "fiber": 8,
                   "sugars": 32
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397440,6 +397601,9 @@
                   "fiber": 5,
                   "sugars": 25
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397491,6 +397655,9 @@
                   "fiber": 5,
                   "sugars": 25
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397542,6 +397709,8 @@
                   "fiber": 5,
                   "sugars": 21
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397593,6 +397762,8 @@
                   "fiber": 0,
                   "sugars": 24
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397644,6 +397815,9 @@
                   "fiber": 3,
                   "sugars": 23
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397695,6 +397869,9 @@
                   "fiber": 12,
                   "sugars": 32
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397746,6 +397923,9 @@
                   "fiber": 12,
                   "sugars": 42
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397797,6 +397977,8 @@
                   "fiber": 4,
                   "sugars": 22
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -397831,6 +398013,10 @@
               }
             ],
             "defaultVariantId": "dominos-honolulu-hawaiian-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-honolulu-hawaiian-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -398508,6 +398694,7 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398559,6 +398746,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398610,6 +398798,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398661,6 +398852,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398712,6 +398906,8 @@
                   "fiber": 1,
                   "sugars": 15
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398763,6 +398959,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398814,6 +399012,9 @@
                   "fiber": 3,
                   "sugars": 19
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398865,6 +399066,9 @@
                   "fiber": 6,
                   "sugars": 26
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398916,6 +399120,9 @@
                   "fiber": 14,
                   "sugars": 22
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -398967,6 +399174,8 @@
                   "fiber": 4,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399001,6 +399210,10 @@
               }
             ],
             "defaultVariantId": "dominos-philly-cheese-steak-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-philly-cheese-steak-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -399486,6 +399699,7 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399537,6 +399751,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399588,6 +399803,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399639,6 +399857,9 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399690,6 +399911,8 @@
                   "fiber": 10,
                   "sugars": 20
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399741,6 +399964,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399792,6 +400017,9 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399843,6 +400071,9 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399894,6 +400125,9 @@
                   "fiber": 18,
                   "sugars": 32
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399945,6 +400179,8 @@
                   "fiber": 6,
                   "sugars": 24
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -399979,6 +400215,10 @@
               }
             ],
             "defaultVariantId": "dominos-pacific-veggie-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-pacific-veggie-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -400704,6 +400944,7 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -400755,6 +400996,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -400806,6 +401048,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -400857,6 +401102,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -400908,6 +401156,8 @@
                   "fiber": 5,
                   "sugars": 7
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -400959,6 +401209,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401010,6 +401262,9 @@
                   "fiber": 3,
                   "sugars": 11
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401061,6 +401316,9 @@
                   "fiber": 12,
                   "sugars": 18
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401112,6 +401370,9 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401163,6 +401424,8 @@
                   "fiber": 6,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401197,6 +401460,10 @@
               }
             ],
             "defaultVariantId": "dominos-ultimate-pepperoni-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-ultimate-pepperoni-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -401793,6 +402060,7 @@
                   "fiber": 8,
                   "sugars": 40
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401844,6 +402112,7 @@
                   "fiber": 8,
                   "sugars": 56
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401895,6 +402164,9 @@
                   "fiber": 8,
                   "sugars": 40
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401946,6 +402218,9 @@
                   "fiber": 8,
                   "sugars": 40
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -401997,6 +402272,8 @@
                   "fiber": 4,
                   "sugars": 36
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402048,6 +402325,8 @@
                   "fiber": 0,
                   "sugars": 48
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402099,6 +402378,9 @@
                   "fiber": 6,
                   "sugars": 36
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402150,6 +402432,9 @@
                   "fiber": 6,
                   "sugars": 62
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402201,6 +402486,9 @@
                   "fiber": 14,
                   "sugars": 64
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402252,6 +402540,8 @@
                   "fiber": 3,
                   "sugars": 33
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402286,6 +402576,10 @@
               }
             ],
             "defaultVariantId": "dominos-memphis-bbq-chicken-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-memphis-bbq-chicken-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -402939,6 +403233,7 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -402990,6 +403285,7 @@
                   "fiber": 8,
                   "sugars": 24
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403041,6 +403337,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403092,6 +403391,9 @@
                   "fiber": 5,
                   "sugars": 15
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403143,6 +403445,8 @@
                   "fiber": 5,
                   "sugars": 7
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403194,6 +403498,8 @@
                   "fiber": 0,
                   "sugars": 16
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403245,6 +403551,9 @@
                   "fiber": 3,
                   "sugars": 11
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403296,6 +403605,9 @@
                   "fiber": 12,
                   "sugars": 18
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403347,6 +403659,9 @@
                   "fiber": 12,
                   "sugars": 30
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403398,6 +403713,8 @@
                   "fiber": 4,
                   "sugars": 18
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -403432,6 +403749,10 @@
               }
             ],
             "defaultVariantId": "dominos-wisconsin-6-cheese-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-wisconsin-6-cheese-hand-tossed-small-10": {
                 "ingredientCategories": [
@@ -404050,6 +404371,7 @@
                   "fiber": 5,
                   "sugars": 10
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404101,6 +404423,7 @@
                   "fiber": 8,
                   "sugars": 16
                 },
+                "slices": 8,
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404152,6 +404475,9 @@
                   "fiber": 5,
                   "sugars": 10
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404203,6 +404529,9 @@
                   "fiber": 5,
                   "sugars": 10
                 },
+                "slices": 8,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404254,6 +404583,8 @@
                   "fiber": 1,
                   "sugars": 6
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404305,6 +404636,8 @@
                   "fiber": 0,
                   "sugars": 8
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404356,6 +404689,9 @@
                   "fiber": 3,
                   "sugars": 8
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404407,6 +404743,9 @@
                   "fiber": 6,
                   "sugars": 20
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404458,6 +404797,9 @@
                   "fiber": 14,
                   "sugars": 18
                 },
+                "slices": 6,
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404509,6 +404851,8 @@
                   "fiber": 3,
                   "sugars": 15
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Domino’s prints specialty totals for Hand Tossed only; this crust is our estimate.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -404543,6 +404887,10 @@
               }
             ],
             "defaultVariantId": "dominos-spinach-and-feta-hand-tossed-large-14",
+            "estimate": {
+              "whenEdited": true,
+              "note": "Domino’s prints this pizza’s total only, so edits to its toppings are our estimate."
+            },
             "customizationByVariantId": {
               "dominos-spinach-and-feta-hand-tossed-small-10": {
                 "ingredientCategories": [

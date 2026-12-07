@@ -8,6 +8,7 @@ import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
+import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
 
 export type MenuCardProps = {
   item: MenuItem;
@@ -52,10 +53,17 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
 
 export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove }: MenuCardProps) {
   const nutrition = getDefaultMenuItemNutrition(item);
-  const shown = getDefaultMenuItemNutrition(item, NaN);
+  // Pizzas cut into slices show a slice's numbers, with the whole pizza and its cut under the name.
+  const defaultVariant = item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
+  const sliceOf = sliceCountOf(defaultVariant);
+  const whole = getDefaultMenuItemNutrition(item, NaN);
+  const shown = sliceOf ? scaleNutrition(whole, 1 / sliceOf) : whole;
+  const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
   const score = getProteinScore(item);
   const list = layout === "list";
-  const label = `${rank ? `Number ${rank}, ` : ""}${title}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
+  const label = sliceOf
+    ? `${rank ? `Number ${rank}, ` : ""}${title}, per slice ${Math.round(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
+    : `${rank ? `Number ${rank}, ` : ""}${title}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const badge = rank ? <span className={`absolute flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-[13px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)] dark:bg-control ${list ? "-left-1.5 -top-1.5" : "left-[7px] top-[7px]"}`}>{rank}</span> : null;
   const photo = (
     <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "h-[104px] w-full"}`}>
@@ -79,14 +87,18 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         {list ? (
           <span className="block min-w-0 flex-1 pt-px">
             <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
+            {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {scoreLine}
-            <MenuMacros nutrition={shown} mode={mode} className="mt-2" />
+            {sliceOf ? <span aria-hidden="true" className="mt-2 block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
+            <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-2"} />
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
+            {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {scoreLine}
             <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />
+            {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
           </span>
         )}
       </button>

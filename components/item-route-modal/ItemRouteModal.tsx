@@ -4,6 +4,9 @@ import { recordView } from "@/lib/history/browsingHistory";
 import { getDisplayVariantLabel } from "@/lib/menuItemCard/titlePresentation";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResolution";
+import { ingredientResets } from "@/components/native/item/nativeItemModel";
+import { cartItemPortion, countToppings, estimateFor, partialPortion, portionFactor, scaleNutrition, sliceCountOf } from "@/lib/pizzaPortions";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft, Pencil, Utensils, X } from "lucide-react";
 import ItemDetailsPanel, {
@@ -865,6 +868,21 @@ export default function ItemRouteModal({
         [resolvedIngredients, selectedIngredientCounts],
     );
 
+    // Pizzas: how many slices of the pizza (undefined = the whole pizza), and whether the total is our estimate.
+    const sliceTotal = sliceCountOf(selectedVariant);
+    const [slicePick, setSlicePick] = useState<number | undefined>(() =>
+        editingCartItem ? cartItemPortion(editingCartItem)?.slices : undefined,
+    );
+    const slicePortion = partialPortion(slicePick, sliceTotal);
+    const estimate = useMemo(() => {
+        if (!item.estimate && !selectedVariant?.nutritionEstimated) return { estimated: false };
+        const tabs = resolvePanelIngredientTabs(item, ingredients, addons, menuItems, variants, selectedVariantId, customizationRules);
+        return estimateFor(item, selectedVariant, {
+            edited: ingredientResets(tabs, ingredientCounts).length > 0,
+            toppings: countToppings(tabs, ingredientCounts, item.estimate?.toppingTab),
+        });
+    }, [addons, customizationRules, ingredientCounts, ingredients, item, menuItems, selectedVariant, selectedVariantId, variants]);
+
     const ingredientCountTotals = useMemo(
         () =>
             calculateIngredientCountTotals(
@@ -1635,7 +1653,8 @@ export default function ItemRouteModal({
         restaurantId,
         item,
         ingredients,
-        quantity,
+        // Part of a pizza is one line of that part: its numbers are the share of the pizza as built.
+        quantity: slicePortion ? 1 : quantity,
         editingCartItem,
         onUpdateItem: savedItem?.onUpdate,
         standard: {
@@ -1643,7 +1662,9 @@ export default function ItemRouteModal({
             optionSelections,
             selectedIngredientCustomizations,
             ingredientCartCustomizations,
-            nutritionPerItem: nutrition,
+            nutritionPerItem: scaleNutrition(nutrition, portionFactor(slicePortion)),
+            portion: slicePortion,
+            nutritionEstimated: estimate.estimated,
             combo: {
                 isComboEligibleCategory,
                 comboType,
@@ -1846,6 +1867,8 @@ export default function ItemRouteModal({
                         nutrition={nutrition}
                         quantity={quantity}
                         onQuantityChange={setQuantity}
+                        slices={sliceTotal ? { of: sliceTotal, picked: slicePortion?.slices ?? sliceTotal, onPick: (n) => setSlicePick(n >= sliceTotal ? undefined : n) } : undefined}
+                        estimate={estimate}
                         isEditing={Boolean(editingCartItem)}
                         combo={{
                             eligible: isComboEligibleCategory,

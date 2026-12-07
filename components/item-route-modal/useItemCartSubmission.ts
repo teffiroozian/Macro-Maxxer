@@ -3,7 +3,7 @@
 import { useCallback, useMemo } from "react";
 import type { IngredientItem, ItemVariant, MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
-import type { CartCustomization, CartItem, CartSelectionOption } from "@/types/cart";
+import type { CartCustomization, CartItem, CartSelectionOption, CartSlicePortion } from "@/types/cart";
 import { useCart } from "@/stores/cartStore";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { customizationsFromLabels } from "@/lib/cart/customizationLabels";
@@ -23,6 +23,9 @@ type CartSubmissionStandardState = {
   selectedIngredientCustomizations: string[];
   ingredientCartCustomizations?: CartCustomization[];
   nutritionPerItem: Nutrition;
+  // Part of a pizza (nutritionPerItem is already that share) and whether the total is our estimate.
+  portion?: CartSlicePortion;
+  nutritionEstimated?: boolean;
   combo: Parameters<typeof buildComboCustomizations>[0];
 };
 
@@ -101,16 +104,19 @@ export function useItemCartSubmission({
     });
     const canonicalItemId =
       standard.selectedVariant?.canonicalItemId ?? item.id ?? item.name;
+    const selection = resolveChipotleStandardItemSelection({
+      item,
+      restaurantId,
+      ingredients,
+      fallbackSelection: standardPayload.selection,
+      editingSelection: editingCartItem?.selection,
+    });
     const nextCartItemPayload = {
       ...standardPayload,
       itemId: canonicalItemId,
-      selection: resolveChipotleStandardItemSelection({
-        item,
-        restaurantId,
-        ingredients,
-        fallbackSelection: standardPayload.selection,
-        editingSelection: editingCartItem?.selection,
-      }),
+      selection: selection.type === "standard"
+        ? { ...selection, portion: standard.portion, nutritionEstimated: standard.nutritionEstimated || undefined }
+        : selection,
     };
 
     if (editingCartItem) {

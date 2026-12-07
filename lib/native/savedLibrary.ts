@@ -5,6 +5,7 @@ import { getCartItemVariantId } from "@/lib/cart/itemAccessors";
 import { getDisplayVariantLabel } from "@/lib/menuItemCard/titlePresentation";
 import type { PastOrder, SavedItem, SavedMeal } from "@/lib/native/homeCollections";
 import type { CartItem } from "@/types/cart";
+import { cartItemPortion, portionLabel } from "@/lib/pizzaPortions";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 
 export type SavedTab = "meals" | "items" | "history";
@@ -26,7 +27,7 @@ function sizeLabel(item: CartItem) {
 
 // Ingredient labels don't say when a build doubles its protein.
 const doublesProtein = (item: CartItem) => item.selection.type === "build-your-own" && item.selection.buildConfiguration.options?.proteinPortionMode === "double";
-const leadLabels = (item: CartItem) => [sizeLabel(item), doublesProtein(item) ? "Double protein" : ""].filter(Boolean);
+const leadLabels = (item: CartItem) => [sizeLabel(item), portionLabel(cartItemPortion(item)), doublesProtein(item) ? "Double protein" : ""].filter(Boolean);
 
 export const customizationLine = (item: CartItem) =>
   [item.quantity > 1 ? `×${item.quantity}` : "", ...leadLabels(item), summarizeItem(item)].filter(Boolean).join(" • ") || "Standard";
