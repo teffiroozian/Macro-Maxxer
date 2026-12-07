@@ -1,6 +1,6 @@
 // Macro Maxxer shared food icons: flat color, 48x48, no outlines, no logos.
-// Each entry is the inner SVG markup. Tinted families (sauce cups, drinks, shakes,
-// syrups) are one drawing with a color, so a new sauce only needs a new tint.
+// Each entry is the inner SVG markup. Tinted families (drinks, shakes, syrups) are one
+// drawing with a color. Variants and sauce cards are in variants.mjs.
 
 const c = (cx, cy, r, fill, extra = "") => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${extra}/>`;
 const e = (cx, cy, rx, ry, fill, extra = "") => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${fill}"${extra}/>`;
@@ -21,7 +21,6 @@ const EDGE = ' stroke="#D3CBBC" stroke-width="1.5"';
 const GOLD = "#E0A040", GOLD_D = "#B97826";
 
 // ---------- tinted families ----------
-export const sauceCup = (fill) => p("M8 20H40L36 38Q35.5 40 33 40H15Q12.5 40 12 38Z", "#E8E3D8", EDGE) + p("M10 24H38L37.3 27H10.7Z", "#D9D3C6") + e(24, 20, 16, 5, fill) + e(20, 19, 6, 1.6, shade(fill, 0.3));
 export const sodaCup = (fill) => s("M25 13L30 3", "#E2463A", 3) + p("M12 15H36L33 43H15Z", "#F1EFEA", EDGE) + p("M13.4 25H34.6L33.6 34H14.4Z", fill) + r(10, 11, 28, 4.5, 2, "#CFCBC2");
 export const shakeCup = (fill) => s("M27 10L31 2", "#E2463A", 3) + p("M13 18H35L32.5 43H15.5Z", "#F1EFEA", EDGE) + p("M12 18Q12 9 24 9Q36 9 36 18Z", fill) + c(24, 8, 2.6, "#D7263D") + p("M14.2 26H33.8L33.2 32H14.8Z", fill);
 export const syrupBottle = (fill) => r(21, 3, 6, 3, 1, "#3A3A3C") + r(23, 6, 2, 6, 0.5, "#3A3A3C") + s("M21 4H14", "#3A3A3C", 2.5) + p("M17 16Q17 12 21 12H27Q31 12 31 16V41Q31 44 28 44H20Q17 44 17 41Z", fill) + r(19, 22, 10, 12, 2, "#FFFFFF", ' opacity="0.85"');
@@ -29,7 +28,6 @@ export const milkCarton = (fill) => p("M14 16L18 8H30L34 16Z", shade(fill, -0.15
 const dot = (fill) => c(24, 24, 10, fill);
 
 export const TINTS = {
-  sauce: { ketchup: "#D93A2B", mustard: "#F2C230", mayo: "#F4EBC8", bbq: "#6B2E1A", ranch: "#F7F4EC", "honey-mustard": "#E3A531", buffalo: "#E0662A", "hot-sauce": "#C7361E", "sweet-sour": "#F08A24", "sweet-chili": "#E2513C", tartar: "#EEE8CF", marinara: "#B8322A", harissa: "#A3261E", "green-sauce": "#5FA83A", "creamy-dressing": "#EFE4C2", vinaigrette: "#C98B2E", tahini: "#D9C29A", "cheese-sauce": "#F3B31B", "sour-cream": "#FBFAF5", tzatziki: "#E4EEDA", "spicy-mayo": "#EE8A4E", canes: "#EBA36F", generic: "#C9A27E" },
   soda: { cola: "#5A2E1B", "lemon-lime": "#7CC144", orange: "#F28C28", "root-beer": "#3E1F12", "fruit-punch": "#D7263D", lemonade: "#F6E27A", generic: "#3D7BD9" },
   shake: { vanilla: "#F5EBD3", chocolate: "#6B3E26", strawberry: "#F3A0B4", generic: "#EADFCB" },
   syrup: { caramel: "#B8732E", chocolate: "#4A2A1A", vanilla: "#EBD9A3", peppermint: "#E8546A", strawberry: "#E3405A", grape: "#6B2D7A", generic: "#C98B2E" },
@@ -44,10 +42,10 @@ export const ICONS = {
   tomato: c(24, 24, 17, "#E2463A") + c(24, 24, 13.5, "#F2705E") + s("M24 11V37M12.5 17.5L35.5 30.5M12.5 30.5L35.5 17.5", "#E2463A", 2.2) + c(24, 24, 3.5, "#E2463A") + `<g fill="#FCE08A">${c(19,16,1.4,"#FCE08A")}${c(29,16,1.4,"#FCE08A")}${c(33,25,1.4,"#FCE08A")}${c(28,32,1.4,"#FCE08A")}${c(19,32,1.4,"#FCE08A")}${c(15,24,1.4,"#FCE08A")}</g>`,
   pickles: c(19, 21, 12, "#6E9B2E") + c(19, 21, 8.5, "#C4D96B") + c(30, 29, 12, "#6E9B2E") + c(30, 29, 8.5, "#C4D96B") + [[30,25],[26.5,31],[33.5,31],[30,29]].map(([x,y]) => c(x, y, 1.3, "#8DB43E")).join(""),
   onion: c(24, 24, 17, "#F3E9F2") + `<g fill="none" stroke="#C9A3CF" stroke-width="2">${[15.5,11,6.5].map((rr) => `<circle cx="24" cy="24" r="${rr}"/>`).join("")}</g>`,
-  "red-onion": c(24, 24, 17, "#EBD0EC") + `<g fill="none" stroke="#8E3B8F" stroke-width="2.4">${[15.5,11,6.5].map((rr) => `<circle cx="24" cy="24" r="${rr}"/>`).join("")}</g>`,
-  "crispy-onions": s("M8 30Q12 22 16 30T24 30T32 30T40 30", GOLD_D, 4) + s("M10 21Q14 13 18 21T26 21T34 21", GOLD, 4) + s("M14 38Q18 32 22 38T30 38", GOLD, 4),
-  "onion-rings": `<g fill="none" stroke-width="6">` + `<ellipse cx="18" cy="22" rx="11" ry="10" stroke="${GOLD}"/>` + `<ellipse cx="30" cy="28" rx="11" ry="10" stroke="${GOLD_D}"/></g>`,
-  jalapeno: p("M13 15Q22 10 32 18Q41 26 39 37Q37 42 33 37Q28 29 18 25Q10 22 13 15Z", "#3C9A44") + s("M13 15Q8 12 10 6", "#6C8A2A", 3) + s("M18 16Q26 15 32 22", "#7FC587", 2),
+  "onion.red": c(24, 24, 17, "#EBD0EC") + `<g fill="none" stroke="#8E3B8F" stroke-width="2.4">${[15.5,11,6.5].map((rr) => `<circle cx="24" cy="24" r="${rr}"/>`).join("")}</g>`,
+  "onion.crispy": s("M8 30Q12 22 16 30T24 30T32 30T40 30", GOLD_D, 4) + s("M10 21Q14 13 18 21T26 21T34 21", GOLD, 4) + s("M14 38Q18 32 22 38T30 38", GOLD, 4),
+  "onion.ring": `<g fill="none" stroke-width="6">` + `<ellipse cx="18" cy="22" rx="11" ry="10" stroke="${GOLD}"/>` + `<ellipse cx="30" cy="28" rx="11" ry="10" stroke="${GOLD_D}"/></g>`,
+  "pepper.jalapeno": p("M13 15Q22 10 32 18Q41 26 39 37Q37 42 33 37Q28 29 18 25Q10 22 13 15Z", "#3C9A44") + s("M13 15Q8 12 10 6", "#6C8A2A", 3) + s("M18 16Q26 15 32 22", "#7FC587", 2),
   avocado: p("M24 6Q32 6 33 16Q41 24 38 33Q34 43 24 43Q14 43 10 33Q7 24 15 16Q16 6 24 6Z", "#3F6E25") + p("M24 9.5Q29.5 9.5 30 18Q37 24 35 32Q32 40 24 40Q16 40 13 32Q11 24 18 18Q18.5 9.5 24 9.5Z", "#D3E48D") + c(24, 29, 7, "#8B5A2B"),
   guacamole: BOWL("#8DBB4A") + c(17, 21, 2, "#5E8C2A") + c(29, 22, 2.2, "#E2463A") + c(24, 20, 1.6, "#F3E9F2") + c(33, 20, 1.6, "#5E8C2A"),
   cucumber: c(24, 24, 16, "#2E7D32") + c(24, 24, 13, "#CFE6A8") + c(24, 24, 7, "#E6F2CF") + [[24,19],[28.5,22.5],[27,28],[21,28],[19.5,22.5]].map(([x,y]) => e(x, y, 1, 1.8, "#9CC46B")).join(""),
@@ -64,14 +62,14 @@ export const ICONS = {
   apple: p("M24 14Q30 8 37 13Q43 20 39 31Q35 41 28 40Q25 39 24 40Q21 41 18 40Q11 39 8 30Q5 20 11 13Q18 9 24 14Z", "#D7263D") + s("M24 14Q24 9 27 5", "#6D4C2E", 2.5) + p("M26 9Q32 4 36 7Q32 11 26 10Z", "#6AB04C") + e(15, 22, 2.5, 4.5, "#EC6A7A"),
   // ---------- proteins ----------
   patty: e(24, 28, 18, 9, "#5E3620") + e(24, 24.5, 18, 8.5, "#8A5636") + s("M14 22L20 27M21 20L28 27M29 20L34 25", "#5E3620", 2.2),
-  "plant-patty": e(24, 28, 18, 9, "#5E3620") + e(24, 24.5, 18, 8.5, "#8A5636") + s("M14 22L20 27M29 20L34 25", "#5E3620", 2.2) + p("M24 14Q32 12 33 22Q25 25 22 19Q22 16 24 14Z", "#6AB04C") + s("M23 21Q27 18 31 15", "#3F7D2A", 1.5),
+  "patty.plant": e(24, 28, 18, 9, "#5E3620") + e(24, 24.5, 18, 8.5, "#8A5636") + s("M14 22L20 27M29 20L34 25", "#5E3620", 2.2) + p("M24 14Q32 12 33 22Q25 25 22 19Q22 16 24 14Z", "#6AB04C") + s("M23 21Q27 18 31 15", "#3F7D2A", 1.5),
   bacon: p("M5 17Q13 9 21 16T37 15L43 16V30Q35 23 27 30T11 31L5 31Z", "#C0503A") + s("M6 24Q14 16 22 23T42 23", "#F4B9A2", 3),
-  "grilled-chicken": p("M8 28Q6 16 20 13Q34 10 40 20Q44 30 34 35Q22 40 13 36Q9 33 8 28Z", "#E6B77A") + s("M15 18L22 33M22 15L29 31M29 14L35 27", "#B37A3C", 2.4),
-  "crispy-chicken": p("M8 27Q5 20 11 15Q15 9 23 11Q30 8 36 13Q43 17 41 25Q43 32 36 35Q30 40 22 38Q13 39 10 33Q6 31 8 27Z", "#D8902F") + [[16,19],[25,16],[33,20],[20,28],[30,29],[14,30],[37,27]].map(([x,y]) => c(x, y, 2.2, "#EDB056")).join(""),
-  nuggets: p("M6 30Q4 22 11 21Q16 17 21 22Q26 25 23 32Q20 38 13 37Q7 36 6 30Z", "#D8902F") + p("M22 19Q21 11 29 10Q37 9 40 16Q43 24 35 26Q26 28 22 19Z", "#E3A44A") + p("M25 34Q26 27 33 28Q41 29 41 35Q40 41 33 41Q25 41 25 34Z", "#D08A2A") + c(13, 28, 1.6, "#EDB056") + c(31, 17, 1.6, "#EDB056") + c(33, 34, 1.6, "#EDB056"),
-  tenders: p("M6 20Q8 13 16 14L38 18Q44 20 42 25Q40 28 34 27L13 25Q5 25 6 20Z", "#E3A44A") + p("M8 33Q9 27 16 28L37 31Q43 33 41 38Q39 41 33 40L14 39Q7 38 8 33Z", "#D08A2A") + [[15,19],[24,20],[33,22],[17,33],[27,34],[35,36]].map(([x,y]) => c(x, y, 1.6, "#EDB056")).join(""),
-  steak: p("M8 24Q8 13 22 12Q38 11 41 22Q43 33 31 37Q18 41 11 34Q8 30 8 24Z", "#E8D3C0") + p("M11 24Q11 15 22 15Q35 14 37 23Q39 31 30 34Q19 37 14 32Q11 29 11 24Z", "#8E3B2B") + s("M17 20L22 30M24 18L29 29M31 18L34 25", "#5E2419", 2.2),
-  "ground-beef": [[14,30,5],[22,26,6],[31,30,5.5],[18,36,4.5],[28,37,5],[36,36,4],[25,33,4]].map(([x,y,rr], i) => c(x, y, rr, i % 2 ? "#7A4A2E" : "#8E5A38")).join("") + c(20, 24, 1.2, "#C0392B") + c(33, 28, 1.2, "#C0392B"),
+  "chicken.grilled": p("M8 28Q6 16 20 13Q34 10 40 20Q44 30 34 35Q22 40 13 36Q9 33 8 28Z", "#E6B77A") + s("M15 18L22 33M22 15L29 31M29 14L35 27", "#B37A3C", 2.4),
+  "chicken.crispy": p("M8 27Q5 20 11 15Q15 9 23 11Q30 8 36 13Q43 17 41 25Q43 32 36 35Q30 40 22 38Q13 39 10 33Q6 31 8 27Z", "#D8902F") + [[16,19],[25,16],[33,20],[20,28],[30,29],[14,30],[37,27]].map(([x,y]) => c(x, y, 2.2, "#EDB056")).join(""),
+  "chicken.nugget": p("M6 30Q4 22 11 21Q16 17 21 22Q26 25 23 32Q20 38 13 37Q7 36 6 30Z", "#D8902F") + p("M22 19Q21 11 29 10Q37 9 40 16Q43 24 35 26Q26 28 22 19Z", "#E3A44A") + p("M25 34Q26 27 33 28Q41 29 41 35Q40 41 33 41Q25 41 25 34Z", "#D08A2A") + c(13, 28, 1.6, "#EDB056") + c(31, 17, 1.6, "#EDB056") + c(33, 34, 1.6, "#EDB056"),
+  "chicken.tender": p("M6 20Q8 13 16 14L38 18Q44 20 42 25Q40 28 34 27L13 25Q5 25 6 20Z", "#E3A44A") + p("M8 33Q9 27 16 28L37 31Q43 33 41 38Q39 41 33 40L14 39Q7 38 8 33Z", "#D08A2A") + [[15,19],[24,20],[33,22],[17,33],[27,34],[35,36]].map(([x,y]) => c(x, y, 1.6, "#EDB056")).join(""),
+  "beef.steak": p("M8 24Q8 13 22 12Q38 11 41 22Q43 33 31 37Q18 41 11 34Q8 30 8 24Z", "#E8D3C0") + p("M11 24Q11 15 22 15Q35 14 37 23Q39 31 30 34Q19 37 14 32Q11 29 11 24Z", "#8E3B2B") + s("M17 20L22 30M24 18L29 29M31 18L34 25", "#5E2419", 2.2),
+  "beef.ground": [[14,30,5],[22,26,6],[31,30,5.5],[18,36,4.5],[28,37,5],[36,36,4],[25,33,4]].map(([x,y,rr], i) => c(x, y, rr, i % 2 ? "#7A4A2E" : "#8E5A38")).join("") + c(20, 24, 1.2, "#C0392B") + c(33, 28, 1.2, "#C0392B"),
   lamb: p("M6 30Q10 18 24 16Q38 14 42 26L40 30Q36 22 24 23Q12 24 8 34Z", "#8E4A3A") + p("M8 36Q12 26 24 25Q36 24 40 32L38 36Q34 30 24 31Q14 32 10 40Z", "#A85A48") + s("M12 30Q18 24 26 23", "#E2B4A6", 1.5),
   meatballs: c(15, 30, 8, "#7A4A2E") + c(33, 30, 8, "#6A3E25") + c(24, 20, 8, "#8A5636") + c(22, 17, 2, "#A87050") + c(13, 27, 1.8, "#9A6544") + c(31, 27, 1.8, "#8A5636"),
   salmon: p("M6 26Q8 16 22 15L40 17Q44 24 40 31L22 33Q8 34 6 26Z", "#F28C5B") + s("M16 18Q19 24 16 31M24 16Q27 24 24 33M32 17Q35 24 32 32", "#FBD3BE", 1.8) + p("M22 15L40 17Q41 19 41 20L22 18Z", "#C9653A"),
@@ -80,16 +78,16 @@ export const ICONS = {
   "hot-dog": p("M5 27Q5 20 12 20H36Q43 20 43 27Q43 34 36 34H12Q5 34 5 27Z", "#E0A050") + r(7, 23, 34, 7, 3.5, "#B5482E") + e(21, 22.5, 9, 1.4, "#D4694A") + s("M10 26.5Q13 24 16 26.5T22 26.5T28 26.5T34 26.5T39 26.5", "#F2C230", 2) + p("M5 29Q5 37 12 37H36Q43 37 43 29Q40 34 36 34H12Q8 34 5 29Z", "#F0CF94"),
   mushroom: p("M7 24Q7 9 24 9Q41 9 41 24Q41 27 37 27H11Q7 27 7 24Z", "#A9764A") + e(18, 16, 3.5, 2, "#C79668") + e(30, 15, 2.5, 1.5, "#C79668") + p("M18 27H30L31 38Q31 41 28 41H20Q17 41 17 38Z", "#F1E4CF") + p("M18 27H30V30H18Z", "#DCC9AA"),
   banana: p("M10 13Q6 30 20 38Q32 43 42 34Q42 31 39 32Q30 37 21 31Q13 24 15 13Q14 10 10 13Z", "#F5C63B") + p("M15 13Q13 24 21 31Q30 37 39 32Q33 39 22 36Q11 30 12 14Z", "#E2A91E") + r(10, 9, 5, 5, 1.5, "#7A5A2E"),
-  "sausage-patty": c(24, 25, 17, "#7A4A2E") + c(24, 23, 16, "#9A5E3A") + [[18,17],[28,16],[33,24],[25,24],[16,27],[22,31],[30,31]].map(([x,y]) => c(x, y, 1.3, "#6A3A22")).join(""),
+  "sausage": c(24, 25, 17, "#7A4A2E") + c(24, 23, 16, "#9A5E3A") + [[18,17],[28,16],[33,24],[25,24],[16,27],[22,31],[30,31]].map(([x,y]) => c(x, y, 1.3, "#6A3A22")).join(""),
   ham: p("M7 24Q7 12 24 11Q41 10 41 24Q41 36 24 37Q7 38 7 24Z", "#F2A7A0") + p("M10 24Q10 15 24 14Q38 14 38 24Q38 33 24 34Q10 34 10 24Z", "#F5B9B2") + e(20, 22, 5, 3, "#FAD1CC"),
   chili: BOWL("#9E3B22") + c(16, 21, 2, "#5E2014") + c(27, 20, 2.2, "#5E2014") + c(33, 22, 1.8, "#5E2014") + c(22, 23, 1.6, "#C4572E"),
   beans: BOWL("#3A2A2A") + e(16, 21, 2.6, 1.6, "#5B4444") + e(23, 20, 2.6, 1.6, "#5B4444") + e(30, 22, 2.6, 1.6, "#5B4444") + e(26, 23, 2.4, 1.5, "#4A3636"),
   lentils: BOWL("#4A3B36") + [[15,21],[19,23],[23,20],[27,22],[31,20],[34,22],[21,21.5],[29,23.5]].map(([x,y]) => c(x, y, 1.3, "#6E5A52")).join(""),
   // ---------- dairy & spreads ----------
-  "cheese-slice": p("M7 13H41V29Q41 33 38 32Q36 31 36 35Q36 40 32.5 39.5Q30 39 30 35V33H7Z", "#F6C13A") + r(7, 13, 34, 4, 0, "#FAD66A"),
-  "swiss-cheese": p("M7 13H41V29Q41 33 38 32Q36 31 36 35Q36 40 32.5 39.5Q30 39 30 35V33H7Z", "#F7E3A1") + c(15, 21, 3, "#E9CC75") + c(27, 26, 3.5, "#E9CC75") + c(35, 19, 2.2, "#E9CC75") + c(19, 29, 1.8, "#E9CC75"),
-  "shredded-cheese": s("M10 36L20 22M16 38L28 24M24 38L32 20M30 38L38 26M14 30L24 34M22 28L34 33M12 24L22 20M28 22L38 18", "#F2A62B", 3) + s("M18 30L26 26M26 30L36 28", "#F7C948", 3),
-  "crumbled-cheese": [[12,32,7],[21,28,6],[30,33,7],[25,20,6],[35,24,5],[16,22,5]].map(([x,y,sz], i) => r(x - sz / 2, y - sz / 2, sz, sz, 1.5, i % 2 ? "#F4F1E8" : "#FFFFFF", `${EDGE} transform="rotate(${i * 17} ${x} ${y})"`)).join("") + s("M8 40H40", "#E4DED0", 2),
+  "cheese": p("M7 13H41V29Q41 33 38 32Q36 31 36 35Q36 40 32.5 39.5Q30 39 30 35V33H7Z", "#F6C13A") + r(7, 13, 34, 4, 0, "#FAD66A"),
+  "cheese.swiss": p("M7 13H41V29Q41 33 38 32Q36 31 36 35Q36 40 32.5 39.5Q30 39 30 35V33H7Z", "#F7E3A1") + c(15, 21, 3, "#E9CC75") + c(27, 26, 3.5, "#E9CC75") + c(35, 19, 2.2, "#E9CC75") + c(19, 29, 1.8, "#E9CC75"),
+  "cheese.shredded": s("M10 36L20 22M16 38L28 24M24 38L32 20M30 38L38 26M14 30L24 34M22 28L34 33M12 24L22 20M28 22L38 18", "#F2A62B", 3) + s("M18 30L26 26M26 30L36 28", "#F7C948", 3),
+  "cheese.crumbled": [[12,32,7],[21,28,6],[30,33,7],[25,20,6],[35,24,5],[16,22,5]].map(([x,y,sz], i) => r(x - sz / 2, y - sz / 2, sz, sz, 1.5, i % 2 ? "#F4F1E8" : "#FFFFFF", `${EDGE} transform="rotate(${i * 17} ${x} ${y})"`)).join("") + s("M8 40H40", "#E4DED0", 2),
   hummus: BOWL("#E6CFA0") + s("M14 22Q24 17 34 22Q24 26 18 22", "#C9A56A", 1.6) + c(24, 21.5, 2.2, "#B5892E") + c(29, 20, 1, "#C0392B"),
   butter: p("M8 30L20 22H40L28 30Z", "#FAE39A") + p("M8 30H28V36H8Z", "#F2CF63") + p("M28 30L40 22V28L28 36Z", "#E6BC45"),
   "creamer": p("M12 14H36L33 42H15Z", "#F1EFEA", EDGE) + e(24, 14, 12, 3.5, "#FFFFFF") + r(13.5, 24, 21, 8, 0, "#C9A27E") + r(10, 11, 28, 3, 1.5, "#E4DED0"),
@@ -99,8 +97,8 @@ export const ICONS = {
   croissant: p("M6 34Q10 18 24 16Q38 18 42 34Q36 30 32 31Q28 22 24 22Q20 22 16 31Q12 30 6 34Z", "#E0A040") + p("M16 31Q20 22 24 22Q28 22 32 31Q28 29 24 30Q20 29 16 31Z", "#C9822A") + s("M15 22L19 30M33 22L29 30", "#B97826", 1.6),
   tortilla: c(24, 24, 17, "#F2DDAE") + [[16,18,2.2],[30,15,1.6],[34,28,2.4],[20,32,1.8],[26,24,1.4],[14,27,1.4]].map(([x,y,rr]) => c(x, y, rr, "#D7AE6A")).join(""),
   rice: BOWL("#FBFAF5") + [[15,20],[20,22],[25,19],[30,21],[34,20],[18,19],[27,23]].map(([x,y], i) => e(x, y, 1.6, 0.8, "#E6E1D5", ` transform="rotate(${i * 30} ${x} ${y})"`)).join(""),
-  "brown-rice": BOWL("#D9BE8E") + [[15,20],[20,22],[25,19],[30,21],[34,20],[18,19],[27,23]].map(([x,y], i) => e(x, y, 1.6, 0.8, "#B89565", ` transform="rotate(${i * 30} ${x} ${y})"`)).join(""),
-  "saffron-rice": BOWL("#F4D06F") + [[15,20],[20,22],[25,19],[30,21],[34,20],[18,19],[27,23]].map(([x,y], i) => e(x, y, 1.6, 0.8, "#E5B53E", ` transform="rotate(${i * 30} ${x} ${y})"`)).join(""),
+  "rice.brown": BOWL("#D9BE8E") + [[15,20],[20,22],[25,19],[30,21],[34,20],[18,19],[27,23]].map(([x,y], i) => e(x, y, 1.6, 0.8, "#B89565", ` transform="rotate(${i * 30} ${x} ${y})"`)).join(""),
+  "rice.saffron": BOWL("#F4D06F") + [[15,20],[20,22],[25,19],[30,21],[34,20],[18,19],[27,23]].map(([x,y], i) => e(x, y, 1.6, 0.8, "#E5B53E", ` transform="rotate(${i * 30} ${x} ${y})"`)).join(""),
   croutons: [[10,26,10,"#D99A45"],[22,20,10,"#E3A44A"],[26,30,10,"#C9873A"],[14,34,8,"#E3A44A"]].map(([x,y,sz,f], i) => r(x, y, sz, sz, 2, f, ` transform="rotate(${i * 14 - 10} ${x + sz / 2} ${y + sz / 2})"`)).join(""),
   "tortilla-strips": [[8,18,"#F28C28"],[14,28,"#E8B04A"],[20,14,"#E8B04A"],[26,26,"#D7263D"],[30,16,"#F28C28"]].map(([x,y,f], i) => r(x, y, 16, 4, 2, f, ` transform="rotate(${i * 23 - 30} ${x + 8} ${y + 2})"`)).join(""),
   crackers: r(10, 10, 28, 28, 3, "#E8C27A") + [[17,17],[24,17],[31,17],[17,24],[24,24],[31,24],[17,31],[24,31],[31,31]].map(([x,y]) => c(x, y, 1.2, "#C9963F")).join(""),
@@ -148,13 +146,4 @@ export const ICONS = {
 
 export const svgFile = (inner) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">${inner}</svg>\n`;
 
-// Every file the app can point at: plain icons plus one file per tint.
-export function allIcons() {
-  const out = { ...ICONS };
-  for (const [k, v] of Object.entries(TINTS.sauce)) out[`sauce-${k}`] = sauceCup(v);
-  for (const [k, v] of Object.entries(TINTS.soda)) out[`soda-${k}`] = sodaCup(v);
-  for (const [k, v] of Object.entries(TINTS.shake)) out[`shake-${k}`] = shakeCup(v);
-  for (const [k, v] of Object.entries(TINTS.syrup)) out[`syrup-${k}`] = syrupBottle(v);
-  for (const [k, v] of Object.entries(TINTS.milk)) out[`milk-${k}`] = milkCarton(v);
-  return out;
-}
+export { c, e, p, s, r, EDGE, LEAF, BOWL };
