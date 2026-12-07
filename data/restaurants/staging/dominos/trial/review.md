@@ -20,7 +20,7 @@ Nutrition from "Domino's Nutrition Guide, October 2026" (NutritionGuide_October 
 
 ## Serving model
 
-One item is one whole pizza (what Domino's sells): each printed serving (‘1/8 of Pizza’, ‘1/6’, ‘1/3’ ...) times its denominator. Sizes and crusts are the item’s versions, as Domino's ordering site lists them for the sampled store. The guide prints servings, not slices, and Domino's publishes no slice count, so no per-slice item is made.
+One item is one whole pizza (what Domino's sells): each printed serving (‘1/8 of Pizza’, ‘1/6’, ‘1/3’ ...) times its denominator. Sizes and crusts are the item’s versions, as Domino's ordering site lists them for the sampled store. Slices are not separate items: a pizza that is cut into slices gets a slice count, and the app lets you log part of it (see Slices).
 
 Pizza versions at store 1100: Hand Tossed · Small 10", Hand Tossed · Medium 12", Hand Tossed · Large 14", Parmesan Stuffed Crust · Medium 12", Handmade Pan · Medium 12", Crunchy Thin Crust · Medium 12", Crunchy Thin Crust · Large 14", New York Style · Medium 12", New York Style · Large 14", New York Style · X-Large 16", Gluten Free Crust · Small 10". Serving in the guide: Hand Tossed · Small 10" 1/3, Hand Tossed · Medium 12" 1/8, Hand Tossed · Large 14" 1/8, Parmesan Stuffed Crust · Medium 12" 1/8, Handmade Pan · Medium 12" 1/8, Crunchy Thin Crust · Medium 12" 1/4, Crunchy Thin Crust · Large 14" 1/8, New York Style · Medium 12" 1/6, New York Style · Large 14" 1/6, New York Style · X-Large 16" 1/6, Gluten Free Crust · Small 10" 1/3.
 
@@ -204,7 +204,7 @@ Domino's prints no drink numbers (its guide points to the package label). Each d
 - **Toppings beyond the first** (L1): Domino's prints each topping as on a 1-topping pizza and says more toppings change the numbers: each added topping uses its 1-topping number (can read a little high)
 - **Light / Extra toppings and sauce** (L3): Domino's prints Light and Extra for cheese only: no Light/Extra for toppings or sauce
 - **Drinks** (L1): Domino's publishes no drink numbers (the guide points to the package label): the maker's label from the shared packaged-drinks reference; 2-liter bottles are the label scaled to the whole bottle (calculated)
-- **Per-slice logging** (L2): items are whole pizzas: the guide prints servings (1/3 to 1/8 of a pizza), not slices, and Domino's publishes no slice count
+- **Slices** (L1): slice counts come from the guide serving (1/8, or 1/6 for New York Style); Small, Gluten Free, Personal and Crunchy Thin are not cut into countable slices, so they log whole only
 - **Pieces not a multiple of the printed serving** (L1): Loaded Chicken – Crispy Bacon & Tomato: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Classic Hot Buffalo: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Spicy Jalapeno - Pineapple: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Loaded Chicken – Sweet BBQ Bacon: the guide prints 8 pieces, Domino's sells 12 pieces: 1.5 x the serving; Boneless Chicken (8-Piece): the guide prints 3 pieces, Domino's sells 8 pieces: 2.67 x the serving; Boneless Chicken (16-Piece): the guide prints 3 pieces, Domino's sells 16 pieces: 5.33 x the serving; Boneless Chicken (32-Piece): the guide prints 3 pieces, Domino's sells 32 pieces: 10.67 x the serving
 
 ## Ingredient names (for food icons)

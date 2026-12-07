@@ -73,7 +73,7 @@
     "showPartial": false,
     "ingredientEdits": true
   },
-  "servingModel": "One item is one whole pizza (what Domino's sells): each printed serving (‘1/8 of Pizza’, ‘1/6’, ‘1/3’ ...) times its denominator. Sizes and crusts are the item’s versions, as Domino's ordering site lists them for the sampled store. The guide prints servings, not slices, and Domino's publishes no slice count, so no per-slice item is made.",
+  "servingModel": "One item is one whole pizza (what Domino's sells): each printed serving (‘1/8 of Pizza’, ‘1/6’, ‘1/3’ ...) times its denominator. Sizes and crusts are the item’s versions, as Domino's ordering site lists them for the sampled store. Slices are not separate items: a pizza that is cut into slices gets a slice count, and the app lets you log part of it (see Slices).",
   "pizza": {
     "pizzaProduct": "S_PIZZA",
     "dominoProduct": "P_DOMINO",

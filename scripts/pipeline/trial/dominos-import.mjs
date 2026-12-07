@@ -339,7 +339,7 @@ gaps.push({ name: "Specialty pizza edits", reasons: [cfg.pizza.specialtyEdits], 
 gaps.push({ name: "Toppings beyond the first", reasons: ["Domino's prints each topping as on a 1-topping pizza and says more toppings change the numbers: each added topping uses its 1-topping number (can read a little high)"], level: 1 });
 gaps.push({ name: "Light / Extra toppings and sauce", reasons: ["Domino's prints Light and Extra for cheese only: no Light/Extra for toppings or sauce"], level: 3 });
 gaps.push({ name: "Drinks", reasons: ["Domino's publishes no drink numbers (the guide points to the package label): the maker's label from the shared packaged-drinks reference; 2-liter bottles are the label scaled to the whole bottle (calculated)"], level: 1 });
-gaps.push({ name: "Per-slice logging", reasons: ["items are whole pizzas: the guide prints servings (1/3 to 1/8 of a pizza), not slices, and Domino's publishes no slice count"], level: 2 });
+gaps.push({ name: "Slices", reasons: ["slice counts come from the guide serving (1/8, or 1/6 for New York Style); Small, Gluten Free, Personal and Crunchy Thin are not cut into countable slices, so they log whole only"], level: 1 });
 gaps.push({ name: "Pieces not a multiple of the printed serving", reasons: scaledNotes, level: 1 });
 
 const restaurant = {
