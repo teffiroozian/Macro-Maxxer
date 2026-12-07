@@ -72,6 +72,15 @@
       "retrievedAt": "2026-12-07",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "panda-express": {
+      "path": "/restaurants/panda-express/brand/logo.svg",
+      "sourcePath": "/restaurants/panda-express/brand/logo-source.svg",
+      "sourceUrl": "https://www.pandaexpress.com/assets/images/logo_drupal.svg",
+      "sourceLocator": "Header logo on Panda's ordering site (img.logo, alt \"Panda Express Chinese Kitchen\", data-cy=header-panda-icon), served as image/svg+xml",
+      "retrievedAt": "2026-12-07",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

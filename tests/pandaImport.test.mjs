@@ -1,0 +1,78 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+
+// Panda Express (panda-express) is only in the staged catalog, so this file runs as the staged preview.
+process.env.NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW = "staged";
+
+const { getImportedRestaurant } = await import("../lib/restaurantImports/catalog.ts");
+const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount, setChoice, isBundleComplete } = await import("../lib/bundles.ts");
+
+const panda = getImportedRestaurant("panda-express");
+const menu = panda.menu;
+const byName = (n) => menu.items.find((i) => i.name === n);
+const orderable = menu.items.filter((i) => !i.sourceOnly && !i.bundle);
+const slotsOf = (n) => resolveBundleSlots(byName(n).bundle, menu.items);
+const keyOf = (slot, name) => slot.resolved.find((o) => o.item.name === name).id;
+
+test("Panda Express opens in the staged preview with its own section order, logo and cover color", async () => {
+  assert.ok(panda, "panda-express is in the staged catalog");
+  assert.equal(panda.entry.coverColor, "#CE202E");
+  assert.equal(panda.entry.logo, "/restaurants/panda-express/brand/logo.svg");
+  const { createRestaurantMenu, groupRows, menuRows, defaultView } = await import("../lib/native/restaurantMenu.ts");
+  const restaurantMenu = createRestaurantMenu("panda-express", menu.items);
+  const view = defaultView(restaurantMenu);
+  const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-07T12:00:00"));
+  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+});
+
+test("bases and entrées are Panda's published portions; every number is a full panel", () => {
+  assert.equal(byName("The Original Orange Chicken").nutrition.calories, 560);
+  assert.equal(byName("Grilled Teriyaki Chicken").nutrition.protein, 38);
+  assert.equal(byName("Chow Mein").nutrition.calories, 520);
+  assert.equal(byName("Super Greens (Entrée)").nutrition.calories, 45);
+  for (const i of orderable) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
+    for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
+  assert.ok(!byName("Cantonese BBQ Brisket"), "no macros published: left out");
+});
+
+test("Bowl, Plate and Bigger Plate: a base as two halves plus 1, 2 or 3 entrées", () => {
+  for (const [name, entrees, card] of [["Bowl", 1, 1130], ["Plate", 2, 1690], ["Bigger Plate", 3, 2250]]) {
+    const slots = slotsOf(name);
+    assert.equal(byName(name).nutrition.calories, card, `${name} card`);
+    assert.equal(bundleTotal(slots, defaultBundleSelection(slots)).calories, card, `${name} picker`);
+    assert.equal(slots[0].kind, "mix"); assert.equal(slots[0].quantity, 2);
+    assert.equal(slots[1].kind === "choice" ? 1 : slots[1].quantity, entrees);
+  }
+});
+
+test("Half and Half: half Chow Mein + half Fried Rice; double Orange Chicken on a Plate", () => {
+  const slots = slotsOf("Plate");
+  let sel = defaultBundleSelection(slots);
+  const base = slots[0], entree = slots[1];
+  sel = { ...sel, [base.id]: {} };
+  sel = stepCount(sel, base, keyOf(base, "Chow Mein (half)"), 1);
+  sel = stepCount(sel, base, keyOf(base, "Fried Rice (half)"), 1);
+  assert.equal(stepCount(sel, base, keyOf(base, "Super Greens (half)"), 1), sel, "only two halves");
+  sel = { ...sel, [entree.id]: {} };
+  sel = stepCount(sel, entree, keyOf(entree, "Kung Pao Chicken"), 1);
+  sel = stepCount(sel, entree, keyOf(entree, "Kung Pao Chicken"), 1);
+  assert.ok(isBundleComplete(slots, sel));
+  const t = bundleTotal(slots, sel);
+  assert.equal(t.calories, 520 / 2 + 610 / 2 + 270 * 2);
+  assert.equal(t.protein, 14 / 2 + 15 / 2 + 20 * 2);
+});
+
+test("Cub Meals sum their kids-size parts; the drink choice is juice or water", () => {
+  const slots = slotsOf("The Original Orange Chicken Cub Meal");
+  assert.equal(byName("The Original Orange Chicken Cub Meal").nutrition.calories, 120 + 360 + 40);
+  const drink = slots.find((s) => s.label === "Drink");
+  const sel = setChoice(defaultBundleSelection(slots), drink.id, keyOf(drink, "Honest Kids Appley Ever After Juice"));
+  assert.equal(bundleTotal(slots, sel).calories, 120 + 360 + 40 + 35);
+});
+
+test("fountain drinks come in Panda's four cup sizes, 22 oz by default", () => {
+  const coke = byName("Coca-Cola");
+  assert.deepEqual(coke.variants.map((v) => [v.label, v.nutrition.calories]), [["12 oz", 140], ["22 oz", 260], ["30 oz", 360], ["42 oz", 500]]);
+  assert.equal(coke.variants.find((v) => v.id === coke.defaultVariantId).label, "22 oz");
+  assert.ok(!menu.items.some((i) => /\bice\b/i.test(i.name)));
+});
