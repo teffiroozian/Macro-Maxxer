@@ -1,6 +1,6 @@
 {
   "restaurant": "dominos",
-  "generatedAt": "2026-12-07T22:22:18.826Z",
+  "generatedAt": "2026-12-07T22:24:14.150Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-07T19:40:33.099Z",
     "store": "2026-12-07T19:40:34.376Z"
@@ -18009,7 +18009,7 @@
           "from": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
           "numbers": {
             "calories": {
-              "value": 811.54,
+              "value": 810,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18021,7 +18021,7 @@
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "carbs": {
-              "value": 219.79,
+              "value": 220,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18051,7 +18051,7 @@
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "sodium": {
-              "value": 253.61,
+              "value": 250,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18063,7 +18063,7 @@
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "sugars": {
-              "value": 219.79,
+              "value": 220,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18126,7 +18126,7 @@
               "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
             },
             "sodium": {
-              "value": 66.67,
+              "value": 65,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
@@ -18195,7 +18195,7 @@
               "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
             },
             "sodium": {
-              "value": 225.43,
+              "value": 230,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
@@ -18283,7 +18283,7 @@
           "from": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)",
           "numbers": {
             "calories": {
-              "value": 912.98,
+              "value": 910,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18295,7 +18295,7 @@
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "carbs": {
-              "value": 250.22,
+              "value": 250,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18307,13 +18307,13 @@
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "sodium": {
-              "value": 270.51,
+              "value": 270,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
             },
             "sugars": {
-              "value": 246.84,
+              "value": 247,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz)"
@@ -18339,7 +18339,7 @@
           "from": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
           "numbers": {
             "calories": {
-              "value": 233.33,
+              "value": 230,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
@@ -18351,7 +18351,7 @@
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
             },
             "carbs": {
-              "value": 63.33,
+              "value": 63,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
@@ -18363,13 +18363,13 @@
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
             },
             "sodium": {
-              "value": 108.33,
+              "value": 110,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
             },
             "sugars": {
-              "value": 63.33,
+              "value": 63,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
@@ -18389,7 +18389,7 @@
           "from": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
           "numbers": {
             "calories": {
-              "value": 788.99,
+              "value": 790,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
@@ -18401,7 +18401,7 @@
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
             },
             "carbs": {
-              "value": 214.16,
+              "value": 214,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
@@ -18413,13 +18413,13 @@
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
             },
             "sodium": {
-              "value": 366.32,
+              "value": 370,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
             },
             "sugars": {
-              "value": 214.16,
+              "value": 214,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
@@ -18514,7 +18514,7 @@
           "from": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
           "numbers": {
             "calories": {
-              "value": 275,
+              "value": 280,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
@@ -18568,7 +18568,7 @@
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
             },
             "sugars": {
-              "value": 72.5,
+              "value": 73,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
@@ -18583,7 +18583,7 @@
           "from": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
           "numbers": {
             "calories": {
-              "value": 929.89,
+              "value": 930,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
@@ -18595,7 +18595,7 @@
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
             },
             "carbs": {
-              "value": 253.61,
+              "value": 254,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
@@ -18625,7 +18625,7 @@
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
             },
             "sodium": {
-              "value": 676.28,
+              "value": 680,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
@@ -18637,7 +18637,7 @@
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
             },
             "sugars": {
-              "value": 245.15,
+              "value": 245,
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"

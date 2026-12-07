@@ -18,8 +18,8 @@ test("a label for that container is published; any other container is scaled by 
   assert.equal(coke20.n.calories, 240);
   const coke2l = packagedDrink("coca-cola-original", "2l-bottle");
   assert.equal(coke2l.method, "calculated");
-  assert.equal(Math.round(coke2l.n.calories), 812);
-  assert.equal(packagedDrink("minute-maid-fruit-punch", "20oz-bottle").n.calories, 275);
+  assert.equal(coke2l.n.calories, 810, "scaled, then label-rounded once");
+  assert.equal(packagedDrink("minute-maid-fruit-punch", "20oz-bottle").n.calories, 280);
   // Nutrients the label doesn't give stay unknown, never 0.
   assert.equal(packagedDrink("sprite", "20oz-bottle").n.satFat, null);
   assert.throws(() => packagedDrink("pepsi", "20oz-bottle"), /no product/);

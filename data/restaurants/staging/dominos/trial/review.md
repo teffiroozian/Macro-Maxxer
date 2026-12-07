@@ -171,16 +171,16 @@ Domino's prints two cheese amounts: one for a cheese-only pizza and a smaller on
 Domino's prints no drink numbers (its guide points to the package label). Each drink is the maker's own label from data/packaged-drinks.json (shared by every restaurant that resells the same bottle), sized to what store 1100 sells: the whole bottle. A label printed for that bottle is used as printed; otherwise it is scaled by volume (calculated).
 
 - Coke® 20 oz bottle: 240 cal (published; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
-- Coke® 2-liter bottle: 811.54 cal (calculated; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
+- Coke® 2-liter bottle: 810 cal (calculated; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
 - Diet Coke® 20 oz bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
 - Diet Coke® 2-liter bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
 - Fanta® Orange 20 oz bottle: 270 cal (published; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
-- Fanta® Orange 2-liter bottle: 912.98 cal (calculated; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
-- Sprite® 20 oz bottle: 233.33 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
-- Sprite® 2-liter bottle: 788.99 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
+- Fanta® Orange 2-liter bottle: 910 cal (calculated; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
+- Sprite® 20 oz bottle: 230 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
+- Sprite® 2-liter bottle: 790 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
 - Dasani® Bottle Water 20 oz bottle: 0 cal (published; The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/dasani/purified-water, read 2026-12-07)
-- Minute Maid® Fruit Punch 20 oz bottle: 275 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
-- Minute Maid® Fruit Punch 2-liter bottle: 929.89 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
+- Minute Maid® Fruit Punch 20 oz bottle: 280 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
+- Minute Maid® Fruit Punch 2-liter bottle: 930 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
 
 ## Left out
 
