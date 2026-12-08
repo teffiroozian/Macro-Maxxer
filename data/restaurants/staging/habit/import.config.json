@@ -35,7 +35,8 @@
   },
   "evidence": {
     "nutrition": "evidence/nutrition-table.json",
-    "menuPage": "evidence/menu-page.json"
+    "menuPage": "evidence/menu-page.json",
+    "orderSite": "evidence/order-site.json"
   },
   "sourceRule": "Habit's nutrition table (current as of June 2026, full panels) is the number shown. habitburger.com/menu prints its own calories, which differ on 19 of 36 checks (12 beyond the conflict rule, 11 of them higher, by up to 260 cal); those numbers look like the older ones (they match the app's old placeholder, e.g. Santa Barbara Char 1210, Double Char with Cheese 870) and the table is internally consistent (Double Charburger = Charburger + one 150-cal patty; with Cheese = + one 60-cal American slice). The menu page is only a cross-check, and the source of what Habit sells.",
   "items": [
@@ -54,7 +55,37 @@
       ],
       "addOns": "burger",
       "menu": "Charburger with Cheese",
-      "menuChoice": "Charburger no cheese"
+      "menuChoice": "Charburger no cheese",
+      "parts": [
+        {
+          "label": "Plain Bun",
+          "row": "Bread Options/Plain Bun",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Charburger with Cheese",
@@ -62,7 +93,43 @@
       "row": "Charburgers/Charburger with Cheese",
       "addOns": "burger",
       "menu": "Charburger with Cheese",
-      "menuChoice": "Charburger with Cheese"
+      "menuChoice": "Charburger with Cheese",
+      "parts": [
+        {
+          "label": "Plain Bun",
+          "row": "Bread Options/Plain Bun",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "American Cheese",
+          "row": "Optional Items/American Cheese (1 slice)",
+          "quantity": 1,
+          "exact": true
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Double Charburger",
@@ -70,7 +137,37 @@
       "row": "Charburgers/Double Charburger",
       "addOns": "burger",
       "menu": "Double Char with Cheese",
-      "menuChoice": "Double Char no cheese"
+      "menuChoice": "Double Char no cheese",
+      "parts": [
+        {
+          "label": "Plain Bun",
+          "row": "Bread Options/Plain Bun",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 2,
+          "keep": true
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Double Char with Cheese",
@@ -78,14 +175,90 @@
       "row": "Charburgers/Double Char with Cheese",
       "addOns": "burger",
       "menu": "Double Char with Cheese",
-      "menuChoice": "Double Char with Cheese"
+      "menuChoice": "Double Char with Cheese",
+      "parts": [
+        {
+          "label": "Plain Bun",
+          "row": "Bread Options/Plain Bun",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 2,
+          "keep": true
+        },
+        {
+          "label": "American Cheese",
+          "row": "Optional Items/American Cheese (1 slice)",
+          "quantity": 2,
+          "exact": true
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Santa Barbara Char",
       "category": "Charburgers",
       "row": "Charburgers/Santa Barbara Char",
       "addOns": "burger",
-      "menu": "Santa Barbara Char"
+      "menu": "Santa Barbara Char",
+      "parts": [
+        {
+          "label": "Sourdough with Butter",
+          "row": "Bread Options/Sourdough with Butter",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 2,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Chunky Avocado",
+          "row": "Optional Items/Chunky Avocado (1 scoop)",
+          "quantity": 1
+        },
+        {
+          "label": "American Cheese",
+          "row": "Optional Items/American Cheese (1 slice)",
+          "quantity": 1
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Teriyaki Char",
@@ -94,7 +267,47 @@
       "addOns": "burger",
       "menu": "Teriyaki Char with Cheese",
       "menuChoice": "Teriyaki Char no cheese",
-      "note": "The table's Teriyaki Char (580) is the one without cheese (menu page: 570 without, 640 with); cheese is an add-on (+60 = 640)."
+      "note": "The table's Teriyaki Char (580) is the one without cheese (menu page: 570 without, 640 with); cheese is an add-on (+60 = 640).",
+      "parts": [
+        {
+          "label": "Plain Bun",
+          "row": "Bread Options/Plain Bun",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Beef Patty",
+          "row": "Optional Items/Beef Patty",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Pineapple Slice",
+          "row": "Optional Items/Pineapple Slice",
+          "quantity": 1
+        },
+        {
+          "label": "Teriyaki Sauce",
+          "row": "Dressings & Sauces/Teriyaki Sauce (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Caramelized Onions",
+          "row": "Optional Items/Caramelized Onions (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "BBQ Bacon Char",
@@ -111,6 +324,16 @@
       "menu": "Portabella Char"
     },
     {
+      "name": "Patty Melt",
+      "category": "Charburgers",
+      "orderSite": "Patty Melt"
+    },
+    {
+      "name": "Steakhouse Peppercorn Char",
+      "category": "Charburgers",
+      "orderSite": "Steakhouse Peppercorn Char"
+    },
+    {
       "name": "Grilled Chicken Sandwich",
       "category": "Sandwiches",
       "row": "Sandwiches/Grilled Chicken Sandwich on Wheat",
@@ -122,7 +345,42 @@
       "category": "Sandwiches",
       "row": "Sandwiches/Chicken Club on Sourdough",
       "addOns": "burger",
-      "menu": "Chicken Club"
+      "menu": "Chicken Club",
+      "parts": [
+        {
+          "label": "Sourdough with Butter",
+          "row": "Bread Options/Sourdough with Butter",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Grilled Chicken Breast",
+          "row": "Optional Items/Chicken Breast",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Lettuce",
+          "row": "Bread Options/Iceberg Lettuce",
+          "quantity": 1,
+          "keep": true
+        },
+        {
+          "label": "Bacon (2 Strips)",
+          "row": "Optional Items/Bacon (2 strips)",
+          "quantity": 1
+        },
+        {
+          "label": "Avocado Half",
+          "row": "Optional Items/Avocado Half",
+          "quantity": 1
+        },
+        {
+          "label": "Mayo",
+          "row": "Optional Items/Mayo (1 TBSP)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Sirloin Steak Sandwich",
@@ -158,28 +416,146 @@
       "category": "Salads",
       "row": "Salads (with dressing)/Santa Barbara Cobb",
       "addOns": "salad",
-      "menu": "Santa Barbara Cobb"
+      "menu": "Santa Barbara Cobb",
+      "parts": [
+        {
+          "label": "Grilled Chicken Breast",
+          "row": "Optional Items/Chicken Breast",
+          "quantity": 1
+        },
+        {
+          "label": "Hard-Boiled Egg",
+          "row": "Optional Items/Egg, Hardboiled",
+          "quantity": 1
+        },
+        {
+          "label": "Avocado Half",
+          "row": "Optional Items/Avocado Half",
+          "quantity": 1
+        },
+        {
+          "label": "Bacon (2 Strips)",
+          "row": "Optional Items/Bacon (2 strips)",
+          "quantity": 1
+        },
+        {
+          "label": "Crumbled Cheddar",
+          "row": "Optional Items/Crumbled Cheddar Cheese (1 slice)",
+          "quantity": 1
+        },
+        {
+          "label": "Pickled Red Onion",
+          "row": "Optional Items/Pickled Red Onion",
+          "quantity": 1
+        },
+        {
+          "label": "Classic Ranch Dressing",
+          "row": "Dressings & Sauces/Classic Ranch Dressing (2 oz)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "BBQ Chicken Salad",
       "category": "Salads",
       "row": "Salads (with dressing)/BBQ Chicken Salad",
       "addOns": "salad",
-      "menu": "BBQ Chicken Salad"
+      "menu": "BBQ Chicken Salad",
+      "parts": [
+        {
+          "label": "Grilled Chicken Breast",
+          "row": "Optional Items/Chicken Breast",
+          "quantity": 1
+        },
+        {
+          "label": "Bacon (2 Strips)",
+          "row": "Optional Items/Bacon (2 strips)",
+          "quantity": 1
+        },
+        {
+          "label": "Onion Tanglers",
+          "row": "Optional Items/Onion Tanglers",
+          "quantity": 1
+        },
+        {
+          "label": "Corn & Black Bean Salsa",
+          "row": "Optional Items/Corn & Black Bean Salsa",
+          "quantity": 1
+        },
+        {
+          "label": "Crumbled Cheddar",
+          "row": "Optional Items/Crumbled Cheddar Cheese (1 slice)",
+          "quantity": 1
+        },
+        {
+          "label": "BBQ Sauce",
+          "row": "Dressings & Sauces/BBQ Sauce (1 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Classic Ranch Dressing",
+          "row": "Dressings & Sauces/Classic Ranch Dressing (2 oz)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Mango Miso Crunch",
       "category": "Salads",
       "row": "Salads (with dressing)/Mango Miso Crunch",
       "addOns": "salad",
-      "menu": "Mango Miso Crunch"
+      "menu": "Mango Miso Crunch",
+      "parts": [
+        {
+          "label": "Grilled Chicken Breast",
+          "row": "Optional Items/Chicken Breast",
+          "quantity": 1
+        },
+        {
+          "label": "Mango Salsa",
+          "row": "Optional Items/Mango Salsa (2 oz)",
+          "quantity": 1
+        },
+        {
+          "label": "Wonton Almond Mix",
+          "row": "Optional Items/Wonton Almond Mix",
+          "quantity": 1
+        },
+        {
+          "label": "Miso Ginger Dressing",
+          "row": "Dressings & Sauces/Miso Ginger Dressing (2 oz)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Grilled Chicken Caesar",
       "category": "Salads",
       "row": "Salads (with dressing)/Grilled Chicken Caesar",
       "addOns": "salad",
-      "menu": "Grilled Chicken Caesar"
+      "menu": "Grilled Chicken Caesar",
+      "parts": [
+        {
+          "label": "Grilled Chicken Breast",
+          "row": "Optional Items/Chicken Breast",
+          "quantity": 1
+        },
+        {
+          "label": "Parmesan Cheese",
+          "row": "Optional Items/Parmesan Cheese",
+          "quantity": 1
+        },
+        {
+          "label": "Croutons",
+          "row": "Optional Items/Croutons (2TBS)",
+          "quantity": 1
+        },
+        {
+          "label": "Lemon Caesar Dressing",
+          "row": "Dressings & Sauces/Lemon Caesar Dressing (2 oz)",
+          "quantity": 1
+        }
+      ]
     },
     {
       "name": "Garden Ranch Salad",
@@ -203,7 +579,29 @@
         "Garden Ranch",
         "Garden Ranch w/ Chicken"
       ],
-      "note": "With Chicken = the salad + Habit's Chicken Breast row (420 + 180 = 600; the menu page prints 600)."
+      "note": "With Chicken = the salad + Habit's Chicken Breast row (420 + 180 = 600; the menu page prints 600).",
+      "parts": [
+        {
+          "label": "Crumbled Cheddar",
+          "row": "Optional Items/Crumbled Cheddar Cheese (1 slice)",
+          "quantity": 1
+        },
+        {
+          "label": "Croutons",
+          "row": "Optional Items/Croutons (2TBS)",
+          "quantity": 1
+        },
+        {
+          "label": "Classic Ranch Dressing",
+          "row": "Dressings & Sauces/Classic Ranch Dressing (2 oz)",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse Peppercorn Salad",
+      "category": "Salads",
+      "orderSite": "Steakhouse Peppercorn Salad"
     },
     {
       "name": "French Fries",
@@ -258,6 +656,11 @@
       ],
       "menu": "Tempura Green Beans & Fries",
       "note": "Half of each table row (220 + 125 = 345), inside the menu page's 250-440."
+    },
+    {
+      "name": "Parmesan-Crusted Mozz Tots",
+      "category": "Sides",
+      "orderSite": "Parmesan-Crusted Mozz Tots"
     },
     {
       "name": "Crispy Chicken Bites",
@@ -361,6 +764,16 @@
       "category": "Shakes & Desserts",
       "row": "Desserts (with whipped cream)/Salted Caramel Shake",
       "menu": "Salted Caramel Shake"
+    },
+    {
+      "name": "Peppermint Bark Shake",
+      "category": "Shakes & Desserts",
+      "orderSite": "Peppermint Bark Shake"
+    },
+    {
+      "name": "Double Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "orderSite": "Double Chocolate Shake"
     },
     {
       "name": "Sundae",
@@ -676,16 +1089,15 @@
     "Beverages/Pepsi Zero Sugar": "Same drink as Pepsi Zero (0 cal); one item.",
     "Beverages/Tropicana Original Lemonade": "Prints the exact panel of Tropicana Lemonade low Sugar (35 cal, 8 g sugar), not an original lemonade's: likely a copy, left out.",
     "Bread Options/Seeded Bun": "Bread swaps are not offered: Habit's Lettuce Wrap Charburger (290) is 30 cal off a swap built from these rows (480 - Plain Bun 170 + Iceberg Lettuce 10 = 320).",
-    "Bread Options/Sourdough with Butter": "Bread swaps are not offered (see Seeded Bun).",
     "Bread Options/Wheat Bun": "Bread swaps are not offered (see Seeded Bun).",
-    "Bread Options/Plain Bun": "Bread swaps are not offered (see Seeded Bun).",
-    "Bread Options/Iceberg Lettuce": "Lettuce wrap is the Charburger's printed Lettuce Wrap version; not a swap elsewhere.",
     "Optional Items/Veggie Patty": "Already in the Veggie Burger; Habit offers no veggie patty add-on on the menu page.",
     "Optional Items/Margarine (2 Tsp)": "Grill spread already inside the items' panels.",
     "Optional Items/Whipped Cream (2 TBS)": "Already in every shake and sundae panel ('with whipped cream'); Habit doesn't say how much each uses, so it is not removable."
   },
   "leftOut": [
-    "Regular Drink and Large Drink: Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving."
+    "Regular Drink and Large Drink: Habit publishes no cup sizes anywhere (menu page, nutrition table and ordering site), only 0-204 and 0-296 cal ranges, so fountain drinks are its 8 fl oz serving.",
+    "Dipping Trio Boxes ($10 deals): ranges only, and the dipping cheeseburger and small side have no rows.",
+    "Hand Made Juices, Cucumber Limeade, Dragonfruit Limeade, Housemade Lemonade, Iced Tea: on the ordering site with no number (juices 270-390 range only)."
   ],
   "bundles": {
     "rule": "Meals, kids meals and CharBoxes are bundles of items already on the menu; each total is the sum of the picks. The card is the default build.",
@@ -872,6 +1284,18 @@
           ]
         ]
       }
+    }
+  },
+  "partsRule": {
+    "rule": "Habit lists each burger's and salad's toppings on its menu page and prints a number for most of them as its own row, but not how much of each goes on the item (and nothing for tomato or pickles). A part is removable only where the parts with rows add up to no more than the item's printed total. Cheese on the Charburger and Double Char is exact (Habit's own rows prove it: Charburger 480, with Cheese 540; Double 630, with Cheese 750). Patties are not removable (a single is the Charburger). Any other removal subtracts Habit's row for that part and the app marks the total Estimated. Adding one more serving (Extra) is Habit's own optional-item number and stays exact.",
+    "note": "Estimated: Habit doesn't print how much of this goes on the item, so the removal uses its standard serving.",
+    "skipped": {
+      "BBQ Bacon Char": "seeded bun 200 + patty 150 + American 60 + bacon 100 + BBQ 60 + onion tanglers 60 + lettuce 10 + mayo 100 = 740, over its 650",
+      "Portabella Char": "bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765, over its 700",
+      "Grilled Chicken Sandwich": "wheat bun 150 + chicken 180 + American 60 + caramelized onions 25 + lettuce 10 + BBQ 60 + mayo 100 = 585, over its 550",
+      "Sirloin Steak Sandwich": "sourdough 390 + steak 140 + cheddar 80 + BBQ 60 + caramelized onions 25 + lettuce 10 + garlic aioli 210 = 915, over its 760",
+      "Ahi Tuna Filet Sandwich": "seeded bun 200 + ahi 130 + teriyaki 70 + lettuce 10 + tartar 140 = 550, over its 400",
+      "Veggie Burger with Cheese": "wheat bun 150 + veggie patty 140 + American 60 + lettuce 10 + sweet mustard 160 = 520, over its 480"
     }
   }
 }

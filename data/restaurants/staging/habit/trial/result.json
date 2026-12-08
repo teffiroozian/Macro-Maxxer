@@ -1,6 +1,6 @@
 {
   "restaurant": "habit",
-  "generatedAt": "2026-12-08T19:58:07.495Z",
+  "generatedAt": "2026-12-08T20:23:03.901Z",
   "evidenceRetrievedAt": {
     "table": "2026-12-08T19:07:52.084Z",
     "menuPage": "2026-12-08T19:07:52.084Z"
@@ -22,12 +22,12 @@
   "score": {
     "full": 71,
     "partial": 0,
-    "calories-only": 0,
+    "calories-only": 6,
     "none": 0,
-    "items": 65,
+    "items": 71,
     "bundles": 15,
-    "sizes": 71,
-    "ingredientRecords": 306,
+    "sizes": 77,
+    "ingredientRecords": 309,
     "itemsWithEdits": 18
   },
   "bundleTotals": [
@@ -155,6 +155,159 @@
       "shown": 4440,
       "printed": "3240-6000",
       "picks": "Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + French Fries + French Fries + French Fries + French Fries + Classic Ranch + Classic Ranch + Classic Ranch + Classic Ranch"
+    }
+  ],
+  "partSums": [
+    {
+      "name": "Charburger",
+      "sum": 455,
+      "printed": 480,
+      "parts": [
+        "Plain Bun 170",
+        "Beef Patty 150",
+        "Lettuce 10",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Charburger with Cheese",
+      "sum": 515,
+      "printed": 540,
+      "parts": [
+        "Plain Bun 170",
+        "Beef Patty 150",
+        "Lettuce 10",
+        "American Cheese 60",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Double Charburger",
+      "sum": 605,
+      "printed": 630,
+      "parts": [
+        "Plain Bun 170",
+        "Lettuce 10",
+        "Beef Patty (2 x) 300",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Double Char with Cheese",
+      "sum": 725,
+      "printed": 750,
+      "parts": [
+        "Plain Bun 170",
+        "Lettuce 10",
+        "Beef Patty (2 x) 300",
+        "American Cheese (2 Slices) 120",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Santa Barbara Char",
+      "sum": 965,
+      "printed": 1070,
+      "parts": [
+        "Sourdough with Butter 390",
+        "Beef Patty (2 x) 300",
+        "Lettuce 10",
+        "Chunky Avocado 80",
+        "American Cheese 60",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Teriyaki Char",
+      "sum": 545,
+      "printed": 580,
+      "parts": [
+        "Plain Bun 170",
+        "Beef Patty 150",
+        "Lettuce 10",
+        "Pineapple Slice 20",
+        "Teriyaki Sauce 70",
+        "Caramelized Onions 25",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Chicken Club",
+      "sum": 860,
+      "printed": 900,
+      "parts": [
+        "Sourdough with Butter 390",
+        "Grilled Chicken Breast 180",
+        "Lettuce 10",
+        "Bacon (2 Strips) 100",
+        "Avocado Half 80",
+        "Mayo 100"
+      ]
+    },
+    {
+      "name": "Santa Barbara Cobb",
+      "sum": 730,
+      "printed": 770,
+      "parts": [
+        "Grilled Chicken Breast 180",
+        "Hard-Boiled Egg 70",
+        "Avocado Half 80",
+        "Bacon (2 Strips) 100",
+        "Crumbled Cheddar 80",
+        "Pickled Red Onion 10",
+        "Classic Ranch Dressing 210"
+      ]
+    },
+    {
+      "name": "BBQ Chicken Salad",
+      "sum": 740,
+      "printed": 750,
+      "parts": [
+        "Grilled Chicken Breast 180",
+        "Bacon (2 Strips) 100",
+        "Onion Tanglers 60",
+        "Corn & Black Bean Salsa 50",
+        "Crumbled Cheddar 80",
+        "BBQ Sauce 60",
+        "Classic Ranch Dressing 210"
+      ]
+    },
+    {
+      "name": "Mango Miso Crunch",
+      "sum": 515,
+      "printed": 550,
+      "parts": [
+        "Grilled Chicken Breast 180",
+        "Mango Salsa 45",
+        "Wonton Almond Mix 80",
+        "Miso Ginger Dressing 210"
+      ]
+    },
+    {
+      "name": "Grilled Chicken Caesar",
+      "sum": 540,
+      "printed": 580,
+      "parts": [
+        "Grilled Chicken Breast 180",
+        "Parmesan Cheese 70",
+        "Croutons 90",
+        "Lemon Caesar Dressing 200"
+      ]
+    },
+    {
+      "name": "Garden Ranch Salad",
+      "sum": 380,
+      "printed": 420,
+      "parts": [
+        "Crumbled Cheddar 80",
+        "Croutons 90",
+        "Classic Ranch Dressing 210"
+      ]
     }
   ],
   "checks": {
@@ -505,6 +658,36 @@
   },
   "caloriesOnly": [
     {
+      "name": "Patty Melt",
+      "calories": 880,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
+      "name": "Steakhouse Peppercorn Char",
+      "calories": 640,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
+      "name": "Steakhouse Peppercorn Salad",
+      "calories": 900,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
+      "name": "Parmesan-Crusted Mozz Tots",
+      "calories": 440,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
+      "name": "Peppermint Bark Shake",
+      "calories": 680,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
+      "name": "Double Chocolate Shake",
+      "calories": 840,
+      "note": "new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table"
+    },
+    {
       "name": "Bottled Water",
       "calories": 0
     }
@@ -535,28 +718,10 @@
       "why": "Bread swaps are not offered: Habit's Lettuce Wrap Charburger (290) is 30 cal off a swap built from these rows (480 - Plain Bun 170 + Iceberg Lettuce 10 = 320)."
     },
     {
-      "row": "Bread Options/Sourdough with Butter",
-      "name": "Sourdough with Butter",
-      "calories": 390,
-      "why": "Bread swaps are not offered (see Seeded Bun)."
-    },
-    {
       "row": "Bread Options/Wheat Bun",
       "name": "Wheat Bun",
       "calories": 150,
       "why": "Bread swaps are not offered (see Seeded Bun)."
-    },
-    {
-      "row": "Bread Options/Plain Bun",
-      "name": "Plain Bun",
-      "calories": 170,
-      "why": "Bread swaps are not offered (see Seeded Bun)."
-    },
-    {
-      "row": "Bread Options/Iceberg Lettuce",
-      "name": "Iceberg Lettuce",
-      "calories": 10,
-      "why": "Lettuce wrap is the Charburger's printed Lettuce Wrap version; not a swap elsewhere."
     },
     {
       "row": "Optional Items/Veggie Patty",
@@ -722,6 +887,10 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
           "American Cheese",
@@ -729,11 +898,9 @@
           "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -817,18 +984,20 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "American Cheese",
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
-          "American Cheese",
           "White American Cheese",
           "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -912,6 +1081,10 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
           "American Cheese",
@@ -919,11 +1092,9 @@
           "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -1007,18 +1178,20 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "American Cheese (2 Slices)",
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
-          "American Cheese",
           "White American Cheese",
           "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -1102,18 +1275,20 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Chunky Avocado",
+          "American Cheese",
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
-          "American Cheese",
           "White American Cheese",
           "Bacon (2 Strips)",
-          "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -1197,6 +1372,12 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Pineapple Slice",
+          "Teriyaki Sauce",
+          "Caramelized Onions",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
           "American Cheese",
@@ -1204,14 +1385,10 @@
           "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
-          "Caramelized Onions",
           "Onion Tanglers",
-          "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
-          "Teriyaki Sauce",
           "Roasted Garlic Aioli",
           "Sweet Mustard",
           "Tartar Sauce"
@@ -1409,6 +1586,64 @@
       }
     },
     {
+      "name": "Patty Melt",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 880,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse Peppercorn Char",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 640,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Grilled Chicken Sandwich",
       "category": "Sandwiches",
       "variants": [
@@ -1577,18 +1812,21 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Bacon (2 Strips)",
+          "Avocado Half",
+          "Mayo"
+        ],
         "Add-ons": [
           "Extra Beef Patty",
           "American Cheese",
           "White American Cheese",
-          "Bacon (2 Strips)",
           "Chunky Avocado",
           "Portabella Mushrooms",
           "Caramelized Onions",
           "Onion Tanglers",
           "Pineapple Slice",
           "Pickled Red Onion",
-          "Mayo",
           "Classic Ranch",
           "BBQ Sauce",
           "Teriyaki Sauce",
@@ -2031,21 +2269,23 @@
         }
       ],
       "edits": {
-        "Add-ons": [
+        "Ingredients": [
           "Grilled Chicken Breast",
-          "Ahi Tuna",
-          "Sirloin Steak",
+          "Hard-Boiled Egg",
           "Avocado Half",
           "Bacon (2 Strips)",
-          "Hard-Boiled Egg",
           "Crumbled Cheddar",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing"
+        ],
+        "Add-ons": [
+          "Ahi Tuna",
+          "Sirloin Steak",
           "Parmesan Cheese",
           "Croutons",
           "Corn & Black Bean Salsa",
           "Mango Salsa",
           "Wonton Almond Mix",
-          "Pickled Red Onion",
-          "Classic Ranch Dressing",
           "Lemon Caesar Dressing",
           "Miso Ginger Dressing",
           "House Dressing"
@@ -2126,21 +2366,25 @@
         }
       ],
       "edits": {
-        "Add-ons": [
+        "Ingredients": [
           "Grilled Chicken Breast",
+          "Bacon (2 Strips)",
+          "Onion Tanglers",
+          "Corn & Black Bean Salsa",
+          "Crumbled Cheddar",
+          "BBQ Sauce",
+          "Classic Ranch Dressing"
+        ],
+        "Add-ons": [
           "Ahi Tuna",
           "Sirloin Steak",
           "Avocado Half",
-          "Bacon (2 Strips)",
           "Hard-Boiled Egg",
-          "Crumbled Cheddar",
           "Parmesan Cheese",
           "Croutons",
-          "Corn & Black Bean Salsa",
           "Mango Salsa",
           "Wonton Almond Mix",
           "Pickled Red Onion",
-          "Classic Ranch Dressing",
           "Lemon Caesar Dressing",
           "Miso Ginger Dressing",
           "House Dressing"
@@ -2221,8 +2465,13 @@
         }
       ],
       "edits": {
-        "Add-ons": [
+        "Ingredients": [
           "Grilled Chicken Breast",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Miso Ginger Dressing"
+        ],
+        "Add-ons": [
           "Ahi Tuna",
           "Sirloin Steak",
           "Avocado Half",
@@ -2232,12 +2481,9 @@
           "Parmesan Cheese",
           "Croutons",
           "Corn & Black Bean Salsa",
-          "Mango Salsa",
-          "Wonton Almond Mix",
           "Pickled Red Onion",
           "Classic Ranch Dressing",
           "Lemon Caesar Dressing",
-          "Miso Ginger Dressing",
           "House Dressing"
         ]
       }
@@ -2316,22 +2562,24 @@
         }
       ],
       "edits": {
-        "Add-ons": [
+        "Ingredients": [
           "Grilled Chicken Breast",
+          "Parmesan Cheese",
+          "Croutons",
+          "Lemon Caesar Dressing"
+        ],
+        "Add-ons": [
           "Ahi Tuna",
           "Sirloin Steak",
           "Avocado Half",
           "Bacon (2 Strips)",
           "Hard-Boiled Egg",
           "Crumbled Cheddar",
-          "Parmesan Cheese",
-          "Croutons",
           "Corn & Black Bean Salsa",
           "Mango Salsa",
           "Wonton Almond Mix",
           "Pickled Red Onion",
           "Classic Ranch Dressing",
-          "Lemon Caesar Dressing",
           "Miso Ginger Dressing",
           "House Dressing"
         ]
@@ -2481,6 +2729,11 @@
         }
       ],
       "edits": {
+        "Ingredients": [
+          "Crumbled Cheddar",
+          "Croutons",
+          "Classic Ranch Dressing"
+        ],
         "Add-ons": [
           "Grilled Chicken Breast",
           "Ahi Tuna",
@@ -2488,19 +2741,45 @@
           "Avocado Half",
           "Bacon (2 Strips)",
           "Hard-Boiled Egg",
-          "Crumbled Cheddar",
           "Parmesan Cheese",
-          "Croutons",
           "Corn & Black Bean Salsa",
           "Mango Salsa",
           "Wonton Almond Mix",
           "Pickled Red Onion",
-          "Classic Ranch Dressing",
           "Lemon Caesar Dressing",
           "Miso Ginger Dressing",
           "House Dressing"
         ]
       }
+    },
+    {
+      "name": "Steakhouse Peppercorn Salad",
+      "category": "Salads",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 900,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
+            }
+          }
+        }
+      ]
     },
     {
       "name": "French Fries",
@@ -3015,6 +3294,35 @@
               "level": "L1",
               "method": "calculated",
               "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Parmesan-Crusted Mozz Tots",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 440,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
             }
           }
         }
@@ -4269,6 +4577,64 @@
               "level": "L1",
               "method": "published",
               "source": "table row \"Salted Caramel Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Peppermint Bark Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 680,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Double Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Habit ordering site (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 840,
+              "level": "L2",
+              "method": "published",
+              "source": "Habit ordering site (calories only)"
             }
           }
         }

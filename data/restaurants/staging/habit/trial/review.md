@@ -4,8 +4,8 @@ Nutrition from Habit's own table at habitburger.com/nutritional-information/ ("A
 
 ## Score
 
-- 65 menu items (71 versions) and 15 bundles (meals, kids meals, CharBoxes): 71 full panel, 0 partial, 0 calories only, 0 none.
-- Add-ons on 18 items (306 ingredient records): 17 on every burger and sandwich, 17 on every salad. All start off.
+- 71 menu items (77 versions) and 15 bundles (meals, kids meals, CharBoxes): 71 full panel, 0 partial, 6 calories only, 0 none.
+- Add-ons on 18 items (309 ingredient records): 17 on every burger and sandwich, 17 on every salad. All start off.
 
 ## Checks
 
@@ -69,6 +69,29 @@ Meal check: on 8 of 10 meals the menu page's low end is its own sandwich number 
 - Classic Family CharBox: Habit: 'Four Charburgers with cheese, four french fries, and four housemade ranch sauces.' Ranch is the 1 oz cup.
 - Build Your Own Family CharBox: Habit: 'Your choice of four burgers, four sides, and four sauces.'
 
+## Removable ingredients
+
+Habit lists each burger's and salad's toppings on its menu page and prints a number for most of them as its own row, but not how much of each goes on the item (and nothing for tomato or pickles). A part is removable only where the parts with rows add up to no more than the item's printed total. Cheese on the Charburger and Double Char is exact (Habit's own rows prove it: Charburger 480, with Cheese 540; Double 630, with Cheese 750). Patties are not removable (a single is the Charburger). Any other removal subtracts Habit's row for that part and the app marks the total Estimated. Adding one more serving (Extra) is Habit's own optional-item number and stays exact.
+
+- Charburger: Plain Bun 170 + Beef Patty 150 + Lettuce 10 + Caramelized Onions 25 + Mayo 100 = 455 of 480
+- Charburger with Cheese: Plain Bun 170 + Beef Patty 150 + Lettuce 10 + American Cheese 60 + Caramelized Onions 25 + Mayo 100 = 515 of 540
+- Double Charburger: Plain Bun 170 + Lettuce 10 + Beef Patty (2 x) 300 + Caramelized Onions 25 + Mayo 100 = 605 of 630
+- Double Char with Cheese: Plain Bun 170 + Lettuce 10 + Beef Patty (2 x) 300 + American Cheese (2 Slices) 120 + Caramelized Onions 25 + Mayo 100 = 725 of 750
+- Santa Barbara Char: Sourdough with Butter 390 + Beef Patty (2 x) 300 + Lettuce 10 + Chunky Avocado 80 + American Cheese 60 + Caramelized Onions 25 + Mayo 100 = 965 of 1070
+- Teriyaki Char: Plain Bun 170 + Beef Patty 150 + Lettuce 10 + Pineapple Slice 20 + Teriyaki Sauce 70 + Caramelized Onions 25 + Mayo 100 = 545 of 580
+- Chicken Club: Sourdough with Butter 390 + Grilled Chicken Breast 180 + Lettuce 10 + Bacon (2 Strips) 100 + Avocado Half 80 + Mayo 100 = 860 of 900
+- Santa Barbara Cobb: Grilled Chicken Breast 180 + Hard-Boiled Egg 70 + Avocado Half 80 + Bacon (2 Strips) 100 + Crumbled Cheddar 80 + Pickled Red Onion 10 + Classic Ranch Dressing 210 = 730 of 770
+- BBQ Chicken Salad: Grilled Chicken Breast 180 + Bacon (2 Strips) 100 + Onion Tanglers 60 + Corn & Black Bean Salsa 50 + Crumbled Cheddar 80 + BBQ Sauce 60 + Classic Ranch Dressing 210 = 740 of 750
+- Mango Miso Crunch: Grilled Chicken Breast 180 + Mango Salsa 45 + Wonton Almond Mix 80 + Miso Ginger Dressing 210 = 515 of 550
+- Grilled Chicken Caesar: Grilled Chicken Breast 180 + Parmesan Cheese 70 + Croutons 90 + Lemon Caesar Dressing 200 = 540 of 580
+- Garden Ranch Salad: Crumbled Cheddar 80 + Croutons 90 + Classic Ranch Dressing 210 = 380 of 420
+- BBQ Bacon Char: not removable, seeded bun 200 + patty 150 + American 60 + bacon 100 + BBQ 60 + onion tanglers 60 + lettuce 10 + mayo 100 = 740, over its 650
+- Portabella Char: not removable, bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765, over its 700
+- Grilled Chicken Sandwich: not removable, wheat bun 150 + chicken 180 + American 60 + caramelized onions 25 + lettuce 10 + BBQ 60 + mayo 100 = 585, over its 550
+- Sirloin Steak Sandwich: not removable, sourdough 390 + steak 140 + cheddar 80 + BBQ 60 + caramelized onions 25 + lettuce 10 + garlic aioli 210 = 915, over its 760
+- Ahi Tuna Filet Sandwich: not removable, seeded bun 200 + ahi 130 + teriyaki 70 + lettuce 10 + tartar 140 = 550, over its 400
+- Veggie Burger with Cheese: not removable, wheat bun 150 + veggie patty 140 + American 60 + lettuce 10 + sweet mustard 160 = 520, over its 480
+
 ## Calculated (sum of table rows)
 
 - Garden Ranch Salad (With Chicken): Garden Ranch Salad 420 + Chicken Breast 180 = 600
@@ -78,7 +101,13 @@ Meal check: on 8 of 10 meals the menu page's low end is its own sandwich number 
 
 ## Calories only
 
-- Bottled Water: 0 cal from habitburger.com/menu
+- Patty Melt: 880 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Steakhouse Peppercorn Char: 640 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Steakhouse Peppercorn Salad: 900 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Parmesan-Crusted Mozz Tots: 440 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Peppermint Bark Shake: 680 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Double Chocolate Shake: 840 cal, new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- Bottled Water: 0 cal, undefined
 
 ## Left out
 
@@ -86,26 +115,33 @@ Meal check: on 8 of 10 meals the menu page's low end is its own sandwich number 
 - Pepsi Zero Sugar (Beverages, 0 cal): Same drink as Pepsi Zero (0 cal); one item.
 - Tropicana Original Lemonade (Beverages, 35 cal): Prints the exact panel of Tropicana Lemonade low Sugar (35 cal, 8 g sugar), not an original lemonade's: likely a copy, left out.
 - Seeded Bun (Bread Options, 200 cal): Bread swaps are not offered: Habit's Lettuce Wrap Charburger (290) is 30 cal off a swap built from these rows (480 - Plain Bun 170 + Iceberg Lettuce 10 = 320).
-- Sourdough with Butter (Bread Options, 390 cal): Bread swaps are not offered (see Seeded Bun).
 - Wheat Bun (Bread Options, 150 cal): Bread swaps are not offered (see Seeded Bun).
-- Plain Bun (Bread Options, 170 cal): Bread swaps are not offered (see Seeded Bun).
-- Iceberg Lettuce (Bread Options, 10 cal): Lettuce wrap is the Charburger's printed Lettuce Wrap version; not a swap elsewhere.
 - Veggie Patty (Optional Items, 140 cal): Already in the Veggie Burger; Habit offers no veggie patty add-on on the menu page.
 - Margarine (2 Tsp) (Optional Items, 140 cal): Grill spread already inside the items' panels.
 - Whipped Cream (2 TBS) (Optional Items, 15 cal): Already in every shake and sundae panel ('with whipped cream'); Habit doesn't say how much each uses, so it is not removable.
-- Regular Drink and Large Drink: Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving.
+- Regular Drink and Large Drink: Habit publishes no cup sizes anywhere (menu page, nutrition table and ordering site), only 0-204 and 0-296 cal ranges, so fountain drinks are its 8 fl oz serving.
+- Dipping Trio Boxes ($10 deals): ranges only, and the dipping cheeseburger and small side have no rows.
+- Hand Made Juices, Cucumber Limeade, Dragonfruit Limeade, Housemade Lemonade, Iced Tea: on the ordering site with no number (juices 270-390 range only).
 
 ## Known gaps
 
-- **Bottled Water** (L2): calories only (0), from habitburger.com/menu: not in the nutrition table
+- **Patty Melt** (L2): calories only (880): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Steakhouse Peppercorn Char** (L2): calories only (640): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Steakhouse Peppercorn Salad** (L2): calories only (900): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Parmesan-Crusted Mozz Tots** (L2): calories only (440): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Peppermint Bark Shake** (L2): calories only (680): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Double Chocolate Shake** (L2): calories only (840): new on the ordering site (Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606, 2026-12-08); not in the nutrition table
+- **Bottled Water** (L2): calories only (0): undefined
 - **Bottled Water** (L1): sodium blank: the table prints '<2' or nothing
 - **Menu page calories** (L1): 12 items print a different number on habitburger.com/menu than in the June 2026 table; the table is shown (Habit's nutrition table (current as of June 2026, full panels) is the number shown).
 - **Fountain drink sizes** (L2): Habit's table gives one serving per fountain drink without a size. It is 8 fl oz: Pepsi, Starry and Dr Pepper print 100 cal and Mug Root Beer 110, the makers' 12 fl oz labels scaled to 8 fl oz (150 → 100, 160 → 107). Habit's Regular and Large cup sizes are not published, so only the 8 fl oz serving is offered.
-- **Removing ingredients, Light/Extra** (L3): Habit publishes no lettuce, tomato or pickle rows, and its part rows do not add up to its burgers (Portabella Char: bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765 before tomato and pickle, vs the printed 700), so a removal could not be priced. One serving per add-on: no Light or Extra
+- **Removing ingredients** (L2): Habit lists each burger's and salad's toppings on its menu page and prints a number for most of them as its own row, but not how much of each goes on the item (and nothing for tomato or pickles). A part is removable only where the parts with rows add up to no more than the item's printed total. Cheese on the Charburger and Double Char is exact (Habit's own rows prove it: Charburger 480, with Cheese 540; Double 630, with Cheese 750). Patties are not removable (a single is the Charburger). Any other removal subtracts Habit's row for that part and the app marks the total Estimated. Adding one more serving (Extra) is Habit's own optional-item number and stays exact. Not removable (listed parts exceed the printed total): BBQ Bacon Char (seeded bun 200 + patty 150 + American 60 + bacon 100 + BBQ 60 + onion tanglers 60 + lettuce 10 + mayo 100 = 740, over its 650); Portabella Char (bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765, over its 700); Grilled Chicken Sandwich (wheat bun 150 + chicken 180 + American 60 + caramelized onions 25 + lettuce 10 + BBQ 60 + mayo 100 = 585, over its 550); Sirloin Steak Sandwich (sourdough 390 + steak 140 + cheddar 80 + BBQ 60 + caramelized onions 25 + lettuce 10 + garlic aioli 210 = 915, over its 760); Ahi Tuna Filet Sandwich (seeded bun 200 + ahi 130 + teriyaki 70 + lettuce 10 + tartar 140 = 550, over its 400); Veggie Burger with Cheese (wheat bun 150 + veggie patty 140 + American 60 + lettuce 10 + sweet mustard 160 = 520, over its 480). No Light.
 - **Meal drinks** (L2): Habit says 'includes fries and a regular drink' but publishes no cup size, so the drink starts empty and each pick is Habit's 8 fl oz serving.
-- **Regular Drink and Large Drink** (L3): Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving.
+- **Regular Drink and Large Drink** (L3): Habit publishes no cup sizes anywhere (menu page, nutrition table and ordering site), only 0-204 and 0-296 cal ranges, so fountain drinks are its 8 fl oz serving.
+- **Dipping Trio Boxes ($10 deals)** (L3): ranges only, and the dipping cheeseburger and small side have no rows.
+- **Hand Made Juices, Cucumber Limeade, Dragonfruit Limeade, Housemade Lemonade, Iced Tea** (L3): on the ordering site with no number (juices 270-390 range only).
 
 ## Ingredient names (for food icons)
 
-Ahi Tuna, American Cheese, Avocado Half, BBQ Sauce, Bacon (2 Strips), Caramelized Onions, Chunky Avocado, Classic Ranch, Classic Ranch Dressing, Corn & Black Bean Salsa, Croutons, Crumbled Cheddar, Extra Beef Patty, Grilled Chicken Breast, Hard-Boiled Egg, House Dressing, Lemon Caesar Dressing, Mango Salsa, Mayo, Miso Ginger Dressing, Onion Tanglers, Parmesan Cheese, Pickled Red Onion, Pineapple Slice, Portabella Mushrooms, Roasted Garlic Aioli, Sirloin Steak, Sweet Mustard, Tartar Sauce, Teriyaki Sauce, White American Cheese, Wonton Almond Mix.
+Ahi Tuna, American Cheese, American Cheese (2 Slices), Avocado Half, BBQ Sauce, Bacon (2 Strips), Caramelized Onions, Chunky Avocado, Classic Ranch, Classic Ranch Dressing, Corn & Black Bean Salsa, Croutons, Crumbled Cheddar, Extra Beef Patty, Grilled Chicken Breast, Hard-Boiled Egg, House Dressing, Lemon Caesar Dressing, Mango Salsa, Mayo, Miso Ginger Dressing, Onion Tanglers, Parmesan Cheese, Pickled Red Onion, Pineapple Slice, Portabella Mushrooms, Roasted Garlic Aioli, Sirloin Steak, Sweet Mustard, Tartar Sauce, Teriyaki Sauce, White American Cheese, Wonton Almond Mix.
 

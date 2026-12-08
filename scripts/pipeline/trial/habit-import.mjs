@@ -20,7 +20,7 @@ import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, I
 const dir = resolve("data/restaurants/staging/habit");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (k) => JSON.parse(readFileSync(resolve(dir, cfg.evidence[k]), "utf8"));
-const tableEv = read("nutrition"), menuEv = read("menuPage");
+const tableEv = read("nutrition"), menuEv = read("menuPage"), orderEv = read("orderSite");
 const SITE = cfg.app.storeUrl;
 
 // ---- 0. Evidence lookups. Rows are named "<section>/<name>". '<1' counts as 0 (cellNumber); '<2' and anything unprinted stay null.
@@ -39,7 +39,7 @@ const choiceOf = (name) => menuItems0.flatMap(i => i.choices ?? []).find(c => no
 const parseCal = (s) => { const m = /^(\d[\d,]*)(?:\s*-\s*(\d[\d,]*))?\s*Cal/i.exec(String(s ?? "").trim()); return m ? { low: Number(m[1].replace(/,/g, "")), high: Number((m[2] ?? m[1]).replace(/,/g, "")) } : null; };
 
 // ---- 1. Items.
-const items = [], menuChecks = [], caloriesOnly = [], calculated = [];
+const items = [], menuChecks = [], caloriesOnly = [], calculated = [], partSums = [];
 for (const c of cfg.items) {
   const item = { name: c.name, category: c.category, cfg: c };
   const version = (lbl, src) => {
@@ -64,6 +64,12 @@ for (const c of cfg.items) {
     if (!known(n.calories)) throw new Error(`${c.name}: no calories on the menu page`);
     item.variants = [{ label: c.name, n, from: "habitburger.com menu page (calories only)" }];
     caloriesOnly.push({ name: c.name, calories: n.calories, note: c.note });
+  } else if (c.orderSite) {
+    // On Habit's ordering site with printed calories, but in neither the nutrition table nor the menu page: calories only.
+    const n = blank(); n.calories = parseCal(orderEv.itemsNotInTable.find(i => i.name === c.orderSite)?.calories)?.low ?? null;
+    if (!known(n.calories)) throw new Error(`${c.name}: no calories on the ordering site`);
+    item.variants = [{ label: c.name, n, from: "Habit ordering site (calories only)" }];
+    caloriesOnly.push({ name: c.name, calories: n.calories, note: `new on the ordering site (${orderEv.store}, ${orderEv.retrievedAt}); not in the nutrition table` });
   }
   // Fountain drinks: the table's serving is 8 fl oz (config.fountainServing).
   if (c.fountain) item.variants = item.variants.map(v => ({ ...v, label: cfg.fountainServing.label }));
@@ -86,6 +92,13 @@ for (const c of cfg.items) {
     menuChecks.push({ item: c.name + (item.variants.length > 1 ? ` (${v.label})` : ""), menu: m, printed: ranged ? `${printed.low}-${printed.high}` : printed.low, ours,
       result: ranged ? (ours >= printed.low && ours <= printed.high ? "match" : "conflict") : compareCalories(printed.low, ours) });
   }
+  // Parts Habit lists for this item (config.partsRule): the ones with a table row must fit inside the printed total.
+  if (c.parts) {
+    item.parts = c.parts.map(p => { const n1 = fromTable(p.row); return { ...p, label: p.quantity > 1 ? `${p.label} (${p.quantity} ${/cheese/i.test(p.label) ? "Slices" : "x"})` : p.label, base: p.label, unit: scale(n1, p.quantity), row: p.row }; });
+    const sum = round2(item.parts.reduce((a, p) => a + p.unit.calories, 0));
+    partSums.push({ name: c.name, sum, printed: item.defaultVariant.n.calories, parts: item.parts.map(p => `${p.label} ${p.unit.calories}`) });
+    if (sum > item.defaultVariant.n.calories) throw new Error(`${c.name}: listed parts ${sum} exceed the printed ${item.defaultVariant.n.calories}`);
+  }
   items.push(item);
 }
 // Add-on lists checked once each.
@@ -96,9 +109,9 @@ const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
 const nsOf = (v) => {
-  const menu = /menu page/.test(v.from);
-  return { method: /calculated/.test(v.from) ? "calculated" : "published", url: menu ? SITE : tableEv.url, linkedFrom: menu ? SITE : tableEv.linkedFrom,
-    retrievedAt: menu ? menuEv.retrievedAt : tableEv.retrievedAt, provider: v.from, panel: v.row ? `table row "${v.row}"` : v.from, matchedBy: "config name map" };
+  const menu = /menu page|ordering site/.test(v.from);
+  return { method: /calculated/.test(v.from) ? "calculated" : "published", url: /ordering site/.test(v.from) ? orderEv.url : menu ? SITE : tableEv.url, linkedFrom: menu ? SITE : tableEv.linkedFrom,
+    retrievedAt: /ordering site/.test(v.from) ? orderEv.retrievedAt : menu ? menuEv.retrievedAt : tableEv.retrievedAt, provider: v.from, panel: v.row ? `table row "${v.row}"` : v.from, matchedBy: "config name map" };
 };
 const D = (n) => Object.fromEntries(NUTRIENTS.filter(x => known(n?.[x])).map(x => [x, n[x]]));
 const menuRecords = [], ingredientRecords = [], entries = [], editRules = {}, resultItems = [];
@@ -115,9 +128,23 @@ for (const it of items) {
       return { id: vid, label: v.label, image: "/logo.svg", categories: [it.category], nutrition: panel(v.n), source: source([`${it.name} ${v.label}`], {}, nsOf(v)) }; });
     record.defaultVariantId = `${itemId}-${slug(first.label)}`;
   }
-  const tabs = [];
+  const tabs = [], defaults = [], reduced = [];
+  if (it.parts) {
+    const ids = it.parts.filter(p => !p.keep).map(p => {
+      const id = `${itemId}--${slug(p.base)}`;
+      // Default 1; off subtracts the part, Extra adds one more of Habit's own serving.
+      ingredientRecords.push({ id, name: p.label, categories: ["Ingredients"], nutrition: D(p.unit), maxQuantity: 2, defaultOrder: ingredientRecords.length,
+        nutritionDeltaByCount: { 0: D(scale(p.unit, -1)), 2: D(p.unit) },
+        source: { trial: { level: "L1", calories: `${p.quantity > 1 ? `${p.quantity} x ` : ""}table row "${p.row}": ${p.unit.calories} cal; ${p.exact ? "exact (Habit's rows prove it)" : "removal estimated"}` } } });
+      entries.push({ id, kind: "ingredient", keys: [`${itemId}/ingredient:${slug(p.base)}`] });
+      defaults.push(id); if (!p.exact) reduced.push(id);
+      return id;
+    });
+    tabs.push({ name: "Ingredients", id: tabRule(`${cfg.id}-edits-ingredients`), ingredients: ids, allowNone: true });
+  }
   if (it.cfg.addOns) {
-    const ids = addOnSets[it.cfg.addOns].map(p => {
+    const have = new Set((it.parts ?? []).filter(p => !p.keep).map(p => p.base));
+    const ids = addOnSets[it.cfg.addOns].filter(p => !have.has(p.label)).map(p => {
       const id = `${itemId}--${slug(p.label)}-add-on`;
       ingredientRecords.push({ id, name: p.label, categories: ["Add-ons"], nutrition: D(p.n), maxQuantity: 1, defaultOrder: ingredientRecords.length,
         nutritionDeltaByCount: { 1: D(p.n) }, source: { trial: { level: "L1", calories: `table row "${p.row}": ${p.n.calories} cal` } } });
@@ -126,11 +153,12 @@ for (const it of items) {
     });
     tabs.push({ name: "Add-ons", id: tabRule(`${cfg.id}-edits-add-ons`), ingredients: ids, allowNone: true });
   }
-  if (cfg.app.ingredientEdits && tabs.length) { editItems++; record.customization = { ingredientCategories: tabs }; record.ingredients = []; }
+  if (cfg.app.ingredientEdits && tabs.length) { editItems++; record.customization = { ingredientCategories: tabs }; record.ingredients = defaults; }
+  if (reduced.length) record.estimate = { whenReducedIds: reduced, note: cfg.partsRule.note };
   menuRecords.push(record);
   resultItems.push({ name: it.name, category: it.category,
     variants: it.variants.map(v => ({ label: it.variants.length > 1 || it.cfg.fountain ? v.label : undefined, completeness: completeness(v.n), missing: missingOf(v.n), from: v.from, row: v.row,
-      numbers: Object.fromEntries(NUTRIENTS.filter(k => known(v.n[k])).map(k => [k, { value: v.n[k], level: /menu page/.test(v.from) ? "L2" : "L1", method: /calculated/.test(v.from) ? "calculated" : "published", source: v.from }])) })),
+      numbers: Object.fromEntries(NUTRIENTS.filter(k => known(v.n[k])).map(k => [k, { value: v.n[k], level: /menu page|ordering site/.test(v.from) ? "L2" : "L1", method: /calculated/.test(v.from) ? "calculated" : "published", source: v.from }])) })),
     edits: tabs.length ? Object.fromEntries(tabs.map(t => [t.name, t.ingredients.map(id => ingredientRecords.find(g => g.id === id).name)])) : undefined });
 }
 
@@ -202,12 +230,12 @@ const unexplained = tableOnly.filter(p => !p.why);
 if (unexplained.length) builtIn.push(`table rows neither used nor explained: ${unexplained.map(p => p.row).join(", ")}`);
 const conflicts = menuChecks.filter(m => m.result === "conflict");
 const gaps = [];
-for (const p of caloriesOnly) gaps.push({ name: p.name, reasons: [`calories only (${p.calories}), from habitburger.com/menu: ${p.note ?? "not in the nutrition table"}`], level: 2 });
+for (const p of caloriesOnly) gaps.push({ name: p.name, reasons: [`calories only (${p.calories}): ${p.note}`], level: 2 });
 for (const it of resultItems.filter(i => !i.bundle)) for (const v of it.variants) if (!["full", "calories-only"].includes(v.completeness) || (v.completeness === "full" && v.missing.length))
   gaps.push({ name: it.name + (v.label ? ` (${v.label})` : ""), reasons: [`${v.missing.join(", ")} blank: the table prints '<2' or nothing`], level: 1 });
 gaps.push({ name: "Menu page calories", reasons: [`${conflicts.length} items print a different number on habitburger.com/menu than in the June 2026 table; the table is shown (${cfg.sourceRule.split(". ")[0]}).`], level: 1 });
 gaps.push({ name: "Fountain drink sizes", reasons: [cfg.fountainServing.why], level: 2 });
-gaps.push({ name: "Removing ingredients, Light/Extra", reasons: ["Habit publishes no lettuce, tomato or pickle rows, and its part rows do not add up to its burgers (Portabella Char: bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765 before tomato and pickle, vs the printed 700), so a removal could not be priced. One serving per add-on: no Light or Extra"], level: 3 });
+gaps.push({ name: "Removing ingredients", reasons: [`${cfg.partsRule.rule} Not removable (listed parts exceed the printed total): ${Object.entries(cfg.partsRule.skipped).map(([k, v]) => `${k} (${v})`).join("; ")}. No Light.`], level: 2 });
 gaps.push({ name: "Meal drinks", reasons: [B.meals.drink.why], level: 2 });
 for (const l of cfg.leftOut) gaps.push({ name: l.split(":")[0], reasons: [l.split(": ").slice(1).join(": ") || "left out"], level: 3 });
 
@@ -230,7 +258,7 @@ const score = scoreOf(variantRows);
 const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evidenceRetrievedAt: { table: tableEv.retrievedAt, menuPage: menuEv.retrievedAt },
   sources: [{ id: "habit-table-2026-06", level: "L1", what: `habitburger.com nutrition table (${tableEv.footer})`, url: tableEv.url }, { id: "habit-menu-page", level: "cross-check", what: "habitburger.com/menu", url: menuEv.url }],
   score: { ...score, items: singles.length, bundles: bundles.length, sizes: variantRows.length, ingredientRecords: ingredientRecords.length, itemsWithEdits: editItems },
-  bundleTotals, checks: { menuPage: menuChecks, consistency, calculated, builtIn, appErrors: errors }, caloriesOnly, tableOnly, items: resultItems };
+  bundleTotals, partSums, checks: { menuPage: menuChecks, consistency, calculated, builtIn, appErrors: errors }, caloriesOnly, tableOnly, items: resultItems };
 mkdirSync(resolve(dir, "trial"), { recursive: true });
 writeFileSync(resolve(dir, "trial/result.json"), JSON.stringify(result, null, 2) + "\n");
 
@@ -254,10 +282,11 @@ const md = [
   ...cfg.items.filter(c => c.note).map(c => `- ${c.name}: ${c.note}`),
   `- '<1' in the table counts as 0. Tropical Tea prints 0 cal with '<2' g carbs: the engine's zero-calorie drink rule makes it 0.`, "",
   `## Bundles`, "", `${B.rule} ${B.meals.drink.why}`, "", `Meal check: on ${bundleTotals.filter(b => b.lowEndIsSandwichPlusFries).length} of ${bundleTotals.filter(b => b.menuSandwich).length} meals the menu page's low end is its own sandwich number + 440 fries, so a meal is the sandwich + fries + drink.`, "", ...bundleTotals.map(b => `- ${b.name}: ${b.picks.replace(/(\b[^+]+?)( \+ \1)+/g, (m, x) => `${m.split(" + ").length} x ${x}`)} = ${b.calories} (shown ${b.shown}); menu page ${b.printed}${b.menuSandwich && !b.lowEndIsSandwichPlusFries ? ` (its sandwich ${b.menuSandwich} + 440 ≠ ${b.printed.split("-")[0]})` : ""}`), ...bundles.filter(b => b.from).map(b => `- ${b.name}: ${b.from}`), "",
+  `## Removable ingredients`, "", cfg.partsRule.rule, "", ...partSums.map(p => `- ${p.name}: ${p.parts.join(" + ")} = ${p.sum} of ${p.printed}`), ...Object.entries(cfg.partsRule.skipped).map(([k, v]) => `- ${k}: not removable, ${v}`), "",
   `## Calculated (sum of table rows)`, "",
   ...(calculated.length ? calculated.map(r => `- ${r.name}: ${r.parts.join(" + ")} = ${r.sum}`) : ["None."]), "",
   `## Calories only`, "",
-  ...(caloriesOnly.length ? caloriesOnly.map(p => `- ${p.name}: ${dash(p.calories)} cal from habitburger.com/menu`) : ["None."]), "",
+  ...(caloriesOnly.length ? caloriesOnly.map(p => `- ${p.name}: ${dash(p.calories)} cal, ${p.note}`) : ["None."]), "",
   `## Left out`, "",
   ...tableOnly.map(p => `- ${p.name} (${p.row.split("/")[0]}, ${dash(p.calories)} cal): ${p.why}`),
   ...cfg.leftOut.map(l => `- ${l}`), "",

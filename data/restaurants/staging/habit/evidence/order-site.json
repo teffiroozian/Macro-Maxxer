@@ -1,0 +1,22 @@
+{
+  "url": "https://order.habitburger.com/store/d9e6f1ee-c4dc-e811-822e-02eaf1e04748/categories",
+  "store": "Irvine 2 - DT, 2200 Barranca Pkwy, Irvine, CA 92606",
+  "retrievedAt": "2026-12-08",
+  "how": "Read in the Claude app's browser pane (store picked, non-essential cookies declined). The ordering site prints calories only; it shows no per-modifier calories and no cup sizes.",
+  "itemsNotInTable": [
+    { "name": "Patty Melt", "section": "Charburgers", "calories": "880 Cal" },
+    { "name": "Steakhouse Peppercorn Char", "section": "Olivia's Steakhouse Menu", "calories": "640 Cal" },
+    { "name": "Steakhouse Peppercorn Salad", "section": "Olivia's Steakhouse Menu", "calories": "900 Cal" },
+    { "name": "Parmesan-Crusted Mozz Tots", "section": "Sides", "calories": "440 Cal" },
+    { "name": "Peppermint Bark Shake", "section": "Frozen Treats", "calories": "680 Cal" },
+    { "name": "Double Chocolate Shake", "section": "Frozen Treats", "calories": "840 Cal" }
+  ],
+  "rangesOnly": [
+    { "name": "Ranch Dipping Trio Box", "calories": "1065 - 1550 Cal" },
+    { "name": "BBQ Dipping Trio Box", "calories": "995 - 1480 Cal" },
+    { "name": "Spicy Dipping Trio Box", "calories": "1055 - 1540 Cal" },
+    { "name": "Hand Made Juices", "calories": "270 - 390 Cal" }
+  ],
+  "fountain": { "item": "Regular Drink / Large Drink", "calories": "0 - 204 Cal", "options": ["Pepsi", "Brisk Iced Tea Raspberry", "Cucumber Limeade", "Dr Pepper", "Dragonfruit Limeade", "Housemade Lemonade", "Iced Tea", "Mug Root Beer", "Pepsi Zero", "Starry", "Strawberry Limeade", "Tropical Tea", "Tropicana Fruit Punch", "Tropicana Lower Sugar Lemonade"], "note": "No oz on either size; calories don't change with the drink picked." },
+  "charburgerEdits": "Included: Seasoning, Patty, Grilled Onions, Mayo, Lettuce, Pickles, Tomato (No / Extra); optional: Avocado, Bacon, Veggie Patty, Lettuce Wrap, Ketchup, Mustard, Raw Onions, Portabella Mushroom. No calories on any of them."
+}
