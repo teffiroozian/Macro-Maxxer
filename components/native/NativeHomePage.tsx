@@ -11,6 +11,7 @@ import PreviousOrdersCarousel from "./home/PreviousOrdersCarousel";
 import ContinueBrowsingCarousel from "./home/ContinueBrowsingCarousel";
 import JustAddedCarousel from "./home/JustAddedCarousel";
 import ExploreCarousel from "./home/ExploreCarousel";
+import NativeOnboarding from "./onboarding/NativeOnboarding";
 
 // Sections hide themselves until they have something to show, so a first visit
 // reads Favorites, Just added, Explore, and a returning one leads with the meal
@@ -36,6 +37,7 @@ export default function NativeHomePage({ restaurants, itemCounts = {} }: {
         <ExploreCarousel restaurants={restaurants} />
         <div className="mt-8 flex justify-center"><ThemeToggle /></div>
       </div>
+      <NativeOnboarding restaurants={restaurants} />
     </main>
   );
 }
