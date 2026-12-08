@@ -17,7 +17,6 @@ import { MCDONALDS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/mcdon
 import modMenu from "@/data/restaurants/mod.json";
 import pandaMenu from "@/data/restaurants/panda.json";
 import paneraMenu from "@/data/restaurants/panera.json";
-import subwayMenu from "@/data/restaurants/subway.json";
 import type { CartCustomization, CartItem, CartSelectionOption } from "@/types/cart";
 import type { IngredientItem, ItemImagePresentation, ItemVariant, MenuItem, RestaurantMenu } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -44,7 +43,6 @@ const restaurantMenusById: Record<string, RestaurantMenu> = {
   panda: pandaMenu as RestaurantMenu,
   panera: paneraMenu as RestaurantMenu,
   starbucks: STARBUCKS_GENERATED_RUNTIME_MENU,
-  subway: subwayMenu as RestaurantMenu,
 };
 
 export function getCartRestaurantMenu(restaurantId: string): RestaurantMenu | null {

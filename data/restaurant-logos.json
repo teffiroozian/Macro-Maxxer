@@ -81,6 +81,15 @@
       "retrievedAt": "2026-12-07",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "subway": {
+      "path": "/restaurants/subway/brand/logo.svg",
+      "sourcePath": "/restaurants/subway/brand/logo-source.png",
+      "sourceUrl": "https://www.subway.com/en-us",
+      "sourceLocator": "Header wordmark on the subway.com home page (img alt 'subway logo', /en-us/media_118b07f773130fd94df02a1e88280b3985d3bad7c.png, 480 × 96 PNG). subway.com refuses plain HTTP clients, so the file was saved through the Claude app's browser pane as logo-source.png.",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

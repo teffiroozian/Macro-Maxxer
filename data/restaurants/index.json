@@ -91,14 +91,5 @@
     "menuFile": "mod.json",
     "isMacroFriendly": true,
     "isComingSoon": true
-  },
-  {
-    "id": "subway",
-    "name": "Subway",
-    "logo": "/restaurants/subway/logo.png",
-    "cover": "/restaurants/subway/cover.jpg",
-    "menuFile": "subway.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
   }
 ]

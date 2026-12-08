@@ -11,7 +11,6 @@ const BRAND_COLORS: Record<string, string> = {
   habit: "#B5121B",
   panda: "#C8102E",
   mod: "#C8102E",
-  subway: "#008938",
   wendys: "#CE0324",
   tacobell: "#5D2994",
   bk: "#D62300",

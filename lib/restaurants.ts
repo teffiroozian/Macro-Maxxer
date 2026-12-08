@@ -51,7 +51,6 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
       ? withRestaurantImages(STARBUCKS_GENERATED_RUNTIME_MENU, "starbucks")
       : STARBUCKS_GENERATED_RUNTIME_MENU;
   },
-  subway: async () => (await import("@/data/restaurants/subway.json")).default as RestaurantMenu,
 };
 
 // gives other files access to the restaurant list
