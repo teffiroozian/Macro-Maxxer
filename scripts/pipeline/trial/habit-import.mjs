@@ -15,7 +15,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
-  compareCalories, sumPanels, bundleTotalErrors, portionErrors, scoreOf, blank, cellNumber } from "./import-core.mjs";
+  compareCalories, scale, sumPanels, bundleTotalErrors, portionErrors, scoreOf, blank, cellNumber } from "./import-core.mjs";
 
 const dir = resolve("data/restaurants/staging/habit");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
@@ -52,6 +52,12 @@ for (const c of cfg.items) {
   };
   if (c.versions) item.variants = c.versions.map(([lbl, src]) => version(lbl, src));
   else if (c.row) item.variants = [version(c.name, c.row)];
+  else if (c.halfAndHalf) {
+    // Habit's half-and-half sides: half of each full side's table row (Habit: "Half onion rings, half fries").
+    const n = sumPanels(c.halfAndHalf.map(k => scale(fromTable(k), 0.5)));
+    calculated.push({ name: c.name, parts: c.halfAndHalf.map(k => `half ${rows.get(k).name} ${rows.get(k).values.calories.value / 2}`), sum: n.calories });
+    item.variants = [{ label: c.name, n, from: `calculated: half of table rows ${c.halfAndHalf.map(k => `"${rows.get(k).name}"`).join(" + ")}`, row: c.halfAndHalf.join(" + ") }];
+  }
   else if (c.caloriesOnly) {
     // Habit prints this item's calories on its menu page but not in its nutrition table: calories only.
     const n = blank(); n.calories = parseCal(menuOf(c.caloriesOnly)?.calories)?.low ?? null;
@@ -74,7 +80,11 @@ for (const c of cfg.items) {
       : [[c.menu, parseCal(menuOf(c.menu)?.calories), item.variants[0]]]) : [];
   for (const [m, printed, v] of checks) {
     if (!printed) throw new Error(`${c.name}: menu page has no calories for "${m}"`);
-    menuChecks.push({ item: c.name + (item.variants.length > 1 ? ` (${v.label})` : ""), menu: m, printed: printed.low, ours: label.calories(v.n.calories), result: compareCalories(printed.low, label.calories(v.n.calories)) });
+    const ours = label.calories(v.n.calories);
+    // A printed range on a one-version item (half-and-half sides): ours must sit inside it.
+    const ranged = printed.high !== undefined && printed.high !== printed.low && item.variants.length === 1;
+    menuChecks.push({ item: c.name + (item.variants.length > 1 ? ` (${v.label})` : ""), menu: m, printed: ranged ? `${printed.low}-${printed.high}` : printed.low, ours,
+      result: ranged ? (ours >= printed.low && ours <= printed.high ? "match" : "conflict") : compareCalories(printed.low, ours) });
   }
   items.push(item);
 }
@@ -124,8 +134,57 @@ for (const it of items) {
     edits: tabs.length ? Object.fromEntries(tabs.map(t => [t.name, t.ingredients.map(id => ingredientRecords.find(g => g.id === id).name)])) : undefined });
 }
 
+// ---- 2b. Bundles (config.bundles): meals, kids meals and CharBoxes, made of the items above. Total = sum of the default picks.
+const B = cfg.bundles, recordOf = (name) => { const r = menuRecords.find(x => x.name === name); if (!r) throw new Error(`bundle: no item "${name}"`); return r; };
+const opt = (name) => { const r = recordOf(name); return { itemId: r.id, ...(r.defaultVariantId ? { variantId: r.defaultVariantId } : {}) }; };
+const calOf = (name) => { const r = recordOf(name); return (r.variants?.find(v => v.id === r.defaultVariantId) ?? r).nutrition; };
+const nOf = (name) => { const it = items.find(i => i.name === name); return it.defaultVariant.n; };
+const bundles = [];
+for (const [name, main] of B.meals.list) bundles.push({ name, category: B.meals.category, menu: name, slots: [
+  { label: "Sandwich", kind: "fixed", quantity: 1, options: [main] },
+  { label: B.meals.side.label, kind: "choice", options: B.meals.side.options, def: B.meals.side.default },
+  { label: B.meals.drink.label, kind: "addon", quantity: 1, options: B.meals.drink.options } ] });
+for (const [name, entree, menu] of B.kidsMeals.list) bundles.push({ name, category: B.kidsMeals.category, menu, slots: [
+  { label: "Entrée", kind: "fixed", quantity: 1, options: [entree] },
+  { label: B.kidsMeals.side.label, kind: "choice", options: B.kidsMeals.side.options, def: B.kidsMeals.side.default },
+  { label: B.kidsMeals.drink.label, kind: "addon", quantity: 1, options: B.kidsMeals.drink.options } ] });
+bundles.push({ name: B.charBoxes.classic.name, category: B.charBoxes.category, menu: B.charBoxes.classic.menu, from: B.charBoxes.classic.from,
+  slots: B.charBoxes.classic.parts.map(([n, q, lbl]) => ({ label: lbl, kind: "fixed", quantity: q, options: [n] })) });
+bundles.push({ name: B.charBoxes.byo.name, category: B.charBoxes.category, menu: B.charBoxes.byo.menu, from: B.charBoxes.byo.from,
+  slots: B.charBoxes.byo.slots.map(([lbl, q, options, def]) => ({ label: lbl, kind: "mix", quantity: q, options, def })) });
+const bundleTotals = [];
+for (const b of bundles) {
+  const picks = b.slots.flatMap(s => s.kind === "fixed" ? Array(s.quantity).fill(s.options[0]) : s.kind === "choice" ? [s.def] : s.kind === "mix" ? Array(s.quantity).fill(s.def) : []);
+  const total = sumPanels(picks.map(nOf));
+  const itemId = `${cfg.id}-${slug(b.name)}`, position = order.indexOf(b.category);
+  const slots = b.slots.map((s, i) => {
+    const base = { id: `s${i + 1}`, label: s.label, kind: s.kind, options: s.options.map(opt) };
+    if (s.kind === "addon") return s.quantity ? { ...base, quantity: s.quantity } : base;
+    if (s.kind === "fixed") return { ...base, quantity: s.quantity };
+    if (s.kind === "mix") return { ...base, quantity: s.quantity, defaultItemIds: Array(s.quantity).fill(recordOf(s.def).id) };
+    return { ...base, defaultItemIds: [recordOf(s.def).id] };
+  });
+  const printed = parseCal(menuOf(b.menu)?.calories);
+  if (!printed) throw new Error(`${b.name}: no menu page calories for "${b.menu}"`);
+  const shown = label.calories(total.calories);
+  // The menu page prints a range built from its own (older) item numbers, so it is not compared with our totals. For meals it
+  // confirms the build: the low end is the menu page's sandwich number + 440 (its fries) + a 0-cal drink.
+  const mainCfg = cfg.items.find(i => i.name === b.slots[0].options[0]);
+  const mainPrinted = b.category === B.meals.category ? parseCal((mainCfg.menuChoice ? choiceOf(mainCfg.menuChoice) : menuOf(mainCfg.menu))?.calories)?.low : null;
+  bundleTotals.push({ name: b.name, calories: round2(total.calories), shown, printed: `${printed.low}-${printed.high}`, picks: picks.join(" + "),
+    ...(mainPrinted ? { lowEndIsSandwichPlusFries: printed.low - mainPrinted === 440, menuSandwich: mainPrinted } : {}) });
+  menuRecords.push({ id: itemId, name: b.name, image: "/logo.svg", category: b.category, categories: [b.category], servingType: "single", portionScope: "individual",
+    navigationCategories: [{ label: b.category, order: position, itemOrder: menuRecords.length, sourceUrl: SITE, orderEvidence: "source_sequence" }],
+    nutrition: panel(total), defaultOrder: menuRecords.length, bundle: { slots },
+    source: source([b.name], { trialKind: "bundle" }, { method: "calculated", url: tableEv.url, retrievedAt: tableEv.retrievedAt, panel: "sum of default contents", matchedBy: "bundle slots" }) });
+  entries.push({ id: itemId, kind: "item", keys: [`src:${slug(b.name)}`, `name:${norm(b.category)}/${norm(b.name)}`] });
+  resultItems.push({ name: b.name, category: b.category, bundle: true, total: { calories: round2(total.calories), rounded: shown, method: "calculated: sum of default picks" },
+    slots: b.slots.map(s => ({ label: s.label, kind: s.kind, quantity: s.quantity, options: s.options, default: s.kind === "addon" ? "none" : s.def ?? "included" })) });
+}
+
 // ---- 3. Built-in checks every run.
-const builtIn = [...bundleTotalErrors(menuRecords), ...portionErrors(ingredientRecords, () => null)];
+// bundleTotalErrors reads one default per slot; mix slots default to one item repeated, so they are read as groups.
+const builtIn = [...bundleTotalErrors(menuRecords.map(i => i.bundle ? { ...i, bundle: { slots: i.bundle.slots.map(s => s.kind === "mix" ? { ...s, kind: "group" } : s) } } : i)),...portionErrors(ingredientRecords, () => null)];
 if (menuRecords.some(i => [i.name, ...(i.variants ?? []).map(v => v.label)].some(n => ICE.test(n))) || ingredientRecords.some(g => ICE.test(g.name))) builtIn.push("an ice option was emitted");
 // The table is internally consistent where it repeats itself: double = single + one Beef Patty, with Cheese = + one American slice.
 const cal = (k) => rows.get(k).values.calories.value;
@@ -144,11 +203,12 @@ if (unexplained.length) builtIn.push(`table rows neither used nor explained: ${u
 const conflicts = menuChecks.filter(m => m.result === "conflict");
 const gaps = [];
 for (const p of caloriesOnly) gaps.push({ name: p.name, reasons: [`calories only (${p.calories}), from habitburger.com/menu: ${p.note ?? "not in the nutrition table"}`], level: 2 });
-for (const it of resultItems) for (const v of it.variants) if (!["full", "calories-only"].includes(v.completeness) || (v.completeness === "full" && v.missing.length))
+for (const it of resultItems.filter(i => !i.bundle)) for (const v of it.variants) if (!["full", "calories-only"].includes(v.completeness) || (v.completeness === "full" && v.missing.length))
   gaps.push({ name: it.name + (v.label ? ` (${v.label})` : ""), reasons: [`${v.missing.join(", ")} blank: the table prints '<2' or nothing`], level: 1 });
 gaps.push({ name: "Menu page calories", reasons: [`${conflicts.length} items print a different number on habitburger.com/menu than in the June 2026 table; the table is shown (${cfg.sourceRule.split(". ")[0]}).`], level: 1 });
 gaps.push({ name: "Fountain drink sizes", reasons: [cfg.fountainServing.why], level: 2 });
-gaps.push({ name: "Removing ingredients, Light/Extra", reasons: ["Habit publishes no lettuce, tomato, pickle, onion or bun-by-item numbers, and one serving per add-on: nothing is removable, no Light or Extra"], level: 3 });
+gaps.push({ name: "Removing ingredients, Light/Extra", reasons: ["Habit publishes no lettuce, tomato or pickle rows, and its part rows do not add up to its burgers (Portabella Char: bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765 before tomato and pickle, vs the printed 700), so a removal could not be priced. One serving per add-on: no Light or Extra"], level: 3 });
+gaps.push({ name: "Meal drinks", reasons: [B.meals.drink.why], level: 2 });
 for (const l of cfg.leftOut) gaps.push({ name: l.split(":")[0], reasons: [l.split(": ").slice(1).join(": ") || "left out"], level: 3 });
 
 const restaurant = {
@@ -165,12 +225,12 @@ const restaurant = {
 const errors = [...validateApp(restaurant, cfg.app), ...builtIn];
 
 // ---- 5. Result + review.
-const variantRows = resultItems.flatMap(i => i.variants);
+const singles = resultItems.filter(i => !i.bundle), variantRows = singles.flatMap(i => i.variants);
 const score = scoreOf(variantRows);
 const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evidenceRetrievedAt: { table: tableEv.retrievedAt, menuPage: menuEv.retrievedAt },
   sources: [{ id: "habit-table-2026-06", level: "L1", what: `habitburger.com nutrition table (${tableEv.footer})`, url: tableEv.url }, { id: "habit-menu-page", level: "cross-check", what: "habitburger.com/menu", url: menuEv.url }],
-  score: { ...score, items: resultItems.length, sizes: variantRows.length, ingredientRecords: ingredientRecords.length, itemsWithEdits: editItems },
-  checks: { menuPage: menuChecks, consistency, calculated, builtIn, appErrors: errors }, caloriesOnly, tableOnly, items: resultItems };
+  score: { ...score, items: singles.length, bundles: bundles.length, sizes: variantRows.length, ingredientRecords: ingredientRecords.length, itemsWithEdits: editItems },
+  bundleTotals, checks: { menuPage: menuChecks, consistency, calculated, builtIn, appErrors: errors }, caloriesOnly, tableOnly, items: resultItems };
 mkdirSync(resolve(dir, "trial"), { recursive: true });
 writeFileSync(resolve(dir, "trial/result.json"), JSON.stringify(result, null, 2) + "\n");
 
@@ -180,7 +240,7 @@ const md = [
   `# The Habit Burger Grill trial import`, "",
   `Nutrition from Habit's own table at habitburger.com/nutritional-information/ ("${tableEv.footer}"), read ${tableEv.retrievedAt.slice(0, 10)}. Menu and printed calories from habitburger.com/menu.`, "",
   `## Score`, "",
-  `- ${resultItems.length} menu items (${variantRows.length} versions): ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none.`,
+  `- ${singles.length} menu items (${variantRows.length} versions) and ${bundles.length} bundles (meals, kids meals, CharBoxes): ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none.`,
   `- Add-ons on ${editItems} items (${ingredientRecords.length} ingredient records): ${cfg.addOns.burger.length} on every burger and sandwich, ${cfg.addOns.salad.length} on every salad. All start off.`, "",
   `## Checks`, "",
   `- Table vs habitburger.com/menu: ${menuChecks.length - off.length} of ${menuChecks.length} match within label rounding. ${conflicts.length} conflict, ${off.length - conflicts.length} close. The table is shown (source rule below).`,
@@ -193,6 +253,7 @@ const md = [
   `- Fountain drinks: ${cfg.fountainServing.why}`,
   ...cfg.items.filter(c => c.note).map(c => `- ${c.name}: ${c.note}`),
   `- '<1' in the table counts as 0. Tropical Tea prints 0 cal with '<2' g carbs: the engine's zero-calorie drink rule makes it 0.`, "",
+  `## Bundles`, "", `${B.rule} ${B.meals.drink.why}`, "", `Meal check: on ${bundleTotals.filter(b => b.lowEndIsSandwichPlusFries).length} of ${bundleTotals.filter(b => b.menuSandwich).length} meals the menu page's low end is its own sandwich number + 440 fries, so a meal is the sandwich + fries + drink.`, "", ...bundleTotals.map(b => `- ${b.name}: ${b.picks.replace(/(\b[^+]+?)( \+ \1)+/g, (m, x) => `${m.split(" + ").length} x ${x}`)} = ${b.calories} (shown ${b.shown}); menu page ${b.printed}${b.menuSandwich && !b.lowEndIsSandwichPlusFries ? ` (its sandwich ${b.menuSandwich} + 440 ≠ ${b.printed.split("-")[0]})` : ""}`), ...bundles.filter(b => b.from).map(b => `- ${b.name}: ${b.from}`), "",
   `## Calculated (sum of table rows)`, "",
   ...(calculated.length ? calculated.map(r => `- ${r.name}: ${r.parts.join(" + ")} = ${r.sum}`) : ["None."]), "",
   `## Calories only`, "",
@@ -207,6 +268,6 @@ const md = [
 writeFileSync(resolve(dir, "trial/review.md"), md.join("\n") + "\n");
 if (errors.length) { console.error("Errors:\n" + errors.slice(0, 40).join("\n")); process.exit(1); }
 writeFileSync(resolve(dir, "trial/app-preview.json"), JSON.stringify(restaurant, null, 2) + "\n");
-console.log(`items ${resultItems.length} (${variantRows.length} versions; full ${score.full}, partial ${score.partial}, calories-only ${score["calories-only"]}, none ${score.none}); add-ons on ${editItems}, ${ingredientRecords.length} records`);
+console.log(`items ${singles.length} + ${bundles.length} bundles (${variantRows.length} versions; full ${score.full}, partial ${score.partial}, calories-only ${score["calories-only"]}, none ${score.none}); add-ons on ${editItems}, ${ingredientRecords.length} records`);
 console.log(`menu page: ${menuChecks.length - off.length}/${menuChecks.length} match; ${conflicts.length} conflict: ${conflicts.map(b => `${b.item} ${b.printed}/${b.ours}`).join("; ")}`);
 if (process.argv.includes("--stage")) console.log(`staged preview now holds: ${stage(restaurant).join(", ")}`);

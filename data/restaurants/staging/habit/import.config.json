@@ -6,7 +6,18 @@
     "storeUrl": "https://www.habitburger.com/menu/",
     "storeLabel": "habitburger.com national menu",
     "nutritionPage": "https://www.habitburger.com/nutritional-information/",
-    "categoryOrder": ["Charburgers", "Sandwiches", "Salads", "Sides", "Kids", "Shakes & Desserts", "Drinks", "Sauces & Dressings"],
+    "categoryOrder": [
+      "Charburgers",
+      "Sandwiches",
+      "Meals",
+      "Salads",
+      "Family CharBoxes",
+      "Kids",
+      "Sides",
+      "Shakes & Desserts",
+      "Drinks",
+      "Sauces & Dressings"
+    ],
     "ingredientEdits": true,
     "showPartial": true
   },
@@ -28,75 +39,491 @@
   },
   "sourceRule": "Habit's nutrition table (current as of June 2026, full panels) is the number shown. habitburger.com/menu prints its own calories, which differ on 19 of 36 checks (12 beyond the conflict rule, 11 of them higher, by up to 260 cal); those numbers look like the older ones (they match the app's old placeholder, e.g. Santa Barbara Char 1210, Double Char with Cheese 870) and the table is internally consistent (Double Charburger = Charburger + one 150-cal patty; with Cheese = + one 60-cal American slice). The menu page is only a cross-check, and the source of what Habit sells.",
   "items": [
-    { "name": "Charburger", "category": "Charburgers", "versions": [["On a Bun", "Charburgers/Charburger"], ["Lettuce Wrap", "Charburgers/Lettuce Wrap Charburger"]], "addOns": "burger", "menu": "Charburger with Cheese", "menuChoice": "Charburger no cheese" },
-    { "name": "Charburger with Cheese", "category": "Charburgers", "row": "Charburgers/Charburger with Cheese", "addOns": "burger", "menu": "Charburger with Cheese", "menuChoice": "Charburger with Cheese" },
-    { "name": "Double Charburger", "category": "Charburgers", "row": "Charburgers/Double Charburger", "addOns": "burger", "menu": "Double Char with Cheese", "menuChoice": "Double Char no cheese" },
-    { "name": "Double Char with Cheese", "category": "Charburgers", "row": "Charburgers/Double Char with Cheese", "addOns": "burger", "menu": "Double Char with Cheese", "menuChoice": "Double Char with Cheese" },
-    { "name": "Santa Barbara Char", "category": "Charburgers", "row": "Charburgers/Santa Barbara Char", "addOns": "burger", "menu": "Santa Barbara Char" },
-    { "name": "Teriyaki Char", "category": "Charburgers", "row": "Charburgers/Teriyaki Char", "addOns": "burger", "menu": "Teriyaki Char with Cheese", "menuChoice": "Teriyaki Char no cheese", "note": "The table's Teriyaki Char (580) is the one without cheese (menu page: 570 without, 640 with); cheese is an add-on (+60 = 640)." },
-    { "name": "BBQ Bacon Char", "category": "Charburgers", "row": "Charburgers/BBQ Bacon Char", "addOns": "burger", "menu": "BBQ Bacon Char" },
-    { "name": "Portabella Char", "category": "Charburgers", "row": "Charburgers/Portabella Char", "addOns": "burger", "menu": "Portabella Char" },
-
-    { "name": "Grilled Chicken Sandwich", "category": "Sandwiches", "row": "Sandwiches/Grilled Chicken Sandwich on Wheat", "addOns": "burger", "menu": "Grilled Chicken" },
-    { "name": "Chicken Club", "category": "Sandwiches", "row": "Sandwiches/Chicken Club on Sourdough", "addOns": "burger", "menu": "Chicken Club" },
-    { "name": "Sirloin Steak Sandwich", "category": "Sandwiches", "row": "Sandwiches/Sirloin Steak Sandwich on Sourdough", "addOns": "burger", "menu": "Sirloin Steak" },
-    { "name": "Ahi Tuna Filet Sandwich", "category": "Sandwiches", "row": "Sandwiches/Ahi Tuna Filet on Seeded Bun", "addOns": "burger", "menu": "Ahi Tuna Filet" },
-    { "name": "Veggie Burger with Cheese", "category": "Sandwiches", "row": "Sandwiches/Veggie Burger on Wheat Bun with Cheese", "addOns": "burger", "menu": "Veggie Burger with Cheese", "menuChoice": "Veggie Burger with Cheese" },
-    { "name": "Grilled Cheese", "category": "Sandwiches", "caloriesOnly": "Grilled Cheese", "note": "Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu." },
-
-    { "name": "Santa Barbara Cobb", "category": "Salads", "row": "Salads (with dressing)/Santa Barbara Cobb", "addOns": "salad", "menu": "Santa Barbara Cobb" },
-    { "name": "BBQ Chicken Salad", "category": "Salads", "row": "Salads (with dressing)/BBQ Chicken Salad", "addOns": "salad", "menu": "BBQ Chicken Salad" },
-    { "name": "Mango Miso Crunch", "category": "Salads", "row": "Salads (with dressing)/Mango Miso Crunch", "addOns": "salad", "menu": "Mango Miso Crunch" },
-    { "name": "Grilled Chicken Caesar", "category": "Salads", "row": "Salads (with dressing)/Grilled Chicken Caesar", "addOns": "salad", "menu": "Grilled Chicken Caesar" },
-    { "name": "Garden Ranch Salad", "category": "Salads", "versions": [["Garden Ranch", "Salads (with dressing)/Garden Ranch Salad"], ["With Chicken", ["Salads (with dressing)/Garden Ranch Salad", "Optional Items/Chicken Breast"]]], "addOns": "salad", "menu": "Garden Ranch", "menuChoices": ["Garden Ranch", "Garden Ranch w/ Chicken"], "note": "With Chicken = the salad + Habit's Chicken Breast row (420 + 180 = 600; the menu page prints 600)." },
-
-    { "name": "French Fries", "category": "Sides", "row": "Sides/French Fries", "menu": "French Fries" },
-    { "name": "Sweet Potato Fries", "category": "Sides", "row": "Sides/Sweet Potato Fries", "menu": "Sweet Potato Fries" },
-    { "name": "Onion Rings", "category": "Sides", "row": "Sides/Onion Rings", "menu": "Onion Rings" },
-    { "name": "Tempura Green Beans", "category": "Sides", "row": "Sides/Tempura Green Beans", "menu": "Tempura Green Beans" },
-    { "name": "Crispy Chicken Bites", "category": "Sides", "versions": [["5 pc", "Sides/Crispy Chicken Bites (5pc)"], ["10 pc", "Sides/Crispy Chicken Bites (10pc)"]], "menu": ["5 pcs Crispy Chicken Bites", "10 pcs Crispy Chicken Bites"] },
-    { "name": "Side Garden Ranch Salad", "category": "Sides", "row": "Sides/Side Garden Ranch Salad", "menu": "Side Garden Ranch" },
-
-    { "name": "Kids Charburger", "category": "Kids", "row": "Kid's Meals/Charburger" },
-    { "name": "Kids Grilled Cheese", "category": "Kids", "row": "Kid's Meals/Grilled Cheese" },
-    { "name": "Kids Crispy Chicken Bites", "category": "Kids", "row": "Kid's Meals/Crispy Chicken Bites" },
-    { "name": "Kids Fries", "category": "Kids", "row": "Kid's Meals/Kids Fries" },
-    { "name": "Apple Sauce", "category": "Kids", "row": "Optional Items/Apple Sauce" },
-    { "name": "Kids Milk", "category": "Kids", "row": "Beverages/Kids Milk", "drink": true },
-    { "name": "Apple Juice", "category": "Kids", "row": "Optional Items/Apple Juice", "drink": true },
-
-    { "name": "Vanilla Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Vanilla Shake", "menu": "Vanilla Shake" },
-    { "name": "Chocolate Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Chocolate Shake", "menu": "Chocolate Shake" },
-    { "name": "Strawberry Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Strawberry Shake", "menu": "Strawberry Shake" },
-    { "name": "Cookies & Cream Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Cookies & Cream Shake", "menu": "Cookies & Cream Shake" },
-    { "name": "Blue Wave Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Blue Wave Shake", "menu": "Blue Wave Shake" },
-    { "name": "Orange Dream Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Orange Dream Shake", "menu": "Orange Dreamsicle Shake" },
-    { "name": "Salted Caramel Shake", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Salted Caramel Shake", "menu": "Salted Caramel Shake" },
-    { "name": "Sundae", "category": "Shakes & Desserts", "versions": [["Vanilla", "Desserts (with whipped cream)/Vanilla Sundae"], ["Chocolate", "Desserts (with whipped cream)/Chocolate Sundae"], ["Strawberry", "Desserts (with whipped cream)/Strawberry Sundae"]], "menu": "Sundaes" },
-    { "name": "Cone", "category": "Shakes & Desserts", "row": "Desserts (with whipped cream)/Cone" },
-
-    { "name": "Pepsi", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Pepsi" },
-    { "name": "Pepsi Zero Sugar", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Pepsi Zero" },
-    { "name": "Starry", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Starry" },
-    { "name": "Dr Pepper", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Dr Pepper" },
-    { "name": "Mug Root Beer", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Mug Root Beer" },
-    { "name": "Tropicana Fruit Punch", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Tropicana Fruit Punch" },
-    { "name": "Tropicana Lemonade Low Sugar", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Tropicana Lemonade low Sugar" },
-    { "name": "Brisk Raspberry Iced Tea", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Brisk Iced Tea Raspberry" },
-    { "name": "Strawberry Limeade", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Strawberry Limeade" },
-    { "name": "Black Iced Tea", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Black Iced Tea" },
-    { "name": "Tropical Iced Tea", "category": "Drinks", "drink": true, "fountain": true, "row": "Beverages/Tropical Tea" },
-    { "name": "Bottled Water", "category": "Drinks", "drink": true, "caloriesOnly": "Bottled Water" },
-
-    { "name": "Classic Ranch", "category": "Sauces & Dressings", "versions": [["1 oz", "Dressings & Sauces/Classic Ranch (1 oz)"], ["2 oz", "Dressings & Sauces/Classic Ranch Dressing (2 oz)"]], "menu": "Classic Ranch" },
-    { "name": "BBQ Sauce", "category": "Sauces & Dressings", "row": "Dressings & Sauces/BBQ Sauce (1 oz)" },
-    { "name": "Roasted Garlic Aioli", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Roasted Garlic Aioli (1 oz)" },
-    { "name": "Sweet Mustard", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Sweet Mustard (Vegan) (1 oz)" },
-    { "name": "Tartar Sauce", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Tartar (1 oz)" },
-    { "name": "Teriyaki Sauce", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Teriyaki Sauce (1 oz)" },
-    { "name": "Lemon Caesar Dressing", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Lemon Caesar Dressing (2 oz)" },
-    { "name": "Miso Ginger Dressing", "category": "Sauces & Dressings", "row": "Dressings & Sauces/Miso Ginger Dressing (2 oz)" },
-    { "name": "House Dressing", "category": "Sauces & Dressings", "row": "Dressings & Sauces/House Dressing (2 oz)" }
+    {
+      "name": "Charburger",
+      "category": "Charburgers",
+      "versions": [
+        [
+          "On a Bun",
+          "Charburgers/Charburger"
+        ],
+        [
+          "Lettuce Wrap",
+          "Charburgers/Lettuce Wrap Charburger"
+        ]
+      ],
+      "addOns": "burger",
+      "menu": "Charburger with Cheese",
+      "menuChoice": "Charburger no cheese"
+    },
+    {
+      "name": "Charburger with Cheese",
+      "category": "Charburgers",
+      "row": "Charburgers/Charburger with Cheese",
+      "addOns": "burger",
+      "menu": "Charburger with Cheese",
+      "menuChoice": "Charburger with Cheese"
+    },
+    {
+      "name": "Double Charburger",
+      "category": "Charburgers",
+      "row": "Charburgers/Double Charburger",
+      "addOns": "burger",
+      "menu": "Double Char with Cheese",
+      "menuChoice": "Double Char no cheese"
+    },
+    {
+      "name": "Double Char with Cheese",
+      "category": "Charburgers",
+      "row": "Charburgers/Double Char with Cheese",
+      "addOns": "burger",
+      "menu": "Double Char with Cheese",
+      "menuChoice": "Double Char with Cheese"
+    },
+    {
+      "name": "Santa Barbara Char",
+      "category": "Charburgers",
+      "row": "Charburgers/Santa Barbara Char",
+      "addOns": "burger",
+      "menu": "Santa Barbara Char"
+    },
+    {
+      "name": "Teriyaki Char",
+      "category": "Charburgers",
+      "row": "Charburgers/Teriyaki Char",
+      "addOns": "burger",
+      "menu": "Teriyaki Char with Cheese",
+      "menuChoice": "Teriyaki Char no cheese",
+      "note": "The table's Teriyaki Char (580) is the one without cheese (menu page: 570 without, 640 with); cheese is an add-on (+60 = 640)."
+    },
+    {
+      "name": "BBQ Bacon Char",
+      "category": "Charburgers",
+      "row": "Charburgers/BBQ Bacon Char",
+      "addOns": "burger",
+      "menu": "BBQ Bacon Char"
+    },
+    {
+      "name": "Portabella Char",
+      "category": "Charburgers",
+      "row": "Charburgers/Portabella Char",
+      "addOns": "burger",
+      "menu": "Portabella Char"
+    },
+    {
+      "name": "Grilled Chicken Sandwich",
+      "category": "Sandwiches",
+      "row": "Sandwiches/Grilled Chicken Sandwich on Wheat",
+      "addOns": "burger",
+      "menu": "Grilled Chicken"
+    },
+    {
+      "name": "Chicken Club",
+      "category": "Sandwiches",
+      "row": "Sandwiches/Chicken Club on Sourdough",
+      "addOns": "burger",
+      "menu": "Chicken Club"
+    },
+    {
+      "name": "Sirloin Steak Sandwich",
+      "category": "Sandwiches",
+      "row": "Sandwiches/Sirloin Steak Sandwich on Sourdough",
+      "addOns": "burger",
+      "menu": "Sirloin Steak"
+    },
+    {
+      "name": "Ahi Tuna Filet Sandwich",
+      "category": "Sandwiches",
+      "row": "Sandwiches/Ahi Tuna Filet on Seeded Bun",
+      "addOns": "burger",
+      "menu": "Ahi Tuna Filet"
+    },
+    {
+      "name": "Veggie Burger with Cheese",
+      "category": "Sandwiches",
+      "row": "Sandwiches/Veggie Burger on Wheat Bun with Cheese",
+      "addOns": "burger",
+      "menu": "Veggie Burger with Cheese",
+      "menuChoice": "Veggie Burger with Cheese"
+    },
+    {
+      "name": "Grilled Cheese",
+      "category": "Sandwiches",
+      "note": "Uses the table's Grilled Cheese row (510, listed under Kid's Meals; the menu page prints 500 for the sandwich). Habit's description gives the sandwich 3 American slices and the kids' one 2; the row is exactly Sourdough with Butter 390 + 2 x 60, so a 3-slice build would be 570.",
+      "row": "Kid's Meals/Grilled Cheese",
+      "menu": "Grilled Cheese"
+    },
+    {
+      "name": "Santa Barbara Cobb",
+      "category": "Salads",
+      "row": "Salads (with dressing)/Santa Barbara Cobb",
+      "addOns": "salad",
+      "menu": "Santa Barbara Cobb"
+    },
+    {
+      "name": "BBQ Chicken Salad",
+      "category": "Salads",
+      "row": "Salads (with dressing)/BBQ Chicken Salad",
+      "addOns": "salad",
+      "menu": "BBQ Chicken Salad"
+    },
+    {
+      "name": "Mango Miso Crunch",
+      "category": "Salads",
+      "row": "Salads (with dressing)/Mango Miso Crunch",
+      "addOns": "salad",
+      "menu": "Mango Miso Crunch"
+    },
+    {
+      "name": "Grilled Chicken Caesar",
+      "category": "Salads",
+      "row": "Salads (with dressing)/Grilled Chicken Caesar",
+      "addOns": "salad",
+      "menu": "Grilled Chicken Caesar"
+    },
+    {
+      "name": "Garden Ranch Salad",
+      "category": "Salads",
+      "versions": [
+        [
+          "Garden Ranch",
+          "Salads (with dressing)/Garden Ranch Salad"
+        ],
+        [
+          "With Chicken",
+          [
+            "Salads (with dressing)/Garden Ranch Salad",
+            "Optional Items/Chicken Breast"
+          ]
+        ]
+      ],
+      "addOns": "salad",
+      "menu": "Garden Ranch",
+      "menuChoices": [
+        "Garden Ranch",
+        "Garden Ranch w/ Chicken"
+      ],
+      "note": "With Chicken = the salad + Habit's Chicken Breast row (420 + 180 = 600; the menu page prints 600)."
+    },
+    {
+      "name": "French Fries",
+      "category": "Sides",
+      "row": "Sides/French Fries",
+      "menu": "French Fries"
+    },
+    {
+      "name": "Sweet Potato Fries",
+      "category": "Sides",
+      "row": "Sides/Sweet Potato Fries",
+      "menu": "Sweet Potato Fries"
+    },
+    {
+      "name": "Onion Rings",
+      "category": "Sides",
+      "row": "Sides/Onion Rings",
+      "menu": "Onion Rings"
+    },
+    {
+      "name": "Tempura Green Beans",
+      "category": "Sides",
+      "row": "Sides/Tempura Green Beans",
+      "menu": "Tempura Green Beans"
+    },
+    {
+      "name": "Fifty Fifty",
+      "category": "Sides",
+      "halfAndHalf": [
+        "Sides/French Fries",
+        "Sides/Onion Rings"
+      ],
+      "menu": "Fifty Fifty",
+      "note": "Habit: 'Half onion rings, half fries.' Half of each table row (220 + 250 = 470), inside the menu page's 440-500."
+    },
+    {
+      "name": "Sweet Potato Fries & Fries",
+      "category": "Sides",
+      "halfAndHalf": [
+        "Sides/French Fries",
+        "Sides/Sweet Potato Fries"
+      ],
+      "menu": "Sweet Potato Fries & Fries",
+      "note": "Half of each table row (220 + 187 = 407), inside the menu page's 370-440."
+    },
+    {
+      "name": "Tempura Green Beans & Fries",
+      "category": "Sides",
+      "halfAndHalf": [
+        "Sides/French Fries",
+        "Sides/Tempura Green Beans"
+      ],
+      "menu": "Tempura Green Beans & Fries",
+      "note": "Half of each table row (220 + 125 = 345), inside the menu page's 250-440."
+    },
+    {
+      "name": "Crispy Chicken Bites",
+      "category": "Sides",
+      "versions": [
+        [
+          "5 pc",
+          "Sides/Crispy Chicken Bites (5pc)"
+        ],
+        [
+          "10 pc",
+          "Sides/Crispy Chicken Bites (10pc)"
+        ]
+      ],
+      "menu": [
+        "5 pcs Crispy Chicken Bites",
+        "10 pcs Crispy Chicken Bites"
+      ]
+    },
+    {
+      "name": "Side Garden Ranch Salad",
+      "category": "Sides",
+      "row": "Sides/Side Garden Ranch Salad",
+      "menu": "Side Garden Ranch"
+    },
+    {
+      "name": "Kids Charburger",
+      "category": "Kids",
+      "row": "Kid's Meals/Charburger"
+    },
+    {
+      "name": "Kids Grilled Cheese",
+      "category": "Kids",
+      "row": "Kid's Meals/Grilled Cheese"
+    },
+    {
+      "name": "Kids Crispy Chicken Bites",
+      "category": "Kids",
+      "row": "Kid's Meals/Crispy Chicken Bites"
+    },
+    {
+      "name": "Kids Fries",
+      "category": "Kids",
+      "row": "Kid's Meals/Kids Fries"
+    },
+    {
+      "name": "Apple Sauce",
+      "category": "Kids",
+      "row": "Optional Items/Apple Sauce"
+    },
+    {
+      "name": "Kids Milk",
+      "category": "Kids",
+      "row": "Beverages/Kids Milk",
+      "drink": true
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Kids",
+      "row": "Optional Items/Apple Juice",
+      "drink": true
+    },
+    {
+      "name": "Vanilla Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Vanilla Shake",
+      "menu": "Vanilla Shake"
+    },
+    {
+      "name": "Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Chocolate Shake",
+      "menu": "Chocolate Shake"
+    },
+    {
+      "name": "Strawberry Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Strawberry Shake",
+      "menu": "Strawberry Shake"
+    },
+    {
+      "name": "Cookies & Cream Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Cookies & Cream Shake",
+      "menu": "Cookies & Cream Shake"
+    },
+    {
+      "name": "Blue Wave Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Blue Wave Shake",
+      "menu": "Blue Wave Shake"
+    },
+    {
+      "name": "Orange Dream Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Orange Dream Shake",
+      "menu": "Orange Dreamsicle Shake"
+    },
+    {
+      "name": "Salted Caramel Shake",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Salted Caramel Shake",
+      "menu": "Salted Caramel Shake"
+    },
+    {
+      "name": "Sundae",
+      "category": "Shakes & Desserts",
+      "versions": [
+        [
+          "Vanilla",
+          "Desserts (with whipped cream)/Vanilla Sundae"
+        ],
+        [
+          "Chocolate",
+          "Desserts (with whipped cream)/Chocolate Sundae"
+        ],
+        [
+          "Strawberry",
+          "Desserts (with whipped cream)/Strawberry Sundae"
+        ]
+      ],
+      "menu": "Sundaes"
+    },
+    {
+      "name": "Cone",
+      "category": "Shakes & Desserts",
+      "row": "Desserts (with whipped cream)/Cone"
+    },
+    {
+      "name": "Pepsi",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Pepsi"
+    },
+    {
+      "name": "Pepsi Zero Sugar",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Pepsi Zero"
+    },
+    {
+      "name": "Starry",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Starry"
+    },
+    {
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Dr Pepper"
+    },
+    {
+      "name": "Mug Root Beer",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Mug Root Beer"
+    },
+    {
+      "name": "Tropicana Fruit Punch",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Tropicana Fruit Punch"
+    },
+    {
+      "name": "Tropicana Lemonade Low Sugar",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Tropicana Lemonade low Sugar"
+    },
+    {
+      "name": "Brisk Raspberry Iced Tea",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Brisk Iced Tea Raspberry"
+    },
+    {
+      "name": "Strawberry Limeade",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Strawberry Limeade"
+    },
+    {
+      "name": "Black Iced Tea",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Black Iced Tea"
+    },
+    {
+      "name": "Tropical Iced Tea",
+      "category": "Drinks",
+      "drink": true,
+      "fountain": true,
+      "row": "Beverages/Tropical Tea"
+    },
+    {
+      "name": "Bottled Water",
+      "category": "Drinks",
+      "drink": true,
+      "caloriesOnly": "Bottled Water"
+    },
+    {
+      "name": "Classic Ranch",
+      "category": "Sauces & Dressings",
+      "versions": [
+        [
+          "1 oz",
+          "Dressings & Sauces/Classic Ranch (1 oz)"
+        ],
+        [
+          "2 oz",
+          "Dressings & Sauces/Classic Ranch Dressing (2 oz)"
+        ]
+      ],
+      "menu": "Classic Ranch"
+    },
+    {
+      "name": "BBQ Sauce",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/BBQ Sauce (1 oz)"
+    },
+    {
+      "name": "Roasted Garlic Aioli",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Roasted Garlic Aioli (1 oz)"
+    },
+    {
+      "name": "Sweet Mustard",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Sweet Mustard (Vegan) (1 oz)"
+    },
+    {
+      "name": "Tartar Sauce",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Tartar (1 oz)"
+    },
+    {
+      "name": "Teriyaki Sauce",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Teriyaki Sauce (1 oz)"
+    },
+    {
+      "name": "Lemon Caesar Dressing",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Lemon Caesar Dressing (2 oz)"
+    },
+    {
+      "name": "Miso Ginger Dressing",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/Miso Ginger Dressing (2 oz)"
+    },
+    {
+      "name": "House Dressing",
+      "category": "Sauces & Dressings",
+      "row": "Dressings & Sauces/House Dressing (2 oz)"
+    }
   ],
   "fountainServing": {
     "label": "8 fl oz",
@@ -104,42 +531,144 @@
   },
   "addOns": {
     "burger": [
-      ["Extra Beef Patty", "Optional Items/Beef Patty"],
-      ["American Cheese", "Optional Items/American Cheese (1 slice)"],
-      ["White American Cheese", "Optional Items/White American (1 slice)"],
-      ["Bacon (2 Strips)", "Optional Items/Bacon (2 strips)"],
-      ["Chunky Avocado", "Optional Items/Chunky Avocado (1 scoop)"],
-      ["Portabella Mushrooms", "Optional Items/Portabella Mushrooms (2 oz)"],
-      ["Caramelized Onions", "Optional Items/Caramelized Onions (1 oz)"],
-      ["Onion Tanglers", "Optional Items/Onion Tanglers"],
-      ["Pineapple Slice", "Optional Items/Pineapple Slice"],
-      ["Pickled Red Onion", "Optional Items/Pickled Red Onion"],
-      ["Mayo", "Optional Items/Mayo (1 TBSP)"],
-      ["Classic Ranch", "Dressings & Sauces/Classic Ranch (1 oz)"],
-      ["BBQ Sauce", "Dressings & Sauces/BBQ Sauce (1 oz)"],
-      ["Teriyaki Sauce", "Dressings & Sauces/Teriyaki Sauce (1 oz)"],
-      ["Roasted Garlic Aioli", "Dressings & Sauces/Roasted Garlic Aioli (1 oz)"],
-      ["Sweet Mustard", "Dressings & Sauces/Sweet Mustard (Vegan) (1 oz)"],
-      ["Tartar Sauce", "Dressings & Sauces/Tartar (1 oz)"]
+      [
+        "Extra Beef Patty",
+        "Optional Items/Beef Patty"
+      ],
+      [
+        "American Cheese",
+        "Optional Items/American Cheese (1 slice)"
+      ],
+      [
+        "White American Cheese",
+        "Optional Items/White American (1 slice)"
+      ],
+      [
+        "Bacon (2 Strips)",
+        "Optional Items/Bacon (2 strips)"
+      ],
+      [
+        "Chunky Avocado",
+        "Optional Items/Chunky Avocado (1 scoop)"
+      ],
+      [
+        "Portabella Mushrooms",
+        "Optional Items/Portabella Mushrooms (2 oz)"
+      ],
+      [
+        "Caramelized Onions",
+        "Optional Items/Caramelized Onions (1 oz)"
+      ],
+      [
+        "Onion Tanglers",
+        "Optional Items/Onion Tanglers"
+      ],
+      [
+        "Pineapple Slice",
+        "Optional Items/Pineapple Slice"
+      ],
+      [
+        "Pickled Red Onion",
+        "Optional Items/Pickled Red Onion"
+      ],
+      [
+        "Mayo",
+        "Optional Items/Mayo (1 TBSP)"
+      ],
+      [
+        "Classic Ranch",
+        "Dressings & Sauces/Classic Ranch (1 oz)"
+      ],
+      [
+        "BBQ Sauce",
+        "Dressings & Sauces/BBQ Sauce (1 oz)"
+      ],
+      [
+        "Teriyaki Sauce",
+        "Dressings & Sauces/Teriyaki Sauce (1 oz)"
+      ],
+      [
+        "Roasted Garlic Aioli",
+        "Dressings & Sauces/Roasted Garlic Aioli (1 oz)"
+      ],
+      [
+        "Sweet Mustard",
+        "Dressings & Sauces/Sweet Mustard (Vegan) (1 oz)"
+      ],
+      [
+        "Tartar Sauce",
+        "Dressings & Sauces/Tartar (1 oz)"
+      ]
     ],
     "salad": [
-      ["Grilled Chicken Breast", "Optional Items/Chicken Breast"],
-      ["Ahi Tuna", "Optional Items/Ahi Tuna"],
-      ["Sirloin Steak", "Optional Items/Sirloin Steak"],
-      ["Avocado Half", "Optional Items/Avocado Half"],
-      ["Bacon (2 Strips)", "Optional Items/Bacon (2 strips)"],
-      ["Hard-Boiled Egg", "Optional Items/Egg, Hardboiled"],
-      ["Crumbled Cheddar", "Optional Items/Crumbled Cheddar Cheese (1 slice)"],
-      ["Parmesan Cheese", "Optional Items/Parmesan Cheese"],
-      ["Croutons", "Optional Items/Croutons (2TBS)"],
-      ["Corn & Black Bean Salsa", "Optional Items/Corn & Black Bean Salsa"],
-      ["Mango Salsa", "Optional Items/Mango Salsa (2 oz)"],
-      ["Wonton Almond Mix", "Optional Items/Wonton Almond Mix"],
-      ["Pickled Red Onion", "Optional Items/Pickled Red Onion"],
-      ["Classic Ranch Dressing", "Dressings & Sauces/Classic Ranch Dressing (2 oz)"],
-      ["Lemon Caesar Dressing", "Dressings & Sauces/Lemon Caesar Dressing (2 oz)"],
-      ["Miso Ginger Dressing", "Dressings & Sauces/Miso Ginger Dressing (2 oz)"],
-      ["House Dressing", "Dressings & Sauces/House Dressing (2 oz)"]
+      [
+        "Grilled Chicken Breast",
+        "Optional Items/Chicken Breast"
+      ],
+      [
+        "Ahi Tuna",
+        "Optional Items/Ahi Tuna"
+      ],
+      [
+        "Sirloin Steak",
+        "Optional Items/Sirloin Steak"
+      ],
+      [
+        "Avocado Half",
+        "Optional Items/Avocado Half"
+      ],
+      [
+        "Bacon (2 Strips)",
+        "Optional Items/Bacon (2 strips)"
+      ],
+      [
+        "Hard-Boiled Egg",
+        "Optional Items/Egg, Hardboiled"
+      ],
+      [
+        "Crumbled Cheddar",
+        "Optional Items/Crumbled Cheddar Cheese (1 slice)"
+      ],
+      [
+        "Parmesan Cheese",
+        "Optional Items/Parmesan Cheese"
+      ],
+      [
+        "Croutons",
+        "Optional Items/Croutons (2TBS)"
+      ],
+      [
+        "Corn & Black Bean Salsa",
+        "Optional Items/Corn & Black Bean Salsa"
+      ],
+      [
+        "Mango Salsa",
+        "Optional Items/Mango Salsa (2 oz)"
+      ],
+      [
+        "Wonton Almond Mix",
+        "Optional Items/Wonton Almond Mix"
+      ],
+      [
+        "Pickled Red Onion",
+        "Optional Items/Pickled Red Onion"
+      ],
+      [
+        "Classic Ranch Dressing",
+        "Dressings & Sauces/Classic Ranch Dressing (2 oz)"
+      ],
+      [
+        "Lemon Caesar Dressing",
+        "Dressings & Sauces/Lemon Caesar Dressing (2 oz)"
+      ],
+      [
+        "Miso Ginger Dressing",
+        "Dressings & Sauces/Miso Ginger Dressing (2 oz)"
+      ],
+      [
+        "House Dressing",
+        "Dressings & Sauces/House Dressing (2 oz)"
+      ]
     ]
   },
   "notUsed": {
@@ -156,9 +685,193 @@
     "Optional Items/Whipped Cream (2 TBS)": "Already in every shake and sundae panel ('with whipped cream'); Habit doesn't say how much each uses, so it is not removable."
   },
   "leftOut": [
-    "Meals (burger + side + drink): order the parts on their own; Habit prints only calorie ranges.",
-    "Family CharBoxes: party packs, ranges only.",
-    "Fifty Fifty, Sweet Potato Fries & Fries, Tempura Green Beans & Fries: half-and-half sides with no published split.",
-    "Kids meal bundles: the kids' entrée, side and drink are each their own item under Kids."
-  ]
+    "Regular Drink and Large Drink: Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving."
+  ],
+  "bundles": {
+    "rule": "Meals, kids meals and CharBoxes are bundles of items already on the menu; each total is the sum of the picks. The card is the default build.",
+    "meals": {
+      "category": "Meals",
+      "side": {
+        "label": "Side",
+        "options": [
+          "French Fries",
+          "Sweet Potato Fries",
+          "Onion Rings",
+          "Tempura Green Beans",
+          "Fifty Fifty",
+          "Sweet Potato Fries & Fries",
+          "Tempura Green Beans & Fries",
+          "Side Garden Ranch Salad"
+        ],
+        "default": "French Fries"
+      },
+      "drink": {
+        "label": "Regular drink",
+        "options": [
+          "Pepsi",
+          "Pepsi Zero Sugar",
+          "Starry",
+          "Dr Pepper",
+          "Mug Root Beer",
+          "Tropicana Fruit Punch",
+          "Tropicana Lemonade Low Sugar",
+          "Brisk Raspberry Iced Tea",
+          "Strawberry Limeade",
+          "Black Iced Tea",
+          "Tropical Iced Tea",
+          "Bottled Water"
+        ],
+        "why": "Habit says 'includes fries and a regular drink' but publishes no cup size, so the drink starts empty and each pick is Habit's 8 fl oz serving."
+      },
+      "list": [
+        [
+          "Charburger Meal",
+          "Charburger"
+        ],
+        [
+          "Double Char Meal",
+          "Double Charburger"
+        ],
+        [
+          "Teriyaki Char Meal",
+          "Teriyaki Char"
+        ],
+        [
+          "BBQ Bacon Char Meal",
+          "BBQ Bacon Char"
+        ],
+        [
+          "Portabella Char Meal",
+          "Portabella Char"
+        ],
+        [
+          "Santa Barbara Char Meal",
+          "Santa Barbara Char"
+        ],
+        [
+          "Grilled Chicken Meal",
+          "Grilled Chicken Sandwich"
+        ],
+        [
+          "Chicken Club Meal",
+          "Chicken Club"
+        ],
+        [
+          "Veggie Burger Meal",
+          "Veggie Burger with Cheese"
+        ],
+        [
+          "Ahi Tuna Filet Sandwich Meal",
+          "Ahi Tuna Filet Sandwich"
+        ]
+      ]
+    },
+    "kidsMeals": {
+      "category": "Kids",
+      "side": {
+        "label": "Side",
+        "options": [
+          "Kids Fries",
+          "Apple Sauce"
+        ],
+        "default": "Kids Fries"
+      },
+      "drink": {
+        "label": "Kids' drink",
+        "options": [
+          "Kids Milk",
+          "Apple Juice",
+          "Bottled Water"
+        ]
+      },
+      "list": [
+        [
+          "Kids Charburger Meal",
+          "Kids Charburger",
+          "Kids Charburger"
+        ],
+        [
+          "Kids Grilled Cheese Meal",
+          "Kids Grilled Cheese",
+          "Kids Grilled Cheese"
+        ],
+        [
+          "Kids Crispy Chicken Bites Meal",
+          "Kids Crispy Chicken Bites",
+          "Kids Crispy Chicken Bites"
+        ]
+      ]
+    },
+    "charBoxes": {
+      "category": "Family CharBoxes",
+      "classic": {
+        "name": "Classic Family CharBox",
+        "menu": "Classic Family CharBox",
+        "parts": [
+          [
+            "Charburger with Cheese",
+            4,
+            "Charburgers with Cheese"
+          ],
+          [
+            "French Fries",
+            4,
+            "French Fries"
+          ],
+          [
+            "Classic Ranch",
+            4,
+            "Housemade Ranch"
+          ]
+        ],
+        "from": "Habit: 'Four Charburgers with cheese, four french fries, and four housemade ranch sauces.' Ranch is the 1 oz cup."
+      },
+      "byo": {
+        "name": "Build Your Own Family CharBox",
+        "menu": "Build Your Own Family CharBox",
+        "from": "Habit: 'Your choice of four burgers, four sides, and four sauces.'",
+        "slots": [
+          [
+            "Burgers",
+            4,
+            [
+              "Charburger",
+              "Charburger with Cheese",
+              "Double Charburger",
+              "Double Char with Cheese",
+              "Santa Barbara Char",
+              "Teriyaki Char",
+              "BBQ Bacon Char",
+              "Portabella Char"
+            ],
+            "Charburger with Cheese"
+          ],
+          [
+            "Sides",
+            4,
+            [
+              "French Fries",
+              "Sweet Potato Fries",
+              "Onion Rings",
+              "Tempura Green Beans"
+            ],
+            "French Fries"
+          ],
+          [
+            "Sauces",
+            4,
+            [
+              "Classic Ranch",
+              "BBQ Sauce",
+              "Roasted Garlic Aioli",
+              "Sweet Mustard",
+              "Tartar Sauce",
+              "Teriyaki Sauce"
+            ],
+            "Classic Ranch"
+          ]
+        ]
+      }
+    }
+  }
 }

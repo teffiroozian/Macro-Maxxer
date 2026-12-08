@@ -4,12 +4,12 @@ Nutrition from Habit's own table at habitburger.com/nutritional-information/ ("A
 
 ## Score
 
-- 62 menu items (68 versions): 67 full panel, 0 partial, 1 calories only, 0 none.
+- 65 menu items (71 versions) and 15 bundles (meals, kids meals, CharBoxes): 71 full panel, 0 partial, 0 calories only, 0 none.
 - Add-ons on 18 items (306 ingredient records): 17 on every burger and sandwich, 17 on every salad. All start off.
 
 ## Checks
 
-- Table vs habitburger.com/menu: 17 of 36 match within label rounding. 12 conflict, 7 close. The table is shown (source rule below).
+- Table vs habitburger.com/menu: 21 of 40 match within label rounding. 12 conflict, 7 close. The table is shown (source rule below).
   - Charburger (On a Bun): menu page 500, table 480 — close
   - Charburger with Cheese: menu page 570, table 540 — close
   - Double Charburger: menu page 730, table 630 — conflict
@@ -38,17 +38,46 @@ Nutrition from Habit's own table at habitburger.com/nutritional-information/ ("A
 - Source rule: Habit's nutrition table (current as of June 2026, full panels) is the number shown. habitburger.com/menu prints its own calories, which differ on 19 of 36 checks (12 beyond the conflict rule, 11 of them higher, by up to 260 cal); those numbers look like the older ones (they match the app's old placeholder, e.g. Santa Barbara Char 1210, Double Char with Cheese 870) and the table is internally consistent (Double Charburger = Charburger + one 150-cal patty; with Cheese = + one 60-cal American slice). The menu page is only a cross-check, and the source of what Habit sells.
 - Fountain drinks: Habit's table gives one serving per fountain drink without a size. It is 8 fl oz: Pepsi, Starry and Dr Pepper print 100 cal and Mug Root Beer 110, the makers' 12 fl oz labels scaled to 8 fl oz (150 → 100, 160 → 107). Habit's Regular and Large cup sizes are not published, so only the 8 fl oz serving is offered.
 - Teriyaki Char: The table's Teriyaki Char (580) is the one without cheese (menu page: 570 without, 640 with); cheese is an add-on (+60 = 640).
-- Grilled Cheese: Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu.
+- Grilled Cheese: Uses the table's Grilled Cheese row (510, listed under Kid's Meals; the menu page prints 500 for the sandwich). Habit's description gives the sandwich 3 American slices and the kids' one 2; the row is exactly Sourdough with Butter 390 + 2 x 60, so a 3-slice build would be 570.
 - Garden Ranch Salad: With Chicken = the salad + Habit's Chicken Breast row (420 + 180 = 600; the menu page prints 600).
+- Fifty Fifty: Habit: 'Half onion rings, half fries.' Half of each table row (220 + 250 = 470), inside the menu page's 440-500.
+- Sweet Potato Fries & Fries: Half of each table row (220 + 187 = 407), inside the menu page's 370-440.
+- Tempura Green Beans & Fries: Half of each table row (220 + 125 = 345), inside the menu page's 250-440.
 - '<1' in the table counts as 0. Tropical Tea prints 0 cal with '<2' g carbs: the engine's zero-calorie drink rule makes it 0.
+
+## Bundles
+
+Meals, kids meals and CharBoxes are bundles of items already on the menu; each total is the sum of the picks. The card is the default build. Habit says 'includes fries and a regular drink' but publishes no cup size, so the drink starts empty and each pick is Habit's 8 fl oz serving.
+
+Meal check: on 8 of 10 meals the menu page's low end is its own sandwich number + 440 fries, so a meal is the sandwich + fries + drink.
+
+- Charburger Meal: Charburger + French Fries = 920 (shown 920); menu page 940-1250
+- Double Char Meal: Double Charburger + French Fries = 1070 (shown 1070); menu page 1170-1550
+- Teriyaki Char Meal: Teriyaki Char + French Fries = 1020 (shown 1020); menu page 1010-1250
+- BBQ Bacon Char Meal: BBQ Bacon Char + French Fries = 1090 (shown 1090); menu page 1090-1480
+- Portabella Char Meal: Portabella Char + French Fries = 1140 (shown 1140); menu page 1260-1500
+- Santa Barbara Char Meal: Santa Barbara Char + French Fries = 1510 (shown 1510); menu page 1650-1890
+- Grilled Chicken Meal: Grilled Chicken Sandwich + French Fries = 990 (shown 990); menu page 1350-1590 (its sandwich 550 + 440 ≠ 1350)
+- Chicken Club Meal: Chicken Club + French Fries = 1340 (shown 1340); menu page 1320-1560
+- Veggie Burger Meal: Veggie Burger with Cheese + French Fries = 920 (shown 920); menu page 1060-1300 (its sandwich 690 + 440 ≠ 1060)
+- Ahi Tuna Filet Sandwich Meal: Ahi Tuna Filet Sandwich + French Fries = 840 (shown 840); menu page 870-1110
+- Kids Charburger Meal: Kids Charburger + Kids Fries = 520 (shown 520); menu page 500-790
+- Kids Grilled Cheese Meal: Kids Grilled Cheese + Kids Fries = 700 (shown 700); menu page 575-865
+- Kids Crispy Chicken Bites Meal: Kids Crispy Chicken Bites + Kids Fries = 430 (shown 430); menu page 320-630
+- Classic Family CharBox: 4 x Charburger with Cheese + 4 x French Fries + 4 x Classic Ranch = 4440 (shown 4440); menu page 4000-4840
+- Build Your Own Family CharBox: 4 x Charburger with Cheese + 4 x French Fries + 4 x Classic Ranch = 4440 (shown 4440); menu page 3240-6000
+- Classic Family CharBox: Habit: 'Four Charburgers with cheese, four french fries, and four housemade ranch sauces.' Ranch is the 1 oz cup.
+- Build Your Own Family CharBox: Habit: 'Your choice of four burgers, four sides, and four sauces.'
 
 ## Calculated (sum of table rows)
 
 - Garden Ranch Salad (With Chicken): Garden Ranch Salad 420 + Chicken Breast 180 = 600
+- Fifty Fifty: half French Fries 220 + half Onion Rings 250 = 470
+- Sweet Potato Fries & Fries: half French Fries 220 + half Sweet Potato Fries 187 = 407
+- Tempura Green Beans & Fries: half French Fries 220 + half Tempura Green Beans 125 = 345
 
 ## Calories only
 
-- Grilled Cheese: 500 cal from habitburger.com/menu
 - Bottled Water: 0 cal from habitburger.com/menu
 
 ## Left out
@@ -64,23 +93,17 @@ Nutrition from Habit's own table at habitburger.com/nutritional-information/ ("A
 - Veggie Patty (Optional Items, 140 cal): Already in the Veggie Burger; Habit offers no veggie patty add-on on the menu page.
 - Margarine (2 Tsp) (Optional Items, 140 cal): Grill spread already inside the items' panels.
 - Whipped Cream (2 TBS) (Optional Items, 15 cal): Already in every shake and sundae panel ('with whipped cream'); Habit doesn't say how much each uses, so it is not removable.
-- Meals (burger + side + drink): order the parts on their own; Habit prints only calorie ranges.
-- Family CharBoxes: party packs, ranges only.
-- Fifty Fifty, Sweet Potato Fries & Fries, Tempura Green Beans & Fries: half-and-half sides with no published split.
-- Kids meal bundles: the kids' entrée, side and drink are each their own item under Kids.
+- Regular Drink and Large Drink: Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving.
 
 ## Known gaps
 
-- **Grilled Cheese** (L2): calories only (500), from habitburger.com/menu: Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu.
 - **Bottled Water** (L2): calories only (0), from habitburger.com/menu: not in the nutrition table
 - **Bottled Water** (L1): sodium blank: the table prints '<2' or nothing
 - **Menu page calories** (L1): 12 items print a different number on habitburger.com/menu than in the June 2026 table; the table is shown (Habit's nutrition table (current as of June 2026, full panels) is the number shown).
 - **Fountain drink sizes** (L2): Habit's table gives one serving per fountain drink without a size. It is 8 fl oz: Pepsi, Starry and Dr Pepper print 100 cal and Mug Root Beer 110, the makers' 12 fl oz labels scaled to 8 fl oz (150 → 100, 160 → 107). Habit's Regular and Large cup sizes are not published, so only the 8 fl oz serving is offered.
-- **Removing ingredients, Light/Extra** (L3): Habit publishes no lettuce, tomato, pickle, onion or bun-by-item numbers, and one serving per add-on: nothing is removable, no Light or Extra
-- **Meals (burger + side + drink)** (L3): order the parts on their own; Habit prints only calorie ranges.
-- **Family CharBoxes** (L3): party packs, ranges only.
-- **Fifty Fifty, Sweet Potato Fries & Fries, Tempura Green Beans & Fries** (L3): half-and-half sides with no published split.
-- **Kids meal bundles** (L3): the kids' entrée, side and drink are each their own item under Kids.
+- **Removing ingredients, Light/Extra** (L3): Habit publishes no lettuce, tomato or pickle rows, and its part rows do not add up to its burgers (Portabella Char: bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765 before tomato and pickle, vs the printed 700), so a removal could not be priced. One serving per add-on: no Light or Extra
+- **Meal drinks** (L2): Habit says 'includes fries and a regular drink' but publishes no cup size, so the drink starts empty and each pick is Habit's 8 fl oz serving.
+- **Regular Drink and Large Drink** (L3): Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving.
 
 ## Ingredient names (for food icons)
 

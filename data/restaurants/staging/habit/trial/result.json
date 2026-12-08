@@ -1,6 +1,6 @@
 {
   "restaurant": "habit",
-  "generatedAt": "2026-12-08T19:11:44.987Z",
+  "generatedAt": "2026-12-08T19:58:07.495Z",
   "evidenceRetrievedAt": {
     "table": "2026-12-08T19:07:52.084Z",
     "menuPage": "2026-12-08T19:07:52.084Z"
@@ -20,15 +20,143 @@
     }
   ],
   "score": {
-    "full": 67,
+    "full": 71,
     "partial": 0,
-    "calories-only": 1,
+    "calories-only": 0,
     "none": 0,
-    "items": 62,
-    "sizes": 68,
+    "items": 65,
+    "bundles": 15,
+    "sizes": 71,
     "ingredientRecords": 306,
     "itemsWithEdits": 18
   },
+  "bundleTotals": [
+    {
+      "name": "Charburger Meal",
+      "calories": 920,
+      "shown": 920,
+      "printed": "940-1250",
+      "picks": "Charburger + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 500
+    },
+    {
+      "name": "Double Char Meal",
+      "calories": 1070,
+      "shown": 1070,
+      "printed": "1170-1550",
+      "picks": "Double Charburger + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 730
+    },
+    {
+      "name": "Teriyaki Char Meal",
+      "calories": 1020,
+      "shown": 1020,
+      "printed": "1010-1250",
+      "picks": "Teriyaki Char + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 570
+    },
+    {
+      "name": "BBQ Bacon Char Meal",
+      "calories": 1090,
+      "shown": 1090,
+      "printed": "1090-1480",
+      "picks": "BBQ Bacon Char + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 650
+    },
+    {
+      "name": "Portabella Char Meal",
+      "calories": 1140,
+      "shown": 1140,
+      "printed": "1260-1500",
+      "picks": "Portabella Char + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 820
+    },
+    {
+      "name": "Santa Barbara Char Meal",
+      "calories": 1510,
+      "shown": 1510,
+      "printed": "1650-1890",
+      "picks": "Santa Barbara Char + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 1210
+    },
+    {
+      "name": "Grilled Chicken Meal",
+      "calories": 990,
+      "shown": 990,
+      "printed": "1350-1590",
+      "picks": "Grilled Chicken Sandwich + French Fries",
+      "lowEndIsSandwichPlusFries": false,
+      "menuSandwich": 550
+    },
+    {
+      "name": "Chicken Club Meal",
+      "calories": 1340,
+      "shown": 1340,
+      "printed": "1320-1560",
+      "picks": "Chicken Club + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 880
+    },
+    {
+      "name": "Veggie Burger Meal",
+      "calories": 920,
+      "shown": 920,
+      "printed": "1060-1300",
+      "picks": "Veggie Burger with Cheese + French Fries",
+      "lowEndIsSandwichPlusFries": false,
+      "menuSandwich": 690
+    },
+    {
+      "name": "Ahi Tuna Filet Sandwich Meal",
+      "calories": 840,
+      "shown": 840,
+      "printed": "870-1110",
+      "picks": "Ahi Tuna Filet Sandwich + French Fries",
+      "lowEndIsSandwichPlusFries": true,
+      "menuSandwich": 430
+    },
+    {
+      "name": "Kids Charburger Meal",
+      "calories": 520,
+      "shown": 520,
+      "printed": "500-790",
+      "picks": "Kids Charburger + Kids Fries"
+    },
+    {
+      "name": "Kids Grilled Cheese Meal",
+      "calories": 700,
+      "shown": 700,
+      "printed": "575-865",
+      "picks": "Kids Grilled Cheese + Kids Fries"
+    },
+    {
+      "name": "Kids Crispy Chicken Bites Meal",
+      "calories": 430,
+      "shown": 430,
+      "printed": "320-630",
+      "picks": "Kids Crispy Chicken Bites + Kids Fries"
+    },
+    {
+      "name": "Classic Family CharBox",
+      "calories": 4440,
+      "shown": 4440,
+      "printed": "4000-4840",
+      "picks": "Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + French Fries + French Fries + French Fries + French Fries + Classic Ranch + Classic Ranch + Classic Ranch + Classic Ranch"
+    },
+    {
+      "name": "Build Your Own Family CharBox",
+      "calories": 4440,
+      "shown": 4440,
+      "printed": "3240-6000",
+      "picks": "Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + Charburger with Cheese + French Fries + French Fries + French Fries + French Fries + Classic Ranch + Classic Ranch + Classic Ranch + Classic Ranch"
+    }
+  ],
   "checks": {
     "menuPage": [
       {
@@ -123,6 +251,13 @@
         "result": "conflict"
       },
       {
+        "item": "Grilled Cheese",
+        "menu": "Grilled Cheese",
+        "printed": 500,
+        "ours": 510,
+        "result": "match"
+      },
+      {
         "item": "Santa Barbara Cobb",
         "menu": "Santa Barbara Cobb",
         "printed": 820,
@@ -190,6 +325,27 @@
         "menu": "Tempura Green Beans",
         "printed": 250,
         "ours": 250,
+        "result": "match"
+      },
+      {
+        "item": "Fifty Fifty",
+        "menu": "Fifty Fifty",
+        "printed": "440-500",
+        "ours": 470,
+        "result": "match"
+      },
+      {
+        "item": "Sweet Potato Fries & Fries",
+        "menu": "Sweet Potato Fries & Fries",
+        "printed": "370-440",
+        "ours": 410,
+        "result": "match"
+      },
+      {
+        "item": "Tempura Green Beans & Fries",
+        "menu": "Tempura Green Beans & Fries",
+        "printed": "250-440",
+        "ours": 350,
         "result": "match"
       },
       {
@@ -318,17 +474,36 @@
           "Chicken Breast 180"
         ],
         "sum": 600
+      },
+      {
+        "name": "Fifty Fifty",
+        "parts": [
+          "half French Fries 220",
+          "half Onion Rings 250"
+        ],
+        "sum": 470
+      },
+      {
+        "name": "Sweet Potato Fries & Fries",
+        "parts": [
+          "half French Fries 220",
+          "half Sweet Potato Fries 187"
+        ],
+        "sum": 407
+      },
+      {
+        "name": "Tempura Green Beans & Fries",
+        "parts": [
+          "half French Fries 220",
+          "half Tempura Green Beans 125"
+        ],
+        "sum": 345
       }
     ],
     "builtIn": [],
     "appErrors": []
   },
   "caloriesOnly": [
-    {
-      "name": "Grilled Cheese",
-      "calories": 500,
-      "note": "Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu."
-    },
     {
       "name": "Bottled Water",
       "calories": 0
@@ -1713,25 +1888,70 @@
       "category": "Sandwiches",
       "variants": [
         {
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "habitburger.com menu page (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Grilled Cheese\"",
+          "row": "Kid's Meals/Grilled Cheese",
           "numbers": {
             "calories": {
-              "value": 500,
-              "level": "L2",
+              "value": 510,
+              "level": "L1",
               "method": "published",
-              "source": "habitburger.com menu page (calories only)"
+              "source": "table row \"Grilled Cheese\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "totalFat": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "sodium": {
+              "value": 1250,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
             }
           }
         }
@@ -2573,6 +2793,228 @@
               "level": "L1",
               "method": "published",
               "source": "table row \"Tempura Green Beans\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fifty Fifty",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: half of table rows \"French Fries\" + \"Onion Rings\"",
+          "row": "Sides/French Fries + Sides/Onion Rings",
+          "numbers": {
+            "calories": {
+              "value": 470,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "protein": {
+              "value": 7,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "carbs": {
+              "value": 61,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "totalFat": {
+              "value": 25.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "satFat": {
+              "value": 5.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "sodium": {
+              "value": 905,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "fiber": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            },
+            "sugars": {
+              "value": 14.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Onion Rings\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sweet Potato Fries & Fries",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\"",
+          "row": "Sides/French Fries + Sides/Sweet Potato Fries",
+          "numbers": {
+            "calories": {
+              "value": 407,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "protein": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "carbs": {
+              "value": 55,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "satFat": {
+              "value": 2.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "sodium": {
+              "value": 583.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            },
+            "sugars": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tempura Green Beans & Fries",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\"",
+          "row": "Sides/French Fries + Sides/Tempura Green Beans",
+          "numbers": {
+            "calories": {
+              "value": 345,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "protein": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "carbs": {
+              "value": 47,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "sodium": {
+              "value": 750,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "fiber": {
+              "value": 5.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
+            },
+            "sugars": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\""
             }
           }
         }
@@ -5746,6 +6188,782 @@
               "source": "table row \"House Dressing (2 oz)\""
             }
           }
+        }
+      ]
+    },
+    {
+      "name": "Charburger Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 920,
+        "rounded": 920,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Charburger"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Double Char Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1070,
+        "rounded": 1070,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Double Charburger"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Teriyaki Char Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1020,
+        "rounded": 1020,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Teriyaki Char"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "BBQ Bacon Char Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1090,
+        "rounded": 1090,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "BBQ Bacon Char"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Portabella Char Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1140,
+        "rounded": 1140,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Portabella Char"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Santa Barbara Char Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1510,
+        "rounded": 1510,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Santa Barbara Char"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Grilled Chicken Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 990,
+        "rounded": 990,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Grilled Chicken Sandwich"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Chicken Club Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 1340,
+        "rounded": 1340,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Chicken Club"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Veggie Burger Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 920,
+        "rounded": 920,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Veggie Burger with Cheese"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Ahi Tuna Filet Sandwich Meal",
+      "category": "Meals",
+      "bundle": true,
+      "total": {
+        "calories": 840,
+        "rounded": 840,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwich",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Ahi Tuna Filet Sandwich"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans",
+            "Fifty Fifty",
+            "Sweet Potato Fries & Fries",
+            "Tempura Green Beans & Fries",
+            "Side Garden Ranch Salad"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Regular drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Pepsi",
+            "Pepsi Zero Sugar",
+            "Starry",
+            "Dr Pepper",
+            "Mug Root Beer",
+            "Tropicana Fruit Punch",
+            "Tropicana Lemonade Low Sugar",
+            "Brisk Raspberry Iced Tea",
+            "Strawberry Limeade",
+            "Black Iced Tea",
+            "Tropical Iced Tea",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Kids Charburger Meal",
+      "category": "Kids",
+      "bundle": true,
+      "total": {
+        "calories": 520,
+        "rounded": 520,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Kids Charburger"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "Kids Fries",
+            "Apple Sauce"
+          ],
+          "default": "Kids Fries"
+        },
+        {
+          "label": "Kids' drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Kids Milk",
+            "Apple Juice",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Kids Grilled Cheese Meal",
+      "category": "Kids",
+      "bundle": true,
+      "total": {
+        "calories": 700,
+        "rounded": 700,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Kids Grilled Cheese"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "Kids Fries",
+            "Apple Sauce"
+          ],
+          "default": "Kids Fries"
+        },
+        {
+          "label": "Kids' drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Kids Milk",
+            "Apple Juice",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Kids Crispy Chicken Bites Meal",
+      "category": "Kids",
+      "bundle": true,
+      "total": {
+        "calories": 430,
+        "rounded": 430,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Kids Crispy Chicken Bites"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Side",
+          "kind": "choice",
+          "options": [
+            "Kids Fries",
+            "Apple Sauce"
+          ],
+          "default": "Kids Fries"
+        },
+        {
+          "label": "Kids' drink",
+          "kind": "addon",
+          "quantity": 1,
+          "options": [
+            "Kids Milk",
+            "Apple Juice",
+            "Bottled Water"
+          ],
+          "default": "none"
+        }
+      ]
+    },
+    {
+      "name": "Classic Family CharBox",
+      "category": "Family CharBoxes",
+      "bundle": true,
+      "total": {
+        "calories": 4440,
+        "rounded": 4440,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Charburgers with Cheese",
+          "kind": "fixed",
+          "quantity": 4,
+          "options": [
+            "Charburger with Cheese"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "French Fries",
+          "kind": "fixed",
+          "quantity": 4,
+          "options": [
+            "French Fries"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Housemade Ranch",
+          "kind": "fixed",
+          "quantity": 4,
+          "options": [
+            "Classic Ranch"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Build Your Own Family CharBox",
+      "category": "Family CharBoxes",
+      "bundle": true,
+      "total": {
+        "calories": 4440,
+        "rounded": 4440,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Burgers",
+          "kind": "mix",
+          "quantity": 4,
+          "options": [
+            "Charburger",
+            "Charburger with Cheese",
+            "Double Charburger",
+            "Double Char with Cheese",
+            "Santa Barbara Char",
+            "Teriyaki Char",
+            "BBQ Bacon Char",
+            "Portabella Char"
+          ],
+          "default": "Charburger with Cheese"
+        },
+        {
+          "label": "Sides",
+          "kind": "mix",
+          "quantity": 4,
+          "options": [
+            "French Fries",
+            "Sweet Potato Fries",
+            "Onion Rings",
+            "Tempura Green Beans"
+          ],
+          "default": "French Fries"
+        },
+        {
+          "label": "Sauces",
+          "kind": "mix",
+          "quantity": 4,
+          "options": [
+            "Classic Ranch",
+            "BBQ Sauce",
+            "Roasted Garlic Aioli",
+            "Sweet Mustard",
+            "Tartar Sauce",
+            "Teriyaki Sauce"
+          ],
+          "default": "Classic Ranch"
         }
       ]
     }
