@@ -6,6 +6,7 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
+import { readPreferences } from "@/lib/native/preferences";
 import { getOfficialRankingItems, selectRankingItems } from "@/lib/menuSections/ranking";
 import type { CategorySelectionState } from "@/lib/menuSections/resultCounts";
 import { getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
@@ -68,8 +69,8 @@ export function createRestaurantMenu(restaurantId: string, items: MenuItem[], si
 
 export const defaultView = (menu: RestaurantMenu): RestaurantMenuView => ({
   filters: selectCategoryPreset({ ...NATIVE_VARIANT_DEFAULTS }, menu.main),
-  // Most people are here for protein: rank by it unless they choose otherwise.
-  sort: SORT_OPTION_VALUES.HIGHEST_PROTEIN,
+  // Most people are here for protein: rank by it unless they picked another default sort in Profile.
+  sort: readPreferences().defaultSort,
   goal: null,
 });
 

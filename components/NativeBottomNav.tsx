@@ -1,13 +1,16 @@
 "use client";
 
-import { Bookmark, Home, Search } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Store } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
-import { getActiveNativeDestination, getOrderCountLabel } from "@/lib/native/navigation";
+import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
+
+// The last tab root visited: a restaurant page opened from it stays under that tab.
+let openedFrom: NativeDestination | null = null;
 
 function NativeTab({ label, active, onClick, children }: {
   label: string;
@@ -42,7 +45,9 @@ export default function NativeBottomNav() {
   const { items } = useCart();
   const { guardNavigation } = useBuildInProgressGuard();
   const cartCount = useMemo(() => items.reduce((total, item) => total + item.quantity, 0), [items]);
-  const destination = getActiveNativeDestination(pathname);
+  const root = getActiveNativeDestination(pathname);
+  if (root && !pathname.startsWith("/restaurant/")) openedFrom = root;
+  const destination = getActiveNativeDestination(pathname, openedFrom);
   const keyboardOpen = useNativeSearchKeyboard(destination === "search" || pathname === "/restaurants" || pathname === "/saved" || pathname.startsWith("/restaurant/"));
 
   const navigate = (href: string) => {
@@ -61,15 +66,18 @@ export default function NativeBottomNav() {
       inert={keyboardOpen}
       className={`native-bottom-nav fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
-      <div className="glass-surface grid min-w-0 flex-1 grid-cols-3 gap-0.5 rounded-[31px] p-[5px]">
+      <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search")}>
-          <Search size={21} strokeWidth={2} aria-hidden="true" />
+        <NativeTab label="Restaurants" active={destination === "search"} onClick={() => navigate("/search")}>
+          <Store size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />
+        </NativeTab>
+        <NativeTab label="Profile" active={destination === "profile"} onClick={() => navigate("/profile")}>
+          <CircleUserRound size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
       </div>
       <button

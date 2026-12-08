@@ -6,6 +6,7 @@ import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
+import { usePreferences } from "@/lib/native/preferences";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { formatCoveredMacro, getProteinPer100Calories, getProteinScoreTier, PROTEIN_SCORE_TIER_SCALE } from "@/lib/nutrition";
 import type { CartItem } from "@/types/cart";
@@ -16,7 +17,8 @@ const GRAMS = [["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] 
 export default function OrderOverview({ items, totals }: { items: CartItem[]; totals: OrderTotals; approximate?: boolean }) {
   const coverage = buildCartNutritionCoverage(items);
   // Hidden when protein or calories are only a known minimum.
-  const score = canScoreProtein(coverage) ? getProteinPer100Calories(totals.protein, totals.calories) : undefined;
+  const { showProteinScore } = usePreferences();
+  const score = showProteinScore && canScoreProtein(coverage) ? getProteinPer100Calories(totals.protein, totals.calories) : undefined;
   const section = useRef<HTMLElement>(null);
   const [pinned, setPinned] = useState(false);
   useEffect(() => {

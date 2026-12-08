@@ -18,9 +18,16 @@ test("Order announces quantity with singular/plural and caps only the visible di
 });
 
 test("native destinations resolve nested menus and leave unrelated pages inactive", () => {
-  for (const [path, active] of [["/", "home"], ["/search", "search"], ["/saved", "saved"], ["/cart", "order"], ["/restaurants", "search"], ["/restaurant/chipotle", "search"], ["/restaurant/chickfila/sandwich", "search"], ["/privacy", null]]) {
+  for (const [path, active] of [["/", "home"], ["/search", "search"], ["/saved", "saved"], ["/cart", "order"], ["/restaurants", "search"], ["/restaurant/chipotle", "search"], ["/restaurant/chickfila/sandwich", "search"], ["/profile", "profile"], ["/privacy", null]]) {
     assert.equal(getActiveNativeDestination(path), active);
   }
+});
+
+test("a restaurant opened from a tab keeps that tab lit", () => {
+  assert.equal(getActiveNativeDestination("/restaurant/chipotle", "home"), "home");
+  assert.equal(getActiveNativeDestination("/restaurant/chickfila/sandwich", "saved"), "saved");
+  assert.equal(getActiveNativeDestination("/restaurant/chipotle", "order"), "search");
+  assert.equal(getActiveNativeDestination("/", "search"), "home");
 });
 
 test("keyboard fallback ignores small browser-chrome changes", () => {
