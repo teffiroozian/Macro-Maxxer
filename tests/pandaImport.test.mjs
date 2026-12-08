@@ -72,7 +72,26 @@ test("Cub Meals sum their kids-size parts; the drink choice is juice or water", 
 
 test("fountain drinks come in Panda's four cup sizes, 22 oz by default", () => {
   const coke = byName("Coca-Cola");
-  assert.deepEqual(coke.variants.map((v) => [v.label, v.nutrition.calories]), [["12 oz", 140], ["22 oz", 260], ["30 oz", 360], ["42 oz", 500]]);
+  assert.deepEqual(coke.variants.slice(0, 4).map((v) => [v.label, v.nutrition.calories]), [["12 oz", 140], ["22 oz", 260], ["30 oz", 360], ["42 oz", 500]]);
   assert.equal(coke.variants.find((v) => v.id === coke.defaultVariantId).label, "22 oz");
   assert.ok(!menu.items.some((i) => /\bice\b/i.test(i.name)));
+});
+
+test("Balanced Protein Meals land on Panda's printed numbers; Teriyaki Sauce is optional", () => {
+  for (const [name, cal, protein] of [["Double Protein Plate", 935, 85.5], ["Harmonious Macros Plate", 650, 63]]) {
+    const slots = slotsOf(name);
+    const t = bundleTotal(slots, defaultBundleSelection(slots));
+    assert.equal(byName(name).nutrition.calories, cal, name);
+    assert.equal(t.protein, protein, name);
+    const sauce = slots.find((s) => s.kind === "addon");
+    assert.equal(bundleTotal(slots, stepCount(defaultBundleSelection(slots), sauce, sauce.resolved[0].id, 1)).protein, protein, `${name} + sauce`);
+  }
+});
+
+test("bottles the store sells: a 20 oz bottle on the fountain drink, plus Dasani and Coca-Cola Mexico", () => {
+  assert.deepEqual(byName("Coca-Cola").variants.map((v) => v.label), ["12 oz", "22 oz", "30 oz", "42 oz", "20 oz bottle"]);
+  assert.equal(byName("Coca-Cola").variants.at(-1).nutrition.calories, 240);
+  assert.equal(byName("Coca-Cola Zero Sugar").variants.at(-1).nutrition.sodium, 65);
+  assert.equal(byName("Coca-Cola Mexico").nutrition.calories, 150);
+  assert.equal(byName("Dasani").nutrition.calories, 0);
 });
