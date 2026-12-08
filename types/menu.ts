@@ -109,9 +109,12 @@ export type ItemVariant = {
 };
 
 // When an item's total becomes our estimate: once edited (a specialty pizza sharing a printed total),
-// or from a number of toppings up (a custom pizza counting each topping's 1-topping amount).
+// once one of the listed ingredients is edited, or from a number of toppings up (a custom pizza counting each topping's 1-topping amount).
 export type MenuItemEstimate = {
   whenEdited?: boolean;
+  // Taking any of these ingredients below their default makes it an estimate (a removal priced from a part whose amount
+  // on the item is not printed; adding a serving is the restaurant's own number and stays exact).
+  whenReducedIds?: string[];
   minToppings?: number;
   toppingTab?: string;
   note: string;

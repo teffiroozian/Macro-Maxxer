@@ -877,8 +877,10 @@ export default function ItemRouteModal({
     const estimate = useMemo(() => {
         if (!item.estimate && !selectedVariant?.nutritionEstimated) return { estimated: false };
         const tabs = resolvePanelIngredientTabs(item, ingredients, addons, menuItems, variants, selectedVariantId, customizationRules);
+        const resets = ingredientResets(tabs, ingredientCounts);
         return estimateFor(item, selectedVariant, {
-            edited: ingredientResets(tabs, ingredientCounts).length > 0,
+            edited: resets.length > 0,
+            reducedIds: resets.filter((r) => (ingredientCounts[r.id] ?? r.count) < r.count).map((r) => r.id),
             toppings: countToppings(tabs, ingredientCounts, item.estimate?.toppingTab),
         });
     }, [addons, customizationRules, ingredientCounts, ingredients, item, menuItems, selectedVariant, selectedVariantId, variants]);

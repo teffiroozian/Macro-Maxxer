@@ -48,10 +48,11 @@ export type EstimateState = { estimated: boolean; note?: string };
 export function estimateFor(
   item: Pick<MenuItem, "estimate">,
   variant: Pick<ItemVariant, "nutritionEstimated" | "estimateNote"> | undefined,
-  { edited, toppings }: { edited: boolean; toppings: number },
+  { edited, toppings, reducedIds = [] }: { edited: boolean; toppings: number; reducedIds?: string[] },
 ): EstimateState {
   const rule = item.estimate;
   if (rule?.whenEdited && edited) return { estimated: true, note: rule.note };
+  if (rule?.whenReducedIds?.some((id) => reducedIds.includes(id))) return { estimated: true, note: rule.note };
   if (rule?.minToppings && toppings >= rule.minToppings) return { estimated: true, note: rule.note };
   if (variant?.nutritionEstimated) return { estimated: true, note: variant.estimateNote };
   return { estimated: false };

@@ -10,6 +10,7 @@ const { resolveStandardItemConfiguration } = await import("../lib/cart/standardI
 const { getSelectedIngredientCountsFromCustomizations } = await import("../lib/menuItemCard/ingredientCountCustomization.ts");
 const { getCustomizationLabels } = await import("../lib/cart/customizationLabels.ts");
 const { matchFoodIcon } = await import("../lib/foodIcons.ts");
+const { estimateFor } = await import("../lib/pizzaPortions.ts");
 const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount, setChoice } = await import("../lib/bundles.ts");
 const { getAllRestaurants } = await import("../lib/restaurants.ts");
 
@@ -42,9 +43,9 @@ test("Habit opens in the staged preview with its own section order; the live pla
   assert.ok(!list[0].isComingSoon && /Staged Preview/.test(list[0].name), "the staged Habit, not the coming-soon placeholder");
 });
 
-test("65 items in 71 versions, plus 15 meals, kids meals and CharBoxes", () => {
-  assert.equal(orderable.length, 65);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 71);
+test("71 items in 77 versions, plus 15 meals, kids meals and CharBoxes", () => {
+  assert.equal(orderable.length, 71);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 77);
   assert.equal(menu.items.filter((i) => i.bundle).length, 15);
   assert.deepEqual(byName("Charburger").variants.map((v) => v.label), ["On a Bun", "Lettuce Wrap"]);
   assert.deepEqual(byName("Crispy Chicken Bites").variants.map((v) => v.label), ["5 pc", "10 pc"]);
@@ -64,13 +65,14 @@ test("cards are Habit's June 2026 table: Charburger 480, Double Char with Cheese
 
 test("add-ons start off and add Habit's own numbers: cheese 60, patty 150, bacon 100", () => {
   const t = byName("Teriyaki Char");
-  assert.equal(t.customization.ingredientCategories[0].ingredients.length, 17);
+  const tAdd = t.customization.ingredientCategories.find((x) => x.name === "Add-ons");
+  assert.equal(tAdd.ingredients.length, 13, "17 minus the pineapple, teriyaki, caramelized onions and mayo already on it");
   assert.equal(cal(t, null, { [idOf(t, "American Cheese")]: 1 }), 640, "Teriyaki Char with Cheese = the menu page's 640");
   const c = byName("Charburger");
   assert.equal(cal(c, null, { [idOf(c, "Extra Beef Patty")]: 1 }), byName("Double Charburger").nutrition.calories);
   assert.equal(cal(c, null, { [idOf(c, "Bacon (2 Strips)")]: 1, [idOf(c, "Chunky Avocado")]: 1 }), 480 + 100 + 80);
   const s = byName("Mango Miso Crunch");
-  assert.equal(s.customization.ingredientCategories[0].ingredients.length, 17);
+  assert.equal(s.customization.ingredientCategories.find((x) => x.name === "Add-ons").ingredients.length, 13);
   assert.equal(cal(s, null, { [idOf(s, "Avocado Half")]: 1 }), 550 + 80);
 });
 
@@ -83,6 +85,7 @@ test("fountain drinks are Habit's 8 fl oz serving; Grilled Cheese is the table's
   for (const n of ["Pepsi", "Dr Pepper", "Mug Root Beer", "Strawberry Limeade"]) assert.deepEqual(byName(n).variants.map((v) => v.label), ["8 fl oz"], n);
   assert.equal(byName("Pepsi").nutrition.calories, 100);
   assert.equal(byName("Pepsi Zero Sugar").nutrition.carbs, 0);
+  for (const [n, c] of [["Patty Melt", 880], ["Steakhouse Peppercorn Char", 640], ["Peppermint Bark Shake", 680]]) assert.deepEqual(byName(n).nutrition, { calories: c }, `${n}: calories only, macros blank`);
   const gc = byName("Grilled Cheese").nutrition;
   assert.deepEqual([gc.calories, gc.protein, gc.carbs, gc.totalFat], [510, 15, 53, 26]);
   assert.equal(byName("Tropical Iced Tea").nutrition.carbs, 0, "0 cal with '<2' g carbs: a zero-calorie drink has zero macros");
@@ -120,10 +123,13 @@ test("click-through: every Habit item, version and add-on gives a real total and
       if (base !== v.nutrition.calories) problems.push(`${item.name} ${v.label ?? ""}: page ${base} vs card ${v.nutrition.calories}`);
       const tabs = item.customization?.ingredientCategories ?? [];
       for (const g of ing.filter((x) => tabs.some((t) => t.ingredients.includes(x.id)))) {
-        const picked = conf({ [g.id]: 1 });
-        if (!(picked.nutrition.calories >= base)) problems.push(`${item.name} + ${g.label}: ${picked.nutrition.calories}`);
-        const back = getSelectedIngredientCountsFromCustomizations(ing, getCustomizationLabels(picked.customizations))[g.id];
-        if (back !== 1) problems.push(`${item.name} + ${g.label}: cart reads back ${back}`);
+        for (const c of g.defaultCount ? [0, 2] : [1]) {
+          const picked = conf({ [g.id]: c });
+          const want = c > g.defaultCount ? picked.nutrition.calories >= base : picked.nutrition.calories <= base && picked.nutrition.calories >= 0;
+          if (!want) problems.push(`${item.name} ${g.label}=${c}: ${picked.nutrition.calories}`);
+          const back = getSelectedIngredientCountsFromCustomizations(ing, getCustomizationLabels(picked.customizations))[g.id];
+          if (back !== c) problems.push(`${item.name} ${g.label}=${c}: cart reads back ${back}`);
+        }
       }
     }
   }
@@ -169,4 +175,22 @@ test("CharBoxes: Classic is 4 Charburgers with Cheese, 4 fries, 4 ranch; Build Y
   for (const n of ["Double Char with Cheese", "Double Char with Cheese", "Teriyaki Char", "Portabella Char"]) sel = stepCount(sel, burgers, keyOf(burgers, n), 1);
   assert.equal(stepCount(sel, burgers, keyOf(burgers, "Teriyaki Char"), 1), sel, "only four burgers");
   assert.equal(bundleTotal(slots, sel).calories, 750 * 2 + 580 + 700 + 4 * 440 + 4 * 130);
+});
+
+test("removals: cheese is exact, other listed parts subtract Habit's row and mark the total Estimated", () => {
+  const c = byName("Charburger with Cheese");
+  assert.deepEqual(c.customization.ingredientCategories[0].ingredients.map((id) => menu.ingredients.find((g) => g.id === id).name), ["American Cheese", "Caramelized Onions", "Mayo"]);
+  assert.equal(cal(c, null, { [idOf(c, "American Cheese")]: 0 }), 480, "= Habit's Charburger");
+  assert.equal(cal(c, null, { [idOf(c, "Mayo")]: 0 }), 440);
+  assert.equal(cal(c, null, { [idOf(c, "Mayo")]: 2 }), 640, "Extra = one more of Habit's 100-cal serving");
+  const est = (ids) => estimateFor(c, undefined, { edited: ids.length > 0, toppings: 0, reducedIds: ids });
+  assert.equal(est([idOf(c, "American Cheese")]).estimated, false, "cheese off is exact");
+  assert.equal(est([idOf(c, "Mayo")]).estimated, true);
+  assert.equal(est([]).estimated, false, "Extra or add-ons stay exact");
+  const d = byName("Double Char with Cheese");
+  assert.equal(cal(d, null, { [idOf(d, "American Cheese (2 Slices)")]: 0 }), 630, "= Habit's Double Charburger");
+  const cobb = byName("Santa Barbara Cobb");
+  assert.equal(cal(cobb, null, { [idOf(cobb, "Classic Ranch Dressing")]: 0 }), 770 - 210, "no dressing");
+  for (const n of ["BBQ Bacon Char", "Portabella Char", "Grilled Chicken Sandwich", "Sirloin Steak Sandwich", "Ahi Tuna Filet Sandwich", "Veggie Burger with Cheese"])
+    assert.ok(!byName(n).customization.ingredientCategories.some((t) => t.name === "Ingredients"), `${n}: its listed parts exceed its total, so nothing is removable`);
 });
