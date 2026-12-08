@@ -75,7 +75,7 @@ test("edits use Subway's own part numbers for the size picked", () => {
   const bread = (label, name) => idOf(sp, label, name);
   assert.equal(cal(sp, F, { [bread(F, "Artisan Italian")]: 0, [bread(F, "Flatbread")]: 1 }), r2(1010 - 413.2 + 447.8));
   assert.equal(cal(sp, S, { [bread(S, "Artisan Italian")]: 0, [bread(S, "Flatbread")]: 1 }), r2(510 - 206.6 + 223.9));
-  assert.equal(cal(sp, F, { [idOf(sp, F, "Regular Mayonnaise")]: 0 }), 1010 - 204);
+  assert.equal(cal(sp, F, { [idOf(sp, F, "Mayonnaise")]: 0 }), 1010 - 204);
   assert.equal(cal(sp, F, { [idOf(sp, F, "Steak")]: 2 }), r2(1010 + 229.25), "Extra steak: 2x, Subway's Double adds 230");
   assert.equal(cal(sp, F, { [idOf(sp, F, "American Cheese")]: 2 }), r2(1010 + 80.13), "Extra Cheese: Subway's 240.39 for 160.26");
   assert.equal(cal(sp, F, { [idOf(sp, F, "Bacon")]: 1 }), r2(1010 + 159.24));
@@ -85,18 +85,19 @@ test("edits use Subway's own part numbers for the size picked", () => {
   assert.deepEqual(portionOptions(lettuce).map((o) => o.label), ["None", "Light", "Regular", "Extra"]);
   assert.equal(cal(sp, F, { [lettuce.id]: 0.5 }), r2(1010 + 2.55));
   // Tef's decision 2026-12-08: Subway's own Light shows even when it is not half (Steak Philly footlong mayo 136.68 of 204).
-  const mayo = ingOf(sp, F, "Regular Mayonnaise")[0];
+  const mayo = ingOf(sp, F, "Mayonnaise")[0];
+  assert.equal(mayo.label, "Mayonnaise", "shown as Mayonnaise (Subway's PDF name), not \"Regular Mayonnaise\" next to a Light portion");
   assert.ok(hasEasyPortion(mayo), "Subway's own Light shows when it is not half");
   assert.equal(cal(sp, F, { [mayo.id]: 0.5 }), r2(1010 + 136.68 - 204), "Subway's two-thirds Light mayo, not half");
-  assert.equal(cal(sp, S, { [idOf(sp, S, "Regular Mayonnaise")]: 0.5 }), r2(510 + 68.34 - 102), "6-inch: Subway's two-thirds Light");
-  assert.equal(cal(sp, F, { [idOf(sp, F, "Regular Mayonnaise")]: 2 }), r2(1010 + 271.32 - 204), "Subway's Extra mayo");
+  assert.equal(cal(sp, S, { [idOf(sp, S, "Mayonnaise")]: 0.5 }), r2(510 + 68.34 - 102), "6-inch: Subway's two-thirds Light");
+  assert.equal(cal(sp, F, { [idOf(sp, F, "Mayonnaise")]: 2 }), r2(1010 + 271.32 - 204), "Subway's Extra mayo");
 });
 
 test("salads carry Subway's dressing portion: mayo 204 on every salad", () => {
   const s = byName("Steak Philly Salad");
-  assert.equal(cal(s, undefined, { [idOf(s, undefined, "Regular Mayonnaise")]: 0 }), 450 - 204);
+  assert.equal(cal(s, undefined, { [idOf(s, undefined, "Mayonnaise")]: 0 }), 450 - 204);
   const c = byName("Chicken & Bacon Ranch Salad");
-  assert.equal(cal(c, undefined, { [idOf(c, undefined, "Regular Mayonnaise")]: 1 }), r2(c.nutrition.calories + 204));
+  assert.equal(cal(c, undefined, { [idOf(c, undefined, "Mayonnaise")]: 1 }), r2(c.nutrition.calories + 204));
 });
 
 test("breakfast Extra doubles the egg and the meat (Subway's Double Protein)", () => {
