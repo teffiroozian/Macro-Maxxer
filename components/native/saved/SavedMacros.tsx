@@ -27,9 +27,10 @@ export function SavedInlineMacros({ items, className = "" }: { items: CartItem[]
   );
 }
 
-export default function SavedMacros({ items, size, className = "" }: { items: CartItem[]; size: keyof typeof VALUE; className?: string }) {
+// "start" packs the four cells to the left with even gaps; each cell stays centered.
+export default function SavedMacros({ items, size, align = "spread", className = "" }: { items: CartItem[]; size: keyof typeof VALUE; align?: "spread" | "start"; className?: string }) {
   return (
-    <span className={`grid grid-cols-4 ${className}`}>
+    <span className={`${align === "start" ? "flex gap-4" : "grid grid-cols-4"} ${className}`}>
       {macroValues(items).map(({ key, label, value, color }) => (
         <span key={key} className="block min-w-0 text-center">
           <span className={`block truncate font-heading font-bold leading-tight tracking-[-0.02em] tabular-nums ${VALUE[size]} ${color}`}>{value}</span>

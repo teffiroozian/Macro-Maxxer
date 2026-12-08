@@ -6,8 +6,7 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import ExportOrderDialog from "@/components/cart/ExportOrderDialog";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import OrderActionDock from "@/components/native/order/OrderActionDock";
-import OrderAnalysis, { type OrderAnalysisPart } from "@/components/native/order/OrderAnalysis";
-import OrderBreakdown from "@/components/native/order/OrderBreakdown";
+import OrderAnalysis from "@/components/native/order/OrderAnalysis";
 import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import OrderEmpty from "@/components/native/order/OrderEmpty";
 import OrderFacts from "@/components/native/order/OrderFacts";
@@ -17,9 +16,7 @@ import OrderMenu from "@/components/native/order/OrderMenu";
 import OrderOverview from "@/components/native/order/OrderOverview";
 import OrderReceipt from "@/components/native/order/OrderReceipt";
 import OrderSavePreview from "@/components/native/order/OrderSavePreview";
-import OrderScore from "@/components/native/order/OrderScore";
 import OrderSheet from "@/components/native/order/OrderSheet";
-import { buildOrderBreakdown } from "@/components/native/order/orderContributions";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { muted } from "@/components/native/saved/savedStyles";
@@ -38,9 +35,7 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { groupByRestaurant } from "./cartPresentation";
 
-type Overlay = OrderAnalysisPart | "menu" | "clear" | "save" | "meals" | "export" | "receipt";
-
-const ANALYSIS_TITLE: Record<OrderAnalysisPart, string> = { score: "Protein Score", breakdown: "Macro breakdown", facts: "Nutrition Facts" };
+type Overlay = "facts" | "menu" | "clear" | "save" | "meals" | "export" | "receipt";
 
 const restaurants = getAllRestaurants();
 
@@ -127,7 +122,6 @@ export default function NativeCartPage() {
     requestSavedTab("history");
     router.replace("/saved");
   };
-  const breakdown = overlay === "score" || overlay === "breakdown" ? buildOrderBreakdown(items) : [];
 
   return (
     <>
@@ -157,7 +151,7 @@ export default function NativeCartPage() {
                 onQuantity={(item, quantity) => updateQuantity(item.id, quantity)}
               />
             ))}
-            <OrderAnalysis totals={totals} onOpen={setOverlay} scorable={canScoreProtein(buildCartNutritionCoverage(items))} />
+            <OrderAnalysis items={items} nutrition={nutrition} scorable={canScoreProtein(buildCartNutritionCoverage(items))} onFacts={() => setOverlay("facts")} />
             <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to History and clears your order. Macro Maxxer doesn’t place or pay for food.</p>
           </div>
         ) : null}
@@ -173,11 +167,9 @@ export default function NativeCartPage() {
       {overlay === "save" && filled ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={saveAs} onClose={close} />
       ) : null}
-      {(overlay === "score" || overlay === "breakdown" || overlay === "facts") && filled ? (
-        <OrderSheet title={ANALYSIS_TITLE[overlay]} onClose={close}>
-          {overlay === "score" ? <OrderScore totals={totals} items={breakdown} /> : null}
-          {overlay === "breakdown" ? <OrderBreakdown totals={totals} items={breakdown} /> : null}
-          {overlay === "facts" ? <OrderFacts totals={nutrition} count={count} approximate={hasPartialNutritionData} /> : null}
+      {overlay === "facts" && filled ? (
+        <OrderSheet title="Nutrition Facts" onClose={close}>
+          <OrderFacts totals={nutrition} count={count} approximate={hasPartialNutritionData} />
         </OrderSheet>
       ) : null}
       {overlay === "receipt" && finished ? <OrderReceipt order={finished.order} onUndo={undoFinish} onHistory={viewHistory} onClose={close} /> : null}

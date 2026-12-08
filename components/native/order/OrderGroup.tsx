@@ -25,7 +25,7 @@ export default function OrderGroup({ restaurant, items, loadingId, onEdit, onRem
           </Link>
         ) : null}
       </div>
-      <ul className="flex flex-col gap-3 pt-0.5">
+      <ul className="flex flex-col gap-2.5 pt-0.5">
         {items.map((item) => (
           <li key={item.id}>
             <OrderItemCard item={item} loading={loadingId === item.id} onEdit={() => onEdit(item)} onRemove={() => onRemove(item)} onQuantity={(quantity) => onQuantity(item, quantity)} />
