@@ -16,6 +16,7 @@ import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
   compareCalories, scale, sumPanels, bundleTotalErrors, scoreOf, cellNumber } from "./import-core.mjs";
+import { packagedDrink } from "./packaged-drinks.mjs";
 
 const dir = resolve("data/restaurants/staging/panda-express");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
@@ -62,6 +63,16 @@ for (const name of [...new Set(drinkRows.map(r => r.name))]) {
   const it = add({ name: display(name), category: "Drinks", drink: true, variants: rows.map(r => ({ label: `${r.values.portion} oz`, ...take(r) })) });
   it.defaultVariant = it.variants.find(v => v.label === `${cfg.drinkDefaultSize} oz`);
 }
+// Bottles the store sells (config.bottles, from the store's Drinks page): the maker's label from data/packaged-drinks.json,
+// scaled to the bottle when the label is for another size. A bottle of a fountain drink is one more version of it.
+const bottleOf = (b) => { const d = packagedDrink(b.ref, b.container); return { label: d.container.label, n: d.n, url: d.url, retrievedAt: d.retrievedAt,
+  from: `${d.method === "calculated" ? "calculated: " : ""}${d.from}` }; };
+for (const b of cfg.bottles) {
+  const v = bottleOf(b);
+  const fountain = b.fountain && items.find(i => i.category === "Drinks" && key(i.name) === key(b.fountain));
+  if (fountain) fountain.variants.push(v);
+  else add({ name: b.name, category: "Drinks", drink: true, variants: [v] });
+}
 // Panda Cub Meal parts (kids sizes), bundle-only. Apple Crisps reuse the item from Sauces & More (same printed row).
 const cubParts = new Map();
 const cubPart = (section, name) => {
@@ -101,9 +112,17 @@ for (const c of cfg.cubMeals.list) {
     { label: "Drink", kind: "choice", quantity: 1, options: drinkOpts, def: [drinkOpts.find(o => key(o.name) === key(display(cfg.cubMeals.defaultDrink)))] },
   ] });
 }
+// Balanced Protein Meals: Panda's preset plates, each part a published portion (halves as above), Teriyaki Sauce optional.
+for (const pp of cfg.presetPlates.list) {
+  const part = (name) => /\(half\)$/.test(name) ? half(name.replace(/ \(half\)$/, "")) : find(name);
+  bundles.push({ name: pp.name, category: cfg.presetPlates.category, printed: pp.printed, slots: [
+    ...pp.parts.map(([name, q, lbl]) => ({ label: lbl, kind: "fixed", quantity: q, options: [part(name)], def: null })),
+    { label: "Sauce", kind: "addon", options: [find(pp.sauce)], def: null },
+  ] });
+}
 for (const it of items) it.defaultVariant ??= it.variants[0];
 for (const b of bundles) {
-  const picks = b.slots.flatMap(s => s.kind === "fixed" ? Array(s.quantity).fill(s.options[0]) : s.def);
+  const picks = b.slots.flatMap(s => s.kind === "fixed" ? Array(s.quantity).fill(s.options[0]) : s.def ?? []);
   b.total = sumPanels(picks.map(p => p.defaultVariant.n));
   b.picks = picks;
 }
@@ -122,7 +141,7 @@ const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c =
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
-const nsOf = (v) => ({ method: /calculated/.test(v.from) ? "calculated" : "published", url: nutEv.url, retrievedAt: nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: "nutrition table row" });
+const nsOf = (v) => ({ method: /calculated/.test(v.from) ? "calculated" : "published", url: v.url ?? nutEv.url, retrievedAt: v.retrievedAt ?? nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: v.url ? "packaged drinks reference" : "nutrition table row" });
 const menuItems = [], entries = [], resultItems = [];
 const idOf = new Map(), vidOf = (it, v) => it.variants.length > 1 ? `${idOf.get(it)}-${slug(v.label)}` : null;
 for (const it of items) idOf.set(it, `${cfg.id}-${slug(it.name)}`);
@@ -149,6 +168,7 @@ for (const b of bundles) {
   const opt = (o) => { const vid = o.variants.length > 1 ? vidOf(o, o.defaultVariant) : null; return { itemId: idOf.get(o), ...(vid ? { variantId: vid } : {}) }; };
   const slots = b.slots.map((s, i) => {
     const base = { id: `s${i + 1}`, label: s.label, kind: s.kind, options: s.options.map(opt) };
+    if (s.kind === "addon") return base;
     if (s.kind === "fixed") return { ...base, quantity: s.quantity };
     if (s.kind === "mix") return { ...base, quantity: s.quantity, defaultItemIds: s.def.map(d => idOf.get(d)) };
     return { ...base, defaultItemIds: [idOf.get(s.def[0])] };
@@ -173,6 +193,10 @@ for (const h of halves) if (Math.abs(h.variants[0].n.calories * 2 - h.of.variant
 const unused = nutEv.rows.filter(r => !used.has(r.id) && cfg.leftOut[r.id] === undefined && !Object.keys(cfg.leftOut).some(k => r.id.startsWith(k)));
 if (unused.length) builtIn.push(`table rows neither used nor explained: ${unused.map(r => r.id).join(", ")}`);
 for (const o of orderOnly) if (!o.why) builtIn.push(`Plate page option not in the table and not explained: ${o.name}`);
+// Preset plates: our sum must land on Panda's printed calories and protein (store page, config.presetPlates).
+const presetChecks = bundles.filter(b => b.printed).map(b => ({ name: b.name, printed: b.printed, ours: { calories: round2(b.total.calories), protein: round2(b.total.protein) },
+  result: compareCalories(b.printed.calories, label.calories(b.total.calories)), proteinOk: Math.abs(b.total.protein - b.printed.protein) <= 1 }));
+for (const c of presetChecks) if (c.result !== "match" || !c.proteinOk) builtIn.push(`${c.name}: sum ${c.ours.calories} cal / ${c.ours.protein} g vs Panda ${c.printed.calories} / ${c.printed.protein}`);
 const conflicts = orderChecks.filter(c => c.result === "conflict");
 if (conflicts.length) builtIn.push(`Plate page vs table conflicts: ${conflicts.map(c => `${c.name} ${c.printed}/${c.table}`).join(", ")}`);
 
@@ -183,7 +207,7 @@ for (const c of orderChecks.filter(c => c.result === "close")) gaps.push({ name:
 gaps.push({ name: "Half and Half", reasons: [cfg.meals.halfRule], level: 1 });
 gaps.push({ name: "A La Carte sizes", reasons: ["Panda sells entrées and bases à la carte in sizes it publishes no nutrition for; each is shown at Panda's standard (bowl/plate) portion only"], level: 3 });
 gaps.push({ name: "Family Meal and catering", reasons: ["no nutrition published for the shareable sizes: left out"], level: 3 });
-gaps.push({ name: "Bottled drinks", reasons: ["Panda's table lists fountain drinks only and the saved menu pages show no bottles; none added from the shared drinks reference"], level: 3 });
+for (const b of cfg.bottles) gaps.push({ name: `${b.name} (${packagedDrink(b.ref, b.container).container.label})`, reasons: [`not in Panda's table: the maker's label from the shared drinks reference${packagedDrink(b.ref, b.container).method === "calculated" ? ", scaled to the bottle" : ""}`], level: 1 });
 for (const [id, why] of Object.entries(cfg.leftOut)) gaps.push({ name: id.split(" / ").at(-1), reasons: [why], level: 3 });
 
 const restaurant = {
@@ -207,7 +231,7 @@ const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evid
   sources: [{ id: "panda-nutrition-table", level: "L1", what: "Panda Express nutrition table", url: nutEv.url, sha256: nutEv.sha256 },
     { id: "panda-order-plate", level: "cross-check", what: `Plate page, ${orderEv.store}`, url: orderEv.url, sha256: orderEv.sha256 }],
   score: { ...score, items: shown.length, sizes: shown.flatMap(i => i.variants).length, bundles: bundles.length, hiddenParts: resultItems.filter(i => i.hidden).length },
-  checks: { orderPage: orderChecks, notOnPlatePage, builtIn, appErrors: errors }, bundleTotals, orderOnly, items: resultItems };
+  checks: { orderPage: orderChecks, presetPlates: presetChecks, notOnPlatePage, builtIn, appErrors: errors }, bundleTotals, orderOnly, items: resultItems };
 mkdirSync(resolve(dir, "trial"), { recursive: true });
 writeFileSync(resolve(dir, "trial/result.json"), JSON.stringify(result, null, 2) + "\n");
 
@@ -222,6 +246,7 @@ const md = [
   `- Plate page vs table: ${orderChecks.length - off.length} of ${orderChecks.length} match.${off.length ? " Differ:" : ""}`,
   ...off.map(c => `  - ${c.name}: page ${c.printed}, table ${c.table} — ${c.result}`),
   `- Not on the sampled store's Plate page (kept: they are in Panda's brand-wide table): ${notOnPlatePage.join(", ")}.`,
+  `- Preset plates vs Panda's printed numbers: ${presetChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.printed.calories} / ${c.printed.protein} g (${c.result})`).join("; ")}. The Double Protein Plate's half rice + half Super Greens confirms a half is half of the base.`,
   `- Every table row used or explained: ${unused.length ? "NO" : "yes"}. Halves are exactly half: ${builtIn.some(b => /half/.test(b)) ? "NO" : "yes"}. No ice: ${builtIn.some(b => /ice/.test(b)) ? "FAIL" : "yes"}.`,
   `- App structure: ${errors.length ? errors.length + " errors" : "OK"}.`, "",
   `## Decisions`, "",

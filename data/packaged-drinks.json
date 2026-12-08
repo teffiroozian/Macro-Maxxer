@@ -3,7 +3,9 @@
   "containers": {
     "20oz-bottle": { "label": "20 oz bottle", "flOz": 20 },
     "2l-bottle": { "label": "2-liter bottle", "flOz": 67.628 },
-    "12oz-can": { "label": "12 oz can", "flOz": 12 }
+    "12oz-can": { "label": "12 oz can", "flOz": 12 },
+    "16oz-bottle": { "label": "16 oz bottle", "flOz": 16 },
+    "12oz-glass-bottle": { "label": "12 oz glass bottle", "flOz": 12 }
   },
   "products": {
     "coca-cola-original": {
@@ -47,6 +49,27 @@
       "source": { "url": "https://www.coca-cola.com/us/en/brands/dasani/purified-water", "retrievedAt": "2026-12-07", "printed": "Nutritional Facts, Serving Size 1 bottle (20 FL OZ)" },
       "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
       "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugars": 0 }
+    },
+    "coca-cola-zero-sugar": {
+      "name": "Coca-Cola Zero Sugar",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/zero/zero-sugar", "retrievedAt": "2026-12-07", "printed": "Nutrition Facts, Serving Size 1 Can (12 FL OZ); not a significant source of saturated fat, trans fat, cholesterol, dietary fiber, total sugars" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "sodium": 40, "sugars": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
+    },
+    "coca-cola-mexico": {
+      "name": "Coca-Cola Mexico",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/mexico", "retrievedAt": "2026-12-07", "printed": "Nutrition Facts, Serving Size 1 Bottle (355 ml); not a significant source of other nutrients" },
+      "serving": { "flOz": 12, "text": "1 bottle (355 ml, 12 fl oz)" },
+      "nutrition": { "calories": 150, "protein": 0, "carbs": 39, "totalFat": 0, "sodium": 85, "sugars": 39, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
+    },
+    "powerade-mountain-berry-blast": {
+      "name": "POWERADE Mountain Berry Blast",
+      "maker": "The Coca-Cola Company (POWERADE)",
+      "source": { "url": "https://www.powerade.com/products/powerade", "retrievedAt": "2026-12-07", "printed": "Nutrition Facts, Serving Size 12 fl oz; not a significant source of sat. fat, trans fat, cholest., fiber" },
+      "serving": { "flOz": 12, "text": "12 fl oz" },
+      "nutrition": { "calories": 80, "protein": 0, "carbs": 21, "totalFat": 0, "sodium": 240, "sugars": 21, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
     }
   }
 }

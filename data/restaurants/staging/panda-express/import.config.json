@@ -5,17 +5,26 @@
     "nutrition": {
       "url": "https://www.pandaexpress.com/nutritioninformation",
       "retrievedAt": "2026-11-26T00:13:22Z",
-      "method": "official browser-rendered nutrition table, saved from a real browser session (the site's DataDome check blocks automated fetches)"
+      "method": "official browser-rendered nutrition table, saved from a real browser session (the site's DataDome check blocks automated fetches)",
+      "verifiedAt": "2026-12-08T00:15:00Z",
+      "verified": "Re-read live in the Claude app's browser after Tef cleared the captcha: all 141 rows identical to the saved copy (same SHA-256 of section|name|values text, 5ae08451...)."
     },
     "order": {
       "url": "https://www.pandaexpress.com/menu (Plate page of the ordering site)",
       "store": "Lake & Del Mar, CA",
       "retrievedAt": "2026-11-26T00:15:40Z"
+    },
+    "store": {
+      "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu",
+      "store": "Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101",
+      "retrievedAt": "2026-12-08T00:20:00Z",
+      "file": "evidence/store-menu-2026-12-08.json"
     }
   },
   "evidence": {
     "nutrition": "evidence/nutrition.json",
-    "order": "evidence/order-plate.json"
+    "order": "evidence/order-plate.json",
+    "store": "evidence/store-menu-2026-12-08.json"
   },
   "reader": "scripts/pipeline/trial/panda-import.mjs",
   "app": {
@@ -25,6 +34,7 @@
     "storeLabel": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
     "categoryOrder": [
       "Bowls & Plates",
+      "Balanced Protein Meals",
       "Panda Cub Meal",
       "Entrées · Plate Portion",
       "Bases · Plate Portion",
@@ -127,12 +137,100 @@
     "Fountain & Panda Crafted Beverages / Fanta Strawberry (TX Only)": "Texas-only recipe of Fanta Strawberry; the national one is kept."
   },
   "orderOnly": {
-    "Cantonese BBQ Brisket": "New premium entrée on the ordering site (410 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it.",
-    "Grilled Mandarin Salmon": "New premium entrée on the ordering site (190 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+    "Cantonese BBQ Brisket": "New premium entrée (410 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it.",
+    "Grilled Mandarin Salmon": "New premium entrée (190 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
   },
   "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda.",
   "portionSections": [
     "Entrées · Plate Portion",
     "Bases · Plate Portion"
+  ],
+  "presetPlates": {
+    "category": "Balanced Protein Meals",
+    "about": "Panda's pre-set plates (store menu, Balanced Protein Meals). Each lists its parts and Panda prints its calories and protein; our sum of the published portions must match.",
+    "list": [
+      {
+        "name": "Double Protein Plate",
+        "printed": {
+          "calories": 935,
+          "protein": 85
+        },
+        "describedAs": "2X Grilled Teriyaki Chicken with Half White Steamed Rice + Half Super Greens",
+        "parts": [
+          [
+            "Grilled Teriyaki Chicken",
+            2,
+            "Entrée"
+          ],
+          [
+            "White Steamed Rice (half)",
+            1,
+            "Base half"
+          ],
+          [
+            "Super Greens (half)",
+            1,
+            "Base half"
+          ]
+        ],
+        "sauce": "Teriyaki Sauce"
+      },
+      {
+        "name": "Harmonious Macros Plate",
+        "printed": {
+          "calories": 650,
+          "protein": 63
+        },
+        "describedAs": "Grilled Teriyaki Chicken and Broccoli Beef with Super Greens",
+        "parts": [
+          [
+            "Grilled Teriyaki Chicken",
+            1,
+            "Entrée"
+          ],
+          [
+            "Broccoli Beef",
+            1,
+            "Entrée"
+          ],
+          [
+            "Super Greens",
+            1,
+            "Base"
+          ]
+        ],
+        "sauce": "Teriyaki Sauce"
+      }
+    ]
+  },
+  "bottles": [
+    {
+      "name": "Coca-Cola",
+      "fountain": "Coca-Cola",
+      "ref": "coca-cola-original",
+      "container": "20oz-bottle"
+    },
+    {
+      "name": "Coca-Cola Zero Sugar",
+      "fountain": "Coca-Cola Zero Sugar",
+      "ref": "coca-cola-zero-sugar",
+      "container": "20oz-bottle"
+    },
+    {
+      "name": "POWERade Mountain Berry Blast",
+      "fountain": "POWERade Mountain Berry Blast",
+      "ref": "powerade-mountain-berry-blast",
+      "container": "20oz-bottle"
+    },
+    {
+      "name": "Coca-Cola Mexico",
+      "ref": "coca-cola-mexico",
+      "container": "12oz-glass-bottle"
+    },
+    {
+      "name": "Dasani",
+      "ref": "dasani",
+      "container": "16oz-bottle"
+    }
   ]
 }

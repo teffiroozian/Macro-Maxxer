@@ -26,7 +26,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 0,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -88,7 +88,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 1,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -150,7 +150,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 2,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -212,7 +212,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 3,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -274,7 +274,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 4,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -336,7 +336,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 5,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -398,7 +398,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 6,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -460,7 +460,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 7,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -522,7 +522,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 8,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -584,7 +584,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 9,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -646,7 +646,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 10,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -708,7 +708,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 11,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -770,7 +770,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 12,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -832,7 +832,7 @@
         "navigationCategories": [
           {
             "label": "Entrées · Plate Portion",
-            "order": 2,
+            "order": 3,
             "itemOrder": 13,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -894,7 +894,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 14,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -956,7 +956,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 15,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1018,7 +1018,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 16,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1080,7 +1080,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 17,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1142,7 +1142,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 18,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1204,7 +1204,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 19,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1266,7 +1266,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 20,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1330,7 +1330,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 21,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1394,7 +1394,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 22,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1458,7 +1458,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 23,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1522,7 +1522,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 24,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1586,7 +1586,7 @@
         "navigationCategories": [
           {
             "label": "Bases · Plate Portion",
-            "order": 3,
+            "order": 4,
             "itemOrder": 25,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1650,7 +1650,7 @@
         "navigationCategories": [
           {
             "label": "Appetizers",
-            "order": 4,
+            "order": 5,
             "itemOrder": 26,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1712,7 +1712,7 @@
         "navigationCategories": [
           {
             "label": "Appetizers",
-            "order": 4,
+            "order": 5,
             "itemOrder": 27,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1774,7 +1774,7 @@
         "navigationCategories": [
           {
             "label": "Appetizers",
-            "order": 4,
+            "order": 5,
             "itemOrder": 28,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1836,7 +1836,7 @@
         "navigationCategories": [
           {
             "label": "Appetizers",
-            "order": 4,
+            "order": 5,
             "itemOrder": 29,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -1898,7 +1898,7 @@
         "navigationCategories": [
           {
             "label": "Soup",
-            "order": 5,
+            "order": 6,
             "itemOrder": 30,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2063,7 +2063,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 31,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2125,7 +2125,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 32,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2187,7 +2187,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 33,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2249,7 +2249,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 34,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2311,7 +2311,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 35,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2373,7 +2373,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 36,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2435,7 +2435,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 37,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2497,7 +2497,7 @@
         "navigationCategories": [
           {
             "label": "Sauces & More",
-            "order": 7,
+            "order": 8,
             "itemOrder": 38,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2559,7 +2559,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 39,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -2824,7 +2824,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 40,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -3089,7 +3089,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 41,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -3338,6 +3338,56 @@
                 }
               }
             }
+          },
+          {
+            "id": "panda-express-coca-cola-20-oz-bottle",
+            "label": "20 oz bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 240,
+              "protein": 0,
+              "carbs": 65,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 75,
+              "fiber": 0,
+              "sugars": 65
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Coca-Cola 20 oz bottle"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+                  "matchedBy": "packaged drinks reference"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
           }
         ],
         "defaultVariantId": "panda-express-coca-cola-22-oz"
@@ -3354,7 +3404,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 42,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -3603,6 +3653,56 @@
                 }
               }
             }
+          },
+          {
+            "id": "panda-express-coca-cola-zero-sugar-20-oz-bottle",
+            "label": "20 oz bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 65,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Coca-Cola Zero Sugar 20 oz bottle"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/zero/zero-sugar",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "packaged drinks reference"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
           }
         ],
         "defaultVariantId": "panda-express-coca-cola-zero-sugar-22-oz"
@@ -3619,7 +3719,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 43,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -3884,7 +3984,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 44,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -4149,7 +4249,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 45,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -4414,7 +4514,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 46,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -4679,7 +4779,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 47,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -4944,7 +5044,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 48,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -5209,7 +5309,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 49,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -5474,7 +5574,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 50,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -5739,7 +5839,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 51,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -6004,7 +6104,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 52,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -6269,7 +6369,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 53,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -6534,7 +6634,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 54,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -6783,6 +6883,56 @@
                 }
               }
             }
+          },
+          {
+            "id": "panda-express-powerade-mountain-berry-blast-20-oz-bottle",
+            "label": "20 oz bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 130,
+              "protein": 0,
+              "carbs": 35,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 400,
+              "fiber": 0,
+              "sugars": 35
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "POWERade Mountain Berry Blast 20 oz bottle"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.powerade.com/products/powerade",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "packaged drinks reference"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
           }
         ],
         "defaultVariantId": "panda-express-powerade-mountain-berry-blast-22-oz"
@@ -6799,7 +6949,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 55,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -7064,7 +7214,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 56,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -7329,7 +7479,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 57,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -7594,7 +7744,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 58,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -7859,7 +8009,7 @@
         "navigationCategories": [
           {
             "label": "Drinks",
-            "order": 6,
+            "order": 7,
             "itemOrder": 59,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
@@ -8113,6 +8263,130 @@
         "defaultVariantId": "panda-express-vitaminwater-xxx-22-oz"
       },
       {
+        "id": "panda-express-coca-cola-mexico",
+        "name": "Coca-Cola Mexico",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 60,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 150,
+          "protein": 0,
+          "carbs": 39,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 85,
+          "fiber": 0,
+          "sugars": 39
+        },
+        "defaultOrder": 60,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Coca-Cola Mexico"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/original/mexico",
+              "retrievedAt": "2026-12-07",
+              "provider": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)",
+              "panel": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)",
+              "matchedBy": "packaged drinks reference"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-dasani",
+        "name": "Dasani",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 61,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 0,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "defaultOrder": 61,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Dasani"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.coca-cola.com/us/en/brands/dasani/purified-water",
+              "retrievedAt": "2026-12-07",
+              "provider": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)",
+              "panel": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)",
+              "matchedBy": "packaged drinks reference"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
         "id": "panda-express-white-steamed-rice-kids-size",
         "name": "White Steamed Rice (kids size)",
         "image": "/logo.svg",
@@ -8124,8 +8398,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 60,
+            "order": 2,
+            "itemOrder": 62,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8142,7 +8416,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 60,
+        "defaultOrder": 62,
         "source": {
           "menu": {
             "tags": [],
@@ -8188,8 +8462,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 61,
+            "order": 2,
+            "itemOrder": 63,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8206,7 +8480,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 61,
+        "defaultOrder": 63,
         "source": {
           "menu": {
             "tags": [],
@@ -8252,8 +8526,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 62,
+            "order": 2,
+            "itemOrder": 64,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8270,7 +8544,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 62,
+        "defaultOrder": 64,
         "source": {
           "menu": {
             "tags": [],
@@ -8316,8 +8590,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 63,
+            "order": 2,
+            "itemOrder": 65,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8334,7 +8608,7 @@
           "fiber": 0,
           "sugars": 8
         },
-        "defaultOrder": 63,
+        "defaultOrder": 65,
         "source": {
           "menu": {
             "tags": [],
@@ -8380,8 +8654,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 64,
+            "order": 2,
+            "itemOrder": 66,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8398,7 +8672,7 @@
           "fiber": 1,
           "sugars": 16
         },
-        "defaultOrder": 64,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -8444,8 +8718,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 65,
+            "order": 2,
+            "itemOrder": 67,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8462,7 +8736,7 @@
           "fiber": 1,
           "sugars": 2
         },
-        "defaultOrder": 65,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -8508,8 +8782,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 66,
+            "order": 2,
+            "itemOrder": 68,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8526,7 +8800,7 @@
           "fiber": 0,
           "sugars": 5
         },
-        "defaultOrder": 66,
+        "defaultOrder": 68,
         "source": {
           "menu": {
             "tags": [],
@@ -8572,8 +8846,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 67,
+            "order": 2,
+            "itemOrder": 69,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8590,7 +8864,7 @@
           "fiber": 2,
           "sugars": 5
         },
-        "defaultOrder": 67,
+        "defaultOrder": 69,
         "source": {
           "menu": {
             "tags": [],
@@ -8638,7 +8912,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 68,
+            "itemOrder": 70,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8655,7 +8929,7 @@
           "fiber": 1,
           "sugars": 24
         },
-        "defaultOrder": 68,
+        "defaultOrder": 70,
         "bundle": {
           "slots": [
             {
@@ -8787,7 +9061,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 69,
+            "itemOrder": 71,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8804,7 +9078,7 @@
           "fiber": 2,
           "sugars": 48
         },
-        "defaultOrder": 69,
+        "defaultOrder": 71,
         "bundle": {
           "slots": [
             {
@@ -8938,7 +9212,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 70,
+            "itemOrder": 72,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8955,7 +9229,7 @@
           "fiber": 3,
           "sugars": 72
         },
-        "defaultOrder": 70,
+        "defaultOrder": 72,
         "bundle": {
           "slots": [
             {
@@ -9089,8 +9363,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 71,
+            "order": 2,
+            "itemOrder": 73,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9107,7 +9381,7 @@
           "fiber": 2,
           "sugars": 23
         },
-        "defaultOrder": 71,
+        "defaultOrder": 73,
         "bundle": {
           "slots": [
             {
@@ -9210,8 +9484,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 72,
+            "order": 2,
+            "itemOrder": 74,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9228,7 +9502,7 @@
           "fiber": 2,
           "sugars": 14
         },
-        "defaultOrder": 72,
+        "defaultOrder": 74,
         "bundle": {
           "slots": [
             {
@@ -9331,8 +9605,8 @@
         "navigationCategories": [
           {
             "label": "Panda Cub Meal",
-            "order": 1,
-            "itemOrder": 73,
+            "order": 2,
+            "itemOrder": 75,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9349,7 +9623,7 @@
           "fiber": 3,
           "sugars": 12
         },
-        "defaultOrder": 73,
+        "defaultOrder": 75,
         "bundle": {
           "slots": [
             {
@@ -9438,6 +9712,226 @@
             }
           }
         }
+      },
+      {
+        "id": "panda-express-double-protein-plate",
+        "name": "Double Protein Plate",
+        "image": "/logo.svg",
+        "category": "Balanced Protein Meals",
+        "categories": [
+          "Balanced Protein Meals"
+        ],
+        "servingType": "single",
+        "portionScope": "individual",
+        "navigationCategories": [
+          {
+            "label": "Balanced Protein Meals",
+            "order": 1,
+            "itemOrder": 76,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 935,
+          "protein": 85.5,
+          "carbs": 99,
+          "totalFat": 22.5,
+          "satFat": 7,
+          "transFat": 0,
+          "cholesterol": 360,
+          "sodium": 1550,
+          "fiber": 4,
+          "sugars": 22
+        },
+        "defaultOrder": 76,
+        "bundle": {
+          "slots": [
+            {
+              "id": "s1",
+              "label": "Entrée",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-grilled-teriyaki-chicken"
+                }
+              ],
+              "quantity": 2
+            },
+            {
+              "id": "s2",
+              "label": "Base half",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-white-steamed-rice-half"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s3",
+              "label": "Base half",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-super-greens-half"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s4",
+              "label": "Sauce",
+              "kind": "addon",
+              "options": [
+                {
+                  "itemId": "panda-express-teriyaki-sauce"
+                }
+              ]
+            }
+          ]
+        },
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Double Protein Plate"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "panel": "sum of default contents",
+              "matchedBy": "bundle slots"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-harmonious-macros-plate",
+        "name": "Harmonious Macros Plate",
+        "image": "/logo.svg",
+        "category": "Balanced Protein Meals",
+        "categories": [
+          "Balanced Protein Meals"
+        ],
+        "servingType": "single",
+        "portionScope": "individual",
+        "navigationCategories": [
+          {
+            "label": "Balanced Protein Meals",
+            "order": 1,
+            "itemOrder": 77,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 650,
+          "protein": 63,
+          "carbs": 44,
+          "totalFat": 25,
+          "satFat": 7,
+          "transFat": 0,
+          "cholesterol": 210,
+          "sodium": 1870,
+          "fiber": 10,
+          "sugars": 24
+        },
+        "defaultOrder": 77,
+        "bundle": {
+          "slots": [
+            {
+              "id": "s1",
+              "label": "Entrée",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-grilled-teriyaki-chicken"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s2",
+              "label": "Entrée",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-broccoli-beef"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s3",
+              "label": "Base",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-super-greens"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s4",
+              "label": "Sauce",
+              "kind": "addon",
+              "options": [
+                {
+                  "itemId": "panda-express-teriyaki-sauce"
+                }
+              ]
+            }
+          ]
+        },
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Harmonious Macros Plate"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "panel": "sum of default contents",
+              "matchedBy": "bundle slots"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
       }
     ],
     "ingredients": [],
@@ -9447,6 +9941,7 @@
     },
     "categoryOrder": [
       "Bowls & Plates",
+      "Balanced Protein Meals",
       "Panda Cub Meal",
       "Entrées · Plate Portion",
       "Bases · Plate Portion",
@@ -9895,6 +10390,13 @@
         ]
       },
       {
+        "id": "panda-express-coca-cola-20-oz-bottle",
+        "kind": "variant",
+        "keys": [
+          "panda-express-coca-cola/variant:20 oz bottle"
+        ]
+      },
+      {
         "id": "panda-express-coca-cola-zero-sugar",
         "kind": "item",
         "keys": [
@@ -9928,6 +10430,13 @@
         "kind": "variant",
         "keys": [
           "panda-express-coca-cola-zero-sugar/variant:42 oz"
+        ]
+      },
+      {
+        "id": "panda-express-coca-cola-zero-sugar-20-oz-bottle",
+        "kind": "variant",
+        "keys": [
+          "panda-express-coca-cola-zero-sugar/variant:20 oz bottle"
         ]
       },
       {
@@ -10363,6 +10872,13 @@
         ]
       },
       {
+        "id": "panda-express-powerade-mountain-berry-blast-20-oz-bottle",
+        "kind": "variant",
+        "keys": [
+          "panda-express-powerade-mountain-berry-blast/variant:20 oz bottle"
+        ]
+      },
+      {
         "id": "panda-express-sprite",
         "kind": "item",
         "keys": [
@@ -10543,6 +11059,22 @@
         ]
       },
       {
+        "id": "panda-express-coca-cola-mexico",
+        "kind": "item",
+        "keys": [
+          "src:coca-cola-mexico",
+          "name:drinks/coca cola mexico"
+        ]
+      },
+      {
+        "id": "panda-express-dasani",
+        "kind": "item",
+        "keys": [
+          "src:dasani",
+          "name:drinks/dasani"
+        ]
+      },
+      {
         "id": "panda-express-white-steamed-rice-kids-size",
         "kind": "item",
         "keys": [
@@ -10653,10 +11185,26 @@
           "src:broccoli-beef-cub-meal",
           "name:panda cub meal/broccoli beef cub meal"
         ]
+      },
+      {
+        "id": "panda-express-double-protein-plate",
+        "kind": "item",
+        "keys": [
+          "src:double-protein-plate",
+          "name:balanced protein meals/double protein plate"
+        ]
+      },
+      {
+        "id": "panda-express-harmonious-macros-plate",
+        "kind": "item",
+        "keys": [
+          "src:harmonious-macros-plate",
+          "name:balanced protein meals/harmonious macros plate"
+        ]
       }
     ]
   },
-  "reviewSha256": "bff944df2fd519352916fe5dda29ae385c2f37ee754bb2d0cf2e7ca2470b04ab",
+  "reviewSha256": "7fc566bb25f498bb01fe951cfe300920df1232543c78f131f215a8617068fb0b",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -10667,14 +11215,14 @@
     {
       "name": "Cantonese BBQ Brisket",
       "reasons": [
-        "New premium entrée on the ordering site (410 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+        "New premium entrée (410 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
       ],
       "level": 2
     },
     {
       "name": "Grilled Mandarin Salmon",
       "reasons": [
-        "New premium entrée on the ordering site (190 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+        "New premium entrée (190 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
       ],
       "level": 2
     },
@@ -10707,11 +11255,39 @@
       "level": 3
     },
     {
-      "name": "Bottled drinks",
+      "name": "Coca-Cola (20 oz bottle)",
       "reasons": [
-        "Panda's table lists fountain drinks only and the saved menu pages show no bottles; none added from the shared drinks reference"
+        "not in Panda's table: the maker's label from the shared drinks reference"
       ],
-      "level": 3
+      "level": 1
+    },
+    {
+      "name": "Coca-Cola Zero Sugar (20 oz bottle)",
+      "reasons": [
+        "not in Panda's table: the maker's label from the shared drinks reference, scaled to the bottle"
+      ],
+      "level": 1
+    },
+    {
+      "name": "POWERade Mountain Berry Blast (20 oz bottle)",
+      "reasons": [
+        "not in Panda's table: the maker's label from the shared drinks reference, scaled to the bottle"
+      ],
+      "level": 1
+    },
+    {
+      "name": "Coca-Cola Mexico (12 oz glass bottle)",
+      "reasons": [
+        "not in Panda's table: the maker's label from the shared drinks reference"
+      ],
+      "level": 1
+    },
+    {
+      "name": "Dasani (16 oz bottle)",
+      "reasons": [
+        "not in Panda's table: the maker's label from the shared drinks reference, scaled to the bottle"
+      ],
+      "level": 1
     },
     {
       "name": "Panda Crafted Beverages",

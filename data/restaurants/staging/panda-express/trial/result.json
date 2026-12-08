@@ -1,6 +1,6 @@
 {
   "restaurant": "panda-express",
-  "generatedAt": "2026-12-07T23:26:14.419Z",
+  "generatedAt": "2026-12-08T00:18:28.578Z",
   "evidenceRetrievedAt": {
     "nutrition": "2026-11-26T00:13:22Z",
     "order": "2026-11-26T00:15:40Z"
@@ -22,13 +22,13 @@
     }
   ],
   "score": {
-    "full": 118,
+    "full": 123,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 54,
-    "sizes": 118,
-    "bundles": 6,
+    "items": 56,
+    "sizes": 123,
+    "bundles": 8,
     "hiddenParts": 14
   },
   "checks": {
@@ -130,6 +130,34 @@
         "result": "match"
       }
     ],
+    "presetPlates": [
+      {
+        "name": "Double Protein Plate",
+        "printed": {
+          "calories": 935,
+          "protein": 85
+        },
+        "ours": {
+          "calories": 935,
+          "protein": 85.5
+        },
+        "result": "match",
+        "proteinOk": true
+      },
+      {
+        "name": "Harmonious Macros Plate",
+        "printed": {
+          "calories": 650,
+          "protein": 63
+        },
+        "ours": {
+          "calories": 650,
+          "protein": 63
+        },
+        "result": "match",
+        "proteinOk": true
+      }
+    ],
     "notOnPlatePage": [
       "Black Pepper Chicken",
       "Honey Sesame Chicken Breast",
@@ -205,6 +233,27 @@
         "Tree Top Apple Crisps 40",
         "Water 0"
       ]
+    },
+    {
+      "name": "Double Protein Plate",
+      "calories": 935,
+      "shown": 940,
+      "picks": [
+        "Grilled Teriyaki Chicken 280",
+        "Grilled Teriyaki Chicken 280",
+        "White Steamed Rice (half) 285",
+        "Super Greens (half) 90"
+      ]
+    },
+    {
+      "name": "Harmonious Macros Plate",
+      "calories": 650,
+      "shown": 650,
+      "picks": [
+        "Grilled Teriyaki Chicken 280",
+        "Broccoli Beef 190",
+        "Super Greens 180"
+      ]
     }
   ],
   "orderOnly": [
@@ -215,7 +264,7 @@
       "new": true,
       "upcharge": 2.25,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée on the ordering site (410 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+      "why": "New premium entrée (410 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
     },
     {
       "name": "Grilled Mandarin Salmon",
@@ -224,7 +273,7 @@
       "new": true,
       "upcharge": 3,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée on the ordering site (190 cal printed); not in Panda's nutrition table yet, so no macros: left out until Panda publishes it."
+      "why": "New premium entrée (190 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
     }
   ],
   "items": [
@@ -4049,6 +4098,74 @@
               "source": "nutrition table \"Fountain & Panda Crafted Beverages / Coca-Cola\" (42 oz)"
             }
           }
+        },
+        {
+          "label": "20 oz bottle",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz)"
+            }
+          }
         }
       ]
     },
@@ -4326,6 +4443,74 @@
               "level": "L1",
               "method": "published",
               "source": "nutrition table \"Fountain & Panda Crafted Beverages / Coca-Cola Zero Sugar\" (42 oz)"
+            }
+          }
+        },
+        {
+          "label": "20 oz bottle",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
             }
           }
         }
@@ -7676,6 +7861,74 @@
               "source": "nutrition table \"Fountain & Panda Crafted Beverages / POWERade Mountain Berry Blast\" (42 oz)"
             }
           }
+        },
+        {
+          "label": "20 oz bottle",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 400,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company (POWERADE): POWERADE Mountain Berry Blast label, 12 fl oz, x 1.67 for the 20 oz bottle (20 fl oz)"
+            }
+          }
         }
       ]
     },
@@ -9075,6 +9328,154 @@
       ]
     },
     {
+      "name": "Coca-Cola Mexico",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "carbs": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "sodium": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            },
+            "sugars": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "The Coca-Cola Company: Coca-Cola Mexico label, 1 bottle (355 ml, 12 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dasani",
+      "category": "Drinks",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz), x 0.8 for the 16 oz bottle (16 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "White Steamed Rice (kids size)",
       "category": "Panda Cub Meal",
       "hidden": true,
@@ -9957,6 +10358,100 @@
             "Honest Kids Appley Ever After Juice"
           ],
           "default": "Water"
+        }
+      ]
+    },
+    {
+      "name": "Double Protein Plate",
+      "category": "Balanced Protein Meals",
+      "bundle": true,
+      "total": {
+        "calories": 935,
+        "rounded": 940,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 2,
+          "options": [
+            "Grilled Teriyaki Chicken"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Base half",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "White Steamed Rice (half)"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Base half",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Super Greens (half)"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Sauce",
+          "kind": "addon",
+          "options": [
+            "Teriyaki Sauce"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Harmonious Macros Plate",
+      "category": "Balanced Protein Meals",
+      "bundle": true,
+      "total": {
+        "calories": 650,
+        "rounded": 650,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Grilled Teriyaki Chicken"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Entrée",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Broccoli Beef"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Base",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Super Greens"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Sauce",
+          "kind": "addon",
+          "options": [
+            "Teriyaki Sauce"
+          ],
+          "default": "included"
         }
       ]
     }

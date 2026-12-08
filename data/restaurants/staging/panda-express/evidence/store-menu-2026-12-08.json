@@ -1,0 +1,91 @@
+{
+ "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu",
+ "store": "Lake & Del Mar, Pasadena, CA",
+ "retrievedAt": "2026-12-08T00:20:00Z",
+ "method": "read in the Claude app's browser (page text) after Tef cleared the site's captcha; transcribed here",
+ "categories": [
+  "Panda Bundles (Bowl, Plate or Bigger Plate with a Medium Fountain Drink)",
+  "Bowl (1 Base & 1 Entree, 360-1170 Cal)",
+  "Plate (1 Base & 2 Entrees, 540-1730 Cal)",
+  "Bigger Plate (1 Base & 3 Entrees, 720-2290 Cal)",
+  "Balanced Protein Meals",
+  "Panda Crafted Beverages (140-240 Cal)",
+  "Panda Cub Meal (1 Jr. Base, 1 Jr. Entree, Fruit Side & Bottled Water or Kid's Juice)",
+  "5 Person Family Meal",
+  "Appetizers and More",
+  "Classic Takeout Boxes (Small/Medium/Large, no nutrition shown per size)",
+  "Drinks",
+  "Catering"
+ ],
+ "balancedProteinMeals": [
+  {
+   "name": "Double Protein Plate",
+   "calories": 935,
+   "line": "Highest protein plate with 85g of protein",
+   "describedAs": "2X Grilled Teriyaki Chicken with Half White Steamed Rice + Half Super Greens",
+   "addSauce": "Teriyaki Sauce"
+  },
+  {
+   "name": "Harmonious Macros Plate",
+   "calories": 650,
+   "line": "Mindful ratio of macronutrients with 63g of protein",
+   "describedAs": "Grilled Teriyaki Chicken and Broccoli Beef with Super Greens",
+   "addSauce": "Teriyaki Sauce"
+  },
+  {
+   "name": "Build Your Own Plate",
+   "calories": "430-1640"
+  }
+ ],
+ "drinks": {
+  "fountainSizes": [
+   "Small",
+   "Medium",
+   "Large"
+  ],
+  "fountain": [
+   "Dr Pepper",
+   "Diet Coke",
+   "Fanta Orange",
+   "Sprite",
+   "Coca Cola Cherry",
+   "Fanta Strawberry"
+  ],
+  "crafted": [
+   "Watermelon Mango Flavored Refresher",
+   "Peach Lychee Flavored Refresher",
+   "Pomegranate Pineapple Flavored Lemonade",
+   "Strawberry Dragonfruit Refresher"
+  ],
+  "bottles": [
+   {
+    "name": "Dasani",
+    "size": "16oz Bottle"
+   },
+   {
+    "name": "Powerade Berry Blast",
+    "size": "20oz Bottle"
+   },
+   {
+    "name": "Coca Cola",
+    "size": "20oz Bottle"
+   },
+   {
+    "name": "Coke Mexico",
+    "size": "12oz Bottle"
+   },
+   {
+    "name": "Coke Zero",
+    "size": "20oz Bottle"
+   }
+  ]
+ },
+ "appetizers": [
+  "Veggie Spring Roll",
+  "Chicken Egg Roll"
+ ],
+ "premiumNoNutrition": {
+  "Grilled Mandarin Salmon": "Classic Takeout Box sizes Small/Medium/Large; no nutrition on the page",
+  "Cantonese BBQ Brisket": "no nutrition on the page"
+ }
+}
