@@ -28,11 +28,17 @@ const withLogo = (restaurants: ImportedCatalog["restaurants"]) => restaurants.ma
   return logo && (!restaurant.entry.logo || restaurant.entry.logo === PLACEHOLDER_LOGO)
     ? {...restaurant, entry: {...restaurant.entry, logo}} : restaurant;
 });
+// Staged imports carry a " — Staged Preview" name suffix; the app shows the
+// plain restaurant name.
+const plainName = (restaurants: ImportedCatalog["restaurants"]) => restaurants.map(restaurant => {
+  const name = restaurant.entry.name.replace(/\s*[—-]\s*Staged Preview$/i, "");
+  return name === restaurant.entry.name ? restaurant : {...restaurant, entry: {...restaurant.entry, name}};
+});
 const catalogs = new Map<unknown, ImportedCatalog["restaurants"]>();
 export function getImportedRestaurants(): ImportedCatalog["restaurants"] {
   const source = (isStagedImportPreview ? staged : isImportAcceptancePreview ? preview : published) as ImportedCatalog;
   if (!catalogs.has(source)) {
-    catalogs.set(source, withLogo(source.restaurants).map(restaurant => {
+    catalogs.set(source, plainName(withLogo(source.restaurants)).map(restaurant => {
       const menu = withRestaurantImages(restaurant.menu, restaurant.entry.id);
       return menu === restaurant.menu ? restaurant : { ...restaurant, menu };
     }));

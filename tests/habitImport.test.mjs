@@ -40,7 +40,7 @@ test("Habit opens in the staged preview with its own section order; the live pla
   assert.deepEqual(groups.map((g) => g.title.toLowerCase()), menu.categoryOrder.map((c) => c.toLowerCase()));
   const list = getAllRestaurants().filter((r) => r.id === "habit");
   assert.equal(list.length, 1, "one Habit");
-  assert.ok(!list[0].isComingSoon && /Staged Preview/.test(list[0].name), "the staged Habit, not the coming-soon placeholder");
+  assert.ok(!list[0].isComingSoon && !/Staged Preview/.test(list[0].name), "the staged Habit, not the coming-soon placeholder");
 });
 
 test("71 items in 77 versions, plus 15 meals, kids meals and CharBoxes", () => {
