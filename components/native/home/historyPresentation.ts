@@ -42,5 +42,6 @@ export function topPicks(restaurantId: string, index: SearchIndexEntry[]) {
     take((a, b) => b.protein / b.calories - a.protein / a.calories);
     take((a, b) => b.protein - a.protein);
     take((a, b) => a.calories - b.calories);
+    take((a, b) => b.protein / b.calories - a.protein / a.calories);
     return picks.map(({ item }) => ({ name: item.name, image: item.image, imagePresentation: item.imagePresentation, item, restaurant: source.restaurant, href: `/restaurant/${source.restaurant.id}/${toItemSlug(item)}` }));
 }
