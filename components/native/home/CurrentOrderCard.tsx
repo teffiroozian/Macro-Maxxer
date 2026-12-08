@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import { ChevronRight } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
+import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { buildCalorieSegments } from "@/components/nutrition/macroSegments";
@@ -24,6 +25,9 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
   const closeNotice = useCallback(() => setNotice(null), []);
+  // Clear asks first, in the same sheet the Order page uses.
+  const [confirming, setConfirming] = useState(false);
+  const closeConfirm = useCallback(() => setConfirming(false), []);
   const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   if (!items.length) return toast;
 
@@ -33,6 +37,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   const { totals } = coverage;
   const segments = buildCalorieSegments({ protein: totals.protein || 0, carbs: totals.carbs || 0, fat: totals.totalFat || 0 });
   const clear = () => {
+    setConfirming(false);
     const previous = items;
     clearCart();
     noticeId.current += 1;
@@ -62,19 +67,20 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
         </div>
         <div className="grid grid-cols-3">
           {MACROS.map(([key, label]) => (
-            <div key={key} className="min-w-0">
+            <div key={key} className="min-w-0 text-center">
               <p className={`font-heading text-xl font-bold leading-tight tracking-[-0.02em] tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, totals[key], coverage.coverage[key])}</p>
               <p className="mt-0.5 text-[13px] text-slate-500">{label}</p>
             </div>
           ))}
         </div>
         <div className="flex gap-2.5">
-          <button type="button" onClick={clear} className="flex h-[46px] w-[110px] shrink-0 cursor-pointer items-center justify-center rounded-[15px] border border-black/10 bg-white text-[15px] font-bold text-slate-600 active:bg-slate-50 focus-ring">Clear</button>
+          <button type="button" onClick={() => setConfirming(true)} className="flex h-[46px] w-[110px] shrink-0 cursor-pointer items-center justify-center rounded-[15px] border border-black/10 bg-white text-[15px] font-bold text-slate-600 active:bg-slate-50 focus-ring">Clear</button>
           <Link href="/cart" className="flex h-[46px] flex-1 items-center justify-center gap-1.5 rounded-[15px] bg-accent-strong text-[15px] font-bold text-white active:opacity-80 focus-ring">
             View order<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
           </Link>
         </div>
       </article>
+      {confirming ? <OrderClearSheet count={itemCount(items)} onClear={clear} onClose={closeConfirm} /> : null}
       {toast}
     </section>
   );

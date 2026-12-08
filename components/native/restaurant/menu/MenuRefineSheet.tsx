@@ -8,9 +8,10 @@ import { buildNutritionHistogram, getNutritionHistogramBinInclusion, type Nutrit
 import { getMobileProteinShortcuts, type NutritionShortcut } from "@/lib/menuSections/nutritionPresets";
 import { getNaturalRankDirection, getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, toRankSort, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  ADVANCED_KEYS, countActive, menuCategories, METRIC_LABELS, nutritionControls, selectedPreset,
+  ADVANCED_KEYS, clearNutrition, countActive, menuCategories, METRIC_LABELS, nutritionControlsFor, selectedPreset,
   type NutritionFilterKey, type RestaurantMenu, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
+import type { MenuItem } from "@/types/menu";
 import MenuSheet, { segment, segments } from "./MenuSheet";
 
 type Section = "rank" | "categories" | "nutrition";
@@ -66,7 +67,27 @@ export default function MenuRefineSheet({ menu, view, matching, action, disabled
         </Fold>
       ) : null}
       <Fold title="Nutrition" Icon={SlidersHorizontal} summary={nutritionSet ? `${nutritionSet} set` : "Any"} open={open === "nutrition"} onToggle={() => toggle("nutrition")} last>
-        <Nutrition menu={menu} filters={filters} matching={matching} onChange={onFilters} />
+        <Nutrition items={menu.items} filters={filters} matching={matching} onChange={onFilters} />
+      </Fold>
+    </MenuSheet>
+  );
+}
+
+// Search's filters: the same Nutrition card as the menu's Refine sheet, open,
+// over the items the search found.
+export function SearchFiltersSheet({ items, filters, matching, onFilters, onClose }: {
+  items: MenuItem[];
+  filters: Filters;
+  matching: number;
+  onFilters: (filters: Filters) => void;
+  onClose: () => void;
+}) {
+  const [open, setOpen] = useState(true);
+  const set = countActive(filters);
+  return (
+    <MenuSheet title="Filters" badge={set || undefined} action={matching ? `Show ${matching} ${matching === 1 ? "item" : "items"}` : "No items match"} disabled={!matching} onReset={() => onFilters(clearNutrition(filters))} onClose={onClose}>
+      <Fold title="Nutrition" Icon={SlidersHorizontal} summary={set ? `${set} set` : "Any"} open={open} onToggle={() => setOpen(!open)} last>
+        <Nutrition items={items} filters={filters} matching={matching} onChange={onFilters} />
       </Fold>
     </MenuSheet>
   );
@@ -275,8 +296,8 @@ function MainLimit({ label, Icon, text, value, bounds, values, color, presets, m
   );
 }
 
-function Nutrition({ menu, filters, matching, onChange }: { menu: RestaurantMenu; filters: Filters; matching: number; onChange: (filters: Filters) => void }) {
-  const data = useMemo(() => nutritionControls(menu, filters), [menu, filters]);
+function Nutrition({ items, filters, matching, onChange }: { items: MenuItem[]; filters: Filters; matching: number; onChange: (filters: Filters) => void }) {
+  const data = useMemo(() => nutritionControlsFor(items, filters), [items, filters]);
   const advanced = countActive(filters, ADVANCED_KEYS);
   const [more, setMore] = useState(advanced > 0);
   const set = (key: NutritionFilterKey, value?: number) => onChange({ ...filters, [key]: value });

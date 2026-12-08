@@ -33,7 +33,7 @@ export default function OrderOverview({ items, totals }: { items: CartItem[]; to
         <OrderMacroBar totals={totals} className="mt-3 h-3.5 rounded-full" />
         <div className="mt-3.5 grid grid-cols-3">
           {GRAMS.map(([key, label]) => (
-            <p key={key} className="min-w-0">
+            <p key={key} className="min-w-0 text-center">
               <span className={`block truncate font-heading text-xl font-bold leading-[26px] tracking-[-0.02em] tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, coverage.totals[key], coverage.coverage[key])}</span>
               <span className={`mt-px block text-[13px] ${muted}`}>{label}</span>
             </p>

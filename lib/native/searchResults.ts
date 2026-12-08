@@ -1,13 +1,13 @@
+import type { Filters } from "@/lib/menuSections/filterOptions";
+import { itemMatchesNutritionFilters } from "@/lib/menuSections/filtering";
+import { countActive, filterChips, type FilterChip } from "@/lib/native/restaurantMenu";
 import {
-  applyNutritionFilters,
-  countNutritionFilters,
   formatScore,
   getMetricValue,
   getProteinScore,
   naturalDirection,
   type FullMenuDirection,
   type FullMenuMetric,
-  type FullMenuNutritionFilters,
 } from "@/lib/native/fullMenu";
 import { nativeResultPresentation } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
@@ -47,9 +47,10 @@ export function rankSearchResults(results: ContentSearchResult[], ranking: Searc
 
 // Build-your-own entries have no nutrition of their own, so an active filter
 // hides them, as it would any item that cannot prove it qualifies.
-export function filterSearchResults(results: ContentSearchResult[], filters: FullMenuNutritionFilters): ContentSearchResult[] {
-  if (!countNutritionFilters(filters)) return results;
-  return results.filter((result) => result.kind === "menu-item" && applyNutritionFilters([result.item], filters).length > 0);
+// The menu's nutrition limits (Filters keys), applied to search's menu items.
+export function filterSearchResults(results: ContentSearchResult[], filters: Filters): ContentSearchResult[] {
+  if (!countActive(filters)) return results;
+  return results.filter((result) => result.kind === "menu-item" && itemMatchesNutritionFilters(result.item, filters));
 }
 
 // Protein Score and Fiber are not in the card's four macros, so ranking by
@@ -67,15 +68,8 @@ export function rankingNote(result: ContentSearchResult, ranking: SearchRanking)
   return "";
 }
 
-export type SearchFilterChip = { key: keyof FullMenuNutritionFilters; label: string };
-
-export function searchFilterChips(filters: FullMenuNutritionFilters): SearchFilterChip[] {
-  const chips: SearchFilterChip[] = [];
-  if (filters.caloriesMax !== undefined) chips.push({ key: "caloriesMax", label: `${filters.caloriesMax} cal or less` });
-  if (filters.proteinMin !== undefined) chips.push({ key: "proteinMin", label: `${filters.proteinMin}g+ protein` });
-  if (filters.scoreMin !== undefined) chips.push({ key: "scoreMin", label: `${filters.scoreMin}+ Protein Score` });
-  return chips;
-}
+export type SearchFilterChip = FilterChip;
+export const searchFilterChips = (filters: Filters): SearchFilterChip[] => filterChips(filters);
 
 export type ServingRestaurant = {
   restaurant: ContentSearchResult["restaurant"];

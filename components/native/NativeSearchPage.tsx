@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import { useGlobalSearch } from "@/components/GlobalSearchContext";
 import { useDebouncedValue } from "@/hooks/useDebouncedValue";
-import { countNutritionFilters, type FullMenuNutritionFilters } from "@/lib/native/fullMenu";
+import type { Filters } from "@/lib/menuSections/filterOptions";
+import { countActive } from "@/lib/native/restaurantMenu";
 import { filterSearchResults, rankSearchResults, restaurantsServing, type NativeSearchScope, type SearchRanking } from "@/lib/native/searchResults";
 import type { NativeRestaurantSummary } from "@/lib/restaurants/useNativeRecentRestaurants";
 import { useGlobalSearchState } from "@/lib/search/useGlobalSearchState";
@@ -14,7 +15,7 @@ import { useRecentQueries } from "@/lib/search/useRecentQueries";
 import { clearQueries, recordQuery, removeQuery } from "@/lib/search/recentQueries";
 import { readNativeLayout, NATIVE_LAYOUT_KEY } from "@/lib/search/nativeSearchPresentation";
 import type { SearchResult } from "@/types/search";
-import NativeFiltersSheet from "./restaurant/NativeFiltersSheet";
+import { SearchFiltersSheet } from "./restaurant/menu/MenuRefineSheet";
 import type { NativeMenuLayout } from "./search/NativeLayoutToggle";
 import NativeRecentQueries from "./search/NativeRecentQueries";
 import NativeRestaurantDirectory from "./restaurants/NativeRestaurantDirectory";
@@ -24,7 +25,7 @@ import NativeSearchResults from "./NativeSearchResults";
 
 // Keep how the results are narrowed alongside the shared query across route
 // remounts, so coming back from an item returns to the same list.
-type ResultView = { scope: NativeSearchScope; ranking: SearchRanking; filters: FullMenuNutritionFilters };
+type ResultView = { scope: NativeSearchScope; ranking: SearchRanking; filters: Filters };
 const DEFAULT_VIEW: ResultView = { scope: "all", ranking: null, filters: {} };
 let lastView = DEFAULT_VIEW;
 let lastAppliedQueryParam: string | null = null;
@@ -53,6 +54,8 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
   const [layout, setLayout] = useState<NativeMenuLayout>("grid");
   const [focused, setFocused] = useState(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  // Stable, since the sheet keeps its close handler.
+  const closeFilters = useCallback(() => { setFiltersOpen(false); filtersButton.current?.focus(); }, []);
   const queryParam = params.get("q");
   const latest = useRef(state);
   useEffect(() => { latest.current = state; }, [state]);
@@ -171,7 +174,7 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
           {focused ? <button type="button" onMouseDown={event => event.preventDefault()} onClick={cancel} className="flex h-11 shrink-0 cursor-pointer items-center pl-3.5 text-base font-semibold text-accent-strong focus-ring">Cancel</button> : null}
         </div>
         {state.isEmptyQuery ? null : <div className="px-[18px] pt-3"><NativeSearchScopeTabs scope={scope} counts={pending || !searchIndex ? undefined : counts} onChange={next => setView({ ...view, scope: next })} /></div>}
-        {showControls ? <NativeSearchSortBar ranking={ranking} filterCount={countNutritionFilters(filters)} filtersButtonRef={filtersButton} onRanking={next => setView({ ...view, ranking: next })} onOpenFilters={() => setFiltersOpen(true)} /> : null}
+        {showControls ? <NativeSearchSortBar ranking={ranking} filterCount={countActive(filters)} filtersButtonRef={filtersButton} onRanking={next => setView({ ...view, ranking: next })} onOpenFilters={() => setFiltersOpen(true)} /> : null}
       </div>
       {state.isEmptyQuery ? (
         focused && recents.length ? (
@@ -183,12 +186,12 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
         </div>
       )}
       {filtersOpen ? (
-        <NativeFiltersSheet
-          presets={[{ id: "results", label: "Search results", icon: Search, items: filterItems }]}
-          defaultPresetId="results"
-          applied={{ presetId: "results", nutrition: filters }}
-          onApply={next => setView({ ...view, filters: next.nutrition })}
-          onClose={() => { setFiltersOpen(false); filtersButton.current?.focus(); }}
+        <SearchFiltersSheet
+          items={filterItems}
+          filters={filters}
+          matching={filterSearchResults(results, filters).length}
+          onFilters={next => setView({ ...view, filters: next })}
+          onClose={closeFilters}
         />
       ) : null}
     </main>

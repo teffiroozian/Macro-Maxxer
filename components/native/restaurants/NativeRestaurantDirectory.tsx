@@ -23,7 +23,9 @@ export default function NativeRestaurantDirectory({ restaurants }: { restaurants
   return (
     <>
       <div className="pt-1">
-        <NativeFavoritesSection favorites={picks} onSeeAll={() => setSheet("all")} onEdit={() => setSheet("edit")} />
+        <div className="px-[18px]">
+          <NativeFavoritesSection favorites={picks} onSeeAll={() => setSheet("all")} onEdit={() => setSheet("edit")} />
+        </div>
         {recents.length ? <NativeRecentRestaurants recents={recents} /> : null}
       </div>
       {sorted.length ? (

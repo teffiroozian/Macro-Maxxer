@@ -164,8 +164,9 @@ export const selectedPreset = (menu: RestaurantMenu, filters: Filters) => getSel
 
 export const hasCategories = (filters: Filters) => Boolean(filters.categories?.length || filters.categoryTags?.length);
 
-export const nutritionControls = (menu: RestaurantMenu, filters: Filters) =>
-  getNutritionControlData({ items: menu.items, filters, searchTerms: [], rankedChildSelections: NO_GROUPS, isRankingView: false });
+export const nutritionControlsFor = (items: MenuItem[], filters: Filters) =>
+  getNutritionControlData({ items, filters, searchTerms: [], rankedChildSelections: NO_GROUPS, isRankingView: false });
+export const nutritionControls = (menu: RestaurantMenu, filters: Filters) => nutritionControlsFor(menu.items, filters);
 
 // Keeps limits inside what the chosen categories can show.
 export const reconcile = (menu: RestaurantMenu, filters: Filters): Filters => reconcileNutritionThresholds(filters, nutritionControls(menu, filters));

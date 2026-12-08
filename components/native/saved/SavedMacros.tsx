@@ -31,7 +31,7 @@ export default function SavedMacros({ items, size, className = "" }: { items: Ca
   return (
     <span className={`grid grid-cols-4 ${className}`}>
       {macroValues(items).map(({ key, label, value, color }) => (
-        <span key={key} className="block min-w-0">
+        <span key={key} className="block min-w-0 text-center">
           <span className={`block truncate font-heading font-bold leading-tight tracking-[-0.02em] tabular-nums ${VALUE[size]} ${color}`}>{value}</span>
           <span className={`mt-0.5 block text-slate-500 dark:text-slate-400 ${size === "lg" ? "text-[13px]" : "text-xs"}`}>{label}</span>
         </span>

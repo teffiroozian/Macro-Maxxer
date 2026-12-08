@@ -109,5 +109,5 @@ test("tapping a ranking starts in its natural direction and then flips", () => {
   assert.deepEqual(nextRanking(null,"calories"),{metric:"calories",direction:"low"});
   assert.deepEqual(nextRanking({metric:"calories",direction:"low"},"calories"),{metric:"calories",direction:"high"});
   assert.deepEqual(nextRanking({metric:"calories",direction:"high"},"fat"),{metric:"fat",direction:"low"});
-  assert.deepEqual(searchFilterChips({caloriesMax:450,proteinMin:undefined,scoreMin:9}).map(c => c.label),["450 cal or less","9+ Protein Score"]);
+  assert.deepEqual(searchFilterChips({caloriesMax:450,proteinMin:undefined,carbsMax:30}).map(c => c.label),["Under 450 cal","30g carbs or less"]);
 });
