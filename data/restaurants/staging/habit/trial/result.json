@@ -1,0 +1,5753 @@
+{
+  "restaurant": "habit",
+  "generatedAt": "2026-12-08T19:11:44.987Z",
+  "evidenceRetrievedAt": {
+    "table": "2026-12-08T19:07:52.084Z",
+    "menuPage": "2026-12-08T19:07:52.084Z"
+  },
+  "sources": [
+    {
+      "id": "habit-table-2026-06",
+      "level": "L1",
+      "what": "habitburger.com nutrition table (All of the information used herein has been provided by our suppliers and is current as of June 2026.)",
+      "url": "https://www.habitburger.com/nutritional-information/"
+    },
+    {
+      "id": "habit-menu-page",
+      "level": "cross-check",
+      "what": "habitburger.com/menu",
+      "url": "https://www.habitburger.com/menu/"
+    }
+  ],
+  "score": {
+    "full": 67,
+    "partial": 0,
+    "calories-only": 1,
+    "none": 0,
+    "items": 62,
+    "sizes": 68,
+    "ingredientRecords": 306,
+    "itemsWithEdits": 18
+  },
+  "checks": {
+    "menuPage": [
+      {
+        "item": "Charburger (On a Bun)",
+        "menu": "Charburger no cheese",
+        "printed": 500,
+        "ours": 480,
+        "result": "close"
+      },
+      {
+        "item": "Charburger with Cheese",
+        "menu": "Charburger with Cheese",
+        "printed": 570,
+        "ours": 540,
+        "result": "close"
+      },
+      {
+        "item": "Double Charburger",
+        "menu": "Double Char no cheese",
+        "printed": 730,
+        "ours": 630,
+        "result": "conflict"
+      },
+      {
+        "item": "Double Char with Cheese",
+        "menu": "Double Char with Cheese",
+        "printed": 870,
+        "ours": 750,
+        "result": "conflict"
+      },
+      {
+        "item": "Santa Barbara Char",
+        "menu": "Santa Barbara Char",
+        "printed": 1210,
+        "ours": 1070,
+        "result": "conflict"
+      },
+      {
+        "item": "Teriyaki Char",
+        "menu": "Teriyaki Char no cheese",
+        "printed": 570,
+        "ours": 580,
+        "result": "match"
+      },
+      {
+        "item": "BBQ Bacon Char",
+        "menu": "BBQ Bacon Char",
+        "printed": 650,
+        "ours": 650,
+        "result": "match"
+      },
+      {
+        "item": "Portabella Char",
+        "menu": "Portabella Char",
+        "printed": 820,
+        "ours": 700,
+        "result": "conflict"
+      },
+      {
+        "item": "Grilled Chicken Sandwich",
+        "menu": "Grilled Chicken",
+        "printed": 550,
+        "ours": 550,
+        "result": "match"
+      },
+      {
+        "item": "Chicken Club",
+        "menu": "Chicken Club",
+        "printed": 880,
+        "ours": 900,
+        "result": "close"
+      },
+      {
+        "item": "Sirloin Steak Sandwich",
+        "menu": "Sirloin Steak",
+        "printed": 760,
+        "ours": 760,
+        "result": "match"
+      },
+      {
+        "item": "Ahi Tuna Filet Sandwich",
+        "menu": "Ahi Tuna Filet",
+        "printed": 430,
+        "ours": 400,
+        "result": "close"
+      },
+      {
+        "item": "Veggie Burger with Cheese",
+        "menu": "Veggie Burger with Cheese",
+        "printed": 690,
+        "ours": 480,
+        "result": "conflict"
+      },
+      {
+        "item": "Santa Barbara Cobb",
+        "menu": "Santa Barbara Cobb",
+        "printed": 820,
+        "ours": 770,
+        "result": "close"
+      },
+      {
+        "item": "BBQ Chicken Salad",
+        "menu": "BBQ Chicken Salad",
+        "printed": 750,
+        "ours": 750,
+        "result": "match"
+      },
+      {
+        "item": "Mango Miso Crunch",
+        "menu": "Mango Miso Crunch",
+        "printed": 650,
+        "ours": 550,
+        "result": "conflict"
+      },
+      {
+        "item": "Grilled Chicken Caesar",
+        "menu": "Grilled Chicken Caesar",
+        "printed": 610,
+        "ours": 580,
+        "result": "close"
+      },
+      {
+        "item": "Garden Ranch Salad (Garden Ranch)",
+        "menu": "Garden Ranch",
+        "printed": 410,
+        "ours": 420,
+        "result": "match"
+      },
+      {
+        "item": "Garden Ranch Salad (With Chicken)",
+        "menu": "Garden Ranch w/ Chicken",
+        "printed": 600,
+        "ours": 600,
+        "result": "match"
+      },
+      {
+        "item": "French Fries",
+        "menu": "French Fries",
+        "printed": 440,
+        "ours": 440,
+        "result": "match"
+      },
+      {
+        "item": "Sweet Potato Fries",
+        "menu": "Sweet Potato Fries",
+        "printed": 374,
+        "ours": 370,
+        "result": "match"
+      },
+      {
+        "item": "Onion Rings",
+        "menu": "Onion Rings",
+        "printed": 500,
+        "ours": 500,
+        "result": "match"
+      },
+      {
+        "item": "Tempura Green Beans",
+        "menu": "Tempura Green Beans",
+        "printed": 250,
+        "ours": 250,
+        "result": "match"
+      },
+      {
+        "item": "Crispy Chicken Bites (5 pc)",
+        "menu": "5 pcs Crispy Chicken Bites",
+        "printed": 240,
+        "ours": 240,
+        "result": "match"
+      },
+      {
+        "item": "Crispy Chicken Bites (10 pc)",
+        "menu": "10 pcs Crispy Chicken Bites",
+        "printed": 480,
+        "ours": 480,
+        "result": "match"
+      },
+      {
+        "item": "Side Garden Ranch Salad",
+        "menu": "Side Garden Ranch",
+        "printed": 250,
+        "ours": 240,
+        "result": "match"
+      },
+      {
+        "item": "Vanilla Shake",
+        "menu": "Vanilla Shake",
+        "printed": 640,
+        "ours": 520,
+        "result": "conflict"
+      },
+      {
+        "item": "Chocolate Shake",
+        "menu": "Chocolate Shake",
+        "printed": 690,
+        "ours": 670,
+        "result": "close"
+      },
+      {
+        "item": "Strawberry Shake",
+        "menu": "Strawberry Shake",
+        "printed": 670,
+        "ours": 580,
+        "result": "conflict"
+      },
+      {
+        "item": "Cookies & Cream Shake",
+        "menu": "Cookies & Cream Shake",
+        "printed": 800,
+        "ours": 670,
+        "result": "conflict"
+      },
+      {
+        "item": "Blue Wave Shake",
+        "menu": "Blue Wave Shake",
+        "printed": 550,
+        "ours": 550,
+        "result": "match"
+      },
+      {
+        "item": "Orange Dream Shake",
+        "menu": "Orange Dreamsicle Shake",
+        "printed": 560,
+        "ours": 560,
+        "result": "match"
+      },
+      {
+        "item": "Salted Caramel Shake",
+        "menu": "Salted Caramel Shake",
+        "printed": 640,
+        "ours": 640,
+        "result": "match"
+      },
+      {
+        "item": "Sundae (Vanilla)",
+        "menu": "Sundaes (low)",
+        "printed": 750,
+        "ours": 490,
+        "result": "conflict"
+      },
+      {
+        "item": "Sundae (Chocolate)",
+        "menu": "Sundaes (high)",
+        "printed": 860,
+        "ours": 670,
+        "result": "conflict"
+      },
+      {
+        "item": "Classic Ranch (1 oz)",
+        "menu": "Classic Ranch",
+        "printed": 110,
+        "ours": 130,
+        "result": "conflict"
+      }
+    ],
+    "consistency": [
+      {
+        "what": "Double Charburger = Charburger + Beef Patty",
+        "printed": 630,
+        "sum": 630,
+        "result": "match"
+      },
+      {
+        "what": "Charburger with Cheese = Charburger + American Cheese",
+        "printed": 540,
+        "sum": 540,
+        "result": "match"
+      },
+      {
+        "what": "Double Char with Cheese = Double Charburger + 2 American Cheese",
+        "printed": 750,
+        "sum": 750,
+        "result": "match"
+      },
+      {
+        "what": "Crispy Chicken Bites 10 pc = 2 × 5 pc",
+        "printed": 480,
+        "sum": 480,
+        "result": "match"
+      }
+    ],
+    "calculated": [
+      {
+        "name": "Garden Ranch Salad (With Chicken)",
+        "parts": [
+          "Garden Ranch Salad 420",
+          "Chicken Breast 180"
+        ],
+        "sum": 600
+      }
+    ],
+    "builtIn": [],
+    "appErrors": []
+  },
+  "caloriesOnly": [
+    {
+      "name": "Grilled Cheese",
+      "calories": 500,
+      "note": "Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu."
+    },
+    {
+      "name": "Bottled Water",
+      "calories": 0
+    }
+  ],
+  "tableOnly": [
+    {
+      "row": "Beverages/Mug RootBeer",
+      "name": "Mug RootBeer",
+      "calories": 100,
+      "why": "Second Mug Root Beer row (100 vs 110): the first row is kept."
+    },
+    {
+      "row": "Beverages/Pepsi Zero Sugar",
+      "name": "Pepsi Zero Sugar",
+      "calories": 0,
+      "why": "Same drink as Pepsi Zero (0 cal); one item."
+    },
+    {
+      "row": "Beverages/Tropicana Original Lemonade",
+      "name": "Tropicana Original Lemonade",
+      "calories": 35,
+      "why": "Prints the exact panel of Tropicana Lemonade low Sugar (35 cal, 8 g sugar), not an original lemonade's: likely a copy, left out."
+    },
+    {
+      "row": "Bread Options/Seeded Bun",
+      "name": "Seeded Bun",
+      "calories": 200,
+      "why": "Bread swaps are not offered: Habit's Lettuce Wrap Charburger (290) is 30 cal off a swap built from these rows (480 - Plain Bun 170 + Iceberg Lettuce 10 = 320)."
+    },
+    {
+      "row": "Bread Options/Sourdough with Butter",
+      "name": "Sourdough with Butter",
+      "calories": 390,
+      "why": "Bread swaps are not offered (see Seeded Bun)."
+    },
+    {
+      "row": "Bread Options/Wheat Bun",
+      "name": "Wheat Bun",
+      "calories": 150,
+      "why": "Bread swaps are not offered (see Seeded Bun)."
+    },
+    {
+      "row": "Bread Options/Plain Bun",
+      "name": "Plain Bun",
+      "calories": 170,
+      "why": "Bread swaps are not offered (see Seeded Bun)."
+    },
+    {
+      "row": "Bread Options/Iceberg Lettuce",
+      "name": "Iceberg Lettuce",
+      "calories": 10,
+      "why": "Lettuce wrap is the Charburger's printed Lettuce Wrap version; not a swap elsewhere."
+    },
+    {
+      "row": "Optional Items/Veggie Patty",
+      "name": "Veggie Patty",
+      "calories": 140,
+      "why": "Already in the Veggie Burger; Habit offers no veggie patty add-on on the menu page."
+    },
+    {
+      "row": "Optional Items/Margarine (2 Tsp)",
+      "name": "Margarine (2 Tsp)",
+      "calories": 140,
+      "why": "Grill spread already inside the items' panels."
+    },
+    {
+      "row": "Optional Items/Whipped Cream (2 TBS)",
+      "name": "Whipped Cream (2 TBS)",
+      "calories": 15,
+      "why": "Already in every shake and sundae panel ('with whipped cream'); Habit doesn't say how much each uses, so it is not removable."
+    }
+  ],
+  "items": [
+    {
+      "name": "Charburger",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "label": "On a Bun",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Charburger\"",
+          "row": "Charburgers/Charburger",
+          "numbers": {
+            "calories": {
+              "value": 480,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "protein": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "carbs": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "totalFat": {
+              "value": 24,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "cholesterol": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "sodium": {
+              "value": 1300,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "sugars": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            }
+          }
+        },
+        {
+          "label": "Lettuce Wrap",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Lettuce Wrap Charburger\"",
+          "row": "Charburgers/Lettuce Wrap Charburger",
+          "numbers": {
+            "calories": {
+              "value": 290,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "carbs": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "cholesterol": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "sodium": {
+              "value": 990,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            },
+            "sugars": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lettuce Wrap Charburger\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Charburger with Cheese",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Charburger with Cheese\"",
+          "row": "Charburgers/Charburger with Cheese",
+          "numbers": {
+            "calories": {
+              "value": 540,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "protein": {
+              "value": 24,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "carbs": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "totalFat": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "sodium": {
+              "value": 1620,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger with Cheese\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Double Charburger",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Double Charburger\"",
+          "row": "Charburgers/Double Charburger",
+          "numbers": {
+            "calories": {
+              "value": 630,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "protein": {
+              "value": 34,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "carbs": {
+              "value": 44,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "totalFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "cholesterol": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "sodium": {
+              "value": 1950,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            },
+            "sugars": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Charburger\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Double Char with Cheese",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Double Char with Cheese\"",
+          "row": "Charburgers/Double Char with Cheese",
+          "numbers": {
+            "calories": {
+              "value": 750,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "protein": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "carbs": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "totalFat": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "satFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "cholesterol": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "sodium": {
+              "value": 2600,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Double Char with Cheese\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Santa Barbara Char",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Santa Barbara Char\"",
+          "row": "Charburgers/Santa Barbara Char",
+          "numbers": {
+            "calories": {
+              "value": 1070,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "protein": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "totalFat": {
+              "value": 69,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "satFat": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "sodium": {
+              "value": 3160,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "fiber": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Char\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Teriyaki Char",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Teriyaki Char\"",
+          "row": "Charburgers/Teriyaki Char",
+          "numbers": {
+            "calories": {
+              "value": 580,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "protein": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "totalFat": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "transFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "sodium": {
+              "value": 1750,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            },
+            "sugars": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Char\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "BBQ Bacon Char",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"BBQ Bacon Char\"",
+          "row": "Charburgers/BBQ Bacon Char",
+          "numbers": {
+            "calories": {
+              "value": 650,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "carbs": {
+              "value": 51,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "totalFat": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "cholesterol": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "sodium": {
+              "value": 2040,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            },
+            "sugars": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Bacon Char\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Portabella Char",
+      "category": "Charburgers",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Portabella Char\"",
+          "row": "Charburgers/Portabella Char",
+          "numbers": {
+            "calories": {
+              "value": 700,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "protein": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "carbs": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "totalFat": {
+              "value": 46,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "cholesterol": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "sodium": {
+              "value": 1830,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Portabella Char\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Grilled Chicken Sandwich",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Grilled Chicken Sandwich on Wheat\"",
+          "row": "Sandwiches/Grilled Chicken Sandwich on Wheat",
+          "numbers": {
+            "calories": {
+              "value": 550,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "protein": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "carbs": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "totalFat": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "satFat": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "cholesterol": {
+              "value": 125,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "sodium": {
+              "value": 1470,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "fiber": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            },
+            "sugars": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Sandwich on Wheat\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Chicken Club",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Chicken Club on Sourdough\"",
+          "row": "Sandwiches/Chicken Club on Sourdough",
+          "numbers": {
+            "calories": {
+              "value": 900,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "protein": {
+              "value": 48,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "carbs": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "totalFat": {
+              "value": 52,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "satFat": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "sodium": {
+              "value": 1700,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chicken Club on Sourdough\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Sirloin Steak Sandwich",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Sirloin Steak Sandwich on Sourdough\"",
+          "row": "Sandwiches/Sirloin Steak Sandwich on Sourdough",
+          "numbers": {
+            "calories": {
+              "value": 760,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "protein": {
+              "value": 32,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "totalFat": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "satFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "sodium": {
+              "value": 2090,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "fiber": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            },
+            "sugars": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sirloin Steak Sandwich on Sourdough\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Ahi Tuna Filet Sandwich",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Ahi Tuna Filet on Seeded Bun\"",
+          "row": "Sandwiches/Ahi Tuna Filet on Seeded Bun",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "protein": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "carbs": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "cholesterol": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "sodium": {
+              "value": 1190,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Ahi Tuna Filet on Seeded Bun\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Veggie Burger with Cheese",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Veggie Burger on Wheat Bun with Cheese\"",
+          "row": "Sandwiches/Veggie Burger on Wheat Bun with Cheese",
+          "numbers": {
+            "calories": {
+              "value": 480,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "protein": {
+              "value": 24,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "carbs": {
+              "value": 51,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "totalFat": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "sodium": {
+              "value": 1120,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "fiber": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Veggie Burger on Wheat Bun with Cheese\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Extra Beef Patty",
+          "American Cheese",
+          "White American Cheese",
+          "Bacon (2 Strips)",
+          "Chunky Avocado",
+          "Portabella Mushrooms",
+          "Caramelized Onions",
+          "Onion Tanglers",
+          "Pineapple Slice",
+          "Pickled Red Onion",
+          "Mayo",
+          "Classic Ranch",
+          "BBQ Sauce",
+          "Teriyaki Sauce",
+          "Roasted Garlic Aioli",
+          "Sweet Mustard",
+          "Tartar Sauce"
+        ]
+      }
+    },
+    {
+      "name": "Grilled Cheese",
+      "category": "Sandwiches",
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "habitburger.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 500,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Santa Barbara Cobb",
+      "category": "Salads",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Santa Barbara Cobb\"",
+          "row": "Salads (with dressing)/Santa Barbara Cobb",
+          "numbers": {
+            "calories": {
+              "value": 770,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "protein": {
+              "value": 51,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "carbs": {
+              "value": 17,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "totalFat": {
+              "value": 54,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "satFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "cholesterol": {
+              "value": 335,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "sodium": {
+              "value": 1730,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "fiber": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Santa Barbara Cobb\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Grilled Chicken Breast",
+          "Ahi Tuna",
+          "Sirloin Steak",
+          "Avocado Half",
+          "Bacon (2 Strips)",
+          "Hard-Boiled Egg",
+          "Crumbled Cheddar",
+          "Parmesan Cheese",
+          "Croutons",
+          "Corn & Black Bean Salsa",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing",
+          "Lemon Caesar Dressing",
+          "Miso Ginger Dressing",
+          "House Dressing"
+        ]
+      }
+    },
+    {
+      "name": "BBQ Chicken Salad",
+      "category": "Salads",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"BBQ Chicken Salad\"",
+          "row": "Salads (with dressing)/BBQ Chicken Salad",
+          "numbers": {
+            "calories": {
+              "value": 750,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "protein": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "totalFat": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "cholesterol": {
+              "value": 155,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "sodium": {
+              "value": 1940,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "fiber": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            },
+            "sugars": {
+              "value": 18,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Chicken Salad\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Grilled Chicken Breast",
+          "Ahi Tuna",
+          "Sirloin Steak",
+          "Avocado Half",
+          "Bacon (2 Strips)",
+          "Hard-Boiled Egg",
+          "Crumbled Cheddar",
+          "Parmesan Cheese",
+          "Croutons",
+          "Corn & Black Bean Salsa",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing",
+          "Lemon Caesar Dressing",
+          "Miso Ginger Dressing",
+          "House Dressing"
+        ]
+      }
+    },
+    {
+      "name": "Mango Miso Crunch",
+      "category": "Salads",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Mango Miso Crunch\"",
+          "row": "Salads (with dressing)/Mango Miso Crunch",
+          "numbers": {
+            "calories": {
+              "value": 550,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "protein": {
+              "value": 36,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "totalFat": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "cholesterol": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "sodium": {
+              "value": 1440,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            },
+            "sugars": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mango Miso Crunch\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Grilled Chicken Breast",
+          "Ahi Tuna",
+          "Sirloin Steak",
+          "Avocado Half",
+          "Bacon (2 Strips)",
+          "Hard-Boiled Egg",
+          "Crumbled Cheddar",
+          "Parmesan Cheese",
+          "Croutons",
+          "Corn & Black Bean Salsa",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing",
+          "Lemon Caesar Dressing",
+          "Miso Ginger Dressing",
+          "House Dressing"
+        ]
+      }
+    },
+    {
+      "name": "Grilled Chicken Caesar",
+      "category": "Salads",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Grilled Chicken Caesar\"",
+          "row": "Salads (with dressing)/Grilled Chicken Caesar",
+          "numbers": {
+            "calories": {
+              "value": 580,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "protein": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "carbs": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "totalFat": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "satFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "cholesterol": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "sodium": {
+              "value": 1720,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "fiber": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            },
+            "sugars": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Chicken Caesar\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Grilled Chicken Breast",
+          "Ahi Tuna",
+          "Sirloin Steak",
+          "Avocado Half",
+          "Bacon (2 Strips)",
+          "Hard-Boiled Egg",
+          "Crumbled Cheddar",
+          "Parmesan Cheese",
+          "Croutons",
+          "Corn & Black Bean Salsa",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing",
+          "Lemon Caesar Dressing",
+          "Miso Ginger Dressing",
+          "House Dressing"
+        ]
+      }
+    },
+    {
+      "name": "Garden Ranch Salad",
+      "category": "Salads",
+      "variants": [
+        {
+          "label": "Garden Ranch",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Garden Ranch Salad\"",
+          "row": "Salads (with dressing)/Garden Ranch Salad",
+          "numbers": {
+            "calories": {
+              "value": 420,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "protein": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "carbs": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "totalFat": {
+              "value": 31,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "satFat": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "sodium": {
+              "value": 740,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Garden Ranch Salad\""
+            }
+          }
+        },
+        {
+          "label": "With Chicken",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\"",
+          "row": "Salads (with dressing)/Garden Ranch Salad + Optional Items/Chicken Breast",
+          "numbers": {
+            "calories": {
+              "value": 600,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "protein": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "carbs": {
+              "value": 27,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "totalFat": {
+              "value": 37,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "satFat": {
+              "value": 8.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "sodium": {
+              "value": 1410,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "fiber": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: sum of table rows \"Garden Ranch Salad\" + \"Chicken Breast\""
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Add-ons": [
+          "Grilled Chicken Breast",
+          "Ahi Tuna",
+          "Sirloin Steak",
+          "Avocado Half",
+          "Bacon (2 Strips)",
+          "Hard-Boiled Egg",
+          "Crumbled Cheddar",
+          "Parmesan Cheese",
+          "Croutons",
+          "Corn & Black Bean Salsa",
+          "Mango Salsa",
+          "Wonton Almond Mix",
+          "Pickled Red Onion",
+          "Classic Ranch Dressing",
+          "Lemon Caesar Dressing",
+          "Miso Ginger Dressing",
+          "House Dressing"
+        ]
+      }
+    },
+    {
+      "name": "French Fries",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"French Fries\"",
+          "row": "Sides/French Fries",
+          "numbers": {
+            "calories": {
+              "value": 440,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "carbs": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "totalFat": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "sodium": {
+              "value": 820,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "fiber": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"French Fries\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sweet Potato Fries",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Sweet Potato Fries\"",
+          "row": "Sides/Sweet Potato Fries",
+          "numbers": {
+            "calories": {
+              "value": 374,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "protein": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "carbs": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "sodium": {
+              "value": 347,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "fiber": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            },
+            "sugars": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Potato Fries\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Onion Rings",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Onion Rings\"",
+          "row": "Sides/Onion Rings",
+          "numbers": {
+            "calories": {
+              "value": 500,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "protein": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "carbs": {
+              "value": 62,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "totalFat": {
+              "value": 24,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "satFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "sodium": {
+              "value": 990,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            },
+            "sugars": {
+              "value": 28,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Onion Rings\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tempura Green Beans",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Tempura Green Beans\"",
+          "row": "Sides/Tempura Green Beans",
+          "numbers": {
+            "calories": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "protein": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "sodium": {
+              "value": 680,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "fiber": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tempura Green Beans\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Crispy Chicken Bites",
+      "category": "Sides",
+      "variants": [
+        {
+          "label": "5 pc",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Crispy Chicken Bites (5pc)\"",
+          "row": "Sides/Crispy Chicken Bites (5pc)",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "protein": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "cholesterol": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "sodium": {
+              "value": 840,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (5pc)\""
+            }
+          }
+        },
+        {
+          "label": "10 pc",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Crispy Chicken Bites (10pc)\"",
+          "row": "Sides/Crispy Chicken Bites (10pc)",
+          "numbers": {
+            "calories": {
+              "value": 480,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "protein": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "carbs": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "cholesterol": {
+              "value": 125,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "sodium": {
+              "value": 1680,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites (10pc)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Side Garden Ranch Salad",
+      "category": "Sides",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Side Garden Ranch Salad\"",
+          "row": "Sides/Side Garden Ranch Salad",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "protein": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "carbs": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "sodium": {
+              "value": 420,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Side Garden Ranch Salad\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Charburger",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Charburger\"",
+          "row": "Kid's Meals/Charburger",
+          "numbers": {
+            "calories": {
+              "value": 330,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "protein": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "carbs": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "totalFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "satFat": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "cholesterol": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "sodium": {
+              "value": 1010,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            },
+            "sugars": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Charburger\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Grilled Cheese",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Grilled Cheese\"",
+          "row": "Kid's Meals/Grilled Cheese",
+          "numbers": {
+            "calories": {
+              "value": 510,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "totalFat": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "sodium": {
+              "value": 1250,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Grilled Cheese\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Crispy Chicken Bites",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Crispy Chicken Bites\"",
+          "row": "Kid's Meals/Crispy Chicken Bites",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "protein": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "cholesterol": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "sodium": {
+              "value": 840,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Crispy Chicken Bites\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Fries",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Kids Fries\"",
+          "row": "Kid's Meals/Kids Fries",
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "carbs": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "totalFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "sodium": {
+              "value": 356,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Fries\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Apple Sauce",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Apple Sauce\"",
+          "row": "Optional Items/Apple Sauce",
+          "numbers": {
+            "calories": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "carbs": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            },
+            "sugars": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Sauce\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kids Milk",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Kids Milk\"",
+          "row": "Beverages/Kids Milk",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "protein": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "carbs": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "satFat": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "cholesterol": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "sodium": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            },
+            "sugars": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Kids Milk\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Apple Juice",
+      "category": "Kids",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Apple Juice\"",
+          "row": "Optional Items/Apple Juice",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "carbs": {
+              "value": 24,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "sodium": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            },
+            "sugars": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Apple Juice\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Vanilla Shake\"",
+          "row": "Desserts (with whipped cream)/Vanilla Shake",
+          "numbers": {
+            "calories": {
+              "value": 520,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "carbs": {
+              "value": 69,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "totalFat": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "satFat": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "cholesterol": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "sodium": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            },
+            "sugars": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Chocolate Shake\"",
+          "row": "Desserts (with whipped cream)/Chocolate Shake",
+          "numbers": {
+            "calories": {
+              "value": 670,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "carbs": {
+              "value": 108,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "totalFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "satFat": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "sodium": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            },
+            "sugars": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Strawberry Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Strawberry Shake\"",
+          "row": "Desserts (with whipped cream)/Strawberry Shake",
+          "numbers": {
+            "calories": {
+              "value": 580,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "protein": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "carbs": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "totalFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            },
+            "sugars": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cookies & Cream Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Cookies & Cream Shake\"",
+          "row": "Desserts (with whipped cream)/Cookies & Cream Shake",
+          "numbers": {
+            "calories": {
+              "value": 670,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "carbs": {
+              "value": 94,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "totalFat": {
+              "value": 28,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "satFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "sodium": {
+              "value": 330,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            },
+            "sugars": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cookies & Cream Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Blue Wave Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Blue Wave Shake\"",
+          "row": "Desserts (with whipped cream)/Blue Wave Shake",
+          "numbers": {
+            "calories": {
+              "value": 550,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "protein": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "carbs": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "totalFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "sodium": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            },
+            "sugars": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Blue Wave Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orange Dream Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Orange Dream Shake\"",
+          "row": "Desserts (with whipped cream)/Orange Dream Shake",
+          "numbers": {
+            "calories": {
+              "value": 560,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "protein": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "carbs": {
+              "value": 82,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "totalFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "cholesterol": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "sodium": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            },
+            "sugars": {
+              "value": 69,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Orange Dream Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Salted Caramel Shake",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Salted Caramel Shake\"",
+          "row": "Desserts (with whipped cream)/Salted Caramel Shake",
+          "numbers": {
+            "calories": {
+              "value": 640,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "carbs": {
+              "value": 97,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "satFat": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "cholesterol": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "sodium": {
+              "value": 750,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            },
+            "sugars": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Salted Caramel Shake\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sundae",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Vanilla Sundae\"",
+          "row": "Desserts (with whipped cream)/Vanilla Sundae",
+          "numbers": {
+            "calories": {
+              "value": 490,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "protein": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "sodium": {
+              "value": 180,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            },
+            "sugars": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Vanilla Sundae\""
+            }
+          }
+        },
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Chocolate Sundae\"",
+          "row": "Desserts (with whipped cream)/Chocolate Sundae",
+          "numbers": {
+            "calories": {
+              "value": 670,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "protein": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "carbs": {
+              "value": 107,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "totalFat": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "sodium": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            },
+            "sugars": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Chocolate Sundae\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Strawberry Sundae\"",
+          "row": "Desserts (with whipped cream)/Strawberry Sundae",
+          "numbers": {
+            "calories": {
+              "value": 580,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "protein": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "carbs": {
+              "value": 87,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "sodium": {
+              "value": 180,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            },
+            "sugars": {
+              "value": 87,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Sundae\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cone",
+      "category": "Shakes & Desserts",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Cone\"",
+          "row": "Desserts (with whipped cream)/Cone",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "protein": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "totalFat": {
+              "value": 6,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "sodium": {
+              "value": 95,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            },
+            "sugars": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Cone\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pepsi",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Pepsi\"",
+          "row": "Beverages/Pepsi",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "carbs": {
+              "value": 28,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "sodium": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            },
+            "sugars": {
+              "value": 28,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pepsi Zero Sugar",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Pepsi Zero\"",
+          "row": "Beverages/Pepsi Zero",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "sodium": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Pepsi Zero\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Starry",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Starry\"",
+          "row": "Beverages/Starry",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "carbs": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "sodium": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            },
+            "sugars": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Starry\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Dr Pepper\"",
+          "row": "Beverages/Dr Pepper",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "carbs": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            },
+            "sugars": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Dr Pepper\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mug Root Beer",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Mug Root Beer\"",
+          "row": "Beverages/Mug Root Beer",
+          "numbers": {
+            "calories": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "carbs": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "sodium": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            },
+            "sugars": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Mug Root Beer\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tropicana Fruit Punch",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Tropicana Fruit Punch\"",
+          "row": "Beverages/Tropicana Fruit Punch",
+          "numbers": {
+            "calories": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "carbs": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "sodium": {
+              "value": 20,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            },
+            "sugars": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Fruit Punch\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tropicana Lemonade Low Sugar",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Tropicana Lemonade low Sugar\"",
+          "row": "Beverages/Tropicana Lemonade low Sugar",
+          "numbers": {
+            "calories": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "carbs": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "sodium": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            },
+            "sugars": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropicana Lemonade low Sugar\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Brisk Raspberry Iced Tea",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Brisk Iced Tea Raspberry\"",
+          "row": "Beverages/Brisk Iced Tea Raspberry",
+          "numbers": {
+            "calories": {
+              "value": 45,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "carbs": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "sodium": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            },
+            "sugars": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Brisk Iced Tea Raspberry\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Strawberry Limeade",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Strawberry Limeade\"",
+          "row": "Beverages/Strawberry Limeade",
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "carbs": {
+              "value": 32,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            },
+            "sugars": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Strawberry Limeade\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Black Iced Tea",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Black Iced Tea\"",
+          "row": "Beverages/Black Iced Tea",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Black Iced Tea\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tropical Iced Tea",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "8 fl oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Tropical Tea\"",
+          "row": "Beverages/Tropical Tea",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tropical Tea\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bottled Water",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "habitburger.com menu page (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "habitburger.com menu page (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Classic Ranch",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "label": "1 oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Classic Ranch (1 oz)\"",
+          "row": "Dressings & Sauces/Classic Ranch (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "carbs": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "totalFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "satFat": {
+              "value": 2.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch (1 oz)\""
+            }
+          }
+        },
+        {
+          "label": "2 oz",
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Classic Ranch Dressing (2 oz)\"",
+          "row": "Dressings & Sauces/Classic Ranch Dressing (2 oz)",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "carbs": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "totalFat": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "satFat": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "sodium": {
+              "value": 300,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Classic Ranch Dressing (2 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "BBQ Sauce",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"BBQ Sauce (1 oz)\"",
+          "row": "Dressings & Sauces/BBQ Sauce (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "carbs": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "sodium": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            },
+            "sugars": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"BBQ Sauce (1 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Roasted Garlic Aioli",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Roasted Garlic Aioli (1 oz)\"",
+          "row": "Dressings & Sauces/Roasted Garlic Aioli (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "carbs": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "totalFat": {
+              "value": 22,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "sodium": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Roasted Garlic Aioli (1 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sweet Mustard",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Sweet Mustard (Vegan) (1 oz)\"",
+          "row": "Dressings & Sauces/Sweet Mustard (Vegan) (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "carbs": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            },
+            "sugars": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Sweet Mustard (Vegan) (1 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tartar Sauce",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Tartar (1 oz)\"",
+          "row": "Dressings & Sauces/Tartar (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "carbs": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "totalFat": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "satFat": {
+              "value": 2.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Tartar (1 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Teriyaki Sauce",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Teriyaki Sauce (1 oz)\"",
+          "row": "Dressings & Sauces/Teriyaki Sauce (1 oz)",
+          "numbers": {
+            "calories": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "carbs": {
+              "value": 16,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "sodium": {
+              "value": 660,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            },
+            "sugars": {
+              "value": 12,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Teriyaki Sauce (1 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lemon Caesar Dressing",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Lemon Caesar Dressing (2 oz)\"",
+          "row": "Dressings & Sauces/Lemon Caesar Dressing (2 oz)",
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "carbs": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "satFat": {
+              "value": 3.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "sodium": {
+              "value": 660,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Lemon Caesar Dressing (2 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Miso Ginger Dressing",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"Miso Ginger Dressing (2 oz)\"",
+          "row": "Dressings & Sauces/Miso Ginger Dressing (2 oz)",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "carbs": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "totalFat": {
+              "value": 17,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "satFat": {
+              "value": 3,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "sodium": {
+              "value": 520,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            },
+            "sugars": {
+              "value": 7,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"Miso Ginger Dressing (2 oz)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "House Dressing",
+      "category": "Sauces & Dressings",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "table row \"House Dressing (2 oz)\"",
+          "row": "Dressings & Sauces/House Dressing (2 oz)",
+          "numbers": {
+            "calories": {
+              "value": 350,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "carbs": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "totalFat": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "satFat": {
+              "value": 4.5,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "sodium": {
+              "value": 370,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            },
+            "sugars": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "table row \"House Dressing (2 oz)\""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

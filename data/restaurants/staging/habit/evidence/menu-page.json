@@ -1,0 +1,386 @@
+{
+ "url": "https://www.habitburger.com/menu/",
+ "retrievedAt": "2026-12-08T19:07:52.084Z",
+ "sections": [
+  {
+   "title": "Charburgers",
+   "items": [
+    {
+     "name": "Charburger Meal",
+     "calories": "940-1250 Cal",
+     "detailUrl": "/menu/charburgers/charburger-meal/"
+    },
+    {
+     "name": "Double Char Meal",
+     "calories": "1170-1550 Cal",
+     "detailUrl": "/menu/charburgers/double-char-meal/"
+    },
+    {
+     "name": "Santa Barbara Char",
+     "calories": "1210 Cal",
+     "detailUrl": "/menu/charburgers/santa-barbara-char/"
+    },
+    {
+     "name": "Charburger with Cheese",
+     "calories": "570 Cal",
+     "detailUrl": "/menu/charburgers/charburger-with-cheese/",
+     "choices": [
+      {
+       "name": "Charburger with Cheese",
+       "calories": "570 cals"
+      },
+      {
+       "name": "Charburger no cheese",
+       "calories": "500 cals"
+      }
+     ]
+    },
+    {
+     "name": "Double Char with Cheese",
+     "calories": "870 Cal",
+     "detailUrl": "/menu/charburgers/double-char-with-cheese/",
+     "choices": [
+      {
+       "name": "Double Char with Cheese",
+       "calories": "870 cals"
+      },
+      {
+       "name": "Double Char no cheese",
+       "calories": "730 cals"
+      }
+     ]
+    },
+    {
+     "name": "Portabella Char",
+     "calories": "820 Cal",
+     "detailUrl": "/menu/charburgers/portabella-char/"
+    },
+    {
+     "name": "BBQ Bacon Char",
+     "calories": "650 Cal",
+     "detailUrl": "/menu/charburgers/bbq-bacon-char-with-cheese/"
+    },
+    {
+     "name": "Teriyaki Char with Cheese",
+     "calories": "640 Cal",
+     "detailUrl": "/menu/charburgers/teriyaki-char-with-cheese/",
+     "choices": [
+      {
+       "name": "Teriyaki Char with Cheese",
+       "calories": "640 cals"
+      },
+      {
+       "name": "Teriyaki Char no cheese",
+       "calories": "570 cals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Signature Sandwiches",
+   "items": [
+    {
+     "name": "Sirloin Steak",
+     "calories": "760 Cal",
+     "detailUrl": "/menu/signature-sandwiches/sirloin-steak/"
+    },
+    {
+     "name": "Grilled Chicken",
+     "calories": "550 Cal",
+     "detailUrl": "/menu/signature-sandwiches/grilled-chicken-2/"
+    },
+    {
+     "name": "Veggie Burger with Cheese",
+     "calories": "690 Cal",
+     "detailUrl": "/menu/signature-sandwiches/veggie-burger-with-cheese/",
+     "choices": [
+      {
+       "name": "Veggie Burger with Cheese",
+       "calories": "690 cals"
+      },
+      {
+       "name": "Veggie Burger no cheese",
+       "calories": "620 cals"
+      }
+     ]
+    },
+    {
+     "name": "Chicken Club",
+     "calories": "880 Cal",
+     "detailUrl": "/menu/signature-sandwiches/chicken-club/"
+    },
+    {
+     "name": "Ahi Tuna Filet",
+     "calories": "430 Cal",
+     "detailUrl": "/menu/signature-sandwiches/ahi-tuna-filet/"
+    },
+    {
+     "name": "Grilled Cheese",
+     "calories": "500 Cal",
+     "detailUrl": "/menu/signature-sandwiches/grilled-cheese/"
+    }
+   ]
+  },
+  {
+   "title": "Meals",
+   "items": [
+    {
+     "name": "Charburger Meal",
+     "calories": "940-1250 Cal",
+     "detailUrl": "/menu/meals/charburger-meal/"
+    },
+    {
+     "name": "Double Char Meal",
+     "calories": "1170-1550 Cal",
+     "detailUrl": "/menu/meals/double-char-meal/"
+    },
+    {
+     "name": "Teriyaki Char Meal",
+     "calories": "1010-1250 Cal",
+     "detailUrl": "/menu/meals/teriyaki-char-meal/"
+    },
+    {
+     "name": "BBQ Bacon Char Meal",
+     "calories": "1090-1480 Cal",
+     "detailUrl": "/menu/meals/bbq-bacon-char-meal/"
+    },
+    {
+     "name": "Portabella Char Meal",
+     "calories": "1260-1500 Cal",
+     "detailUrl": "/menu/meals/portabella-char-meal/"
+    },
+    {
+     "name": "Santa Barbara Char Meal",
+     "calories": "1650-1890 Cal",
+     "detailUrl": "/menu/meals/santa-barbara-char-meal/"
+    },
+    {
+     "name": "Grilled Chicken Meal",
+     "calories": "1350-1590 Cal",
+     "detailUrl": "/menu/meals/grilled-chicken-meal/"
+    },
+    {
+     "name": "Chicken Club Meal",
+     "calories": "1320-1560 Cal",
+     "detailUrl": "/menu/meals/chicken-club-meal/"
+    },
+    {
+     "name": "Veggie Burger Meal",
+     "calories": "1060-1300 Cal",
+     "detailUrl": "/menu/meals/veggie-burger-meal/"
+    },
+    {
+     "name": "Ahi Tuna Filet Sandwich Meal",
+     "calories": "870-1110 Cal",
+     "detailUrl": "/menu/meals/ahi-tuna-filet-sandwich-meal/"
+    }
+   ]
+  },
+  {
+   "title": "Fresh Salads",
+   "items": [
+    {
+     "name": "Santa Barbara Cobb",
+     "calories": "820 Cal",
+     "detailUrl": "/menu/fresh-salads/santa-barbara-cobb/"
+    },
+    {
+     "name": "BBQ Chicken Salad",
+     "calories": "750 Cal",
+     "detailUrl": "/menu/fresh-salads/bbq-chicken-salad/"
+    },
+    {
+     "name": "Mango Miso Crunch",
+     "calories": "650 Cal",
+     "detailUrl": "/menu/fresh-salads/mango-miso-crunch/"
+    },
+    {
+     "name": "Grilled Chicken Caesar",
+     "calories": "610 Cal",
+     "detailUrl": "/menu/fresh-salads/grilled-chicken-caesar/"
+    },
+    {
+     "name": "Garden Ranch",
+     "calories": "410 Cal",
+     "detailUrl": "/menu/fresh-salads/garden-ranch/",
+     "choices": [
+      {
+       "name": "Garden Ranch",
+       "calories": "410 cals"
+      },
+      {
+       "name": "Garden Ranch w/ Chicken",
+       "calories": "600 cals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Family CharBoxes",
+   "items": [
+    {
+     "name": "Classic Family CharBox",
+     "calories": "4000-4840 Cal",
+     "detailUrl": "/menu/family-charbox/classic-family-charbox/"
+    },
+    {
+     "name": "Build Your Own Family CharBox",
+     "calories": "3240-6000 Cal",
+     "detailUrl": "/menu/family-charbox/build-your-own-family-charbox/"
+    }
+   ]
+  },
+  {
+   "title": "Kids Favorites",
+   "items": [
+    {
+     "name": "Kids Crispy Chicken Bites",
+     "calories": "320-630 Cal",
+     "detailUrl": "/menu/kids-favorites/kids-crispy-chicken-bites/"
+    },
+    {
+     "name": "Kids Charburger",
+     "calories": "500-790 Cal",
+     "detailUrl": "/menu/kids-favorites/kids-hamburger/"
+    },
+    {
+     "name": "Kids Grilled Cheese",
+     "calories": "575-865 Cal",
+     "detailUrl": "/menu/kids-favorites/kids-grilled-cheese/"
+    }
+   ]
+  },
+  {
+   "title": "Sides",
+   "items": [
+    {
+     "name": "10 pcs Crispy Chicken Bites",
+     "calories": "480 Cal",
+     "detailUrl": "/menu/sides/10-pcs-crispy-chicken-bites/"
+    },
+    {
+     "name": "5 pcs Crispy Chicken Bites",
+     "calories": "240 Cal",
+     "detailUrl": "/menu/sides/5-pcs-crispy-chicken-bites/"
+    },
+    {
+     "name": "French Fries",
+     "calories": "440 Cal",
+     "detailUrl": "/menu/sides/french-fries/"
+    },
+    {
+     "name": "Onion Rings",
+     "calories": "500 Cal",
+     "detailUrl": "/menu/sides/onion-rings/"
+    },
+    {
+     "name": "Sweet Potato Fries",
+     "calories": "374 Cal",
+     "detailUrl": "/menu/sides/sweet-potato-fries/"
+    },
+    {
+     "name": "Tempura Green Beans",
+     "calories": "250 Cal",
+     "detailUrl": "/menu/sides/tempura-green-beans/"
+    },
+    {
+     "name": "Sweet Potato Fries & Fries",
+     "calories": "370 - 440 Cal",
+     "detailUrl": "/menu/sides/sweet-potato-fries-fries/"
+    },
+    {
+     "name": "Fifty Fifty",
+     "calories": "440-500 Cal",
+     "detailUrl": "/menu/sides/fifty-fifty/"
+    },
+    {
+     "name": "Tempura Green Beans & Fries",
+     "calories": "250 - 440 Cal",
+     "detailUrl": "/menu/sides/tempura-green-beans-fries/"
+    },
+    {
+     "name": "Side Garden Ranch",
+     "calories": "250 Cal",
+     "detailUrl": "/menu/sides/side-garden-ranch/"
+    }
+   ]
+  },
+  {
+   "title": "Drinks",
+   "items": [
+    {
+     "name": "Bottled Water",
+     "calories": "0 Cal",
+     "detailUrl": "/menu/drinks/bottled-water/"
+    },
+    {
+     "name": "Large Drink",
+     "calories": "0-296 Cal",
+     "detailUrl": "/menu/drinks/large-drink/"
+    },
+    {
+     "name": "Regular Drink",
+     "calories": "0-204 Cal",
+     "detailUrl": "/menu/drinks/regular-drink/"
+    }
+   ]
+  },
+  {
+   "title": "Frozen Treats",
+   "items": [
+    {
+     "name": "Cookies & Cream Shake",
+     "calories": "800 Cal",
+     "detailUrl": "/menu/frozen-treats/cookies-cream-shake/"
+    },
+    {
+     "name": "Blue Wave Shake",
+     "calories": "550 Cal",
+     "detailUrl": "/menu/frozen-treats/blue-wave-shake/"
+    },
+    {
+     "name": "Salted Caramel Shake",
+     "calories": "640 Cal",
+     "detailUrl": "/menu/frozen-treats/salted-caramel-shake/"
+    },
+    {
+     "name": "Orange Dreamsicle Shake",
+     "calories": "560 Cal",
+     "detailUrl": "/menu/frozen-treats/orange-dreamsicle-shake/"
+    },
+    {
+     "name": "Chocolate Shake",
+     "calories": "690 Cal",
+     "detailUrl": "/menu/frozen-treats/chocolate-shake/"
+    },
+    {
+     "name": "Strawberry Shake",
+     "calories": "670 Cal",
+     "detailUrl": "/menu/frozen-treats/strawberry-shake/"
+    },
+    {
+     "name": "Vanilla Shake",
+     "calories": "640 Cal",
+     "detailUrl": "/menu/frozen-treats/vanilla-shake/"
+    },
+    {
+     "name": "Sundaes",
+     "calories": "750-860 Cal",
+     "detailUrl": "/menu/frozen-treats/sundaes/"
+    }
+   ]
+  },
+  {
+   "title": "Housemade Ranch",
+   "items": [
+    {
+     "name": "Classic Ranch",
+     "calories": "110 Cal",
+     "detailUrl": "/menu/housemade-ranch/classic-ranch/"
+    }
+   ]
+  }
+ ]
+}
