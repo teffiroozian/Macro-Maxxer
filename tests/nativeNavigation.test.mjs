@@ -18,7 +18,7 @@ test("Order announces quantity with singular/plural and caps only the visible di
 });
 
 test("native destinations resolve nested menus and leave unrelated pages inactive", () => {
-  for (const [path, active] of [["/", "home"], ["/search", "search"], ["/saved", "saved"], ["/cart", "order"], ["/restaurants", "restaurants"], ["/restaurant/chipotle", "restaurants"], ["/restaurant/chickfila/sandwich", "restaurants"], ["/privacy", null]]) {
+  for (const [path, active] of [["/", "home"], ["/search", "search"], ["/saved", "saved"], ["/cart", "order"], ["/restaurants", "search"], ["/restaurant/chipotle", "search"], ["/restaurant/chickfila/sandwich", "search"], ["/privacy", null]]) {
     assert.equal(getActiveNativeDestination(path), active);
   }
 });

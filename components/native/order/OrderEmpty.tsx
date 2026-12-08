@@ -27,7 +27,7 @@ export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderA
         </div>
         <h2 className="mt-3.5 font-heading text-[17px] font-bold leading-6 tracking-[-0.02em]">Build your next meal</h2>
         <p className={`mt-1.5 text-base leading-[22px] ${soft}`}>Add items from any restaurant and watch the macros add up as you go.</p>
-        <Link href="/restaurants" className={`mt-5 ${primaryButton}`}>Browse restaurants</Link>
+        <Link href="/search" className={`mt-5 ${primaryButton}`}>Browse restaurants</Link>
         <button type="button" onClick={onChooseMeal} className={`mt-2.5 h-[50px] rounded-2xl text-base ${softButton}`}>Choose a saved meal</button>
       </section>
       {orders.length ? (

@@ -16,7 +16,7 @@ export default function NativeRestaurantTopBar({ barRef, scrolled, name, logo }:
   const { guardNavigation } = useBuildInProgressGuard();
   const back = () => guardNavigation(() => {
     if (window.history.length > 1) router.back();
-    else router.replace("/restaurants");
+    else router.replace("/search");
   });
   const circle = scrolled
     ? "border border-transparent bg-slate-100 text-slate-900"

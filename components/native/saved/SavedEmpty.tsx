@@ -41,7 +41,7 @@ export default function SavedEmpty({ tab, restaurants }: { tab: SavedTab; restau
       </div>
       <h2 className="mt-[18px] font-heading text-[17px] font-bold leading-6 tracking-[-0.02em]">{copy.title}</h2>
       <p className={`mt-1.5 text-base leading-[22px] ${soft}`}>{copy.body}</p>
-      <Link href="/restaurants" className={`mt-5 ${primaryButton}`}>{copy.action}</Link>
+      <Link href="/search" className={`mt-5 ${primaryButton}`}>{copy.action}</Link>
     </div>
   );
 }

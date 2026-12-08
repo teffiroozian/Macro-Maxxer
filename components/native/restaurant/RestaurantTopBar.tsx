@@ -28,7 +28,7 @@ export default function RestaurantTopBar({ barRef, inputRef, searchButtonRef, na
   const { guardNavigation } = useBuildInProgressGuard();
   const back = () => guardNavigation(() => {
     if (window.history.length > 1) router.back();
-    else router.replace("/restaurants");
+    else router.replace("/search");
   });
   const solid = compact || searching;
   const circle = `pointer-events-auto flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full ${ease} focus-ring ${solid ? "text-slate-900 active:bg-slate-200/70 dark:text-slate-50 dark:active:bg-surface-hover" : "bg-[rgba(15,23,42,0.42)] text-white backdrop-blur-[12px]"}`;

@@ -9,7 +9,9 @@ import {
   type FullMenuMetric,
   type FullMenuNutritionFilters,
 } from "@/lib/native/fullMenu";
+import { nativeResultPresentation } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
+import type { ItemImagePresentation } from "@/types/menu";
 
 export type NativeSearchScope = "all" | "restaurants" | "menu-items";
 
@@ -18,6 +20,8 @@ export type SearchRanking = { metric: FullMenuMetric; direction: FullMenuDirecti
 
 // How many menu items the All view shows before "See all".
 export const ALL_SCOPE_ITEM_LIMIT = 5;
+// How many serving restaurants All shows when no restaurant name matches.
+export const ALL_SCOPE_RESTAURANT_LIMIT = 3;
 
 // First tap ranks by the metric's natural direction, the next tap flips it.
 export function nextRanking(current: SearchRanking, metric: FullMenuMetric): SearchRanking {
@@ -71,4 +75,29 @@ export function searchFilterChips(filters: FullMenuNutritionFilters): SearchFilt
   if (filters.proteinMin !== undefined) chips.push({ key: "proteinMin", label: `${filters.proteinMin}g+ protein` });
   if (filters.scoreMin !== undefined) chips.push({ key: "scoreMin", label: `${filters.scoreMin}+ Protein Score` });
   return chips;
+}
+
+export type ServingRestaurant = {
+  restaurant: ContentSearchResult["restaurant"];
+  count: number;
+  photos: { src: string; imagePresentation?: ItemImagePresentation }[];
+};
+
+// Restaurants with matching items, most matches first, for the Restaurants tab:
+// "chicken" names one restaurant but is served at many. Name matches are left out.
+export function restaurantsServing(results: ContentSearchResult[], nameMatchIds: string[]): ServingRestaurant[] {
+  const byId = new Map<string, ServingRestaurant>();
+  for (const result of results) {
+    const { restaurant } = result;
+    if (nameMatchIds.includes(restaurant.id)) continue;
+    const entry = byId.get(restaurant.id) ?? { restaurant, count: 0, photos: [] };
+    entry.count += 1;
+    const { image, imagePresentation } = nativeResultPresentation(result);
+    // Only real food photos: skip the app-logo fallback and repeats.
+    if (image && image !== "/logo.svg" && entry.photos.length < 2 && !entry.photos.some((photo) => photo.src === image)) {
+      entry.photos.push({ src: image, imagePresentation });
+    }
+    byId.set(restaurant.id, entry);
+  }
+  return [...byId.values()].sort((a, b) => b.count - a.count);
 }

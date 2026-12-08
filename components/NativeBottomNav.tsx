@@ -1,6 +1,6 @@
 "use client";
 
-import { Bookmark, Home, Search, Store } from "lucide-react";
+import { Bookmark, Home, Search } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
@@ -61,15 +61,12 @@ export default function NativeBottomNav() {
       inert={keyboardOpen}
       className={`native-bottom-nav fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
-      <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
+      <div className="glass-surface grid min-w-0 flex-1 grid-cols-3 gap-0.5 rounded-[31px] p-[5px]">
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search")}>
           <Search size={21} strokeWidth={2} aria-hidden="true" />
-        </NativeTab>
-        <NativeTab label="Restaurants" active={destination === "restaurants"} onClick={() => navigate("/restaurants")}>
-          <Store size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />

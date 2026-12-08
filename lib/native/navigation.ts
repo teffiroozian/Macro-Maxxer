@@ -8,10 +8,10 @@ export function getOrderCountDigit(count: number) {
 
 export function getActiveNativeDestination(pathname: string) {
   if (pathname === "/") return "home";
-  if (pathname === "/search") return "search";
+  // Restaurants live inside Search now, so a restaurant page keeps Search lit.
+  if (pathname === "/search" || pathname === "/restaurants" || pathname.startsWith("/restaurant/")) return "search";
   if (pathname === "/saved") return "saved";
   if (pathname === "/cart") return "order";
-  if (pathname === "/restaurants" || pathname.startsWith("/restaurant/")) return "restaurants";
   return null;
 }
 

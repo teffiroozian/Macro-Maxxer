@@ -1,7 +1,7 @@
 "use client";
-import { X } from "lucide-react";
+import { LayoutGrid, Rows3, X } from "lucide-react";
 import type { FullMenuNutritionFilters } from "@/lib/native/fullMenu";
-import { ALL_SCOPE_ITEM_LIMIT, rankingNote, searchFilterChips, type NativeSearchScope, type SearchRanking } from "@/lib/native/searchResults";
+import { ALL_SCOPE_ITEM_LIMIT, ALL_SCOPE_RESTAURANT_LIMIT, rankingNote, searchFilterChips, type NativeSearchScope, type SearchRanking, type ServingRestaurant } from "@/lib/native/searchResults";
 import { nativeResultCount, nativeResultKey } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
 import type { SearchIndexEntry } from "@/lib/search/searchIndex";
@@ -10,6 +10,7 @@ import type { SearchResult } from "@/types/search";
 import NativeMenuItemCard from "./search/NativeMenuItemCard";
 import NativeNoResults from "./search/NativeNoResults";
 import NativeRestaurantRow from "./search/NativeRestaurantRow";
+import NativeServingRow from "./search/NativeServingRow";
 import type { NativeMenuLayout } from "./search/NativeLayoutToggle";
 
 const TRY_ANOTHER = "Check the spelling or try a simpler word, like “salad” or “chicken”.";
@@ -32,13 +33,15 @@ function Skeleton({ layout, count }: { layout: NativeMenuLayout; count: number }
   );
 }
 
-export default function NativeSearchResults({ query, pending, loadingItems, scope, restaurants, items, totalItems, index, layout, ranking, filters, onFilters, onScope, onSelect, onBrowse, onClear }: {
+export default function NativeSearchResults({ query, pending, loadingItems, scope, restaurants, serving, items, totalItems, index, layout, ranking, filters, onFilters, onLayout, onScope, onSelect, onBrowse, onClear }: {
   query: string;
   // The menu item results have not caught up with the typed query yet.
   pending: boolean;
   loadingItems: boolean;
   scope: NativeSearchScope;
   restaurants: RestaurantIndexEntry[];
+  // Restaurants that have matching items, without the name matches.
+  serving: ServingRestaurant[];
   // Ranked and filtered for the Menu Items scope, plain relevance for All.
   items: ContentSearchResult[];
   totalItems: number;
@@ -47,6 +50,7 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
   ranking: SearchRanking;
   filters: FullMenuNutritionFilters;
   onFilters: (filters: FullMenuNutritionFilters) => void;
+  onLayout: (layout: NativeMenuLayout) => void;
   onScope: (scope: NativeSearchScope) => void;
   onSelect: (result: SearchResult) => void;
   onBrowse: () => void;
@@ -66,8 +70,26 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
     </ul>
   );
 
+  const servingCards = (list: ServingRestaurant[]) => (
+    <ul className="flex flex-col gap-2.5">
+      {list.map((entry) => <NativeServingRow key={entry.restaurant.id} serving={entry} query={shownQuery} onSelect={(selected) => onSelect({ kind: "restaurant", restaurant: selected })} />)}
+    </ul>
+  );
+  const heading = (title: string, detail?: string) => (
+    <div className="flex h-11 items-center justify-between gap-3 px-0.5">
+      <h2 className="min-w-0 truncate text-xl font-bold">{title}</h2>
+      {detail ? <span className="shrink-0 text-sm text-slate-500 dark:text-slate-400">{detail}</span> : null}
+    </div>
+  );
+
   if (scope === "restaurants") {
-    if (restaurants.length) return <><Status text={nativeResultCount(restaurants.length, "restaurants")} />{restaurantCards}</>;
+    if (restaurants.length || serving.length) return (
+      <>
+        <p aria-live="polite" className="sr-only">{nativeResultCount(restaurants.length + serving.length, "restaurants")}</p>
+        {restaurants.length ? <section className="mb-3.5">{heading("Name matches")}{restaurantCards}</section> : null}
+        {serving.length ? <section>{heading(`Serve “${shownQuery}”`, "most matches first")}{servingCards(serving)}</section> : null}
+      </>
+    );
     if (waiting) return <Status text="Searching…" />;
     return totalItems
       ? <NativeNoResults title={`No restaurants for “${shownQuery}”`} detail={instead(totalItems, "menu-items")} primary={{ label: "Show menu items", onClick: () => onScope("menu-items") }} secondary={browse} />
@@ -89,6 +111,9 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
           {chips.map((chip) => (
             <button key={chip.key} type="button" onClick={() => onFilters({ ...filters, [chip.key]: undefined })} aria-label={`Remove filter: ${chip.label}`} className="relative flex h-9 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-accent-soft px-3 text-sm font-semibold text-accent-strong before:absolute before:-inset-y-1 before:inset-x-0 focus-ring">{chip.label}<X size={13} strokeWidth={3} aria-hidden="true" /></button>
           ))}
+          <button type="button" onClick={() => onLayout(layout === "list" ? "grid" : "list")} aria-label={`Show as ${layout === "list" ? "grid" : "list"}`} className="-mr-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-600 active:bg-slate-900/[.06] dark:text-slate-300 dark:active:bg-surface-hover focus-ring">
+            {layout === "list" ? <LayoutGrid size={19} strokeWidth={2.2} aria-hidden="true" /> : <Rows3 size={19} strokeWidth={2.2} aria-hidden="true" />}
+          </button>
         </div>
         {items.length ? (
           <div className={`grid ${layout === "grid" ? "grid-cols-2 gap-3" : "grid-cols-1 gap-2.5"}`}>
@@ -99,19 +124,24 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
     );
   }
 
-  if (!restaurants.length && !totalItems) {
+  if (!restaurants.length && !serving.length && !totalItems) {
     return waiting
       ? <><Status text="Searching…" /><Skeleton layout="list" count={3} /></>
       : <NativeNoResults title={`No results for “${shownQuery}”`} detail={TRY_ANOTHER} primary={browse} secondary={clear} />;
   }
   const shown = items.slice(0, ALL_SCOPE_ITEM_LIMIT);
+  // Name matches show in full; without one, the restaurants that serve it stand in.
+  const shownRestaurants = restaurants.length || Math.min(serving.length, ALL_SCOPE_RESTAURANT_LIMIT);
   return (
     <>
       <p aria-live="polite" className="sr-only">{nativeResultCount(restaurants.length, "restaurants")}, {nativeResultCount(totalItems, "menu-items")}</p>
-      {restaurants.length ? (
+      {restaurants.length || serving.length ? (
         <section className="mb-3.5">
-          <h2 className="flex h-11 items-center px-0.5 text-xl font-bold">Restaurants</h2>
-          {restaurantCards}
+          <div className="flex h-11 items-center justify-between px-0.5">
+            <h2 className="text-xl font-bold">Restaurants</h2>
+            {restaurants.length + serving.length > shownRestaurants ? <button type="button" onClick={() => onScope("restaurants")} aria-label={`See all ${restaurants.length + serving.length} restaurants`} className="-mr-1 flex h-11 cursor-pointer items-center px-1.5 text-[15px] font-semibold text-accent-strong focus-ring">See all {restaurants.length + serving.length}</button> : null}
+          </div>
+          {restaurants.length ? restaurantCards : servingCards(serving.slice(0, ALL_SCOPE_RESTAURANT_LIMIT))}
         </section>
       ) : null}
       {totalItems || loadingItems ? (

@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
-import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useGlobalSearch } from "@/components/GlobalSearchContext";
 import { useDebouncedValue } from "@/hooks/useDebouncedValue";
 import { countNutritionFilters, type FullMenuNutritionFilters } from "@/lib/native/fullMenu";
-import { filterSearchResults, rankSearchResults, type NativeSearchScope, type SearchRanking } from "@/lib/native/searchResults";
+import { filterSearchResults, rankSearchResults, restaurantsServing, type NativeSearchScope, type SearchRanking } from "@/lib/native/searchResults";
+import type { NativeRestaurantSummary } from "@/lib/restaurants/useNativeRecentRestaurants";
 import { useGlobalSearchState } from "@/lib/search/useGlobalSearchState";
 import { useMenuItemSearch } from "@/lib/search/useMenuItemSearch";
 import { useRecentQueries } from "@/lib/search/useRecentQueries";
@@ -17,8 +17,8 @@ import type { SearchResult } from "@/types/search";
 import NativeFiltersSheet from "./restaurant/NativeFiltersSheet";
 import type { NativeMenuLayout } from "./search/NativeLayoutToggle";
 import NativeRecentQueries from "./search/NativeRecentQueries";
-import NativeSearchGuide from "./search/NativeSearchGuide";
-import NativeSearchMenuControls from "./search/NativeSearchMenuControls";
+import NativeRestaurantDirectory from "./restaurants/NativeRestaurantDirectory";
+import NativeSearchSortBar from "./search/NativeSearchSortBar";
 import NativeSearchScopeTabs from "./search/NativeSearchScopeTabs";
 import NativeSearchResults from "./NativeSearchResults";
 
@@ -33,11 +33,12 @@ let lastAppliedQueryParam: string | null = null;
 // results are computed in either.
 const sharedScope = (scope: NativeSearchScope) => (scope === "restaurants" ? "restaurants" : "menu-items");
 
-export default function NativeSearchPage() {
+// Search and the restaurant directory in one tab. With the field empty it is the
+// directory (favorites, recently visited, A to Z); tapping the field shows recent
+// searches; typing gives All, Restaurants and Items tabs with counts.
+export default function NativeSearchPage({ restaurants }: { restaurants: NativeRestaurantSummary[] }) {
   const state = useGlobalSearchState();
   const context = useGlobalSearch();
-  const router = useRouter();
-  const { guardNavigation } = useBuildInProgressGuard();
   const params = useSearchParams();
   const input = useRef<HTMLInputElement>(null);
   const filtersButton = useRef<HTMLButtonElement>(null);
@@ -111,6 +112,11 @@ export default function NativeSearchPage() {
   );
   const filterItems = useMemo(() => results.flatMap((result) => (result.kind === "menu-item" ? [result.item] : [])), [results]);
   const showControls = scope === "menu-items" && !state.isEmptyQuery && results.length > 0;
+  const serving = useMemo(
+    () => (state.isEmptyQuery ? [] : restaurantsServing(results, state.restaurantResults.map((r) => r.id))),
+    [results, state.isEmptyQuery, state.restaurantResults],
+  );
+  const counts = { restaurants: state.restaurantResults.length + serving.length, "menu-items": results.length };
 
   const search = (query: string) => {
     if (!query.trim()) setView(DEFAULT_VIEW);
@@ -121,6 +127,11 @@ export default function NativeSearchPage() {
     input.current?.focus({ preventScroll: true });
   };
   const cancel = () => {
+    search("");
+    input.current?.blur();
+  };
+  // "Browse restaurants" from an empty result: clear the field to show the directory.
+  const clearAndBrowse = () => {
     search("");
     input.current?.blur();
   };
@@ -145,7 +156,7 @@ export default function NativeSearchPage() {
     // while still using the shared handlers for navigation and previews.
     context.setQuery(query);
   };
-  const browse = () => guardNavigation(() => router.replace("/restaurants"));
+  const browse = clearAndBrowse;
 
   return (
     <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
@@ -159,16 +170,16 @@ export default function NativeSearchPage() {
           </label>
           {focused ? <button type="button" onMouseDown={event => event.preventDefault()} onClick={cancel} className="flex h-11 shrink-0 cursor-pointer items-center pl-3.5 text-base font-semibold text-accent-strong focus-ring">Cancel</button> : null}
         </div>
-        {state.isEmptyQuery ? null : <div className="px-[18px] pt-3"><NativeSearchScopeTabs scope={scope} onChange={next => setView({ ...view, scope: next })} /></div>}
-        {showControls ? <NativeSearchMenuControls ranking={ranking} layout={layout} filterCount={countNutritionFilters(filters)} filtersButtonRef={filtersButton} onRanking={next => setView({ ...view, ranking: next })} onLayout={changeLayout} onOpenFilters={() => setFiltersOpen(true)} /> : null}
+        {state.isEmptyQuery ? null : <div className="px-[18px] pt-3"><NativeSearchScopeTabs scope={scope} counts={pending || !searchIndex ? undefined : counts} onChange={next => setView({ ...view, scope: next })} /></div>}
+        {showControls ? <NativeSearchSortBar ranking={ranking} filterCount={countNutritionFilters(filters)} filtersButtonRef={filtersButton} onRanking={next => setView({ ...view, ranking: next })} onOpenFilters={() => setFiltersOpen(true)} /> : null}
       </div>
       {state.isEmptyQuery ? (
-        <div className="px-[18px] pt-2">
-          {recents.length ? <NativeRecentQueries queries={recents} onSelect={rerun} onRemove={removeQuery} onClear={clearQueries} /> : <NativeSearchGuide />}
-        </div>
+        focused && recents.length ? (
+          <div className="px-[18px] pt-2"><NativeRecentQueries queries={recents} onSelect={rerun} onRemove={removeQuery} onClear={clearQueries} /></div>
+        ) : <NativeRestaurantDirectory restaurants={restaurants} />
       ) : (
         <div id="native-search-results" role="tabpanel" aria-labelledby={`native-scope-${scope}`} className="px-[18px]">
-          <NativeSearchResults query={state.query} pending={pending} loadingItems={!searchIndex} scope={scope} restaurants={state.restaurantResults} items={items} totalItems={results.length} index={searchIndex} layout={layout} ranking={ranking} filters={filters} onFilters={next => setView({ ...view, filters: next })} onScope={next => setView({ ...view, scope: next })} onSelect={select} onBrowse={browse} onClear={clear} />
+          <NativeSearchResults query={state.query} pending={pending} loadingItems={!searchIndex} scope={scope} restaurants={state.restaurantResults} serving={serving} items={items} totalItems={results.length} index={searchIndex} layout={layout} ranking={ranking} filters={filters} onFilters={next => setView({ ...view, filters: next })} onLayout={changeLayout} onScope={next => setView({ ...view, scope: next })} onSelect={select} onBrowse={browse} onClear={clear} />
         </div>
       )}
       {filtersOpen ? (

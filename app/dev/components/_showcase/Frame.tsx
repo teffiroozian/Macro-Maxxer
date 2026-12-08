@@ -62,7 +62,7 @@ const SCENES: Record<string, Scene> = {
   home: { render: (fx) => <NativeHomePage restaurants={fx.restaurants} /> },
   restaurants: { render: (fx) => <NativeRestaurantsPage restaurants={[fx.cfa, fx.mcd, fx.sbux].map((r) => ({ id: r.id, name: r.name, logo: r.logo, itemCount: r.menuItemCount ?? 0 }))} /> },
   saved: { render: () => <NativeSavedPage /> },
-  search: { render: () => <NativeSearchPage /> },
+  search: { render: (fx) => <NativeSearchPage restaurants={[fx.cfa, fx.mcd, fx.sbux].map((r) => ({ id: r.id, name: r.name, logo: r.logo, itemCount: r.menuItemCount ?? 0 }))} /> },
   cart: { render: cartPage },
   restaurant: { render: (fx) => <RestaurantPageContent restaurantData={fx.cfa} /> },
   "restaurant-scrolled": { render: (fx) => <RestaurantPageContent restaurantData={fx.cfa} />, run: async () => { await wait(900); window.scrollTo({ top: 420 }); } },
