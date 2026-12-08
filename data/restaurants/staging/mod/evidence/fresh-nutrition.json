@@ -1,0 +1,4501 @@
+{
+ "url": "https://modpizza.com/mod-fresh-nutrition/",
+ "retrievedAt": "2026-12-08T22:25:44.715Z",
+ "updated": "July 31, 2023",
+ "sections": [
+  {
+   "title": "Crust",
+   "rows": [
+    {
+     "name": "small (thin 6-inch)",
+     "values": {
+      "calories": {
+       "raw": "200",
+       "value": 200
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "regular (thin 11-inch)",
+     "values": {
+      "calories": {
+       "raw": "467",
+       "value": 467
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "thick crust (11-inch)",
+     "values": {
+      "calories": {
+       "raw": "933",
+       "value": 933
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cauliflower crust",
+     "values": {
+      "calories": {
+       "raw": "520",
+       "value": 520
+      },
+      "caloriesFromFat": {
+       "raw": "130",
+       "value": 130
+      },
+      "totalFat": {
+       "raw": "14",
+       "value": 14
+      },
+      "satFat": {
+       "raw": "9",
+       "value": 9
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "50",
+       "value": 50
+      },
+      "sodium": {
+       "raw": "1100",
+       "value": 1100
+      },
+      "carbs": {
+       "raw": "87",
+       "value": 87
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "6",
+       "value": 6
+      },
+      "protein": {
+       "raw": "18",
+       "value": 18
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "gluten-friendly*",
+     "values": {
+      "calories": {
+       "raw": "650",
+       "value": 650
+      },
+      "caloriesFromFat": {
+       "raw": "60",
+       "value": 60
+      },
+      "totalFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "850",
+       "value": 850
+      },
+      "carbs": {
+       "raw": "156",
+       "value": 156
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "17",
+       "value": 17
+      },
+      "protein": {
+       "raw": "6",
+       "value": 6
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Sauce",
+   "rows": [
+    {
+     "name": "balsamic fig glaze",
+     "values": {
+      "calories": {
+       "raw": "30",
+       "value": 30
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "95",
+       "value": 95
+      },
+      "carbs": {
+       "raw": "8",
+       "value": 8
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "7",
+       "value": 7
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "BBQ sauce",
+     "values": {
+      "calories": {
+       "raw": "30",
+       "value": 30
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "110",
+       "value": 110
+      },
+      "carbs": {
+       "raw": "8",
+       "value": 8
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "8",
+       "value": 8
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "creamy alfredo sauce",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "totalFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "2",
+       "value": 2
+      },
+      "sodium": {
+       "raw": "105",
+       "value": 105
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "Frank's Redhot Buffalo Sauce",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "460",
+       "value": 460
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "garlic rub",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "Mike’s Hot Honey",
+     "values": {
+      "calories": {
+       "raw": "70",
+       "value": 70
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "18",
+       "value": 18
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "14",
+       "value": 14
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "olive oil",
+     "values": {
+      "calories": {
+       "raw": "120",
+       "value": 120
+      },
+      "caloriesFromFat": {
+       "raw": "120",
+       "value": 120
+      },
+      "totalFat": {
+       "raw": "14",
+       "value": 14
+      },
+      "satFat": {
+       "raw": "2",
+       "value": 2
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "pesto",
+     "values": {
+      "calories": {
+       "raw": "45",
+       "value": 45
+      },
+      "caloriesFromFat": {
+       "raw": "80",
+       "value": 80
+      },
+      "totalFat": {
+       "raw": "4.5",
+       "value": 4.5
+      },
+      "satFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "3",
+       "value": 3
+      },
+      "sodium": {
+       "raw": "95",
+       "value": 95
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "ranch",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "50",
+       "value": 50
+      },
+      "totalFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "2",
+       "value": 2
+      },
+      "sodium": {
+       "raw": "75",
+       "value": 75
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "spicy tomato sauce",
+     "values": {
+      "calories": {
+       "raw": "12",
+       "value": 12
+      },
+      "caloriesFromFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "totalFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "58",
+       "value": 58
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "sriracha",
+     "values": {
+      "calories": {
+       "raw": "25",
+       "value": 25
+      },
+      "caloriesFromFat": {
+       "raw": "25",
+       "value": 25
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "320",
+       "value": 320
+      },
+      "carbs": {
+       "raw": "5",
+       "value": 5
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "5",
+       "value": 5
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "sriracha ranch",
+     "values": {
+      "calories": {
+       "raw": "35",
+       "value": 35
+      },
+      "caloriesFromFat": {
+       "raw": "25",
+       "value": 25
+      },
+      "totalFat": {
+       "raw": "3",
+       "value": 3
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "120",
+       "value": 120
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "tomato sauce",
+     "values": {
+      "calories": {
+       "raw": "5",
+       "value": 5
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "80",
+       "value": 80
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "butter flavored spread",
+     "values": {
+      "calories": {
+       "raw": "243",
+       "value": 243
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Cheese",
+   "rows": [
+    {
+     "name": "asiago",
+     "values": {
+      "calories": {
+       "raw": "110",
+       "value": 110
+      },
+      "caloriesFromFat": {
+       "raw": "70",
+       "value": 70
+      },
+      "totalFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "240",
+       "value": 240
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "8",
+       "value": 8
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cheddar",
+     "values": {
+      "calories": {
+       "raw": "110",
+       "value": 110
+      },
+      "caloriesFromFat": {
+       "raw": "80",
+       "value": 80
+      },
+      "totalFat": {
+       "raw": "9",
+       "value": 9
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "30",
+       "value": 30
+      },
+      "sodium": {
+       "raw": "190",
+       "value": 190
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "6",
+       "value": 6
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "feta",
+     "values": {
+      "calories": {
+       "raw": "70",
+       "value": 70
+      },
+      "caloriesFromFat": {
+       "raw": "50",
+       "value": 50
+      },
+      "totalFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "satFat": {
+       "raw": "3.5",
+       "value": 3.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "20",
+       "value": 20
+      },
+      "sodium": {
+       "raw": "330",
+       "value": 330
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "5",
+       "value": 5
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "gorgonzola",
+     "values": {
+      "calories": {
+       "raw": "100",
+       "value": 100
+      },
+      "caloriesFromFat": {
+       "raw": "70",
+       "value": 70
+      },
+      "totalFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "30",
+       "value": 30
+      },
+      "sodium": {
+       "raw": "380",
+       "value": 380
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "6",
+       "value": 6
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mozzarella",
+     "values": {
+      "calories": {
+       "raw": "90",
+       "value": 90
+      },
+      "caloriesFromFat": {
+       "raw": "60",
+       "value": 60
+      },
+      "totalFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "200",
+       "value": 200
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "7",
+       "value": 7
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "parmesan",
+     "values": {
+      "calories": {
+       "raw": "130",
+       "value": 130
+      },
+      "caloriesFromFat": {
+       "raw": "80",
+       "value": 80
+      },
+      "totalFat": {
+       "raw": "9",
+       "value": 9
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "30",
+       "value": 30
+      },
+      "sodium": {
+       "raw": "540",
+       "value": 540
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "10",
+       "value": 10
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "plant-based cheese",
+     "values": {
+      "calories": {
+       "raw": "80",
+       "value": 80
+      },
+      "caloriesFromFat": {
+       "raw": "45",
+       "value": 45
+      },
+      "totalFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "satFat": {
+       "raw": "2.5",
+       "value": 2.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "220",
+       "value": 220
+      },
+      "carbs": {
+       "raw": "8",
+       "value": 8
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "ricotta",
+     "values": {
+      "calories": {
+       "raw": "100",
+       "value": 100
+      },
+      "caloriesFromFat": {
+       "raw": "55",
+       "value": 55
+      },
+      "totalFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "satFat": {
+       "raw": "4.5",
+       "value": 4.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "35",
+       "value": 35
+      },
+      "sodium": {
+       "raw": "95",
+       "value": 95
+      },
+      "carbs": {
+       "raw": "4",
+       "value": 4
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "4",
+       "value": 4
+      },
+      "protein": {
+       "raw": "5",
+       "value": 5
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Meat",
+   "rows": [
+    {
+     "name": "anchovies",
+     "values": {
+      "calories": {
+       "raw": "30",
+       "value": 30
+      },
+      "caloriesFromFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "totalFat": {
+       "raw": "1.5",
+       "value": 1.5
+      },
+      "satFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "11",
+       "value": 11
+      },
+      "sodium": {
+       "raw": "790",
+       "value": 790
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "4",
+       "value": 4
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "bacon",
+     "values": {
+      "calories": {
+       "raw": "140",
+       "value": 140
+      },
+      "caloriesFromFat": {
+       "raw": "100",
+       "value": 100
+      },
+      "totalFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "550",
+       "value": 550
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "7",
+       "value": 7
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "canadian bacon",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "totalFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "480",
+       "value": 480
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "9",
+       "value": 9
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "grilled chicken",
+     "values": {
+      "calories": {
+       "raw": "70",
+       "value": 70
+      },
+      "caloriesFromFat": {
+       "raw": "20",
+       "value": 20
+      },
+      "totalFat": {
+       "raw": "2.5",
+       "value": 2.5
+      },
+      "satFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "35",
+       "value": 35
+      },
+      "sodium": {
+       "raw": "260",
+       "value": 260
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "12",
+       "value": 12
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "ground beef",
+     "values": {
+      "calories": {
+       "raw": "210",
+       "value": 210
+      },
+      "caloriesFromFat": {
+       "raw": "140",
+       "value": 140
+      },
+      "totalFat": {
+       "raw": "15",
+       "value": 15
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "45",
+       "value": 45
+      },
+      "sodium": {
+       "raw": "790",
+       "value": 790
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "18",
+       "value": 18
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mild Italian sausage",
+     "values": {
+      "calories": {
+       "raw": "240",
+       "value": 240
+      },
+      "caloriesFromFat": {
+       "raw": "180",
+       "value": 180
+      },
+      "totalFat": {
+       "raw": "20",
+       "value": 20
+      },
+      "satFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "45",
+       "value": 45
+      },
+      "sodium": {
+       "raw": "300",
+       "value": 300
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "13",
+       "value": 13
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "pepperoni",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "40",
+       "value": 40
+      },
+      "totalFat": {
+       "raw": "4.5",
+       "value": 4.5
+      },
+      "satFat": {
+       "raw": "1.5",
+       "value": 1.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "10",
+       "value": 10
+      },
+      "sodium": {
+       "raw": "180",
+       "value": 180
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "2",
+       "value": 2
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "plant-based Italian sausage",
+     "values": {
+      "calories": {
+       "raw": "90",
+       "value": 90
+      },
+      "caloriesFromFat": {
+       "raw": "60",
+       "value": 60
+      },
+      "totalFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "220",
+       "value": 220
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "6",
+       "value": 6
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "salami",
+     "values": {
+      "calories": {
+       "raw": "90",
+       "value": 90
+      },
+      "caloriesFromFat": {
+       "raw": "70",
+       "value": 70
+      },
+      "totalFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "satFat": {
+       "raw": "3",
+       "value": 3
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "340",
+       "value": 340
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "5",
+       "value": 5
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "spicy chicken sausage",
+     "values": {
+      "calories": {
+       "raw": "90",
+       "value": 90
+      },
+      "caloriesFromFat": {
+       "raw": "45",
+       "value": 45
+      },
+      "totalFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "satFat": {
+       "raw": "1.5",
+       "value": 1.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "50",
+       "value": 50
+      },
+      "sodium": {
+       "raw": "610",
+       "value": 610
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "11",
+       "value": 11
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Veggies & Good Stuff",
+   "rows": [
+    {
+     "name": "artichokes",
+     "values": {
+      "calories": {
+       "raw": "30",
+       "value": 30
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "150",
+       "value": 150
+      },
+      "carbs": {
+       "raw": "8",
+       "value": 8
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "2",
+       "value": 2
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "arugula",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "basil",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "black olives",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "45",
+       "value": 45
+      },
+      "totalFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "250",
+       "value": 250
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "broccoli – roasted",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "95",
+       "value": 95
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cilantro",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "croutons",
+     "values": {
+      "calories": {
+       "raw": "120",
+       "value": 120
+      },
+      "caloriesFromFat": {
+       "raw": "20",
+       "value": 20
+      },
+      "totalFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "80",
+       "value": 80
+      },
+      "carbs": {
+       "raw": "16",
+       "value": 16
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "chickpeas",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "120",
+       "value": 120
+      },
+      "carbs": {
+       "raw": "9",
+       "value": 9
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "3",
+       "value": 3
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "chopped garlic",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "corn – roasted",
+     "values": {
+      "calories": {
+       "raw": "45",
+       "value": 45
+      },
+      "caloriesFromFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "totalFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "170",
+       "value": 170
+      },
+      "carbs": {
+       "raw": "8",
+       "value": 8
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "crushed red pepper flakes",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cucumbers",
+     "values": {
+      "calories": {
+       "raw": "10",
+       "value": 10
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "jalapenos",
+     "values": {
+      "calories": {
+       "raw": "5",
+       "value": 5
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "680",
+       "value": 680
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "green bell peppers",
+     "values": {
+      "calories": {
+       "raw": "5",
+       "value": 5
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "2",
+       "value": 2
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mama lil's sweet hot peppas",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "70",
+       "value": 70
+      },
+      "carbs": {
+       "raw": "10",
+       "value": 10
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "8",
+       "value": 8
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mixed spring greens",
+     "values": {
+      "calories": {
+       "raw": "5",
+       "value": 5
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mushrooms",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "oregano",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "pineapple",
+     "values": {
+      "calories": {
+       "raw": "40",
+       "value": 40
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "5",
+       "value": 5
+      },
+      "carbs": {
+       "raw": "10",
+       "value": 10
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "9",
+       "value": 9
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "red onion",
+     "values": {
+      "calories": {
+       "raw": "10",
+       "value": 10
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "red peppers – roasted",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "150",
+       "value": 150
+      },
+      "carbs": {
+       "raw": "3",
+       "value": 3
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "roasted garlic",
+     "values": {
+      "calories": {
+       "raw": "60",
+       "value": 60
+      },
+      "caloriesFromFat": {
+       "raw": "15",
+       "value": 15
+      },
+      "totalFat": {
+       "raw": "1.5",
+       "value": 1.5
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "160",
+       "value": 160
+      },
+      "carbs": {
+       "raw": "11",
+       "value": 11
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "2",
+       "value": 2
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "romaine",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "rosemary – fresh chopped",
+     "values": {
+      "calories": {
+       "raw": "10",
+       "value": 10
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "sea salt",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "1600",
+       "value": 1600
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "pepper",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "1040",
+       "value": 1040
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "spinach",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": "–"
+      },
+      "totalFat": {
+       "raw": "–"
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "5",
+       "value": 5
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "tomatoes",
+     "values": {
+      "calories": {
+       "raw": "20",
+       "value": 20
+      },
+      "caloriesFromFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "–"
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "5",
+       "value": 5
+      },
+      "carbs": {
+       "raw": "4",
+       "value": 4
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Salad",
+   "rows": [
+    {
+     "name": "Small",
+     "values": {
+      "calories": {
+       "raw": "163",
+       "value": 163
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "Regular",
+     "values": {
+      "calories": {
+       "raw": "385",
+       "value": 385
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "Large (Serves 2)",
+     "values": {
+      "calories": {
+       "raw": "460",
+       "value": 460
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "",
+     "values": {
+      "calories": {
+       "raw": "375",
+       "value": 375
+      },
+      "caloriesFromFat": {
+       "raw": "310",
+       "value": 310
+      },
+      "totalFat": {
+       "raw": "36",
+       "value": 36
+      },
+      "satFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "1130",
+       "value": 1130
+      },
+      "carbs": {
+       "raw": "23",
+       "value": 23
+      },
+      "fiber": {
+       "raw": "5",
+       "value": 5
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "20",
+       "value": 20
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "",
+     "values": {
+      "calories": {
+       "raw": "125",
+       "value": 125
+      },
+      "caloriesFromFat": {
+       "raw": "100",
+       "value": 100
+      },
+      "totalFat": {
+       "raw": "12",
+       "value": 12
+      },
+      "satFat": {
+       "raw": "1.5",
+       "value": 1.5
+      },
+      "transFat": {
+       "raw": "–"
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "210",
+       "value": 210
+      },
+      "carbs": {
+       "raw": "14",
+       "value": 14
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "10",
+       "value": 10
+      },
+      "protein": {
+       "raw": "2",
+       "value": 2
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "",
+     "values": {
+      "calories": {
+       "raw": "428",
+       "value": 428
+      },
+      "caloriesFromFat": {
+       "raw": "460",
+       "value": 460
+      },
+      "totalFat": {
+       "raw": "52",
+       "value": 52
+      },
+      "satFat": {
+       "raw": "16",
+       "value": 16
+      },
+      "transFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "cholesterol": {
+       "raw": "75",
+       "value": 75
+      },
+      "sodium": {
+       "raw": "1530",
+       "value": 1530
+      },
+      "carbs": {
+       "raw": "28",
+       "value": 28
+      },
+      "fiber": {
+       "raw": "5",
+       "value": 5
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "26",
+       "value": 26
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Salad Dressing",
+   "rows": [
+    {
+     "name": "balsamic vinaigrette",
+     "values": {
+      "calories": {
+       "raw": "55",
+       "value": 55
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "caesar dressing",
+     "values": {
+      "calories": {
+       "raw": "100",
+       "value": 100
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "champagne vinaigrette",
+     "values": {
+      "calories": {
+       "raw": "67",
+       "value": 67
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "oil and vinegar",
+     "values": {
+      "calories": {
+       "raw": "60",
+       "value": 60
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "red wine vinegar",
+     "values": {
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "More Stuff",
+   "rows": [
+    {
+     "name": "cheesy garlic bread",
+     "values": {
+      "calories": {
+       "raw": "1340",
+       "value": 1340
+      },
+      "caloriesFromFat": {
+       "raw": "380",
+       "value": 380
+      },
+      "totalFat": {
+       "raw": "43",
+       "value": 43
+      },
+      "satFat": {
+       "raw": "15",
+       "value": 15
+      },
+      "transFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "cholesterol": {
+       "raw": "60",
+       "value": 60
+      },
+      "sodium": {
+       "raw": "3230",
+       "value": 3230
+      },
+      "carbs": {
+       "raw": "179",
+       "value": 179
+      },
+      "fiber": {
+       "raw": "7",
+       "value": 7
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "50",
+       "value": 50
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Beverage",
+   "rows": [
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "80 / 120"
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "250 / 380"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "0 / 0"
+      },
+      "carbs": {
+       "raw": "67 / 100"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "61 / 92"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "320 / 480"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / -"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "0 / 0"
+      },
+      "carbs": {
+       "raw": "83 / 123"
+      },
+      "fiber": {
+       "raw": "2 / 3"
+      },
+      "sugars": {
+       "raw": "77 / 115"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "200 / 300"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "60 / 90"
+      },
+      "carbs": {
+       "raw": "54 / 81"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "54 / 81"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "0 / 0"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "55 / 85"
+      },
+      "carbs": {
+       "raw": "0 / 0"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "0 / 0"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "200 / 300"
+      },
+      "caloriesFromFat": {
+       "raw": "0 / 0"
+      },
+      "totalFat": {
+       "raw": "0 / 0"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "45 / 65"
+      },
+      "carbs": {
+       "raw": "50 / 75"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "44 / 66"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "220 / 320"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "90 / 140"
+      },
+      "carbs": {
+       "raw": "60 / 90"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "59 / 89"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "220 / 320"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "70 / 110"
+      },
+      "carbs": {
+       "raw": "59 / 89"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "59 / 89"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "110 / 160"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "200 / 300"
+      },
+      "carbs": {
+       "raw": "28 / 42"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "28 / 42"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "0 / 0"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "55 / 85"
+      },
+      "carbs": {
+       "raw": "0 / 0"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "0 / 0"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "(16 fl oz / 24 fl oz)",
+     "values": {
+      "calories": {
+       "raw": "190 / 290"
+      },
+      "caloriesFromFat": {
+       "raw": "– / –"
+      },
+      "totalFat": {
+       "raw": "– / –"
+      },
+      "satFat": {
+       "raw": "– / –"
+      },
+      "transFat": {
+       "raw": "– / –"
+      },
+      "cholesterol": {
+       "raw": "0 / 0"
+      },
+      "sodium": {
+       "raw": "60 / 90"
+      },
+      "carbs": {
+       "raw": "52 / 78"
+      },
+      "fiber": {
+       "raw": "0 / 0"
+      },
+      "sugars": {
+       "raw": "51 / 77"
+      },
+      "protein": {
+       "raw": "0 / 0"
+      }
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "title": "Desserts",
+   "rows": [
+    {
+     "name": "no name cake",
+     "values": {
+      "calories": {
+       "raw": "290",
+       "value": 290
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "strawberry lemonade no name cake (limited edition)",
+     "values": {
+      "calories": {
+       "raw": "330",
+       "value": 330
+      },
+      "caloriesFromFat": {
+       "raw": "145",
+       "value": 145
+      },
+      "totalFat": {
+       "raw": "17",
+       "value": 17
+      },
+      "satFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "15",
+       "value": 15
+      },
+      "sodium": {
+       "raw": "220",
+       "value": 220
+      },
+      "carbs": {
+       "raw": "41",
+       "value": 41
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "33",
+       "value": 33
+      },
+      "protein": {
+       "raw": "3",
+       "value": 3
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "mega cookie",
+     "values": {
+      "calories": {
+       "raw": "1610",
+       "value": 1610
+      },
+      "caloriesFromFat": {
+       "raw": "708",
+       "value": 708
+      },
+      "totalFat": {
+       "raw": "79",
+       "value": 79
+      },
+      "satFat": {
+       "raw": "40",
+       "value": 40
+      },
+      "transFat": {
+       "raw": "0.5",
+       "value": 0.5
+      },
+      "cholesterol": {
+       "raw": "80",
+       "value": 80
+      },
+      "sodium": {
+       "raw": "890",
+       "value": 890
+      },
+      "carbs": {
+       "raw": "190",
+       "value": 190
+      },
+      "fiber": {
+       "raw": "7",
+       "value": 7
+      },
+      "sugars": {
+       "raw": "147",
+       "value": 147
+      },
+      "protein": {
+       "raw": "19",
+       "value": 19
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cinnaMOD",
+     "values": {
+      "calories": {
+       "raw": "1182",
+       "value": 1182
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cake pop - pink vanilla",
+     "values": {
+      "calories": {
+       "raw": "140",
+       "value": 140
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cake pop - pumpkin spice",
+     "values": {
+      "calories": {
+       "raw": "140",
+       "value": 140
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "sea salt caramel sauce",
+     "values": {
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "cinnamon",
+     "values": {
+      "calories": {
+       "raw": "20",
+       "value": 20
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "vanilla icing",
+     "values": {
+      "calories": {
+       "raw": "80",
+       "value": 80
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    },
+    {
+     "name": "sugar",
+     "values": {
+      "calories": {
+       "raw": "15",
+       "value": 15
+      },
+      "caloriesFromFat": {
+       "raw": ""
+      },
+      "totalFat": {
+       "raw": ""
+      },
+      "satFat": {
+       "raw": ""
+      },
+      "transFat": {
+       "raw": ""
+      },
+      "cholesterol": {
+       "raw": ""
+      },
+      "sodium": {
+       "raw": ""
+      },
+      "carbs": {
+       "raw": ""
+      },
+      "fiber": {
+       "raw": ""
+      },
+      "sugars": {
+       "raw": ""
+      },
+      "protein": {
+       "raw": ""
+      }
+     },
+     "allergens": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "mod",
+ "name": "MOD Pizza",
+ "brand": {
+  "logo": {
+   "sourceUrl": "https://modpizza.com/menu/",
+   "assetUrl": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+   "sourceLocator": "Header logo on modpizza.com (mod_logo_v4.svg, 201 × 36 SVG: red shield and MOD PIZZA wordmark)",
+   "retrievedAt": "2026-12-08"
+  },
+  "coverColor": {
+   "hex": "#8B0E04",
+   "source": "mod_logo_v4.svg shield fill (.st0 fill #8b0e04), also modpizza.com CSS --mp-red, read 2026-12-08"
+  }
+ },
+ "app": {
+  "brand": "MOD Pizza",
+  "storeUrl": "https://orders.modpizza.com/store/4080",
+  "storeLabel": "MOD Pizza ordering site, stores 4080 (Hamburg, Lexington KY) and 4168 (Mobile AL)",
+  "nutritionPage": "https://modpizza.com/nutrition/",
+  "categoryOrder": [
+   "Pizza",
+   "Salads",
+   "Sides",
+   "Kids Meal",
+   "Desserts",
+   "Drinks",
+   "Extras"
+  ],
+  "ingredientEdits": true,
+  "showPartial": true
+ },
+ "evidence": {
+  "table": "evidence/nutrition-table.json",
+  "archive": "evidence/nutrition-2025.json",
+  "fresh": "evidence/fresh-nutrition.json",
+  "store": "evidence/ordering-4080.json",
+  "store2": "evidence/ordering-4168.json"
+ },
+ "sourceRule": "Calories: MOD's current numbers (the ordering site's per-size amounts, and the August 2026 nutrition table for whole items). Protein, carbs, fat and the rest: MOD's own last full panels, the nutrition page as it stood until mid 2026 ('Updated August 22, 2025', saved by the Internet Archive), then the MOD Fresh Nutrition page (July 31, 2023, still live). A part's panel is MOD's per-serving panel scaled to the part's current calories. A dash in MOD's fat column counts as 0 when protein and carbs already account for the calories; otherwise it stays blank.",
+ "crusts": {
+  "Small (6\" thin crust)": {
+   "label": "Small 6\" Thin",
+   "macros": "archive|Crust|Mini (6” thin crust)",
+   "table": "Crust|small (thin 6-inch)",
+   "slices": 4
+  },
+  "Regular (11\" thin crust)": {
+   "label": "Regular 11\" Thin",
+   "macros": "archive|Crust|MOD (11” thin crust)",
+   "table": "Crust|regular (thin 11-inch)",
+   "slices": 8
+  },
+  "Extra Thick Crust (11\" Alternative Crust)": {
+   "label": "Extra Thick 11\"",
+   "macros": "archive|Crust|Mega Thick Crust (11\")",
+   "table": "Crust|thick crust (11-inch)",
+   "slices": 8
+  },
+  "Cauliflower Crust (11\" Alternative Crust)": {
+   "label": "Cauliflower 11\"",
+   "macros": "fresh|Crust|cauliflower crust",
+   "table": "Crust|cauliflower crust",
+   "slices": 8
+  },
+  "Gluten-Friendly (11\" Alternative Crust)": {
+   "label": "Gluten-Friendly 11\"",
+   "macros": "fresh|Crust|gluten-friendly*",
+   "table": "Crust|gluten-friendly*",
+   "slices": 8
+  }
+ },
+ "defaultCrust": "Regular (11\" thin crust)",
+ "crustEstimateNote": "Estimated: MOD's current calories for this crust, with protein, carbs and fat from MOD's 2025 panel scaled to them.",
+ "parts": {
+  "Tomato Sauce": "archive|Sauce|signature tomato sauce",
+  "Tomato Sauce Dollops": "archive|Finishing Sauce|tomato sauce dollops",
+  "BBQ Sauce": "archive|Sauce|sweet bbq sauce",
+  "BBQ Sauce Base": "archive|Sauce|sweet bbq sauce",
+  "BBQ Swirl": "archive|Finishing Sauce|sweet bbq swirl",
+  "Creamy Alfredo": "archive|Sauce|creamy alfredo sauce",
+  "Buffalo Sauce": "archive|Finishing Sauce|hot buffalo sauce",
+  "Frank’s RedHot Buffalo Sauce": "archive|Finishing Sauce|hot buffalo sauce",
+  "Buffalo Sauce Drizzle": "archive|Finishing Sauce|hot buffalo sauce",
+  "Garlic Rub": "archive|Sauce|garlic rub",
+  "Olive Oil": "archive|Sauce|extra virgin olive oil",
+  "Olive Oil Drizzle": "archive|Sauce|extra virgin olive oil",
+  "Pesto": "archive|Sauce|garlic pesto",
+  "Spicy Tomato Sauce": "archive|Sauce|spicy Calabrian chili tomato sauce",
+  "Balsamic Fig Glaze": "archive|Finishing Sauce|balsamic fig glaze",
+  "Mike's Hot Honey": "archive|Finishing Sauce|Mike’s Hot Honey",
+  "Ranch": "archive|Finishing Sauce|ranch finish",
+  "Sriracha": "fresh|Sauce|sriracha",
+  "Sriracha Ranch": "archive|Finishing Sauce|sriracha ranch",
+  "Asiago": "archive|Cheese|asiago",
+  "Cheddar": "archive|Cheese|cheddar",
+  "Feta": "archive|Cheese|feta",
+  "Gorgonzola": "archive|Cheese|gorgonzola",
+  "Mozzarella": "archive|Cheese|mozzarella",
+  "Parmesan": "archive|Cheese|parmesan",
+  "Plant-Based Cheese": "archive|Cheese|plant-based cheese",
+  "Plant-Based": "archive|Cheese|plant-based cheese",
+  "Ricotta": "archive|Cheese|ricotta",
+  "Anchovies": "archive|Meat|anchovies (6 fillets)",
+  "Bacon": "archive|Meat|crispy bacon",
+  "Canadian Bacon": "archive|Meat|canadian bacon (5 slices)",
+  "Grilled Chicken": "archive|Meat|grilled chicken",
+  "Ground Beef": "archive|Meat|seasoned ground beef",
+  "Mild Italian Sausage": "archive|Meat|mild Italian sausage",
+  "Pepperoni": "archive|Meat|pepperoni (5 slices)",
+  "Plant-Based Italian Sausage": "archive|Meat|plant-based Italian sausage",
+  "Salami": "archive|Meat|salami (5 slices)",
+  "Spicy Chicken Sausage": "archive|Meat|spicy chicken sausage",
+  "Beef with Peppers and Onions": null,
+  "Artichokes": "archive|Veggies & Good Stuff|artichokes",
+  "Arugula": "archive|Veggies & Good Stuff|arugula",
+  "Banana Peppers": "archive|Veggies & Good Stuff|banana peppers (limited locations)",
+  "Basil": "archive|Veggies & Good Stuff|basil – fresh chopped",
+  "Black Olives": "archive|Veggies & Good Stuff|black olives",
+  "Broccoli - Roasted": "archive|Veggies & Good Stuff|broccoli – roasted",
+  "Chickpeas": "archive|Veggies & Good Stuff|chickpeas",
+  "Cilantro": "archive|Veggies & Good Stuff|cilantro",
+  "Corn - Roasted": "archive|Veggies & Good Stuff|corn – roasted",
+  "Croutons": "fresh|Veggies & Good Stuff|croutons",
+  "Crushed Red Pepper Flakes": "seasoning",
+  "Crushed Red Pepper Chili Flakes": "seasoning",
+  "Cucumbers - Diced": "archive|Veggies & Good Stuff|cucumbers",
+  "Garlic - Chopped": "archive|Veggies & Good Stuff|garlic – chopped (per tbsp)",
+  "Garlic - Roasted": "archive|Veggies & Good Stuff|garlic – roasted",
+  "Green Bell Peppers": "archive|Veggies & Good Stuff|green bell peppers",
+  "Jalapenos": "archive|Veggies & Good Stuff|jalapenos",
+  "Mama Lil's Sweet Hot Peppas": "archive|Veggies & Good Stuff|mama lil's sweet hot peppas",
+  "Mama Lils Sweet Hot Peppas": "archive|Veggies & Good Stuff|mama lil's sweet hot peppas",
+  "Mixed Spring Greens": "archive|Veggies & Good Stuff|mixed spring greens",
+  "Mushrooms": "archive|Veggies & Good Stuff|mushrooms",
+  "Oregano": "archive|Veggies & Good Stuff|oregano (per tsp)",
+  "Pineapple": "archive|Veggies & Good Stuff|pineapple",
+  "Red Onion": "archive|Veggies & Good Stuff|red onion",
+  "Red Onions": "archive|Veggies & Good Stuff|red onion",
+  "Red Onions - Sliced": "archive|Veggies & Good Stuff|red onion",
+  "Red Peppers - Roasted": "archive|Veggies & Good Stuff|red peppers – roasted",
+  "Romaine": "archive|Veggies & Good Stuff|romaine",
+  "Rosemary": "archive|Veggies & Good Stuff|rosemary – fresh chopped",
+  "Sea Salt & Pepper": "archive|Veggies & Good Stuff|sea salt & pepper (per tsp)",
+  "Spinach": "archive|Veggies & Good Stuff|spinach",
+  "Tomatoes - Diced": "archive|Veggies & Good Stuff|vine-ripened tomatoes – diced",
+  "Tomatoes - Sliced": "archive|Veggies & Good Stuff|vine-ripened tomatoes – sliced (5)",
+  "Balsamic Vinaigrette": "archive|Salad Dressing|balsamic vinaigrette",
+  "Caesar Dressing": "archive|Salad Dressing|caesar",
+  "Champagne Vinaigrette": "fresh|Salad Dressing|champagne vinaigrette",
+  "Oil & Vinegar": "archive|Salad Dressing|oil and vinegar",
+  "Red Wine Vinegar": "archive|Salad Dressing|red wine vinegar"
+ },
+ "partRenames": {
+  "Red Onion": "Red Onions",
+  "Red Onions - Sliced": "Red Onions",
+  "Frank’s RedHot Buffalo Sauce": "Buffalo Sauce",
+  "BBQ Sauce Base": "BBQ Sauce",
+  "Plant-Based": "Plant-Based Cheese",
+  "Mama Lils Sweet Hot Peppas": "Mama Lil's Sweet Hot Peppas",
+  "Crushed Red Pepper Chili Flakes": "Crushed Red Pepper Flakes",
+  "Olive Oil Drizzle": "Olive Oil"
+ },
+ "buffalo": "Buffalo sauce: MOD's table prints 0 cal per tbsp (current and 2025) and the small pizza prints 3, but the 11-inch ordering amount prints 120/60/180, the olive oil numbers. Frank's RedHot is a zero-calorie sauce, so every buffalo amount is 0 (the table wins).",
+ "seasoningNote": "Crushed red pepper flakes: MOD prints 0 calories and no other numbers. Listed on the pizza, never counted.",
+ "pizzas": {
+  "The MOD": {
+   "kind": "byo",
+   "defaults": [
+    [
+     "Sauces",
+     "Tomato Sauce"
+    ],
+    [
+     "Cheeses",
+     "Mozzarella"
+    ]
+   ],
+   "why": "MOD's build-your-own pizza starts empty (a sauce and a cheese are required). It starts here with tomato sauce and mozzarella, MOD's own starter pizza minus asiago; everything else is an add-on."
+  },
+  "One Topping": {
+   "kind": "byo",
+   "defaults": [
+    [
+     "Sauces ",
+     "Tomato Sauce"
+    ],
+    [
+     "Cheeses",
+     "Mozzarella"
+    ],
+    [
+     "Meats, Veggies & Good Stuff ",
+     "Pepperoni"
+    ]
+   ],
+   "single": [
+    "Sauces ",
+    "Cheeses",
+    "Meats, Veggies & Good Stuff "
+   ],
+   "why": "One sauce, one cheese and one topping (MOD's rule). Starts with tomato sauce, mozzarella and pepperoni."
+  },
+  "Maddy's Favorite": {
+   "kind": "signature",
+   "table": "Maddy's Favorite"
+  },
+  "OG Pepperoni Pizza": {
+   "kind": "signature",
+   "table": "OG Pepperoni",
+   "name": "OG Pepperoni"
+  },
+  "Carnivore": {
+   "kind": "signature",
+   "table": "Carnivore"
+  },
+  "Aloha": {
+   "kind": "signature",
+   "table": "Aloha"
+  },
+  "Firebird": {
+   "kind": "signature",
+   "table": "Firebird"
+  },
+  "Loaded Legend": {
+   "kind": "signature",
+   "table": "Loaded Legend"
+  },
+  "MOD-gherita": {
+   "kind": "signature",
+   "table": "MOD-gherita"
+  },
+  "Perfect Pesto": {
+   "kind": "signature",
+   "table": "Perfect Pesto"
+  },
+  "Smoke Show": {
+   "kind": "signature",
+   "table": "Smoke Show"
+  },
+  "Veg Out": {
+   "kind": "signature",
+   "table": "Veg Out"
+  },
+  "The Honor Roll": {
+   "kind": "signature",
+   "table": null,
+   "why": "The Honor Roll (store 4168 only): MOD's table has no row for it, so its card is the crust plus MOD's per-size parts (exact removals)."
+  }
+ },
+ "partsRule": {
+  "rule": "Signature pizzas: MOD's table prints each one's calories for the Regular 11-inch thin crust. When the crust plus MOD's per-size parts agree with it (no conflict: within 10% and 50 cal), the card is the sum and every removal is exact. When the parts add up to less than the printed number, the card keeps MOD's number, parts are removed at their own amounts and a removal marks the total Estimated. When the parts add up to more, removals are skipped (add-ons stay).",
+  "note": "Estimated: MOD prints this pizza's total, and its listed toppings don't add up to it."
+ },
+ "salads": {
+  "rule": "MOD's table prints one number per salad with no size; it equals the 2023 page's number for the Regular (entrée) size, and for Mediterranean the 2023 Large. The ordering site's per-size parts don't add up to MOD's numbers (they leave out the greens and some of the build), so the cards use MOD's whole-salad numbers and the parts only drive edits.",
+  "sizes": {
+   "Small (side salad)": "Small",
+   "Regular (entrée)": "Regular",
+   "Large (Feeds 2)": "Large (Feeds 2)"
+  },
+  "defaultSize": "Regular (entrée)",
+  "list": {
+   "Caesar": {
+    "Small (side salad)": {
+     "cal": "store-side|Side Caesar: Romaine, Parmesan, Asiago, Croutons, Caesar Dressing",
+     "macros": "archive|Salad|Caesar|Mini/Side"
+    },
+    "Regular (entrée)": {
+     "cal": "table|Salad|Caesar",
+     "macros": "fresh|Salad|#2"
+    },
+    "Large (Feeds 2)": {
+     "scale": [
+      "table|Salad|Caesar",
+      "archive|Salad|Caesar|MOD",
+      "archive|Salad|Caesar|Mega"
+     ]
+    }
+   },
+   "Garden": {
+    "Small (side salad)": {
+     "cal": "store-side|Side Garden: Mixed Greens, Romaine, Diced Tomatoes, Cucumbers, Champagne Vinaigrette",
+     "macros": "archive|Salad|Garden|Mini/Side"
+    },
+    "Regular (entrée)": {
+     "cal": "table|Salad|Garden",
+     "macros": "fresh|Salad|#1"
+    },
+    "Large (Feeds 2)": {
+     "scale": [
+      "table|Salad|Garden",
+      "archive|Salad|Garden|MOD",
+      "archive|Salad|Garden|Mega"
+     ]
+    }
+   },
+   "Italian Chop": {
+    "Small (side salad)": {
+     "scale": [
+      "table|Salad|Italian Chop",
+      "archive|Salad|Italian Chop|MOD",
+      "archive|Salad|Italian Chop|Mini"
+     ]
+    },
+    "Regular (entrée)": {
+     "cal": "table|Salad|Italian Chop",
+     "macros": "fresh|Salad|#0"
+    },
+    "Large (Feeds 2)": {
+     "scale": [
+      "table|Salad|Italian Chop",
+      "archive|Salad|Italian Chop|MOD",
+      "archive|Salad|Italian Chop|Mega"
+     ]
+    }
+   },
+   "Mediterranean": {
+    "Small (side salad)": {
+     "cal": "fresh|Salad|Small",
+     "macros": "parts"
+    },
+    "Regular (entrée)": {
+     "cal": "fresh|Salad|Regular",
+     "macros": "parts"
+    },
+    "Large (Feeds 2)": {
+     "cal": "table|Salad|Mediterranean",
+     "macros": "parts"
+    }
+   }
+  },
+  "estimateNote": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
+  "partsNote": "Estimated: MOD prints this salad's calories only; protein, carbs and fat are its listed parts scaled to that total.",
+  "greens": {
+   "Romaine": "archive|Veggies & Good Stuff|romaine",
+   "Mixed Spring Greens": "archive|Veggies & Good Stuff|mixed spring greens",
+   "Arugula": "archive|Veggies & Good Stuff|arugula",
+   "Spinach": "archive|Veggies & Good Stuff|spinach"
+  },
+  "byo": {
+   "name": "The MOD Salad",
+   "defaults": [
+    [
+     "Greens",
+     "Romaine"
+    ],
+    [
+     "Dressings (On the side)",
+     "Caesar Dressing"
+    ]
+   ],
+   "why": "The MOD Salad starts with greens only (1 to 3 required). It starts with romaine and Caesar dressing; its card is the sum of MOD's per-size parts."
+  }
+ },
+ "garlicBread": {
+  "table": "More Stuff|cheesy garlic bread",
+  "macros": "archive|More Stuff|cheesy garlic bread",
+  "dips": {
+   "Tomato Sauce": "archive|More Stuff|dipping sauce - red sauce (per 3 tbsp)",
+   "Garlic Pesto": "archive|More Stuff|dipping sauce - garlic pesto (per 3 tbsp)",
+   "Ranch": "archive|More Stuff|dipping sauce - ranch (per 3 tbsp)",
+   "Sriracha Ranch": "archive|More Stuff|dipping sauce - sri-rancha (per 3 tbsp)"
+  },
+  "why": "Regular crust only: MOD prints no number for the cauliflower or gluten-friendly garlic bread."
+ },
+ "desserts": {
+  "No Name Cake": {
+   "table": "Desserts|no name cake",
+   "macros": "archive|Desserts|no name cake"
+  },
+  "CinnaMOD": {
+   "table": "Desserts|cinnaMOD"
+  },
+  "Apple CinnaMOD": {
+   "store": true
+  },
+  "Strawberry Lemonade No Name Cake": {
+   "table": "Desserts|strawberry lemonade no name cake (limited edition)",
+   "macros": "fresh|Desserts|strawberry lemonade no name cake (limited edition)"
+  },
+  "Pink Vanilla Cake Pop": {
+   "table": "Desserts|cake pop - pink vanilla"
+  },
+  "Pumpkin Spice Cake Pop": {
+   "table": "Desserts|cake pop - pumpkin spice"
+  }
+ },
+ "fountain": {
+  "sizes": [
+   [
+    "16 fl oz",
+    0
+   ],
+   [
+    "24 fl oz",
+    1
+   ]
+  ],
+  "flavors": [
+   [
+    "caramelized pear ice tea",
+    "Caramelized Pear Iced Tea"
+   ],
+   [
+    "vintage lemonade",
+    "Vintage Lemonade"
+   ],
+   [
+    "marionberry lemonade",
+    "Marionberry Lemonade"
+   ],
+   [
+    "Coca-Cola",
+    "Coca-Cola"
+   ],
+   [
+    "Diet Coke",
+    "Diet Coke"
+   ],
+   [
+    "Sprite",
+    "Sprite"
+   ],
+   [
+    "Barq's Root Beer",
+    "Barq's Root Beer"
+   ],
+   [
+    "Fanta Orange",
+    "Fanta Orange"
+   ],
+   [
+    "Powerade Mountain Blast",
+    "Powerade Mountain Berry Blast"
+   ],
+   [
+    "Coke Zero",
+    "Coke Zero"
+   ],
+   [
+    "Dr. Pepper",
+    "Dr Pepper"
+   ]
+  ],
+  "why": "MOD's table prints 16 and 24 fl oz for each fountain drink (calories); protein, carbs and fat from the 2023 page, row by row in the same order."
+ },
+ "packagedDrinks": [
+  {
+   "name": "Mexican Coke (12 oz bottle)",
+   "ref": "coca-cola-mexico",
+   "container": "12oz-glass-bottle"
+  },
+  {
+   "name": "Coca-Cola Zero Sugar (20 oz bottle)",
+   "ref": "coca-cola-zero-sugar",
+   "container": "20oz-bottle"
+  },
+  {
+   "name": "Coke Classic (20 oz bottle)",
+   "ref": "coca-cola-original",
+   "container": "20oz-bottle"
+  },
+  {
+   "name": "Diet Coke (20 oz bottle)",
+   "ref": "diet-coke",
+   "container": "20oz-bottle"
+  },
+  {
+   "name": "Sprite (20 oz bottle)",
+   "ref": "sprite",
+   "container": "20oz-bottle"
+  }
+ ],
+ "storeCaloriesOnly": [
+  "Barq's Root Beer (20 oz bottle)",
+  "Boylans Black Cherry (12 oz bottle)",
+  "Boylans Creme Soda (12 oz bottle)",
+  "San Pellegrino (16.9 oz bottle)",
+  "San Pellegrino Blood Orange (11.15 oz can)",
+  "San Pellegrino Limonata (11.15 oz can)",
+  "Apple Juice (6 oz carton)",
+  "Milk (8 oz carton)",
+  "Chocolate Milk (8 oz carton)",
+  "Water (16.9 oz bottle)",
+  "Apple CinnaMOD",
+  "Parmesan Cheese Packet"
+ ],
+ "extras": {
+  "Parmesan Cheese Packet": "store"
+ },
+ "kidsMeal": {
+  "pizzas": [
+   [
+    "Cheese Pizza",
+    "The MOD"
+   ],
+   [
+    "One Topping Pizza",
+    "One Topping"
+   ]
+  ],
+  "drinks": [
+   "Milk (8 oz carton)",
+   "Chocolate Milk (8 oz carton)",
+   "Apple Juice (6 oz carton)"
+  ],
+  "why": "A small (6\") cheese or one-topping pizza and a kids drink (MOD: no modifications). Built as a bundle of the small pizza and the drink."
+ },
+ "leftOut": {
+  "Fountain Drink (16 oz) - PICKUP ONLY": "built as one item per flavor with 16 and 24 fl oz versions",
+  "Fountain Drink (24 oz) -  PICKUP ONLY": "built as one item per flavor with 16 and 24 fl oz versions",
+  "Kids Meal": "built as a bundle",
+  "Crushed Red Pepper Flake Packet": "0 calories, no other numbers printed",
+  "Salt Packet": "0 calories, no other numbers printed",
+  "Pepper Packet": "0 calories, no other numbers printed",
+  "Wrapped Fork & Knife Pack": "not food",
+  "Add a Side Salad": "the side salads are the Small Caesar and Small Garden salads in Salads",
+  "2 for $5 Cake Pops": "a price deal on two cake pops (each cake pop is its own item)",
+  "Mega Cookie (table only)": "on MOD's table (1610) but on neither sampled store's menu"
+ }
+}
