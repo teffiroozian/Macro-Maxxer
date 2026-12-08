@@ -248,7 +248,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -340,7 +340,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -373,7 +373,7 @@
             "subway--cheese-american-cheese-a942e0aa",
             "subway--veggies-green-peppers-4d6ec31e",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-steak-philly-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -381,7 +381,7 @@
             "subway--cheese-american-cheese-b036e631",
             "subway--veggies-green-peppers-1b8eeef6",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -451,7 +451,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -482,7 +482,7 @@
           "subway--cheese-american-cheese-b036e631",
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -720,7 +720,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -812,7 +812,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -923,7 +923,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -1191,7 +1191,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -1284,7 +1284,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -1400,7 +1400,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -1671,7 +1671,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -1763,7 +1763,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -1878,7 +1878,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -2148,7 +2148,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-ff2802cd",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -2240,7 +2240,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-e756694a",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -2355,7 +2355,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-e756694a",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -2623,7 +2623,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -2715,7 +2715,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -2828,7 +2828,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -3097,7 +3097,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -3189,7 +3189,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -3223,7 +3223,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-grilled-chicken-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -3232,7 +3232,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -3302,7 +3302,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -3334,7 +3334,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -3572,7 +3572,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -3665,7 +3665,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -3701,7 +3701,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-b-m-t-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -3712,7 +3712,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -3783,7 +3783,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -3817,7 +3817,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -4055,7 +4055,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -4147,7 +4147,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -4183,7 +4183,7 @@
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
             "subway--veggies-jalapenos-f0997453",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-spicy-italian-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -4194,7 +4194,7 @@
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
             "subway--veggies-jalapenos-55177fe9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -4264,7 +4264,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -4298,7 +4298,7 @@
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
           "subway--veggies-jalapenos-55177fe9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -4539,7 +4539,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -4634,7 +4634,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -4672,7 +4672,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-5-meat-italian-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -4685,7 +4685,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -4758,7 +4758,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -4794,7 +4794,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -5032,7 +5032,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -5124,7 +5124,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -5233,7 +5233,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -5500,7 +5500,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -5592,7 +5592,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -5699,7 +5699,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -5965,7 +5965,7 @@
                   "subway--sauces-hot-honey-2433944f",
                   "subway--sauces-oil-639ff355",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-76c81cd5",
+                  "subway--sauces-mayonnaise-bfc5d058",
                   "subway--sauces-yellow-mustard-e10ed335",
                   "subway--sauces-honey-mustard-e63d24f2",
                   "subway--sauces-creamy-sriracha-0ec277ed",
@@ -6057,7 +6057,7 @@
                   "subway--sauces-hot-honey-3efeca05",
                   "subway--sauces-oil-65473a02",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-3bae6cb2",
+                  "subway--sauces-mayonnaise-f0001327",
                   "subway--sauces-yellow-mustard-57ce313a",
                   "subway--sauces-honey-mustard-767ecfb4",
                   "subway--sauces-creamy-sriracha-46aa9625",
@@ -6091,7 +6091,7 @@
             "subway--veggies-lettuce-6e5f1a90",
             "subway--veggies-tomatoes-a04d4f55",
             "subway--veggies-red-onions-f1d3e9ba",
-            "subway--sauces-regular-mayonnaise-76c81cd5"
+            "subway--sauces-mayonnaise-bfc5d058"
           ],
           "subway-cold-cut-combo-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -6100,7 +6100,7 @@
             "subway--veggies-lettuce-e0eb1c61",
             "subway--veggies-tomatoes-04147d9c",
             "subway--veggies-red-onions-e130dddf",
-            "subway--sauces-regular-mayonnaise-3bae6cb2"
+            "subway--sauces-mayonnaise-f0001327"
           ]
         },
         "customization": {
@@ -6170,7 +6170,7 @@
                 "subway--sauces-hot-honey-3efeca05",
                 "subway--sauces-oil-65473a02",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-3bae6cb2",
+                "subway--sauces-mayonnaise-f0001327",
                 "subway--sauces-yellow-mustard-57ce313a",
                 "subway--sauces-honey-mustard-767ecfb4",
                 "subway--sauces-creamy-sriracha-46aa9625",
@@ -6202,7 +6202,7 @@
           "subway--veggies-lettuce-e0eb1c61",
           "subway--veggies-tomatoes-04147d9c",
           "subway--veggies-red-onions-e130dddf",
-          "subway--sauces-regular-mayonnaise-3bae6cb2"
+          "subway--sauces-mayonnaise-f0001327"
         ]
       },
       {
@@ -6440,7 +6440,7 @@
                   "subway--sauces-hot-honey-2433944f",
                   "subway--sauces-oil-639ff355",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-76c81cd5",
+                  "subway--sauces-mayonnaise-bfc5d058",
                   "subway--sauces-yellow-mustard-e10ed335",
                   "subway--sauces-honey-mustard-e63d24f2",
                   "subway--sauces-creamy-sriracha-0ec277ed",
@@ -6533,7 +6533,7 @@
                   "subway--sauces-hot-honey-3efeca05",
                   "subway--sauces-oil-65473a02",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-3bae6cb2",
+                  "subway--sauces-mayonnaise-f0001327",
                   "subway--sauces-yellow-mustard-57ce313a",
                   "subway--sauces-honey-mustard-767ecfb4",
                   "subway--sauces-creamy-sriracha-46aa9625",
@@ -6568,7 +6568,7 @@
             "subway--veggies-lettuce-6e5f1a90",
             "subway--veggies-tomatoes-a04d4f55",
             "subway--veggies-red-onions-f1d3e9ba",
-            "subway--sauces-regular-mayonnaise-76c81cd5"
+            "subway--sauces-mayonnaise-bfc5d058"
           ],
           "subway-ham-and-salami-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -6578,7 +6578,7 @@
             "subway--veggies-lettuce-e0eb1c61",
             "subway--veggies-tomatoes-04147d9c",
             "subway--veggies-red-onions-e130dddf",
-            "subway--sauces-regular-mayonnaise-3bae6cb2"
+            "subway--sauces-mayonnaise-f0001327"
           ]
         },
         "customization": {
@@ -6649,7 +6649,7 @@
                 "subway--sauces-hot-honey-3efeca05",
                 "subway--sauces-oil-65473a02",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-3bae6cb2",
+                "subway--sauces-mayonnaise-f0001327",
                 "subway--sauces-yellow-mustard-57ce313a",
                 "subway--sauces-honey-mustard-767ecfb4",
                 "subway--sauces-creamy-sriracha-46aa9625",
@@ -6682,7 +6682,7 @@
           "subway--veggies-lettuce-e0eb1c61",
           "subway--veggies-tomatoes-04147d9c",
           "subway--veggies-red-onions-e130dddf",
-          "subway--sauces-regular-mayonnaise-3bae6cb2"
+          "subway--sauces-mayonnaise-f0001327"
         ]
       },
       {
@@ -6916,7 +6916,7 @@
                   "subway--sauces-hot-honey-2433944f",
                   "subway--sauces-oil-639ff355",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-76c81cd5",
+                  "subway--sauces-mayonnaise-bfc5d058",
                   "subway--sauces-yellow-mustard-e10ed335",
                   "subway--sauces-honey-mustard-e63d24f2",
                   "subway--sauces-creamy-sriracha-0ec277ed",
@@ -7007,7 +7007,7 @@
                   "subway--sauces-hot-honey-3efeca05",
                   "subway--sauces-oil-65473a02",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-3bae6cb2",
+                  "subway--sauces-mayonnaise-f0001327",
                   "subway--sauces-yellow-mustard-57ce313a",
                   "subway--sauces-honey-mustard-767ecfb4",
                   "subway--sauces-creamy-sriracha-46aa9625",
@@ -7039,14 +7039,14 @@
             "subway--protein-bacon-9ea021c0",
             "subway--veggies-lettuce-6e5f1a90",
             "subway--veggies-tomatoes-a04d4f55",
-            "subway--sauces-regular-mayonnaise-76c81cd5"
+            "subway--sauces-mayonnaise-bfc5d058"
           ],
           "subway-b-l-t-footlong": [
             "subway--bread-artisan-italian-101ba109",
             "subway--protein-bacon-4dda22d7",
             "subway--veggies-lettuce-e0eb1c61",
             "subway--veggies-tomatoes-04147d9c",
-            "subway--sauces-regular-mayonnaise-3bae6cb2"
+            "subway--sauces-mayonnaise-f0001327"
           ]
         },
         "customization": {
@@ -7115,7 +7115,7 @@
                 "subway--sauces-hot-honey-3efeca05",
                 "subway--sauces-oil-65473a02",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-3bae6cb2",
+                "subway--sauces-mayonnaise-f0001327",
                 "subway--sauces-yellow-mustard-57ce313a",
                 "subway--sauces-honey-mustard-767ecfb4",
                 "subway--sauces-creamy-sriracha-46aa9625",
@@ -7145,7 +7145,7 @@
           "subway--protein-bacon-4dda22d7",
           "subway--veggies-lettuce-e0eb1c61",
           "subway--veggies-tomatoes-04147d9c",
-          "subway--sauces-regular-mayonnaise-3bae6cb2"
+          "subway--sauces-mayonnaise-f0001327"
         ]
       },
       {
@@ -7382,7 +7382,7 @@
                   "subway--sauces-hot-honey-2433944f",
                   "subway--sauces-oil-639ff355",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-edf013f4",
+                  "subway--sauces-mayonnaise-fbd23ccb",
                   "subway--sauces-yellow-mustard-e10ed335",
                   "subway--sauces-honey-mustard-e63d24f2",
                   "subway--sauces-creamy-sriracha-768f458f",
@@ -7473,7 +7473,7 @@
                   "subway--sauces-hot-honey-3efeca05",
                   "subway--sauces-oil-65473a02",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-f7a4800c",
+                  "subway--sauces-mayonnaise-081ff1bc",
                   "subway--sauces-yellow-mustard-57ce313a",
                   "subway--sauces-honey-mustard-767ecfb4",
                   "subway--sauces-creamy-sriracha-39d62bc0",
@@ -7587,7 +7587,7 @@
                 "subway--sauces-hot-honey-3efeca05",
                 "subway--sauces-oil-65473a02",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-f7a4800c",
+                "subway--sauces-mayonnaise-081ff1bc",
                 "subway--sauces-yellow-mustard-57ce313a",
                 "subway--sauces-honey-mustard-767ecfb4",
                 "subway--sauces-creamy-sriracha-39d62bc0",
@@ -7858,7 +7858,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -7950,7 +7950,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -7984,7 +7984,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-oven-roasted-turkey-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -7993,7 +7993,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -8063,7 +8063,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -8095,7 +8095,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -8332,7 +8332,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -8424,7 +8424,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -8458,7 +8458,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-black-forest-ham-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -8467,7 +8467,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -8537,7 +8537,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -8569,7 +8569,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -8806,7 +8806,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -8898,7 +8898,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -8932,7 +8932,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-roast-beef-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -8941,7 +8941,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -9011,7 +9011,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -9043,7 +9043,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -9281,7 +9281,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -9373,7 +9373,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -9484,7 +9484,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -9744,7 +9744,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -9828,7 +9828,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -9935,7 +9935,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -10206,7 +10206,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -10299,7 +10299,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -10335,7 +10335,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-all-american-club-footlong": [
             "subway--bread-artisan-italian-101ba109",
@@ -10346,7 +10346,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -10417,7 +10417,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -10451,7 +10451,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -10690,7 +10690,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -10784,7 +10784,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -10820,7 +10820,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-subway-club-footlong": [
             "subway--bread-hearty-multigrain-0f0339ec",
@@ -10831,7 +10831,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -10903,7 +10903,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -10937,7 +10937,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -11175,7 +11175,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-fa5ba593",
+                  "subway--sauces-mayonnaise-bb4adb8d",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -11268,7 +11268,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-ab5842c5",
+                  "subway--sauces-mayonnaise-784e527f",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -11303,7 +11303,7 @@
             "subway--veggies-lettuce-dd6d4bcf",
             "subway--veggies-tomatoes-184e837b",
             "subway--veggies-red-onions-507c19e3",
-            "subway--sauces-regular-mayonnaise-fa5ba593"
+            "subway--sauces-mayonnaise-bb4adb8d"
           ],
           "subway-turkey-and-ham-footlong": [
             "subway--bread-hearty-multigrain-0f0339ec",
@@ -11313,7 +11313,7 @@
             "subway--veggies-lettuce-bdfd0437",
             "subway--veggies-tomatoes-ab3f43fc",
             "subway--veggies-red-onions-236dedf9",
-            "subway--sauces-regular-mayonnaise-ab5842c5"
+            "subway--sauces-mayonnaise-784e527f"
           ]
         },
         "customization": {
@@ -11384,7 +11384,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ab5842c5",
+                "subway--sauces-mayonnaise-784e527f",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -11417,7 +11417,7 @@
           "subway--veggies-lettuce-bdfd0437",
           "subway--veggies-tomatoes-ab3f43fc",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-ab5842c5"
+          "subway--sauces-mayonnaise-784e527f"
         ]
       },
       {
@@ -11654,7 +11654,7 @@
                   "subway--sauces-hot-honey-2433944f",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-e63d24f2",
                   "subway--sauces-creamy-sriracha-0ec277ed",
@@ -11746,7 +11746,7 @@
                   "subway--sauces-hot-honey-3efeca05",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-767ecfb4",
                   "subway--sauces-creamy-sriracha-46aa9625",
@@ -11857,7 +11857,7 @@
                 "subway--sauces-hot-honey-3efeca05",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-767ecfb4",
                 "subway--sauces-creamy-sriracha-46aa9625",
@@ -16618,7 +16618,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -16717,7 +16717,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -16830,7 +16830,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -17103,7 +17103,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -17203,7 +17203,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -17317,7 +17317,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -17582,7 +17582,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -17674,7 +17674,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -17778,7 +17778,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -18050,7 +18050,7 @@
                   "subway--sauces-hot-honey-5f9f72c2",
                   "subway--sauces-oil-ca2c61b4",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-43ba2b0e",
+                  "subway--sauces-mayonnaise-c35aff03",
                   "subway--sauces-yellow-mustard-4d6897e4",
                   "subway--sauces-honey-mustard-23033060",
                   "subway--sauces-creamy-sriracha-1302a477",
@@ -18150,7 +18150,7 @@
                   "subway--sauces-hot-honey-9ad38115",
                   "subway--sauces-oil-2efef33f",
                   "subway--sauces-red-wine-vinegar-b3432f0a",
-                  "subway--sauces-regular-mayonnaise-e4dadef6",
+                  "subway--sauces-mayonnaise-ed1f8320",
                   "subway--sauces-yellow-mustard-ab151453",
                   "subway--sauces-honey-mustard-2faeebc1",
                   "subway--sauces-creamy-sriracha-70a01f9b",
@@ -18264,7 +18264,7 @@
                 "subway--sauces-hot-honey-9ad38115",
                 "subway--sauces-oil-2efef33f",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-e4dadef6",
+                "subway--sauces-mayonnaise-ed1f8320",
                 "subway--sauces-yellow-mustard-ab151453",
                 "subway--sauces-honey-mustard-2faeebc1",
                 "subway--sauces-creamy-sriracha-70a01f9b",
@@ -18428,7 +18428,7 @@
                 "subway--sauces-hot-honey-2d7d39b9",
                 "subway--sauces-oil-c15a086e",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-621d4e55",
+                "subway--sauces-mayonnaise-c2c90d88",
                 "subway--sauces-yellow-mustard-7bd40a11",
                 "subway--sauces-honey-mustard-9506526d",
                 "subway--sauces-creamy-sriracha-05ed20b1",
@@ -18591,7 +18591,7 @@
                 "subway--sauces-hot-honey-2d7d39b9",
                 "subway--sauces-oil-c15a086e",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-621d4e55",
+                "subway--sauces-mayonnaise-c2c90d88",
                 "subway--sauces-yellow-mustard-7bd40a11",
                 "subway--sauces-honey-mustard-9506526d",
                 "subway--sauces-creamy-sriracha-05ed20b1",
@@ -18746,7 +18746,7 @@
                 "subway--sauces-hot-honey-2d7d39b9",
                 "subway--sauces-oil-c15a086e",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-621d4e55",
+                "subway--sauces-mayonnaise-c2c90d88",
                 "subway--sauces-yellow-mustard-7bd40a11",
                 "subway--sauces-honey-mustard-9506526d",
                 "subway--sauces-creamy-sriracha-05ed20b1",
@@ -18908,7 +18908,7 @@
                 "subway--sauces-hot-honey-2d7d39b9",
                 "subway--sauces-oil-c15a086e",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-621d4e55",
+                "subway--sauces-mayonnaise-c2c90d88",
                 "subway--sauces-yellow-mustard-7bd40a11",
                 "subway--sauces-honey-mustard-9506526d",
                 "subway--sauces-creamy-sriracha-05ed20b1",
@@ -19056,7 +19056,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19091,7 +19091,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -19211,7 +19211,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19367,7 +19367,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-cf815d23",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19522,7 +19522,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19677,7 +19677,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19712,7 +19712,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -19833,7 +19833,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -19870,7 +19870,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -19990,7 +19990,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20027,7 +20027,7 @@
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
           "subway--veggies-jalapenos-55177fe9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -20150,7 +20150,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20189,7 +20189,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -20309,7 +20309,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20465,7 +20465,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20500,7 +20500,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -20621,7 +20621,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20657,7 +20657,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -20775,7 +20775,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -20809,7 +20809,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -20928,7 +20928,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-b3840138",
@@ -21084,7 +21084,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -21119,7 +21119,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -21239,7 +21239,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -21274,7 +21274,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -21394,7 +21394,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -21429,7 +21429,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -21549,7 +21549,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -21704,7 +21704,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -21741,7 +21741,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -21863,7 +21863,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -22020,7 +22020,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-53670e4e",
+                "subway--sauces-mayonnaise-55d91207",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -22056,7 +22056,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-53670e4e"
+          "subway--sauces-mayonnaise-55d91207"
         ]
       },
       {
@@ -22175,7 +22175,7 @@
                 "subway--sauces-hot-honey-298e9aeb",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-d573b926",
+                "subway--sauces-mayonnaise-99b9eb46",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-ca60aee8",
                 "subway--sauces-creamy-sriracha-7bcd52f7",
@@ -22339,7 +22339,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -22370,7 +22370,7 @@
           "subway--cheese-american-cheese-0b6e2082",
           "subway--veggies-green-peppers-22c66b08",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -22499,7 +22499,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -22659,7 +22659,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-21725dff",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -22819,7 +22819,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -22978,7 +22978,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23010,7 +23010,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23140,7 +23140,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23174,7 +23174,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23303,7 +23303,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23337,7 +23337,7 @@
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
           "subway--veggies-jalapenos-a1dc80e3",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23464,7 +23464,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23496,7 +23496,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23624,7 +23624,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23657,7 +23657,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23784,7 +23784,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -23814,7 +23814,7 @@
           "subway--protein-bacon-1fc69438",
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -23942,7 +23942,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-768f458f",
@@ -24103,7 +24103,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24135,7 +24135,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -24262,7 +24262,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24294,7 +24294,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -24421,7 +24421,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24453,7 +24453,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -24581,7 +24581,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24731,7 +24731,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24894,7 +24894,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -24928,7 +24928,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -25058,7 +25058,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -25092,7 +25092,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -25221,7 +25221,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-76c81cd5",
+                "subway--sauces-mayonnaise-bfc5d058",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -25254,7 +25254,7 @@
           "subway--veggies-lettuce-6e5f1a90",
           "subway--veggies-tomatoes-a04d4f55",
           "subway--veggies-red-onions-f1d3e9ba",
-          "subway--sauces-regular-mayonnaise-76c81cd5"
+          "subway--sauces-mayonnaise-bfc5d058"
         ]
       },
       {
@@ -25382,7 +25382,7 @@
                 "subway--sauces-hot-honey-2433944f",
                 "subway--sauces-oil-639ff355",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-edf013f4",
+                "subway--sauces-mayonnaise-fbd23ccb",
                 "subway--sauces-yellow-mustard-e10ed335",
                 "subway--sauces-honey-mustard-e63d24f2",
                 "subway--sauces-creamy-sriracha-0ec277ed",
@@ -25533,7 +25533,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -25568,7 +25568,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -25688,7 +25688,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -25844,7 +25844,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-79606505",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -25999,7 +25999,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26153,7 +26153,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26188,7 +26188,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -26308,7 +26308,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26345,7 +26345,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -26465,7 +26465,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26502,7 +26502,7 @@
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
           "subway--veggies-jalapenos-55177fe9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -26625,7 +26625,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26664,7 +26664,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -26783,7 +26783,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26938,7 +26938,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -26973,7 +26973,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -27093,7 +27093,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -27129,7 +27129,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -27247,7 +27247,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -27281,7 +27281,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -27400,7 +27400,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-b3840138",
@@ -27556,7 +27556,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -27591,7 +27591,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -27710,7 +27710,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -27745,7 +27745,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -27864,7 +27864,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -27899,7 +27899,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -28019,7 +28019,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -28164,7 +28164,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -28317,7 +28317,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -28354,7 +28354,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -28475,7 +28475,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -28512,7 +28512,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -28632,7 +28632,7 @@
                 "subway--sauces-hot-honey-f0e97c66",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-13c0627c",
+                "subway--sauces-mayonnaise-36b679ea",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-9222548c",
                 "subway--sauces-creamy-sriracha-64011a85",
@@ -28668,7 +28668,7 @@
           "subway--veggies-green-peppers-1b8eeef6",
           "subway--veggies-black-olives-30ea55ca",
           "subway--veggies-red-onions-236dedf9",
-          "subway--sauces-regular-mayonnaise-13c0627c"
+          "subway--sauces-mayonnaise-36b679ea"
         ]
       },
       {
@@ -28787,7 +28787,7 @@
                 "subway--sauces-hot-honey-298e9aeb",
                 "subway--sauces-oil-4c63f8a2",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-7bd212f4",
+                "subway--sauces-mayonnaise-198dfcd4",
                 "subway--sauces-yellow-mustard-09d1b3bf",
                 "subway--sauces-honey-mustard-c255aa57",
                 "subway--sauces-creamy-sriracha-7bcd52f7",
@@ -29043,7 +29043,7 @@
                 "subway--sauces-hot-honey-1abdaf39",
                 "subway--sauces-oil-04452ff7",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ba34e8a9",
+                "subway--sauces-mayonnaise-042cce76",
                 "subway--sauces-yellow-mustard-3045bf29",
                 "subway--sauces-honey-mustard-48c928d1",
                 "subway--sauces-creamy-sriracha-699da2b1",
@@ -29193,7 +29193,7 @@
                 "subway--sauces-hot-honey-1abdaf39",
                 "subway--sauces-oil-04452ff7",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ba34e8a9",
+                "subway--sauces-mayonnaise-042cce76",
                 "subway--sauces-yellow-mustard-3045bf29",
                 "subway--sauces-honey-mustard-48c928d1",
                 "subway--sauces-creamy-sriracha-699da2b1",
@@ -29334,7 +29334,7 @@
                 "subway--sauces-hot-honey-1abdaf39",
                 "subway--sauces-oil-04452ff7",
                 "subway--sauces-red-wine-vinegar-b3432f0a",
-                "subway--sauces-regular-mayonnaise-ba34e8a9",
+                "subway--sauces-mayonnaise-042cce76",
                 "subway--sauces-yellow-mustard-3045bf29",
                 "subway--sauces-honey-mustard-48c928d1",
                 "subway--sauces-creamy-sriracha-699da2b1",
@@ -30814,8 +30814,8 @@
         "defaultOrder": 25
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-fa5ba593",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-bb4adb8d",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -33036,8 +33036,8 @@
         "defaultOrder": 63
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-ab5842c5",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-784e527f",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -33977,8 +33977,8 @@
         "defaultOrder": 78
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-43ba2b0e",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-c35aff03",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -34274,8 +34274,8 @@
         "defaultOrder": 83
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-e4dadef6",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-ed1f8320",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -39370,8 +39370,8 @@
         "defaultOrder": 172
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-76c81cd5",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-bfc5d058",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -41179,8 +41179,8 @@
         "defaultOrder": 200
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-3bae6cb2",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-f0001327",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -42634,8 +42634,8 @@
         "defaultOrder": 224
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-edf013f4",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-fbd23ccb",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -42944,8 +42944,8 @@
         "defaultOrder": 229
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-f7a4800c",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-081ff1bc",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -47730,8 +47730,8 @@
         "defaultOrder": 322
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-621d4e55",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-c2c90d88",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -48771,8 +48771,8 @@
         "defaultOrder": 339
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-53670e4e",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-55d91207",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -49545,8 +49545,8 @@
         "defaultOrder": 351
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-d573b926",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-99b9eb46",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -53400,8 +53400,8 @@
         "defaultOrder": 424
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-13c0627c",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-36b679ea",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -53630,8 +53630,8 @@
         "defaultOrder": 428
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-7bd212f4",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-198dfcd4",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -56975,8 +56975,8 @@
         "defaultOrder": 487
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-ba34e8a9",
-        "name": "Regular Mayonnaise",
+        "id": "subway--sauces-mayonnaise-042cce76",
+        "name": "Mayonnaise",
         "categories": [
           "Sauces"
         ],
@@ -57818,10 +57818,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-fa5ba593",
+        "id": "subway--sauces-mayonnaise-bb4adb8d",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:fa5ba593"
+          "ingredient:sauces:D46:bb4adb8d"
         ]
       },
       {
@@ -58084,10 +58084,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-ab5842c5",
+        "id": "subway--sauces-mayonnaise-784e527f",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:ab5842c5"
+          "ingredient:sauces:D46:784e527f"
         ]
       },
       {
@@ -58213,10 +58213,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-43ba2b0e",
+        "id": "subway--sauces-mayonnaise-c35aff03",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:43ba2b0e"
+          "ingredient:sauces:D46:c35aff03"
         ]
       },
       {
@@ -58248,10 +58248,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-e4dadef6",
+        "id": "subway--sauces-mayonnaise-ed1f8320",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:e4dadef6"
+          "ingredient:sauces:D46:ed1f8320"
         ]
       },
       {
@@ -59135,10 +59135,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-76c81cd5",
+        "id": "subway--sauces-mayonnaise-bfc5d058",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:76c81cd5"
+          "ingredient:sauces:D46:bfc5d058"
         ]
       },
       {
@@ -59331,10 +59331,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-3bae6cb2",
+        "id": "subway--sauces-mayonnaise-f0001327",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:3bae6cb2"
+          "ingredient:sauces:D46:f0001327"
         ]
       },
       {
@@ -59571,10 +59571,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-edf013f4",
+        "id": "subway--sauces-mayonnaise-fbd23ccb",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:edf013f4"
+          "ingredient:sauces:D46:fbd23ccb"
         ]
       },
       {
@@ -59606,10 +59606,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-f7a4800c",
+        "id": "subway--sauces-mayonnaise-081ff1bc",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:f7a4800c"
+          "ingredient:sauces:D46:081ff1bc"
         ]
       },
       {
@@ -61137,10 +61137,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-621d4e55",
+        "id": "subway--sauces-mayonnaise-c2c90d88",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:621d4e55"
+          "ingredient:sauces:D46:c2c90d88"
         ]
       },
       {
@@ -61288,10 +61288,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-53670e4e",
+        "id": "subway--sauces-mayonnaise-55d91207",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:53670e4e"
+          "ingredient:sauces:D46:55d91207"
         ]
       },
       {
@@ -61380,10 +61380,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-d573b926",
+        "id": "subway--sauces-mayonnaise-99b9eb46",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:d573b926"
+          "ingredient:sauces:D46:99b9eb46"
         ]
       },
       {
@@ -62211,10 +62211,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-13c0627c",
+        "id": "subway--sauces-mayonnaise-36b679ea",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:13c0627c"
+          "ingredient:sauces:D46:36b679ea"
         ]
       },
       {
@@ -62247,10 +62247,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-7bd212f4",
+        "id": "subway--sauces-mayonnaise-198dfcd4",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:7bd212f4"
+          "ingredient:sauces:D46:198dfcd4"
         ]
       },
       {
@@ -62836,10 +62836,10 @@
         ]
       },
       {
-        "id": "subway--sauces-regular-mayonnaise-ba34e8a9",
+        "id": "subway--sauces-mayonnaise-042cce76",
         "kind": "ingredient",
         "keys": [
-          "ingredient:sauces:D46:ba34e8a9"
+          "ingredient:sauces:D46:042cce76"
         ]
       },
       {
@@ -62916,7 +62916,7 @@
       }
     ]
   },
-  "reviewSha256": "d98854bf531a826265168c44dba61923939e49a020e9fd981974a4296df49def",
+  "reviewSha256": "8bd610db8e6b5d84c75ace6dde1ec1c8873d2ca633d0d8219e46e493207e8e6d",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Subway 1135-0, 1315 S University Ave, Ann Arbor, MI",
@@ -62927,7 +62927,7 @@
     {
       "name": "Light portions not half",
       "reasons": [
-        "Subway's own Light is not half of Regular for 28 part(s) (Baja Chipotle, Black Olives, Creamy Sriracha, Honey Mustard, Hot Honey, Lettuce, MVP Parmesan Vinaigrette, Oil, Oregano, Parmesan Cheese, Peppercorn Ranch, Regular Mayonnaise, Roasted Garlic Aioli, Sweet Onion Teriyaki, Tomatoes, Yellow Mustard): shown with Subway's own Light number. Subway only. Where Subway's own Light is not half of Regular (the general Light rule in docs/rules/easy-portion-correction.md expects half), Light is still shown, using Subway's own published Light calories with macros scaled by Subway's ratio (calculated), not a calculated half. Tef's decision 2026-12-08; the general rule for other restaurants is unchanged."
+        "Subway's own Light is not half of Regular for 28 part(s) (Baja Chipotle, Black Olives, Creamy Sriracha, Honey Mustard, Hot Honey, Lettuce, MVP Parmesan Vinaigrette, Mayonnaise, Oil, Oregano, Parmesan Cheese, Peppercorn Ranch, Roasted Garlic Aioli, Sweet Onion Teriyaki, Tomatoes, Yellow Mustard): shown with Subway's own Light number. Subway only. Where Subway's own Light is not half of Regular (the general Light rule in docs/rules/easy-portion-correction.md expects half), Light is still shown, using Subway's own published Light calories with macros scaled by Subway's ratio (calculated), not a calculated half. Tef's decision 2026-12-08; the general rule for other restaurants is unchanged."
       ],
       "level": 1
     },

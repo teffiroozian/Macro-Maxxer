@@ -104,7 +104,7 @@ function buildProduct(item, M, p) {
         n = dn; from = `store: Subway's ${defaults.has(id) ? "default" : "salad dressing"} panel for ${clean(o.name)}, ${round2(dn.calories)} cal (its per-size calories say ${round2(fc)})`;
         overrides.push(`${item.name}: ${clean(o.name)} ${round2(dn.calories)} cal (per-size data ${round2(fc)})`);
       }
-      const part = { gid: g.id, code: id, label: clean(o.name), n, from, kind: group.single ? "choice" : defaults.has(id) ? "default" : "add-on", picked: defaults.has(id), k, o };
+      const part = { gid: g.id, code: id, label: cfg.displayNames?.[id]?.name ?? clean(o.name), n, from, kind: group.single ? "choice" : defaults.has(id) ? "default" : "add-on", picked: defaults.has(id), k, o };
       // Light / Extra: Subway's calories for each portion, against its Regular (same size, so the ratio carries over).
       const reg = portionOf(o, "regular");
       if (!group.single && !["Protein", "Egg", "Chips"].includes(g.id) && reg > 0) {

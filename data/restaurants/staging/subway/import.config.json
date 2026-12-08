@@ -133,6 +133,13 @@
     "note": "Subway sells Double Protein on a whole sub: its listed calories add one more of the whole protein portion (every meat, and the egg on breakfast subs), rounded to 10. The app offers Extra on each meat (and the egg) as 2x that part, marked calculated, and only where Subway's Double agrees with the doubled portion under the conflict rule."
   },
   "portionRule": "Subway lists Light, Regular and Extra calories per veggie, sauce and seasoning. Light is used when it is half of Regular (docs/rules/easy-portion-correction.md); where Subway's own Light is not half (two-thirds on most 6-inch parts, about five-sixths on most footlong parts) Subway's own Light number is shown (see lightDecision). Extra is used when at least Regular (Subway's own Extra, often 1.33x or 1.5x). A portion's macros are the Regular panel scaled by Subway's calorie ratio for it (calculated).",
+  "displayNames": {
+    "D46": {
+      "name": "Mayonnaise",
+      "storeName": "Regular Mayonnaise",
+      "note": "Display name only; id and numbers unchanged. Subway's ordering site calls its only mayo \"Regular Mayonnaise\" (no Light Mayonnaise is sold at store 1135-0); its nutrition PDF row is \"Mayonnaise\". Renamed 2026-12-08 so the Light portion is not read as a separate light mayo."
+    }
+  },
   "lightDecision": {
     "publishedLightAsIs": true,
     "decidedBy": "Tef",
