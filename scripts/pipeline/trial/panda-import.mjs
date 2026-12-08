@@ -135,13 +135,22 @@ for (const [i, s] of orderEv.steps.entries()) for (const o of s.options) {
   const ours = it.variants[0].n.calories;
   orderChecks.push({ name: it.name, printed: o.calories, table: ours, result: compareCalories(o.calories, ours) });
 }
+// New entrées on the Plate page that Panda's table does not have yet: shown with the printed calories only (Tef's rule:
+// calories-only items are published, the other numbers stay blank, never 0). Not offered inside bowls and plates, so
+// those totals stay complete.
+for (const o of orderOnly) {
+  const n = Object.fromEntries(NUTRIENTS.map(k => [k, null])); n.calories = o.calories;
+  const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: true, variants: [{ label: display(o.name), n,
+    from: `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`, url: cfg.app.storeUrl, retrievedAt: orderEv.retrievedAt, matchedBy: "ordering site printed calories" }] });
+  it.defaultVariant = it.variants[0];
+}
 const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c => c.name === it.name)).map(it => it.name);
 
 // ---- 4. App format (ImportedRestaurant).
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
-const nsOf = (v) => ({ method: /calculated/.test(v.from) ? "calculated" : "published", url: v.url ?? nutEv.url, retrievedAt: v.retrievedAt ?? nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: v.url ? "packaged drinks reference" : "nutrition table row" });
+const nsOf = (v) => ({ method: /calculated/.test(v.from) ? "calculated" : "published", url: v.url ?? nutEv.url, retrievedAt: v.retrievedAt ?? nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: v.matchedBy ?? (v.url ? "packaged drinks reference" : "nutrition table row") });
 const menuItems = [], entries = [], resultItems = [];
 const idOf = new Map(), vidOf = (it, v) => it.variants.length > 1 ? `${idOf.get(it)}-${slug(v.label)}` : null;
 for (const it of items) idOf.set(it, `${cfg.id}-${slug(it.name)}`);
