@@ -25,14 +25,19 @@ test("Panda Express opens in the staged preview with its own section order, logo
   assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
 });
 
-test("bases and entrées are Panda's published portions; every number is a full panel", () => {
+test("bases and entrées are Panda's published portions; full panels except the two calories-only new entrées", () => {
   assert.equal(byName("The Original Orange Chicken").nutrition.calories, 560);
   assert.equal(byName("Grilled Teriyaki Chicken").nutrition.protein, 38);
   assert.equal(byName("Chow Mein").nutrition.calories, 520);
   assert.equal(byName("Super Greens (Entrée)").nutrition.calories, 45);
-  for (const i of orderable) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
+  const caloriesOnly = ["Cantonese BBQ Brisket", "Grilled Mandarin Salmon"];
+  for (const i of orderable.filter((i) => !caloriesOnly.includes(i.name))) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
     for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
-  assert.ok(!byName("Cantonese BBQ Brisket"), "no macros published: left out");
+  // New entrées: Panda prints only calories so far. Macros stay blank (never 0), and they are not plate options.
+  for (const [name, cal] of [["Cantonese BBQ Brisket", 410], ["Grilled Mandarin Salmon", 190]]) {
+    assert.deepEqual(byName(name).nutrition, { calories: cal }, name);
+    assert.ok(!slotsOf("Plate")[1].options.some((o) => o.itemId === byName(name).id), `${name} not in plates`);
+  }
 });
 
 test("Bowl, Plate and Bigger Plate: a base as two halves plus 1, 2 or 3 entrées", () => {
