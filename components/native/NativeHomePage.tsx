@@ -28,8 +28,8 @@ export default function NativeHomePage({ restaurants, itemCounts = {} }: {
         <HomeHeader />
         <CurrentOrderCard restaurants={restaurants} />
         <FavoriteRestaurants restaurants={restaurants} itemCounts={itemCounts} />
-        <PreviousOrdersCarousel restaurants={restaurants} />
         <SavedMealsCarousel restaurants={restaurants} />
+        <PreviousOrdersCarousel restaurants={restaurants} />
         {/* Wait for item data, or late cards shift the scroll-snapped row. */}
         {!browsed || searchIndex ? <ContinueBrowsingCarousel history={history} restaurants={restaurants} index={searchIndex ?? []} /> : null}
         <JustAddedCarousel restaurants={restaurants} />
