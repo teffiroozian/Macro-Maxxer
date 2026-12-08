@@ -99,6 +99,15 @@
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "mod": {
+      "path": "/restaurants/mod/brand/logo.svg",
+      "sourcePath": "/restaurants/mod/brand/logo-source.svg",
+      "sourceUrl": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+      "sourceLocator": "Header logo on modpizza.com (mod_logo_v4.svg, 201 × 36 SVG: red shield and MOD PIZZA wordmark)",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

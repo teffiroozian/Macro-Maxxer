@@ -89,6 +89,15 @@ const RULES: Rule[] = [
   ["whipped-cream", /whipped/],
   ["sauce-generic", /\bsauce\b|\bsalsa\b/],
   ["sauce-sour-cream", /supreme/],
+  // Pizza toppings (MOD) named in ways the general rules miss.
+  ["spicy", /red pepper flake|chili flake/],
+  ["garlic", /^garlic( -)? (chopped|roasted|rub)$/],
+  ["roasted-veggies", /artichoke|red peppers? - roasted|roasted red pepper/],
+  ["jalapeno", /hot peppas/],
+  ["crumbled-cheese", /gorgonzola|ricotta/],
+  ["beans", /chickpea|garbanzo/],
+  ["salmon", /anchov/],
+  ["herbs", /\bbasil\b|rosemary/],
   // Produce.
   ["red-onion", /pickled onion|red onion/],
   ["onion-rings", /onion ring/],

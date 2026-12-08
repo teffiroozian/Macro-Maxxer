@@ -73,14 +73,5 @@
     "menuFile": "panda.json",
     "isMacroFriendly": true,
     "isComingSoon": true
-  },
-  {
-    "id": "mod",
-    "name": "MOD Pizza",
-    "logo": "/restaurants/modpizza/logo.jpeg",
-    "cover": "/restaurants/modpizza/cover.webp",
-    "menuFile": "mod.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
   }
 ]

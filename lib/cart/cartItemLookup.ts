@@ -13,7 +13,6 @@ import {
   resolveChipotleLegacyCartMainItem,
 } from "@/lib/restaurantBuilders/chipotle/legacyCompatibility";
 import { MCDONALDS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
-import modMenu from "@/data/restaurants/mod.json";
 import pandaMenu from "@/data/restaurants/panda.json";
 import paneraMenu from "@/data/restaurants/panera.json";
 import type { CartCustomization, CartItem, CartSelectionOption } from "@/types/cart";
@@ -37,7 +36,6 @@ const restaurantMenusById: Record<string, RestaurantMenu> = {
   chickfila: chickfilaMenu as RestaurantMenu,
   chipotle: CHIPOTLE_GENERATED_RUNTIME_MENU,
   mcdonalds: MCDONALDS_GENERATED_RUNTIME_MENU,
-  mod: modMenu as RestaurantMenu,
   panda: pandaMenu as RestaurantMenu,
   panera: paneraMenu as RestaurantMenu,
   starbucks: STARBUCKS_GENERATED_RUNTIME_MENU,

@@ -9,7 +9,6 @@ const BRAND_COLORS: Record<string, string> = {
   "in-n-out": "#D7342A",
   panera: "#4F6F1F",
   panda: "#C8102E",
-  mod: "#C8102E",
   wendys: "#CE0324",
   tacobell: "#5D2994",
   bk: "#D62300",

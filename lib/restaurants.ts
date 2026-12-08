@@ -40,7 +40,6 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
       ? withRestaurantImages(MCDONALDS_GENERATED_RUNTIME_MENU, "mcdonalds")
       : MCDONALDS_GENERATED_RUNTIME_MENU;
   },
-  mod: async () => (await import("@/data/restaurants/mod.json")).default as RestaurantMenu,
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
   panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,
   starbucks: async () => {
