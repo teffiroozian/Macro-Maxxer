@@ -8899,6 +8899,112 @@
         "sourceOnly": true
       },
       {
+        "id": "panda-express-cantonese-bbq-brisket",
+        "name": "Cantonese BBQ Brisket",
+        "image": "/logo.svg",
+        "category": "Entrées · Plate Portion",
+        "categories": [
+          "Entrées · Plate Portion"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Entrées · Plate Portion",
+            "order": 3,
+            "itemOrder": 70,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 410
+        },
+        "defaultOrder": 70,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Cantonese BBQ Brisket"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/menu",
+              "retrievedAt": "2026-11-26T00:15:40Z",
+              "provider": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)",
+              "panel": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)",
+              "matchedBy": "ordering site printed calories"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-grilled-mandarin-salmon",
+        "name": "Grilled Mandarin Salmon",
+        "image": "/logo.svg",
+        "category": "Entrées · Plate Portion",
+        "categories": [
+          "Entrées · Plate Portion"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Entrées · Plate Portion",
+            "order": 3,
+            "itemOrder": 71,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 190
+        },
+        "defaultOrder": 71,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Grilled Mandarin Salmon"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/menu",
+              "retrievedAt": "2026-11-26T00:15:40Z",
+              "provider": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
+              "panel": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
+              "matchedBy": "ordering site printed calories"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
         "id": "panda-express-bowl",
         "name": "Bowl",
         "image": "/logo.svg",
@@ -8912,7 +9018,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 70,
+            "itemOrder": 72,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8929,7 +9035,7 @@
           "fiber": 1,
           "sugars": 24
         },
-        "defaultOrder": 70,
+        "defaultOrder": 72,
         "bundle": {
           "slots": [
             {
@@ -9061,7 +9167,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 71,
+            "itemOrder": 73,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9078,7 +9184,7 @@
           "fiber": 2,
           "sugars": 48
         },
-        "defaultOrder": 71,
+        "defaultOrder": 73,
         "bundle": {
           "slots": [
             {
@@ -9212,7 +9318,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 72,
+            "itemOrder": 74,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9229,7 +9335,7 @@
           "fiber": 3,
           "sugars": 72
         },
-        "defaultOrder": 72,
+        "defaultOrder": 74,
         "bundle": {
           "slots": [
             {
@@ -9364,7 +9470,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 73,
+            "itemOrder": 75,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9381,7 +9487,7 @@
           "fiber": 2,
           "sugars": 23
         },
-        "defaultOrder": 73,
+        "defaultOrder": 75,
         "bundle": {
           "slots": [
             {
@@ -9485,7 +9591,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 74,
+            "itemOrder": 76,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9502,7 +9608,7 @@
           "fiber": 2,
           "sugars": 14
         },
-        "defaultOrder": 74,
+        "defaultOrder": 76,
         "bundle": {
           "slots": [
             {
@@ -9606,7 +9712,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 75,
+            "itemOrder": 77,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9623,7 +9729,7 @@
           "fiber": 3,
           "sugars": 12
         },
-        "defaultOrder": 75,
+        "defaultOrder": 77,
         "bundle": {
           "slots": [
             {
@@ -9727,7 +9833,7 @@
           {
             "label": "Balanced Protein Meals",
             "order": 1,
-            "itemOrder": 76,
+            "itemOrder": 78,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9744,7 +9850,7 @@
           "fiber": 4,
           "sugars": 22
         },
-        "defaultOrder": 76,
+        "defaultOrder": 78,
         "bundle": {
           "slots": [
             {
@@ -9837,7 +9943,7 @@
           {
             "label": "Balanced Protein Meals",
             "order": 1,
-            "itemOrder": 77,
+            "itemOrder": 79,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9854,7 +9960,7 @@
           "fiber": 10,
           "sugars": 24
         },
-        "defaultOrder": 77,
+        "defaultOrder": 79,
         "bundle": {
           "slots": [
             {
@@ -11139,6 +11245,22 @@
         ]
       },
       {
+        "id": "panda-express-cantonese-bbq-brisket",
+        "kind": "item",
+        "keys": [
+          "src:cantonese-bbq-brisket",
+          "name:entrees plate portion/cantonese bbq brisket"
+        ]
+      },
+      {
+        "id": "panda-express-grilled-mandarin-salmon",
+        "kind": "item",
+        "keys": [
+          "src:grilled-mandarin-salmon",
+          "name:entrees plate portion/grilled mandarin salmon"
+        ]
+      },
+      {
         "id": "panda-express-bowl",
         "kind": "item",
         "keys": [
@@ -11204,7 +11326,7 @@
       }
     ]
   },
-  "reviewSha256": "7fc566bb25f498bb01fe951cfe300920df1232543c78f131f215a8617068fb0b",
+  "reviewSha256": "159092e36794c8a2f8389893dd1f5dd39bd70bb6c46a0011c6c3647c6b5d13c2",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -11215,14 +11337,14 @@
     {
       "name": "Cantonese BBQ Brisket",
       "reasons": [
-        "New premium entrée (410 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
+        "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
       ],
       "level": 2
     },
     {
       "name": "Grilled Mandarin Salmon",
       "reasons": [
-        "New premium entrée (190 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
+        "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
       ],
       "level": 2
     },

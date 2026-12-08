@@ -1,6 +1,6 @@
 {
   "restaurant": "panda-express",
-  "generatedAt": "2026-12-08T00:18:28.578Z",
+  "generatedAt": "2026-12-08T00:46:11.017Z",
   "evidenceRetrievedAt": {
     "nutrition": "2026-11-26T00:13:22Z",
     "order": "2026-11-26T00:15:40Z"
@@ -24,10 +24,10 @@
   "score": {
     "full": 123,
     "partial": 0,
-    "calories-only": 0,
+    "calories-only": 2,
     "none": 0,
-    "items": 56,
-    "sizes": 123,
+    "items": 58,
+    "sizes": 125,
     "bundles": 8,
     "hiddenParts": 14
   },
@@ -264,7 +264,7 @@
       "new": true,
       "upcharge": 2.25,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée (410 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
+      "why": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
     },
     {
       "name": "Grilled Mandarin Salmon",
@@ -273,7 +273,7 @@
       "new": true,
       "upcharge": 3,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée (190 cal on the Plate page). Still not in Panda's nutrition table on 2026-12-08, and its store page shows no nutrition: left out until Panda publishes it."
+      "why": "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
     }
   ],
   "items": [
@@ -10062,6 +10062,66 @@
               "level": "L1",
               "method": "published",
               "source": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cantonese BBQ Brisket",
+      "category": "Entrées · Plate Portion",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 410,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Grilled Mandarin Salmon",
+      "category": "Entrées · Plate Portion",
+      "hidden": false,
+      "variants": [
+        {
+          "completeness": "calories-only",
+          "missing": [
+            "protein",
+            "carbs",
+            "totalFat",
+            "satFat",
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)"
             }
           }
         }
