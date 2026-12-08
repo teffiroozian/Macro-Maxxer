@@ -84,7 +84,11 @@ test("edits use Subway's own part numbers for the size picked", () => {
   assert.ok(hasEasyPortion(lettuce), "Subway's Light lettuce is half");
   assert.deepEqual(portionOptions(lettuce).map((o) => o.label), ["None", "Light", "Regular", "Extra"]);
   assert.equal(cal(sp, F, { [lettuce.id]: 0.5 }), r2(1010 + 2.55));
-  assert.ok(!hasEasyPortion(ingOf(sp, F, "Regular Mayonnaise")[0]), "two-thirds Light is held");
+  // Tef's decision 2026-12-08: Subway's own Light shows even when it is not half (Steak Philly footlong mayo 136.68 of 204).
+  const mayo = ingOf(sp, F, "Regular Mayonnaise")[0];
+  assert.ok(hasEasyPortion(mayo), "Subway's own Light shows when it is not half");
+  assert.equal(cal(sp, F, { [mayo.id]: 0.5 }), r2(1010 + 136.68 - 204), "Subway's two-thirds Light mayo, not half");
+  assert.equal(cal(sp, S, { [idOf(sp, S, "Regular Mayonnaise")]: 0.5 }), r2(510 + 68.34 - 102), "6-inch: Subway's two-thirds Light");
   assert.equal(cal(sp, F, { [idOf(sp, F, "Regular Mayonnaise")]: 2 }), r2(1010 + 271.32 - 204), "Subway's Extra mayo");
 });
 
