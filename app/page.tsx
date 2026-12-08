@@ -15,7 +15,7 @@ import HomeSectionContainer, { HOME_VISUAL_WIDTH_CLASS } from "@/components/home
 import LiveRestaurantsBadge from "@/components/home/LiveRestaurantsBadge";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import NativeHomePage from "@/components/native/NativeHomePage";
-import { getHomeExploreSpots } from "@/lib/native/exploreSpots";
+import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import { getAllRestaurants, getRestaurantData, toItemSlug } from "@/lib/restaurants";
 import { parseIncludedIngredientEntry } from "@/lib/itemIngredients";
 import { resolveEffectiveIngredientNutrition } from "@/lib/ingredientNutrition";
@@ -131,11 +131,17 @@ const WALKTHROUGH_FIND_ITEM_IDS = [
   "cfa-group-100375",
 ];
 
+// Item counts for the Favorites sheet rows.
+async function getHomeItemCounts() {
+  const menus = await Promise.all(liveRestaurants.map((restaurant) => getRestaurantData(restaurant.id)));
+  return Object.fromEntries(menus.flatMap((menu) => (menu ? [[menu.id, getCanonicalMenuItemCount(menu.items)]] : [])));
+}
+
 export default async function Home() {
   if (IS_CAPACITOR_BUILD) {
     return (
       <Suspense fallback={null}>
-        <NativeHomePage restaurants={liveRestaurants} exploreSpots={await getHomeExploreSpots(liveRestaurants)} />
+        <NativeHomePage restaurants={liveRestaurants} itemCounts={await getHomeItemCounts()} />
       </Suspense>
     );
   }

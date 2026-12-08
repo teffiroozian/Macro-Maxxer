@@ -1,56 +1,81 @@
+"use client";
 import Link from "next/link";
+import { useCallback, useRef, useState } from "react";
 import { ChevronRight } from "lucide-react";
-import SurfaceCard from "@/components/ui/SurfaceCard";
-import { appButtonClassName } from "@/components/ui/AppButton";
-import RestaurantLogoBadge from "@/components/ui/RestaurantLogoBadge";
+import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
+import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import { useCart } from "@/stores/cartStore";
-import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
-import { formatCoveredMacro } from "@/lib/nutrition";
-import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import { buildCalorieSegments } from "@/components/nutrition/macroSegments";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
+import { restoreOrder } from "@/lib/native/orderWorkspace";
+import { countLabel, itemCount } from "@/lib/native/savedLibrary";
+import { formatCoveredMacro } from "@/lib/nutrition";
+import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import HomeSectionTitle from "./HomeSectionTitle";
-export default function CurrentOrderCard({ restaurants }: {
-    restaurants: RestaurantIndexEntry[];
-}) {
-    const { items } = useCart();
-    if (!items.length)
-        return null;
-    const ids = [...new Set(items.map(item => item.restaurantId))];
-    const brands = ids.flatMap(id => restaurants.find(r => r.id === id) ?? []);
-    const count = items.reduce((sum, item) => sum + item.quantity, 0);
-    const coverage = buildCartNutritionCoverage(items);
-    const totals = coverage.totals;
-    const segments = buildCalorieSegments({ protein: totals.protein || 0, carbs: totals.carbs || 0, fat: totals.totalFat || 0 });
-    const macros = [["calories", "Calories"], ["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] as const;
-    const thumbnails = items.filter((item, index) => items.findIndex(other => other.restaurantId === item.restaurantId && other.itemId === item.itemId) === index).slice(0, 3);
-    return <section className="native-home-reveal mt-[26px]">
-    <HomeSectionTitle title="Current Order"/>
-    <SurfaceCard padding="none" shadow="md" className="native-home-card overflow-hidden">
-      <div className="flex items-center gap-3 px-4 pb-2 pt-3.5">
-    <div className="flex -space-x-3">{brands.slice(0, ids.length > 1 ? 2 : 1).map(r => <RestaurantLogoBadge key={r.id} src={r.logo} alt="" fit="cover" className="!size-10 ring-2 ring-white" ring={false}/>)}</div>
-    <div className="min-w-0 flex-1">
-    <h3 className="truncate text-base font-bold">{ids.length > 1 ? `${ids.length} restaurants` : brands[0]?.name ?? "Your order"}</h3>
-    <p className="text-[13px] text-slate-500">{count} {count === 1 ? "item" : "items"}</p>
-    </div>
-    <div className="flex -space-x-2.5" aria-hidden="true">{thumbnails.map(item => <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="size-[34px] overflow-hidden rounded-full bg-slate-100 ring-2 ring-white"/>)}</div>
-    </div>
-      <div className="mx-4 mb-[18px] h-px bg-slate-100"/>
-      <div className="grid grid-cols-4">{macros.map(([key, label], index) => <div key={key} className={`${index ? "border-l border-slate-100 pl-3.5" : "pl-4"} min-w-0`}>
-        <p className={`font-heading text-lg font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, totals[key], coverage.coverage[key])}</p>
-        <p className="mt-[3px] text-xs font-semibold text-slate-500">{label}</p>
-        </div>)}</div>
-      <div className="px-4 pt-3">
-    <div className="flex h-2 gap-0.5 overflow-hidden rounded-full bg-slate-100" aria-label={segments.map(s => `${s.roundedPercent}% ${s.label.toLowerCase()}`).join(", ")}>{segments.map(segment => <span key={segment.label} className={segment.color} style={{ width: `${segment.percent}%` }}/>)}</div>
-    <div className="mt-1.5 flex justify-between gap-1 text-[11px] font-semibold text-slate-500">{segments.map(s => <span key={s.label} className="flex items-center gap-1">
-        <span className={`size-1.5 rounded-full ${s.color}`}/>{s.roundedPercent}% {s.label.toLowerCase()}</span>)}</div><NutritionBreakdown result={coverage} className="mt-3"/></div>
-      <div className="grid grid-cols-[1fr_1.4fr] gap-2 px-4 pb-4 pt-7">
-    <Link href={ids.length === 1 ? `/restaurant/${ids[0]}` : "/restaurants"} className={appButtonClassName({ variant: "secondary", className: "!h-11 !rounded-[14px] !text-[15px]" })}>Add items</Link>
-    <Link href="/cart" className={appButtonClassName({ className: "!h-11 !rounded-[14px] !border-accent !bg-accent !text-[15px] active:opacity-80" })}>Review order<ChevronRight size={16} aria-hidden="true"/>
-    </Link>
-    </div>
-    </SurfaceCard>
-  </section>;
+import { orderPhotos, orderPlaceName } from "./orderPresentation";
+
+const MACROS = [["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] as const;
+
+// The order in progress: big calories, the macro split, and two ways out.
+// Save and Finish live on the Order page, so Home only clears or opens it.
+export default function CurrentOrderCard({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
+  const { items, clearCart, changeItems } = useCart();
+  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  const noticeId = useRef(0);
+  const closeNotice = useCallback(() => setNotice(null), []);
+  const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
+  if (!items.length) return toast;
+
+  const ids = [...new Set(items.map((item) => item.restaurantId))];
+  const logo = ids.length === 1 ? restaurants.find((r) => r.id === ids[0])?.logo : undefined;
+  const coverage = buildCartNutritionCoverage(items);
+  const { totals } = coverage;
+  const segments = buildCalorieSegments({ protein: totals.protein || 0, carbs: totals.carbs || 0, fat: totals.totalFat || 0 });
+  const clear = () => {
+    const previous = items;
+    clearCart();
+    noticeId.current += 1;
+    setNotice({ id: noticeId.current, text: "Order cleared", undo: () => changeItems((current) => restoreOrder(current, previous)) });
+  };
+
+  return (
+    <section className="native-home-reveal mt-4">
+      <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900">Your meal</h2>
+      <article className="flex flex-col gap-3.5 rounded-3xl border border-black/8 bg-white p-4 shadow-elev-2">
+        <Link href="/cart" className="flex items-center gap-2 active:opacity-70 focus-ring">
+          {logo ? <NativeRestaurantLogo src={logo} size={28} /> : null}
+          <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{orderPlaceName(items, restaurants)} · {countLabel(itemCount(items))}</span>
+          <span className="flex gap-1" aria-hidden="true">
+            {orderPhotos(items).map((item) => (
+              <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={item.imagePresentation} fallbackClassName="object-cover" containerClassName="size-[34px] overflow-hidden rounded-[10px] bg-slate-100" />
+            ))}
+          </span>
+          <ChevronRight size={16} strokeWidth={2.4} className="text-slate-400" aria-hidden="true" />
+        </Link>
+        <p className="flex items-baseline gap-2">
+          <span className="font-heading text-[44px] font-bold leading-none tracking-[-0.03em] tabular-nums">{formatCoveredMacro("calories", totals.calories, coverage.coverage.calories)}</span>
+          <span className="text-base text-slate-500">calories</span>
+        </p>
+        <div className="flex h-2.5 gap-0.5 overflow-hidden rounded-full bg-slate-100" aria-label={segments.map((s) => `${s.roundedPercent}% ${s.label.toLowerCase()}`).join(", ")}>
+          {segments.map((segment) => <span key={segment.label} className={segment.color} style={{ width: `${segment.percent}%` }} />)}
+        </div>
+        <div className="grid grid-cols-3">
+          {MACROS.map(([key, label]) => (
+            <div key={key} className="min-w-0">
+              <p className={`font-heading text-xl font-bold leading-tight tracking-[-0.02em] tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, totals[key], coverage.coverage[key])}</p>
+              <p className="mt-0.5 text-[13px] text-slate-500">{label}</p>
+            </div>
+          ))}
+        </div>
+        <div className="flex gap-2.5">
+          <button type="button" onClick={clear} className="flex h-[46px] w-[110px] shrink-0 cursor-pointer items-center justify-center rounded-[15px] border border-black/10 bg-white text-[15px] font-bold text-slate-600 active:bg-slate-50 focus-ring">Clear</button>
+          <Link href="/cart" className="flex h-[46px] flex-1 items-center justify-center gap-1.5 rounded-[15px] bg-accent-strong text-[15px] font-bold text-white active:opacity-80 focus-ring">
+            View order<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
+          </Link>
+        </div>
+      </article>
+      {toast}
+    </section>
+  );
 }

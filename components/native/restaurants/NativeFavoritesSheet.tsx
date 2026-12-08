@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { Minus, Plus } from "lucide-react";
+import { ChevronRight, Minus, Plus } from "lucide-react";
 import Dialog from "@/components/ui/Dialog";
 import type { NativeRestaurantSummary } from "@/lib/restaurants/useNativeRecentRestaurants";
 import NativeFavoritesReorderList from "./NativeFavoritesReorderList";
@@ -82,13 +82,16 @@ export default function NativeFavoritesSheet({ mode, favorites, others, onMode, 
             ) : null}
           </>
         ) : (
-          <ul className="grid grid-cols-3 gap-x-2.5 gap-y-6 pt-3.5">
-            {favorites.map((restaurant) => (
-              <li key={restaurant.id} className="min-w-0">
-                <Link href={`/restaurant/${restaurant.id}`} className="flex flex-col items-center active:opacity-70 focus-ring">
-                  <span className="flex rounded-full shadow-elev-2"><NativeRestaurantLogo src={restaurant.logo} size={72} /></span>
-                  <span className="mt-[9px] block w-full truncate text-center text-sm font-semibold">{restaurant.name}</span>
-                  <span className="text-[13px] text-slate-500 dark:text-slate-400">{restaurant.itemCount} items</span>
+          <ul className={`mt-1 overflow-hidden ${listCard}`}>
+            {favorites.map((restaurant, index) => (
+              <li key={restaurant.id} className={index ? "border-t border-slate-200 dark:border-divider" : ""}>
+                <Link href={`/restaurant/${restaurant.id}`} className="flex h-[68px] items-center gap-3 px-3.5 active:bg-slate-50 dark:active:bg-surface-hover focus-ring">
+                  <NativeRestaurantLogo src={restaurant.logo} size={44} />
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-base font-semibold">{restaurant.name}</span>
+                    {restaurant.itemCount ? <span className="block text-[13px] text-slate-500 dark:text-slate-400">{restaurant.itemCount} items</span> : null}
+                  </span>
+                  <ChevronRight size={18} strokeWidth={2.4} className="shrink-0 text-slate-400" aria-hidden="true" />
                 </Link>
               </li>
             ))}

@@ -3,11 +3,10 @@ import { ChevronRight } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { recentRestaurants, type readHistory } from "@/lib/history/browsingHistory";
-import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { formatRelativeTime } from "@/lib/formatRelativeTime";
 import type { SearchIndexEntry } from "@/lib/search/searchIndex";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import { hasCompleteDefaultNutrition, resolveHistoryEntry } from "./historyPresentation";
+import { resolveHistoryEntry, topPicks } from "./historyPresentation";
 import HistoryItemLink from "./HistoryItemLink";
 export default function ContinueBrowsingCarousel({ history, restaurants, index }: {
     history: ReturnType<typeof readHistory>;
@@ -23,7 +22,8 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
             <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900">Continue browsing</h2>
             <div className="native-home-carousel" aria-label="Recently browsed restaurants">{recent.map(group => {
                 const restaurant = restaurants.find(r => r.id === group.restaurantId)!;
-                const tiles = group.entries.flatMap(e => resolveHistoryEntry(e, index) ?? []).slice(0, 3);
+                const viewed = group.entries.flatMap(e => resolveHistoryEntry(e, index) ?? []).slice(0, 3);
+                const tiles = viewed.length ? viewed : topPicks(restaurant.id, index);
                 return (
                     <article key={restaurant.id} className="w-[320px] max-w-full shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2">
                         <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-70 focus-ring">
@@ -39,7 +39,6 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                                 <HistoryItemLink key={tile.href} entry={tile} label={`View ${tile.name} at ${restaurant.name}`} className="min-w-0 active:scale-[.98] focus-ring">
                                     <RestaurantItemImage src={tile.image} alt="" imagePresentation={tile.imagePresentation} fallbackClassName="object-cover" containerClassName="aspect-square overflow-hidden rounded-[20px] bg-slate-100" />
                                     <p className="mt-[7px] truncate text-[13px] font-semibold">{tile.name}</p>
-                                    {tile.item && hasCompleteDefaultNutrition(tile.item) ? <p className="text-xs text-slate-500">{Math.round(getDefaultMenuItemNutrition(tile.item).calories ?? 0).toLocaleString("en-US")} cal</p> : null}
                                 </HistoryItemLink>
                             ))}</div>
                         ) : null}

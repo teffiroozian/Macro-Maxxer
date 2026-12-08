@@ -1,32 +1,39 @@
 "use client";
 import { useBrowsingHistory } from "@/lib/history/useBrowsingHistory";
 import { useMenuItemSearch } from "@/lib/search/useMenuItemSearch";
-import type { HomeExploreSpot } from "@/lib/native/exploreSpots";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import ThemeToggle from "@/components/ThemeToggle";
 import HomeHeader from "./home/HomeHeader";
+import CurrentOrderCard from "./home/CurrentOrderCard";
 import FavoriteRestaurants from "./home/FavoriteRestaurants";
 import SavedMealsCarousel from "./home/SavedMealsCarousel";
 import PreviousOrdersCarousel from "./home/PreviousOrdersCarousel";
 import ContinueBrowsingCarousel from "./home/ContinueBrowsingCarousel";
+import JustAddedCarousel from "./home/JustAddedCarousel";
 import ExploreCarousel from "./home/ExploreCarousel";
 
-export default function NativeHomePage({ restaurants, exploreSpots = [] }: {
+// Sections hide themselves until they have something to show, so a first visit
+// reads Favorites, Just added, Explore, and a returning one leads with the meal
+// in progress and what they ordered before.
+export default function NativeHomePage({ restaurants, itemCounts = {} }: {
   restaurants: RestaurantIndexEntry[];
-  exploreSpots?: HomeExploreSpot[];
+  itemCounts?: Record<string, number>;
 }) {
   const history = useBrowsingHistory();
-  const { searchIndex } = useMenuItemSearch("", { enabled: history.entries.length > 0 });
+  const browsed = history.entries.length > 0 || history.visits.length > 0;
+  const { searchIndex } = useMenuItemSearch("", { enabled: browsed });
   return (
     <main className="native-dashboard native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[calc(18px+var(--safe-area-left))] pr-[calc(18px+var(--safe-area-right))] pt-[calc(var(--safe-area-top)+6px)] text-slate-900">
       <div className="mx-auto w-full max-w-2xl">
         <HomeHeader />
-        <FavoriteRestaurants restaurants={restaurants} />
-        <SavedMealsCarousel restaurants={restaurants} />
+        <CurrentOrderCard restaurants={restaurants} />
+        <FavoriteRestaurants restaurants={restaurants} itemCounts={itemCounts} />
         <PreviousOrdersCarousel restaurants={restaurants} />
+        <SavedMealsCarousel restaurants={restaurants} />
         {/* Wait for item data, or late cards shift the scroll-snapped row. */}
-        {history.entries.length === 0 || searchIndex ? <ContinueBrowsingCarousel history={history} restaurants={restaurants} index={searchIndex ?? []} /> : null}
-        <ExploreCarousel spots={exploreSpots} />
+        {!browsed || searchIndex ? <ContinueBrowsingCarousel history={history} restaurants={restaurants} index={searchIndex ?? []} /> : null}
+        <JustAddedCarousel restaurants={restaurants} />
+        <ExploreCarousel restaurants={restaurants} />
         <div className="mt-8 flex justify-center"><ThemeToggle /></div>
       </div>
     </main>
