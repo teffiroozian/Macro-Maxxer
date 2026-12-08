@@ -3,6 +3,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronLeft, LayoutList } from "lucide-react";
 import ChipotleReadyMadeMenu from "@/components/native/chipotle/ChipotleReadyMadeMenu";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
+import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
@@ -37,11 +38,24 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
   // While a tap's jump is running, scrolling must not move the active tab.
   const jumping = useRef(0);
   const allItems = useMemo(() => sections.flatMap((entry) => entry.items), [sections]);
+  // The long menu is grouped by menu category. A tab can hold several of them
+  // (Chipotle's Chips & Sides: Chips & Dips, Single Sides...), so each group
+  // knows the tab it belongs to.
+  const tabOfGroup = useMemo(() => {
+    const map = new Map<string, string>();
+    sections.forEach((entry) => entry.items.forEach((item) => {
+      const group = getPrimaryMenuCategory(item);
+      if (group && !map.has(group)) map.set(group, entry.id);
+    }));
+    return map;
+  }, [sections]);
+  const tabOf = (group: string) => tabOfGroup.get(group) ?? group;
+  const groupsOf = (id: string) => [...document.querySelectorAll<HTMLElement>("main [data-menu-group]")].filter((group) => group.offsetParent && tabOf(group.dataset.menuGroup ?? "") === id);
 
   // Where content starts below the header, tabs and sticky controls.
   const stickyBottom = () => document.querySelector("[data-menu-controls]")?.getBoundingClientRect().bottom ?? HEADER + 110;
   const jumpTo = (id: string, smooth: boolean) => {
-    const group = document.querySelector<HTMLElement>(`[data-menu-group="${CSS.escape(id)}"]`);
+    const group = groupsOf(id)[0];
     if (!group) return;
     window.clearTimeout(jumping.current);
     jumping.current = window.setTimeout(() => { jumping.current = 0; }, smooth ? 700 : 50);
@@ -66,15 +80,15 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
         if (jumping.current) return;
         const line = stickyBottom() + 8;
         let next = sections[0]?.id;
-        document.querySelectorAll<HTMLElement>("[data-menu-group]").forEach((group) => {
-          if (group.getBoundingClientRect().top <= line) next = group.dataset.menuGroup ?? next;
+        document.querySelectorAll<HTMLElement>("main [data-menu-group]").forEach((group) => {
+          if (group.offsetParent && group.getBoundingClientRect().top <= line) next = tabOf(group.dataset.menuGroup ?? "") || next;
         });
         if (next) setActive(next);
       });
     };
     window.addEventListener("scroll", follow, { passive: true });
     return () => { window.removeEventListener("scroll", follow); cancelAnimationFrame(frame); };
-  }, [sections]);
+  }, [sections, tabOfGroup]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // The tab strip keeps up with the active category. The URL keeps the
   // category that was opened: rewriting it re-renders the whole page.

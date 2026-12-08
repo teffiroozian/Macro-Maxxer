@@ -4,7 +4,7 @@ import { ChevronDown, ChevronUp, X } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { NativeMacroLine } from "@/components/native/item/NativeChoiceLayout";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import MacroTotalRow, { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
@@ -44,7 +44,7 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
 
   return (
     <>
-      {open ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
+      <div aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${open ? "opacity-100" : "pointer-events-none opacity-0"}`} />
       <section aria-label={open ? `${title}, review` : title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
         <button type="button" aria-expanded={open} disabled={empty} onClick={() => setOpen(!open)} className="flex h-11 cursor-pointer items-center gap-2 rounded-[22px] pl-1.5 pr-2 text-left disabled:cursor-default focus-ring">
           {open ? null : (
@@ -64,19 +64,19 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
           )}
         </button>
 
-        {open ? (
-          <div className="-mt-1 overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 400px))" }}>
-            {score !== undefined ? (
-              <div className="mb-1.5 flex items-center gap-2.5 rounded-2xl bg-accent-soft px-3 py-2.5">
-                <span className="flex-1 text-sm font-bold text-emerald-900">Protein Score</span>
-                <NativeProteinScorePill score={score} />
+        {/* The review grows open and folds shut (rows 0fr <-> 1fr animate the real height). */}
+        {empty ? null : (
+          <div inert={!open} className={`-mt-1 grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.25,0.8,0.3,1)] motion-reduce:transition-none ${open ? "grid-rows-[1fr] opacity-100" : "-mb-2.5 grid-rows-[0fr] opacity-0"}`}>
+            <div className="min-h-0 overflow-hidden">
+              <div className="overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 400px))" }}>
+                {score !== undefined ? <div className="mb-1.5"><NativeProteinScorePill score={score} /></div> : null}
+                <ul aria-label="In your build">
+                  {items.map((item) => <ReviewRow key={item.id} item={item} build={build} />)}
+                </ul>
               </div>
-            ) : null}
-            <ul aria-label="In your build">
-              {items.map((item) => <ReviewRow key={item.id} item={item} build={build} />)}
-            </ul>
+            </div>
           </div>
-        ) : null}
+        )}
 
         <div className="mx-2 h-px bg-[#eef2f6]" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
@@ -104,18 +104,13 @@ function ReviewRow({ item, build }: { item: MenuItem; build: ChipotleBuild }) {
   const nutrition = nutritionOf(item);
   const control = build.portionControl(item);
   const fixed = build.isLocked(id) || build.isShell(id);
-  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? Math.round(nutrition[key]) : "—");
+  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? Math.round(nutrition[key] as number) : NaN);
   return (
-    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2 first:border-t-0">
+    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14.5px] font-bold">{item.name}</span>
-        <span className="mt-0.5 flex gap-2 text-xs font-extrabold tabular-nums">
-          <span className={macroColorTokens.calories.valueClassName}>{value("calories")} cal</span>
-          <span className={macroColorTokens.protein.valueClassName}>{value("protein")} P</span>
-          <span className={macroColorTokens.carbs.valueClassName}>{value("carbs")} C</span>
-          <span className={macroColorTokens.totalFat.valueClassName}>{value("totalFat")} F</span>
-        </span>
+        <span className="mt-1.5 block"><NativeMacroLine macros={{ calories: value("calories"), protein: value("protein"), carbs: value("carbs"), totalFat: value("totalFat") }} align="start" /></span>
       </span>
       {control && !control.disabled ? (
         <label className="relative flex h-7 shrink-0 items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-within:ring-2 focus-within:ring-accent">

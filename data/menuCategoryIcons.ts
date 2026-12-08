@@ -106,6 +106,9 @@ export const CATEGORY_ICONS: Record<string, LucideIcon> = {
   "dipping sauces": ToggleLeft,
   sauces: ToggleLeft,
   "chips & dips": Triangle,
+  // Chipotle's ready-made menus (Explore tabs).
+  "high-protein-menu": Dumbbell,
+  "chips-sides": Triangle,
   "single sides": Cylinder,
   "protein meals": UtensilsCrossed,
   "protein cups": Ham,

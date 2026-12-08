@@ -14,7 +14,6 @@ import RestaurantTopBar from "@/components/native/restaurant/RestaurantTopBar";
 import RestaurantYoursSheet from "@/components/native/restaurant/RestaurantYoursSheet";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
 import { useRestaurantScroll } from "@/components/native/restaurant/useRestaurantScroll";
-import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { getEntreeBaseSummary } from "@/components/restaurant-view/chipotle/entreeBaseSummary";
 import { chipotlePresentationGroupForCompatibleId } from "@/data/restaurants/chipotle-generated-presentation";
 import { useFavoriteRestaurants, useOrderHistory, useSavedMeals } from "@/hooks/useHomeCollections";
@@ -34,6 +33,7 @@ import type { CoreMacros } from "@/types/nutrition";
 import type { RestaurantData } from "@/types/restaurant";
 import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./ChipotleBasePicker";
 import ChipotleBuilder from "./ChipotleBuilder";
+import NativeOrderBar from "@/components/native/order/NativeOrderBar";
 import { BUILD_ENTREES, isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ReadyMadeGroup } from "./useChipotleBuild";
 
 const BUILD_TITLES: Record<BuildEntree, string> = {
@@ -76,7 +76,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const { openPreview } = useGlobalItemPreview();
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
-  const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
+  const { dismissLastAddedPreview } = useCart();
   const { favorites, toggle: toggleFavorite } = useFavoriteRestaurants();
   const savedMeals = useSavedMeals();
   const orderHistory = useOrderHistory();
@@ -110,8 +110,6 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const [yours, setYours] = useState<YoursTab | null>(null);
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState("");
-  const [notice, setNotice] = useState<SavedNotice | null>(null);
-  const noticeId = useRef(0);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const listTop = useRef<HTMLDivElement>(null);
@@ -119,7 +117,6 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const searchButton = useRef<HTMLButtonElement>(null);
   const { compact } = useRestaurantScroll(bar, listTop);
   const closeYours = useCallback(() => setYours(null), []);
-  const closeNotice = useCallback(() => setNotice(null), []);
 
   // Each screen starts at its top.
   const screen = entree ?? group ?? "bases";
@@ -134,28 +131,16 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     else router.replace(pathname, { scroll: false });
   };
 
-  const say = (message: string, undo?: () => void) => {
-    noticeId.current += 1;
-    setNotice({ id: noticeId.current, text: message, undo });
-  };
-  const confirmAdded = (label: string, added: CartItem[], before: CartItem[], replaced: boolean) => {
-    dismissLastAddedPreview();
-    say(`${label} added to order`, () => {
-      added.forEach((item) => removeItem(item.id));
-      if (replaced) before.forEach(addItem);
-      dismissLastAddedPreview();
-    });
-  };
+  // Like every restaurant page: the order bar shows the add (outside a build), so there's no Undo toast.
+  const confirmAdded = () => dismissLastAddedPreview();
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    const before = cartItems;
     closeYours();
-    requestAddItems(added, ({ replaced }) => confirmAdded(label, added, before, replaced));
+    requestAddItems(added, confirmAdded);
   };
   const addBuild = (added: CartItem, done: () => void) => {
-    const before = cartItems;
-    requestAddItems([added], ({ replaced }) => {
-      confirmAdded(added.name, [added], before, replaced);
+    requestAddItems([added], () => {
+      confirmAdded();
       done();
     });
   };
@@ -173,7 +158,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     const { item, variant } = source(row);
     void openPreview(id, item, variant?.id);
   };
-  const addOne = (row: MenuItem, title: string) => {
+  const addOne = (row: MenuItem) => {
     const match = inCart(row);
     if (match) {
       updateQuantity(match.id, match.quantity + 1, { markAsJustAdded: true });
@@ -182,14 +167,13 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
       return;
     }
     const { item, variant } = source(row);
-    const before = cartItems;
     const added: CartItem = {
       id: crypto.randomUUID(),
       restaurantId: id,
       itemId: item.id ?? item.name,
       ...buildStandardCartItemPayload({ item, selectedVariant: variant, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, variant) }),
     };
-    requestAddItem(added, ({ replaced }) => confirmAdded(title, [added], before, replaced));
+    requestAddItem(added, confirmAdded);
   };
 
   // iOS only opens the keyboard when focus lands inside the tap itself.
@@ -211,13 +195,11 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
 
   const listProps = { inCart, onOpen: openItem, onAdd: addOne, onRemove: (match: CartItem) => updateQuantity(match.id, match.quantity - 1) };
 
-  const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
 
   if (entree) {
     return (
       <>
         <ChipotleBuilder key={entree} restaurantId={id} entree={entree} ingredients={ingredients} config={config} logo={logo} title={BUILD_TITLES[entree]} onBack={back} onAdd={addBuild} />
-        {toast}
       </>
     );
   }
@@ -231,7 +213,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        {toast}
+        <NativeOrderBar />
       </>
     );
   }
@@ -271,7 +253,8 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         )}
       </main>
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
-      {toast}
+      {/* The order so far, on the page and the menus; a build has its own card instead. */}
+      {searching ? null : <NativeOrderBar />}
     </>
   );
 }

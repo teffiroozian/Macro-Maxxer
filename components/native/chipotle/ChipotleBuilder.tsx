@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { Check, ChevronLeft, Lock, Plus } from "lucide-react";
+import { Bean, Check, ChevronLeft, Drumstick, LeafyGreen, Lock, Plus, SquarePlus, Sprout, UtensilsCrossed, type LucideIcon } from "lucide-react";
+import { getCategoryIcon } from "@/data/menuCategoryIcons";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
@@ -128,7 +129,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
                 const on = entry.id === active;
                 return (
                   <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
-                    {entry.label}
+                    {(() => { const Icon = navIcon(entry.id); return <Icon size={16} strokeWidth={2.1} aria-hidden="true" />; })()}{entry.label}
                   </button>
                 );
               })}
@@ -245,9 +246,9 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
         aria-disabled={locked || full || undefined}
         aria-label={`${item.name}, ${calories} calories${locked ? ", included" : ""}${full ? ", category full" : ""}`}
         onClick={() => { if (!locked && !full) build.toggle(item); }}
-        className={`flex w-full items-center gap-3 rounded-[22px] py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
+        className={`flex w-full items-center gap-3 rounded-[22px] py-2 pl-2 pr-3 text-left [-webkit-tap-highlight-color:transparent] focus-ring ${locked ? "cursor-default" : "cursor-pointer"}`}
       >
-        <RestaurantItemImage src={ingredientIcon(item.name)} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100 p-2" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
+        <RestaurantItemImage src={item.image || ingredientIcon(item.name)} alt="" imagePresentation={item.imagePresentation} containerClassName={`flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100 ${item.image ? "" : "p-2"}`} fallback={<CutleryIcon className="size-6 text-slate-400" />} />
         <span className="block min-w-0 flex-1">
           <span className="block truncate font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{item.name}</span>
           <MenuMacros nutrition={nutrition} className="mt-1.5" />
@@ -261,11 +262,11 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
         )}
       </button>
       {control ? (
-        <div role="radiogroup" aria-label={`${item.name} portion`} className="mx-2 mb-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px]">
+        <div role="radiogroup" aria-label={`${item.name} portion`} className="native-grow-in mx-2 mb-2 flex gap-0.5 rounded-[14px] bg-slate-100 p-[3px]">
           {control.options.map((option) => {
             const chosen = option.id === control.selected;
             return (
-              <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={control.disabled} onClick={() => build.setPortion(item, option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold disabled:cursor-default focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)]" : "text-slate-600"} ${control.disabled ? "opacity-60" : ""}`}>{option.label}</button>
+              <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={control.disabled} onClick={() => build.setPortion(item, option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[11px] text-[13px] font-bold disabled:cursor-default focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)]" : "text-slate-600"} ${control.disabled ? "opacity-60" : ""}`}>{option.label}</button>
             );
           })}
         </div>
@@ -296,6 +297,10 @@ function ClearConfirm({ onCancel, onClear }: { onCancel: () => void; onClear: ()
     </div>
   );
 }
+
+// One icon per ingredient group in the top bar.
+const NAV_ICONS: Record<string, LucideIcon> = { base: UtensilsCrossed, proteins: Drumstick, rice: Sprout, beans: Bean, toppings: LeafyGreen, side: SquarePlus };
+const navIcon = (id: string) => NAV_ICONS[id] ?? getCategoryIcon(id);
 
 // Where the nav's bottom sits once it is stuck, so a tab tap lands its section
 // just under the nav even when the jump starts above the sticky point.

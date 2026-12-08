@@ -46,11 +46,13 @@ export function NativeSortRow<V extends string>({ title, value, options, onChang
 
 // A section title (with its count) that opens a sort row under it. The whole
 // title row is the button, not just the arrow.
-export function NativeSectionSort<V extends string>({ title, count, open, onToggle, value, options, onChange, label, highlighted = false, headingClassName, trailing, rowClassName = "" }: {
+export function NativeSectionSort<V extends string>({ title, count, open, onToggle, value, options, onChange, label, highlighted = false, headingClassName, trailing, rowTrailing, rowClassName = "" }: {
   title: string; count?: number; open: boolean; onToggle: () => void;
   value: V; options: SortChoice<V>[]; onChange: (value: V) => void; label?: string;
   // Green arrow when the section sorts differently from its default.
   highlighted?: boolean; headingClassName: string; trailing?: ReactNode; rowClassName?: string;
+  // Shown at the right of the sort row, only while it's open ("Sizes linked").
+  rowTrailing?: ReactNode;
 }) {
   const [menu, setMenu] = useState(false);
   return (
@@ -70,7 +72,10 @@ export function NativeSectionSort<V extends string>({ title, count, open, onTogg
       </div>
       {/* A fixed height animates both ways in every WebKit, so the row slides instead of jumping. */}
       <div inert={!open} className={`transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${open ? "h-[42px] opacity-100" : "h-0 opacity-0"} ${menu ? "overflow-visible" : "overflow-hidden"}`}>
-        <NativeSortRow title={title} value={value} options={options} onChange={onChange} label={label} onMenuChange={setMenu} className={`pb-2.5 ${rowClassName}`} />
+        <div className={`flex items-center justify-between gap-3 pb-2.5 ${rowClassName}`}>
+          <NativeSortRow title={title} value={value} options={options} onChange={onChange} label={label} onMenuChange={setMenu} />
+          {rowTrailing}
+        </div>
       </div>
     </>
   );

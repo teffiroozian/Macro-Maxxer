@@ -157,11 +157,15 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
       if (!bySort.has(sort)) bySort.set(sort, sort === view.sort ? result.rows : menuRows(menu, { filters: view.filters, sort }).rows);
       return bySort.get(sort)!;
     };
-    return base.map((group: MenuGroup) => {
+    // Groups follow the page's tabs: the order the items came in (Chipotle's Kids Drinks sit
+    // with Drinks, not before the High Protein Menu).
+    const position = new Map(items.map((item, index) => [item.id ?? item.name, index]));
+    const firstAt = (group: MenuGroup) => Math.min(...group.rows.map((row) => position.get(row.id ?? row.name) ?? Infinity));
+    return [...base].sort((a, b) => firstAt(a) - firstAt(b)).map((group: MenuGroup) => {
       const sort = overrides[group.id] ?? smartSectionSort(group.id, view.sort);
       return sort === view.sort ? { ...group, sort } : { ...group, sort, rows: rowsFor(sort).filter((row) => getPrimaryMenuCategory(row) === group.id) };
     });
-  }, [menu, result, view.sort, view.filters, anchored, overrides]);
+  }, [menu, result, view.sort, view.filters, anchored, overrides, items]);
   const ranked = !isDefaultOrderSort(view.sort);
   const mode = resolveCardDisplayMode(ranked ? getRankState(view.sort).metric : undefined, view.filters.cardDisplayOverride);
   const variantsShown = Boolean(view.filters.showServingSizeVariants || view.filters.showRecipeVariants || (view.filters.separateSizesInProteinScore && getRankState(view.sort).metric === "protein-score" && ranked));
@@ -202,7 +206,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
                 value={group.sort} options={SECTION_SORTS.filter((option) => option.value !== "highest-fiber" || menu.hasFiber)} label={sortLabel(group.sort)}
                 onChange={(value) => saveOverrides({ ...overrides, [group.id]: value })}
                 // Green when this section ranks differently from the menu.
-                highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" trailing={linkSwitch} />
+                highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" rowTrailing={linkSwitch} />
             ) : (
               <div className="flex h-11 items-center justify-between gap-3 px-0.5">
                 <h3 className="flex items-center gap-2 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span></h3>

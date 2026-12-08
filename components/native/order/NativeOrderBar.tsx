@@ -3,9 +3,9 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
+import { NativeMacroLine } from "@/components/native/item/NativeChoiceLayout";
 import NativeStepper from "@/components/native/item/NativeStepper";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getCartItemImagePresentation } from "@/lib/cart/cartItemLookup";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
@@ -77,18 +77,13 @@ export default function NativeOrderBar() {
 function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: number) => void }) {
   const name = formatCartItemName(item);
   const n = item.nutritionPerItem;
-  const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? Math.round(v * item.quantity) : "—");
+  const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
   return (
-    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2 first:border-t-0">
+    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14px] font-bold">{name}</span>
-        <span className="mt-0.5 flex gap-2 text-xs font-extrabold tabular-nums">
-          <span className={macroColorTokens.calories.valueClassName}>{value(n?.calories)} cal</span>
-          <span className={macroColorTokens.protein.valueClassName}>{value(n?.protein)} P</span>
-          <span className={macroColorTokens.carbs.valueClassName}>{value(n?.carbs)} C</span>
-          <span className={macroColorTokens.totalFat.valueClassName}>{value(n?.totalFat)} F</span>
-        </span>
+        <span className="mt-1.5 block"><NativeMacroLine macros={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} align="start" /></span>
       </span>
       <NativeStepper name={name} count={item.quantity} max={9} onDecrement={() => onQuantity(item.quantity - 1)} onIncrement={() => onQuantity(item.quantity + 1)} />
     </li>
