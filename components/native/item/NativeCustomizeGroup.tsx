@@ -42,6 +42,8 @@ function RowBody({ row }: { row: CustomizeRow }) {
   );
 }
 
+const extraOn = (row: CustomizeRow) => row.control.kind === "radio" && row.control.selected && Boolean(row.control.extra);
+
 const Chevron = () => (
   <svg width="8" height="14" viewBox="0 0 8 14" aria-hidden="true" className="mr-1 shrink-0"><path d="m1 1 6 6-6 6" stroke="#94a3b8" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
@@ -56,10 +58,20 @@ export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; 
       else if (t.type === "addon") handlers.selectAddon(t.ref, t.addon);
       else if (t.type === "variant") handlers.selectVariant?.(t.id);
     };
-    return (
-      <button type="button" role="radio" aria-checked={row.control.selected} onClick={onClick} className={`flex w-full items-center gap-3 py-[10px] ${border} focus-ring`}>
+    const button = (
+      <button type="button" role="radio" aria-checked={row.control.selected} onClick={onClick} className={`flex w-full items-center gap-3 py-[10px] ${extraOn(row) ? "" : border} focus-ring`}>
         {body}<Radio selected={row.control.selected} />
       </button>
+    );
+    const extra = row.control.extra;
+    if (!extra || !row.control.selected) return button;
+    // The picked protein offers Regular or Extra, like a builder ingredient.
+    return (
+      <div className={`flex flex-col ${border}`}>
+        {button}
+        <Segmented label={`${row.name} portion`} options={[{ id: "0", label: "Regular" }, { id: "1", label: "Extra" }]} selected={String(Math.min(1, extra.count))}
+          onSelect={(id) => handlers.setIngredientCount(extra.id, Number(id))} />
+      </div>
     );
   }
   if (row.control.kind === "portion") {
@@ -75,11 +87,19 @@ export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; 
   const { count, max } = row.control;
   const min = "min" in row.control ? row.control.min : undefined;
   const increment = () => (t.type === "sauce" ? handlers.incrementSauce(t.addon) : t.type === "ingredient" ? handlers.incrementIngredient(t.id) : undefined);
-  // At zero the whole row adds one; the stepper's own buttons keep working as usual.
+  // The whole row is a toggle: at zero a tap adds one, and a picked sauce, dressing or add-on
+  // comes off with another tap. Parts already on the item only use the stepper.
+  // The stepper's own buttons keep working as usual.
   const tapToAdd = count === 0 && max > 0;
+  const tapToClear = count > 0 && (min ?? 0) === 0 && (t.type === "sauce" || (t.type === "ingredient" && !row.included));
+  const clear = () => {
+    if (t.type === "sauce") for (let i = 0; i < count; i += 1) handlers.decrementSauce(t.addon);
+    else if (t.type === "ingredient") handlers.setIngredientCount(t.id, 0);
+  };
+  const toggle = tapToAdd ? increment : tapToClear ? clear : undefined;
   return (
-    <div onClick={tapToAdd ? (e) => { if (!(e.target as HTMLElement).closest("button")) increment(); } : undefined}
-      className={`flex items-center gap-3 py-[10px] ${tapToAdd ? "cursor-pointer active:opacity-70" : ""} ${border}`}>
+    <div onClick={toggle ? (e) => { if (!(e.target as HTMLElement).closest("button")) toggle(); } : undefined}
+      className={`flex items-center gap-3 py-[10px] ${toggle ? "cursor-pointer active:opacity-70" : ""} ${border}`}>
       {body}
       <NativeStepper
         name={row.name}

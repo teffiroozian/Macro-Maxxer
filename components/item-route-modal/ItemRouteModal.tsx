@@ -1851,6 +1851,8 @@ export default function ItemRouteModal({
             >
                 <div className="item-route-modal-root relative h-full w-full overflow-hidden bg-[#eef2f6]">
                     <NativeItemDetails
+                        // A new item starts at the top, with its own top bar.
+                        key={item.id ?? item.name}
                         restaurantId={restaurantId}
                         restaurantName={restaurantName}
                         item={item}

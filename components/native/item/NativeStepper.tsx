@@ -10,7 +10,8 @@ export default function NativeStepper({ name, count, max, min = 0, onDecrement, 
   const atMax = count >= max;
   const removes = count === 1 && min === 0;
   return (
-    <div className="flex h-[34px] shrink-0 items-center rounded-[17px] bg-[#f1f5f9] text-slate-900">
+    // Picked (one or more): the stepper turns soft green, so chosen rows stand out in a long list.
+    <div className={`flex h-[34px] shrink-0 items-center rounded-[17px] transition-colors duration-150 motion-reduce:transition-none ${count > 0 && min === 0 ? "bg-[#e5f2ec] text-accent-strong" : "bg-[#f1f5f9] text-slate-900"}`}>
       <button type="button" onClick={onDecrement} disabled={atMin} aria-label={removes ? `Remove ${name}` : `Decrease ${name}`} className="flex h-[34px] w-8 items-center justify-center disabled:opacity-30 focus-ring">{removes ? trash : minus}</button>
       <span aria-live="polite" aria-label={`${name}, ${count}`} className="min-w-3 text-center text-sm font-bold tabular-nums">{count}</span>
       <button type="button" onClick={onIncrement} disabled={atMax} aria-label={`Increase ${name}`} className="flex h-[34px] w-8 items-center justify-center disabled:opacity-30 focus-ring">{plus}</button>

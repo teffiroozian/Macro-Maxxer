@@ -67,7 +67,9 @@ export type CustomizeRow = {
   // On the item by default: listed under the Included tab.
   included?: boolean;
   control:
-    | { kind: "radio"; selected: boolean }
+    // extra: a protein's Regular/Extra choice, shown under it once it's picked (the extra
+    // portion is its own ingredient, counted 0 or 1).
+    | { kind: "radio"; selected: boolean; extra?: { id: string; count: number } }
     | { kind: "stepper"; count: number; max: number; min?: number }
     | { kind: "portion"; count: number; options: Array<{ label: string; count: number }> };
   target: CustomizeTarget;

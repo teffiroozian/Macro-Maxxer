@@ -13,7 +13,8 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
 }) {
   const [partKey, setPartKey] = useState<string | undefined>(undefined);
   // Each opening starts on the whole meal.
-  useEffect(() => { if (open) setPartKey(undefined); }, [open]);
+  const [wasOpen, setWasOpen] = useState(open);
+  if (open !== wasOpen) { setWasOpen(open); if (open) setPartKey(undefined); }
   const part = parts.length > 1 ? parts.find((x) => x.key === partKey) ?? parts[0] : undefined;
   const nutrition = part?.nutrition ?? total;
   const isWhole = !part || part === parts[0];

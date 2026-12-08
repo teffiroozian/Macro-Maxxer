@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
+import NativeItemTopBar, { useItemTopBar } from "./NativeItemTopBar";
 import restaurantIndex from "@/data/restaurants/index.json";
 import {
   bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
@@ -208,6 +209,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   const slots = useMemo(() => resolveBundleSlots(item.bundle, menuItems), [item.bundle, menuItems]);
   const [selection, setSelection] = useState<BundleSelection>(() => defaultBundleSelection(item.bundle.slots));
   const [quantity, setQuantity] = useState(1);
+  const topBar = useItemTopBar();
 
   const logo = (restaurantIndex as { id: string; logo: string }[]).find((r) => r.id === restaurantId)?.logo;
   const complete = isBundleComplete(slots, selection);
@@ -247,12 +249,8 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
 
   return (
     <div className="relative h-full w-full overflow-hidden bg-[#eef2f6]">
-      <div className="absolute inset-x-0 top-[calc(var(--safe-area-top)+4px)] z-30 flex items-center justify-between px-4">
-        <button type="button" onClick={onBack} aria-label="Back" className="flex size-10 items-center justify-center rounded-full bg-white text-slate-900 shadow-[0_2px_10px_rgba(15,23,42,0.12)] focus-ring">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-        </button>
-      </div>
-      <div className="h-full overflow-y-auto overscroll-contain pb-[calc(200px+var(--safe-area-bottom))]">
+      <NativeItemTopBar onBack={onBack} title={item.name} image={image} presentation={item.imagePresentation} condensed={topBar.condensed} />
+      <div onScroll={topBar.onScroll} className="h-full overflow-y-auto overscroll-contain pb-[calc(200px+var(--safe-area-bottom))]">
         <NativeItemHero image={image} presentation={item.imagePresentation} title={item.name} subtitle={subtitle}
           restaurantName={restaurantName} restaurantLogo={logo} editing={false} macros={macros} />
         {hasChoiceDefaults ? (
