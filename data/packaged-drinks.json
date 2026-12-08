@@ -5,7 +5,9 @@
     "2l-bottle": { "label": "2-liter bottle", "flOz": 67.628 },
     "12oz-can": { "label": "12 oz can", "flOz": 12 },
     "16oz-bottle": { "label": "16 oz bottle", "flOz": 16 },
-    "12oz-glass-bottle": { "label": "12 oz glass bottle", "flOz": 12 }
+    "12oz-glass-bottle": { "label": "12 oz glass bottle", "flOz": 12 },
+    "16.9oz-bottle": { "label": "16.9 oz bottle", "flOz": 16.9 },
+    "6oz-drink-box": { "label": "6 oz drink box", "flOz": 6 }
   },
   "products": {
     "coca-cola-original": {
@@ -70,6 +72,111 @@
       "source": { "url": "https://www.powerade.com/products/powerade", "retrievedAt": "2026-12-07", "printed": "Nutrition Facts, Serving Size 12 fl oz; not a significant source of sat. fat, trans fat, cholest., fiber" },
       "serving": { "flOz": 12, "text": "12 fl oz" },
       "nutrition": { "calories": 80, "protein": 0, "carbs": 21, "totalFat": 0, "sodium": 240, "sugars": 21, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
+    },
+    "pepsi": {
+      "name": "Pepsi",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001291", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000001291). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
+      "nutrition": { "calories": 250, "protein": 0, "carbs": 69, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 55, "sugars": 69 }
+    },
+    "pepsi-zero-sugar": {
+      "name": "Pepsi Zero Sugar",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000018800", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000018800). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 65, "sugars": 0 }
+    },
+    "diet-pepsi": {
+      "name": "Diet Pepsi",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171741", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 20 fl oz (591 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000171741). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 60, "sugars": 0 }
+    },
+    "starry": {
+      "name": "Starry Lemon Lime",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221514", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000221514). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
+      "nutrition": { "calories": 240, "protein": 0, "carbs": 65, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 55, "sugars": 65 }
+    },
+    "mountain-dew": {
+      "name": "Mountain Dew",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001314", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000001314). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
+      "nutrition": { "calories": 290, "protein": 0, "carbs": 77, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 105, "sugars": 77 }
+    },
+    "pure-leaf-sweet-tea": {
+      "name": "Pure Leaf Sweet Tea",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000286193", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000286193). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 18.5, "text": "1 bottle (18.5 fl oz)" },
+      "nutrition": { "calories": 160, "protein": 0, "carbs": 42, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 0, "sugars": 42 }
+    },
+    "dole-lemonade": {
+      "name": "Dole Lemonade",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000064494", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, 2.5 servings per container, Serving Size 8 fl oz (240 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000064494). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 8, "text": "8 fl oz (240 mL), 2.5 servings per 20 oz bottle" },
+      "nutrition": { "calories": 110, "protein": 0, "carbs": 28, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 160, "sugars": 28 }
+    },
+    "gatorade-cool-blue": {
+      "name": "Gatorade Thirst Quencher Cool Blue",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000324815", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (591 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00052000324815). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (591 mL)" },
+      "nutrition": { "calories": 140, "protein": 0, "carbs": 35, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 270, "sugars": 35 }
+    },
+    "gatorade-fruit-punch": {
+      "name": "Gatorade Thirst Quencher Fruit Punch",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000328660", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (591 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00052000328660). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (591 mL)" },
+      "nutrition": { "calories": 140, "protein": 0, "carbs": 35, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 270, "sugars": 35 }
+    },
+    "gatorade-zero-orange": {
+      "name": "Gatorade Zero Sugar Orange",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000042139", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 20 fl oz (591 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00052000042139). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (20 fl oz, 591 mL)" },
+      "nutrition": { "calories": 5, "protein": 0, "carbs": 1, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 270, "sugars": 0 }
+    },
+    "propel-kiwi-strawberry": {
+      "name": "Propel Kiwi Strawberry",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000707786", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 bottle (591 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00052000707786). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 20, "text": "1 bottle (591 mL)" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 270, "sugars": 0 }
+    },
+    "aquafina": {
+      "name": "Aquafina",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001086", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 16.9 fl oz (500 mL) (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000001086). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 16.9, "text": "1 bottle (16.9 fl oz, 500 mL)" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 0, "sugars": 0 }
+    },
+    "poppi-orange": {
+      "name": "poppi Orange",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00724190812877", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 Can (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00724190812877). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 30, "protein": 0, "carbs": 9, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 3, "sodium": 0, "sugars": 5 }
+    },
+    "poppi-strawberry-lemon": {
+      "name": "poppi Strawberry Lemon",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00709586514856", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 Can (Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00709586514856). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 30, "protein": 0, "carbs": 9, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 3, "sodium": 0, "sugars": 5 }
+    },
+    "honest-kids-super-fruit-punch": {
+      "name": "Honest Kids Super Fruit Fruit Punch",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/honest", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 drink box (6 FL OZ / 177 mL)" },
+      "serving": { "flOz": 6, "text": "1 drink box (6 fl oz)" },
+      "nutrition": { "calories": 35, "protein": 0, "carbs": 8, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 15, "sugars": 8 }
     }
   }
 }

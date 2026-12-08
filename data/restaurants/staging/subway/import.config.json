@@ -1,0 +1,305 @@
+{
+  "id": "subway",
+  "name": "Subway",
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.subway.com/en-us",
+      "assetUrl": null,
+      "sourceLocator": "Header wordmark on the subway.com home page (img alt 'subway logo', /en-us/media_118b07f773130fd94df02a1e88280b3985d3bad7c.png, 480 × 96 PNG). subway.com refuses plain HTTP clients, so the file was saved through the Claude app's browser pane as logo-source.png.",
+      "retrievedAt": "2026-12-08"
+    },
+    "coverColor": {
+      "hex": "#068332",
+      "source": "subway.com site CSS :root --color-subway-green (also --color-primary): #068332, read on the home page 2026-12-08"
+    }
+  },
+  "sources": {
+    "pdf": {
+      "url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf",
+      "linkedFrom": "https://www.subway.com/en-us/menunutrition/nutrition ('Nutrition Data Tables (USA)')",
+      "title": "U.S. Nutrition Information, October 2026",
+      "lastModified": "2026-10-02T14:09:24Z",
+      "retrievedAt": "2026-12-08"
+    },
+    "store": {
+      "url": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+      "note": "Subway's own ordering site, store 1135-0 (1315 S University Ave, Ann Arbor, MI). Its JSON (store-menu, product-modifiers) holds each size's printed panel and Subway's unrounded per-part numbers. Read in the browser pane: subway.com refuses plain HTTP clients."
+    },
+    "drinkLabels": {
+      "url": "https://www.pepsicoproductfacts.com/",
+      "note": "PepsiCo's own label service (services/labels/index?gtin=…) for the bottles Subway resells; Honest Kids from coca-cola.com/us/en/brands/honest. Kept in data/packaged-drinks.json."
+    }
+  },
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "store": "evidence/store-1135-0.json",
+    "bottleLabels": "evidence/bottle-labels.json"
+  },
+  "reader": "scripts/pipeline/trial/subway-import.mjs",
+  "sourceType": "Subway's ordering site per store (printed panel per size, unrounded per-part numbers, default builds) cross-checked against Subway's national nutrition PDF.",
+  "pdf": {
+    "sections": [
+      "SANDWICHES",
+      "WRAPS",
+      "SALADS",
+      "PROTEIN BOWLS",
+      "BREAKFAST & PIZZA & SLIDERS",
+      "BREADS & INGREDIENTS",
+      "DESSERTS & SIDES"
+    ],
+    "notes": "6\" values; one footlong = two 6\" servings. Wraps: 12\" wrap, cheese, select vegetables and the footlong meat portion. Salads: lettuce, spinach, tomatoes, onions, green peppers, cucumbers, olives, protein and cheese; no dressing unless noted. Protein Bowls: footlong meat portion and the same vegetables; no dressing or cheese unless noted."
+  },
+  "sections": {
+    "2": "Breakfast",
+    "6": "Fresh Fit for Kids",
+    "600": "Personal Pizza",
+    "781": "Snacks, Sides & Desserts",
+    "782": "Drinks",
+    "1176": "Salads",
+    "1178": "Wraps",
+    "1180": "Sandwiches",
+    "1182": "Protein Bowls",
+    "1466": "Soups",
+    "1553": "Protein Pockets"
+  },
+  "sectionsNote": "The store menu's main categories, in the store data's order; items in each by its sub-categories (Steak, Chicken, Italians, Deli Classics, Clubs, Local Favorites) and their own order. Promotional copies (Late Night, Sub/Meal of the Day, Deli Faves, Quick Add On) repeat products listed here and are skipped.",
+  "promoCategories": [
+    "1727",
+    "1728",
+    "1637",
+    "1609",
+    "1638",
+    "1616",
+    "1542",
+    "725",
+    "1370",
+    "823"
+  ],
+  "suffix": {
+    "Wrap": "Wrap",
+    "Salad": "Salad",
+    "Protein Bowl": "Protein Bowl",
+    "Protein Pocket": "Protein Pocket"
+  },
+  "versions": {
+    "Footlong": "Footlong",
+    "6''": "6-inch"
+  },
+  "versionOrder": [
+    "6-inch",
+    "Footlong"
+  ],
+  "defaultVersion": "Footlong",
+  "defaultVersionNote": "Subway opens every sub as a Footlong (defaultBuildSize 2 = the Footlong build).",
+  "tabs": {
+    "Bread": {
+      "name": "Bread",
+      "single": true
+    },
+    "Protein": {
+      "name": "Protein"
+    },
+    "Egg": {
+      "name": "Egg"
+    },
+    "Chips": {
+      "name": "Chips"
+    },
+    "Cheese": {
+      "name": "Cheese"
+    },
+    "Extra": {
+      "name": "Add-Ons"
+    },
+    "Vegetable": {
+      "name": "Veggies"
+    },
+    "Sauce": {
+      "name": "Sauces"
+    },
+    "Seasonings": {
+      "name": "Seasonings"
+    }
+  },
+  "tabsNote": "Subway's groups, in Subway's order. Bread is one pick (a sub has one bread). Every other group is a quantity tab: Subway's one-cheese and sauce/veggie count limits are ordering limits and are not copied. Every included part can come off, bread too. Toasted / not toasted has no nutrition.",
+  "baseGroup": {
+    "group": "Bread",
+    "when": "the item's only Bread option is the item itself (Personal Cheese Pizza: the pizza), so it is the base, not an edit"
+  },
+  "saladDressing": {
+    "note": "Subway prints a sauce on a salad as the dressing portion, double the 6\" sauce (its nutrition PDF: \"Double sauce values for salad dressing portion\"), and its salad totals use it. Its per-part data agrees for every sauce but Regular Mayonnaise, listed at the 6\" 102 cal on salads while the salads that come with it carry 204 in their default and their total: the 204 is used."
+  },
+  "doubleProtein": {
+    "note": "Subway sells Double Protein on a whole sub: its listed calories add one more of the whole protein portion (every meat, and the egg on breakfast subs), rounded to 10. The app offers Extra on each meat (and the egg) as 2x that part, marked calculated, and only where Subway's Double agrees with the doubled portion under the conflict rule."
+  },
+  "portionRule": "Subway lists Light, Regular and Extra calories per veggie, sauce and seasoning. Light is used when it is half of Regular (docs/rules/easy-portion-correction.md); Subway's two-thirds Light (most footlong sauces and veggies) is held. Extra is used when at least Regular (Subway's own Extra, often 1.33x or 1.5x). A portion's macros are the Regular panel scaled by Subway's calorie ratio for it (calculated).",
+  "pdfMatch": {
+    "aliases": {
+      "Honey Mustard": "Honey Mustard Chicken",
+      "Meatball": "Meatball Marinara",
+      "SANDWICHES|Turkey & Ham": "Oven-Roasted Turkey & Ham",
+      "Loaded Baked Potato": "Loaded Baked Potato with Bacon",
+      "GoGo squeeZ Apple Apple": "Applesauce",
+      "Raspberry Cheesecake Cookie": "Naturally Flavored Raspberry Cheesecake Cookie",
+      "Personal Cheese Pizza": "Cheese"
+    },
+    "saladSuffix": " with MVP Parmesan Vinaigrette"
+  },
+  "pdfNotUsed": [
+    {
+      "match": "^BREADS & INGREDIENTS\\|",
+      "why": "per-part rows: the store data gives every part unrounded and per size, so parts come from there"
+    },
+    {
+      "match": "\\|Fresh Fit",
+      "why": "Fresh Fit builds: not sold as their own items at this store"
+    },
+    {
+      "match": "(Big Hot Pastrami|Buffalo Chicken|Veggie Patty|Steak & Bacon|Meatball Pepperoni with)",
+      "why": "not on this store's menu"
+    },
+    {
+      "match": "\\|Sliders\\|",
+      "why": "sliders: not on this store's menu"
+    },
+    {
+      "match": "\\|8\" Pizza\\|(Bacon|Meatball|Pepperoni)",
+      "why": "topped pizzas: the store sells the cheese pizza with Bacon and Pepperoni add-ons (store per-part data)"
+    },
+    {
+      "match": "Artisan Flatbread\\|",
+      "why": "breakfast on Flatbread: a bread swap on the breakfast subs (store per-part data)"
+    },
+    {
+      "match": "Hash Browns",
+      "why": "hash browns: not on this store's menu"
+    },
+    {
+      "match": "^PROTEIN BOWLS\\|.*Veggie Delite",
+      "why": "not on this store's menu"
+    },
+    {
+      "match": "^(WRAPS|SALADS|PROTEIN BOWLS)\\|[^|]*\\|(Chipotle Philly|5 Meat Italian|Meatball Marinara|Meatball Pepperoni)$",
+      "why": "this build is not on this store's menu (the sub is)"
+    }
+  ],
+  "bottles": [
+    {
+      "store": "15850",
+      "name": "Propel Kiwi Strawberry",
+      "ref": "propel-kiwi-strawberry",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "15581",
+      "name": "poppi Orange",
+      "ref": "poppi-orange",
+      "container": "12oz-can"
+    },
+    {
+      "store": "15583",
+      "name": "poppi Strawberry Lemon",
+      "ref": "poppi-strawberry-lemon",
+      "container": "12oz-can"
+    },
+    {
+      "store": "13274",
+      "name": "Pepsi",
+      "ref": "pepsi",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13262",
+      "name": "Pepsi Zero Sugar",
+      "ref": "pepsi-zero-sugar",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13261",
+      "name": "Diet Pepsi",
+      "ref": "diet-pepsi",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13259",
+      "name": "Starry",
+      "ref": "starry",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13260",
+      "name": "Mountain Dew",
+      "ref": "mountain-dew",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13276",
+      "name": "Pure Leaf Sweet Iced Tea",
+      "ref": "pure-leaf-sweet-tea",
+      "container": "16.9oz-bottle"
+    },
+    {
+      "store": "13281",
+      "name": "Dole Lemonade",
+      "ref": "dole-lemonade",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "7091",
+      "name": "Gatorade Cool Blue",
+      "ref": "gatorade-cool-blue",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "7090",
+      "name": "Gatorade Fruit Punch",
+      "ref": "gatorade-fruit-punch",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "11374",
+      "name": "Gatorade Zero Sugar, Orange",
+      "ref": "gatorade-zero-orange",
+      "container": "20oz-bottle"
+    },
+    {
+      "store": "13258",
+      "name": "Aquafina",
+      "ref": "aquafina",
+      "container": "16.9oz-bottle"
+    },
+    {
+      "store": "5439",
+      "name": "Honest Kids Super Fruit Punch",
+      "ref": "honest-kids-super-fruit-punch",
+      "container": "6oz-drink-box"
+    }
+  ],
+  "bottleNote": "Subway's own panels for bottles are partial (no fat or protein, zero-calorie drinks print no calories) and Dole Lemonade's is per 8 fl oz while the store sells the 20 oz bottle. Every bottle uses the maker's label from data/packaged-drinks.json, sized to the bottle Subway names.",
+  "leftOut": {
+    "11084": "6 Pack Cookie Box: six cookies of your pick; each cookie is on the menu",
+    "Make It A Meal": "Subway's meal deals (a sub plus a side and a drink): each part is on the menu",
+    "50% More Protein": "sold on subs, but Subway's listed calories add a flat amount to the whole sub; the app has no 1.5x step. Double (Extra) is offered."
+  },
+  "app": {
+    "brand": "Subway",
+    "storeUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+    "storeLabel": "Subway 1135-0, 1315 S University Ave, Ann Arbor, MI",
+    "nutritionPage": "https://www.subway.com/en-us/menunutrition/nutrition",
+    "categoryOrder": [
+      "Sandwiches",
+      "Snacks, Sides & Desserts",
+      "Soups",
+      "Drinks",
+      "Protein Pockets",
+      "Breakfast",
+      "Protein Bowls",
+      "Wraps",
+      "Salads",
+      "Personal Pizza",
+      "Fresh Fit for Kids"
+    ],
+    "ingredientEdits": true,
+    "showPartial": true
+  }
+}

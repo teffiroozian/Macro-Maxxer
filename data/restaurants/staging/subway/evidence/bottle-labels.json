@@ -1,0 +1,244 @@
+{
+  "retrievedAt": "2026-12-08",
+  "note": "Maker labels read in the Claude app's browser pane; values copied into data/packaged-drinks.json.",
+  "labels": {
+    "pepsi": {
+      "gtin": "00012000001291",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001291",
+      "printed": "Serving Size 1 bottle",
+      "nutrition": {
+        "calories": 250,
+        "protein": 0,
+        "carbs": 69,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 55,
+        "sugars": 69
+      }
+    },
+    "pepsi-zero-sugar": {
+      "gtin": "00012000018800",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000018800",
+      "printed": "Serving Size 1 bottle",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 65,
+        "sugars": 0
+      }
+    },
+    "diet-pepsi": {
+      "gtin": "00012000171741",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171741",
+      "printed": "Serving Size 20 fl oz (591 mL)",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 60,
+        "sugars": 0
+      }
+    },
+    "starry": {
+      "gtin": "00012000221514",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221514",
+      "printed": "Serving Size 1 bottle",
+      "nutrition": {
+        "calories": 240,
+        "protein": 0,
+        "carbs": 65,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 55,
+        "sugars": 65
+      }
+    },
+    "mountain-dew": {
+      "gtin": "00012000001314",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001314",
+      "printed": "Serving Size 1 bottle",
+      "nutrition": {
+        "calories": 290,
+        "protein": 0,
+        "carbs": 77,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 105,
+        "sugars": 77
+      }
+    },
+    "pure-leaf-sweet-tea": {
+      "gtin": "00012000286193",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000286193",
+      "printed": "Serving Size 1 bottle",
+      "nutrition": {
+        "calories": 160,
+        "protein": 0,
+        "carbs": 42,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 0,
+        "sugars": 42
+      }
+    },
+    "dole-lemonade": {
+      "gtin": "00012000064494",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000064494",
+      "printed": "2.5 servings per container, Serving Size 8 fl oz (240 mL)",
+      "nutrition": {
+        "calories": 110,
+        "protein": 0,
+        "carbs": 28,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 160,
+        "sugars": 28
+      }
+    },
+    "gatorade-cool-blue": {
+      "gtin": "00052000324815",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000324815",
+      "printed": "Serving Size 1 bottle (591 mL)",
+      "nutrition": {
+        "calories": 140,
+        "protein": 0,
+        "carbs": 35,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 270,
+        "sugars": 35
+      }
+    },
+    "gatorade-fruit-punch": {
+      "gtin": "00052000328660",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000328660",
+      "printed": "Serving Size 1 bottle (591 mL)",
+      "nutrition": {
+        "calories": 140,
+        "protein": 0,
+        "carbs": 35,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 270,
+        "sugars": 35
+      }
+    },
+    "gatorade-zero-orange": {
+      "gtin": "00052000042139",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000042139",
+      "printed": "Serving Size 20 fl oz (591 mL)",
+      "nutrition": {
+        "calories": 5,
+        "protein": 0,
+        "carbs": 1,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 270,
+        "sugars": 0
+      }
+    },
+    "propel-kiwi-strawberry": {
+      "gtin": "00052000707786",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00052000707786",
+      "printed": "Serving Size 1 bottle (591 mL)",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 270,
+        "sugars": 0
+      }
+    },
+    "aquafina": {
+      "gtin": "00012000001086",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000001086",
+      "printed": "Serving Size 16.9 fl oz (500 mL)",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sodium": 0,
+        "sugars": 0
+      }
+    },
+    "poppi-orange": {
+      "gtin": "00724190812877",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00724190812877",
+      "printed": "Serving Size 1 Can",
+      "nutrition": {
+        "calories": 30,
+        "protein": 0,
+        "carbs": 9,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 3,
+        "sodium": 0,
+        "sugars": 5
+      }
+    },
+    "poppi-strawberry-lemon": {
+      "gtin": "00709586514856",
+      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00709586514856",
+      "printed": "Serving Size 1 Can",
+      "nutrition": {
+        "calories": 30,
+        "protein": 0,
+        "carbs": 9,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 3,
+        "sodium": 0,
+        "sugars": 5
+      }
+    }
+  }
+}
