@@ -1,6 +1,6 @@
 {
   "restaurant": "subway",
-  "generatedAt": "2026-12-08T01:53:59.169Z",
+  "generatedAt": "2026-12-08T17:22:36.605Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-08",
     "store": "2026-12-08T01:28:53.919Z"
@@ -28,7 +28,7 @@
     "none": 0,
     "items": 144,
     "versions": 192,
-    "ingredientRecords": 495,
+    "ingredientRecords": 497,
     "itemsWithEdits": 107
   },
   "checks": {

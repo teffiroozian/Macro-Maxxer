@@ -112,6 +112,10 @@ function buildProduct(item, M, p) {
         const lr = lightRule(reg, light), er = extraRule(reg, extra);
         if (lr === "published") part.light = { n: scale(n, light / reg), how: `Subway's Light ${round2(light)} cal of Regular ${round2(reg)}` };
         else if (lr === "calculated") part.light = { n: scale(n, 0.5), how: `calculated: half of Regular (Subway lists Light ${round2(light)} cal)`, calculated: true };
+        else if (lr === "held" && cfg.lightDecision?.publishedLightAsIs) {
+          part.light = { n: scale(n, light / reg), how: `Subway's Light ${round2(light)} cal of Regular ${round2(reg)} (not half; shown by ${cfg.lightDecision.decidedBy}'s decision ${cfg.lightDecision.date})` };
+          gaps.light.set(`${part.label}|${round2(light / reg)}`, { name: part.label, ratio: round2(light / reg) });
+        }
         else if (lr === "held") gaps.light.set(`${part.label}|${round2(light / reg)}`, { name: part.label, ratio: round2(light / reg) });
         if (er === "published") part.extra = { n: scale(n, extra / reg), how: `Subway's Extra ${round2(extra)} cal of Regular ${round2(reg)}` };
         else if (er === "held") gaps.extra.set(part.label, { name: part.label });
@@ -337,7 +341,9 @@ if (unexplained.length) builtIn.push(`PDF rows neither used nor explained: ${une
 
 const sumConflicts = checks.sums.filter(x => x.conflict), pdfConflicts = checks.pdf.filter(x => x.result === "conflict");
 const knownGaps = [
-  { name: "Light portions held", reasons: [`Subway's Light is two-thirds of Regular for ${gaps.light.size} part(s) (${[...new Set([...gaps.light.values()].map(g => g.name))].sort().join(", ")}): held under the Light rule (docs/rules/easy-portion-correction.md); None / Regular / Extra stay`], level: 3 },
+  cfg.lightDecision?.publishedLightAsIs
+    ? { name: "Light portions not half", reasons: [`Subway's own Light is not half of Regular for ${gaps.light.size} part(s) (${[...new Set([...gaps.light.values()].map(g => g.name))].sort().join(", ")}): shown with Subway's own Light number. ${cfg.lightDecision.note}`], level: 1 }
+    : { name: "Light portions held", reasons: [`Subway's Light is two-thirds of Regular for ${gaps.light.size} part(s) (${[...new Set([...gaps.light.values()].map(g => g.name))].sort().join(", ")}): held under the Light rule (docs/rules/easy-portion-correction.md); None / Regular / Extra stay`], level: 3 },
   { name: "Extra protein", reasons: [cfg.doubleProtein.note, ...(gaps.protein.length ? [`no Extra where Subway's Double does not match: ${gaps.protein.join("; ")}`] : [])], level: 1 },
   { name: "Impossible panels", reasons: impossible.size ? [...impossible].map(x => `${x}: carbs left blank`) : ["none"], level: 1 },
   { name: "Add-ons that repeat a meat", reasons: [...dropped], level: 1 },

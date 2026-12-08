@@ -16,7 +16,7 @@ Menu, cards and parts from Subway's ordering site for 1315 S University Ave, Ann
   - Salads: 22 items, 22 versions
   - Personal Pizza: 1 items, 1 versions
   - Fresh Fit for Kids: 3 items, 3 versions
-- Edits on 107 items (495 distinct ingredient records, shared between items).
+- Edits on 107 items (497 distinct ingredient records, shared between items).
   - not full: Lay's BBQ — missing protein, transFat, cholesterol
   - not full: GoGo squeeZ Apple Apple — missing protein, totalFat, satFat, transFat, cholesterol, sodium, fiber
   - not full: Starry Small — missing carbs
@@ -31,7 +31,7 @@ Menu, cards and parts from Subway's ordering site for 1315 S University Ave, Ann
 - Subs: one item, versions 6-inch and Footlong (default Footlong: Subway opens every sub as a Footlong (defaultBuildSize 2 = the Footlong build).) Each version's edits use that size's parts.
 - Wraps, salads, protein bowls and protein pockets: their own items (Subway's own products with their own builds), named with the build.
 - Subway's groups, in Subway's order. Bread is one pick (a sub has one bread). Every other group is a quantity tab: Subway's one-cheese and sauce/veggie count limits are ordering limits and are not copied. Every included part can come off, bread too. Toasted / not toasted has no nutrition.
-- Subway lists Light, Regular and Extra calories per veggie, sauce and seasoning. Light is used when it is half of Regular (docs/rules/easy-portion-correction.md); Subway's two-thirds Light (most footlong sauces and veggies) is held. Extra is used when at least Regular (Subway's own Extra, often 1.33x or 1.5x). A portion's macros are the Regular panel scaled by Subway's calorie ratio for it (calculated).
+- Subway lists Light, Regular and Extra calories per veggie, sauce and seasoning. Light is used when it is half of Regular (docs/rules/easy-portion-correction.md); where Subway's own Light is not half (two-thirds on most 6-inch parts, about five-sixths on most footlong parts) Subway's own Light number is shown (see lightDecision). Extra is used when at least Regular (Subway's own Extra, often 1.33x or 1.5x). A portion's macros are the Regular panel scaled by Subway's calorie ratio for it (calculated).
 - Subway sells Double Protein on a whole sub: its listed calories add one more of the whole protein portion (every meat, and the egg on breakfast subs), rounded to 10. The app offers Extra on each meat (and the egg) as 2x that part, marked calculated, and only where Subway's Double agrees with the doubled portion under the conflict rule.
 - Subway prints a sauce on a salad as the dressing portion, double the 6" sauce (its nutrition PDF: "Double sauce values for salad dressing portion"), and its salad totals use it. Its per-part data agrees for every sauce but Regular Mayonnaise, listed at the 6" 102 cal on salads while the salads that come with it carry 204 in their default and their total: the 204 is used.
 
@@ -77,7 +77,7 @@ Menu, cards and parts from Subway's ordering site for 1315 S University Ave, Ann
 
 ## Known gaps
 
-- **Light portions held** (L3): Subway's Light is two-thirds of Regular for 28 part(s) (Baja Chipotle, Black Olives, Creamy Sriracha, Honey Mustard, Hot Honey, Lettuce, MVP Parmesan Vinaigrette, Oil, Oregano, Parmesan Cheese, Peppercorn Ranch, Regular Mayonnaise, Roasted Garlic Aioli, Sweet Onion Teriyaki, Tomatoes, Yellow Mustard): held under the Light rule (docs/rules/easy-portion-correction.md); None / Regular / Extra stay
+- **Light portions not half** (L1): Subway's own Light is not half of Regular for 28 part(s) (Baja Chipotle, Black Olives, Creamy Sriracha, Honey Mustard, Hot Honey, Lettuce, MVP Parmesan Vinaigrette, Oil, Oregano, Parmesan Cheese, Peppercorn Ranch, Regular Mayonnaise, Roasted Garlic Aioli, Sweet Onion Teriyaki, Tomatoes, Yellow Mustard): shown with Subway's own Light number. Subway only. Where Subway's own Light is not half of Regular (the general Light rule in docs/rules/easy-portion-correction.md expects half), Light is still shown, using Subway's own published Light calories with macros scaled by Subway's ratio (calculated), not a calculated half. Tef's decision 2026-12-08; the general rule for other restaurants is unchanged.
 - **Extra protein** (L1): Subway sells Double Protein on a whole sub: its listed calories add one more of the whole protein portion (every meat, and the egg on breakfast subs), rounded to 10. The app offers Extra on each meat (and the egg) as 2x that part, marked calculated, and only where Subway's Double agrees with the doubled portion under the conflict rule.
 - **Impossible panels** (L1): Starry: 0 g carbs with 97.5 g sugars: carbs left blank; Mountain Dew: 0 g carbs with 109.5 g sugars: carbs left blank
 - **Add-ons that repeat a meat** (L1): Bacon add-on where Bacon is in the sub (its Extra adds the same); Pepperoni add-on where Pepperoni is in the sub (its Extra adds the same)
