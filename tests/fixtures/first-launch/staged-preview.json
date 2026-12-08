@@ -563227,7 +563227,16 @@
               }
             ],
             "nutrition": {
-              "calories": 500
+              "calories": 510,
+              "protein": 15,
+              "carbs": 53,
+              "totalFat": 26,
+              "satFat": 11,
+              "transFat": 0,
+              "cholesterol": 30,
+              "sodium": 1250,
+              "fiber": 2,
+              "sugars": 2
             },
             "defaultOrder": 13,
             "source": {
@@ -563246,11 +563255,11 @@
                 },
                 "nutrition": {
                   "method": "published",
-                  "url": "https://www.habitburger.com/menu/",
+                  "url": "https://www.habitburger.com/nutritional-information/",
                   "linkedFrom": "https://www.habitburger.com/menu/",
                   "retrievedAt": "2026-12-08T19:07:52.084Z",
-                  "provider": "habitburger.com menu page (calories only)",
-                  "panel": "habitburger.com menu page (calories only)",
+                  "provider": "table row \"Grilled Cheese\"",
+                  "panel": "table row \"Kid's Meals/Grilled Cheese\"",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -563274,7 +563283,7 @@
             "navigationCategories": [
               {
                 "label": "Salads",
-                "order": 2,
+                "order": 3,
                 "itemOrder": 14,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563366,7 +563375,7 @@
             "navigationCategories": [
               {
                 "label": "Salads",
-                "order": 2,
+                "order": 3,
                 "itemOrder": 15,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563458,7 +563467,7 @@
             "navigationCategories": [
               {
                 "label": "Salads",
-                "order": 2,
+                "order": 3,
                 "itemOrder": 16,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563550,7 +563559,7 @@
             "navigationCategories": [
               {
                 "label": "Salads",
-                "order": 2,
+                "order": 3,
                 "itemOrder": 17,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563642,7 +563651,7 @@
             "navigationCategories": [
               {
                 "label": "Salads",
-                "order": 2,
+                "order": 3,
                 "itemOrder": 18,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563839,7 +563848,7 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
+                "order": 6,
                 "itemOrder": 19,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563902,7 +563911,7 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
+                "order": 6,
                 "itemOrder": 20,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -563965,7 +563974,7 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
+                "order": 6,
                 "itemOrder": 21,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -564028,7 +564037,7 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
+                "order": 6,
                 "itemOrder": 22,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
@@ -564080,6 +564089,195 @@
             }
           },
           {
+            "id": "habit-fifty-fifty",
+            "name": "Fifty Fifty",
+            "image": "/logo.svg",
+            "category": "Sides",
+            "categories": [
+              "Sides"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Sides",
+                "order": 6,
+                "itemOrder": 23,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 470,
+              "protein": 7,
+              "carbs": 61,
+              "totalFat": 25.5,
+              "satFat": 5.5,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 905,
+              "fiber": 3.5,
+              "sugars": 14.5
+            },
+            "defaultOrder": 23,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Fifty Fifty"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "linkedFrom": "https://www.habitburger.com/menu/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "provider": "calculated: half of table rows \"French Fries\" + \"Onion Rings\"",
+                  "panel": "table row \"Sides/French Fries + Sides/Onion Rings\"",
+                  "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-sweet-potato-fries-and-fries",
+            "name": "Sweet Potato Fries & Fries",
+            "image": "/logo.svg",
+            "category": "Sides",
+            "categories": [
+              "Sides"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Sides",
+                "order": 6,
+                "itemOrder": 24,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 407,
+              "protein": 3.5,
+              "carbs": 55,
+              "totalFat": 19,
+              "satFat": 2.5,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 583.5,
+              "fiber": 6,
+              "sugars": 10
+            },
+            "defaultOrder": 24,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Sweet Potato Fries & Fries"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "linkedFrom": "https://www.habitburger.com/menu/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "provider": "calculated: half of table rows \"French Fries\" + \"Sweet Potato Fries\"",
+                  "panel": "table row \"Sides/French Fries + Sides/Sweet Potato Fries\"",
+                  "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-tempura-green-beans-and-fries",
+            "name": "Tempura Green Beans & Fries",
+            "image": "/logo.svg",
+            "category": "Sides",
+            "categories": [
+              "Sides"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Sides",
+                "order": 6,
+                "itemOrder": 25,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 345,
+              "protein": 3.5,
+              "carbs": 47,
+              "totalFat": 19,
+              "satFat": 3,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 750,
+              "fiber": 5.5,
+              "sugars": 3.5
+            },
+            "defaultOrder": 25,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Tempura Green Beans & Fries"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "linkedFrom": "https://www.habitburger.com/menu/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "provider": "calculated: half of table rows \"French Fries\" + \"Tempura Green Beans\"",
+                  "panel": "table row \"Sides/French Fries + Sides/Tempura Green Beans\"",
+                  "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
             "id": "habit-crispy-chicken-bites",
             "name": "Crispy Chicken Bites",
             "image": "/logo.svg",
@@ -564091,8 +564289,8 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
-                "itemOrder": 23,
+                "order": 6,
+                "itemOrder": 26,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564109,7 +564307,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 23,
+            "defaultOrder": 26,
             "source": {
               "menu": {
                 "tags": [],
@@ -564259,8 +564457,8 @@
             "navigationCategories": [
               {
                 "label": "Sides",
-                "order": 3,
-                "itemOrder": 24,
+                "order": 6,
+                "itemOrder": 27,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564277,7 +564475,7 @@
               "fiber": 3,
               "sugars": 3
             },
-            "defaultOrder": 24,
+            "defaultOrder": 27,
             "source": {
               "menu": {
                 "tags": [],
@@ -564322,8 +564520,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 25,
+                "order": 5,
+                "itemOrder": 28,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564340,7 +564538,7 @@
               "fiber": 1,
               "sugars": 6
             },
-            "defaultOrder": 25,
+            "defaultOrder": 28,
             "source": {
               "menu": {
                 "tags": [],
@@ -564385,8 +564583,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 26,
+                "order": 5,
+                "itemOrder": 29,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564403,7 +564601,7 @@
               "fiber": 2,
               "sugars": 2
             },
-            "defaultOrder": 26,
+            "defaultOrder": 29,
             "source": {
               "menu": {
                 "tags": [],
@@ -564448,8 +564646,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 27,
+                "order": 5,
+                "itemOrder": 30,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564466,7 +564664,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 27,
+            "defaultOrder": 30,
             "source": {
               "menu": {
                 "tags": [],
@@ -564511,8 +564709,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 28,
+                "order": 5,
+                "itemOrder": 31,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564529,7 +564727,7 @@
               "fiber": 2,
               "sugars": 1
             },
-            "defaultOrder": 28,
+            "defaultOrder": 31,
             "source": {
               "menu": {
                 "tags": [],
@@ -564574,8 +564772,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 29,
+                "order": 5,
+                "itemOrder": 32,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564592,7 +564790,7 @@
               "fiber": 1,
               "sugars": 11
             },
-            "defaultOrder": 29,
+            "defaultOrder": 32,
             "source": {
               "menu": {
                 "tags": [],
@@ -564637,8 +564835,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 30,
+                "order": 5,
+                "itemOrder": 33,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564655,7 +564853,7 @@
               "fiber": 0,
               "sugars": 15
             },
-            "defaultOrder": 30,
+            "defaultOrder": 33,
             "source": {
               "menu": {
                 "tags": [],
@@ -564700,8 +564898,8 @@
             "navigationCategories": [
               {
                 "label": "Kids",
-                "order": 4,
-                "itemOrder": 31,
+                "order": 5,
+                "itemOrder": 34,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564718,7 +564916,7 @@
               "fiber": 0,
               "sugars": 23
             },
-            "defaultOrder": 31,
+            "defaultOrder": 34,
             "source": {
               "menu": {
                 "tags": [],
@@ -564763,8 +564961,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 32,
+                "order": 7,
+                "itemOrder": 35,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564781,7 +564979,7 @@
               "fiber": 0,
               "sugars": 57
             },
-            "defaultOrder": 32,
+            "defaultOrder": 35,
             "source": {
               "menu": {
                 "tags": [],
@@ -564826,8 +565024,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 33,
+                "order": 7,
+                "itemOrder": 36,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564844,7 +565042,7 @@
               "fiber": 2,
               "sugars": 90
             },
-            "defaultOrder": 33,
+            "defaultOrder": 36,
             "source": {
               "menu": {
                 "tags": [],
@@ -564889,8 +565087,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 34,
+                "order": 7,
+                "itemOrder": 37,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564907,7 +565105,7 @@
               "fiber": 0,
               "sugars": 76
             },
-            "defaultOrder": 34,
+            "defaultOrder": 37,
             "source": {
               "menu": {
                 "tags": [],
@@ -564952,8 +565150,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 35,
+                "order": 7,
+                "itemOrder": 38,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -564970,7 +565168,7 @@
               "fiber": 1,
               "sugars": 70
             },
-            "defaultOrder": 35,
+            "defaultOrder": 38,
             "source": {
               "menu": {
                 "tags": [],
@@ -565015,8 +565213,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 36,
+                "order": 7,
+                "itemOrder": 39,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565033,7 +565231,7 @@
               "fiber": 0,
               "sugars": 65
             },
-            "defaultOrder": 36,
+            "defaultOrder": 39,
             "source": {
               "menu": {
                 "tags": [],
@@ -565078,8 +565276,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 37,
+                "order": 7,
+                "itemOrder": 40,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565096,7 +565294,7 @@
               "fiber": 0,
               "sugars": 69
             },
-            "defaultOrder": 37,
+            "defaultOrder": 40,
             "source": {
               "menu": {
                 "tags": [],
@@ -565141,8 +565339,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 38,
+                "order": 7,
+                "itemOrder": 41,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565159,7 +565357,7 @@
               "fiber": 0,
               "sugars": 80
             },
-            "defaultOrder": 38,
+            "defaultOrder": 41,
             "source": {
               "menu": {
                 "tags": [],
@@ -565204,8 +565402,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 39,
+                "order": 7,
+                "itemOrder": 42,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565222,7 +565420,7 @@
               "fiber": 0,
               "sugars": 53
             },
-            "defaultOrder": 39,
+            "defaultOrder": 42,
             "source": {
               "menu": {
                 "tags": [],
@@ -565423,8 +565621,8 @@
             "navigationCategories": [
               {
                 "label": "Shakes & Desserts",
-                "order": 5,
-                "itemOrder": 40,
+                "order": 7,
+                "itemOrder": 43,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565441,7 +565639,7 @@
               "fiber": 0,
               "sugars": 22
             },
-            "defaultOrder": 40,
+            "defaultOrder": 43,
             "source": {
               "menu": {
                 "tags": [],
@@ -565486,8 +565684,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 41,
+                "order": 8,
+                "itemOrder": 44,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565504,7 +565702,7 @@
               "fiber": 0,
               "sugars": 28
             },
-            "defaultOrder": 41,
+            "defaultOrder": 44,
             "source": {
               "menu": {
                 "tags": [],
@@ -565603,8 +565801,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 42,
+                "order": 8,
+                "itemOrder": 45,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565621,7 +565819,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 42,
+            "defaultOrder": 45,
             "source": {
               "menu": {
                 "tags": [],
@@ -565720,8 +565918,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 43,
+                "order": 8,
+                "itemOrder": 46,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565738,7 +565936,7 @@
               "fiber": 0,
               "sugars": 26
             },
-            "defaultOrder": 43,
+            "defaultOrder": 46,
             "source": {
               "menu": {
                 "tags": [],
@@ -565837,8 +566035,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 44,
+                "order": 8,
+                "itemOrder": 47,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565855,7 +566053,7 @@
               "fiber": 0,
               "sugars": 27
             },
-            "defaultOrder": 44,
+            "defaultOrder": 47,
             "source": {
               "menu": {
                 "tags": [],
@@ -565954,8 +566152,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 45,
+                "order": 8,
+                "itemOrder": 48,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -565972,7 +566170,7 @@
               "fiber": 0,
               "sugars": 29
             },
-            "defaultOrder": 45,
+            "defaultOrder": 48,
             "source": {
               "menu": {
                 "tags": [],
@@ -566071,8 +566269,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 46,
+                "order": 8,
+                "itemOrder": 49,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566089,7 +566287,7 @@
               "fiber": 0,
               "sugars": 30
             },
-            "defaultOrder": 46,
+            "defaultOrder": 49,
             "source": {
               "menu": {
                 "tags": [],
@@ -566188,8 +566386,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 47,
+                "order": 8,
+                "itemOrder": 50,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566206,7 +566404,7 @@
               "fiber": 0,
               "sugars": 8
             },
-            "defaultOrder": 47,
+            "defaultOrder": 50,
             "source": {
               "menu": {
                 "tags": [],
@@ -566305,8 +566503,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 48,
+                "order": 8,
+                "itemOrder": 51,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566323,7 +566521,7 @@
               "fiber": 0,
               "sugars": 12
             },
-            "defaultOrder": 48,
+            "defaultOrder": 51,
             "source": {
               "menu": {
                 "tags": [],
@@ -566422,8 +566620,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 49,
+                "order": 8,
+                "itemOrder": 52,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566440,7 +566638,7 @@
               "fiber": 0,
               "sugars": 30
             },
-            "defaultOrder": 49,
+            "defaultOrder": 52,
             "source": {
               "menu": {
                 "tags": [],
@@ -566539,8 +566737,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 50,
+                "order": 8,
+                "itemOrder": 53,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566557,7 +566755,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 50,
+            "defaultOrder": 53,
             "source": {
               "menu": {
                 "tags": [],
@@ -566656,8 +566854,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 51,
+                "order": 8,
+                "itemOrder": 54,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566674,7 +566872,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 51,
+            "defaultOrder": 54,
             "source": {
               "menu": {
                 "tags": [],
@@ -566773,8 +566971,8 @@
             "navigationCategories": [
               {
                 "label": "Drinks",
-                "order": 6,
-                "itemOrder": 52,
+                "order": 8,
+                "itemOrder": 55,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566790,7 +566988,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 52,
+            "defaultOrder": 55,
             "source": {
               "menu": {
                 "tags": [],
@@ -566835,8 +567033,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 53,
+                "order": 9,
+                "itemOrder": 56,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -566853,7 +567051,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 53,
+            "defaultOrder": 56,
             "source": {
               "menu": {
                 "tags": [],
@@ -567003,8 +567201,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 54,
+                "order": 9,
+                "itemOrder": 57,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567021,7 +567219,7 @@
               "fiber": 0,
               "sugars": 13
             },
-            "defaultOrder": 54,
+            "defaultOrder": 57,
             "source": {
               "menu": {
                 "tags": [],
@@ -567066,8 +567264,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 55,
+                "order": 9,
+                "itemOrder": 58,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567084,7 +567282,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 55,
+            "defaultOrder": 58,
             "source": {
               "menu": {
                 "tags": [],
@@ -567129,8 +567327,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 56,
+                "order": 9,
+                "itemOrder": 59,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567147,7 +567345,7 @@
               "fiber": 0,
               "sugars": 7
             },
-            "defaultOrder": 56,
+            "defaultOrder": 59,
             "source": {
               "menu": {
                 "tags": [],
@@ -567192,8 +567390,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 57,
+                "order": 9,
+                "itemOrder": 60,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567210,7 +567408,7 @@
               "fiber": 0,
               "sugars": 2
             },
-            "defaultOrder": 57,
+            "defaultOrder": 60,
             "source": {
               "menu": {
                 "tags": [],
@@ -567255,8 +567453,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 58,
+                "order": 9,
+                "itemOrder": 61,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567273,7 +567471,7 @@
               "fiber": 0,
               "sugars": 12
             },
-            "defaultOrder": 58,
+            "defaultOrder": 61,
             "source": {
               "menu": {
                 "tags": [],
@@ -567318,8 +567516,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 59,
+                "order": 9,
+                "itemOrder": 62,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567336,7 +567534,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 59,
+            "defaultOrder": 62,
             "source": {
               "menu": {
                 "tags": [],
@@ -567381,8 +567579,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 60,
+                "order": 9,
+                "itemOrder": 63,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567399,7 +567597,7 @@
               "fiber": 0,
               "sugars": 7
             },
-            "defaultOrder": 60,
+            "defaultOrder": 63,
             "source": {
               "menu": {
                 "tags": [],
@@ -567444,8 +567642,8 @@
             "navigationCategories": [
               {
                 "label": "Sauces & Dressings",
-                "order": 7,
-                "itemOrder": 61,
+                "order": 9,
+                "itemOrder": 64,
                 "sourceUrl": "https://www.habitburger.com/menu/",
                 "orderEvidence": "source_sequence"
               }
@@ -567462,7 +567660,7 @@
               "fiber": 0,
               "sugars": 9
             },
-            "defaultOrder": 61,
+            "defaultOrder": 64,
             "source": {
               "menu": {
                 "tags": [],
@@ -567485,6 +567683,2276 @@
                   "provider": "table row \"House Dressing (2 oz)\"",
                   "panel": "table row \"Dressings & Sauces/House Dressing (2 oz)\"",
                   "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-charburger-meal",
+            "name": "Charburger Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 65,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 920,
+              "protein": 25,
+              "carbs": 103,
+              "totalFat": 51,
+              "satFat": 10,
+              "transFat": 0.5,
+              "cholesterol": 55,
+              "sodium": 2120,
+              "fiber": 7,
+              "sugars": 8
+            },
+            "defaultOrder": 65,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-charburger",
+                      "variantId": "habit-charburger-on-a-bun"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Charburger Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-double-char-meal",
+            "name": "Double Char Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 66,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1070,
+              "protein": 38,
+              "carbs": 104,
+              "totalFat": 60,
+              "satFat": 14,
+              "transFat": 1,
+              "cholesterol": 100,
+              "sodium": 2770,
+              "fiber": 7,
+              "sugars": 8
+            },
+            "defaultOrder": 66,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-double-charburger"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Double Char Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-teriyaki-char-meal",
+            "name": "Teriyaki Char Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 67,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1020,
+              "protein": 29,
+              "carbs": 113,
+              "totalFat": 56,
+              "satFat": 14,
+              "transFat": 1,
+              "cholesterol": 70,
+              "sodium": 2570,
+              "fiber": 7,
+              "sugars": 15
+            },
+            "defaultOrder": 67,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-teriyaki-char"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Teriyaki Char Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-bbq-bacon-char-meal",
+            "name": "BBQ Bacon Char Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 68,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1090,
+              "protein": 33,
+              "carbs": 111,
+              "totalFat": 62,
+              "satFat": 16,
+              "transFat": 0.5,
+              "cholesterol": 80,
+              "sodium": 2860,
+              "fiber": 6,
+              "sugars": 12
+            },
+            "defaultOrder": 68,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-bbq-bacon-char"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "BBQ Bacon Char Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-portabella-char-meal",
+            "name": "Portabella Char Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 69,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1140,
+              "protein": 29,
+              "carbs": 107,
+              "totalFat": 73,
+              "satFat": 16,
+              "transFat": 0.5,
+              "cholesterol": 80,
+              "sodium": 2650,
+              "fiber": 7,
+              "sugars": 9
+            },
+            "defaultOrder": 69,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-portabella-char"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Portabella Char Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-santa-barbara-char-meal",
+            "name": "Santa Barbara Char Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 70,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1510,
+              "protein": 49,
+              "carbs": 125,
+              "totalFat": 96,
+              "satFat": 28,
+              "transFat": 1,
+              "cholesterol": 135,
+              "sodium": 3980,
+              "fiber": 12,
+              "sugars": 7
+            },
+            "defaultOrder": 70,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-santa-barbara-char"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Santa Barbara Char Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-grilled-chicken-meal",
+            "name": "Grilled Chicken Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 71,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 990,
+              "protein": 44,
+              "carbs": 102,
+              "totalFat": 53,
+              "satFat": 12,
+              "transFat": 0,
+              "cholesterol": 125,
+              "sodium": 2290,
+              "fiber": 8,
+              "sugars": 12
+            },
+            "defaultOrder": 71,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-grilled-chicken-sandwich"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Grilled Chicken Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-chicken-club-meal",
+            "name": "Chicken Club Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 72,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 1340,
+              "protein": 52,
+              "carbs": 117,
+              "totalFat": 79,
+              "satFat": 18,
+              "transFat": 0,
+              "cholesterol": 135,
+              "sodium": 2520,
+              "fiber": 10,
+              "sugars": 4
+            },
+            "defaultOrder": 72,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-chicken-club"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Chicken Club Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-veggie-burger-meal",
+            "name": "Veggie Burger Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 73,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 920,
+              "protein": 28,
+              "carbs": 111,
+              "totalFat": 50,
+              "satFat": 10,
+              "transFat": 0,
+              "cholesterol": 20,
+              "sodium": 1940,
+              "fiber": 13,
+              "sugars": 9
+            },
+            "defaultOrder": 73,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-veggie-burger-with-cheese"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Veggie Burger Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-ahi-tuna-filet-sandwich-meal",
+            "name": "Ahi Tuna Filet Sandwich Meal",
+            "image": "/logo.svg",
+            "category": "Meals",
+            "categories": [
+              "Meals"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Meals",
+                "order": 2,
+                "itemOrder": 74,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 840,
+              "protein": 39,
+              "carbs": 103,
+              "totalFat": 35,
+              "satFat": 6,
+              "transFat": 0,
+              "cholesterol": 50,
+              "sodium": 2010,
+              "fiber": 6,
+              "sugars": 9
+            },
+            "defaultOrder": 74,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Sandwich",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-ahi-tuna-filet-sandwich"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    },
+                    {
+                      "itemId": "habit-fifty-fifty"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries-and-fries"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans-and-fries"
+                    },
+                    {
+                      "itemId": "habit-side-garden-ranch-salad"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Regular drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-pepsi",
+                      "variantId": "habit-pepsi-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-pepsi-zero-sugar",
+                      "variantId": "habit-pepsi-zero-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-starry",
+                      "variantId": "habit-starry-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-dr-pepper",
+                      "variantId": "habit-dr-pepper-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-mug-root-beer",
+                      "variantId": "habit-mug-root-beer-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-fruit-punch",
+                      "variantId": "habit-tropicana-fruit-punch-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropicana-lemonade-low-sugar",
+                      "variantId": "habit-tropicana-lemonade-low-sugar-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-brisk-raspberry-iced-tea",
+                      "variantId": "habit-brisk-raspberry-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-strawberry-limeade",
+                      "variantId": "habit-strawberry-limeade-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-black-iced-tea",
+                      "variantId": "habit-black-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-tropical-iced-tea",
+                      "variantId": "habit-tropical-iced-tea-8-fl-oz"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Ahi Tuna Filet Sandwich Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-kids-charburger-meal",
+            "name": "Kids Charburger Meal",
+            "image": "/logo.svg",
+            "category": "Kids",
+            "categories": [
+              "Kids"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Kids",
+                "order": 5,
+                "itemOrder": 75,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 520,
+              "protein": 21,
+              "carbs": 61,
+              "totalFat": 24,
+              "satFat": 5.5,
+              "transFat": 0,
+              "cholesterol": 45,
+              "sodium": 1366,
+              "fiber": 3,
+              "sugars": 7
+            },
+            "defaultOrder": 75,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Entrée",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-charburger"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-fries"
+                    },
+                    {
+                      "itemId": "habit-apple-sauce"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-kids-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Kids' drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-milk"
+                    },
+                    {
+                      "itemId": "habit-apple-juice"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Kids Charburger Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-kids-grilled-cheese-meal",
+            "name": "Kids Grilled Cheese Meal",
+            "image": "/logo.svg",
+            "category": "Kids",
+            "categories": [
+              "Kids"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Kids",
+                "order": 5,
+                "itemOrder": 76,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 700,
+              "protein": 17,
+              "carbs": 79,
+              "totalFat": 38,
+              "satFat": 13,
+              "transFat": 0,
+              "cholesterol": 30,
+              "sodium": 1606,
+              "fiber": 4,
+              "sugars": 3
+            },
+            "defaultOrder": 76,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Entrée",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-grilled-cheese"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-fries"
+                    },
+                    {
+                      "itemId": "habit-apple-sauce"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-kids-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Kids' drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-milk"
+                    },
+                    {
+                      "itemId": "habit-apple-juice"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Kids Grilled Cheese Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-kids-crispy-chicken-bites-meal",
+            "name": "Kids Crispy Chicken Bites Meal",
+            "image": "/logo.svg",
+            "category": "Kids",
+            "categories": [
+              "Kids"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Kids",
+                "order": 5,
+                "itemOrder": 77,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 430,
+              "protein": 23,
+              "carbs": 49,
+              "totalFat": 20,
+              "satFat": 3,
+              "transFat": 0,
+              "cholesterol": 65,
+              "sodium": 1196,
+              "fiber": 2,
+              "sugars": 1
+            },
+            "defaultOrder": 77,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Entrée",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-crispy-chicken-bites"
+                    }
+                  ],
+                  "quantity": 1
+                },
+                {
+                  "id": "s2",
+                  "label": "Side",
+                  "kind": "choice",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-fries"
+                    },
+                    {
+                      "itemId": "habit-apple-sauce"
+                    }
+                  ],
+                  "defaultItemIds": [
+                    "habit-kids-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Kids' drink",
+                  "kind": "addon",
+                  "options": [
+                    {
+                      "itemId": "habit-kids-milk"
+                    },
+                    {
+                      "itemId": "habit-apple-juice"
+                    },
+                    {
+                      "itemId": "habit-bottled-water"
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Kids Crispy Chicken Bites Meal"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-classic-family-charbox",
+            "name": "Classic Family CharBox",
+            "image": "/logo.svg",
+            "category": "Family CharBoxes",
+            "categories": [
+              "Family CharBoxes"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Family CharBoxes",
+                "order": 4,
+                "itemOrder": 78,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 4440,
+              "protein": 112,
+              "carbs": 424,
+              "totalFat": 280,
+              "satFat": 66,
+              "transFat": 2,
+              "cholesterol": 320,
+              "sodium": 10520,
+              "fiber": 28,
+              "sugars": 36
+            },
+            "defaultOrder": 78,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Charburgers with Cheese",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-charburger-with-cheese"
+                    }
+                  ],
+                  "quantity": 4
+                },
+                {
+                  "id": "s2",
+                  "label": "French Fries",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    }
+                  ],
+                  "quantity": 4
+                },
+                {
+                  "id": "s3",
+                  "label": "Housemade Ranch",
+                  "kind": "fixed",
+                  "options": [
+                    {
+                      "itemId": "habit-classic-ranch",
+                      "variantId": "habit-classic-ranch-1-oz"
+                    }
+                  ],
+                  "quantity": 4
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Classic Family CharBox"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "habit-build-your-own-family-charbox",
+            "name": "Build Your Own Family CharBox",
+            "image": "/logo.svg",
+            "category": "Family CharBoxes",
+            "categories": [
+              "Family CharBoxes"
+            ],
+            "servingType": "single",
+            "portionScope": "individual",
+            "navigationCategories": [
+              {
+                "label": "Family CharBoxes",
+                "order": 4,
+                "itemOrder": 79,
+                "sourceUrl": "https://www.habitburger.com/menu/",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 4440,
+              "protein": 112,
+              "carbs": 424,
+              "totalFat": 280,
+              "satFat": 66,
+              "transFat": 2,
+              "cholesterol": 320,
+              "sodium": 10520,
+              "fiber": 28,
+              "sugars": 36
+            },
+            "defaultOrder": 79,
+            "bundle": {
+              "slots": [
+                {
+                  "id": "s1",
+                  "label": "Burgers",
+                  "kind": "mix",
+                  "options": [
+                    {
+                      "itemId": "habit-charburger",
+                      "variantId": "habit-charburger-on-a-bun"
+                    },
+                    {
+                      "itemId": "habit-charburger-with-cheese"
+                    },
+                    {
+                      "itemId": "habit-double-charburger"
+                    },
+                    {
+                      "itemId": "habit-double-char-with-cheese"
+                    },
+                    {
+                      "itemId": "habit-santa-barbara-char"
+                    },
+                    {
+                      "itemId": "habit-teriyaki-char"
+                    },
+                    {
+                      "itemId": "habit-bbq-bacon-char"
+                    },
+                    {
+                      "itemId": "habit-portabella-char"
+                    }
+                  ],
+                  "quantity": 4,
+                  "defaultItemIds": [
+                    "habit-charburger-with-cheese",
+                    "habit-charburger-with-cheese",
+                    "habit-charburger-with-cheese",
+                    "habit-charburger-with-cheese"
+                  ]
+                },
+                {
+                  "id": "s2",
+                  "label": "Sides",
+                  "kind": "mix",
+                  "options": [
+                    {
+                      "itemId": "habit-french-fries"
+                    },
+                    {
+                      "itemId": "habit-sweet-potato-fries"
+                    },
+                    {
+                      "itemId": "habit-onion-rings"
+                    },
+                    {
+                      "itemId": "habit-tempura-green-beans"
+                    }
+                  ],
+                  "quantity": 4,
+                  "defaultItemIds": [
+                    "habit-french-fries",
+                    "habit-french-fries",
+                    "habit-french-fries",
+                    "habit-french-fries"
+                  ]
+                },
+                {
+                  "id": "s3",
+                  "label": "Sauces",
+                  "kind": "mix",
+                  "options": [
+                    {
+                      "itemId": "habit-classic-ranch",
+                      "variantId": "habit-classic-ranch-1-oz"
+                    },
+                    {
+                      "itemId": "habit-bbq-sauce"
+                    },
+                    {
+                      "itemId": "habit-roasted-garlic-aioli"
+                    },
+                    {
+                      "itemId": "habit-sweet-mustard"
+                    },
+                    {
+                      "itemId": "habit-tartar-sauce"
+                    },
+                    {
+                      "itemId": "habit-teriyaki-sauce"
+                    }
+                  ],
+                  "quantity": 4,
+                  "defaultItemIds": [
+                    "habit-classic-ranch",
+                    "habit-classic-ranch",
+                    "habit-classic-ranch",
+                    "habit-classic-ranch"
+                  ]
+                }
+              ]
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "The Habit Burger Grill",
+                "menu": {
+                  "itemIds": [
+                    "Build Your Own Family CharBox"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.habitburger.com/menu/",
+                  "trialKind": "bundle"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.habitburger.com/nutritional-information/",
+                  "retrievedAt": "2026-12-08T19:07:52.084Z",
+                  "panel": "sum of default contents",
+                  "matchedBy": "bundle slots"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -580056,9 +582524,11 @@
         "categoryOrder": [
           "Charburgers",
           "Sandwiches",
+          "Meals",
           "Salads",
-          "Sides",
+          "Family CharBoxes",
           "Kids",
+          "Sides",
           "Shakes & Desserts",
           "Drinks",
           "Sauces & Dressings"
@@ -582423,6 +584893,30 @@
             ]
           },
           {
+            "id": "habit-fifty-fifty",
+            "kind": "item",
+            "keys": [
+              "src:fifty-fifty",
+              "name:sides/fifty fifty"
+            ]
+          },
+          {
+            "id": "habit-sweet-potato-fries-and-fries",
+            "kind": "item",
+            "keys": [
+              "src:sweet-potato-fries-and-fries",
+              "name:sides/sweet potato fries and fries"
+            ]
+          },
+          {
+            "id": "habit-tempura-green-beans-and-fries",
+            "kind": "item",
+            "keys": [
+              "src:tempura-green-beans-and-fries",
+              "name:sides/tempura green beans and fries"
+            ]
+          },
+          {
             "id": "habit-crispy-chicken-bites",
             "kind": "item",
             "keys": [
@@ -582859,10 +585353,130 @@
               "src:house-dressing",
               "name:sauces and dressings/house dressing"
             ]
+          },
+          {
+            "id": "habit-charburger-meal",
+            "kind": "item",
+            "keys": [
+              "src:charburger-meal",
+              "name:meals/charburger meal"
+            ]
+          },
+          {
+            "id": "habit-double-char-meal",
+            "kind": "item",
+            "keys": [
+              "src:double-char-meal",
+              "name:meals/double char meal"
+            ]
+          },
+          {
+            "id": "habit-teriyaki-char-meal",
+            "kind": "item",
+            "keys": [
+              "src:teriyaki-char-meal",
+              "name:meals/teriyaki char meal"
+            ]
+          },
+          {
+            "id": "habit-bbq-bacon-char-meal",
+            "kind": "item",
+            "keys": [
+              "src:bbq-bacon-char-meal",
+              "name:meals/bbq bacon char meal"
+            ]
+          },
+          {
+            "id": "habit-portabella-char-meal",
+            "kind": "item",
+            "keys": [
+              "src:portabella-char-meal",
+              "name:meals/portabella char meal"
+            ]
+          },
+          {
+            "id": "habit-santa-barbara-char-meal",
+            "kind": "item",
+            "keys": [
+              "src:santa-barbara-char-meal",
+              "name:meals/santa barbara char meal"
+            ]
+          },
+          {
+            "id": "habit-grilled-chicken-meal",
+            "kind": "item",
+            "keys": [
+              "src:grilled-chicken-meal",
+              "name:meals/grilled chicken meal"
+            ]
+          },
+          {
+            "id": "habit-chicken-club-meal",
+            "kind": "item",
+            "keys": [
+              "src:chicken-club-meal",
+              "name:meals/chicken club meal"
+            ]
+          },
+          {
+            "id": "habit-veggie-burger-meal",
+            "kind": "item",
+            "keys": [
+              "src:veggie-burger-meal",
+              "name:meals/veggie burger meal"
+            ]
+          },
+          {
+            "id": "habit-ahi-tuna-filet-sandwich-meal",
+            "kind": "item",
+            "keys": [
+              "src:ahi-tuna-filet-sandwich-meal",
+              "name:meals/ahi tuna filet sandwich meal"
+            ]
+          },
+          {
+            "id": "habit-kids-charburger-meal",
+            "kind": "item",
+            "keys": [
+              "src:kids-charburger-meal",
+              "name:kids/kids charburger meal"
+            ]
+          },
+          {
+            "id": "habit-kids-grilled-cheese-meal",
+            "kind": "item",
+            "keys": [
+              "src:kids-grilled-cheese-meal",
+              "name:kids/kids grilled cheese meal"
+            ]
+          },
+          {
+            "id": "habit-kids-crispy-chicken-bites-meal",
+            "kind": "item",
+            "keys": [
+              "src:kids-crispy-chicken-bites-meal",
+              "name:kids/kids crispy chicken bites meal"
+            ]
+          },
+          {
+            "id": "habit-classic-family-charbox",
+            "kind": "item",
+            "keys": [
+              "src:classic-family-charbox",
+              "name:family charboxes/classic family charbox"
+            ]
+          },
+          {
+            "id": "habit-build-your-own-family-charbox",
+            "kind": "item",
+            "keys": [
+              "src:build-your-own-family-charbox",
+              "name:family charboxes/build your own family charbox"
+            ]
           }
         ]
       },
-      "reviewSha256": "7b618da1d5e741224e504f3a8108e4b971c2fd90a02fc4c96fa7b97b10e42690",
+      "reviewSha256": "8aff727f25ca547a5d268629e44bfa55c239eb499ccdd34ea7e6ec2f387ea07c",
       "sampledLocation": {
         "kind": "brand_menu",
         "label": "habitburger.com national menu",
@@ -582870,13 +585484,6 @@
         "menuUrl": "https://www.habitburger.com/menu/"
       },
       "knownGaps": [
-        {
-          "name": "Grilled Cheese",
-          "reasons": [
-            "calories only (500), from habitburger.com/menu: Not in the nutrition table (only the kids' Grilled Cheese is); calories only, from habitburger.com/menu."
-          ],
-          "level": 2
-        },
         {
           "name": "Bottled Water",
           "reasons": [
@@ -582908,35 +585515,21 @@
         {
           "name": "Removing ingredients, Light/Extra",
           "reasons": [
-            "Habit publishes no lettuce, tomato, pickle, onion or bun-by-item numbers, and one serving per add-on: nothing is removable, no Light or Extra"
+            "Habit publishes no lettuce, tomato or pickle rows, and its part rows do not add up to its burgers (Portabella Char: bun 170 + patty 150 + portabella 130 + caramelized onions 25 + White American 70 + garlic aioli 210 + lettuce 10 = 765 before tomato and pickle, vs the printed 700), so a removal could not be priced. One serving per add-on: no Light or Extra"
           ],
           "level": 3
         },
         {
-          "name": "Meals (burger + side + drink)",
+          "name": "Meal drinks",
           "reasons": [
-            "order the parts on their own; Habit prints only calorie ranges."
+            "Habit says 'includes fries and a regular drink' but publishes no cup size, so the drink starts empty and each pick is Habit's 8 fl oz serving."
           ],
-          "level": 3
+          "level": 2
         },
         {
-          "name": "Family CharBoxes",
+          "name": "Regular Drink and Large Drink",
           "reasons": [
-            "party packs, ranges only."
-          ],
-          "level": 3
-        },
-        {
-          "name": "Fifty Fifty, Sweet Potato Fries & Fries, Tempura Green Beans & Fries",
-          "reasons": [
-            "half-and-half sides with no published split."
-          ],
-          "level": 3
-        },
-        {
-          "name": "Kids meal bundles",
-          "reasons": [
-            "the kids' entrée, side and drink are each their own item under Kids."
+            "Habit publishes no cup sizes (only 0-204 and 0-296 cal ranges), so fountain drinks are its 8 fl oz serving."
           ],
           "level": 3
         }

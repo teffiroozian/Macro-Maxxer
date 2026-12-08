@@ -10,6 +10,7 @@ const { resolveStandardItemConfiguration } = await import("../lib/cart/standardI
 const { getSelectedIngredientCountsFromCustomizations } = await import("../lib/menuItemCard/ingredientCountCustomization.ts");
 const { getCustomizationLabels } = await import("../lib/cart/customizationLabels.ts");
 const { matchFoodIcon } = await import("../lib/foodIcons.ts");
+const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount, setChoice } = await import("../lib/bundles.ts");
 const { getAllRestaurants } = await import("../lib/restaurants.ts");
 
 const habit = getImportedRestaurant("habit");
@@ -24,6 +25,8 @@ const setup = (item, vid) => {
 };
 const cal = (item, label, counts = {}) => setup(item, label ? vidOf(item, label) : undefined).conf(counts).nutrition.calories;
 const idOf = (item, name) => setup(item).ing.find((g) => g.label === name)?.id;
+const slotsOf = (n) => resolveBundleSlots(byName(n).bundle, menu.items);
+const keyOf = (slot, name) => slot.resolved.find((o) => o.item.name === name).id;
 
 test("Habit opens in the staged preview with its own section order; the live placeholder is gone", async () => {
   assert.ok(habit, "habit is in the staged catalog");
@@ -39,9 +42,10 @@ test("Habit opens in the staged preview with its own section order; the live pla
   assert.ok(!list[0].isComingSoon && /Staged Preview/.test(list[0].name), "the staged Habit, not the coming-soon placeholder");
 });
 
-test("62 items in 68 versions", () => {
-  assert.equal(orderable.length, 62);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 68);
+test("65 items in 71 versions, plus 15 meals, kids meals and CharBoxes", () => {
+  assert.equal(orderable.length, 65);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 71);
+  assert.equal(menu.items.filter((i) => i.bundle).length, 15);
   assert.deepEqual(byName("Charburger").variants.map((v) => v.label), ["On a Bun", "Lettuce Wrap"]);
   assert.deepEqual(byName("Crispy Chicken Bites").variants.map((v) => v.label), ["5 pc", "10 pc"]);
 });
@@ -75,13 +79,12 @@ test("Garden Ranch with chicken is the salad plus Habit's chicken breast (420 + 
   assert.deepEqual(g.variants.map((v) => [v.label, v.nutrition.calories, v.nutrition.protein]), [["Garden Ranch", 420, 9], ["With Chicken", 600, 39]]);
 });
 
-test("fountain drinks are Habit's 8 fl oz serving; Grilled Cheese and water are calories only", () => {
+test("fountain drinks are Habit's 8 fl oz serving; Grilled Cheese is the table's row", () => {
   for (const n of ["Pepsi", "Dr Pepper", "Mug Root Beer", "Strawberry Limeade"]) assert.deepEqual(byName(n).variants.map((v) => v.label), ["8 fl oz"], n);
   assert.equal(byName("Pepsi").nutrition.calories, 100);
   assert.equal(byName("Pepsi Zero Sugar").nutrition.carbs, 0);
   const gc = byName("Grilled Cheese").nutrition;
-  assert.equal(gc.calories, 500);
-  assert.ok(!Number.isFinite(gc.protein) && !Number.isFinite(gc.carbs) && !Number.isFinite(gc.totalFat), "macros blank, never 0");
+  assert.deepEqual([gc.calories, gc.protein, gc.carbs, gc.totalFat], [510, 15, 53, 26]);
   assert.equal(byName("Tropical Iced Tea").nutrition.carbs, 0, "0 cal with '<2' g carbs: a zero-calorie drink has zero macros");
 });
 
@@ -125,4 +128,45 @@ test("click-through: every Habit item, version and add-on gives a real total and
     }
   }
   assert.deepEqual(problems, []);
+});
+
+test("half-and-half sides are half of each side: Fifty Fifty 220 + 250", () => {
+  assert.equal(byName("Fifty Fifty").nutrition.calories, 470);
+  assert.equal(byName("Sweet Potato Fries & Fries").nutrition.calories, 407);
+  assert.equal(byName("Tempura Green Beans & Fries").nutrition.calories, 345);
+});
+
+test("meals: the sandwich + a side (fries by default) + an optional 8 fl oz drink", () => {
+  const expected = { "Charburger Meal": 920, "Double Char Meal": 1070, "Santa Barbara Char Meal": 1510, "Chicken Club Meal": 1340, "Veggie Burger Meal": 920 };
+  for (const [n, c] of Object.entries(expected)) {
+    const slots = slotsOf(n);
+    assert.equal(byName(n).nutrition.calories, c, n);
+    assert.equal(bundleTotal(slots, defaultBundleSelection(slots)).calories, c, `${n} picker`);
+  }
+  const slots = slotsOf("Charburger Meal");
+  const side = slots.find((s) => s.label === "Side"), drink = slots.find((s) => s.kind === "addon");
+  let sel = setChoice(defaultBundleSelection(slots), side.id, keyOf(side, "Onion Rings"));
+  assert.equal(bundleTotal(slots, sel).calories, 480 + 500);
+  sel = stepCount(sel, drink, keyOf(drink, "Pepsi"), 1);
+  assert.equal(bundleTotal(slots, sel).calories, 480 + 500 + 100);
+  assert.equal(stepCount(sel, drink, keyOf(drink, "Dr Pepper"), 1), sel, "one drink");
+});
+
+test("kids meals: entrée + Kids Fries or Apple Sauce + an optional kids drink", () => {
+  const slots = slotsOf("Kids Charburger Meal");
+  assert.equal(byName("Kids Charburger Meal").nutrition.calories, 330 + 190);
+  const side = slots.find((s) => s.label === "Side"), drink = slots.find((s) => s.kind === "addon");
+  const sel = stepCount(setChoice(defaultBundleSelection(slots), side.id, keyOf(side, "Apple Sauce")), drink, keyOf(drink, "Kids Milk"), 1);
+  assert.equal(bundleTotal(slots, sel).calories, 330 + 50 + 210);
+});
+
+test("CharBoxes: Classic is 4 Charburgers with Cheese, 4 fries, 4 ranch; Build Your Own picks 4 of each", () => {
+  assert.equal(byName("Classic Family CharBox").nutrition.calories, 4 * 540 + 4 * 440 + 4 * 130);
+  const slots = slotsOf("Build Your Own Family CharBox");
+  assert.deepEqual(slots.map((s) => [s.label, s.kind, s.quantity]), [["Burgers", "mix", 4], ["Sides", "mix", 4], ["Sauces", "mix", 4]]);
+  const burgers = slots[0];
+  let sel = { ...defaultBundleSelection(slots), [burgers.id]: {} };
+  for (const n of ["Double Char with Cheese", "Double Char with Cheese", "Teriyaki Char", "Portabella Char"]) sel = stepCount(sel, burgers, keyOf(burgers, n), 1);
+  assert.equal(stepCount(sel, burgers, keyOf(burgers, "Teriyaki Char"), 1), sel, "only four burgers");
+  assert.equal(bundleTotal(slots, sel).calories, 750 * 2 + 580 + 700 + 4 * 440 + 4 * 130);
 });
