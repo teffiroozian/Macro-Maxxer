@@ -140,8 +140,14 @@ for (const [i, s] of orderEv.steps.entries()) for (const o of s.options) {
 // those totals stay complete.
 for (const o of orderOnly) {
   const n = Object.fromEntries(NUTRIENTS.map(k => [k, null])); n.calories = o.calories;
-  const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: true, variants: [{ label: display(o.name), n,
-    from: `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`, url: cfg.app.storeUrl, retrievedAt: orderEv.retrievedAt, matchedBy: "ordering site printed calories" }] });
+  // Press-reported launch numbers (config.pressReported, approved by Tef): merged in and flagged with the app's Estimated note.
+  const pr = cfg.pressReported?.[o.name];
+  if (pr) Object.assign(n, pr.values);
+  const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: !pr, press: pr, portion: pr?.portion, variants: [{ label: display(o.name), n,
+    from: pr ? `Plate page, ${orderEv.store}: ${o.calories} cal; press-reported launch figures: ${Object.entries(pr.values).map(([k, v]) => `${k} ${v}`).join(", ")} (${pr.sources.map(s => s.url).join(" ; ")})`
+      : `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`,
+    url: pr ? pr.sources[0].url : cfg.app.storeUrl, retrievedAt: pr ? `${pr.checkedAt}T00:00:00Z` : orderEv.retrievedAt,
+    matchedBy: pr ? "press-reported launch figures" : "ordering site printed calories", method: pr ? "press-reported" : undefined }] });
   it.defaultVariant = it.variants[0];
 }
 const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c => c.name === it.name)).map(it => it.name);
@@ -150,7 +156,7 @@ const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c =
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
-const nsOf = (v) => ({ method: /calculated/.test(v.from) ? "calculated" : "published", url: v.url ?? nutEv.url, retrievedAt: v.retrievedAt ?? nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: v.matchedBy ?? (v.url ? "packaged drinks reference" : "nutrition table row") });
+const nsOf = (v) => ({ method: v.method ?? (/calculated/.test(v.from) ? "calculated" : "published"), url: v.url ?? nutEv.url, retrievedAt: v.retrievedAt ?? nutEv.retrievedAt, provider: v.from, panel: v.from, matchedBy: v.matchedBy ?? (v.url ? "packaged drinks reference" : "nutrition table row") });
 const menuItems = [], entries = [], resultItems = [];
 const idOf = new Map(), vidOf = (it, v) => it.variants.length > 1 ? `${idOf.get(it)}-${slug(v.label)}` : null;
 for (const it of items) idOf.set(it, `${cfg.id}-${slug(it.name)}`);
@@ -161,6 +167,11 @@ for (const it of items) {
     nutrition: panel(first.n), defaultOrder: menuItems.length, source: source([it.name], it.hidden ? { trialKind: "bundle-only part" } : {}, nsOf(first)) };
   if (it.hidden) record.sourceOnly = true;
   entries.push({ id: itemId, kind: "item", keys: [`src:${slug(it.name)}`, `name:${norm(it.category)}/${norm(it.name)}`] });
+  if (it.press) {
+    const v = first, vid = `${itemId}-plate-portion`; entries.push({ id: vid, kind: "variant", keys: [`${itemId}/variant:${norm("Plate portion")}`] });
+    record.variants = [{ id: vid, label: "Plate portion", image: "/logo.svg", categories: [it.category], nutrition: panel(v.n), nutritionEstimated: true, estimateNote: it.press.note, source: source([it.name], {}, nsOf(v)) }];
+    record.defaultVariantId = vid;
+  }
   if (it.variants.length > 1) {
     record.variants = it.variants.map(v => { const vid = vidOf(it, v); entries.push({ id: vid, kind: "variant", keys: [`${itemId}/variant:${norm(v.label)}`] });
       return { id: vid, label: v.label, image: "/logo.svg", categories: [it.category], nutrition: panel(v.n), source: source([`${it.name} ${v.label}`], {}, nsOf(v)) }; });

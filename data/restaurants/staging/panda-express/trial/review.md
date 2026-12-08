@@ -4,7 +4,7 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 
 ## Score
 
-- 58 menu items (125 sizes): 123 full panel, 0 partial, 2 calories only, 0 none.
+- 58 menu items (125 sizes): 123 full panel, 1 partial, 1 calories only, 0 none.
 - 8 bundles: Bowl, Plate, Bigger Plate and 3 Panda Cub Meals; 14 bundle-only parts (base halves, kids sizes, kids drinks).
 
 ## Checks
@@ -27,14 +27,14 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 
 ## Left out
 
-- Cantonese BBQ Brisket: New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
+- Cantonese BBQ Brisket: New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates.
 - Grilled Mandarin Salmon: New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
 - Panda Crafted Beverages: Panda prints a range (140-240 cal) for the whole line and no macros: left out.
 - Fanta Strawberry (TX Only): Texas-only recipe of Fanta Strawberry; the national one is kept.
 
 ## Known gaps
 
-- **Cantonese BBQ Brisket** (L2): New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
+- **Cantonese BBQ Brisket** (L2): New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates.
 - **Grilled Mandarin Salmon** (L2): New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
 - **Eggplant Tofu** (L1): ordering site prints 340 cal, the nutrition table 310: within the conflict rule, the table's full panel is kept
 - **Half and Half** (L1): Half and Half: two halves of a base in place of one full base. Panda publishes the full base only, so a half is calculated as exactly half of it (Panda serves the two halves in the space of one base).

@@ -137,8 +137,23 @@
     "Fountain & Panda Crafted Beverages / Fanta Strawberry (TX Only)": "Texas-only recipe of Fanta Strawberry; the national one is kept."
   },
   "orderOnly": {
-    "Cantonese BBQ Brisket": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.",
+    "Cantonese BBQ Brisket": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates.",
     "Grilled Mandarin Salmon": "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
+  },
+  "pressReported": {
+    "about": "Numbers Panda gave at launch that reached us only through press coverage, not Panda's nutrition table. Tef approved using them on 2026-12-08 until the table has the item. Shown with the app's Estimated note; carbs and anything not printed stay blank.",
+    "Cantonese BBQ Brisket": {
+      "values": { "protein": 44, "totalFat": 19, "sodium": 1040 },
+      "portion": "5.61 oz",
+      "note": "Calories are from Panda's order page. Protein, fat and sodium are Panda's launch figures as reported in the press; Panda hasn't added the Brisket to its nutrition table yet, and carbs weren't given.",
+      "sources": [
+        { "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/", "what": "Tasting Table review: 410 cal, 19 g fat, 44 g protein, 1,040 mg sodium, 5.61 oz, without sides" },
+        { "url": "https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu", "what": "Restaurant Business: Panda's chef on the 44 g of protein" },
+        { "url": "https://sporked.com/article/panda-express-cantonese-bbq-brisket/", "what": "Sporked: same 410 cal and 44 g protein" }
+      ],
+      "conflict": "FatSecret and Fast Food Post list an earlier 5.33 oz serving at 385 cal / 42 g protein. Not used: 410 cal matches Panda's current order page.",
+      "checkedAt": "2026-12-08"
+    }
   },
   "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda.",
   "portionSections": [
