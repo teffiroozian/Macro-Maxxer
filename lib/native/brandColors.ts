@@ -8,7 +8,6 @@ const BRAND_COLORS: Record<string, string> = {
   cava: "#E9D9A6",
   "in-n-out": "#D7342A",
   panera: "#4F6F1F",
-  habit: "#B5121B",
   panda: "#C8102E",
   mod: "#C8102E",
   wendys: "#CE0324",

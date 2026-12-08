@@ -90,6 +90,15 @@
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "habit": {
+      "path": "/restaurants/habit/brand/logo.svg",
+      "sourcePath": "/restaurants/habit/brand/logo-source.svg",
+      "sourceUrl": "https://www.habitburger.com/dbcwp/wp-content/themes/habitburger/images/habit-logo-2025.svg",
+      "sourceLocator": "Header logo on habitburger.com (img alt 'Habit Burger & Grill', habit-logo-2025.svg, 360 × 188 SVG)",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

@@ -33,7 +33,6 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
       ? withRestaurantImages(CHIPOTLE_GENERATED_RUNTIME_MENU, "chipotle")
       : CHIPOTLE_GENERATED_RUNTIME_MENU;
   },
-  habit: async () => (await import("@/data/restaurants/habit.json")).default as RestaurantMenu,
   mcdonalds: async () => {
     const { MCDONALDS_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter");

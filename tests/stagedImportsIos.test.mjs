@@ -13,8 +13,8 @@ const cava=catalog.restaurants.find(r=>r.entry.id==='cava').menu;
 const builders=cava.items.filter(item=>cava.experience.builderItemIds.includes(item.id));
 
 test('staged restaurants are absent from the published catalog used by bundled builds',()=>{
-  for(const id of ['bk','canes','cava','dominos','fiveguys','in-n-out','panda-express','subway','tacobell','wendys'])assert.ok(!published.restaurants.some(r=>r.entry.id===id),id);
-  assert.deepEqual(catalog.restaurants.map(r=>r.entry.id).sort(),['bk','canes','cava','dominos','fiveguys','in-n-out','panda-express','subway','tacobell','wendys']);
+  for(const id of ['bk','canes','cava','dominos','fiveguys','habit','in-n-out','panda-express','subway','tacobell','wendys'])assert.ok(!published.restaurants.some(r=>r.entry.id===id),id);
+  assert.deepEqual(catalog.restaurants.map(r=>r.entry.id).sort(),['bk','canes','cava','dominos','fiveguys','habit','in-n-out','panda-express','subway','tacobell','wendys']);
 });
 
 test('every CAVA builder starts with a source-backed base and saves a restorable cart item',()=>{
