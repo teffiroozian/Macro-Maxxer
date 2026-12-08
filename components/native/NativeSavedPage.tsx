@@ -1,7 +1,8 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { Search, X } from "lucide-react";
+import { Copy, Pencil, Search, Trash2, Type, X } from "lucide-react";
+import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import { orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
@@ -9,14 +10,15 @@ import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
 import type { SavedItem } from "@/lib/native/homeCollections";
+import { findMatchingMeal } from "@/lib/native/orderWorkspace";
 import {
-  ALL_RESTAURANTS, changeMeal, changeSavedItem, copyItems, countLabel, createMeal, customizationList, duplicateMeal, formatOrderDay,
-  formatOrderTime, itemCount, narrowItems, narrowMeals, narrowOrders, savedRestaurants, type SavedSort, type SavedTab,
+  ALL_RESTAURANTS, changeMeal, changeSavedItem, copyItems, createMeal, customizationList, duplicateMeal, narrowItems, narrowMeals, narrowOrders, savedRestaurants, type SavedSort, type SavedTab,
 } from "@/lib/native/savedLibrary";
 import { requestedSavedTab, requestSavedTab } from "@/lib/native/savedTabRequest";
 import { getAllRestaurants } from "@/lib/restaurants";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
+import PastOrderSheet from "./saved/PastOrderSheet";
 import SavedDeleteSheet from "./saved/SavedDeleteSheet";
 import SavedDetailSheet from "./saved/SavedDetailSheet";
 import SavedEmpty from "./saved/SavedEmpty";
@@ -27,7 +29,6 @@ import SavedMealCard from "./saved/SavedMealCard";
 import SavedMealEditor from "./saved/SavedMealEditor";
 import SavedMealMenu from "./saved/SavedMealMenu";
 import SavedMealNameSheet from "./saved/SavedMealNameSheet";
-import { leadItem } from "./saved/SavedPhoto";
 import SavedTabs from "./saved/SavedTabs";
 import SavedToast, { type SavedNotice } from "./saved/SavedToast";
 
@@ -38,6 +39,7 @@ const NOUN: Record<SavedTab, string> = { meals: "meals", items: "items", history
 const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isComingSoon);
 
 export default function NativeSavedPage() {
+  const router = useRouter();
   const ready = useStorageReady();
   const { meals, items, orders, updateMeals, updateItems } = useSavedLibrary();
   const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
@@ -92,13 +94,15 @@ export default function NativeSavedPage() {
     setNotice({ id: noticeId.current, text: message, undo });
   };
 
-  const addToOrder = (label: string, source: CartItem[]) => {
+  // then: Edit opens the order instead of showing the notice.
+  const addToOrder = (label: string, source: CartItem[], then?: () => void) => {
     const added = copyItems(source);
     const before = cartItems;
     close();
     requestAddItems(added, ({ replaced }) => {
       // This page confirms with its own notice instead of the Just added sheet.
       dismissLastAddedPreview();
+      if (then) { then(); return; }
       say(`${label} added to order`, () => {
         added.forEach((item) => removeItem(item.id));
         if (replaced) before.forEach(addItem);
@@ -121,6 +125,11 @@ export default function NativeSavedPage() {
   const order = overlay ? orders.find((o) => o.id === overlay.id) : undefined;
   const editing = editState ? items.find((i) => i.id === editState.cartItemId) : undefined;
   const show = (kind: Overlay["kind"], id: string) => setOverlay({ kind, id });
+  // An order already saved as a meal says which one instead of saving twice.
+  const saveOrder = (id: string, source: CartItem[]) => {
+    const match = findMatchingMeal(meals, source);
+    if (match) { close(); say(`Already saved as ${match.name}`); } else show("save-order", id);
+  };
   const duplicate = (id: string, name: string) => {
     close();
     updateMeals((current) => duplicateMeal(current, id));
@@ -210,13 +219,13 @@ export default function NativeSavedPage() {
       ) : null}
       {overlay?.kind === "meal" && meal ? (
         <SavedDetailSheet
-          key="meal" title={meal.name} items={meal.items} restaurants={restaurants} hero={leadItem(meal.items)} listTitle="In this meal" onClose={close}
+          key="meal" title={meal.name} items={meal.items} restaurants={restaurants} listTitle="In this meal" onClose={close}
           onMore={() => show("menu", meal.id)}
           primary={{ label: "Add to order", run: () => addToOrder(meal.name, meal.items) }}
           actions={[
-            { label: "Edit", run: () => show("edit", meal.id) },
-            { label: "Rename", run: () => show("rename", meal.id) },
-            { label: "Duplicate", run: () => duplicate(meal.id, meal.name) },
+            { label: "Edit", icon: Pencil, run: () => show("edit", meal.id) },
+            { label: "Rename", icon: Type, run: () => show("rename", meal.id) },
+            { label: "Duplicate", icon: Copy, run: () => duplicate(meal.id, meal.name) },
           ]}
         />
       ) : null}
@@ -231,16 +240,17 @@ export default function NativeSavedPage() {
       ) : null}
       {overlay?.kind === "item" && entry ? (
         <SavedDetailSheet
-          key="item" title={formatCartItemName(entry.item)} items={[entry.item]} restaurants={restaurants} hero={entry.item} listTitle={entry.item.selection.type === "build-your-own" ? "What’s in it" : "Your changes"} changes={customizationList(entry.item)} onClose={close}
+          key="item" title={formatCartItemName(entry.item)} items={[entry.item]} restaurants={restaurants} listTitle={entry.item.selection.type === "build-your-own" ? "What’s in it" : "Your changes"} changes={customizationList(entry.item)} onClose={close}
           primary={{ label: "Add to order", run: () => addToOrder(formatCartItemName(entry.item), [entry.item]) }}
-          actions={[{ label: "Customize", run: () => customize(entry) }, { label: "Remove", danger: true, run: () => removeSavedItem(entry) }]}
+          actions={[{ label: "Edit", icon: Pencil, run: () => customize(entry) }, { label: "Remove", icon: Trash2, danger: true, run: () => removeSavedItem(entry) }]}
         />
       ) : null}
       {overlay?.kind === "order" && order ? (
-        <SavedDetailSheet
-          key="order" title={orderPlaceName(order.items, restaurants)} items={order.items} restaurants={restaurants} when={`${formatOrderDay(order.placedAt)}, ${formatOrderTime(order.placedAt)}`} listTitle={countLabel(itemCount(order.items))} onClose={close}
-          primary={{ label: "Order again", run: () => addToOrder(countLabel(itemCount(order.items)), order.items) }}
-          actions={[{ label: "Save as meal", run: () => show("save-order", order.id) }]}
+        <PastOrderSheet
+          key="order" order={order} restaurants={restaurants} onClose={close}
+          onAdd={() => addToOrder(`${orderPlaceName(order.items, restaurants)} order`, order.items)}
+          onEdit={() => addToOrder(`${orderPlaceName(order.items, restaurants)} order`, order.items, () => router.push("/cart"))}
+          onSave={() => saveOrder(order.id, order.items)}
         />
       ) : null}
       {overlay?.kind === "save-order" && order ? (

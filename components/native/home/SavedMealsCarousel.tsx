@@ -1,12 +1,12 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
+import { Copy, Pencil, Type } from "lucide-react";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import SavedDetailSheet from "@/components/native/saved/SavedDetailSheet";
 import SavedMealEditor from "@/components/native/saved/SavedMealEditor";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
-import { leadItem } from "@/components/native/saved/SavedPhoto";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
@@ -79,12 +79,12 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
       </div>
       {overlay?.kind === "meal" && meal ? (
         <SavedDetailSheet
-          key="meal" title={meal.name} items={meal.items} restaurants={restaurants} hero={leadItem(meal.items)} listTitle="In this meal" onClose={close}
+          key="meal" title={meal.name} items={meal.items} restaurants={restaurants} listTitle="In this meal" onClose={close}
           primary={{ label: "Add to order", run: () => add(meal) }}
           actions={[
-            { label: "Edit", run: () => setOverlay({ kind: "edit", id: meal.id }) },
-            { label: "Rename", run: () => setOverlay({ kind: "rename", id: meal.id }) },
-            { label: "Duplicate", run: () => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); } },
+            { label: "Edit", icon: Pencil, run: () => setOverlay({ kind: "edit", id: meal.id }) },
+            { label: "Rename", icon: Type, run: () => setOverlay({ kind: "rename", id: meal.id }) },
+            { label: "Duplicate", icon: Copy, run: () => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); } },
           ]}
         />
       ) : null}

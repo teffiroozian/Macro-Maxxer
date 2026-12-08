@@ -3,6 +3,7 @@ import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
+import PastOrderSheet from "@/components/native/saved/PastOrderSheet";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
@@ -14,7 +15,6 @@ import { copyItems, createMeal } from "@/lib/native/savedLibrary";
 import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import HomeMacroRow from "./HomeMacroRow";
-import PreviousOrderSheet from "./PreviousOrderSheet";
 import { formatOrderDate, orderItemNames, orderPhotos, orderPlaceName } from "./orderPresentation";
 
 export default function PreviousOrdersCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
@@ -27,6 +27,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
   const closeNotice = useCallback(() => setNotice(null), []);
+  const closeViewing = useCallback(() => setViewing(null), []);
   const recent = [...orders].sort((a, b) => b.placedAt - a.placedAt).slice(0, 8);
 
   const say = (text: string, undo?: () => void) => {
@@ -88,13 +89,13 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
         })}
       </div>
       {viewing ? (
-        <PreviousOrderSheet
+        <PastOrderSheet
           order={viewing}
           restaurants={restaurants}
           onAdd={() => add(viewing)}
-          onCustomize={() => customize(viewing)}
+          onEdit={() => customize(viewing)}
           onSave={() => save(viewing)}
-          onClose={() => setViewing(null)}
+          onClose={closeViewing}
         />
       ) : null}
       {naming ? (
