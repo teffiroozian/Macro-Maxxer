@@ -496332,7 +496332,10 @@
               }
             ],
             "nutrition": {
-              "calories": 410
+              "calories": 410,
+              "protein": 44,
+              "totalFat": 19,
+              "sodium": 1040
             },
             "defaultOrder": 70,
             "source": {
@@ -496350,12 +496353,12 @@
                   "scope": "https://www.pandaexpress.com/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/menu",
-                  "retrievedAt": "2026-11-26T00:15:40Z",
-                  "provider": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)",
-                  "panel": "Plate page, Lake & Del Mar, CA: \"Cantonese BBQ Brisket\" printed 410 cal (calories only)",
-                  "matchedBy": "ordering site printed calories"
+                  "method": "press-reported",
+                  "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
+                  "retrievedAt": "2026-12-08T00:00:00Z",
+                  "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+                  "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+                  "matchedBy": "press-reported launch figures"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -496364,7 +496367,56 @@
                   "reason": "Trial import: images are collected separately"
                 }
               }
-            }
+            },
+            "variants": [
+              {
+                "id": "panda-express-cantonese-bbq-brisket-plate-portion",
+                "label": "Plate portion",
+                "image": "/logo.svg",
+                "categories": [
+                  "Entrées · Plate Portion"
+                ],
+                "nutrition": {
+                  "calories": 410,
+                  "protein": 44,
+                  "totalFat": 19,
+                  "sodium": 1040
+                },
+                "nutritionEstimated": true,
+                "estimateNote": "Calories are from Panda's order page. Protein, fat and sodium are Panda's launch figures as reported in the press; Panda hasn't added the Brisket to its nutrition table yet, and carbs weren't given.",
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Panda Express",
+                    "menu": {
+                      "itemIds": [
+                        "Cantonese BBQ Brisket"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.pandaexpress.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "press-reported",
+                      "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
+                      "retrievedAt": "2026-12-08T00:00:00Z",
+                      "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+                      "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+                      "matchedBy": "press-reported launch figures"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "panda-express-cantonese-bbq-brisket-plate-portion"
           },
           {
             "id": "panda-express-grilled-mandarin-salmon",
@@ -498668,6 +498720,13 @@
             ]
           },
           {
+            "id": "panda-express-cantonese-bbq-brisket-plate-portion",
+            "kind": "variant",
+            "keys": [
+              "panda-express-cantonese-bbq-brisket/variant:plate portion"
+            ]
+          },
+          {
             "id": "panda-express-grilled-mandarin-salmon",
             "kind": "item",
             "keys": [
@@ -498741,7 +498800,7 @@
           }
         ]
       },
-      "reviewSha256": "159092e36794c8a2f8389893dd1f5dd39bd70bb6c46a0011c6c3647c6b5d13c2",
+      "reviewSha256": "52bccb32e3e727271222adef88d4b11da9b44124a1239e26f72f39498224665f",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -498752,7 +498811,7 @@
         {
           "name": "Cantonese BBQ Brisket",
           "reasons": [
-            "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
+            "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates."
           ],
           "level": 2
         },

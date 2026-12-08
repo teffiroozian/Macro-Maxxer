@@ -34,8 +34,12 @@ test("bases and entrées are Panda's published portions; full panels except the 
   for (const i of orderable.filter((i) => !caloriesOnly.includes(i.name))) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
     for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
   // New entrées: Panda prints only calories so far. Macros stay blank (never 0), and they are not plate options.
-  for (const [name, cal] of [["Cantonese BBQ Brisket", 410], ["Grilled Mandarin Salmon", 190]]) {
-    assert.deepEqual(byName(name).nutrition, { calories: cal }, name);
+  // Brisket also carries Panda's launch protein, fat and sodium as reported in the press, flagged with the Estimated note.
+  assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, totalFat: 19, sodium: 1040 });
+  const brisket = byName("Cantonese BBQ Brisket").variants[0];
+  assert.ok(brisket.nutritionEstimated && /press/.test(brisket.estimateNote));
+  assert.deepEqual(byName("Grilled Mandarin Salmon").nutrition, { calories: 190 });
+  for (const name of caloriesOnly) {
     assert.ok(!slotsOf("Plate")[1].options.some((o) => o.itemId === byName(name).id), `${name} not in plates`);
   }
 });
