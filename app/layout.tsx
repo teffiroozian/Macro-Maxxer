@@ -20,6 +20,7 @@ import { RestaurantUiProvider } from "@/components/RestaurantUiContext";
 import CartPreviewDrawer from "@/components/cart/CartPreviewDrawer";
 import SiteFooter from "@/components/SiteFooter";
 import NativeBottomNav from "@/components/NativeBottomNav";
+import NativeSystemBars from "@/components/native/NativeSystemBars";
 import CartIconDropdown from "@/components/cart/CartIconDropdown";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -133,6 +134,7 @@ export default async function RootLayout({
                                         <CartIconDropdown buttonClassName="" variant="sheet" showTrigger={false} />
                                     ) : null}
                                     {IS_CAPACITOR_BUILD ? <NativeBottomNav /> : null}
+                                    {IS_CAPACITOR_BUILD ? <NativeSystemBars /> : null}
                                 </BuildInProgressGuardProvider>
                             </CartAddConfirmationProvider>
                         </GlobalItemPreviewProvider>

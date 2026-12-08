@@ -6,6 +6,7 @@ import { useMemo, useSyncExternalStore } from "react";
 import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
 import { CART_STORAGE_KEY, deserializeCartItems, serializeCartItems } from "@/lib/cart/persistence";
 import type { CartItem, CartState } from "@/types/cart";
+import { hapticLight, hapticSuccess } from "@/lib/native/haptics";
 export type { CartItem, CartMacros, CartState } from "@/types/cart";
 
 let cartState: CartState = {
@@ -126,6 +127,7 @@ const computeHasPartialNutritionData = hasPartialCartNutritionData;
 // add item
 const addItem = (item: CartItem) => {
   if (!item.id || !Number.isFinite(item.quantity) || item.quantity <= 0) return;
+  hapticSuccess();
   setCartState((prev) => {
     // checks for existing items in the cart
     const existingIndex = prev.items.findIndex((cartItem) => cartItem.id === item.id);
@@ -164,6 +166,7 @@ const addItem = (item: CartItem) => {
 
 // remove item 
 const removeItem = (id: string) => {
+  hapticLight();
   setCartState((prev) => {
     const isRemovingLastAddedItem = prev.lastAddedItemId === id;
 
@@ -184,6 +187,7 @@ const updateQuantity = (id: string, quantity: number, options?: { markAsJustAdde
     removeItem(id);
     return;
   }
+  hapticLight();
   setCartState((prev) => {
     const markAdded = options?.markAsJustAdded === true && quantity > (prev.items.find((item) => item.id === id)?.quantity ?? Infinity);
     let matched = false;

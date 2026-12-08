@@ -498,6 +498,18 @@ html.capacitor-native body {
     padding-bottom: 0;
 }
 
+/* iOS apps have no gray tap flash, no long-press link/image preview and no
+   text selection on controls. Inputs and real text stay selectable. */
+html.capacitor-native {
+    -webkit-tap-highlight-color: transparent;
+}
+
+html.capacitor-native :is(a, button, img, [role="button"], [role="tab"], label) {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
 /* Native has its own persistent tab bar. Web keeps every existing global
    top-nav presentation unchanged. */
 html.capacitor-native [data-global-nav="true"] {

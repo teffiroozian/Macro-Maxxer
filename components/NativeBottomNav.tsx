@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useMemo, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
+import { hapticSelection } from "@/lib/native/haptics";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
@@ -51,6 +52,7 @@ export default function NativeBottomNav() {
   const keyboardOpen = useNativeSearchKeyboard(destination === "search" || pathname === "/restaurants" || pathname === "/saved" || pathname.startsWith("/restaurant/"));
 
   const navigate = (href: string) => {
+    hapticSelection();
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
