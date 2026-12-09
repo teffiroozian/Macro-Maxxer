@@ -22,7 +22,7 @@ test("a label for that container is published; any other container is scaled by 
   assert.equal(packagedDrink("minute-maid-fruit-punch", "20oz-bottle").n.calories, 280);
   // Nutrients the label doesn't give stay unknown, never 0.
   assert.equal(packagedDrink("sprite", "20oz-bottle").n.satFat, null);
-  assert.throws(() => packagedDrink("pepsi", "20oz-bottle"), /no product/);
+  assert.throws(() => packagedDrink("no-such-drink", "20oz-bottle"), /no product/);
 });
 
 test("a restaurant lists drinks by reference and its own size codes", () => {

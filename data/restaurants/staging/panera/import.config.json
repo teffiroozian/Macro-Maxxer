@@ -1962,14 +1962,11 @@
     },
     "twoLiters": {
       "list": {
-        "Pepsi 2-Liter": "pepsi",
-        "Diet Pepsi 2-Liter": "diet-pepsi",
-        "Starry 2-Liter": "starry"
+        "Pepsi 2-Liter": "pepsi-2l",
+        "Diet Pepsi 2-Liter": "diet-pepsi-2l",
+        "Starry 2-Liter": "starry-2l"
       },
-      "servingFlOz": 12,
-      "bottleFlOz": 67.628,
-      "why": "Pepsi, Diet Pepsi and Starry 2-Liters: Panera's catering site prints one 12 fl oz serving (Pepsi 150 cal / 41 g sugar is PepsiCo's own 20 oz label x 12/20, and the same holds for Starry and Diet Pepsi), so the 12 fl oz serving is Panera's panel and the whole bottle is that serving x 67.6/12, calculated and marked Estimated.",
-      "note": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64."
+      "why": "Pepsi, Diet Pepsi and Starry 2-Liters come from the shared drinks reference (data/packaged-drinks.json): PepsiCo's own 2-liter label, which prints one 12 fl oz serving (about 6 per bottle). The 12 fl oz serving is that label as printed; the whole bottle is the label x 67.6/12 (calculated, the way the shared reference scales any container). Panera's catering panel is checked against it."
     }
   },
   "bundles": {

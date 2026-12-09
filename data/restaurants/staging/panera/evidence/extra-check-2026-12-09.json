@@ -1,0 +1,18 @@
+{
+  "what": "Does Panera publish a number for Extra? Probed Panera's own price-and-nutrition endpoint (the one its ordering site calls for a customized item).",
+  "endpoint": "POST https://www-api.panerabread.com/www-api/public/menu/item/price/nutrition?cafeId=500000&nutritionVersion=123713, body {item:{itemId, type:'PRODUCT', quantity, portion, childItems:[{itemId:<modifier variant>, type:'INGREDIENT', quantity}]}}",
+  "item": "Steak & Wake (itemId 649797)",
+  "results": [
+    { "change": "none", "calories": 520, "price": 6.99, "protein": 32, "fat": 20 },
+    { "change": "No Steak (649060)", "calories": 520, "price": 6.99, "protein": 32, "fat": 20 },
+    { "change": "Light Steak (649061)", "calories": 520, "price": 6.99, "protein": 32, "fat": 20 },
+    { "change": "Extra Steak (649064)", "calories": 520, "price": 9.78, "protein": 32, "fat": 20 },
+    { "change": "Extra Steak x2", "calories": 520, "price": 12.57, "protein": 32, "fat": 20 },
+    { "change": "No Folded Scrambled Egg (802610)", "calories": 520, "price": 6.99, "protein": 32, "fat": 20 },
+    { "change": "Extra Folded Scrambled Egg (802614)", "calories": 520, "price": 8.48, "protein": 32, "fat": 20 },
+    { "change": "Extra White Cheddar (803092)", "calories": 520, "price": 7.88, "protein": 32, "fat": 20 },
+    { "change": "No White Cheddar (803088)", "calories": 520, "price": 6.99, "protein": 32, "fat": 20 }
+  ],
+  "finding": "The endpoint accepts the modifiers (the price changes for Extra) but returns the item's printed panel unchanged for every Extra, Light and No: Panera computes no nutrition for any customization. The ordering site's own data gives Extra only as a variant (variantType 'Extra', buttonLabel 'Extra', a price); no amount. The current (Oct 2026) and archived 2021/2024/Jan 2025/Jan 2026 guides have no Extra row; the 2014 guide says only that items 'may be customized' and Panera cannot guarantee the numbers.",
+  "retrievedAt": "2026-12-09"
+}

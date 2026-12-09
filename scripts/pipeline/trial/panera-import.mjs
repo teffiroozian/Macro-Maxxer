@@ -122,13 +122,13 @@ for (const p of cplac) {
   const vs = cVersions(p), portion = vs[0]?.label, ctx = (p.optSets ?? [])[0]?.itemContext;
   if (cfg.catering.skipNames.includes(name)) continue;
   const TL = cfg.catering.twoLiters, tl = TL.list[name];
-  if (tl) { // 2-liter bottles: Panera prints a 12 fl oz serving (checked against the maker's label)
-    const lab = packagedDrink(tl, "12oz-can"), v = vs[0];
-    checks.catering.push(`${name}: Panera ${v.n.calories} cal / ${v.n.sugars} g sugar / ${v.n.sodium} mg sodium vs PepsiCo label at 12 fl oz ${round2(lab.n.calories)} / ${round2(lab.n.sugars)} / ${round2(lab.n.sodium)} (${compareCalories(lab.n.calories, v.n.calories)})`);
-    if (compareCalories(lab.n.calories, v.n.calories) === "conflict") throw new Error(`${name}: not a 12 fl oz serving`);
-    addItem({ name, category: "Catering", plc: `catering:${p.plcId}`, key: `catering-${p.plcId}`, versions: [{ ...v, label: "12 fl oz serving", from: `${v.from} (one 12 fl oz serving)` },
-      { ...v, label: "Whole bottle (2 L)", code: `${v.code}-bottle`, n: scale(v.n, TL.bottleFlOz / TL.servingFlOz), method: "calculated", estimated: [TL.note],
-        from: `calculated: ${round2(TL.bottleFlOz)} / ${TL.servingFlOz} x Panera's 12 fl oz serving (${v.n.calories} cal)` }] }); continue; }
+  if (tl) { // 2-liter bottles: PepsiCo's own 2-liter label from the shared drinks reference; Panera's panel is checked against it.
+    const serving = packagedDrink(tl, "12oz-serving"), bottle = packagedDrink(tl, "2l-bottle"), v = vs[0];
+    const res = compareCalories(serving.n.calories, v.n.calories);
+    checks.catering.push(`${name}: Panera ${v.n.calories} cal / ${v.n.sugars} g sugar / ${v.n.sodium} mg sodium vs PepsiCo 2-liter label (12 fl oz) ${serving.n.calories} / ${serving.n.sugars} / ${serving.n.sodium} (${res})`);
+    if (res === "conflict") throw new Error(`${name}: Panera's panel is not PepsiCo's 12 fl oz serving`);
+    const ver = (d, label, code) => ({ ...v, label, code, n: d.n, method: d.method, estimated: [], url: d.url, retrievedAt: d.retrievedAt, from: `${d.from} (${d.url})` });
+    addItem({ name, category: "Catering", plc: `catering:${p.plcId}`, key: `catering-${p.plcId}`, versions: [ver(serving, "12 fl oz serving", v.code), ver(bottle, "Whole bottle (2 L)", `${v.code}-bottle`)] }); continue; }
   if (/BF_BOX|^BOX/.test(ctx ?? "") && / Boxed (Lunch|Breakfast)$/.test(name)) { boxes.push({ name, p, v: vs[0], desc: p.i18nDescVal ?? "" }); continue; }
   if (ctx === "UP2_BOX") { // the halves inside catering You Pick Two boxes: the retail item's half
     const it = findItem(name.replace(/ Sandwich$/, "")) ?? findItem(name);
@@ -277,7 +277,7 @@ for (const [name, nut, without] of cfg.stufferPairs) { const it = need(name), v 
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE }, nutrition, image } });
-const nsOf = (v) => ({ method: v.method, url: /PDF/.test(v.from) ? cfg.app.nutritionPage : SITE, linkedFrom: SITE, retrievedAt: /PDF/.test(v.from) ? PDF.retrievedAt : ORD.retrievedAt,
+const nsOf = (v) => ({ method: v.method, url: v.url ?? (/PDF/.test(v.from) ? cfg.app.nutritionPage : SITE), linkedFrom: SITE, retrievedAt: v.retrievedAt ?? (/PDF/.test(v.from) ? PDF.retrievedAt : ORD.retrievedAt),
   provider: v.from, panel: v.from, matchedBy: "ordering placard + config map", ...(v.estimated?.length ? { estimated: true } : {}) });
 const D = (n) => Object.fromEntries(NUTRIENTS.filter(x => known(n?.[x])).map(x => [x, n[x]]));
 const menuItems = [], ingredientRecords = [], recById = new Map(), entries = [], editRules = {}, resultItems = [];
@@ -589,7 +589,7 @@ const gaps = [
   { name: "Sauces and dressings", reasons: ["removal Estimated from Panera's sandwich-portion and half/whole dressing rows; Light is half of Regular (calculated); half sandwiches use half the sandwich portion (calculated)"], level: 1 },
   { name: "Lunch sandwich breads", reasons: ["Panera's bread rows are 2 oz or breakfast portions, not the amount on a lunch sandwich, so lunch bread swaps are not offered"], level: 2 },
   { name: "Proteins and eggs", reasons: [cfg.archiveParts.why, ...Object.entries(cfg.archiveParts.leftOut).map(([k, w]) => `not removable: ${k} (${w})`)], level: 1 },
-  { name: "Extra", reasons: ["Panera offers Extra on most parts but prints no Extra number, so Extra is not offered"], level: 2 },
+  { name: "Extra", reasons: ["Panera offers Extra on most parts but prints no Extra number, and its own price-and-nutrition endpoint returns the unchanged card for Extra (price changes, nutrition does not; evidence/extra-check-2026-12-09.json), so Extra is not offered"], level: 2 },
   { name: "Milk swaps", reasons: ["Panera prints no milk panel (only an almondmilk substitution row), so milk swaps are not offered"], level: 2 },
   { name: "Eggs", reasons: ["Panera prints one scrambled egg (90) and an egg-white portion, but not how many eggs each sandwich holds, so eggs are not editable"], level: 2 },
 ];

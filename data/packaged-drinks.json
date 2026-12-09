@@ -7,7 +7,8 @@
     "16oz-bottle": { "label": "16 oz bottle", "flOz": 16 },
     "12oz-glass-bottle": { "label": "12 oz glass bottle", "flOz": 12 },
     "16.9oz-bottle": { "label": "16.9 oz bottle", "flOz": 16.9 },
-    "6oz-drink-box": { "label": "6 oz drink box", "flOz": 6 }
+    "6oz-drink-box": { "label": "6 oz drink box", "flOz": 6 },
+    "12oz-serving": { "label": "12 fl oz serving", "flOz": 12 }
   },
   "products": {
     "coca-cola-original": {
@@ -177,6 +178,27 @@
       "source": { "url": "https://www.coca-cola.com/us/en/brands/honest", "retrievedAt": "2026-12-08", "printed": "Nutrition Facts, Serving Size 1 drink box (6 FL OZ / 177 mL)" },
       "serving": { "flOz": 6, "text": "1 drink box (6 fl oz)" },
       "nutrition": { "calories": 35, "protein": 0, "carbs": 8, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 15, "sugars": 8 }
+    },
+    "pepsi-2l": {
+      "name": "Pepsi 2-Liter",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, About 6 servings per container, Serving Size 12 fl oz (360 mL) (2-liter bottle, listed as 67 fl oz; Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000002304). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 12, "text": "12 fl oz (360 mL), 2-liter bottle label" },
+      "nutrition": { "calories": 150, "protein": 0, "carbs": 41, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 30, "sugars": 41 }
+    },
+    "diet-pepsi-2l": {
+      "name": "Diet Pepsi 2-Liter",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, About 6 servings per container, Serving Size 12 fl oz (360 mL) (2-liter bottle, listed as 67 fl oz; Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000171765). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 12, "text": "12 fl oz (360 mL), 2-liter bottle label" },
+      "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 35, "sugars": 0 }
+    },
+    "starry-2l": {
+      "name": "Starry Lemon Lime 2-Liter",
+      "maker": "PepsiCo",
+      "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, About 6 servings per container, Serving Size 12 fl oz (360 mL) (2-liter bottle, listed as 67 fl oz; Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000221477). 'Not a significant source' nutrients count as 0." },
+      "serving": { "flOz": 12, "text": "12 fl oz (360 mL), 2-liter bottle label" },
+      "nutrition": { "calories": 150, "protein": 0, "carbs": 39, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 35, "sugars": 39 }
     }
   }
 }

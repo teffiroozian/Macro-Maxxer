@@ -34,7 +34,7 @@ Cards: Panera's ordering site (national menu, cafe 500000) and catering site, fu
 - Bundles are built from Panera's own items: the card is the sum of the default picks and every option is a real menu item, so the total follows the picks.
 - Boxed lunches and breakfasts are bundles: Panera's catering panel for a box is the main alone (it matches the retail item), and the box adds what its description says: chips or a piece of French Baguette, a cookie, a pickle spear when stated; breakfasts add a fruit cup, and bagels add a 1.5 oz cream cheese.
 - Boxed lunches come with "a cookie"; the catering site lets you swap it (Chocolate Chipper, Candy, Oatmeal Raisin with Berries, Brownie and the seasonal shapes). Chocolate Chipper is the default, as Panera names it on two boxes.
-- Pepsi, Diet Pepsi and Starry 2-Liters: Panera's catering site prints one 12 fl oz serving (Pepsi 150 cal / 41 g sugar is PepsiCo's own 20 oz label x 12/20, and the same holds for Starry and Diet Pepsi), so the 12 fl oz serving is Panera's panel and the whole bottle is that serving x 67.6/12, calculated and marked Estimated.
+- Pepsi, Diet Pepsi and Starry 2-Liters come from the shared drinks reference (data/packaged-drinks.json): PepsiCo's own 2-liter label, which prints one 12 fl oz serving (about 6 per bottle). The 12 fl oz serving is that label as printed; the whole bottle is the label x 67.6/12 (calculated, the way the shared reference scales any container). Panera's catering panel is checked against it.
 - Toast & Slice choices (unsliced, sliced, toasted) change no numbers and are left out.
 - Panera's catering assortments print no panel, but each description names what goes in and how many. They are built from Panera's own items: sandwiches from Panera's catering lists (cold: the You Pick Two box sandwiches; hot: the hot boxed lunch mains), salads as Panera's catering Small salad platters, the baguette as the whole loaf. Where Panera does not name the pick, the default is spread evenly over its list in Panera's order (cookies default to Chocolate Chipper, Panera's own box cookie). Things named without a number (pickle spears on the Deluxe, cream cheese and butter servings, orange juice and coffee) are add-ons, none picked.
 - You Pick Two Boxed Lunch (catering): any 2 of Panera's catering list (a half salad, a half sandwich, a cup of soup or mac; Panera allows one from each group, the app lets you pick any 2), plus a side (French Baguette by default, as on Panera's catering site) and a dessert (Chocolate Chipper Cookie by default, as on Panera's site). Defaults for the two picks match the cafe You Pick Two (Panera sets none).
@@ -746,7 +746,7 @@ Cards: Panera's ordering site (national menu, cafe 500000) and catering site, fu
 - Bread Bowl placard Creamy Tomato Soup 880: match
 - Bread Bowl placard Bistro French Onion Soup 850: match
 - Brownie: same as retail Brownie (Individual match)
-- Diet Pepsi 2-Liter: Panera 0 cal / 0 g sugar / 40 mg sodium vs PepsiCo label at 12 fl oz 0 / 0 / 35 (match)
+- Diet Pepsi 2-Liter: Panera 0 cal / 0 g sugar / 40 mg sodium vs PepsiCo 2-liter label (12 fl oz) 0 / 0 / 35 (match)
 - Creamy Tomato Soup: same as retail Creamy Tomato Soup (Cup match)
 - Broccoli Cheddar Soup: same as retail Broccoli Cheddar Soup (Cup match)
 - Mediterranean Veggie (You Pick Two box half): match
@@ -819,7 +819,7 @@ Cards: Panera's ordering site (national menu, cafe 500000) and catering site, fu
 - Ciabatta Ham, Egg & Cheese Sandwich: same as retail Ciabatta Ham, Egg & Cheese Sandwich (Individual match)
 - Chocolate Chipper Cookie: same as retail Chocolate Chipper Cookie (Individual match)
 - Bottled Water: same as retail Bottled Water (Individual match)
-- Starry 2-Liter: Panera 150 cal / 39 g sugar / 35 mg sodium vs PepsiCo label at 12 fl oz 140 / 39 / 35 (match)
+- Starry 2-Liter: Panera 150 cal / 39 g sugar / 35 mg sodium vs PepsiCo 2-liter label (12 fl oz) 150 / 39 / 35 (match)
 - Sausage & Egg Asiago Bagel Stack: same as retail Sausage & Egg Asiago Bagel Stack (Individual match)
 - Hot Tea Tote: same as Hot Tea / Tote (match)
 - Tuna Salad Sandwich (You Pick Two box half): match
@@ -827,7 +827,7 @@ Cards: Panera's ordering site (national menu, cafe 500000) and catering site, fu
 - Oatmeal Raisin with Berries Cookie: same as retail Oatmeal Raisin with Berries Cookie (Individual match)
 - Tomato Basil BLT (You Pick Two box half): match
 - Green Goddess Chicken Cobb Salad (You Pick Two box half): match
-- Pepsi 2-Liter: Panera 150 cal / 41 g sugar / 30 mg sodium vs PepsiCo label at 12 fl oz 150 / 41 / 35 (match)
+- Pepsi 2-Liter: Panera 150 cal / 41 g sugar / 30 mg sodium vs PepsiCo 2-liter label (12 fl oz) 150 / 41 / 30 (match)
 - Half Dozen Bagels: same as the ordering site's Half Dozen Bagels (built once, from the ordering site's pick groups)
 - Harvest Medley Chicken Salad (You Pick Two box half): match
 - French Baguette: same as retail French Baguette (Piece match)
@@ -861,7 +861,7 @@ BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 1.5 oz 130; BAGELS & SPREAD
 - **Sauces and dressings** (L1): removal Estimated from Panera's sandwich-portion and half/whole dressing rows; Light is half of Regular (calculated); half sandwiches use half the sandwich portion (calculated)
 - **Lunch sandwich breads** (L2): Panera's bread rows are 2 oz or breakfast portions, not the amount on a lunch sandwich, so lunch bread swaps are not offered
 - **Proteins and eggs** (L1): Panera's current guide prints no per-portion protein rows. Its June 2021 guide (Internet Archive copy) printed a 'Double Protein' row for each protein; one portion is half of it. Removal uses that 2021 number, marked Estimated (recipes may have changed since). Scrambled egg and egg whites use the current guide's own rows.; not removable: Bacon (strip bacon: the 2021 guide prints 4- and 6-half-slice doubles but the ordering site doesn't say how many slices each sandwich has); not removable: Grilled Sliced Chicken / Smoked Pulled Chicken / Seasoned Diced Chicken / chicken salads (no row for these chickens in any archived guide (2021 lists Citrus Pepper, Smoked and Teriyaki chicken); exact chicken removals from with/without pairs stay); not removable: Hard Boiled Egg (the current guide prints a container (150), not how many eggs a salad gets); not removable: Sausage (no sausage portion row in any guide); not removable: Cheese, veggies, bread swaps on lunch sandwiches, milk swaps (no per-portion rows in the 2014, 2021, 2024, Jan 2025 or Jan 2026 guides (bread rows are 2 oz slices; milk rows are 8 fl oz with no amount per drink))
-- **Extra** (L2): Panera offers Extra on most parts but prints no Extra number, so Extra is not offered
+- **Extra** (L2): Panera offers Extra on most parts but prints no Extra number, and its own price-and-nutrition endpoint returns the unchanged card for Extra (price changes, nutrition does not; evidence/extra-check-2026-12-09.json), so Extra is not offered
 - **Milk swaps** (L2): Panera prints no milk panel (only an almondmilk substitution row), so milk swaps are not offered
 - **Eggs** (L2): Panera prints one scrambled egg (90) and an egg-white portion, but not how many eggs each sandwich holds, so eggs are not editable
 
