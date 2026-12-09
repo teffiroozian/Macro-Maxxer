@@ -23,7 +23,7 @@ function MenuCardSkeleton() {
 
 export default function RestaurantPageSkeleton() {
   return (
-    <div className="min-h-[calc(var(--app-viewport-height)+36rem)] w-full bg-app-background" aria-busy="true" aria-label="Loading restaurant menu">
+    <div data-route-loading="" className="min-h-[calc(var(--app-viewport-height)+36rem)] w-full bg-app-background" aria-busy="true" aria-label="Loading restaurant menu">
       <header className="relative mt-12 border-b border-hairline bg-white dark:bg-surface-card pt-4 lg:mt-16 lg:pt-0">
         <div className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:py-10">
           <div className="mx-auto flex max-w-4xl flex-col items-center">

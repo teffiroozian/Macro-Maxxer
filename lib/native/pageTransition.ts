@@ -8,21 +8,37 @@
 
 export type SlideDirection = "forward" | "back";
 
-const TIMEOUT_MS = 900;
+const TIMEOUT_MS = 700;
+const STEP_MS = 16;
+// The new screen counts as drawn once its layout holds still this long.
+const SETTLE_MS = 64;
 
-// Resolves once the URL has changed, plus a beat for React to commit the new
-// screen. Timers, not animation frames: frames pause while the old screen is held.
+// Resolves once the new screen is really there: the URL has changed, no
+// route loading skeleton is showing, and the page has stopped changing
+// size. Snapshotting any earlier captured a half-built screen (the loading
+// skeleton, or the old scroll spot), which then jumped to the real one
+// right after the slide. Timers, not animation frames: frames pause while
+// the old screen is held.
 function afterNavigation(before: string) {
   return new Promise<void>((resolve) => {
     const started = Date.now();
+    let signature = "";
+    let stableSince = 0;
     const check = () => {
-      if (window.location.href !== before) {
-        window.setTimeout(resolve, 32);
-      } else if (Date.now() - started > TIMEOUT_MS) {
-        resolve();
-      } else {
-        window.setTimeout(check, 16);
+      const now = Date.now();
+      if (now - started > TIMEOUT_MS) return resolve();
+      const moved = window.location.href !== before;
+      const loading = document.querySelector("[data-route-loading]") !== null;
+      if (moved && !loading) {
+        const next = `${document.documentElement.scrollHeight}:${document.body.getElementsByTagName("*").length}:${Math.round(window.scrollY)}`;
+        if (next !== signature) {
+          signature = next;
+          stableSince = now;
+        } else if (now - stableSince >= SETTLE_MS) {
+          return resolve();
+        }
       }
+      window.setTimeout(check, STEP_MS);
     };
     check();
   });
