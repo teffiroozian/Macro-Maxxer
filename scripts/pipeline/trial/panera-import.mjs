@@ -157,8 +157,6 @@ for (const [name, rows] of Object.entries(cfg.catering.saladsWithoutChicken)) {
   versions.forEach((v, i) => { const pc = pdfN(rows[i]).calories; checks.catering.push(`${name} ${v.label}: catering ${v.n.calories}, PDF "${rows[i]}" ${pc} (${compareCalories(v.n.calories, pc)})`); });
   addItem({ name, category: "Catering", plc: `catering:${name}`, key: `catering-${slug(name)}`, sides: true, versions, defaultCode: versions[1].code });
 }
-{ const cm = cplac.filter(p => p.redirect?.completeMeals?.length);
-  if (cm.length) leftOut.push({ name: "Catering complete meals", why: `${cm.length} catering bundle pages (${cm.flatMap(p => p.redirect.completeMeals).length} meals, e.g. Soup and Salad 5-30 Diners): ${cfg.leftOut.completeMeals}` }); }
 { const F = cfg.catering.fruitBowls;
   const versions = F.sizes.map(([cname, lbl, row]) => { const p = cplac.find(x => cName(x) === cname), v = cVersions(p)[0], pdfC = pdfN(row).calories;
     checks.catering.push(`${cname}: catering ${v.n.calories}, PDF "${row}" ${pdfC} (${compareCalories(v.n.calories, pdfC)})`); return { ...v, label: lbl }; });
@@ -421,7 +419,76 @@ for (const { name, desc } of cateringAssortments) {
   });
   bundles.push({ name, category: "Catering", why: `${name}: "${desc}"`, slots });
 }
+// Catering complete meals, per person (config.completeMeals). Each portion is a hidden item (sourceOnly) the bundle points at.
+const CM = JSON.parse(readFileSync(resolve(dir, cfg.evidence.completeMeals), "utf8")), CMP = CM.phrases, CMD = cfg.completeMeals;
+const portions = [], portionByKey = new Map(), cmChecks = [];
+{ const LN = [[/^Calories \(/, "calories"], [/^Fat \(/, "totalFat"], [/^Saturated Fat/, "satFat"], [/^Trans Fat/, "transFat"], [/^Cholesterol/, "cholesterol"], [/^Sodium/, "sodium"],
+    [/^Carbohydrates/, "carbs"], [/Dietary Fiber/, "fiber"], [/Sugars/, "sugars"], [/^Protein/, "protein"]];
+  const ownPanel = (s) => { const n = blank(); for (const x of s.nutrients) { const k = LN.find(([re]) => re.test(x.logicalName))?.[1]; if (k && known(x.value)) n[k] = x.value; } return n; };
+  const byBundle = new Map(bundles.map(b => [b.name, b]));
+  const bundleSum = (b) => sumPanels(b.slots.flatMap(s => s.kind === "fixed" ? Array(s.quantity).fill(s.options[0]) : s.kind === "addon" ? [] : s.def).map(p => p.v.n));
+  const FR = [[1, "1"], [1 / 2, "1/2"], [1 / 3, "1/3"], [2 / 3, "2/3"], [1 / 4, "1/4"], [3 / 4, "3/4"], [1 / 5, "1/5"], [2 / 5, "2/5"], [3 / 5, "3/5"], [4 / 5, "4/5"], [1 / 8, "1/8"], [3 / 8, "3/8"], [1 / 10, "1/10"], [3 / 10, "3/10"], [7 / 10, "7/10"]];
+  const fracText = (f) => FR.find(([v]) => Math.abs(v - f) < 1e-6)?.[1] ?? String(round2(f));
+  // The same product elsewhere on this menu: its card, if Panera's numbers agree.
+  function baseOf(cat, disp, own) {
+    const mk = (it, v, label) => v && { n: v.n, from: `${it.name}${label ? ` (${label})` : ""}: ${v.from}` };
+    if (/Box/.test(cat) || / Boxed (Lunch|Breakfast)$/.test(disp)) { const core = disp.replace(/ Boxed (Lunch|Breakfast)$/, "");
+      const b = byBundle.get(`${core} Boxed Breakfast`) ?? byBundle.get(`${core} Boxed Lunch`) ?? byBundle.get(disp);
+      if (b) return { n: bundleSum(b), from: `the ${b.name} bundle (main ${round2(own.calories)} cal plus what the box holds)`, box: true }; }
+    const cands = [];
+    if (cfg.fold[disp]) cands.push(cfg.fold[disp]);
+    if (/ - Half Gallon$/.test(disp)) cands.push([disp.replace(/ - Half Gallon$/, ""), "Half Gallon"]);
+    if (/^Small /.test(disp)) cands.push([`${disp.replace(/^Small /, "")} Platter`, null]);
+    if (/ Fruit Bowl$/.test(disp)) cands.push(["Fruit Bowl", /^Large/.test(disp) ? "Large (Serves 10)" : "Small (Serves 5)"]);
+    cands.push([cfg.aliases[disp] ?? disp, null]);
+    for (const [n, l] of cands) { const it = findItem(n); if (!it) continue;
+      if (l) return mk(it, it.versions.find(x => x.label === l), l);
+      const v = it.versions.find(x => Math.abs(x.n.calories - own.calories) < 0.5) ?? (it.versions.length === 1 ? it.versions[0] : null);
+      if (v) return mk(it, v, it.versions.length > 1 ? v.label : null); }
+    return null;
+  }
+  const clean = (n) => n.replace(/ - Entertaining Bundles?| for 8\+ Diners| 8\+ Diners| \(Sm\)| - 1\.75oz/g, "").trim();
+  const pages = cplac.filter(p => p.redirect?.completeMeals?.length), meals = CM.byDiners[String(CMD.diners)].meals;
+  for (const pg of pages) {
+    const built = pg.redirect.completeMeals.map(id => meals.find(m => m.mealId === id)).filter(Boolean);
+    cmChecks.push(`${CMP[pg.redirect.i18nTitle] ?? pg.plcId}: ${built.length} of ${pg.redirect.completeMeals.length} meals offered at this cafe`);
+    for (const m of built) {
+      const name = `${CMP[m.i18nName] ?? m.meal} (per person)`, slots = [];
+      for (const c of [...m.categories].sort((a, b) => a.displayWeight - b.displayWeight)) {
+        const per = c.servingsAllocated / CMD.diners, opts = [], score = [];
+        for (const p of c.products) for (const s of Object.values(p.sizes)) {
+          const disp = CMP[s.i18nName] ?? CMP[p.i18nName] ?? s.nameDisplay, own = ownPanel(s), f = per / s.unitServingSize;
+          if (!known(own.calories)) { cmChecks.push(`${name} ${c.name}: ${disp} has no panel, not offered`); continue; }
+          let base = baseOf(c.name, disp, own), note = "";
+          if (base && !base.box && compareCalories(base.n.calories, own.calories) === "conflict") note = ` (Panera's meal planner prints ${own.calories}; the menu card is used)`;
+          if (base && note && !cmChecks.includes(`${disp}: planner ${own.calories} vs menu card ${base.n.calories}: card used`)) cmChecks.push(`${disp}: planner ${own.calories} vs menu card ${base.n.calories}: card used`);
+          if (!base) base = { n: own, from: `Panera catering meal planner (${disp}) ${own.calories} cal` };
+          const key = `${disp}|${base.n.calories}|${round2(f)}`;
+          let pick = portionByKey.get(key);
+          if (!pick) {
+            const label = `${disp}${s.unitServingSize > 1 ? ` (serves ${s.unitServingSize})` : ""}${f === 1 ? "" : ` × ${fracText(f)}`}`, id = `${cfg.id}-meal-portion-${slug(disp)}-${slug(fracText(f))}-${portions.length}`;
+            const it = { name: label }, v = { n: scale(base.n, f), label };
+            pick = { it, v, name: label }; idOf.set(it, id); portionByKey.set(key, pick);
+            portions.push({ id, label, n: v.n, from: `calculated: ${fracText(f)} x ${base.from}${note} (${round2(per)} of ${s.unitServingSize} servings per person)` });
+          }
+          opts.push(pick); score.push([s.postAllocateServings ?? 0, p.recommendWeight ?? 99]);
+        }
+        if (!opts.length) continue;
+        const best = score.map((x, i) => [x, i]).sort((a, b) => b[0][0] - a[0][0] || a[0][1] - b[0][1])[0][1];
+        const label = `${clean(c.name)}`;
+        slots.push(opts.length === 1 ? { label, kind: "fixed", quantity: 1, options: opts, def: null } : { label, kind: "choice", options: opts, def: [opts[best]] });
+      }
+      bundles.push({ name, category: "Catering", why: `${name}: "${CMP[m.i18nDesc] ?? ""}" ${CMD.why}`, slots, completeMeal: true });
+    }
+  }
+}
 const bundleTotals = [];
+for (const p of portions) {
+  menuItems.push({ id: p.id, name: p.label, image: "/logo.svg", category: "Catering", categories: ["Catering"], servingType: "single", sourceOnly: true,
+    navigationCategories: [{ label: "Catering", order: order.indexOf("Catering"), itemOrder: menuItems.length, sourceUrl: SITE, orderEvidence: "source_sequence" }],
+    nutrition: panel(p.n), defaultOrder: menuItems.length, source: source([p.id], { method: "calculated", url: SITE, retrievedAt: CM.retrievedAt, provider: p.from, panel: p.from, matchedBy: "complete meal portion" }) });
+  entries.push({ id: p.id, kind: "item", keys: [`src:${p.id}`] });
+}
 for (const b of bundles) {
   const itemId = `${cfg.id}-${slug(b.name)}`, position = order.indexOf(b.category);
   const opt = (o) => ({ itemId: idOf.get(o.it), ...(vidOf.get(o.v) ? { variantId: vidOf.get(o.v) } : {}) });
@@ -539,6 +606,7 @@ const md = [
   `## PDF cross-check: conflicts and misses`, "", ...pdfCheck.filter(x => x.result === "conflict" || x.result === "none").map(x => `- ${x.item} ${x.size}: card ${x.card}, PDF ${x.pdf ?? "no row"} (${x.result})`), "",
   `## With/without pairs (card - part vs Panera's "without" row)`, "", ...checks.pairs.map(x => `- ${x.item} ${x.size}, ${x.part}: card ${x.card} - ${round2(x.card - x.cardMinusPart)} = ${x.cardMinusPart}; PDF without ${x.pdfWithout} (${x.result})`), "",
   `## Bundles`, "", ...bundles.map(b => `- ${b.why}`), "", ...bundleTotals.map(b => `- ${b.name}: ${b.picks.join(" + ")} = ${b.calories} (shown ${b.shown})`), "",
+  `## Catering complete meals (per person)`, "", ...cmChecks.map(x => `- ${x}`), `- ${portions.length} portion records (hidden items the meal slots point at)`, "",
   `## Combo and box numbers vs the items`, "", ...checks.combos.map(x => `- ${x}`), ...checks.boxes.map(x => `- ${x}`), "",
   `## Duplicates, folds, catering`, "", ...checks.dupes.map(x => `- dup: ${x}`), ...checks.folds.map(x => `- ${x}`), ...checks.breadBowl.map(b => `- Bread Bowl placard ${b.name} ${b.cal}: ${b.result}`), ...checks.catering.map(x => `- ${x}`), "",
   `## Removals skipped (parts exceed the card)`, "", ...(checks.fits.length ? checks.fits.map(x => `- ${x}`) : ["- none"]), "",

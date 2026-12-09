@@ -4,7 +4,8 @@
   "evidence": {
     "pdf": "evidence/pdf-rows.json",
     "ordering": "evidence/ordering-500000.json",
-    "catering": "evidence/catering-500000.json"
+    "catering": "evidence/catering-500000.json",
+    "completeMeals": "evidence/complete-meals-500000.json"
   },
   "brand": {
     "logo": {
@@ -136,7 +137,11 @@
   "aliases": {
     "Cafe Blend Light Roast": "Cafe Blend Light Roast Coffee",
     "Iced Tea": "Iced Unsweet Tea",
-    "Chocolate Chipper Cookie": "Chocolate Chipper Cookie"
+    "Chocolate Chipper Cookie": "Chocolate Chipper Cookie",
+    "Premium Orange Juice": "Orange Juice",
+    "Unsweetened Iced Tea": "Iced Unsweet Tea",
+    "Bacon Double Take Sandwich": "Bacon Double Take",
+    "Steak & Wake Sandwich": "Steak & Wake"
   },
   "fold": {
     "Three Cheese Lasagna Soup - Group": [
@@ -1996,7 +2001,10 @@
   "leftOut": {
     "No Side": "an empty side choice: the Side tab simply starts empty",
     "Catering salads, Large": "Panera's catering site sells only the Small (Serves 5) salad platters at this cafe; the PDF's Serves 10 rows are not on its menu",
-    "Pickle counts": "assortments that list \"pickle spears\" without a number are not built (see above)",
-    "completeMeals": "Panera's catering meal planner sizes these to a head count (each category is so many servings per diner, and you pick the products), so they are not fixed packs; their contents were not captured (endpoint noted in capture-panera.mjs)"
+    "Pickle counts": "assortments that list \"pickle spears\" without a number are not built (see above)"
+  },
+  "completeMeals": {
+    "diners": 10,
+    "why": "Catering complete meals (Panera's bundle pages, e.g. Soups & Salads Bundles) are built per person: Panera's meal planner gives each section so many servings per diner (read at 10 diners, the same per diner at 5, 20 and 30), and each slot is one diner's share of one product from that section, with the other products Panera lists as choices. A product's share is its own full panel, or the card of the same item elsewhere on this menu (a boxed lunch counts the whole box: main, side, cookie, pickle), times servings per diner / servings it feeds. The default pick is the product Panera's planner allocates most to (ties: Panera's first recommendation). Exact calories are summed and rounded once."
   }
 }

@@ -1,6 +1,6 @@
 {
   "restaurant": "panera",
-  "generatedAt": "2026-12-09T18:02:29.383Z",
+  "generatedAt": "2026-12-09T18:21:45.849Z",
   "evidenceRetrievedAt": {
     "ordering": "2026-12-08T22:48:03.195Z",
     "catering": "2026-12-08T22:49:45.280Z",
@@ -29,7 +29,7 @@
     "calories-only": 0,
     "none": 0,
     "items": 248,
-    "bundles": 102,
+    "bundles": 140,
     "sizes": 376,
     "ingredientRecords": 182,
     "itemsWithEdits": 121,
@@ -3425,6 +3425,409 @@
         "Chips 150",
         "Chips 150"
       ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches, Souffles & Oatmeal Bundle (per person)",
+      "calories": 564,
+      "shown": 560,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich × 7/10 364",
+        "Spinach & Bacon Soufflé × 1/5 122",
+        "Steel Cut Oatmeal with Strawberries & Pecans × 1/5 78"
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches, Souffles & Oatmeal Bundle with Drinks (per person)",
+      "calories": 658.38,
+      "shown": 660,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich × 7/10 364",
+        "Spinach & Bacon Soufflé × 1/5 122",
+        "Steel Cut Oatmeal with Strawberries & Pecans × 1/5 78",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38",
+        "Premium Orange Juice - Half Gallon (serves 5) × 1/10 90"
+      ]
+    },
+    {
+      "name": "Entertaining Sandwiches & Salads Bundle with Drinks (per person)",
+      "calories": 1500.88,
+      "shown": 1500,
+      "picks": [
+        "Bacon Turkey Bravo® × 7/10 595",
+        "Small Caesar Salad (serves 5) × 0.05 62.5",
+        "Chips 150",
+        "Small Fruit Bowl (serves 5) × 0.05 14",
+        "Chocolate Chipper Cookie 390",
+        "Mac & Cheese (serves 4) × 0.06 121.88",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Entertaining Sandwiches & Salads Bundle (per person)",
+      "calories": 1395.88,
+      "shown": 1400,
+      "picks": [
+        "Bacon Turkey Bravo® × 7/10 595",
+        "Small Caesar Salad (serves 5) × 1/10 125",
+        "Chips 150",
+        "Small Fruit Bowl (serves 5) × 0.05 14",
+        "Chocolate Chipper Cookie 390",
+        "Mac & Cheese (serves 4) × 0.06 121.88"
+      ]
+    },
+    {
+      "name": "Soups & Salads Bundle with Drinks (per person)",
+      "calories": 980,
+      "shown": 980,
+      "picks": [
+        "Broccoli Cheddar Soup (serves 4) × 1/4 247.5",
+        "Small Caesar Salad (serves 5) × 0.14 175",
+        "Chocolate Chipper Cookie 390",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Soups & Salads Bundle (per person)",
+      "calories": 812.5,
+      "shown": 810,
+      "picks": [
+        "Broccoli Cheddar Soup (serves 4) × 1/4 247.5",
+        "Small Caesar Salad (serves 5) × 0.14 175",
+        "Chocolate Chipper Cookie 390"
+      ]
+    },
+    {
+      "name": "Entertaining Breakfast Bundle with Drinks (per person)",
+      "calories": 664.88,
+      "shown": 660,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich × 3/5 276",
+        "Asiago Everything Bagel × 1/5 74",
+        "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5 22",
+        "Small Fruit Bowl (serves 5) × 1/10 28",
+        "Greek Yogurt with Berries Parfait × 0.33 82.5",
+        "Premium Orange Juice × 3/5 96",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38",
+        "Chocolate Croissant × 1/5 82"
+      ]
+    },
+    {
+      "name": "Entertaining Breakfast Bundle (per person)",
+      "calories": 564.5,
+      "shown": 560,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich × 3/5 276",
+        "Asiago Everything Bagel × 1/5 74",
+        "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5 22",
+        "Small Fruit Bowl (serves 5) × 1/10 28",
+        "Greek Yogurt with Berries Parfait × 0.33 82.5",
+        "Chocolate Croissant × 1/5 82"
+      ]
+    },
+    {
+      "name": "Boxed Bagels & Pastries Bundle (per person)",
+      "calories": 545,
+      "shown": 550,
+      "picks": [
+        "Chocolate Chip Bagel Boxed Breakfast × 1/2 250",
+        "Blueberry Muffin × 1/2 295"
+      ]
+    },
+    {
+      "name": "Boxed Bagels & Pastries Bundle with Drinks (per person)",
+      "calories": 639.38,
+      "shown": 640,
+      "picks": [
+        "Chocolate Chip Bagel Boxed Breakfast × 1/2 250",
+        "Blueberry Muffin × 1/2 295",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38",
+        "Premium Orange Juice - Half Gallon (serves 5) × 1/10 90"
+      ]
+    },
+    {
+      "name": "Parfaits, Fruit & Bagels Bundle with Drinks (per person)",
+      "calories": 734.69,
+      "shown": 730,
+      "picks": [
+        "Asiago Everything Bagel 370",
+        "Plain Cream Cheese Spread – Individual 1.5 oz 110",
+        "Greek Yogurt with Berries Parfait × 1/2 125",
+        "Small Fruit Bowl (serves 5) × 1/10 28",
+        "Premium Orange Juice × 3/5 96",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16 5.69"
+      ]
+    },
+    {
+      "name": "Parfaits, Fruit & Bagels Bundle (per person)",
+      "calories": 633,
+      "shown": 630,
+      "picks": [
+        "Asiago Everything Bagel 370",
+        "Plain Cream Cheese Spread – Individual 1.5 oz 110",
+        "Greek Yogurt with Berries Parfait × 1/2 125",
+        "Small Fruit Bowl (serves 5) × 1/10 28"
+      ]
+    },
+    {
+      "name": "Bagels & Pastries Bundle with Drinks (per person)",
+      "calories": 689.69,
+      "shown": 690,
+      "picks": [
+        "Asiago Everything Bagel × 1/2 185",
+        "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2 55",
+        "Cinnamon Roll × 3/5 348",
+        "Premium Orange Juice × 3/5 96",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16 5.69"
+      ]
+    },
+    {
+      "name": "Bagels & Pastries Bundle (per person)",
+      "calories": 588,
+      "shown": 590,
+      "picks": [
+        "Asiago Everything Bagel × 1/2 185",
+        "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2 55",
+        "Cinnamon Roll × 3/5 348"
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches Bundle with Drinks (per person)",
+      "calories": 561.69,
+      "shown": 560,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 460",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16 5.69",
+        "Premium Orange Juice × 3/5 96"
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches Bundle (per person)",
+      "calories": 460,
+      "shown": 460,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 460"
+      ]
+    },
+    {
+      "name": "Sandwiches & Salads Bundle with Drinks (per person)",
+      "calories": 1495,
+      "shown": 1500,
+      "picks": [
+        "Bacon Turkey Bravo® × 3/4 637.5",
+        "Small Caesar Salad (serves 5) × 0.12 150",
+        "Chips 150",
+        "Chocolate Chipper Cookie 390",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Sandwiches & Salads Bundle (per person)",
+      "calories": 1327.5,
+      "shown": 1330,
+      "picks": [
+        "Bacon Turkey Bravo® × 3/4 637.5",
+        "Small Caesar Salad (serves 5) × 0.12 150",
+        "Chips 150",
+        "Chocolate Chipper Cookie 390"
+      ]
+    },
+    {
+      "name": "Hot Sandwiches & Salads Bundle with Drinks (per person)",
+      "calories": 1607.5,
+      "shown": 1610,
+      "picks": [
+        "Chipotle Chicken Avo Melt × 3/4 750",
+        "Small Caesar Salad (serves 5) × 0.12 150",
+        "Chips 150",
+        "Chocolate Chipper Cookie 390",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Hot Sandwiches & Salads Bundle (per person)",
+      "calories": 1440,
+      "shown": 1440,
+      "picks": [
+        "Chipotle Chicken Avo Melt × 3/4 750",
+        "Chocolate Chipper Cookie 390",
+        "Chips 150",
+        "Small Caesar Salad (serves 5) × 0.12 150"
+      ]
+    },
+    {
+      "name": "Morning Fruit & Pastries Bundle with Drinks (per person)",
+      "calories": 632.38,
+      "shown": 630,
+      "picks": [
+        "Fruit Cup × 4/5 48",
+        "Cinnamon Roll 580",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38"
+      ]
+    },
+    {
+      "name": "Morning Fruit & Pastries Bundle (per person)",
+      "calories": 628,
+      "shown": 630,
+      "picks": [
+        "Cinnamon Roll 580",
+        "Fruit Cup × 4/5 48"
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches & Souffles Bundle with Drinks (per person)",
+      "calories": 561.69,
+      "shown": 560,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 460",
+        "Premium Orange Juice × 3/5 96",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16 5.69"
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches & Souffles Bundle (per person)",
+      "calories": 460,
+      "shown": 460,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 460"
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches Bundle with Drinks (per person)",
+      "calories": 614.38,
+      "shown": 610,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 520",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38",
+        "Premium Orange Juice - Half Gallon (serves 5) × 1/10 90"
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches Bundle (per person)",
+      "calories": 520,
+      "shown": 520,
+      "picks": [
+        "Ciabatta Ham, Egg & Cheese Sandwich 520"
+      ]
+    },
+    {
+      "name": "Afternoon Fruit & Sweets Bundle with Drinks (per person)",
+      "calories": 553.08,
+      "shown": 550,
+      "picks": [
+        "Chocolate Chipper Cookie × 1.33 518.7",
+        "Fruit Cup × 1/2 30",
+        "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8 4.38"
+      ]
+    },
+    {
+      "name": "Afternoon Fruit & Sweets Bundle (per person)",
+      "calories": 548.7,
+      "shown": 550,
+      "picks": [
+        "Chocolate Chipper Cookie × 1.33 518.7",
+        "Fruit Cup × 1/2 30"
+      ]
+    },
+    {
+      "name": "Boxed Salads Bundle with Drinks (per person)",
+      "calories": 1417.5,
+      "shown": 1420,
+      "picks": [
+        "Caesar Salad with Chicken Boxed Lunch 1250",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Boxed Salads Bundle (per person)",
+      "calories": 1250,
+      "shown": 1250,
+      "picks": [
+        "Caesar Salad with Chicken Boxed Lunch 1250"
+      ]
+    },
+    {
+      "name": "Hot & Cold Boxed Sandwiches Bundle with Drinks (per person)",
+      "calories": 1562.5,
+      "shown": 1560,
+      "picks": [
+        "Bacon Turkey Bravo® Boxed Lunch 1395",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Hot & Cold Boxed Sandwiches Bundle (per person)",
+      "calories": 1395,
+      "shown": 1400,
+      "picks": [
+        "Bacon Turkey Bravo® Boxed Lunch 1395"
+      ]
+    },
+    {
+      "name": "Seasonal Salads & Sandwiches Bundle with Drinks (per person)",
+      "calories": 1557.4,
+      "shown": 1560,
+      "picks": [
+        "Small Harvest Medley Salad (serves 5) × 0.12 212.4",
+        "Bacon Turkey Bravo® × 3/4 637.5",
+        "Chips 150",
+        "Chocolate Chipper Cookie 390",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Seasonal Salads & Sandwiches Bundle (per person)",
+      "calories": 1389.9,
+      "shown": 1390,
+      "picks": [
+        "Small Harvest Medley Salad (serves 5) × 0.12 212.4",
+        "Bacon Turkey Bravo® × 3/4 637.5",
+        "Chips 150",
+        "Chocolate Chipper Cookie 390"
+      ]
+    },
+    {
+      "name": "Entertaining Hot Sandwiches Bundle with Drinks (per person)",
+      "calories": 1605.88,
+      "shown": 1610,
+      "picks": [
+        "Chipotle Chicken Avo Melt × 7/10 700",
+        "Small Caesar Salad (serves 5) × 0.05 62.5",
+        "Chips 150",
+        "Small Fruit Bowl (serves 5) × 0.05 14",
+        "Chocolate Chipper Cookie 390",
+        "Mac & Cheese (serves 4) × 0.06 121.88",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Entertaining Hot Sandwiches Bundle (per person)",
+      "calories": 1438.38,
+      "shown": 1440,
+      "picks": [
+        "Chipotle Chicken Avo Melt × 7/10 700",
+        "Chips 150",
+        "Small Caesar Salad (serves 5) × 0.05 62.5",
+        "Small Fruit Bowl (serves 5) × 0.05 14",
+        "Chocolate Chipper Cookie 390",
+        "Mac & Cheese (serves 4) × 0.06 121.88"
+      ]
+    },
+    {
+      "name": "Cold Boxed Sandwiches Bundle with Drinks (per person)",
+      "calories": 1562.5,
+      "shown": 1560,
+      "picks": [
+        "Bacon Turkey Bravo® Boxed Lunch 1395",
+        "Agave Lemonade - Half Gallon (serves 4) × 1/4 167.5"
+      ]
+    },
+    {
+      "name": "Cold Boxed Sandwiches Bundle (per person)",
+      "calories": 1395,
+      "shown": 1400,
+      "picks": [
+        "Bacon Turkey Bravo® Boxed Lunch 1395"
+      ]
     }
   ],
   "checks": {
@@ -4164,8 +4567,7 @@
   "leftOut": [
     "Diet Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
     "Starry 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
-    "Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
-    "Catering complete meals: 19 catering bundle pages (68 meals, e.g. Soup and Salad 5-30 Diners): Panera's catering meal planner sizes these to a head count (each category is so many servings per diner, and you pick the products), so they are not fixed packs; their contents were not captured (endpoint noted in capture-panera.mjs)"
+    "Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row."
   ],
   "pdfUnused": [
     "BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 1.5 oz 130",
@@ -37669,6 +38071,2426 @@
             "Chips"
           ],
           "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches, Souffles & Oatmeal Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 564,
+        "rounded": 560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Sandwiches & Wraps",
+          "kind": "choice",
+          "options": [
+            "Croissant Bacon, Egg & Cheese Sandwich × 7/10",
+            "Croissant Sausage, Egg & Cheese Sandwich × 7/10",
+            "Steak & Wake Sandwich Boxed Breakfast × 7/10",
+            "Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast × 7/10",
+            "Ham Croissant Benny × 7/10",
+            "Farmhouse Duo Asiago Bagel Stack Boxed Breakfast × 7/10",
+            "Ciabatta Bacon, Egg & Cheese Sandwich × 7/10",
+            "Ciabatta Egg & Cheese Sandwich × 7/10",
+            "Sausage & Egg Asiago Bagel Stack Boxed Breakfast × 7/10",
+            "Bacon Double Take Sandwich × 7/10",
+            "Ciabatta Sausage, Egg & Cheese Sandwich × 7/10",
+            "Ciabatta Ham, Egg & Cheese Sandwich × 7/10",
+            "Garden Avo & Egg White Sandwich × 7/10",
+            "Chipotle Chicken, Egg & Avo Sandwich × 7/10",
+            "Croissant Egg & Cheese Sandwich × 7/10"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich × 7/10"
+        },
+        {
+          "label": "Breakfast Box Souffles",
+          "kind": "choice",
+          "options": [
+            "Spinach & Bacon Soufflé × 1/5",
+            "Four Cheese Soufflé × 1/5"
+          ],
+          "default": "Spinach & Bacon Soufflé × 1/5"
+        },
+        {
+          "label": "Breakfast Box Oatmeal",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Steel Cut Oatmeal with Strawberries & Pecans × 1/5"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches, Souffles & Oatmeal Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 658.38,
+        "rounded": 660,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Sandwiches & Wraps",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Egg & Cheese Sandwich × 7/10",
+            "Bacon Double Take Sandwich × 7/10",
+            "Farmhouse Duo Asiago Bagel Stack Boxed Breakfast × 7/10",
+            "Chipotle Chicken, Egg & Avo Sandwich × 7/10",
+            "Garden Avo & Egg White Sandwich × 7/10",
+            "Steak & Wake Sandwich Boxed Breakfast × 7/10",
+            "Ciabatta Ham, Egg & Cheese Sandwich × 7/10",
+            "Sausage & Egg Asiago Bagel Stack Boxed Breakfast × 7/10",
+            "Ham Croissant Benny × 7/10",
+            "Ciabatta Sausage, Egg & Cheese Sandwich × 7/10",
+            "Croissant Bacon, Egg & Cheese Sandwich × 7/10",
+            "Croissant Sausage, Egg & Cheese Sandwich × 7/10",
+            "Ciabatta Bacon, Egg & Cheese Sandwich × 7/10",
+            "Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast × 7/10",
+            "Croissant Egg & Cheese Sandwich × 7/10"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich × 7/10"
+        },
+        {
+          "label": "Breakfast Box Souffles",
+          "kind": "choice",
+          "options": [
+            "Spinach & Bacon Soufflé × 1/5",
+            "Four Cheese Soufflé × 1/5"
+          ],
+          "default": "Spinach & Bacon Soufflé × 1/5"
+        },
+        {
+          "label": "Breakfast Box Oatmeal",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Steel Cut Oatmeal with Strawberries & Pecans × 1/5"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Hot Tea Tote (serves 8) × 1/8",
+            "Decaf Coffee Tote (serves 8) × 1/8",
+            "Hazelnut Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        },
+        {
+          "label": "Orange Juice",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Premium Orange Juice - Half Gallon (serves 5) × 1/10"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Sandwiches & Salads Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1500.88,
+        "rounded": 1500,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Tuna Salad Sandwich × 7/10",
+            "Tomato Basil BLT × 7/10",
+            "Grilled Chicken & Avo BLT × 7/10",
+            "Bacon Turkey Bravo® × 7/10",
+            "Turkey & Cheddar Sandwich × 7/10",
+            "Cranberry Walnut Chicken Salad Sandwich × 7/10",
+            "Ham & Cheddar Sandwich × 7/10",
+            "Mediterranean Veggie × 7/10"
+          ],
+          "default": "Bacon Turkey Bravo® × 7/10"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Ranch Parm BLT Salad (serves 5) × 0.05",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.05",
+            "Small Harvest Medley Salad (serves 5) × 0.05",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.05",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.05",
+            "Small Asian Sesame Salad (serves 5) × 0.05",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.05",
+            "Small Fuji Apple Salad (serves 5) × 0.05",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.05",
+            "Small Caesar Salad with Chicken (serves 5) × 0.05",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.05",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.05",
+            "Small Greek Salad (serves 5) × 0.05",
+            "Small Greek Salad with Chicken (serves 5) × 0.05",
+            "Small Caesar Salad (serves 5) × 0.05"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.05"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Chips",
+            "Fruit Cup",
+            "Apple"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 0.05",
+            "Large Fruit Bowl (serves 10) × 0.03"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 0.05"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Apple",
+            "Candy Cookie",
+            "Brownie",
+            "Oatmeal Raisin with Berries Cookie",
+            "Chocolate Chipper Cookie",
+            "Fruit Cup"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Mac & Cheese",
+          "kind": "choice",
+          "options": [
+            "Mac & Cheese (serves 4) × 0.06",
+            "Bacon Mac & Cheese (serves 4) × 0.06"
+          ],
+          "default": "Mac & Cheese (serves 4) × 0.06"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Sandwiches & Salads Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1395.88,
+        "rounded": 1400,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Mediterranean Veggie × 7/10",
+            "Tuna Salad Sandwich × 7/10",
+            "Tomato Basil BLT × 7/10",
+            "Grilled Chicken & Avo BLT × 7/10",
+            "Turkey & Cheddar Sandwich × 7/10",
+            "Cranberry Walnut Chicken Salad Sandwich × 7/10",
+            "Ham & Cheddar Sandwich × 7/10",
+            "Bacon Turkey Bravo® × 7/10"
+          ],
+          "default": "Bacon Turkey Bravo® × 7/10"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Caesar Salad (serves 5) × 1/10",
+            "Small Ultimate Garden Steak Salad (serves 5) × 1/10",
+            "Small Fuji Apple Salad (serves 5) × 1/10",
+            "Small Asian Sesame Chicken Salad (serves 5) × 1/10",
+            "Small Greek Salad (serves 5) × 1/10",
+            "Small Caesar Salad with Chicken (serves 5) × 1/10",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 1/10",
+            "Small Asian Sesame Salad (serves 5) × 1/10",
+            "Small Harvest Medley Chicken Salad (serves 5) × 1/10",
+            "Small Harvest Medley Salad (serves 5) × 1/10",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 1/10",
+            "Small Fuji Apple Chicken Salad (serves 5) × 1/10",
+            "Small Farmhouse Crunch Salad (serves 5) × 1/10",
+            "Small Greek Salad with Chicken (serves 5) × 1/10",
+            "Small Ranch Parm BLT Salad (serves 5) × 1/10"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 1/10"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Apple",
+            "Chips"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Large Fruit Bowl (serves 10) × 0.03",
+            "Small Fruit Bowl (serves 5) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 0.05"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Brownie",
+            "Chocolate Chipper Cookie",
+            "Fruit Cup",
+            "Candy Cookie",
+            "Oatmeal Raisin with Berries Cookie",
+            "Apple"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Mac & Cheese",
+          "kind": "choice",
+          "options": [
+            "Mac & Cheese (serves 4) × 0.06",
+            "Bacon Mac & Cheese (serves 4) × 0.06"
+          ],
+          "default": "Mac & Cheese (serves 4) × 0.06"
+        }
+      ]
+    },
+    {
+      "name": "Soups & Salads Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 980,
+        "rounded": 980,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bulk Soup",
+          "kind": "choice",
+          "options": [
+            "Broccoli Cheddar Soup (serves 4) × 1/4",
+            "Three Cheese Lasagna Soup (serves 4) × 1/4",
+            "Rustic Baked Potato Soup (serves 4) × 1/4",
+            "Autumn Squash Soup (serves 4) × 1/4",
+            "Bistro French Onion Soup (serves 4) × 1/4",
+            "Cream of Chicken & Wild Rice Soup (serves 4) × 1/4",
+            "Homestyle Chicken Noodle Soup (serves 4) × 1/4",
+            "Creamy Tomato Soup (serves 4) × 1/4"
+          ],
+          "default": "Broccoli Cheddar Soup (serves 4) × 1/4"
+        },
+        {
+          "label": "Group Salads",
+          "kind": "choice",
+          "options": [
+            "Small Ranch Parm BLT Salad (serves 5) × 0.14",
+            "Small Greek Salad with Chicken (serves 5) × 0.14",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.14",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.14",
+            "Small Caesar Salad (serves 5) × 0.14",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.14",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.14",
+            "Small Greek Salad (serves 5) × 0.14",
+            "Small Asian Sesame Salad (serves 5) × 0.14",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.14",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.14",
+            "Small Caesar Salad with Chicken (serves 5) × 0.14",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.14",
+            "Small Fuji Apple Salad (serves 5) × 0.14",
+            "Small Harvest Medley Salad (serves 5) × 0.14"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.14"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Candy Cookie",
+            "Oatmeal Raisin with Berries Cookie",
+            "Brownie",
+            "Fruit Cup",
+            "Apple",
+            "Chocolate Chipper Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Soups & Salads Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 812.5,
+        "rounded": 810,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bulk Soup",
+          "kind": "choice",
+          "options": [
+            "Cream of Chicken & Wild Rice Soup (serves 4) × 1/4",
+            "Broccoli Cheddar Soup (serves 4) × 1/4",
+            "Homestyle Chicken Noodle Soup (serves 4) × 1/4",
+            "Bistro French Onion Soup (serves 4) × 1/4",
+            "Three Cheese Lasagna Soup (serves 4) × 1/4",
+            "Creamy Tomato Soup (serves 4) × 1/4",
+            "Autumn Squash Soup (serves 4) × 1/4",
+            "Rustic Baked Potato Soup (serves 4) × 1/4"
+          ],
+          "default": "Broccoli Cheddar Soup (serves 4) × 1/4"
+        },
+        {
+          "label": "Group Salads",
+          "kind": "choice",
+          "options": [
+            "Small Farmhouse Crunch Salad (serves 5) × 0.14",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.14",
+            "Small Caesar Salad with Chicken (serves 5) × 0.14",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.14",
+            "Small Fuji Apple Salad (serves 5) × 0.14",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.14",
+            "Small Asian Sesame Salad (serves 5) × 0.14",
+            "Small Greek Salad (serves 5) × 0.14",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.14",
+            "Small Caesar Salad (serves 5) × 0.14",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.14",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.14",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.14",
+            "Small Greek Salad with Chicken (serves 5) × 0.14",
+            "Small Harvest Medley Salad (serves 5) × 0.14"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.14"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Oatmeal Raisin with Berries Cookie",
+            "Apple",
+            "Brownie",
+            "Candy Cookie",
+            "Fruit Cup",
+            "Chocolate Chipper Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Breakfast Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 664.88,
+        "rounded": 660,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches & Souffles",
+          "kind": "choice",
+          "options": [
+            "Garden Avo & Egg White Sandwich × 3/5",
+            "Bacon Double Take Sandwich × 3/5",
+            "Four Cheese Soufflé × 3/5",
+            "Ciabatta Ham, Egg & Cheese Sandwich × 3/5",
+            "Ciabatta Egg & Cheese Sandwich × 3/5",
+            "Spinach & Bacon Soufflé × 3/5",
+            "Croissant Sausage, Egg & Cheese Sandwich × 3/5",
+            "Steak & Wake Sandwich × 3/5",
+            "Ciabatta Sausage, Egg & Cheese Sandwich × 3/5",
+            "Croissant Egg & Cheese Sandwich × 3/5",
+            "Chipotle Chicken, Egg & Avo Sandwich × 3/5",
+            "Farmhouse Duo Asiago Bagel Stack × 3/5",
+            "Ciabatta Bacon, Egg & Cheese Sandwich × 3/5",
+            "Croissant Bacon, Egg & Cheese Sandwich × 3/5",
+            "Ham Croissant Benny × 3/5",
+            "Wake-Up BLT Asiago Everything Bagel Stack × 3/5",
+            "Sausage & Egg Asiago Bagel Stack × 3/5"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich × 3/5"
+        },
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Chocolate Chip Bagel × 1/5",
+            "Multigrain Bagel Flat × 1/5",
+            "Cinnamon Swirl & Raisin Bagel × 1/5",
+            "Everything Bagel × 1/5",
+            "Cinnamon Crunch Bagel × 1/5",
+            "Plain Bagel × 1/5",
+            "Blueberry Bagel × 1/5",
+            "Asiago Bagel × 1/5",
+            "Sesame Bagel × 1/5",
+            "Asiago Everything Bagel × 1/5"
+          ],
+          "default": "Asiago Everything Bagel × 1/5"
+        },
+        {
+          "label": "Individual Cream Cheese - Plain",
+          "kind": "choice",
+          "options": [
+            "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5",
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz × 1/5"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 1/10",
+            "Large Fruit Bowl (serves 10) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 1/10"
+        },
+        {
+          "label": "Parfaits",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Greek Yogurt with Berries Parfait × 0.33"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Breakfast Bottled Beverages",
+          "kind": "choice",
+          "options": [
+            "Individual bottle of water × 3/5",
+            "Premium Orange Juice × 3/5"
+          ],
+          "default": "Premium Orange Juice × 3/5"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Hazelnut Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8",
+            "Hot Tea Tote (serves 8) × 1/8",
+            "Decaf Coffee Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        },
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Cinnamon Roll × 1/5",
+            "Orange Scone × 1/5",
+            "Chocolate Croissant × 1/5",
+            "Pecan Braid × 1/5",
+            "Cocoa Marshmallow Cake Slice × 1/5",
+            "Cranberry Orange Slice × 1/5",
+            "Almond Pastry × 1/5",
+            "Blueberry Muffin × 1/5",
+            "Chocolate Chip Muffie × 1/5",
+            "Cherry Pastry × 1/5"
+          ],
+          "default": "Chocolate Croissant × 1/5"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Breakfast Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 564.5,
+        "rounded": 560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches & Souffles",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Ham, Egg & Cheese Sandwich × 3/5",
+            "Ciabatta Bacon, Egg & Cheese Sandwich × 3/5",
+            "Ciabatta Egg & Cheese Sandwich × 3/5",
+            "Ham Croissant Benny × 3/5",
+            "Chipotle Chicken, Egg & Avo Sandwich × 3/5",
+            "Croissant Sausage, Egg & Cheese Sandwich × 3/5",
+            "Bacon Double Take Sandwich × 3/5",
+            "Sausage & Egg Asiago Bagel Stack × 3/5",
+            "Ciabatta Sausage, Egg & Cheese Sandwich × 3/5",
+            "Spinach & Bacon Soufflé × 3/5",
+            "Farmhouse Duo Asiago Bagel Stack × 3/5",
+            "Croissant Bacon, Egg & Cheese Sandwich × 3/5",
+            "Wake-Up BLT Asiago Everything Bagel Stack × 3/5",
+            "Croissant Egg & Cheese Sandwich × 3/5",
+            "Steak & Wake Sandwich × 3/5",
+            "Garden Avo & Egg White Sandwich × 3/5",
+            "Four Cheese Soufflé × 3/5"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich × 3/5"
+        },
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Asiago Bagel × 1/5",
+            "Chocolate Chip Bagel × 1/5",
+            "Everything Bagel × 1/5",
+            "Multigrain Bagel Flat × 1/5",
+            "Blueberry Bagel × 1/5",
+            "Plain Bagel × 1/5",
+            "Sesame Bagel × 1/5",
+            "Asiago Everything Bagel × 1/5",
+            "Cinnamon Crunch Bagel × 1/5",
+            "Cinnamon Swirl & Raisin Bagel × 1/5"
+          ],
+          "default": "Asiago Everything Bagel × 1/5"
+        },
+        {
+          "label": "Individual Cream Cheese - Plain",
+          "kind": "choice",
+          "options": [
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz × 1/5",
+            "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz × 1/5"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 1/10",
+            "Large Fruit Bowl (serves 10) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 1/10"
+        },
+        {
+          "label": "Parfaits",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Greek Yogurt with Berries Parfait × 0.33"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Chocolate Croissant × 1/5",
+            "Orange Scone × 1/5",
+            "Chocolate Chip Muffie × 1/5",
+            "Cocoa Marshmallow Cake Slice × 1/5",
+            "Cinnamon Roll × 1/5",
+            "Blueberry Muffin × 1/5",
+            "Cherry Pastry × 1/5",
+            "Pecan Braid × 1/5",
+            "Cranberry Orange Slice × 1/5",
+            "Almond Pastry × 1/5"
+          ],
+          "default": "Chocolate Croissant × 1/5"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Bagels & Pastries Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 545,
+        "rounded": 550,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Bagels",
+          "kind": "choice",
+          "options": [
+            "Asiago Bagel × 1/2",
+            "Asiago Everything Bagel Boxed Breakfast × 1/2",
+            "Plain Bagel × 1/2",
+            "Cinnamon Swirl & Raisin Bagel × 1/2",
+            "Multigrain Bagel Flat × 1/2",
+            "Cinnamon Crunch Bagel × 1/2",
+            "Chocolate Chip Bagel Boxed Breakfast × 1/2",
+            "Everything Bagel × 1/2",
+            "Blueberry Bagel × 1/2",
+            "Sesame Bagel × 1/2"
+          ],
+          "default": "Chocolate Chip Bagel Boxed Breakfast × 1/2"
+        },
+        {
+          "label": "Breakfast Box Pastries",
+          "kind": "choice",
+          "options": [
+            "Cherry Pastry × 1/2",
+            "Cinnamon Roll × 1/2",
+            "Orange Scone × 1/2",
+            "Chocolate Croissant × 1/2",
+            "Blueberry Muffin × 1/2",
+            "Almond Pastry × 1/2",
+            "Chocolate Chip Muffie × 1/2",
+            "Cocoa Marshmallow Cake Slice × 1/2",
+            "Pecan Braid × 1/2",
+            "Cranberry Orange Slice × 1/2"
+          ],
+          "default": "Blueberry Muffin × 1/2"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Bagels & Pastries Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 639.38,
+        "rounded": 640,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Bagels",
+          "kind": "choice",
+          "options": [
+            "Cinnamon Crunch Bagel × 1/2",
+            "Asiago Bagel × 1/2",
+            "Plain Bagel × 1/2",
+            "Chocolate Chip Bagel Boxed Breakfast × 1/2",
+            "Sesame Bagel × 1/2",
+            "Everything Bagel × 1/2",
+            "Asiago Everything Bagel Boxed Breakfast × 1/2",
+            "Multigrain Bagel Flat × 1/2",
+            "Cinnamon Swirl & Raisin Bagel × 1/2",
+            "Blueberry Bagel × 1/2"
+          ],
+          "default": "Chocolate Chip Bagel Boxed Breakfast × 1/2"
+        },
+        {
+          "label": "Breakfast Box Pastries",
+          "kind": "choice",
+          "options": [
+            "Cranberry Orange Slice × 1/2",
+            "Cherry Pastry × 1/2",
+            "Pecan Braid × 1/2",
+            "Cinnamon Roll × 1/2",
+            "Blueberry Muffin × 1/2",
+            "Cocoa Marshmallow Cake Slice × 1/2",
+            "Almond Pastry × 1/2",
+            "Chocolate Croissant × 1/2",
+            "Chocolate Chip Muffie × 1/2",
+            "Orange Scone × 1/2"
+          ],
+          "default": "Blueberry Muffin × 1/2"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8",
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Decaf Coffee Tote (serves 8) × 1/8",
+            "Hot Tea Tote (serves 8) × 1/8",
+            "Hazelnut Coffee Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        },
+        {
+          "label": "Orange Juice",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Premium Orange Juice - Half Gallon (serves 5) × 1/10"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Parfaits, Fruit & Bagels Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 734.69,
+        "rounded": 730,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Cinnamon Swirl & Raisin Bagel",
+            "Blueberry Bagel",
+            "Asiago Bagel",
+            "Plain Bagel",
+            "Chocolate Chip Bagel",
+            "Asiago Everything Bagel",
+            "Multigrain Bagel Flat",
+            "Cinnamon Crunch Bagel",
+            "Sesame Bagel",
+            "Everything Bagel"
+          ],
+          "default": "Asiago Everything Bagel"
+        },
+        {
+          "label": "Cream Cheese",
+          "kind": "choice",
+          "options": [
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz",
+            "Plain Cream Cheese Spread – Individual 1.5 oz"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz"
+        },
+        {
+          "label": "Parfaits",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Greek Yogurt with Berries Parfait × 1/2"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 1/10",
+            "Large Fruit Bowl (serves 10) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 1/10"
+        },
+        {
+          "label": "Breakfast Bottled Beverages",
+          "kind": "choice",
+          "options": [
+            "Individual bottle of water × 3/5",
+            "Premium Orange Juice × 3/5"
+          ],
+          "default": "Premium Orange Juice × 3/5"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 0.33",
+            "Hot Tea Tote (serves 8) × 0.16",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 0.16",
+            "Hazelnut Coffee Tote (serves 8) × 0.16",
+            "Decaf Coffee Tote (serves 8) × 0.16",
+            "Signature Hot Chocolate Tote (serves 10) × 0.13"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16"
+        }
+      ]
+    },
+    {
+      "name": "Parfaits, Fruit & Bagels Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 633,
+        "rounded": 630,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Blueberry Bagel",
+            "Everything Bagel",
+            "Asiago Everything Bagel",
+            "Sesame Bagel",
+            "Plain Bagel",
+            "Chocolate Chip Bagel",
+            "Multigrain Bagel Flat",
+            "Cinnamon Crunch Bagel",
+            "Asiago Bagel",
+            "Cinnamon Swirl & Raisin Bagel"
+          ],
+          "default": "Asiago Everything Bagel"
+        },
+        {
+          "label": "Cream Cheese",
+          "kind": "choice",
+          "options": [
+            "Plain Cream Cheese Spread – Individual 1.5 oz",
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz"
+        },
+        {
+          "label": "Parfaits",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Greek Yogurt with Berries Parfait × 1/2"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 1/10",
+            "Large Fruit Bowl (serves 10) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 1/10"
+        }
+      ]
+    },
+    {
+      "name": "Bagels & Pastries Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 689.69,
+        "rounded": 690,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Blueberry Bagel × 1/2",
+            "Asiago Bagel × 1/2",
+            "Asiago Everything Bagel × 1/2",
+            "Multigrain Bagel Flat × 1/2",
+            "Cinnamon Swirl & Raisin Bagel × 1/2",
+            "Chocolate Chip Bagel × 1/2",
+            "Plain Bagel × 1/2",
+            "Cinnamon Crunch Bagel × 1/2",
+            "Sesame Bagel × 1/2",
+            "Everything Bagel × 1/2"
+          ],
+          "default": "Asiago Everything Bagel × 1/2"
+        },
+        {
+          "label": "Cream Cheese",
+          "kind": "choice",
+          "options": [
+            "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2",
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz × 1/2"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2"
+        },
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Cherry Pastry × 3/5",
+            "Almond Pastry × 3/5",
+            "Chocolate Croissant × 3/5",
+            "Orange Scone × 3/5",
+            "Cranberry Orange Slice × 3/5",
+            "Pecan Braid × 3/5",
+            "Cocoa Marshmallow Cake Slice × 3/5",
+            "Blueberry Muffin × 3/5",
+            "Cinnamon Roll × 3/5",
+            "Chocolate Chip Muffie × 3/5"
+          ],
+          "default": "Cinnamon Roll × 3/5"
+        },
+        {
+          "label": "Breakfast Bottled Beverages",
+          "kind": "choice",
+          "options": [
+            "Individual bottle of water × 3/5",
+            "Premium Orange Juice × 3/5"
+          ],
+          "default": "Premium Orange Juice × 3/5"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Hazelnut Coffee Tote (serves 8) × 0.16",
+            "Hot Tea Tote (serves 8) × 0.16",
+            "Decaf Coffee Tote (serves 8) × 0.16",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 0.33",
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16",
+            "Signature Hot Chocolate Tote (serves 10) × 0.13",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 0.16"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16"
+        }
+      ]
+    },
+    {
+      "name": "Bagels & Pastries Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 588,
+        "rounded": 590,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Bagels",
+          "kind": "choice",
+          "options": [
+            "Blueberry Bagel × 1/2",
+            "Plain Bagel × 1/2",
+            "Asiago Bagel × 1/2",
+            "Multigrain Bagel Flat × 1/2",
+            "Cinnamon Swirl & Raisin Bagel × 1/2",
+            "Sesame Bagel × 1/2",
+            "Cinnamon Crunch Bagel × 1/2",
+            "Chocolate Chip Bagel × 1/2",
+            "Everything Bagel × 1/2",
+            "Asiago Everything Bagel × 1/2"
+          ],
+          "default": "Asiago Everything Bagel × 1/2"
+        },
+        {
+          "label": "Cream Cheese",
+          "kind": "choice",
+          "options": [
+            "Honey Pecan Cream Cheese Spread – Individual 1.5 oz × 1/2",
+            "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2"
+          ],
+          "default": "Plain Cream Cheese Spread – Individual 1.5 oz × 1/2"
+        },
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Cinnamon Roll × 3/5",
+            "Chocolate Chip Muffie × 3/5",
+            "Cranberry Orange Slice × 3/5",
+            "Cherry Pastry × 3/5",
+            "Orange Scone × 3/5",
+            "Pecan Braid × 3/5",
+            "Cocoa Marshmallow Cake Slice × 3/5",
+            "Blueberry Muffin × 3/5",
+            "Almond Pastry × 3/5",
+            "Chocolate Croissant × 3/5"
+          ],
+          "default": "Cinnamon Roll × 3/5"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 561.69,
+        "rounded": 560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Sausage & Egg Asiago Bagel Stack",
+            "Wake-Up BLT Asiago Everything Bagel Stack",
+            "Garden Avo & Egg White Sandwich",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Farmhouse Duo Asiago Bagel Stack",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Steak & Wake Sandwich",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Bacon Double Take Sandwich",
+            "Ciabatta Egg & Cheese Sandwich",
+            "Ham Croissant Benny",
+            "Croissant Egg & Cheese Sandwich"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16",
+            "Hot Tea Tote (serves 8) × 0.16",
+            "Hazelnut Coffee Tote (serves 8) × 0.16",
+            "Decaf Coffee Tote (serves 8) × 0.16",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 0.16",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 0.33",
+            "Signature Hot Chocolate Tote (serves 10) × 0.13"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16"
+        },
+        {
+          "label": "Breakfast Bottled Beverages",
+          "kind": "choice",
+          "options": [
+            "Premium Orange Juice × 3/5",
+            "Individual bottle of water × 3/5"
+          ],
+          "default": "Premium Orange Juice × 3/5"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 460,
+        "rounded": 460,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Sausage & Egg Asiago Bagel Stack",
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Wake-Up BLT Asiago Everything Bagel Stack",
+            "Ham Croissant Benny",
+            "Steak & Wake Sandwich",
+            "Farmhouse Duo Asiago Bagel Stack",
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Ciabatta Egg & Cheese Sandwich",
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Bacon Double Take Sandwich",
+            "Croissant Egg & Cheese Sandwich",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Garden Avo & Egg White Sandwich"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        }
+      ]
+    },
+    {
+      "name": "Sandwiches & Salads Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1495,
+        "rounded": 1500,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Mediterranean Veggie × 3/4",
+            "Grilled Chicken & Avo BLT × 3/4",
+            "Cranberry Walnut Chicken Salad Sandwich × 3/4",
+            "Tomato Basil BLT × 3/4",
+            "Bacon Turkey Bravo® × 3/4",
+            "Ham & Cheddar Sandwich × 3/4",
+            "Turkey & Cheddar Sandwich × 3/4",
+            "Tuna Salad Sandwich × 3/4"
+          ],
+          "default": "Bacon Turkey Bravo® × 3/4"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.12"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Apple",
+            "Chips"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Brownie",
+            "Candy Cookie",
+            "Apple",
+            "Oatmeal Raisin with Berries Cookie",
+            "Fruit Cup",
+            "Chocolate Chipper Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Sandwiches & Salads Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1327.5,
+        "rounded": 1330,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Tomato Basil BLT × 3/4",
+            "Bacon Turkey Bravo® × 3/4",
+            "Turkey & Cheddar Sandwich × 3/4",
+            "Grilled Chicken & Avo BLT × 3/4",
+            "Mediterranean Veggie × 3/4",
+            "Tuna Salad Sandwich × 3/4",
+            "Cranberry Walnut Chicken Salad Sandwich × 3/4",
+            "Ham & Cheddar Sandwich × 3/4"
+          ],
+          "default": "Bacon Turkey Bravo® × 3/4"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12",
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.12"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Chips",
+            "Apple"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Chocolate Chipper Cookie",
+            "Brownie",
+            "Oatmeal Raisin with Berries Cookie",
+            "Candy Cookie",
+            "Fruit Cup",
+            "Apple"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        }
+      ]
+    },
+    {
+      "name": "Hot Sandwiches & Salads Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1607.5,
+        "rounded": 1610,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Hot Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Cheesesteak × 3/4",
+            "Spicy Fiesta Chicken × 3/4",
+            "Chicken Bacon Rancher × 3/4",
+            "Chipotle Chicken Avo Melt × 3/4",
+            "Toasted Italiano × 3/4",
+            "Toasted Caprese Focaccia × 3/4",
+            "Toasted Frontega Chicken® × 3/4",
+            "Smokehouse BBQ Chicken × 3/4"
+          ],
+          "default": "Chipotle Chicken Avo Melt × 3/4"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.12"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Apple",
+            "Chips",
+            "Fruit Cup"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Oatmeal Raisin with Berries Cookie",
+            "Candy Cookie",
+            "Apple",
+            "Brownie",
+            "Chocolate Chipper Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Hot Sandwiches & Salads Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1440,
+        "rounded": 1440,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Hot Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Cheesesteak × 3/4",
+            "Chicken Bacon Rancher × 3/4",
+            "Toasted Caprese Focaccia × 3/4",
+            "Toasted Italiano × 3/4",
+            "Spicy Fiesta Chicken × 3/4",
+            "Smokehouse BBQ Chicken × 3/4",
+            "Toasted Frontega Chicken® × 3/4",
+            "Chipotle Chicken Avo Melt × 3/4"
+          ],
+          "default": "Chipotle Chicken Avo Melt × 3/4"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Brownie",
+            "Candy Cookie",
+            "Apple",
+            "Chocolate Chipper Cookie",
+            "Oatmeal Raisin with Berries Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Apple",
+            "Chips"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12",
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.12"
+        }
+      ]
+    },
+    {
+      "name": "Morning Fruit & Pastries Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 632.38,
+        "rounded": 630,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Fruit Cups",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Fruit Cup × 4/5"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Orange Scone",
+            "Cinnamon Roll",
+            "Almond Pastry",
+            "Cranberry Orange Slice",
+            "Pecan Braid",
+            "Chocolate Chip Muffie",
+            "Cherry Pastry",
+            "Cocoa Marshmallow Cake Slice",
+            "Chocolate Croissant",
+            "Blueberry Muffin"
+          ],
+          "default": "Cinnamon Roll"
+        },
+        {
+          "label": "Hot & Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Decaf Coffee Tote (serves 8) × 1/8",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Hot Tea Tote (serves 8) × 1/8",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8",
+            "Hazelnut Coffee Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        }
+      ]
+    },
+    {
+      "name": "Morning Fruit & Pastries Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 628,
+        "rounded": 630,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Pastries",
+          "kind": "choice",
+          "options": [
+            "Cocoa Marshmallow Cake Slice",
+            "Cinnamon Roll",
+            "Chocolate Croissant",
+            "Blueberry Muffin",
+            "Orange Scone",
+            "Chocolate Chip Muffie",
+            "Pecan Braid",
+            "Cherry Pastry",
+            "Almond Pastry",
+            "Cranberry Orange Slice"
+          ],
+          "default": "Cinnamon Roll"
+        },
+        {
+          "label": "Fruit Cups",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Fruit Cup × 4/5"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches & Souffles Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 561.69,
+        "rounded": 560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches & Souffles",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Egg & Cheese Sandwich",
+            "Bacon Double Take Sandwich",
+            "Ham Croissant Benny",
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Steak & Wake Sandwich",
+            "Spinach & Bacon Soufflé",
+            "Sausage & Egg Asiago Bagel Stack",
+            "Croissant Egg & Cheese Sandwich",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Farmhouse Duo Asiago Bagel Stack",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Wake-Up BLT Asiago Everything Bagel Stack",
+            "Garden Avo & Egg White Sandwich",
+            "Four Cheese Soufflé"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        },
+        {
+          "label": "Breakfast Bottled Beverages",
+          "kind": "choice",
+          "options": [
+            "Premium Orange Juice × 3/5",
+            "Individual bottle of water × 3/5"
+          ],
+          "default": "Premium Orange Juice × 3/5"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Decaf Coffee Tote (serves 8) × 0.16",
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16",
+            "Hot Tea Tote (serves 8) × 0.16",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 0.16",
+            "Hazelnut Coffee Tote (serves 8) × 0.16",
+            "Signature Hot Chocolate Tote (serves 10) × 0.13",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 0.33"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 0.16"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches & Souffles Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 460,
+        "rounded": 460,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Sandwiches & Souffles",
+          "kind": "choice",
+          "options": [
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Ciabatta Egg & Cheese Sandwich",
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Wake-Up BLT Asiago Everything Bagel Stack",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Spinach & Bacon Soufflé",
+            "Four Cheese Soufflé",
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Farmhouse Duo Asiago Bagel Stack",
+            "Garden Avo & Egg White Sandwich",
+            "Ham Croissant Benny",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Steak & Wake Sandwich",
+            "Bacon Double Take Sandwich",
+            "Sausage & Egg Asiago Bagel Stack",
+            "Croissant Egg & Cheese Sandwich"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 614.38,
+        "rounded": 610,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Sandwiches & Wraps",
+          "kind": "choice",
+          "options": [
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Steak & Wake Sandwich Boxed Breakfast",
+            "Ham Croissant Benny",
+            "Ciabatta Egg & Cheese Sandwich",
+            "Croissant Egg & Cheese Sandwich",
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Garden Avo & Egg White Sandwich",
+            "Sausage & Egg Asiago Bagel Stack Boxed Breakfast",
+            "Bacon Double Take Sandwich",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast",
+            "Farmhouse Duo Asiago Bagel Stack Boxed Breakfast"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        },
+        {
+          "label": "Hot Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Decaf Coffee Tote (serves 8) × 1/8",
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Hazelnut Coffee Tote (serves 8) × 1/8",
+            "Hot Tea Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        },
+        {
+          "label": "Orange Juice",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Premium Orange Juice - Half Gallon (serves 5) × 1/10"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Breakfast Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 520,
+        "rounded": 520,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Breakfast Box Sandwiches & Wraps",
+          "kind": "choice",
+          "options": [
+            "Ham Croissant Benny",
+            "Bacon Double Take Sandwich",
+            "Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast",
+            "Sausage & Egg Asiago Bagel Stack Boxed Breakfast",
+            "Croissant Sausage, Egg & Cheese Sandwich",
+            "Ciabatta Sausage, Egg & Cheese Sandwich",
+            "Chipotle Chicken, Egg & Avo Sandwich",
+            "Farmhouse Duo Asiago Bagel Stack Boxed Breakfast",
+            "Garden Avo & Egg White Sandwich",
+            "Ciabatta Bacon, Egg & Cheese Sandwich",
+            "Croissant Bacon, Egg & Cheese Sandwich",
+            "Ciabatta Egg & Cheese Sandwich",
+            "Steak & Wake Sandwich Boxed Breakfast",
+            "Ciabatta Ham, Egg & Cheese Sandwich",
+            "Croissant Egg & Cheese Sandwich"
+          ],
+          "default": "Ciabatta Ham, Egg & Cheese Sandwich"
+        }
+      ]
+    },
+    {
+      "name": "Afternoon Fruit & Sweets Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 553.08,
+        "rounded": 550,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Dessert with Brownie",
+          "kind": "choice",
+          "options": [
+            "Oatmeal Raisin with Berries Cookie × 1.33",
+            "Cinnamon Roll × 1.33",
+            "Apple × 1.33",
+            "Chocolate Chipper Cookie × 1.33",
+            "Pecan Braid × 1.33",
+            "Brownie × 1.33",
+            "Fruit Cup × 1.33",
+            "Candy Cookie × 1.33",
+            "Heart Cookie × 1.33",
+            "Cranberry Orange Slice × 1.33",
+            "Mitten Cookie × 1.33",
+            "Almond Pastry × 1.33",
+            "Orange Scone × 1.33",
+            "Cherry Pastry × 1.33",
+            "Asiago Croissant Twists × 1.33",
+            "Cocoa Marshmallow Cake Slice × 1.33"
+          ],
+          "default": "Chocolate Chipper Cookie × 1.33"
+        },
+        {
+          "label": "Fruit Cups",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Fruit Cup × 1/2"
+          ],
+          "default": "included"
+        },
+        {
+          "label": "Hot & Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Signature Hot Chocolate Tote (serves 10) × 1/10",
+            "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8",
+            "Hazelnut Coffee Tote (serves 8) × 1/8",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Hot Tea Tote (serves 8) × 1/8",
+            "Cafe Blend Dark Roast Coffee Tote (serves 8) × 1/8",
+            "Decaf Coffee Tote (serves 8) × 1/8"
+          ],
+          "default": "Cafe Blend Light Roast Coffee Tote (serves 8) × 1/8"
+        }
+      ]
+    },
+    {
+      "name": "Afternoon Fruit & Sweets Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 548.7,
+        "rounded": 550,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Dessert with Brownie",
+          "kind": "choice",
+          "options": [
+            "Almond Pastry × 1.33",
+            "Apple × 1.33",
+            "Fruit Cup × 1.33",
+            "Cherry Pastry × 1.33",
+            "Pecan Braid × 1.33",
+            "Orange Scone × 1.33",
+            "Candy Cookie × 1.33",
+            "Cranberry Orange Slice × 1.33",
+            "Cocoa Marshmallow Cake Slice × 1.33",
+            "Cinnamon Roll × 1.33",
+            "Brownie × 1.33",
+            "Asiago Croissant Twists × 1.33",
+            "Oatmeal Raisin with Berries Cookie × 1.33",
+            "Heart Cookie × 1.33",
+            "Mitten Cookie × 1.33",
+            "Chocolate Chipper Cookie × 1.33"
+          ],
+          "default": "Chocolate Chipper Cookie × 1.33"
+        },
+        {
+          "label": "Fruit Cups",
+          "kind": "fixed",
+          "quantity": 1,
+          "options": [
+            "Fruit Cup × 1/2"
+          ],
+          "default": "included"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Salads Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1417.5,
+        "rounded": 1420,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Boxed Salads",
+          "kind": "choice",
+          "options": [
+            "Greek Salad Boxed Lunch",
+            "Fuji Apple Salad Boxed Lunch",
+            "Southwest Chicken Ranch Salad Boxed Lunch",
+            "Harvest Medley Chicken Salad Boxed Lunch",
+            "Fuji Apple Chicken Salad Boxed Lunch",
+            "Farmhouse Crunch Salad Boxed Lunch",
+            "Caesar Salad Boxed Lunch",
+            "Asian Sesame Chicken Salad Boxed Lunch",
+            "Caesar Salad with Chicken Boxed Lunch",
+            "Greek Salad with Chicken Boxed Lunch",
+            "Ranch Parm BLT Salad Boxed Lunch",
+            "Ultimate Garden Steak Salad Boxed Lunch",
+            "Harvest Medley Salad Boxed Lunch",
+            "Asian Sesame Salad Boxed Lunch",
+            "Green Goddess Chicken Cobb Salad Boxed Lunch"
+          ],
+          "default": "Caesar Salad with Chicken Boxed Lunch"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Boxed Salads Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1250,
+        "rounded": 1250,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Boxed Salads",
+          "kind": "choice",
+          "options": [
+            "Fuji Apple Salad Boxed Lunch",
+            "Greek Salad with Chicken Boxed Lunch",
+            "Caesar Salad Boxed Lunch",
+            "Green Goddess Chicken Cobb Salad Boxed Lunch",
+            "Asian Sesame Chicken Salad Boxed Lunch",
+            "Asian Sesame Salad Boxed Lunch",
+            "Ultimate Garden Steak Salad Boxed Lunch",
+            "Fuji Apple Chicken Salad Boxed Lunch",
+            "Greek Salad Boxed Lunch",
+            "Harvest Medley Chicken Salad Boxed Lunch",
+            "Harvest Medley Salad Boxed Lunch",
+            "Southwest Chicken Ranch Salad Boxed Lunch",
+            "Caesar Salad with Chicken Boxed Lunch",
+            "Ranch Parm BLT Salad Boxed Lunch",
+            "Farmhouse Crunch Salad Boxed Lunch"
+          ],
+          "default": "Caesar Salad with Chicken Boxed Lunch"
+        }
+      ]
+    },
+    {
+      "name": "Hot & Cold Boxed Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1562.5,
+        "rounded": 1560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Boxed Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Turkey & Cheddar Sandwich Boxed Lunch",
+            "Grilled Chicken & Avo BLT Boxed Lunch",
+            "Chicken Bacon Rancher",
+            "Tuna Salad Sandwich Boxed Lunch",
+            "Ciabatta Cheesesteak Boxed Lunch",
+            "Tomato Basil BLT Boxed Lunch",
+            "Toasted Caprese Focaccia Boxed Lunch",
+            "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch",
+            "Chipotle Chicken Avo Melt Boxed Lunch",
+            "Mediterranean Veggie Boxed Lunch",
+            "Smokehouse BBQ Chicken Boxed Lunch",
+            "Ham & Cheddar Sandwich Boxed Lunch",
+            "Bacon Turkey Bravo® Boxed Lunch",
+            "Toasted Frontega Chicken® Boxed Lunch",
+            "Spicy Fiesta Chicken Boxed Lunch",
+            "Toasted Italiano Boxed Lunch"
+          ],
+          "default": "Bacon Turkey Bravo® Boxed Lunch"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Hot & Cold Boxed Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1395,
+        "rounded": 1400,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Boxed Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Grilled Chicken & Avo BLT Boxed Lunch",
+            "Mediterranean Veggie Boxed Lunch",
+            "Smokehouse BBQ Chicken Boxed Lunch",
+            "Spicy Fiesta Chicken Boxed Lunch",
+            "Tomato Basil BLT Boxed Lunch",
+            "Tuna Salad Sandwich Boxed Lunch",
+            "Chicken Bacon Rancher",
+            "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch",
+            "Ham & Cheddar Sandwich Boxed Lunch",
+            "Toasted Frontega Chicken® Boxed Lunch",
+            "Chipotle Chicken Avo Melt Boxed Lunch",
+            "Turkey & Cheddar Sandwich Boxed Lunch",
+            "Bacon Turkey Bravo® Boxed Lunch",
+            "Toasted Italiano Boxed Lunch",
+            "Toasted Caprese Focaccia Boxed Lunch",
+            "Ciabatta Cheesesteak Boxed Lunch"
+          ],
+          "default": "Bacon Turkey Bravo® Boxed Lunch"
+        }
+      ]
+    },
+    {
+      "name": "Seasonal Salads & Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1557.4,
+        "rounded": 1560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Seasonal Salads",
+          "kind": "choice",
+          "options": [
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12",
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12"
+          ],
+          "default": "Small Harvest Medley Salad (serves 5) × 0.12"
+        },
+        {
+          "label": "Seasonal Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Bacon Turkey Bravo® × 3/4",
+            "Ham & Cheddar Sandwich × 3/4",
+            "Tuna Salad Sandwich × 3/4",
+            "Grilled Chicken & Avo BLT × 3/4",
+            "Mediterranean Veggie × 3/4",
+            "Cranberry Walnut Chicken Salad Sandwich × 3/4",
+            "Turkey & Cheddar Sandwich × 3/4",
+            "Tomato Basil BLT × 3/4"
+          ],
+          "default": "Bacon Turkey Bravo® × 3/4"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Chips",
+            "Apple"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Brownie",
+            "Candy Cookie",
+            "Fruit Cup",
+            "Apple",
+            "Oatmeal Raisin with Berries Cookie",
+            "Chocolate Chipper Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Seasonal Salads & Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1389.9,
+        "rounded": 1390,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Seasonal Salads",
+          "kind": "choice",
+          "options": [
+            "Small Greek Salad (serves 5) × 0.12",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.12",
+            "Small Harvest Medley Salad (serves 5) × 0.12",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.12",
+            "Small Caesar Salad with Chicken (serves 5) × 0.12",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.12",
+            "Small Caesar Salad (serves 5) × 0.12",
+            "Small Asian Sesame Salad (serves 5) × 0.12",
+            "Small Greek Salad with Chicken (serves 5) × 0.12",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.12",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.12",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.12",
+            "Small Fuji Apple Salad (serves 5) × 0.12",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.12",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.12"
+          ],
+          "default": "Small Harvest Medley Salad (serves 5) × 0.12"
+        },
+        {
+          "label": "Seasonal Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Tomato Basil BLT × 3/4",
+            "Bacon Turkey Bravo® × 3/4",
+            "Cranberry Walnut Chicken Salad Sandwich × 3/4",
+            "Mediterranean Veggie × 3/4",
+            "Turkey & Cheddar Sandwich × 3/4",
+            "Grilled Chicken & Avo BLT × 3/4",
+            "Tuna Salad Sandwich × 3/4",
+            "Ham & Cheddar Sandwich × 3/4"
+          ],
+          "default": "Bacon Turkey Bravo® × 3/4"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Chips",
+            "Apple"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Apple",
+            "Candy Cookie",
+            "Oatmeal Raisin with Berries Cookie",
+            "Chocolate Chipper Cookie",
+            "Brownie",
+            "Fruit Cup"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Hot Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1605.88,
+        "rounded": 1610,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Hot Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Toasted Italiano × 7/10",
+            "Chicken Bacon Rancher × 7/10",
+            "Chipotle Chicken Avo Melt × 7/10",
+            "Toasted Caprese Focaccia × 7/10",
+            "Toasted Frontega Chicken® × 7/10",
+            "Smokehouse BBQ Chicken × 7/10",
+            "Ciabatta Cheesesteak × 7/10",
+            "Spicy Fiesta Chicken × 7/10"
+          ],
+          "default": "Chipotle Chicken Avo Melt × 7/10"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Fuji Apple Salad (serves 5) × 0.05",
+            "Small Caesar Salad with Chicken (serves 5) × 0.05",
+            "Small Caesar Salad (serves 5) × 0.05",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.05",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.05",
+            "Small Asian Sesame Salad (serves 5) × 0.05",
+            "Small Greek Salad (serves 5) × 0.05",
+            "Small Harvest Medley Salad (serves 5) × 0.05",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.05",
+            "Small Farmhouse Crunch Salad (serves 5) × 0.05",
+            "Small Greek Salad with Chicken (serves 5) × 0.05",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.05",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.05",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.05",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.05"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.05"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Apple",
+            "Chips",
+            "Fruit Cup"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Large Fruit Bowl (serves 10) × 0.03",
+            "Small Fruit Bowl (serves 5) × 0.05"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 0.05"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Fruit Cup",
+            "Brownie",
+            "Chocolate Chipper Cookie",
+            "Apple",
+            "Oatmeal Raisin with Berries Cookie",
+            "Candy Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Mac & Cheese",
+          "kind": "choice",
+          "options": [
+            "Mac & Cheese (serves 4) × 0.06",
+            "Bacon Mac & Cheese (serves 4) × 0.06"
+          ],
+          "default": "Mac & Cheese (serves 4) × 0.06"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Entertaining Hot Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1438.38,
+        "rounded": 1440,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Hot Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Toasted Caprese Focaccia × 7/10",
+            "Spicy Fiesta Chicken × 7/10",
+            "Smokehouse BBQ Chicken × 7/10",
+            "Chipotle Chicken Avo Melt × 7/10",
+            "Chicken Bacon Rancher × 7/10",
+            "Toasted Frontega Chicken® × 7/10",
+            "Ciabatta Cheesesteak × 7/10",
+            "Toasted Italiano × 7/10"
+          ],
+          "default": "Chipotle Chicken Avo Melt × 7/10"
+        },
+        {
+          "label": "Side Choice",
+          "kind": "choice",
+          "options": [
+            "Chips",
+            "Fruit Cup",
+            "Apple"
+          ],
+          "default": "Chips"
+        },
+        {
+          "label": "Salads",
+          "kind": "choice",
+          "options": [
+            "Small Farmhouse Crunch Salad (serves 5) × 0.05",
+            "Small Greek Salad (serves 5) × 0.05",
+            "Small Greek Salad with Chicken (serves 5) × 0.05",
+            "Small Caesar Salad with Chicken (serves 5) × 0.05",
+            "Small Ranch Parm BLT Salad (serves 5) × 0.05",
+            "Small Asian Sesame Salad (serves 5) × 0.05",
+            "Small Ultimate Garden Steak Salad (serves 5) × 0.05",
+            "Small Fuji Apple Chicken Salad (serves 5) × 0.05",
+            "Small Harvest Medley Salad (serves 5) × 0.05",
+            "Small Southwest Chicken Ranch Salad (serves 5) × 0.05",
+            "Small Harvest Medley Chicken Salad (serves 5) × 0.05",
+            "Small Green Goddess Chicken Cobb Salad (serves 5) × 0.05",
+            "Small Fuji Apple Salad (serves 5) × 0.05",
+            "Small Caesar Salad (serves 5) × 0.05",
+            "Small Asian Sesame Chicken Salad (serves 5) × 0.05"
+          ],
+          "default": "Small Caesar Salad (serves 5) × 0.05"
+        },
+        {
+          "label": "Fruit",
+          "kind": "choice",
+          "options": [
+            "Small Fruit Bowl (serves 5) × 0.05",
+            "Large Fruit Bowl (serves 10) × 0.03"
+          ],
+          "default": "Small Fruit Bowl (serves 5) × 0.05"
+        },
+        {
+          "label": "Dessert",
+          "kind": "choice",
+          "options": [
+            "Chocolate Chipper Cookie",
+            "Brownie",
+            "Fruit Cup",
+            "Candy Cookie",
+            "Apple",
+            "Oatmeal Raisin with Berries Cookie"
+          ],
+          "default": "Chocolate Chipper Cookie"
+        },
+        {
+          "label": "Mac & Cheese",
+          "kind": "choice",
+          "options": [
+            "Mac & Cheese (serves 4) × 0.06",
+            "Bacon Mac & Cheese (serves 4) × 0.06"
+          ],
+          "default": "Mac & Cheese (serves 4) × 0.06"
+        }
+      ]
+    },
+    {
+      "name": "Cold Boxed Sandwiches Bundle with Drinks (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1562.5,
+        "rounded": 1560,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Cold Boxed Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Turkey & Cheddar Sandwich Boxed Lunch",
+            "Grilled Chicken & Avo BLT Boxed Lunch",
+            "Tuna Salad Sandwich Boxed Lunch",
+            "Bacon Turkey Bravo® Boxed Lunch",
+            "Tomato Basil BLT Boxed Lunch",
+            "Mediterranean Veggie Boxed Lunch",
+            "Ham & Cheddar Sandwich Boxed Lunch",
+            "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch"
+          ],
+          "default": "Bacon Turkey Bravo® Boxed Lunch"
+        },
+        {
+          "label": "Cold Drink Totes",
+          "kind": "choice",
+          "options": [
+            "Passion Papaya Iced Green Tea - Naturally Flavored (serves 4) × 1/4",
+            "Agave Lemonade - Half Gallon (serves 4) × 1/4",
+            "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon (serves 4) × 1/4",
+            "Unsweetened Iced Tea - Half Gallon (serves 4) × 1/4",
+            "Cafe Blend Iced Coffee - Half Gallon (serves 4) × 1/4"
+          ],
+          "default": "Agave Lemonade - Half Gallon (serves 4) × 1/4"
+        }
+      ]
+    },
+    {
+      "name": "Cold Boxed Sandwiches Bundle (per person)",
+      "category": "Catering",
+      "bundle": true,
+      "total": {
+        "calories": 1395,
+        "rounded": 1400,
+        "method": "calculated: sum of default picks"
+      },
+      "slots": [
+        {
+          "label": "Cold Boxed Sandwiches",
+          "kind": "choice",
+          "options": [
+            "Grilled Chicken & Avo BLT Boxed Lunch",
+            "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch",
+            "Mediterranean Veggie Boxed Lunch",
+            "Ham & Cheddar Sandwich Boxed Lunch",
+            "Tomato Basil BLT Boxed Lunch",
+            "Bacon Turkey Bravo® Boxed Lunch",
+            "Tuna Salad Sandwich Boxed Lunch",
+            "Turkey & Cheddar Sandwich Boxed Lunch"
+          ],
+          "default": "Bacon Turkey Bravo® Boxed Lunch"
         }
       ]
     }
