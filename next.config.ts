@@ -1,3 +1,4 @@
+import path from "node:path";
 import { networkInterfaces } from "node:os";
 import type { NextConfig } from "next";
 
@@ -15,9 +16,26 @@ const lanOrigins = Object.values(networkInterfaces())
   .filter((net) => net && net.family === "IPv4" && !net.internal)
   .map((net) => net!.address);
 
+// Which imported-restaurant catalog this build ships (lib/restaurantImports/
+// catalog.ts imports "import-catalog"). Chosen here so only that one file is
+// bundled: the staged preview is 23 MB, and a static import of every option
+// put it in each screen's startup code even in builds that never read it.
+const isDev = process.env.NODE_ENV !== "production";
+const importPreview = process.env.NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW;
+const importCatalogFile = isDev && importPreview === "1"
+  ? "./tests/fixtures/first-launch/unverified-cava-preview.json"
+  : (isNativeTarget && isDev) || (importPreview === "staged" && (isDev || isNativeTarget))
+    ? "./tests/fixtures/first-launch/staged-preview.json"
+    : "./lib/restaurantImports/published.json";
+
 const nextConfig: NextConfig = {
   // Lower dev-server memory use (8 GB Mac).
   experimental: { webpackMemoryOptimizations: true },
+  turbopack: { resolveAlias: { "import-catalog": importCatalogFile } },
+  webpack: (config) => {
+    config.resolve.alias = { ...config.resolve.alias, "import-catalog$": path.resolve(importCatalogFile) };
+    return config;
+  },
   ...(isCapacitorBuild ? { output: "export" as const } : {}),
   // Separate output and tsconfig so dev:ios can run beside `npm run dev`.
   ...(isIosDev

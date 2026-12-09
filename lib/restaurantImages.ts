@@ -1,7 +1,6 @@
 import approved from "@/data/restaurant-images/ios-approved.json";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import type { CartItem } from "@/types/cart";
-import review from "@/data/restaurant-images/review.json";
 import type { RestaurantMenu } from "@/types/menu";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { isUsableImageSource } from "./productImageFallback";
@@ -34,8 +33,13 @@ export type RestaurantImageManifest = { version: 1; assets: RestaurantImageAsset
 // Web builds retain their existing image-preview behavior.
 export function getRestaurantImageAssets(): RestaurantImageAsset[] {
   if (IS_CAPACITOR_BUILD) return (approved as RestaurantImageManifest).assets;
-  return process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_RESTAURANT_IMAGE_PREVIEW === "1"
-    ? (review as RestaurantImageManifest).assets : [];
+  // A require, not an import, so builds without the preview flag leave the
+  // review manifest out of the bundle.
+  if (process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_RESTAURANT_IMAGE_PREVIEW === "1") {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    return (require("@/data/restaurant-images/review.json") as RestaurantImageManifest).assets;
+  }
+  return [];
 }
 
 export function findRestaurantImage(restaurant: string, role: ImageRole, targetId: string,
