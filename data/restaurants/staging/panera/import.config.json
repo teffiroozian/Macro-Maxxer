@@ -2034,5 +2034,9 @@
       "Sausage": "no sausage portion row in any guide",
       "Cheese, veggies, bread swaps on lunch sandwiches, milk swaps": "no per-portion rows in the 2014, 2021, 2024, Jan 2025 or Jan 2026 guides (bread rows are 2 oz slices; milk rows are 8 fl oz with no amount per drink)"
     }
+  },
+  "extra": {
+    "rule": "Extra = 2 x Regular (one more Regular portion), calculated. Panera prints no Extra number, but its own prices treat Extra as exactly one more Regular portion: on a part the item has, Extra costs what adding one Regular portion costs (Extra Steak +$2.79 = add Steak $2.79), and adding a part as Extra costs exactly 2 x adding it as Regular, with no exceptions across every paid protein, cheese, egg, topping, veggie, condiment and cold foam (evidence/ordering-500000.json; tally in evidence/extra-price-parity-2026-12-09.json; live price checks in evidence/extra-check-2026-12-09.json). Offered only on paid parts whose Regular number we have; an Extra on a part whose Regular is Estimated (2021 proteins) is Estimated too. Approved by Tef 2026-12-09.",
+    "free": "Regular and Extra are both $0 there, so the price proves nothing about the amount"
   }
 }

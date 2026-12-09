@@ -187,6 +187,14 @@ const groupsOf = (v) => (v.itemId ? custOf(v.itemId) : []);
 const defaultsIn = (groups, re) => groups.filter(g => re.test(g.name)).flatMap(g => g.modItems.filter(m => m.isDefault));
 const optionsIn = (groups, re) => groups.filter(g => re.test(g.name)).flatMap(g => g.modItems);
 const part = (lbl, n, from, extra = {}) => ({ label: lbl, code: slug(lbl), n, from, ...extra });
+// Extra = one more Regular portion (2 x Regular, calculated) where Panera's own prices prove it: Extra on a part the item has
+// costs what adding one Regular portion costs, and adding a part as Extra costs exactly 2 x adding it as Regular. Free parts
+// (Regular and Extra both $0) prove nothing and get no Extra. Rule and evidence: cfg.extra.
+const variantOf = (m, t) => m?.variants?.find(v => v.variantType === t);
+const paidExtra = (m) => { const ex = variantOf(m, "Extra"), reg = variantOf(m, "Regular"); if (!ex || !(ex.displayPrice > 0)) return false;
+  return m.isDefault ? true : !!reg && reg.displayPrice > 0 && Math.abs(ex.displayPrice - 2 * reg.displayPrice) < 0.001; };
+const extraOf = (m, n, est) => paidExtra(m) ? { n: scale(n, 2), calculated: true, estimated: !!est,
+  how: `calculated: 2 x Regular (Panera charges Extra ${m.name} as one more Regular portion: $${variantOf(m, "Extra").displayPrice}${m.isDefault ? "" : ` vs $${variantOf(m, "Regular").displayPrice} Regular`})${est ? ", Estimated (the Regular part is)" : ""}` } : undefined;
 function editsFor(it, v) {
   const g = groupsOf(v), tabs = [];
   const tab = (name, extra = {}) => { let t = tabs.find(x => x.name === name); if (!t) { t = { name, parts: [], ...extra }; tabs.push(t); } return t; };
@@ -197,8 +205,8 @@ function editsFor(it, v) {
     const k = v.label === "Half" ? 0.5 : 1, kNote = k === 0.5 ? " x 0.5 (half sandwich, calculated)" : "";
     for (const m of optionsIn(g, /^(Condiments|Sauces)$/)) { const row = sauceMap[m.name]; if (!row) continue;
       const n = scale(pdfN(row), k), from = `Panera PDF "${row}" ${pdfN(row).calories} cal${kNote}`, lbl = cfg.sauceLabels[m.name] ?? m.name;
-      if (m.isDefault) tab("Sauce").parts.push(part(lbl, n, from, { kind: "default", estimated: true, light: { n: half(n), how: "calculated: half of Regular (Panera prints no Light number)" } }));
-      else tab("Sauce").parts.push(part(lbl, n, from, { kind: "add-on" })); }
+      if (m.isDefault) tab("Sauce").parts.push(part(lbl, n, from, { kind: "default", estimated: true, light: { n: half(n), how: "calculated: half of Regular (Panera prints no Light number)" }, extra: extraOf(m, n) }));
+      else tab("Sauce").parts.push(part(lbl, n, from, { kind: "add-on", extra: extraOf(m, n) })); }
   }
   // Breakfast bread swap (breakfast-portion rows).
   if (isBreakfast) { const d = defaultsIn(g, /^Breads$/)[0];
@@ -217,8 +225,9 @@ function editsFor(it, v) {
     if (!defaultsIn(g, new RegExp(`^${pr.group}$`)).some(m => m.name === pr.part)) throw new Error(`${it.name}: "${pr.part}" is not a default ${pr.group} part`);
     const a = pdfN(rows[0]), b = pdfN(rows[1]), n = minus(a, b), lbl = cfg.partLabels[pr.part] ?? pr.part;
     const tname = pr.group === "Proteins" ? "Protein" : "Toppings";
+    const pm = defaultsIn(g, new RegExp(`^${pr.group}$`)).find(m => m.name === pr.part);
     tab(tname).parts.push(part(lbl, n, `exact: Panera PDF "${rows[0]}" ${a.calories} - "${rows[1]}" ${b.calories}`, { kind: "default", exact: true,
-      light: { n: half(n), how: "calculated: half of Regular (Panera prints no Light number)" } }));
+      light: { n: half(n), how: "calculated: half of Regular (Panera prints no Light number)" }, extra: extraOf(pm, n) }));
     checks.pairs.push({ item: it.name, size: v.label, part: lbl, card: v.n.calories, pdfWith: a.calories, cardMinusPart: round2(v.n.calories - n.calories), pdfWithout: b.calories,
       result: compareCalories(round2(v.n.calories - n.calories), b.calories) }); }
   // Bagel spreads (add-ons).
@@ -234,7 +243,7 @@ function editsFor(it, v) {
       else if (!m.isDefault) tab("Syrups").parts.push(part(`${m.name} (1 pump)`, one, `Panera PDF "${row}" ${one.calories} cal`, { kind: "add-on" })); }
     for (const m of optionsIn(g, /^Foams & Whipped Cream$/)) { const row = C.foams[m.name]; if (!row) continue;
       const n = pdfN(row), from = `Panera PDF "${row}" ${n.calories} cal (3 swirls)`;
-      tab("Foam").parts.push(part(m.name, n, from, m.isDefault ? { kind: "default", estimated: true } : { kind: "add-on" })); }
+      tab("Foam").parts.push(part(m.name, n, from, m.isDefault ? { kind: "default", estimated: true, extra: extraOf(m, n) } : { kind: "add-on", extra: extraOf(m, n) })); }
     const espresso = g.some(x => /Espresso/.test(x.name)), sweet = g.some(x => x.name === "Sweeteners"), milk = g.some(x => x.name === "Milk");
     for (const [mod, [row, lbl]] of Object.entries(C.addIns)) {
       if (mod === "Espresso Shot" ? !espresso : mod === "Half & Half" ? (!sweet || milk) : !optionsIn(g, /^Sweeteners$/).some(m => m.name === mod)) continue;
@@ -248,9 +257,9 @@ function editsFor(it, v) {
       const tname = /Egg/.test(m.name) ? "Egg" : "Protein", lbl = cfg.partLabels[m.name] ?? m.name;
       if (A.list[m.name]) { const r = archive.rows[A.list[m.name]];
         const n = scale(Object.fromEntries(NUTRIENTS.map(x => [x, known(r[x]) ? r[x] : null])), 0.5 * k);
-        tab(tname).parts.push(part(lbl, n, `estimated: half of Panera's June 2021 guide "${A.list[m.name]}" ${r.calories} cal (archived)${kNote}`, { kind: "default", estimated: true, mod: m.name, note: A.note })); }
+        tab(tname).parts.push(part(lbl, n, `estimated: half of Panera's June 2021 guide "${A.list[m.name]}" ${r.calories} cal (archived)${kNote}`, { kind: "default", estimated: true, mod: m.name, note: A.note, extra: extraOf(m, n, true) })); }
       else if (A.current[m.name]) { const row = A.current[m.name], n = scale(pdfN(row), k);
-        tab(tname).parts.push(part(lbl, n, `Panera PDF "${row}" ${pdfN(row).calories} cal${kNote}`, { kind: "default", estimated: true, mod: m.name })); } } }
+        tab(tname).parts.push(part(lbl, n, `Panera PDF "${row}" ${pdfN(row).calories} cal${kNote}`, { kind: "default", estimated: true, mod: m.name, extra: extraOf(m, n) })); } } }
   // Side (choice, none picked: Panera's card is the entrée alone).
   if (it.sides && !/Group|Tote|Gallon/.test(v.label)) { const t = tab("Side", { choice: true });
     for (const s of sideItems) { const sv = verOf(s); t.parts.push(part(s.name, sv.n, `${sv.from} (its own card)`, { kind: "choice", picked: false })); } }
@@ -284,26 +293,27 @@ const menuItems = [], ingredientRecords = [], recById = new Map(), entries = [],
 let editItems = 0;
 function record(tab, p) {
   const byCount = {};
-  if (p.kind === "default") { byCount[0] = D(scale(p.n, -1)); if (p.light) byCount[0.5] = D(minus(p.light.n, p.n)); }
+  if (p.kind === "default") { byCount[0] = D(scale(p.n, -1)); if (p.light) byCount[0.5] = D(minus(p.light.n, p.n)); if (p.extra) byCount[2] = D(minus(p.extra.n, p.n)); }
   else if (p.kind === "choice") { if (p.picked) byCount[0] = D(scale(p.n, -1)); else byCount[1] = D(p.n); }
-  else byCount[1] = D(p.n);
+  else { byCount[1] = D(p.n); if (p.extra) byCount[2] = D(p.extra.n); }
   const trial = { level: "L1", calories: `${p.from}: ${round2(p.n.calories)} cal`, ...(p.light ? { light: `${p.light.how}: ${round2(p.light.n.calories)} cal` } : {}),
-    removal: p.kind === "default" || p.picked ? (p.exact ? "exact" : "Estimated") : undefined };
-  const body = { name: p.label, categories: [tab.name], nutrition: D(p.n), maxQuantity: 1, nutritionDeltaByCount: byCount, source: { trial } };
+    removal: p.kind === "default" || p.picked ? (p.exact ? "exact" : "Estimated") : undefined,
+    ...(p.extra ? { extra: `${p.extra.how}: ${round2(p.extra.n.calories)} cal` } : {}) };
+  const body = { name: p.label, categories: [tab.name], nutrition: D(p.n), maxQuantity: byCount[2] ? 2 : 1, nutritionDeltaByCount: byCount, source: { trial } };
   const id = `${cfg.id}--${slug(tab.name)}-${slug(p.label)}-${createHash("sha256").update(JSON.stringify(body)).digest("hex").slice(0, 8)}`;
   if (!recById.has(id)) { const rec = { id, ...body, defaultOrder: ingredientRecords.length }; ingredientRecords.push(rec); recById.set(id, rec);
     entries.push({ id, kind: "ingredient", keys: [`ingredient:${slug(tab.name)}:${p.code}:${id.slice(-8)}`] }); }
   return id;
 }
 function customization(tabs) {
-  const out = [], defaults = [], estimated = [];
+  const out = [], defaults = [], estimated = [], estimatedExtra = [];
   for (const t of tabs) {
     const ruleId = `${cfg.id}-edits-${slug(t.name)}${t.choice ? "-choice" : ""}`;
     editRules[ruleId] = t.choice ? { maxQuantity: 1, allowNone: true } : { maxQuantity: 30, allowNone: true };
-    const ids = t.parts.map(p => { const id = record(t, p); if (p.kind === "default" || p.picked) defaults.push(id); if ((p.kind === "default" || p.picked) && !p.exact) estimated.push(id); return id; });
+    const ids = t.parts.map(p => { const id = record(t, p); if (p.kind === "default" || p.picked) defaults.push(id); if ((p.kind === "default" || p.picked) && !p.exact) estimated.push(id); if (p.extra?.estimated) estimatedExtra.push(id); return id; });
     out.push({ name: t.name, id: ruleId, ingredients: ids, allowNone: true });
   }
-  return { customization: { ingredientCategories: out }, defaults, estimated };
+  return { customization: { ingredientCategories: out }, defaults, estimated, estimatedExtra };
 }
 const ESTIMATE_NOTE = "Estimated: Panera prints this item's total and the part's own row (for some proteins, its archived June 2021 guide); the part is taken off that total.";
 const idOf = new Map(), vidOf = new Map();
@@ -325,17 +335,17 @@ for (const it of items) {
     rec.defaultVariantId = vid(first);
   } else if (first.estimated.length) { rec.nutritionEstimated = true; rec.estimateNote = first.estimated[0]; }
   const per = it.versions.map(v => ({ v, c: v.tabs.length ? customization(v.tabs) : null }));
-  const est = new Set();
+  const est = new Set(), estUp = new Set();
   if (per.some(x => x.c)) {
     editItems++;
     if (multi) { rec.customizationByVariantId = {}; rec.ingredientsByVariantId = {};
       for (const { v, c } of per) { rec.customizationByVariantId[vid(v)] = c?.customization ?? { ingredientCategories: [] }; rec.ingredientsByVariantId[vid(v)] = c?.defaults ?? []; } }
-    for (const { c } of per) for (const id of c?.estimated ?? []) est.add(id);
+    for (const { c } of per) { for (const id of c?.estimated ?? []) est.add(id); for (const id of c?.estimatedExtra ?? []) estUp.add(id); }
     const c0 = per.find(x => x.v === first).c;
     if (c0) { rec.customization = c0.customization; if (c0.defaults.length) rec.ingredients = c0.defaults; }
     else if (multi) rec.customization = { ingredientCategories: [] };
   }
-  if (est.size) rec.estimate = { whenReducedIds: [...est], note: ESTIMATE_NOTE };
+  if (est.size || estUp.size) rec.estimate = { ...(est.size ? { whenReducedIds: [...est] } : {}), ...(estUp.size ? { whenIncreasedIds: [...estUp] } : {}), note: ESTIMATE_NOTE };
   for (const x of per) x.v.defaultIds = x.c?.defaults ?? [];
   menuItems.push(rec);
   resultItems.push({ name: it.name, category: it.category,
@@ -551,6 +561,11 @@ const builtIn = [];
         sum += (o.variantId ? t.variants.find(v => v.id === o.variantId).nutrition : t.nutrition).calories; } }
     if (round2(sum) !== r.nutrition.calories) builtIn.push(`${r.name}: card ${r.nutrition.calories} vs picker ${round2(sum)}`); } }
 builtIn.push(...portionErrors(ingredientRecords, () => null));
+// Extra = 2 x Regular on every record that offers it (default: +1 part; add-on: 2 parts).
+let extraRecords = 0;
+for (const g of ingredientRecords) { const d = g.nutritionDeltaByCount; if (!d[2]) continue; extraRecords++;
+  const reg = g.nutrition.calories, want = d[0] ? reg : 2 * reg;
+  if (Math.abs(d[2].calories - want) > 0.011) builtIn.push(`${g.id}: Extra ${d[2].calories} is not 2 x Regular ${reg}`); }
 if (menuItems.some(i => [i.name, ...(i.variants ?? []).map(v => v.label)].some(n => ICE.test(n))) || ingredientRecords.some(g => ICE.test(g.name))) builtIn.push("an ice option was emitted");
 // Card = picker for every item: the default build adds nothing to Panera's card, and removals never take more than the card.
 for (const it of items) for (const v of it.versions) { const rem = v.defaultIds.reduce((a, id) => a + recById.get(id).nutrition.calories, 0);
@@ -589,7 +604,7 @@ const gaps = [
   { name: "Sauces and dressings", reasons: ["removal Estimated from Panera's sandwich-portion and half/whole dressing rows; Light is half of Regular (calculated); half sandwiches use half the sandwich portion (calculated)"], level: 1 },
   { name: "Lunch sandwich breads", reasons: ["Panera's bread rows are 2 oz or breakfast portions, not the amount on a lunch sandwich, so lunch bread swaps are not offered"], level: 2 },
   { name: "Proteins and eggs", reasons: [cfg.archiveParts.why, ...Object.entries(cfg.archiveParts.leftOut).map(([k, w]) => `not removable: ${k} (${w})`)], level: 1 },
-  { name: "Extra", reasons: ["Panera offers Extra on most parts but prints no Extra number, and its own price-and-nutrition endpoint returns the unchanged card for Extra (price changes, nutrition does not; evidence/extra-check-2026-12-09.json), so Extra is not offered"], level: 2 },
+  { name: "Extra", reasons: [cfg.extra.rule, `not offered on free parts (sauces, dressings, spreads, milk, free toppings and veggies): ${cfg.extra.free}`, `not offered where Panera prints no Regular number to double (cheeses, most paid veggies and toppings)`], level: 1 },
   { name: "Milk swaps", reasons: ["Panera prints no milk panel (only an almondmilk substitution row), so milk swaps are not offered"], level: 2 },
   { name: "Eggs", reasons: ["Panera prints one scrambled egg (90) and an egg-white portion, but not how many eggs each sandwich holds, so eggs are not editable"], level: 2 },
 ];

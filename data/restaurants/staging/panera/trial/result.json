@@ -1,6 +1,6 @@
 {
   "restaurant": "panera",
-  "generatedAt": "2026-12-09T18:40:24.889Z",
+  "generatedAt": "2026-12-09T19:45:59.366Z",
   "evidenceRetrievedAt": {
     "ordering": "2026-12-08T22:48:03.195Z",
     "catering": "2026-12-08T22:49:45.280Z",
@@ -31,7 +31,7 @@
     "items": 251,
     "bundles": 140,
     "sizes": 382,
-    "ingredientRecords": 195,
+    "ingredientRecords": 200,
     "itemsWithEdits": 121,
     "removals": {
       "exact": 28,

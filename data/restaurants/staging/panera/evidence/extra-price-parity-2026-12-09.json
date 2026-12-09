@@ -1,0 +1,91 @@
+{
+  "what": "Per modifier group, every option that has an Extra variant in Panera ordering data for cafe 500000: on items without the part, is adding it as Extra exactly 2 x adding it as Regular? On items with it, is Extra paid? Free = Regular and Extra both $0.",
+  "source": "evidence/ordering-500000.json (customizations, variants[].displayPrice)",
+  "computedAt": "2026-12-09",
+  "groups": {
+    "Toppings": {
+      "extraOptions": 2352,
+      "paidAddsTwiceRegular": 798,
+      "paidAddsOther": 0,
+      "paidOnDefault": 163,
+      "free": 1391
+    },
+    "Foams & Whipped Cream": {
+      "extraOptions": 129,
+      "paidAddsTwiceRegular": 35,
+      "paidAddsOther": 0,
+      "paidOnDefault": 8,
+      "free": 86
+    },
+    "Milk": {
+      "extraOptions": 36,
+      "paidAddsTwiceRegular": 0,
+      "paidAddsOther": 0,
+      "paidOnDefault": 0,
+      "free": 36
+    },
+    "Eggs": {
+      "extraOptions": 30,
+      "paidAddsTwiceRegular": 15,
+      "paidAddsOther": 0,
+      "paidOnDefault": 15,
+      "free": 0
+    },
+    "Cheeses": {
+      "extraOptions": 683,
+      "paidAddsTwiceRegular": 572,
+      "paidAddsOther": 0,
+      "paidOnDefault": 111,
+      "free": 0
+    },
+    "Proteins": {
+      "extraOptions": 1047,
+      "paidAddsTwiceRegular": 927,
+      "paidAddsOther": 0,
+      "paidOnDefault": 120,
+      "free": 0
+    },
+    "Sauces": {
+      "extraOptions": 75,
+      "paidAddsTwiceRegular": 0,
+      "paidAddsOther": 0,
+      "paidOnDefault": 0,
+      "free": 75
+    },
+    "Condiments": {
+      "extraOptions": 975,
+      "paidAddsTwiceRegular": 62,
+      "paidAddsOther": 0,
+      "paidOnDefault": 3,
+      "free": 910
+    },
+    "Spreads": {
+      "extraOptions": 12,
+      "paidAddsTwiceRegular": 0,
+      "paidAddsOther": 0,
+      "paidOnDefault": 0,
+      "free": 12
+    },
+    "Beverages": {
+      "extraOptions": 4,
+      "paidAddsTwiceRegular": 0,
+      "paidAddsOther": 0,
+      "paidOnDefault": 2,
+      "free": 2
+    },
+    "Veggies": {
+      "extraOptions": 510,
+      "paidAddsTwiceRegular": 134,
+      "paidAddsOther": 0,
+      "paidOnDefault": 19,
+      "free": 357
+    },
+    "Dressings": {
+      "extraOptions": 561,
+      "paidAddsTwiceRegular": 0,
+      "paidAddsOther": 0,
+      "paidOnDefault": 0,
+      "free": 561
+    }
+  }
+}
