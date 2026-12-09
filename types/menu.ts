@@ -115,6 +115,8 @@ export type MenuItemEstimate = {
   // Taking any of these ingredients below their default makes it an estimate (a removal priced from a part whose amount
   // on the item is not printed; adding a serving is the restaurant's own number and stays exact).
   whenReducedIds?: string[];
+  // Raising any of these above their default makes it an estimate (an Extra calculated from a part that is itself estimated).
+  whenIncreasedIds?: string[];
   minToppings?: number;
   toppingTab?: string;
   note: string;

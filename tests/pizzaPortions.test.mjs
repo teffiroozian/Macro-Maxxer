@@ -54,6 +54,9 @@ test("estimated: specialty once edited, custom from 3 toppings, specialty off Ha
   const ht = variant(zz, 'Hand Tossed · Large 14"'), ny = variant(zz, 'New York Style · Large 14"');
   assert.equal(estimateFor(zz, ht, { edited: false, toppings: 9 }).estimated, false, "as Domino's built it, the printed total is exact");
   assert.equal(estimateFor(zz, ht, { edited: true, toppings: 8 }).estimated, true);
+  const up = { estimate: { whenIncreasedIds: ["x"], note: "n" } };
+  assert.equal(estimateFor(up, undefined, { edited: true, toppings: 0, increasedIds: ["x"] }).estimated, true, "raising a listed part makes it an estimate");
+  assert.equal(estimateFor(up, undefined, { edited: true, toppings: 0, reducedIds: ["x"] }).estimated, false);
   assert.match(estimateFor(zz, ht, { edited: true, toppings: 8 }).note, /our estimate/);
   assert.equal(estimateFor(zz, ny, { edited: false, toppings: 9 }).estimated, true, "other crusts are calculated");
 

@@ -71,6 +71,22 @@ test("proteins and eggs: archived 2021 protein portions and today's egg rows, al
   for (const g of [steak, egg]) assert.ok(s.estimate?.whenReducedIds?.includes(g.id), `${g.label} removal is Estimated`);
 });
 
+test("Extra = 2 x Regular on paid parts (Panera prices Extra as one more Regular portion); none on free sauces or dressings", () => {
+  const f = byName("Fuji Apple Chicken Salad"), vid = vidOf(f, "Whole"), { ing, conf } = setup(f, vid);
+  const card = conf({}).nutrition.calories, pecans = ing.find((g) => g.label === "Pecans");
+  assert.equal(conf({ [pecans.id]: 2 }).nutrition.calories, card + 110, "Extra pecans add one more 110-cal portion");
+  const dressing = ing.find((g) => g.label === "White Balsamic Apple Vinaigrette" && g.defaultCount > 0);
+  assert.notEqual(dressing.maxQuantity, 2, "dressings are free at Panera: no Extra");
+  const s = byName("Steak & Wake"), st = setup(s), steak = st.ing.find((g) => g.label === "Steak");
+  assert.equal(st.conf({ [steak.id]: 2 }).nutrition.calories, st.conf({}).nutrition.calories + 70);
+  assert.ok(s.estimate?.whenIncreasedIds?.includes(steak.id), "Extra on a 2021 protein is Estimated");
+  assert.ok(!(f.estimate?.whenIncreasedIds ?? []).includes(pecans.id), "Extra pecans are calculated from an exact part");
+  for (const g of menu.ingredients.filter((x) => x.nutritionDeltaByCount?.[2])) {
+    const d = g.nutritionDeltaByCount, want = d[0] ? g.nutrition.calories : 2 * g.nutrition.calories;
+    assert.ok(Math.abs(d[2].calories - want) < 0.02, `${g.id}: Extra is 2 x Regular`);
+  }
+});
+
 test("2-liters: PepsiCo's own 2-liter label (shared drinks reference), 12 fl oz serving plus the whole bottle", () => {
   const p = byName("Pepsi 2-Liter");
   assert.deepEqual(p.variants.map((v) => v.label), ["12 fl oz serving", "Whole bottle (2 L)"]);

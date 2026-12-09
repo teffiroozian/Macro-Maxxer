@@ -881,6 +881,7 @@ export default function ItemRouteModal({
         return estimateFor(item, selectedVariant, {
             edited: resets.length > 0,
             reducedIds: resets.filter((r) => (ingredientCounts[r.id] ?? r.count) < r.count).map((r) => r.id),
+            increasedIds: resets.filter((r) => (ingredientCounts[r.id] ?? r.count) > r.count).map((r) => r.id),
             toppings: countToppings(tabs, ingredientCounts, item.estimate?.toppingTab),
         });
     }, [addons, customizationRules, ingredientCounts, ingredients, item, menuItems, selectedVariant, selectedVariantId, variants]);
