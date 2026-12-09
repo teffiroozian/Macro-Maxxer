@@ -137,7 +137,7 @@ export default function NativeSavedPage() {
   };
 
   return (
-    <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+    <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <header className="sticky top-0 z-[var(--z-sticky)] bg-slate-50 pb-1.5 pt-[calc(var(--safe-area-top)+6px)] dark:bg-app-background">
         <h1 className={searching ? "sr-only" : "float-left flex h-[52px] items-center px-5 font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]"}>Saved</h1>
         {searching ? (

@@ -82,7 +82,7 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
             </div>
           ) : null}
         </div>
-        <div className="overflow-y-auto px-5 pb-[34px] pt-1.5">
+        <div className="overflow-y-auto px-5 pb-[max(34px,calc(var(--safe-area-bottom)+16px))] pt-1.5">
           <div className="rounded-[20px] px-4 pb-4 pt-[14px] shadow-[0_0_0_1.5px_#0f172a]">
             <div className="flex justify-between text-[13px] font-bold text-slate-900"><span>Serving size</span><span>{servingSize}</span></div>
             <div className="my-2 h-2 bg-slate-900" />

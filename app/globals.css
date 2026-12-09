@@ -971,6 +971,22 @@ html.capacitor-native .native-order-active:active {
 html.capacitor-native .native-nav-page {
     padding-bottom: var(--native-nav-clearance);
 }
+/* Tab pages scroll under the clock and battery: a frosted strip keeps them readable,
+   like a native scroll view under the status bar. Same color as the page at rest. */
+html.capacitor-native .native-status-scrim::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: var(--safe-area-top);
+    z-index: var(--z-nav);
+    pointer-events: none;
+    background: rgb(248 250 252 / .82);
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+    backdrop-filter: blur(18px) saturate(180%);
+}
+html.capacitor-native.dark .native-status-scrim::before {
+    background: rgb(2 6 23 / .82);
+}
 html.capacitor-native .native-sticky-action > div {
     max-height: calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-clearance));
 }

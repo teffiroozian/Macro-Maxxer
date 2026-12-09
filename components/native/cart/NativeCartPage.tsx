@@ -125,7 +125,7 @@ export default function NativeCartPage() {
 
   return (
     <>
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+      <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <header className="flex items-center gap-2.5 px-5 pt-1.5">
           <div className="min-w-0 flex-1">
             <h1 className="font-heading text-[28px] font-bold leading-9 tracking-[-0.02em]">Your Order</h1>

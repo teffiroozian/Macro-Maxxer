@@ -98,7 +98,7 @@ export default function NativeProfilePage() {
   const sortLabel = DEFAULT_SORT_CHOICES.find((c) => c.value === prefs.defaultSort)?.label ?? "Highest protein";
 
   return (
-    <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-[100px] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+    <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pb-[100px] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <header className="px-5 pt-1.5">
         <h1 className="font-heading text-[28px] font-bold leading-9 tracking-[-0.02em]">Profile</h1>
         <p className={`mt-0.5 min-h-5 text-[15px] leading-5 ${muted}`}>{ready ? since : ""}</p>

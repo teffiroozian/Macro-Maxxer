@@ -162,7 +162,7 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
   const browse = clearAndBrowse;
 
   return (
-    <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+    <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <div className="sticky top-0 z-[var(--z-sticky)] bg-slate-50 pb-2 pt-[calc(var(--safe-area-top)+6px)] dark:bg-app-background">
         <h1 className={state.isEmptyQuery ? "px-5 py-2.5 font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]" : "sr-only"}>Search</h1>
         <div className="flex items-center px-[18px] pt-1.5">
