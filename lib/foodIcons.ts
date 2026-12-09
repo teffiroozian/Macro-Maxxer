@@ -178,6 +178,10 @@ const RULES: Rule[] = [
   ["toffee", /toffee|heath|butterfinger/],
   ["nuts", /pepita|\bnuts?\b|granola|pecan|walnut|almond|peanut|cashew/],
   ["sugar-packet", /\bsugar\b/],
+  // Panera breads, bagels and coffee add-ins (last, so earlier rules keep their matches).
+  ["bun", /\bbagel\b|^(artisan ciabatta|classic white loaf|country rustic sourdough|french baguette)$/],
+  ["coffee", /espresso shot/],
+  ["whipped-cream", /cold foam/],
 ];
 
 export function normalizeFoodName(name: string): string {

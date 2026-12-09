@@ -41,7 +41,6 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
       : MCDONALDS_GENERATED_RUNTIME_MENU;
   },
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
-  panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,
   starbucks: async () => {
     const { STARBUCKS_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter");

@@ -108,6 +108,15 @@
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "panera": {
+      "path": "/restaurants/panera/brand/logo.svg",
+      "sourcePath": "/restaurants/panera/brand/logo-source.svg",
+      "sourceUrl": "https://www.panerabread.com/en-us/home.html",
+      "sourceLocator": "Header logo on panerabread.com (panera-bread-logo-no-mother-bread.svg, inline in the site header); saved by hand from the page because the site blocks scripted downloads",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

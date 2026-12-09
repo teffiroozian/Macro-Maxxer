@@ -14,7 +14,6 @@ import {
 } from "@/lib/restaurantBuilders/chipotle/legacyCompatibility";
 import { MCDONALDS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
 import pandaMenu from "@/data/restaurants/panda.json";
-import paneraMenu from "@/data/restaurants/panera.json";
 import type { CartCustomization, CartItem, CartSelectionOption } from "@/types/cart";
 import type { IngredientItem, ItemImagePresentation, ItemVariant, MenuItem, RestaurantMenu } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -37,7 +36,6 @@ const restaurantMenusById: Record<string, RestaurantMenu> = {
   chipotle: CHIPOTLE_GENERATED_RUNTIME_MENU,
   mcdonalds: MCDONALDS_GENERATED_RUNTIME_MENU,
   panda: pandaMenu as RestaurantMenu,
-  panera: paneraMenu as RestaurantMenu,
   starbucks: STARBUCKS_GENERATED_RUNTIME_MENU,
 };
 

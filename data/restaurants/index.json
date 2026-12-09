@@ -24,15 +24,6 @@
     "lastUpdated": "2026-08-31"
   },
   {
-    "id": "panera",
-    "name": "Panera Bread",
-    "logo": "/restaurants/panera/logo.jpeg",
-    "cover": "/restaurants/panera/cover.jpeg",
-    "menuFile": "panera.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
-  },
-  {
     "id": "mcdonalds",
     "name": "McDonald's",
     "logo": "/restaurants/mcdonalds/logo.png",
