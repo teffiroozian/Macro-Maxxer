@@ -42,7 +42,7 @@ export default function MenuControlsBar({ count, total, noun = "items", sort, ac
 export function MenuModeToggle({ mode, onChange }: { mode: "menu" | "ingredients"; onChange: (mode: "menu" | "ingredients") => void }) {
   const tab = (value: "menu" | "ingredients", label: string) => (
     <button type="button" role="tab" aria-selected={mode === value} onClick={() => onChange(value)}
-      className={`h-[34px] cursor-pointer rounded-full px-3.5 text-[13.5px] font-bold focus-ring ${mode === value ? "bg-accent-strong text-white dark:bg-accent dark:text-slate-950" : "text-slate-600 dark:text-slate-300"}`}>{label}</button>
+      className={`h-[34px] cursor-pointer rounded-full px-3.5 text-[13.5px] font-bold focus-ring ${mode === value ? "bg-accent-strong text-white dark:bg-accent-strong dark:text-white" : "text-slate-600 dark:text-slate-300"}`}>{label}</button>
   );
   return (
     <div role="tablist" aria-label="Show" className="flex shrink-0 rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">

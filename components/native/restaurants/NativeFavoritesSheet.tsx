@@ -71,7 +71,7 @@ export default function NativeFavoritesSheet({ mode, favorites, others, onMode, 
                   {others.map((restaurant, index) => (
                     <li key={restaurant.id} className={index ? "border-t border-slate-200 dark:border-divider" : ""}>
                       <button type="button" onClick={() => onToggle(restaurant.id)} aria-label={`Add ${restaurant.name} to favorites`} className="flex h-14 w-full cursor-pointer items-center px-1.5 text-left active:bg-slate-50 dark:active:bg-surface-hover focus-ring">
-                        <span className="flex size-11 shrink-0 items-center justify-center"><span className="flex size-6 items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent dark:text-slate-950"><Plus size={14} strokeWidth={3.4} aria-hidden="true" /></span></span>
+                        <span className="flex size-11 shrink-0 items-center justify-center"><span className="flex size-6 items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent-strong dark:text-white"><Plus size={14} strokeWidth={3.4} aria-hidden="true" /></span></span>
                         <NativeRestaurantLogo src={restaurant.logo} size={40} />
                         <span className="min-w-0 flex-1 truncate px-3 text-base font-semibold">{restaurant.name}</span>
                       </button>

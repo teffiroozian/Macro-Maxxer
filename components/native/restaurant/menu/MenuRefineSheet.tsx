@@ -195,7 +195,7 @@ function Categories({ menu, filters, onChange }: { menu: RestaurantMenu; filters
             <li key={category.id} className="relative overflow-hidden border-t border-slate-100 first:border-t-0 dark:border-divider">
               <SwipeOnly label={category.label} onOnly={() => only(category.id)}>
               <button type="button" role="checkbox" aria-checked={state === "some" ? "mixed" : state === "all"} onClick={() => onChange(toggleCategoryMembership(filters, selected, category.id, state))} className="flex h-12 w-full cursor-pointer items-center gap-3 bg-[var(--sheet-row-bg,transparent)] text-left focus-ring">
-                <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent dark:text-slate-950" : state === "some" ? "bg-accent-soft text-accent-strong shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
+                <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent-strong dark:text-white" : state === "some" ? "bg-accent-soft text-accent-strong shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
                   {state === "all" ? <Check size={14} strokeWidth={3.4} /> : state === "some" ? <Minus size={14} strokeWidth={3.4} /> : null}
                 </span>
                 <span className="min-w-0 flex-1 truncate text-base font-medium">{category.label}</span>

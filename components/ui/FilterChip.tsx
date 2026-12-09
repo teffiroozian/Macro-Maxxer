@@ -17,7 +17,7 @@ export function filterChipClassName({
   return [
     baseClassName,
     active
-      ? "border-accent bg-accent text-white dark:text-slate-950 hover:bg-accent-strong active:bg-accent-strong focus-visible:outline-accent-strong"
+      ? "border-accent bg-accent text-white dark:text-white hover:bg-accent-strong active:bg-accent-strong focus-visible:outline-accent-strong"
       : "border-black/20 dark:border-control bg-white dark:bg-surface-card text-black/80 dark:text-slate-200 hover:bg-black/5 dark:hover:bg-surface-hover",
     className,
   ]

@@ -70,36 +70,44 @@ struct GlassTabBarState {
     var frame: CGRect
 }
 
+// The four tabs are a real UITabBar, so they get everything iOS tab bars do:
+// Liquid Glass, the lens that follows your finger when you hold and slide
+// across the tabs, and instant selection. Icons only, no labels. The Order
+// bag is its own glass circle beside it.
 @available(iOS 26.0, *)
-final class GlassTabBar: UIView {
+final class GlassTabBar: UIView, UITabBarDelegate {
     var onTap: ((String) -> Void)?
 
     private struct Tab {
         let id: String
         let label: String
         let symbol: String
+        let selectedSymbol: String
     }
 
     private let tabs = [
-        Tab(id: "home", label: "Home", symbol: "house"),
-        Tab(id: "search", label: "Restaurants", symbol: "storefront"),
-        Tab(id: "saved", label: "Saved", symbol: "bookmark"),
-        Tab(id: "profile", label: "Profile", symbol: "person.crop.circle"),
+        Tab(id: "home", label: "Home", symbol: "house", selectedSymbol: "house.fill"),
+        Tab(id: "search", label: "Restaurants", symbol: "fork.knife", selectedSymbol: "fork.knife"),
+        Tab(id: "saved", label: "Saved", symbol: "bookmark", selectedSymbol: "bookmark.fill"),
+        Tab(id: "profile", label: "Profile", symbol: "person.crop.circle", selectedSymbol: "person.crop.circle.fill"),
     ]
+    // The app's green: emerald 700 in light, emerald 500 in dark.
     private let green = UIColor { traits in
         traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.20, green: 0.83, blue: 0.60, alpha: 1)
+            ? UIColor(red: 0.063, green: 0.725, blue: 0.506, alpha: 1)
             : UIColor(red: 0.016, green: 0.47, blue: 0.34, alpha: 1)
     }
 
-    private let container = UIVisualEffectView(effect: UIGlassContainerEffect())
-    private let tabsGlass = UIVisualEffectView()
+    private let tabBar = UITabBar()
+    private var items: [UITabBarItem] = []
     private let orderGlass = UIVisualEffectView()
-    private let lens = UIView()
-    private var tabButtons: [UIButton] = []
     private let orderButton = UIButton(type: .custom)
     private let badgeLabel = UILabel()
     private var state = GlassTabBarState(visible: false, active: "", badge: 0, dark: false, frame: .zero)
+    // What the bar shows right now. A tap sets it at once, so the icon turns
+    // green on touch instead of after the page has changed.
+    private var shownActive = ""
+    private var tappedAt: Date?
     private var hasLaidOut = false
 
     override init(frame: CGRect) {
@@ -108,49 +116,63 @@ final class GlassTabBar: UIView {
         isHidden = true
         alpha = 0
 
-        addSubview(container)
-        container.contentView.addSubview(tabsGlass)
-        container.contentView.addSubview(orderGlass)
-
-        let tabsEffect = UIGlassEffect()
-        tabsEffect.isInteractive = true
-        tabsGlass.effect = tabsEffect
-        tabsGlass.clipsToBounds = true
-
-        lens.isUserInteractionEnabled = false
-        tabsGlass.contentView.addSubview(lens)
-
-        for tab in tabs {
-            let button = UIButton(type: .custom)
-            button.accessibilityLabel = tab.label
-            button.accessibilityIdentifier = "tab-\(tab.id)"
-            button.addAction(UIAction { [weak self] _ in self?.onTap?(tab.id) }, for: .touchUpInside)
-            tabsGlass.contentView.addSubview(button)
-            tabButtons.append(button)
+        items = tabs.enumerated().map { index, tab in
+            let config = UIImage.SymbolConfiguration(pointSize: 22, weight: .medium)
+            let item = UITabBarItem(
+                title: nil,
+                image: UIImage(systemName: tab.symbol, withConfiguration: config),
+                selectedImage: UIImage(systemName: tab.selectedSymbol, withConfiguration: config)
+            )
+            item.tag = index
+            item.accessibilityLabel = tab.label
+            item.accessibilityIdentifier = "tab-\(tab.id)"
+            return item
         }
+        tabBar.items = items
+        tabBar.delegate = self
+        tabBar.tintColor = green
+        tabBar.unselectedItemTintColor = .label
+        addSubview(tabBar)
 
+        let orderEffect = UIGlassEffect()
+        orderEffect.isInteractive = true
+        orderGlass.effect = orderEffect
         orderGlass.clipsToBounds = true
+        orderGlass.cornerConfiguration = .capsule()
         orderButton.accessibilityIdentifier = "tab-order"
-        orderButton.addAction(UIAction { [weak self] _ in self?.onTap?("order") }, for: .touchUpInside)
+        orderButton.addAction(UIAction { [weak self] _ in self?.select("order") }, for: .touchUpInside)
         orderGlass.contentView.addSubview(orderButton)
+        addSubview(orderGlass)
 
         badgeLabel.font = .systemFont(ofSize: 11, weight: .bold)
         badgeLabel.textColor = .white
         badgeLabel.textAlignment = .center
-        badgeLabel.backgroundColor = green
         badgeLabel.layer.cornerRadius = 9
         badgeLabel.layer.masksToBounds = true
         badgeLabel.isUserInteractionEnabled = false
-        orderGlass.contentView.addSubview(badgeLabel)
+        addSubview(badgeLabel)
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
 
-    // Only the glass shapes take touches; everything else falls to the web view.
+    // Only the bar and the bag take touches; everything else falls to the web view.
     override func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
         guard !isHidden, alpha > 0.01 else { return nil }
         let hit = super.hitTest(point, with: event)
-        return hit === self || hit === container || hit === container.contentView ? nil : hit
+        return hit === self ? nil : hit
+    }
+
+    func tabBar(_ tabBar: UITabBar, didSelect item: UITabBarItem) {
+        select(tabs[item.tag].id)
+    }
+
+    private func select(_ id: String) {
+        tappedAt = Date()
+        if shownActive != id {
+            shownActive = id
+            configure(animated: true)
+        }
+        onTap?(id)
     }
 
     func apply(_ next: GlassTabBarState) {
@@ -158,8 +180,18 @@ final class GlassTabBar: UIView {
         state = next
         overrideUserInterfaceStyle = next.dark ? .dark : .light
 
-        configureButtons()
+        // Right after a tap the page may still report the old tab for a
+        // moment. Keep the tapped one until the page catches up.
+        let recentlyTapped = tappedAt.map { Date().timeIntervalSince($0) < 0.8 } ?? false
+        if !recentlyTapped || next.active == shownActive {
+            tappedAt = next.active == shownActive ? nil : tappedAt
+            if shownActive != next.active {
+                shownActive = next.active
+            }
+        }
+        configure(animated: hasLaidOut)
         setNeedsLayout()
+        layoutIfNeeded()
 
         if next.visible != previous.visible || !hasLaidOut {
             if next.visible { isHidden = false }
@@ -168,16 +200,6 @@ final class GlassTabBar: UIView {
             } completion: { _ in
                 if !self.state.visible { self.isHidden = true }
             }
-        }
-
-        let tabChanged = previous.active != next.active
-        if tabChanged && hasLaidOut {
-            UIView.animate(withDuration: 0.42, delay: 0, usingSpringWithDamping: 0.78, initialSpringVelocity: 0.4,
-                           options: [.beginFromCurrentState, .allowUserInteraction]) {
-                self.layoutIfNeeded()
-            }
-        } else {
-            layoutIfNeeded()
         }
 
         if next.badge > previous.badge && hasLaidOut && !UIAccessibility.isReduceMotionEnabled {
@@ -189,36 +211,26 @@ final class GlassTabBar: UIView {
         hasLaidOut = true
     }
 
-    private func configureButtons() {
-        for (index, tab) in tabs.enumerated() {
-            let selected = tab.id == state.active
-            var config = UIButton.Configuration.plain()
-            config.image = UIImage(systemName: selected ? "\(tab.symbol).fill" : tab.symbol)
-                ?? UIImage(systemName: tab.symbol)
-            config.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 19, weight: .medium)
-            config.imagePlacement = .top
-            config.imagePadding = 3
-            config.contentInsets = .zero
-            var title = AttributedString(tab.label)
-            title.font = .systemFont(ofSize: 10, weight: selected ? .semibold : .medium)
-            config.attributedTitle = title
-            config.titleLineBreakMode = .byTruncatingTail
-            config.baseForegroundColor = selected ? green : .label
-            tabButtons[index].configuration = config
-            tabButtons[index].accessibilityTraits = selected ? [.button, .selected] : .button
+    private func configure(animated: Bool) {
+        let index = tabs.firstIndex { $0.id == shownActive }
+        let item = index.map { items[$0] }
+        if tabBar.selectedItem !== item {
+            tabBar.selectedItem = item
         }
 
-        let orderActive = state.active == "order"
-        let orderEffect = UIGlassEffect()
-        orderEffect.isInteractive = true
-        orderEffect.tintColor = orderActive ? green : nil
-        orderGlass.effect = orderEffect
-
-        var orderConfig = UIButton.Configuration.plain()
-        orderConfig.image = UIImage(systemName: orderActive ? "bag.fill" : "bag")
-        orderConfig.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 21, weight: .medium)
-        orderConfig.baseForegroundColor = orderActive ? .white : .label
-        orderButton.configuration = orderConfig
+        let orderActive = shownActive == "order"
+        let update = {
+            var config = UIButton.Configuration.plain()
+            config.image = UIImage(systemName: orderActive ? "bag.fill" : "bag")
+            config.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 21, weight: .medium)
+            config.baseForegroundColor = orderActive ? self.green : .label
+            self.orderButton.configuration = config
+        }
+        if animated {
+            UIView.transition(with: orderButton, duration: 0.15, options: [.transitionCrossDissolve, .allowUserInteraction], animations: update)
+        } else {
+            update()
+        }
         orderButton.accessibilityLabel = state.badge > 0
             ? "Order, \(state.badge) item\(state.badge == 1 ? "" : "s")"
             : "Order"
@@ -233,38 +245,15 @@ final class GlassTabBar: UIView {
         super.layoutSubviews()
         let frame = state.frame
         guard frame.width > 0 else { return }
-        container.frame = frame
 
         let height = frame.height
         let gap: CGFloat = 10
         let tabsWidth = max(0, frame.width - height - gap)
-        tabsGlass.frame = CGRect(x: 0, y: 0, width: tabsWidth, height: height)
-        tabsGlass.cornerConfiguration = .capsule()
-        orderGlass.frame = CGRect(x: tabsWidth + gap, y: 0, width: height, height: height)
-        orderGlass.cornerConfiguration = .capsule()
-
-        let inset: CGFloat = 4
-        let slot = (tabsWidth - inset * 2) / CGFloat(tabs.count)
-        for (index, button) in tabButtons.enumerated() {
-            button.frame = CGRect(x: inset + slot * CGFloat(index), y: inset, width: slot, height: height - inset * 2)
-        }
-
-        if let activeIndex = tabs.firstIndex(where: { $0.id == state.active }) {
-            lens.alpha = 1
-            lens.frame = tabButtons[activeIndex].frame
-        } else {
-            lens.alpha = 0
-        }
-        lens.layer.cornerRadius = (height - inset * 2) / 2
-        lens.layer.cornerCurve = .continuous
-        lens.backgroundColor = UIColor { traits in
-            traits.userInterfaceStyle == .dark
-                ? UIColor.white.withAlphaComponent(0.12)
-                : UIColor(red: 0.47, green: 0.47, blue: 0.5, alpha: 0.14)
-        }
-
+        tabBar.frame = CGRect(x: frame.minX, y: frame.minY, width: tabsWidth, height: height)
+        orderGlass.frame = CGRect(x: frame.minX + tabsWidth + gap, y: frame.minY, width: height, height: height)
         orderButton.frame = orderGlass.bounds
+
         let badgeWidth = max(18, badgeLabel.intrinsicContentSize.width + 10)
-        badgeLabel.frame = CGRect(x: height - badgeWidth - 8, y: 8, width: badgeWidth, height: 18)
+        badgeLabel.frame = CGRect(x: orderGlass.frame.maxX - badgeWidth - 6, y: orderGlass.frame.minY + 6, width: badgeWidth, height: 18)
     }
 }

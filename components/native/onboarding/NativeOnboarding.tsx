@@ -20,14 +20,14 @@ const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIco
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN_SCORE, title: "Best Protein Score", detail: "Most protein for the calories", Icon: Zap },
 ];
 
-const primary = "flex h-14 w-full cursor-pointer items-center justify-center rounded-full bg-accent-strong text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(47,122,91,0.25)] active:opacity-90 focus-ring dark:bg-accent dark:text-slate-950";
+const primary = "flex h-14 w-full cursor-pointer items-center justify-center rounded-full bg-accent-strong text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(47,122,91,0.25)] active:opacity-90 focus-ring dark:bg-accent-strong dark:text-white";
 const quiet = "flex h-11 cursor-pointer items-center px-3 text-[15px] font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400";
 const heading = "font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]";
 
 function Dots({ on }: { on: number }) {
   return (
     <div className="mb-[18px] flex justify-center gap-1.5" aria-hidden="true">
-      {[0, 1, 2].map((i) => <span key={i} className={`h-1.5 rounded-full ${i === on ? "w-[18px] bg-accent-strong dark:bg-accent" : "w-1.5 bg-slate-300 dark:bg-slate-600"}`} />)}
+      {[0, 1, 2].map((i) => <span key={i} className={`h-1.5 rounded-full ${i === on ? "w-[18px] bg-accent-strong dark:bg-accent-strong" : "w-1.5 bg-slate-300 dark:bg-slate-600"}`} />)}
     </div>
   );
 }
@@ -148,7 +148,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
                     <NativeRestaurantLogo src={r.logo} size={46} />
                     <span className="line-clamp-2 text-center text-[13px] font-semibold leading-4">{r.name}</span>
                     {on ? (
-                      <span className="absolute right-2 top-2 flex size-[22px] items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent dark:text-slate-950">
+                      <span className="absolute right-2 top-2 flex size-[22px] items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent-strong dark:text-white">
                         <Check size={12} strokeWidth={3.5} aria-hidden="true" />
                       </span>
                     ) : null}

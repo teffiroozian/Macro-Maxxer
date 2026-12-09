@@ -17,7 +17,7 @@ export default function NativeRestaurantCard({ restaurant, favorite = false, onT
       >
         <NativeRestaurantLogo src={restaurant.logo} size={44} />
         <span className={`min-w-0 flex-1 truncate font-heading text-[15px] font-bold tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${onToggleFavorite ? "pr-11" : ""}`}>{restaurant.name}</span>
-        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent dark:text-slate-950" aria-hidden="true">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white dark:bg-accent-strong dark:text-white" aria-hidden="true">
           <ArrowRight className="size-4" strokeWidth={2.6} />
         </span>
       </Link>

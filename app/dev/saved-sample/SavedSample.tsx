@@ -68,7 +68,7 @@ export default function SavedSample({ menu }: { menu: Menu }) {
     <main className="native-nav-page mx-auto flex min-h-[var(--app-viewport-height)] max-w-md flex-col gap-3 bg-slate-50 px-5 pt-[calc(var(--safe-area-top)+24px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <h1 className="font-heading text-xl font-bold">Saved sample data</h1>
       <p className="text-base">Replaces the saved meals, saved items and order history in this browser.</p>
-      <button type="button" onClick={load} className={`${button} bg-accent-strong text-white dark:bg-accent dark:text-slate-950`}>Load sample data</button>
+      <button type="button" onClick={load} className={`${button} bg-accent-strong text-white dark:bg-accent-strong dark:text-white`}>Load sample data</button>
       <button type="button" onClick={clear} className={`${button} bg-slate-200 dark:bg-surface-hover`}>Clear it</button>
       <Link href="/saved" className={`${button} text-accent-strong`}>Open Saved</Link>
       <p role="status" className="text-base">{message}</p>

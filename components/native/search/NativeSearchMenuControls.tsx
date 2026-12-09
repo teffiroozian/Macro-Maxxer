@@ -45,7 +45,7 @@ export default function NativeSearchMenuControls({ ranking, layout, filterCount,
     <div className="flex items-center gap-1 pl-2 pr-2 pt-2">
       <button ref={filtersButtonRef} type="button" onClick={onOpenFilters} aria-label={filterCount ? `Filters, ${filterCount} active` : "Filters"} className={iconButton}>
         <SlidersHorizontal size={20} strokeWidth={2.2} aria-hidden="true" />
-        {filterCount ? <span aria-hidden="true" className="absolute right-0 top-0.5 flex size-[18px] items-center justify-center rounded-full bg-accent-strong text-[11px] font-bold text-white dark:bg-accent dark:text-slate-950">{filterCount}</span> : null}
+        {filterCount ? <span aria-hidden="true" className="absolute right-0 top-0.5 flex size-[18px] items-center justify-center rounded-full bg-accent-strong text-[11px] font-bold text-white dark:bg-accent-strong dark:text-white">{filterCount}</span> : null}
       </button>
       <div ref={rail} role="group" aria-label="Rank by" className="flex min-w-0 flex-1 gap-2 overflow-x-auto px-0.5 py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         <button type="button" aria-pressed={!ranking} onClick={() => onRanking(null)} className={pill(!ranking)}>Best match</button>

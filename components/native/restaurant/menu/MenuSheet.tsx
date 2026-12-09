@@ -23,7 +23,7 @@ export default function MenuSheet({ title, badge, action, disabled = false, onRe
     <SavedSheet titleId="menu-sheet-title" onClose={onClose} initialFocusRef={close}>
       <div className="flex h-[58px] shrink-0 items-center gap-2.5 px-5">
         <h2 id="menu-sheet-title" className="truncate font-heading text-[21px] font-bold tracking-[-0.02em]">{title}</h2>
-        {badge ? <span className="flex h-[22px] min-w-[22px] items-center justify-center rounded-full bg-accent-strong px-1.5 text-[13px] font-bold text-white dark:bg-accent dark:text-slate-950">{badge}<span className="sr-only"> active</span></span> : null}
+        {badge ? <span className="flex h-[22px] min-w-[22px] items-center justify-center rounded-full bg-accent-strong px-1.5 text-[13px] font-bold text-white dark:bg-accent-strong dark:text-white">{badge}<span className="sr-only"> active</span></span> : null}
         <button ref={close} type="button" aria-label={`Close ${title}`} onClick={onClose} className="ml-auto flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full focus-ring">
           <span className="flex size-10 items-center justify-center rounded-full bg-slate-200/70 dark:bg-surface-hover"><X size={17} strokeWidth={2.4} aria-hidden="true" /></span>
         </button>

@@ -31,6 +31,15 @@ class AppBridgeViewController: CAPBridgeViewController {
         webView?.allowsBackForwardNavigationGestures = true
         // A long press on a link would open Safari's page preview; native apps don't do that.
         webView?.allowsLinkPreview = false
+        // Capacitor turns the rubber band off. iOS apps have it, and the
+        // pull-to-refresh ring reads the overscroll to know how far you pulled.
+        webView?.scrollView.bounces = true
+        webView?.scrollView.alwaysBounceVertical = true
+        if #available(iOS 26.0, *) {
+            // iOS 26 dims the content under the status bar. The tab pages draw
+            // their own strip there in the page color, so turn the dim off.
+            webView?.scrollView.topEdgeEffect.isHidden = true
+        }
         bridge?.registerPluginInstance(NativeTabBarPlugin())
     }
 }

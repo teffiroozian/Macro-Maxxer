@@ -447,7 +447,10 @@
     --surface-app-background: #020617;
     --surface-image-placeholder: #e9edf2;
     --product-accent: #10b981;
-    --product-accent-strong: #6ee7b7;
+    /* A rich emerald that takes white text (3.8:1, bold buttons) and still
+       reads as green text on the dark page (5.4:1). The old mint #6ee7b7
+       was too pale behind white labels. */
+    --product-accent-strong: #059669;
     --product-accent-soft: rgb(52 211 153 / 0.14);
     --nutrition-range-track: #3a4a66;
     --nutrition-range-thumb: #f8fafc;
@@ -971,8 +974,8 @@ html.capacitor-native .native-order-active:active {
 html.capacitor-native .native-nav-page {
     padding-bottom: var(--native-nav-clearance);
 }
-/* Tab pages scroll under the clock and battery: a frosted strip keeps them readable,
-   like a native scroll view under the status bar. Same color as the page at rest. */
+/* Tab pages scroll under the clock and battery: a strip in the page color keeps
+   them readable. Solid, so it never reads as a dim band. */
 html.capacitor-native .native-status-scrim::before {
     content: "";
     position: fixed;
@@ -980,12 +983,10 @@ html.capacitor-native .native-status-scrim::before {
     height: var(--safe-area-top);
     z-index: var(--z-nav);
     pointer-events: none;
-    background: rgb(248 250 252 / .82);
-    -webkit-backdrop-filter: blur(18px) saturate(180%);
-    backdrop-filter: blur(18px) saturate(180%);
+    background: #f8fafc;
 }
 html.capacitor-native.dark .native-status-scrim::before {
-    background: rgb(2 6 23 / .82);
+    background: #020617;
 }
 html.capacitor-native .native-sticky-action > div {
     max-height: calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-clearance));

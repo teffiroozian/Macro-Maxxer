@@ -48,7 +48,7 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
 function Toggle({ on, label, onChange }: { on: boolean; label: string; onChange: (on: boolean) => void }) {
   return (
     <button type="button" role="switch" aria-checked={on} aria-label={label} onClick={() => onChange(!on)}
-      className={`relative h-[30px] w-[50px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong dark:bg-accent" : "bg-slate-200 dark:bg-surface-hover"}`}>
+      className={`relative h-[30px] w-[50px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong dark:bg-accent-strong" : "bg-slate-200 dark:bg-surface-hover"}`}>
       <span className={`absolute top-0.5 size-[26px] rounded-full bg-white shadow-[0_1px_3px_rgba(0,0,0,0.2)] transition-[left] duration-200 motion-reduce:transition-none dark:bg-surface-card ${on ? "left-[22px]" : "left-0.5"}`} />
     </button>
   );

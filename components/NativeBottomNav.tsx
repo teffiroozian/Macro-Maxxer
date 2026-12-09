@@ -40,7 +40,7 @@ function NativeTab({ label, active, onClick, children }: {
     >
       {/* Only the icon is highlighted, so a long label never changes the tab's shape. */}
       <span className={`flex h-[30px] w-[52px] items-center justify-center rounded-full transition-colors duration-200 ease-out ${
-        active ? "bg-accent text-white dark:text-slate-950" : "group-active:bg-slate-900/[.06] dark:group-active:bg-surface-hover"
+        active ? "bg-accent text-white dark:text-white" : "group-active:bg-slate-900/[.06] dark:group-active:bg-surface-hover"
       }`}>
         {children}
       </span>

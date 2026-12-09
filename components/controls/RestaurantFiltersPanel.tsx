@@ -24,7 +24,7 @@ function CategoryCheckbox({ state, onChange }: { state: CategorySelectionState; 
   useEffect(() => { if (ref.current) ref.current.indeterminate = state === "some"; }, [state]);
   return <>
     <input ref={ref} type="checkbox" checked={state === "all"} aria-checked={state === "some" ? "mixed" : state === "all"} onChange={onChange} className="peer sr-only" />
-    <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[5px] border transition peer-focus-visible:ring-2 peer-focus-visible:ring-[#047857]/30 ${state === "all" ? "border-[#047857] dark:border-accent-strong bg-[#047857] dark:bg-accent text-white dark:text-slate-950" : state === "some" ? "border-[#047857] dark:border-accent-strong bg-[#ECFDF5] dark:bg-accent-soft text-[#047857] dark:text-accent-strong" : "border-slate-300 dark:border-control bg-white dark:bg-surface-card text-transparent"}`}>
+    <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[5px] border transition peer-focus-visible:ring-2 peer-focus-visible:ring-[#047857]/30 ${state === "all" ? "border-[#047857] dark:border-accent-strong bg-[#047857] dark:bg-accent-strong text-white dark:text-white" : state === "some" ? "border-[#047857] dark:border-accent-strong bg-[#ECFDF5] dark:bg-accent-soft text-[#047857] dark:text-accent-strong" : "border-slate-300 dark:border-control bg-white dark:bg-surface-card text-transparent"}`}>
       {state === "some" ? <Minus className="h-3 w-3" strokeWidth={3} /> : <Check className="h-3 w-3" strokeWidth={3} />}
     </span>
   </>;
@@ -145,7 +145,7 @@ export default function RestaurantFiltersPanel({ restaurantId, items, value, onC
                   <span id={`variant-description-${option.key}`} className="mt-1 block text-sm leading-5 text-slate-500 dark:text-slate-400">{option.description}</span>
                   <span className="mt-1 block text-xs italic leading-5 text-slate-400 dark:text-slate-400">{option.example}</span>
                 </span>
-                <span aria-hidden="true" className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${variantSettings[option.key] ? "bg-[#047857] dark:bg-accent" : "bg-slate-200 dark:bg-surface-hover"}`}>
+                <span aria-hidden="true" className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${variantSettings[option.key] ? "bg-[#047857] dark:bg-accent-strong" : "bg-slate-200 dark:bg-surface-hover"}`}>
                   <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white dark:bg-slate-50 shadow-sm transition-transform ${variantSettings[option.key] ? "translate-x-5" : "translate-x-0"}`} />
                 </span>
               </button>
@@ -159,7 +159,7 @@ export default function RestaurantFiltersPanel({ restaurantId, items, value, onC
     <div className="flex h-6 shrink-0 touch-none items-center justify-center lg:hidden" aria-hidden="true" onPointerDown={(event) => { dragStartY.current = event.clientY; event.currentTarget.setPointerCapture(event.pointerId); }} onPointerUp={(event) => { if (dragStartY.current !== null && event.clientY - dragStartY.current > 50) onClose(); dragStartY.current = null; }} onPointerCancel={() => { dragStartY.current = null; }}><span className="h-1 w-10 rounded-full bg-slate-300 dark:bg-control" /></div>
     <header className="flex shrink-0 items-center px-5 pb-2 pt-5 sm:px-8">
       <h2 className="font-heading text-2xl font-bold">{title}</h2>
-      {activeCount && !headerControls ? <span className="ml-2 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#047857] dark:bg-accent px-1.5 text-xs font-bold text-white dark:text-slate-950">{activeCount}</span> : null}
+      {activeCount && !headerControls ? <span className="ml-2 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#047857] dark:bg-accent-strong px-1.5 text-xs font-bold text-white dark:text-white">{activeCount}</span> : null}
       <div className="ml-auto flex items-center gap-2">
         {headerControls}
         <button type="button" onClick={onClose} aria-label="Close filters" className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-slate-100 dark:bg-surface-hover text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-surface-hover"><X className="h-4 w-4" /></button>
@@ -187,14 +187,14 @@ export default function RestaurantFiltersPanel({ restaurantId, items, value, onC
                 onClick={() => applyCategoryPreset(preset)}
                 className={`inline-flex min-h-9 cursor-pointer items-center gap-2 rounded-full border px-1.5 pr-3 text-sm font-semibold transition ${active ? "border-[#047857] dark:border-accent-strong bg-[#ECFDF5] dark:bg-accent-soft text-[#065F46] dark:text-accent-strong" : "border-slate-200 dark:border-divider bg-white dark:bg-surface-card text-slate-700 dark:text-slate-200 hover:border-slate-300 dark:hover:border-control"}`}
               >
-                <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${active ? "bg-[#047857] dark:bg-accent text-white dark:text-slate-950" : "bg-slate-100 dark:bg-surface-hover text-slate-500 dark:text-slate-400"}`}>
+                <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${active ? "bg-[#047857] dark:bg-accent-strong text-white dark:text-white" : "bg-slate-100 dark:bg-surface-hover text-slate-500 dark:text-slate-400"}`}>
                   <Icon className="h-3.5 w-3.5" strokeWidth={2.2} />
                 </span>
                 {preset.label}
               </button>;
             })}
             {isCustomCategorySelection ? <span className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[#047857] dark:border-accent-strong bg-[#ECFDF5] dark:bg-accent-soft px-1.5 pr-3 text-sm font-semibold text-[#065F46] dark:text-accent-strong">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#047857] dark:bg-accent text-white dark:text-slate-950"><SlidersHorizontal className="h-3.5 w-3.5" strokeWidth={2.2} /></span>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#047857] dark:bg-accent-strong text-white dark:text-white"><SlidersHorizontal className="h-3.5 w-3.5" strokeWidth={2.2} /></span>
               Custom
             </span> : null}
           </div>
@@ -245,7 +245,7 @@ export default function RestaurantFiltersPanel({ restaurantId, items, value, onC
               return <label key={mode} className="flex min-h-12 cursor-pointer items-center justify-between gap-2 px-3 py-3 hover:bg-slate-50/60 dark:hover:bg-surface-hover">
                 <span className="flex shrink-0 items-center gap-2">
                   <input type="radio" name="card-display" checked={selected} onChange={() => {}} onClick={() => onChange({ ...value, cardDisplayOverride: mode })} className="peer sr-only" />
-                  <span className={`flex h-4 w-4 items-center justify-center rounded-full border peer-focus-visible:ring-2 peer-focus-visible:ring-[#047857]/30 ${selected ? "border-[#047857] dark:border-accent-strong" : "border-slate-300 dark:border-control"}`}>{selected ? <span className="h-2 w-2 rounded-full bg-[#047857] dark:bg-accent" /> : null}</span>
+                  <span className={`flex h-4 w-4 items-center justify-center rounded-full border peer-focus-visible:ring-2 peer-focus-visible:ring-[#047857]/30 ${selected ? "border-[#047857] dark:border-accent-strong" : "border-slate-300 dark:border-control"}`}>{selected ? <span className="h-2 w-2 rounded-full bg-[#047857] dark:bg-accent-strong" /> : null}</span>
                   <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">{mode === "standard" ? "Standard" : "Fiber"}</span>
                 </span>
                 <span className="flex flex-wrap justify-end gap-x-2 gap-y-1 text-[10px] text-slate-500 dark:text-slate-400">{legend.map(([label, color]) => <span key={label} className="inline-flex items-center gap-1"><span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: color }} />{label}</span>)}</span>
