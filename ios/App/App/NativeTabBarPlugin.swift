@@ -12,9 +12,53 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "isSupported", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "update", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setRefresh", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setAppearance", returnType: CAPPluginReturnPromise),
     ]
 
     private var bar: UIView?
+    private var refresher: MacroRefreshControl?
+
+    // Turns the macro ring pull-to-refresh on for the page showing now.
+    @objc func setRefresh(_ call: CAPPluginCall) {
+        let enabled = call.getBool("enabled") ?? false
+        DispatchQueue.main.async { [weak self] in
+            guard let self, let webView = self.bridge?.webView, let host = self.bridge?.viewController?.view else {
+                call.resolve()
+                return
+            }
+            if self.refresher == nil {
+                let refresher = MacroRefreshControl(webView: webView, host: host)
+                refresher.onRefresh = { [weak self] in self?.notifyListeners("refresh", data: [:]) }
+                self.refresher = refresher
+            }
+            self.refresher?.enabled = enabled
+            self.refresher?.bringToFront()
+            if let bar = self.bar { host.bringSubviewToFront(bar) }
+            call.resolve()
+        }
+    }
+
+    // Paints everything behind the page in the page color, so a pull or a
+    // bounce past either end never shows black.
+    @objc func setAppearance(_ call: CAPPluginCall) {
+        let dark = call.getBool("dark") ?? false
+        DispatchQueue.main.async { [weak self] in
+            guard let self, let webView = self.bridge?.webView else {
+                call.resolve()
+                return
+            }
+            let page = dark
+                ? UIColor(red: 2 / 255, green: 6 / 255, blue: 23 / 255, alpha: 1)
+                : UIColor(red: 248 / 255, green: 250 / 255, blue: 252 / 255, alpha: 1)
+            webView.isOpaque = false
+            webView.backgroundColor = page
+            webView.scrollView.backgroundColor = page
+            self.bridge?.viewController?.view.backgroundColor = page
+            self.refresher?.setDark(dark)
+            call.resolve()
+        }
+    }
 
     @objc func isSupported(_ call: CAPPluginCall) {
         if #available(iOS 26.0, *) {

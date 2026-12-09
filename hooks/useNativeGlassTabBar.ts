@@ -17,10 +17,28 @@ type NativeTabBarPlugin = Plugin & {
     width: number;
     height: number;
   }): Promise<void>;
+  setRefresh(options: { enabled: boolean }): Promise<void>;
+  setAppearance(options: { dark: boolean }): Promise<void>;
   addListener(event: "tap", listener: (data: { id: NativeDestination }) => void): Promise<PluginListenerHandle>;
+  addListener(event: "refresh", listener: () => void): Promise<PluginListenerHandle>;
 };
 
-const NativeTabBar = registerPlugin<NativeTabBarPlugin>("NativeTabBar");
+export const NativeTabBar = registerPlugin<NativeTabBarPlugin>("NativeTabBar");
+
+export function nativeTabBarAvailable() {
+  return Capacitor.isNativePlatform() && Capacitor.isPluginAvailable("NativeTabBar");
+}
+
+// Keeps the native area behind the web page (seen when a pull or bounce goes
+// past the ends) in the page color for the current theme.
+function useNativeAppearance() {
+  useEffect(() => {
+    if (!nativeTabBarAvailable()) return;
+    const sync = () => { NativeTabBar.setAppearance({ dark: getTheme() === "dark" }).catch(() => {}); };
+    sync();
+    return subscribeToTheme(sync);
+  }, []);
+}
 
 let supportPromise: Promise<boolean> | null = null;
 function nativeGlassSupported() {
@@ -52,6 +70,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
   keyboardOpen: boolean;
   onTap: (id: NativeDestination) => void;
 }) {
+  useNativeAppearance();
   const [enabled, setEnabled] = useState(false);
   const onTapRef = useRef(onTap);
   useEffect(() => { onTapRef.current = onTap; }, [onTap]);
