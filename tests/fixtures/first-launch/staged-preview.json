@@ -741253,15 +741253,23 @@
                   "name": "Included",
                   "id": "sweetgreen-edits-included",
                   "ingredients": [
-                    "sweetgreen--included-hummus-922eba72"
+                    "sweetgreen--included-hummus-922eba72",
+                    "sweetgreen--included-rosemary-focaccia-18384978"
                   ],
                   "allowNone": true
                 }
               ]
             },
             "ingredients": [
-              "sweetgreen--included-hummus-922eba72"
-            ]
+              "sweetgreen--included-hummus-922eba72",
+              "sweetgreen--included-rosemary-focaccia-18384978"
+            ],
+            "estimate": {
+              "whenReducedIds": [
+                "sweetgreen--included-rosemary-focaccia-18384978"
+              ],
+              "note": "Estimated: Sweetgreen does not list the rosemary focaccia; it is the card minus the listed parts."
+            }
           },
           {
             "id": "sweetgreen-siete-sea-salt-potato-chips",
@@ -754231,6 +754239,38 @@
             "defaultOrder": 203
           },
           {
+            "id": "sweetgreen--included-rosemary-focaccia-18384978",
+            "name": "Rosemary Focaccia",
+            "categories": [
+              "Included"
+            ],
+            "nutrition": {
+              "calories": 210,
+              "protein": 6,
+              "carbs": 30,
+              "totalFat": 6,
+              "fiber": 0
+            },
+            "maxQuantity": 1,
+            "nutritionDeltaByCount": {
+              "0": {
+                "calories": -210,
+                "protein": -6,
+                "carbs": -30,
+                "totalFat": -6,
+                "fiber": 0
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "Sweetgreen card 290 cal minus the listed parts 80 cal (the ordering site does not list the rosemary focaccia): 210 cal",
+                "removal": "estimated"
+              }
+            },
+            "defaultOrder": 204
+          },
+          {
             "id": "sweetgreen--included-warm-roasted-sweet-potatoes-2-portions-59235d7e",
             "name": "Warm Roasted Sweet Potatoes (2 portions)",
             "categories": [
@@ -754269,7 +754309,7 @@
                 "portions": "2 portions by default; Light = 1 portion"
               }
             },
-            "defaultOrder": 204
+            "defaultOrder": 205
           },
           {
             "id": "sweetgreen--included-hot-honey-mustard-sauce-f6db5e19",
@@ -754309,7 +754349,7 @@
                 "removal": "exact"
               }
             },
-            "defaultOrder": 205
+            "defaultOrder": 206
           },
           {
             "id": "sweetgreen--included-green-goddess-ranch-b1415603",
@@ -754349,7 +754389,7 @@
                 "removal": "exact"
               }
             },
-            "defaultOrder": 206
+            "defaultOrder": 207
           },
           {
             "id": "sweetgreen--bases-chopped-romaine-a992155c",
@@ -754381,7 +754421,7 @@
                 "removal": "estimated"
               }
             },
-            "defaultOrder": 207
+            "defaultOrder": 208
           },
           {
             "id": "sweetgreen--bases-golden-quinoa-615e4d8d",
@@ -754413,7 +754453,7 @@
                 "removal": "estimated"
               }
             },
-            "defaultOrder": 208
+            "defaultOrder": 209
           },
           {
             "id": "sweetgreen--toppings-seasoned-chickpeas-71eb343d",
@@ -754453,7 +754493,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 87.33 cal"
               }
             },
-            "defaultOrder": 209
+            "defaultOrder": 210
           },
           {
             "id": "sweetgreen--toppings-herby-tomato-and-cucumber-medley-9bf4c4cc",
@@ -754493,7 +754533,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 48.52 cal"
               }
             },
-            "defaultOrder": 210
+            "defaultOrder": 211
           },
           {
             "id": "sweetgreen--toppings-roasted-red-peppers-f350465c",
@@ -754533,7 +754573,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 77.63 cal"
               }
             },
-            "defaultOrder": 211
+            "defaultOrder": 212
           },
           {
             "id": "sweetgreen--toppings-spicy-broccoli-c47fca0d",
@@ -754572,7 +754612,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 60 cal"
               }
             },
-            "defaultOrder": 212
+            "defaultOrder": 213
           },
           {
             "id": "sweetgreen--toppings-roasted-sweet-potatoes-8c093cf2",
@@ -754611,7 +754651,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 120 cal"
               }
             },
-            "defaultOrder": 213
+            "defaultOrder": 214
           },
           {
             "id": "sweetgreen--toppings-tomatoes-18841da1",
@@ -754650,7 +754690,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 20 cal"
               }
             },
-            "defaultOrder": 214
+            "defaultOrder": 215
           },
           {
             "id": "sweetgreen--toppings-corn-salsa-3dfda763",
@@ -754689,7 +754729,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 70 cal"
               }
             },
-            "defaultOrder": 215
+            "defaultOrder": 216
           },
           {
             "id": "sweetgreen--toppings-pickled-onions-5bbff9f8",
@@ -754728,7 +754768,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 40 cal"
               }
             },
-            "defaultOrder": 216
+            "defaultOrder": 217
           },
           {
             "id": "sweetgreen--toppings-cucumbers-7a52e991",
@@ -754767,7 +754807,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 10 cal"
               }
             },
-            "defaultOrder": 217
+            "defaultOrder": 218
           },
           {
             "id": "sweetgreen--toppings-raw-carrots-820569b0",
@@ -754806,7 +754846,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 20 cal"
               }
             },
-            "defaultOrder": 218
+            "defaultOrder": 219
           },
           {
             "id": "sweetgreen--toppings-shredded-cabbage-761cc315",
@@ -754845,7 +754885,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 20 cal"
               }
             },
-            "defaultOrder": 219
+            "defaultOrder": 220
           },
           {
             "id": "sweetgreen--toppings-apples-25dc2037",
@@ -754884,7 +754924,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 40 cal"
               }
             },
-            "defaultOrder": 220
+            "defaultOrder": 221
           },
           {
             "id": "sweetgreen--toppings-garlic-breadcrumbs-d213bf2f",
@@ -754923,7 +754963,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 100 cal"
               }
             },
-            "defaultOrder": 221
+            "defaultOrder": 222
           },
           {
             "id": "sweetgreen--toppings-crispy-onions-85496c4e",
@@ -754962,7 +755002,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 80 cal"
               }
             },
-            "defaultOrder": 222
+            "defaultOrder": 223
           },
           {
             "id": "sweetgreen--toppings-roasted-almonds-95681108",
@@ -755001,7 +755041,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 160 cal"
               }
             },
-            "defaultOrder": 223
+            "defaultOrder": 224
           },
           {
             "id": "sweetgreen--toppings-crispy-rice-4b35fd4d",
@@ -755040,7 +755080,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 160 cal"
               }
             },
-            "defaultOrder": 224
+            "defaultOrder": 225
           },
           {
             "id": "sweetgreen--toppings-cilantro-10639b8b",
@@ -755079,7 +755119,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 0 cal"
               }
             },
-            "defaultOrder": 225
+            "defaultOrder": 226
           },
           {
             "id": "sweetgreen--toppings-basil-32698285",
@@ -755118,7 +755158,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 0 cal"
               }
             },
-            "defaultOrder": 226
+            "defaultOrder": 227
           },
           {
             "id": "sweetgreen--toppings-nori-sesame-seasoning-bf413488",
@@ -755157,7 +755197,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 10 cal"
               }
             },
-            "defaultOrder": 227
+            "defaultOrder": 228
           },
           {
             "id": "sweetgreen--toppings-pickle-spear-7f36d7c2",
@@ -755196,7 +755236,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 10 cal"
               }
             },
-            "defaultOrder": 228
+            "defaultOrder": 229
           },
           {
             "id": "sweetgreen--premiums-antibiotic-free-blackened-chicken-4a0e3dcd",
@@ -755236,7 +755276,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$3.85): 291.11 cal"
               }
             },
-            "defaultOrder": 229
+            "defaultOrder": 230
           },
           {
             "id": "sweetgreen--premiums-hummus-6748e183",
@@ -755276,7 +755316,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 155.26 cal"
               }
             },
-            "defaultOrder": 230
+            "defaultOrder": 231
           },
           {
             "id": "sweetgreen--premiums-feta-crumble-7a67027e",
@@ -755316,7 +755356,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 213.48 cal"
               }
             },
-            "defaultOrder": 231
+            "defaultOrder": 232
           },
           {
             "id": "sweetgreen--premiums-antibiotic-free-roasted-chicken-5fc78245",
@@ -755355,7 +755395,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$3.85): 220 cal"
               }
             },
-            "defaultOrder": 232
+            "defaultOrder": 233
           },
           {
             "id": "sweetgreen--premiums-antibiotic-free-miso-glazed-salmon-0f819a76",
@@ -755394,7 +755434,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$6.15): 480 cal"
               }
             },
-            "defaultOrder": 233
+            "defaultOrder": 234
           },
           {
             "id": "sweetgreen--premiums-antibiotic-free-grass-fed-caramelized-garlic-steak-43cba01b",
@@ -755433,7 +755473,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$6.25): 440 cal"
               }
             },
-            "defaultOrder": 234
+            "defaultOrder": 235
           },
           {
             "id": "sweetgreen--premiums-hard-boiled-egg-e2fa370e",
@@ -755472,7 +755512,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 140 cal"
               }
             },
-            "defaultOrder": 235
+            "defaultOrder": 236
           },
           {
             "id": "sweetgreen--premiums-roasted-tofu-610a5097",
@@ -755511,7 +755551,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$3.85): 260 cal"
               }
             },
-            "defaultOrder": 236
+            "defaultOrder": 237
           },
           {
             "id": "sweetgreen--premiums-warm-portobello-mix-d7ca2d8d",
@@ -755550,7 +755590,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$2.40): 120 cal"
               }
             },
-            "defaultOrder": 237
+            "defaultOrder": 238
           },
           {
             "id": "sweetgreen--premiums-sweet-onion-jammy-885d83b0",
@@ -755589,7 +755629,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 160 cal"
               }
             },
-            "defaultOrder": 238
+            "defaultOrder": 239
           },
           {
             "id": "sweetgreen--premiums-goat-cheese-f20cfbfb",
@@ -755628,7 +755668,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 180 cal"
               }
             },
-            "defaultOrder": 239
+            "defaultOrder": 240
           },
           {
             "id": "sweetgreen--premiums-parmesan-crisps-6767bb22",
@@ -755667,7 +755707,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 200 cal"
               }
             },
-            "defaultOrder": 240
+            "defaultOrder": 241
           },
           {
             "id": "sweetgreen--premiums-white-cheddar-3c2c6662",
@@ -755706,7 +755746,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 240 cal"
               }
             },
-            "defaultOrder": 241
+            "defaultOrder": 242
           },
           {
             "id": "sweetgreen--premiums-crumbled-bacon-57c5c295",
@@ -755745,7 +755785,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 140 cal"
               }
             },
-            "defaultOrder": 242
+            "defaultOrder": 243
           },
           {
             "id": "sweetgreen--premiums-napa-cabbage-slaw-ffa061d1",
@@ -755784,7 +755824,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 50 cal"
               }
             },
-            "defaultOrder": 243
+            "defaultOrder": 244
           },
           {
             "id": "sweetgreen--premiums-shaved-parmesan-cb218c81",
@@ -755823,7 +755863,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 130 cal"
               }
             },
-            "defaultOrder": 244
+            "defaultOrder": 245
           },
           {
             "id": "sweetgreen--premiums-avocado-mash-7f37d261",
@@ -755862,7 +755902,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$2.40): 220 cal"
               }
             },
-            "defaultOrder": 245
+            "defaultOrder": 246
           },
           {
             "id": "sweetgreen--premiums-warm-roasted-sweet-potatoes-449bef88",
@@ -755901,7 +755941,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$2.40): 240 cal"
               }
             },
-            "defaultOrder": 246
+            "defaultOrder": 247
           },
           {
             "id": "sweetgreen--dressings-smoky-tahini-dressing-c19e15ca",
@@ -755949,7 +755989,7 @@
                 "extra": "Sweetgreen's dressing step: 2 portions = 2 x one portion (its own nutrition calculator): 174.67 cal"
               }
             },
-            "defaultOrder": 247
+            "defaultOrder": 248
           },
           {
             "id": "sweetgreen--toppings-seasoned-chickpeas-f37ef5ca",
@@ -755989,7 +756029,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 90 cal"
               }
             },
-            "defaultOrder": 248
+            "defaultOrder": 249
           },
           {
             "id": "sweetgreen--toppings-herby-tomato-and-cucumber-medley-13eee59c",
@@ -756029,7 +756069,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 50 cal"
               }
             },
-            "defaultOrder": 249
+            "defaultOrder": 250
           },
           {
             "id": "sweetgreen--toppings-roasted-red-peppers-a6bcefee",
@@ -756069,7 +756109,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$0.85): 80 cal"
               }
             },
-            "defaultOrder": 250
+            "defaultOrder": 251
           },
           {
             "id": "sweetgreen--premiums-antibiotic-free-blackened-chicken-59adbbd4",
@@ -756109,7 +756149,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$3.85): 300 cal"
               }
             },
-            "defaultOrder": 251
+            "defaultOrder": 252
           },
           {
             "id": "sweetgreen--premiums-hummus-d488033b",
@@ -756149,7 +756189,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 160 cal"
               }
             },
-            "defaultOrder": 252
+            "defaultOrder": 253
           },
           {
             "id": "sweetgreen--premiums-napa-cabbage-slaw-b0646bda",
@@ -756189,7 +756229,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 50 cal"
               }
             },
-            "defaultOrder": 253
+            "defaultOrder": 254
           },
           {
             "id": "sweetgreen--premiums-feta-crumble-e4eb3063",
@@ -756228,7 +756268,7 @@
                 "extra": "calculated: 2 x Regular (Sweetgreen charges one more Regular portion: +$1.90): 220 cal"
               }
             },
-            "defaultOrder": 254
+            "defaultOrder": 255
           },
           {
             "id": "sweetgreen--dressings-smoky-tahini-dressing-e336b1a7",
@@ -756276,7 +756316,7 @@
                 "extra": "Sweetgreen's dressing step: 2 portions = 2 x one portion (its own nutrition calculator): 180 cal"
               }
             },
-            "defaultOrder": 255
+            "defaultOrder": 256
           }
         ],
         "addonGroups": {},
@@ -758051,6 +758091,13 @@
             ]
           },
           {
+            "id": "sweetgreen--included-rosemary-focaccia-18384978",
+            "kind": "ingredient",
+            "keys": [
+              "ingredient:included:missing-focaccia:18384978"
+            ]
+          },
+          {
             "id": "sweetgreen-siete-sea-salt-potato-chips",
             "kind": "item",
             "keys": [
@@ -759013,7 +759060,7 @@
           }
         ]
       },
-      "reviewSha256": "972cb5785a047897465d0680517b3170da39ffa0acb0176a05b668e6d8782b5e",
+      "reviewSha256": "e545933072bc2a8e3a39501be2c0d5c26f292d9a82998d9790a0988ca2778331",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Sweetgreen ordering site, Union Square (New York)",

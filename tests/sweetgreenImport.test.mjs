@@ -67,3 +67,10 @@ test("catering bundles resolve with their per-person totals", () => {
   assert.equal(total("Individually Packaged Entrée (catering, per person)"), 860);
   assert.equal(total("Bold & Adventurous Bundle (per person)"), 780);
 });
+
+test("Hummus + Focaccia: the focaccia is removable, the card minus the hummus, Estimated", () => {
+  const h = byName("Hummus + Focaccia"), { ing, conf } = setup(h);
+  const f = ing.find((g) => g.label === "Rosemary Focaccia" && g.defaultCount > 0);
+  assert.equal(conf({ [f.id]: 0 }).nutrition.calories, 80, "290 card - 210 focaccia = the hummus");
+  assert.ok(h.estimate?.whenReducedIds?.includes(f.id));
+});
