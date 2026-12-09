@@ -1,0 +1,4380 @@
+{
+ "url": "https://www.sweetgreen.com/nutrition/union-square",
+ "linkedFrom": "https://www.sweetgreen.com/nutrition",
+ "retrievedAt": "2026-12-09T22:00:18.168Z",
+ "store": "union-square",
+ "updated": "December 7, 2026",
+ "sections": [
+  {
+   "title": "Featured Menu",
+   "rows": [
+    {
+     "name": "Meat Tornado",
+     "values": {
+      "servingG": {
+       "raw": "596",
+       "value": 596
+      },
+      "calories": {
+       "raw": "1,245",
+       "value": 1245
+      },
+      "totalFat": {
+       "raw": "49",
+       "value": 49
+      },
+      "satFat": {
+       "raw": "17",
+       "value": 17
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "195",
+       "value": 195
+      },
+      "sodium": {
+       "raw": "3,790",
+       "value": 3790
+      },
+      "carbs": {
+       "raw": "107",
+       "value": 107
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "37",
+       "value": 37
+      },
+      "protein": {
+       "raw": "72",
+       "value": 72
+      }
+     },
+     "allergens": "Dairy, Wheat"
+    },
+    {
+     "name": "JJ's Diner",
+     "values": {
+      "servingG": {
+       "raw": "548",
+       "value": 548
+      },
+      "calories": {
+       "raw": "1,135",
+       "value": 1135
+      },
+      "totalFat": {
+       "raw": "59",
+       "value": 59
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "3,037",
+       "value": 3037
+      },
+      "carbs": {
+       "raw": "108",
+       "value": 108
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "34",
+       "value": 34
+      },
+      "protein": {
+       "raw": "37",
+       "value": 37
+      }
+     },
+     "allergens": "Wheat"
+    },
+    {
+     "name": "Chicky Chicky Parm Parm",
+     "values": {
+      "servingG": {
+       "raw": "530",
+       "value": 530
+      },
+      "calories": {
+       "raw": "1,115",
+       "value": 1115
+      },
+      "totalFat": {
+       "raw": "57",
+       "value": 57
+      },
+      "satFat": {
+       "raw": "17",
+       "value": 17
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "125",
+       "value": 125
+      },
+      "sodium": {
+       "raw": "2,846",
+       "value": 2846
+      },
+      "carbs": {
+       "raw": "79",
+       "value": 79
+      },
+      "fiber": {
+       "raw": "4",
+       "value": 4
+      },
+      "sugars": {
+       "raw": "4",
+       "value": 4
+      },
+      "protein": {
+       "raw": "56",
+       "value": 56
+      }
+     },
+     "allergens": "Dairy, Wheat"
+    },
+    {
+     "name": "Literally The Best Ever",
+     "values": {
+      "servingG": {
+       "raw": "616",
+       "value": 616
+      },
+      "calories": {
+       "raw": "920",
+       "value": 920
+      },
+      "totalFat": {
+       "raw": "54",
+       "value": 54
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "2,320",
+       "value": 2320
+      },
+      "carbs": {
+       "raw": "75",
+       "value": 75
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "9",
+       "value": 9
+      },
+      "protein": {
+       "raw": "21",
+       "value": 21
+      }
+     },
+     "allergens": "Wheat, Soy"
+    }
+   ]
+  },
+  {
+   "title": "Warm Plates",
+   "rows": [
+    {
+     "name": "Jammy Sunday Chicken",
+     "values": {
+      "servingG": {
+       "raw": "582",
+       "value": 582
+      },
+      "calories": {
+       "raw": "960",
+       "value": 960
+      },
+      "totalFat": {
+       "raw": "47",
+       "value": 47
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "135",
+       "value": 135
+      },
+      "sodium": {
+       "raw": "2,210",
+       "value": 2210
+      },
+      "carbs": {
+       "raw": "99",
+       "value": 99
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "10",
+       "value": 10
+      },
+      "protein": {
+       "raw": "40",
+       "value": 40
+      }
+     },
+     "allergens": "Dairy, Eggs, Soy"
+    },
+    {
+     "name": "Wild Chicken Bello",
+     "values": {
+      "servingG": {
+       "raw": "622",
+       "value": 622
+      },
+      "calories": {
+       "raw": "965",
+       "value": 965
+      },
+      "totalFat": {
+       "raw": "43",
+       "value": 43
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "130",
+       "value": 130
+      },
+      "sodium": {
+       "raw": "2,440",
+       "value": 2440
+      },
+      "carbs": {
+       "raw": "105",
+       "value": 105
+      },
+      "fiber": {
+       "raw": "11",
+       "value": 11
+      },
+      "sugars": {
+       "raw": "18",
+       "value": 18
+      },
+      "protein": {
+       "raw": "39",
+       "value": 39
+      }
+     },
+     "allergens": "Dairy, Eggs, Soy"
+    },
+    {
+     "name": "Caramelized Garlic Steak",
+     "values": {
+      "servingG": {
+       "raw": "525",
+       "value": 525
+      },
+      "calories": {
+       "raw": "900",
+       "value": 900
+      },
+      "totalFat": {
+       "raw": "41",
+       "value": 41
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "70",
+       "value": 70
+      },
+      "sodium": {
+       "raw": "1,900",
+       "value": 1900
+      },
+      "carbs": {
+       "raw": "95",
+       "value": 95
+      },
+      "fiber": {
+       "raw": "9",
+       "value": 9
+      },
+      "sugars": {
+       "raw": "8",
+       "value": 8
+      },
+      "protein": {
+       "raw": "36",
+       "value": 36
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Miso Glazed Salmon",
+     "values": {
+      "servingG": {
+       "raw": "534",
+       "value": 534
+      },
+      "calories": {
+       "raw": "915",
+       "value": 915
+      },
+      "totalFat": {
+       "raw": "50",
+       "value": 50
+      },
+      "satFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "60",
+       "value": 60
+      },
+      "sodium": {
+       "raw": "1,660",
+       "value": 1660
+      },
+      "carbs": {
+       "raw": "84",
+       "value": 84
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "10",
+       "value": 10
+      },
+      "protein": {
+       "raw": "34",
+       "value": 34
+      }
+     },
+     "allergens": "Fish, Wheat, Tree nuts, Soy, Sesame"
+    },
+    {
+     "name": "Hot Honey Chicken",
+     "values": {
+      "servingG": {
+       "raw": "570",
+       "value": 570
+      },
+      "calories": {
+       "raw": "875",
+       "value": 875
+      },
+      "totalFat": {
+       "raw": "38",
+       "value": 38
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "160",
+       "value": 160
+      },
+      "sodium": {
+       "raw": "2,630",
+       "value": 2630
+      },
+      "carbs": {
+       "raw": "72",
+       "value": 72
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "19",
+       "value": 19
+      },
+      "protein": {
+       "raw": "50",
+       "value": 50
+      }
+     },
+     "allergens": "Wheat"
+    }
+   ]
+  },
+  {
+   "title": "Wraps",
+   "rows": [
+    {
+     "name": "Classic Chicken Caesar",
+     "values": {
+      "servingG": {
+       "raw": "486",
+       "value": 486
+      },
+      "calories": {
+       "raw": "990",
+       "value": 990
+      },
+      "totalFat": {
+       "raw": "60",
+       "value": 60
+      },
+      "satFat": {
+       "raw": "15",
+       "value": 15
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "135",
+       "value": 135
+      },
+      "sodium": {
+       "raw": "2,484",
+       "value": 2484
+      },
+      "carbs": {
+       "raw": "64",
+       "value": 64
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "5",
+       "value": 5
+      },
+      "protein": {
+       "raw": "47",
+       "value": 47
+      }
+     },
+     "allergens": "Dairy, Eggs, Fish, Wheat"
+    },
+    {
+     "name": "Cali Chicken Club",
+     "values": {
+      "servingG": {
+       "raw": "590",
+       "value": 590
+      },
+      "calories": {
+       "raw": "1,205",
+       "value": 1205
+      },
+      "totalFat": {
+       "raw": "84",
+       "value": 84
+      },
+      "satFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "130",
+       "value": 130
+      },
+      "sodium": {
+       "raw": "2,843",
+       "value": 2843
+      },
+      "carbs": {
+       "raw": "73",
+       "value": 73
+      },
+      "fiber": {
+       "raw": "7",
+       "value": 7
+      },
+      "sugars": {
+       "raw": "7",
+       "value": 7
+      },
+      "protein": {
+       "raw": "47",
+       "value": 47
+      }
+     },
+     "allergens": "Eggs, Wheat"
+    },
+    {
+     "name": "Chicken Jalapeño Ranch",
+     "values": {
+      "servingG": {
+       "raw": "646",
+       "value": 646
+      },
+      "calories": {
+       "raw": "1,360",
+       "value": 1360
+      },
+      "totalFat": {
+       "raw": "80",
+       "value": 80
+      },
+      "satFat": {
+       "raw": "14",
+       "value": 14
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "170",
+       "value": 170
+      },
+      "sodium": {
+       "raw": "3,632",
+       "value": 3632
+      },
+      "carbs": {
+       "raw": "114",
+       "value": 114
+      },
+      "fiber": {
+       "raw": "5",
+       "value": 5
+      },
+      "sugars": {
+       "raw": "18",
+       "value": 18
+      },
+      "protein": {
+       "raw": "42",
+       "value": 42
+      }
+     },
+     "allergens": "Dairy, Eggs, Wheat"
+    },
+    {
+     "name": "Umami Chicken Rice",
+     "values": {
+      "servingG": {
+       "raw": "494",
+       "value": 494
+      },
+      "calories": {
+       "raw": "1,070",
+       "value": 1070
+      },
+      "totalFat": {
+       "raw": "48",
+       "value": 48
+      },
+      "satFat": {
+       "raw": "13",
+       "value": 13
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "155",
+       "value": 155
+      },
+      "sodium": {
+       "raw": "2,585",
+       "value": 2585
+      },
+      "carbs": {
+       "raw": "96",
+       "value": 96
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "7",
+       "value": 7
+      },
+      "protein": {
+       "raw": "55",
+       "value": 55
+      }
+     },
+     "allergens": "Dairy, Wheat, Soy"
+    }
+   ]
+  },
+  {
+   "title": "Bowls",
+   "rows": [
+    {
+     "name": "Chicken Avocado Ranch",
+     "values": {
+      "servingG": {
+       "raw": "525",
+       "value": 525
+      },
+      "calories": {
+       "raw": "715",
+       "value": 715
+      },
+      "totalFat": {
+       "raw": "42",
+       "value": 42
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "105",
+       "value": 105
+      },
+      "sodium": {
+       "raw": "1,630",
+       "value": 1630
+      },
+      "carbs": {
+       "raw": "56",
+       "value": 56
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "9",
+       "value": 9
+      },
+      "protein": {
+       "raw": "27",
+       "value": 27
+      }
+     },
+     "allergens": "Dairy, Eggs, Wheat"
+    },
+    {
+     "name": "Crispy Rice Bowl",
+     "values": {
+      "servingG": {
+       "raw": "457",
+       "value": 457
+      },
+      "calories": {
+       "raw": "680",
+       "value": 680
+      },
+      "totalFat": {
+       "raw": "31",
+       "value": 31
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "80",
+       "value": 80
+      },
+      "sodium": {
+       "raw": "1,225",
+       "value": 1225
+      },
+      "carbs": {
+       "raw": "61",
+       "value": 61
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "9",
+       "value": 9
+      },
+      "protein": {
+       "raw": "33",
+       "value": 33
+      }
+     },
+     "allergens": "Tree nuts, Sesame"
+    },
+    {
+     "name": "Harvest Bowl",
+     "values": {
+      "servingG": {
+       "raw": "425",
+       "value": 425
+      },
+      "calories": {
+       "raw": "760",
+       "value": 760
+      },
+      "totalFat": {
+       "raw": "42",
+       "value": 42
+      },
+      "satFat": {
+       "raw": "9",
+       "value": 9
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "70",
+       "value": 70
+      },
+      "sodium": {
+       "raw": "1,265",
+       "value": 1265
+      },
+      "carbs": {
+       "raw": "60",
+       "value": 60
+      },
+      "fiber": {
+       "raw": "10",
+       "value": 10
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "40",
+       "value": 40
+      }
+     },
+     "allergens": "Dairy, Tree nuts"
+    },
+    {
+     "name": "Chicken Pesto Parm",
+     "values": {
+      "servingG": {
+       "raw": "420",
+       "value": 420
+      },
+      "calories": {
+       "raw": "510",
+       "value": 510
+      },
+      "totalFat": {
+       "raw": "24",
+       "value": 24
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "70",
+       "value": 70
+      },
+      "sodium": {
+       "raw": "1,561",
+       "value": 1561
+      },
+      "carbs": {
+       "raw": "30",
+       "value": 30
+      },
+      "fiber": {
+       "raw": "6",
+       "value": 6
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "38",
+       "value": 38
+      }
+     },
+     "allergens": "Dairy, Wheat"
+    },
+    {
+     "name": "Steak Honey Crunch",
+     "values": {
+      "servingG": {
+       "raw": "466",
+       "value": 466
+      },
+      "calories": {
+       "raw": "605",
+       "value": 605
+      },
+      "totalFat": {
+       "raw": "33",
+       "value": 33
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "70",
+       "value": 70
+      },
+      "sodium": {
+       "raw": "1,825",
+       "value": 1825
+      },
+      "carbs": {
+       "raw": "43",
+       "value": 43
+      },
+      "fiber": {
+       "raw": "5",
+       "value": 5
+      },
+      "sugars": {
+       "raw": "16",
+       "value": 16
+      },
+      "protein": {
+       "raw": "32",
+       "value": 32
+      }
+     },
+     "allergens": "Wheat"
+    },
+    {
+     "name": "Shroomami",
+     "values": {
+      "servingG": {
+       "raw": "457",
+       "value": 457
+      },
+      "calories": {
+       "raw": "665",
+       "value": 665
+      },
+      "totalFat": {
+       "raw": "45",
+       "value": 45
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "1,250",
+       "value": 1250
+      },
+      "carbs": {
+       "raw": "51",
+       "value": 51
+      },
+      "fiber": {
+       "raw": "11",
+       "value": 11
+      },
+      "sugars": {
+       "raw": "7",
+       "value": 7
+      },
+      "protein": {
+       "raw": "20",
+       "value": 20
+      }
+     },
+     "allergens": "Tree nuts, Soy, Sesame"
+    },
+    {
+     "name": "Omega Glow",
+     "values": {
+      "servingG": {
+       "raw": "515",
+       "value": 515
+      },
+      "calories": {
+       "raw": "750",
+       "value": 750
+      },
+      "totalFat": {
+       "raw": "45",
+       "value": 45
+      },
+      "satFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "60",
+       "value": 60
+      },
+      "sodium": {
+       "raw": "1,138",
+       "value": 1138
+      },
+      "carbs": {
+       "raw": "52",
+       "value": 52
+      },
+      "fiber": {
+       "raw": "7",
+       "value": 7
+      },
+      "sugars": {
+       "raw": "10",
+       "value": 10
+      },
+      "protein": {
+       "raw": "32",
+       "value": 32
+      }
+     },
+     "allergens": "Fish, Tree nuts, Soy, Sesame"
+    }
+   ]
+  },
+  {
+   "title": "Salads",
+   "rows": [
+    {
+     "name": "Guacamole Greens",
+     "values": {
+      "servingG": {
+       "raw": "614",
+       "value": 614
+      },
+      "calories": {
+       "raw": "505",
+       "value": 505
+      },
+      "totalFat": {
+       "raw": "30",
+       "value": 30
+      },
+      "satFat": {
+       "raw": "3",
+       "value": 3
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "1,685",
+       "value": 1685
+      },
+      "carbs": {
+       "raw": "32",
+       "value": 32
+      },
+      "fiber": {
+       "raw": "7",
+       "value": 7
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "27",
+       "value": 27
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Chicken Sesame Crunch Salad",
+     "values": {
+      "servingG": {
+       "raw": "496",
+       "value": 496
+      },
+      "calories": {
+       "raw": "615",
+       "value": 615
+      },
+      "totalFat": {
+       "raw": "29",
+       "value": 29
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "1,433",
+       "value": 1433
+      },
+      "carbs": {
+       "raw": "54",
+       "value": 54
+      },
+      "fiber": {
+       "raw": "9",
+       "value": 9
+      },
+      "sugars": {
+       "raw": "21",
+       "value": 21
+      },
+      "protein": {
+       "raw": "35",
+       "value": 35
+      }
+     },
+     "allergens": "Wheat, Sesame"
+    },
+    {
+     "name": "Buffalo Chicken",
+     "values": {
+      "servingG": {
+       "raw": "541",
+       "value": 541
+      },
+      "calories": {
+       "raw": "580",
+       "value": 580
+      },
+      "totalFat": {
+       "raw": "35",
+       "value": 35
+      },
+      "satFat": {
+       "raw": "6",
+       "value": 6
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "100",
+       "value": 100
+      },
+      "sodium": {
+       "raw": "1,935",
+       "value": 1935
+      },
+      "carbs": {
+       "raw": "30",
+       "value": 30
+      },
+      "fiber": {
+       "raw": "8",
+       "value": 8
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "37",
+       "value": 37
+      }
+     },
+     "allergens": "Dairy, Eggs, Fish, Wheat"
+    },
+    {
+     "name": "Super Green Goddess",
+     "values": {
+      "servingG": {
+       "raw": "347",
+       "value": 347
+      },
+      "calories": {
+       "raw": "465",
+       "value": 465
+      },
+      "totalFat": {
+       "raw": "32",
+       "value": 32
+      },
+      "satFat": {
+       "raw": "3",
+       "value": 3
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "1,230",
+       "value": 1230
+      },
+      "carbs": {
+       "raw": "36",
+       "value": 36
+      },
+      "fiber": {
+       "raw": "13",
+       "value": 13
+      },
+      "sugars": {
+       "raw": "8",
+       "value": 8
+      },
+      "protein": {
+       "raw": "12",
+       "value": 12
+      }
+     },
+     "allergens": "Dairy, Eggs, Tree nuts"
+    },
+    {
+     "name": "Kale Caesar",
+     "values": {
+      "servingG": {
+       "raw": "415",
+       "value": 415
+      },
+      "calories": {
+       "raw": "545",
+       "value": 545
+      },
+      "totalFat": {
+       "raw": "35",
+       "value": 35
+      },
+      "satFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "115",
+       "value": 115
+      },
+      "sodium": {
+       "raw": "1,549",
+       "value": 1549
+      },
+      "carbs": {
+       "raw": "18",
+       "value": 18
+      },
+      "fiber": {
+       "raw": "5",
+       "value": 5
+      },
+      "sugars": {
+       "raw": "5",
+       "value": 5
+      },
+      "protein": {
+       "raw": "41",
+       "value": 41
+      }
+     },
+     "allergens": "Dairy, Eggs, Fish, Wheat"
+    },
+    {
+     "name": "Hummus Crunch",
+     "values": {
+      "servingG": {
+       "raw": "562",
+       "value": 562
+      },
+      "calories": {
+       "raw": "505",
+       "value": 505
+      },
+      "totalFat": {
+       "raw": "27",
+       "value": 27
+      },
+      "satFat": {
+       "raw": "4",
+       "value": 4
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "1,818",
+       "value": 1818
+      },
+      "carbs": {
+       "raw": "42",
+       "value": 42
+      },
+      "fiber": {
+       "raw": "10",
+       "value": 10
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "21",
+       "value": 21
+      }
+     },
+     "allergens": "Dairy, Wheat, Sesame"
+    }
+   ]
+  },
+  {
+   "title": "Kids Meals",
+   "rows": [
+    {
+     "name": "Ranchy Chicken + Rice",
+     "values": {
+      "servingG": {
+       "raw": "294",
+       "value": 294
+      },
+      "calories": {
+       "raw": "550",
+       "value": 550
+      },
+      "totalFat": {
+       "raw": "32",
+       "value": 32
+      },
+      "satFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "105",
+       "value": 105
+      },
+      "sodium": {
+       "raw": "1,330",
+       "value": 1330
+      },
+      "carbs": {
+       "raw": "34",
+       "value": 34
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "33",
+       "value": 33
+      }
+     },
+     "allergens": "Dairy, Eggs"
+    },
+    {
+     "name": "Honest Kids Apple Juice",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "35",
+       "value": 35
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "15",
+       "value": 15
+      },
+      "carbs": {
+       "raw": "9",
+       "value": 9
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "8",
+       "value": 8
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Mini Mezze",
+     "values": {
+      "servingG": {
+       "raw": "219",
+       "value": 219
+      },
+      "calories": {
+       "raw": "295",
+       "value": 295
+      },
+      "totalFat": {
+       "raw": "8",
+       "value": 8
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "730",
+       "value": 730
+      },
+      "carbs": {
+       "raw": "26",
+       "value": 26
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "30",
+       "value": 30
+      }
+     },
+     "allergens": "Wheat, Sesame"
+    },
+    {
+     "name": "Little Harvest",
+     "values": {
+      "servingG": {
+       "raw": "271",
+       "value": 271
+      },
+      "calories": {
+       "raw": "460",
+       "value": 460
+      },
+      "totalFat": {
+       "raw": "29",
+       "value": 29
+      },
+      "satFat": {
+       "raw": "3",
+       "value": 3
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "55",
+       "value": 55
+      },
+      "sodium": {
+       "raw": "970",
+       "value": 970
+      },
+      "carbs": {
+       "raw": "29",
+       "value": 29
+      },
+      "fiber": {
+       "raw": "4",
+       "value": 4
+      },
+      "sugars": {
+       "raw": "12",
+       "value": 12
+      },
+      "protein": {
+       "raw": "25",
+       "value": 25
+      }
+     },
+     "allergens": "None"
+    }
+   ]
+  },
+  {
+   "title": "Sides",
+   "rows": [
+    {
+     "name": "Olive Oil Tortilla",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "320",
+       "value": 320
+      },
+      "totalFat": {
+       "raw": "9",
+       "value": 9
+      },
+      "satFat": {
+       "raw": "2",
+       "value": 2
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "610",
+       "value": 610
+      },
+      "carbs": {
+       "raw": "51",
+       "value": 51
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "8",
+       "value": 8
+      }
+     },
+     "allergens": "Wheat"
+    },
+    {
+     "name": "Rosemary Focaccia",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "230",
+       "value": 230
+      },
+      "totalFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "530",
+       "value": 530
+      },
+      "carbs": {
+       "raw": "34",
+       "value": 34
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "8",
+       "value": 8
+      }
+     },
+     "allergens": "Wheat"
+    },
+    {
+     "name": "SG X Siete: Green Goddess Ranch Potato Chips",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "220",
+       "value": 220
+      },
+      "totalFat": {
+       "raw": "13",
+       "value": 13
+      },
+      "satFat": {
+       "raw": "2",
+       "value": 2
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "220",
+       "value": 220
+      },
+      "carbs": {
+       "raw": "23",
+       "value": 23
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "3",
+       "value": 3
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Hummus + Focaccia",
+     "values": {
+      "servingG": {
+       "raw": "47",
+       "value": 47
+      },
+      "calories": {
+       "raw": "290",
+       "value": 290
+      },
+      "totalFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "660",
+       "value": 660
+      },
+      "carbs": {
+       "raw": "37",
+       "value": 37
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "10",
+       "value": 10
+      }
+     },
+     "allergens": "Wheat, Sesame"
+    },
+    {
+     "name": "Siete Sea Salt Potato Chips",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "210",
+       "value": 210
+      },
+      "totalFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "satFat": {
+       "raw": "2",
+       "value": 2
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "180",
+       "value": 180
+      },
+      "carbs": {
+       "raw": "27",
+       "value": 27
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "3",
+       "value": 3
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Roasted Sweet Potatoes + Hot Honey Mustard",
+     "values": {
+      "servingG": {
+       "raw": "237",
+       "value": 237
+      },
+      "calories": {
+       "raw": "410",
+       "value": 410
+      },
+      "totalFat": {
+       "raw": "21",
+       "value": 21
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "1,010",
+       "value": 1010
+      },
+      "carbs": {
+       "raw": "49",
+       "value": 49
+      },
+      "fiber": {
+       "raw": "6",
+       "value": 6
+      },
+      "sugars": {
+       "raw": "19",
+       "value": 19
+      },
+      "protein": {
+       "raw": "4",
+       "value": 4
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Roasted Sweet Potatoes + Green Goddess Ranch",
+     "values": {
+      "servingG": {
+       "raw": "231",
+       "value": 231
+      },
+      "calories": {
+       "raw": "420",
+       "value": 420
+      },
+      "totalFat": {
+       "raw": "26",
+       "value": 26
+      },
+      "satFat": {
+       "raw": "2",
+       "value": 2
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "25",
+       "value": 25
+      },
+      "sodium": {
+       "raw": "1,010",
+       "value": 1010
+      },
+      "carbs": {
+       "raw": "41",
+       "value": 41
+      },
+      "fiber": {
+       "raw": "6",
+       "value": 6
+      },
+      "sugars": {
+       "raw": "10",
+       "value": 10
+      },
+      "protein": {
+       "raw": "5",
+       "value": 5
+      }
+     },
+     "allergens": "Dairy, Eggs"
+    }
+   ]
+  },
+  {
+   "title": "Dessert",
+   "rows": [
+    {
+     "name": "Sourdough Chocolate Chip Cookie",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "240",
+       "value": 240
+      },
+      "totalFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "satFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "30",
+       "value": 30
+      },
+      "sodium": {
+       "raw": "200",
+       "value": 200
+      },
+      "carbs": {
+       "raw": "32",
+       "value": 32
+      },
+      "fiber": {
+       "raw": "3",
+       "value": 3
+      },
+      "sugars": {
+       "raw": "16",
+       "value": 16
+      },
+      "protein": {
+       "raw": "3",
+       "value": 3
+      }
+     },
+     "allergens": "Dairy, Eggs, Wheat"
+    },
+    {
+     "name": "Crispy Rice Treat",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "190",
+       "value": 190
+      },
+      "totalFat": {
+       "raw": "10",
+       "value": 10
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "15",
+       "value": 15
+      },
+      "sodium": {
+       "raw": "80",
+       "value": 80
+      },
+      "carbs": {
+       "raw": "23",
+       "value": 23
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "6",
+       "value": 6
+      },
+      "protein": {
+       "raw": "2",
+       "value": 2
+      }
+     },
+     "allergens": "Dairy, Tree nuts"
+    },
+    {
+     "name": "Hu Salty Dark Chocolate Bar",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "380",
+       "value": 380
+      },
+      "totalFat": {
+       "raw": "28",
+       "value": 28
+      },
+      "satFat": {
+       "raw": "16",
+       "value": 16
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "200",
+       "value": 200
+      },
+      "carbs": {
+       "raw": "28",
+       "value": 28
+      },
+      "fiber": {
+       "raw": "6",
+       "value": 6
+      },
+      "sugars": {
+       "raw": "14",
+       "value": 14
+      },
+      "protein": {
+       "raw": "6",
+       "value": 6
+      }
+     },
+     "allergens": "Tree nuts"
+    },
+    {
+     "name": "Hu Cashews + Vanilla Bean Hunks",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "170",
+       "value": 170
+      },
+      "totalFat": {
+       "raw": "12",
+       "value": 12
+      },
+      "satFat": {
+       "raw": "5",
+       "value": 5
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "75",
+       "value": 75
+      },
+      "carbs": {
+       "raw": "10",
+       "value": 10
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "4",
+       "value": 4
+      },
+      "protein": {
+       "raw": "4",
+       "value": 4
+      }
+     },
+     "allergens": "Tree nuts"
+    }
+   ]
+  },
+  {
+   "title": "Drinks",
+   "rows": [
+    {
+     "name": "Fresh Blackberry Basil (Regular)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "100",
+       "value": 100
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "100",
+       "value": 100
+      },
+      "carbs": {
+       "raw": "25",
+       "value": 25
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "20",
+       "value": 20
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Fresh Blackberry Basil (Large)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "150",
+       "value": 150
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "150",
+       "value": 150
+      },
+      "carbs": {
+       "raw": "38",
+       "value": 38
+      },
+      "fiber": {
+       "raw": "2",
+       "value": 2
+      },
+      "sugars": {
+       "raw": "30",
+       "value": 30
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Ginger Greens (Regular)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "110",
+       "value": 110
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "130",
+       "value": 130
+      },
+      "carbs": {
+       "raw": "26",
+       "value": 26
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "19",
+       "value": 19
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Ginger Greens (Large)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "160",
+       "value": 160
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "190",
+       "value": 190
+      },
+      "carbs": {
+       "raw": "39",
+       "value": 39
+      },
+      "fiber": {
+       "raw": "1",
+       "value": 1
+      },
+      "sugars": {
+       "raw": "29",
+       "value": 29
+      },
+      "protein": {
+       "raw": "1",
+       "value": 1
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Signature Lemonade (Regular)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "100",
+       "value": 100
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "115",
+       "value": 115
+      },
+      "carbs": {
+       "raw": "26",
+       "value": 26
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "21",
+       "value": 21
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Signature Lemonade (Large)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "150",
+       "value": 150
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "170",
+       "value": 170
+      },
+      "carbs": {
+       "raw": "38",
+       "value": 38
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "32",
+       "value": 32
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Tropical Black Tea (Regular)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Tropical Black Tea (Large)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Harney & Sons Organic Lemonade",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "80",
+       "value": 80
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "20",
+       "value": 20
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "20",
+       "value": 20
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "OLIPOP Lemon Lime Soda",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "50",
+       "value": 50
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "25",
+       "value": 25
+      },
+      "carbs": {
+       "raw": "16",
+       "value": 16
+      },
+      "fiber": {
+       "raw": "9",
+       "value": 9
+      },
+      "sugars": {
+       "raw": "4",
+       "value": 4
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "OLIPOP Vintage Cola",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "35",
+       "value": 35
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "25",
+       "value": 25
+      },
+      "carbs": {
+       "raw": "16",
+       "value": 16
+      },
+      "fiber": {
+       "raw": "9",
+       "value": 9
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Still Water",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Spindrift Raspberry Lime",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "5",
+       "value": 5
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "1",
+       "value": 1
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "1",
+       "value": 1
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Sparkling Water",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Organic Hibiscus Berry Tea",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Organic Jasmine Green Tea",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Loonen Still Water (Large)",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Health-Ade Kombucha Blueberry Pomegranate",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "60",
+       "value": 60
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "14",
+       "value": 14
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "11",
+       "value": 11
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
+     "name": "Spindrift Lemon",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "3",
+       "value": 3
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    }
+   ]
+  }
+ ],
+ "ingredients": [
+  {
+   "section": "Featured Menu",
+   "name": "Meat Tornado",
+   "raw": "Tortilla (102g), Umami Rice (95g), Crispy Onions (6g), Antibiotic-Free Blackened Chicken (105g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Crumbled Bacon (20g), White Cheddar (35g), Honey BBQ Sauce (129g)",
+   "parts": [
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Umami Rice",
+     "grams": 95
+    },
+    {
+     "name": "Crispy Onions",
+     "grams": 6
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 105
+    },
+    {
+     "name": "Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
+     "grams": 104
+    },
+    {
+     "name": "Crumbled Bacon",
+     "grams": 20
+    },
+    {
+     "name": "White Cheddar",
+     "grams": 35
+    },
+    {
+     "name": "Honey BBQ Sauce",
+     "grams": 129
+    }
+   ]
+  },
+  {
+   "section": "Featured Menu",
+   "name": "JJ's Diner",
+   "raw": "Golden Quinoa (83g), Tortilla (102g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Pickle Spear (42g), Antibiotic-Free Roasted Chicken (100g), Hot Honey Mustard Sauce (123g)",
+   "parts": [
+    {
+     "name": "Golden Quinoa",
+     "grams": 83
+    },
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Pickle Spear",
+     "grams": 42
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Hot Honey Mustard Sauce",
+     "grams": 123
+    }
+   ]
+  },
+  {
+   "section": "Featured Menu",
+   "name": "Chicky Chicky Parm Parm",
+   "raw": "Golden Quinoa (83g), Tortilla (102g), Basil (7g), Tomatoes (46g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), White Cheddar (35g), Pesto Vinaigrette (78g), Sweetgreen Hot Sauce (28g)",
+   "parts": [
+    {
+     "name": "Golden Quinoa",
+     "grams": 83
+    },
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Basil",
+     "grams": 7
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Parmesan Crisps",
+     "grams": 20
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Shaved Parmesan",
+     "grams": 17
+    },
+    {
+     "name": "White Cheddar",
+     "grams": 35
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 78
+    },
+    {
+     "name": "Sweetgreen Hot Sauce",
+     "grams": 28
+    }
+   ]
+  },
+  {
+   "section": "Featured Menu",
+   "name": "Literally The Best Ever",
+   "raw": "Chopped Romaine (140g), Tortilla (102g), Tomatoes (46g), Pickled Onions (38g), Raw Carrots (23g), Seasoned Chickpeas (48g), Roasted Tofu (101g), Pesto Vinaigrette (78g), Lime Cilantro Jalapeño Sauce (40g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Seasoned Chickpeas",
+     "grams": 48
+    },
+    {
+     "name": "Roasted Tofu",
+     "grams": 101
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 78
+    },
+    {
+     "name": "Lime Cilantro Jalapeño Sauce",
+     "grams": 40
+    }
+   ]
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Jammy Sunday Chicken",
+   "raw": "Umami Rice (190g), Spicy Broccoli (66g), Sweet Onion Jammy (28g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Warm Roasted Sweet Potatoes (98g), Lemon Squeeze (15g), Green Goddess Ranch (35g)",
+   "parts": [
+    {
+     "name": "Umami Rice",
+     "grams": 190
+    },
+    {
+     "name": "Spicy Broccoli",
+     "grams": 66
+    },
+    {
+     "name": "Sweet Onion Jammy",
+     "grams": 28
+    },
+    {
+     "name": "Antibiotic-Free Rotisserie-Seasoned Chicken",
+     "grams": 150
+    },
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 98
+    },
+    {
+     "name": "Lemon Squeeze",
+     "grams": 15
+    },
+    {
+     "name": "Green Goddess Ranch",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Wild Chicken Bello",
+   "raw": "Wild Rice (190g), Sweet Onion Jammy (28g), Warm Portobello Mix (65g), Napa Cabbage Slaw (49g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Warm Roasted Sweet Potatoes (98g), Charred Jalapeño Ranch (42g)",
+   "parts": [
+    {
+     "name": "Wild Rice",
+     "grams": 190
+    },
+    {
+     "name": "Sweet Onion Jammy",
+     "grams": 28
+    },
+    {
+     "name": "Warm Portobello Mix",
+     "grams": 65
+    },
+    {
+     "name": "Napa Cabbage Slaw",
+     "grams": 49
+    },
+    {
+     "name": "Antibiotic-Free Rotisserie-Seasoned Chicken",
+     "grams": 150
+    },
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 98
+    },
+    {
+     "name": "Charred Jalapeño Ranch",
+     "grams": 42
+    }
+   ]
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Caramelized Garlic Steak",
+   "raw": "Wild Rice (190g), Spicy Broccoli (66g), Sweet Onion Jammy (28g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Warm Roasted Sweet Potatoes (98g), Pesto Vinaigrette (39g)",
+   "parts": [
+    {
+     "name": "Wild Rice",
+     "grams": 190
+    },
+    {
+     "name": "Spicy Broccoli",
+     "grams": 66
+    },
+    {
+     "name": "Sweet Onion Jammy",
+     "grams": 28
+    },
+    {
+     "name": "Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
+     "grams": 104
+    },
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 98
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 39
+    }
+   ]
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Miso Glazed Salmon",
+   "raw": "Umami Rice (190g), Cucumbers (44g), Nori Sesame Seasoning (2g), Crispy Onions (6g), Antibiotic-Free Miso Glazed Salmon (117g), Napa Cabbage Slaw (49g), Avocado Mash (66g), Lemon Squeeze (15g), Spicy Cashew (45g)",
+   "parts": [
+    {
+     "name": "Umami Rice",
+     "grams": 190
+    },
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Nori Sesame Seasoning",
+     "grams": 2
+    },
+    {
+     "name": "Crispy Onions",
+     "grams": 6
+    },
+    {
+     "name": "Antibiotic-Free Miso Glazed Salmon",
+     "grams": 117
+    },
+    {
+     "name": "Napa Cabbage Slaw",
+     "grams": 49
+    },
+    {
+     "name": "Avocado Mash",
+     "grams": 66
+    },
+    {
+     "name": "Lemon Squeeze",
+     "grams": 15
+    },
+    {
+     "name": "Spicy Cashew",
+     "grams": 45
+    }
+   ]
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Hot Honey Chicken",
+   "raw": "Golden Quinoa (166g), Crispy Onions (6g), Antibiotic-Free Blackened Chicken (210g), Napa Cabbage Slaw (49g), Warm Roasted Sweet Potatoes (98g), Hot Honey Mustard Sauce (41g)",
+   "parts": [
+    {
+     "name": "Golden Quinoa",
+     "grams": 166
+    },
+    {
+     "name": "Crispy Onions",
+     "grams": 6
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 210
+    },
+    {
+     "name": "Napa Cabbage Slaw",
+     "grams": 49
+    },
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 98
+    },
+    {
+     "name": "Hot Honey Mustard Sauce",
+     "grams": 41
+    }
+   ]
+  },
+  {
+   "section": "Wraps",
+   "name": "Classic Chicken Caesar",
+   "raw": "Chopped Romaine (140g), Tortilla (102g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Caesar (78g), Lemon Squeeze (15g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Parmesan Crisps",
+     "grams": 20
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Shaved Parmesan",
+     "grams": 17
+    },
+    {
+     "name": "Caesar",
+     "grams": 78
+    },
+    {
+     "name": "Lemon Squeeze",
+     "grams": 15
+    }
+   ]
+  },
+  {
+   "section": "Wraps",
+   "name": "Cali Chicken Club",
+   "raw": "Chopped Romaine (140g), Tortilla (102g), Tomatoes (46g), Garlic Breadcrumbs (14g), Antibiotic-Free Roasted Chicken (100g), Crumbled Bacon (20g), Avocado Mash (66g), Garlic Aioli (102g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Crumbled Bacon",
+     "grams": 20
+    },
+    {
+     "name": "Avocado Mash",
+     "grams": 66
+    },
+    {
+     "name": "Garlic Aioli",
+     "grams": 102
+    }
+   ]
+  },
+  {
+   "section": "Wraps",
+   "name": "Chicken Jalapeño Ranch",
+   "raw": "Tortilla (102g), Umami Rice (95g), Shredded Cabbage (25g), Pickled Onions (38g), Corn Salsa (120g), Antibiotic-Free Blackened Chicken (105g), White Cheddar (35g), Charred Jalapeño Ranch (126g)",
+   "parts": [
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Umami Rice",
+     "grams": 95
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Corn Salsa",
+     "grams": 120
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 105
+    },
+    {
+     "name": "White Cheddar",
+     "grams": 35
+    },
+    {
+     "name": "Charred Jalapeño Ranch",
+     "grams": 126
+    }
+   ]
+  },
+  {
+   "section": "Wraps",
+   "name": "Umami Chicken Rice",
+   "raw": "Tortilla (102g), Umami Rice (95g), Shredded Cabbage (25g), Sweet Onion Jammy (28g), Crumbled Bacon (20g), White Cheddar (35g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Pesto Vinaigrette (39g)",
+   "parts": [
+    {
+     "name": "Tortilla",
+     "grams": 102
+    },
+    {
+     "name": "Umami Rice",
+     "grams": 95
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Sweet Onion Jammy",
+     "grams": 28
+    },
+    {
+     "name": "Crumbled Bacon",
+     "grams": 20
+    },
+    {
+     "name": "White Cheddar",
+     "grams": 35
+    },
+    {
+     "name": "Antibiotic-Free Rotisserie-Seasoned Chicken",
+     "grams": 150
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 39
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Avocado Ranch",
+   "raw": "Chopped Romaine (140g), Umami Rice (95g), Apples (32g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Antibiotic-Free Blackened Chicken (105g), Avocado Mash (66g), Green Goddess Ranch (35g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Umami Rice",
+     "grams": 95
+    },
+    {
+     "name": "Apples",
+     "grams": 32
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 105
+    },
+    {
+     "name": "Avocado Mash",
+     "grams": 66
+    },
+    {
+     "name": "Green Goddess Ranch",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Crispy Rice Bowl",
+   "raw": "Organic Arugula (60g), Wild Rice (95g), Cilantro (5g), Cucumbers (44g), Shredded Cabbage (25g), Roasted Almonds (14g), Crispy Rice (26g), Raw Carrots (23g), Antibiotic-Free Blackened Chicken (105g), Lime Squeeze (15g), Spicy Cashew (45g)",
+   "parts": [
+    {
+     "name": "Organic Arugula",
+     "grams": 60
+    },
+    {
+     "name": "Wild Rice",
+     "grams": 95
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5
+    },
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Roasted Almonds",
+     "grams": 14
+    },
+    {
+     "name": "Crispy Rice",
+     "grams": 26
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 105
+    },
+    {
+     "name": "Lime Squeeze",
+     "grams": 15
+    },
+    {
+     "name": "Spicy Cashew",
+     "grams": 45
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Harvest Bowl",
+   "raw": "Organic Shredded Kale (70g), Wild Rice (95g), Roasted Sweet Potatoes (39g), Roasted Almonds (14g), Apples (32g), Goat Cheese (34g), Antibiotic-Free Roasted Chicken (100g), Balsamic Vinaigrette (41g)",
+   "parts": [
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Wild Rice",
+     "grams": 95
+    },
+    {
+     "name": "Roasted Sweet Potatoes",
+     "grams": 39
+    },
+    {
+     "name": "Roasted Almonds",
+     "grams": 14
+    },
+    {
+     "name": "Apples",
+     "grams": 32
+    },
+    {
+     "name": "Goat Cheese",
+     "grams": 34
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Balsamic Vinaigrette",
+     "grams": 41
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Pesto Parm",
+   "raw": "Organic Baby Spinach (60g), Golden Quinoa (83g), Spicy Broccoli (33g), Tomatoes (46g), Garlic Breadcrumbs (14g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Pesto Vinaigrette (39g), Sweetgreen Hot Sauce (28g)",
+   "parts": [
+    {
+     "name": "Organic Baby Spinach",
+     "grams": 60
+    },
+    {
+     "name": "Golden Quinoa",
+     "grams": 83
+    },
+    {
+     "name": "Spicy Broccoli",
+     "grams": 33
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Shaved Parmesan",
+     "grams": 17
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 39
+    },
+    {
+     "name": "Sweetgreen Hot Sauce",
+     "grams": 28
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Steak Honey Crunch",
+   "raw": "Chopped Romaine (140g), Golden Quinoa (83g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Hot Honey Mustard Sauce (41g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Golden Quinoa",
+     "grams": 83
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
+     "grams": 104
+    },
+    {
+     "name": "Hot Honey Mustard Sauce",
+     "grams": 41
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Shroomami",
+   "raw": "Organic Shredded Kale (70g), Wild Rice (95g), Basil (7g), Cucumbers (44g), Shredded Cabbage (25g), Roasted Almonds (14g), Warm Portobello Mix (65g), Roasted Tofu (101g), Miso Sesame Ginger (36g)",
+   "parts": [
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Wild Rice",
+     "grams": 95
+    },
+    {
+     "name": "Basil",
+     "grams": 7
+    },
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Roasted Almonds",
+     "grams": 14
+    },
+    {
+     "name": "Warm Portobello Mix",
+     "grams": 65
+    },
+    {
+     "name": "Roasted Tofu",
+     "grams": 101
+    },
+    {
+     "name": "Miso Sesame Ginger",
+     "grams": 36
+    }
+   ]
+  },
+  {
+   "section": "Bowls",
+   "name": "Omega Glow",
+   "raw": "Chopped Romaine (140g), Umami Rice (95g), Cilantro (5g), Shredded Cabbage (25g), Roasted Almonds (14g), Raw Carrots (23g), Corn Salsa (60g), Antibiotic-Free Miso Glazed Salmon (117g), Miso Sesame Ginger (36g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Umami Rice",
+     "grams": 95
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Roasted Almonds",
+     "grams": 14
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Corn Salsa",
+     "grams": 60
+    },
+    {
+     "name": "Antibiotic-Free Miso Glazed Salmon",
+     "grams": 117
+    },
+    {
+     "name": "Miso Sesame Ginger",
+     "grams": 36
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Guacamole Greens",
+   "raw": "Chopped Romaine (140g), Organic Spring Mix (70g), Shredded Cabbage (25g), Pickled Onions (38g), Corn Salsa (120g), Antibiotic-Free Roasted Chicken (100g), Avocado Mash (66g), Lime Squeeze (15g), Lime Cilantro Jalapeño Sauce (40g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Organic Spring Mix",
+     "grams": 70
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Corn Salsa",
+     "grams": 120
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Avocado Mash",
+     "grams": 66
+    },
+    {
+     "name": "Lime Squeeze",
+     "grams": 15
+    },
+    {
+     "name": "Lime Cilantro Jalapeño Sauce",
+     "grams": 40
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Sesame Crunch Salad",
+   "raw": "Chopped Romaine (140g), Organic Shredded Kale (70g), Shredded Cabbage (25g), Sesame Crunch (21g), Raw Carrots (23g), Crispy Noodles (33g), Antibiotic-Free Roasted Chicken (100g), Napa Cabbage Slaw (49g), Citrus Sesame Vinaigrette (35g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Sesame Crunch",
+     "grams": 21
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Crispy Noodles",
+     "grams": 33
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Napa Cabbage Slaw",
+     "grams": 49
+    },
+    {
+     "name": "Citrus Sesame Vinaigrette",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Chicken",
+   "raw": "Chopped Romaine (140g), Organic Shredded Kale (70g), Cilantro (5g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Raw Carrots (23g), Antibiotic-Free Blackened Chicken (105g), Feta Crumble (33g), Caesar (39g), Sweetgreen Hot Sauce (28g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Pickled Onions",
+     "grams": 38
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Antibiotic-Free Blackened Chicken",
+     "grams": 105
+    },
+    {
+     "name": "Feta Crumble",
+     "grams": 33
+    },
+    {
+     "name": "Caesar",
+     "grams": 39
+    },
+    {
+     "name": "Sweetgreen Hot Sauce",
+     "grams": 28
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Super Green Goddess",
+   "raw": "Organic Shredded Kale (70g), Organic Baby Spinach (60g), Roasted Sweet Potatoes (39g), Shredded Cabbage (25g), Spicy Broccoli (33g), Roasted Almonds (14g), Raw Carrots (23g), Seasoned Chickpeas (48g), Green Goddess Ranch (35g)",
+   "parts": [
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Organic Baby Spinach",
+     "grams": 60
+    },
+    {
+     "name": "Roasted Sweet Potatoes",
+     "grams": 39
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Spicy Broccoli",
+     "grams": 33
+    },
+    {
+     "name": "Roasted Almonds",
+     "grams": 14
+    },
+    {
+     "name": "Raw Carrots",
+     "grams": 23
+    },
+    {
+     "name": "Seasoned Chickpeas",
+     "grams": 48
+    },
+    {
+     "name": "Green Goddess Ranch",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Kale Caesar",
+   "raw": "Chopped Romaine (140g), Organic Shredded Kale (70g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Caesar (39g), Lemon Squeeze (15g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Parmesan Crisps",
+     "grams": 20
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Shaved Parmesan",
+     "grams": 17
+    },
+    {
+     "name": "Caesar",
+     "grams": 39
+    },
+    {
+     "name": "Lemon Squeeze",
+     "grams": 15
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "name": "Hummus Crunch",
+   "raw": "Chopped Romaine (140g), Organic Shredded Kale (70g), Basil (7g), Cucumbers (44g), Shredded Cabbage (25g), Tomatoes (46g), Garlic Breadcrumbs (14g), Seasoned Chickpeas (48g), Hummus (47g), Napa Cabbage Slaw (49g), Feta Crumble (33g), Pesto Vinaigrette (39g)",
+   "parts": [
+    {
+     "name": "Chopped Romaine",
+     "grams": 140
+    },
+    {
+     "name": "Organic Shredded Kale",
+     "grams": 70
+    },
+    {
+     "name": "Basil",
+     "grams": 7
+    },
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Shredded Cabbage",
+     "grams": 25
+    },
+    {
+     "name": "Tomatoes",
+     "grams": 46
+    },
+    {
+     "name": "Garlic Breadcrumbs",
+     "grams": 14
+    },
+    {
+     "name": "Seasoned Chickpeas",
+     "grams": 48
+    },
+    {
+     "name": "Hummus",
+     "grams": 47
+    },
+    {
+     "name": "Napa Cabbage Slaw",
+     "grams": 49
+    },
+    {
+     "name": "Feta Crumble",
+     "grams": 33
+    },
+    {
+     "name": "Pesto Vinaigrette",
+     "grams": 39
+    }
+   ]
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Ranchy Chicken + Rice",
+   "raw": "Wild Rice (95g), Cucumbers (44g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Green Goddess Ranch (35g)",
+   "parts": [
+    {
+     "name": "Wild Rice",
+     "grams": 95
+    },
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Parmesan Crisps",
+     "grams": 20
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Green Goddess Ranch",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Honest Kids Apple Juice",
+   "raw": "Filtered Water, Organic Apple Juice From Concentrate, Natural Flavor, Vitamin C (Absorbic Acid), Organic Natural Flavor, Citric Acid (Provides Tartness)",
+   "parts": []
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Mini Mezze",
+   "raw": "Cucumbers (44g), Focaccia Breadstick (28g), Hummus (47g), Antibiotic-Free Roasted Chicken (100g)",
+   "parts": [
+    {
+     "name": "Cucumbers",
+     "grams": 44
+    },
+    {
+     "name": "Focaccia Breadstick",
+     "grams": 28
+    },
+    {
+     "name": "Hummus",
+     "grams": 47
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    }
+   ]
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Little Harvest",
+   "raw": "Apples (32g), Antibiotic-Free Roasted Chicken (100g), Warm Roasted Sweet Potatoes (98g), Balsamic Vinaigrette (41g)",
+   "parts": [
+    {
+     "name": "Apples",
+     "grams": 32
+    },
+    {
+     "name": "Antibiotic-Free Roasted Chicken",
+     "grams": 100
+    },
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 98
+    },
+    {
+     "name": "Balsamic Vinaigrette",
+     "grams": 41
+    }
+   ]
+  },
+  {
+   "section": "Sides",
+   "name": "Olive Oil Tortilla",
+   "raw": "WHEAT FLOUR, WATER, EXTRA VIRGIN OLIVE OIL, SEA SALT.",
+   "parts": []
+  },
+  {
+   "section": "Sides",
+   "name": "Rosemary Focaccia",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Sides",
+   "name": "SG X Siete: Green Goddess Ranch Potato Chips",
+   "raw": "Potatoes, Avocado Oil, Seasoning Blend (Onion Powder, Poblano Powder, Sea Salt, Date Sugar, Garlic Powder, Chive Powder, Lemon Juice Powder (Tapioca, Maltodextrin, Lemon Juice, Lemon Oil), Nutritional Yeast, Black Pepper, Citric Acid, Dill, Sumac And Distilled White Vinegar Powder (Tapioca Solids, Distilled White, Vinegar))",
+   "parts": []
+  },
+  {
+   "section": "Sides",
+   "name": "Hummus + Focaccia",
+   "raw": "Hummus (47g)",
+   "parts": [
+    {
+     "name": "Hummus",
+     "grams": 47
+    }
+   ]
+  },
+  {
+   "section": "Sides",
+   "name": "Siete Sea Salt Potato Chips",
+   "raw": "Potatoes, Avocado Oil, Sea Salt",
+   "parts": []
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Sweet Potatoes + Hot Honey Mustard",
+   "raw": "Warm Roasted Sweet Potatoes (196g), Hot Honey Mustard Sauce (41g)",
+   "parts": [
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 196
+    },
+    {
+     "name": "Hot Honey Mustard Sauce",
+     "grams": 41
+    }
+   ]
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Sweet Potatoes + Green Goddess Ranch",
+   "raw": "Warm Roasted Sweet Potatoes (196g), Green Goddess Ranch (35g)",
+   "parts": [
+    {
+     "name": "Warm Roasted Sweet Potatoes",
+     "grams": 196
+    },
+    {
+     "name": "Green Goddess Ranch",
+     "grams": 35
+    }
+   ]
+  },
+  {
+   "section": "Dessert",
+   "name": "Sourdough Chocolate Chip Cookie",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Dessert",
+   "name": "Crispy Rice Treat",
+   "raw": "Brown Rice Honey Butter (Cream, Salt) Coconut Sugar Roasted Sunflower Seeds Coconut Oil Quinoa Puffed Millet Dates Vanilla Extract Salt Sunflower Oil Coconut Oil Sunflower Lecithin",
+   "parts": []
+  },
+  {
+   "section": "Dessert",
+   "name": "Hu Salty Dark Chocolate Bar",
+   "raw": "Organic Fair-Trade Cacao, Unrefined Organic Coconut Sugar, Organic Fair-Trade Cocoa Butter, Sea Salt",
+   "parts": []
+  },
+  {
+   "section": "Dessert",
+   "name": "Hu Cashews + Vanilla Bean Hunks",
+   "raw": "Organic Cashew, Organic Cacao, Unrefined Organic Coconut Sugar, Organic Fair-Trade Cocoa Butter, Sea Salt, Vanilla Bean",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Fresh Blackberry Basil (Regular)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Fresh Blackberry Basil (Large)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Ginger Greens (Regular)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Ginger Greens (Large)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Lemonade (Regular)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Lemonade (Large)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropical Black Tea (Regular)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropical Black Tea (Large)",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Harney & Sons Organic Lemonade",
+   "raw": "Triple Filtered Water, Organic Maple Syrup, Organic Lemon Juice Concentrate, Organic Lemon Flavor",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Lemon Lime Soda",
+   "raw": "Carbonated Water, Olismart (Cassava Root Fiber, Chicory Root Inulin, Jerusalem Artichoke Inulin, Nopal Cactus*, Marshmallow Root*, Calendula Flower*, Kudzu Root*), Lemon Juice, Quince Juice Concentrate, Apple Juice Concentrate, Cassava Root Syrup, Key Lime Juice Concentrate, Stevia Leaf*, Himalayan Pink Salt, Natural Key Lime Flavor *Extract",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Vintage Cola",
+   "raw": "Carbonated Water, Olismart (Cassava Root Fiber, Chicory Root Inulin, Jerusalem Artichoke Inulin, Nopal Cactus*, Marshmallow Root*, Calendula Flower*, Kudzu Root*), Cassava Root Syrup, Apple Juice Concentrate, Lime Juice, Natural Cola Flavor, Alpinia Galanga Root*, Stevia Leaf*, Himalayan Pink Salt, Green Tea Caffeine*, Natural Vanilla Flavor, Natural Caramel Flavor, Cinnamon* *Extract",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Still Water",
+   "raw": "Purified water",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Raspberry Lime",
+   "raw": "Carbonated Water, Raspberry Puree, Lime Juice",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Sparkling Water",
+   "raw": "Purified water",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Organic Hibiscus Berry Tea",
+   "raw": "Triple Filtered Water, Organic Hibiscus, Organic Rosehips, Organic Orange Peel, Crimson Clover, Beet Powder, Natural Strawberry Flavor, Natural Raspberry Flavor, Citric Acid, Pink Himalayan Sea Salt",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Organic Jasmine Green Tea",
+   "raw": "Triple Filtered Water, Jasmine Green Tea, Soba, Yaupon, Pink Himalayan Sea Salt Citric Acid",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Loonen Still Water (Large)",
+   "raw": "Purified water",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Health-Ade Kombucha Blueberry Pomegranate",
+   "raw": "Organic Kombucha, Pomegranate Juice (Water, Pomegranate Juice Concentrate), Blueberry Puree, Pomegranate Essence, Live Active Cultures (Bacillus Coagulans)",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Lemon",
+   "raw": "Carbonated Water, Lemon Juice",
+   "parts": []
+  }
+ ]
+}

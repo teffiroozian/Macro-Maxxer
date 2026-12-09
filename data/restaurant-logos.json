@@ -117,6 +117,15 @@
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "sweetgreen": {
+      "path": "/restaurants/sweetgreen/brand/logo.svg",
+      "sourcePath": "/restaurants/sweetgreen/brand/logo-source.svg",
+      "sourceUrl": "https://www.sweetgreen.com/menu",
+      "sourceLocator": "Header wordmark on sweetgreen.com (inline SVG in a.branding, 'link to sweetgreen homepage'); saved from the page with the site's own .branding color (#00473c, screen.css) set as its fill, since the SVG itself takes currentColor",
+      "retrievedAt": "2026-12-09",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

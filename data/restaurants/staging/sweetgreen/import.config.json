@@ -1,0 +1,96 @@
+{
+ "id": "sweetgreen",
+ "name": "Sweetgreen",
+ "evidence": {
+  "primaryStore": "union-square",
+  "stores": ["union-square", "back-bay", "dupont"],
+  "nutrition": "evidence/nutrition-{store}.json",
+  "ordering": "evidence/ordering-{store}.json",
+  "menuPage": "evidence/menu-page.json",
+  "cateringPdf": "evidence/catering-menu-11.11.26.pdf"
+ },
+ "brand": {
+  "logo": {
+   "sourceUrl": "https://www.sweetgreen.com/menu",
+   "sourceLocator": "Header wordmark on sweetgreen.com (inline SVG in a.branding, 'link to sweetgreen homepage'); saved from the page with the site's own .branding color (#00473c, screen.css) set as its fill, since the SVG itself takes currentColor",
+   "retrievedAt": "2026-12-09"
+  },
+  "coverColor": {
+   "hex": "#00473C",
+   "source": "sweetgreen.com screen.css: .branding{color:#00473c}, the color of the header wordmark"
+  }
+ },
+ "app": {
+  "brand": "Sweetgreen",
+  "storeUrl": "https://order.sweetgreen.com/union-square/menu",
+  "storeLabel": "Sweetgreen ordering site, Union Square (New York)",
+  "nutritionPage": "https://www.sweetgreen.com/nutrition/union-square",
+  "showPartial": true,
+  "categoryOrder": ["Featured Menu", "Warm Plates", "Wraps", "Bowls", "Salads", "Custom", "Kids Meals", "Sides", "Dessert", "Drinks", "Catering"]
+ },
+ "sourceRule": "Cards: Sweetgreen's own nutrition table for the store (sweetgreen.com/nutrition/<store>, full panel per item). Parts: the ordering site's own API (order.sweetgreen.com), which gives every ingredient portion with calories, protein, carbs, fat and fiber, and each item's default parts; for every item the parts add up exactly to the table's calories. sweetgreen.com/menu is a cross-check only (lowest trust).",
+ "categories": {
+  "Featured Menu": "Featured Menu", "Warm Plates": "Warm Plates", "Wraps": "Wraps", "Bowls": "Bowls", "Salads": "Salads",
+  "Custom": "Custom", "Kids Meals": "Kids Meals", "Sides": "Sides", "Dessert": "Dessert", "Drinks": "Drinks"
+ },
+ "regional": {
+  "why": "Sold at some stores only (seen in the ordering menus of 6 stores on 2026-12-09); each comes from its own store's table and ordering data and says which store.",
+  "items": [
+   { "store": "back-bay", "name": "Mediterranean Market", "label": "Back Bay (Boston)" },
+   { "store": "back-bay", "name": "Mezze Medley", "label": "Back Bay (Boston)" },
+   { "store": "dupont", "name": "Mott’s Apple Juice", "label": "Dupont (Washington, DC)" }
+  ]
+ },
+ "sizes": { "pattern": "^(.*) \\((Regular|Large)\\)$" },
+ "packagedDrinks": {
+  "why": "Bottled and canned drinks use the maker's own label from data/packaged-drinks.json; Sweetgreen's table row is checked against it.",
+  "list": {
+   "Honest Kids Apple Juice": { "ref": "honest-kids-appley-ever-after", "container": "6oz-drink-box" },
+   "OLIPOP Lemon Lime Soda": { "ref": "olipop-lemon-lime", "container": "12oz-can" },
+   "OLIPOP Vintage Cola": { "ref": "olipop-vintage-cola", "container": "12oz-can" },
+   "Spindrift Raspberry Lime": { "ref": "spindrift-raspberry-lime", "container": "12oz-can" },
+   "Spindrift Lemon": { "ref": "spindrift-lemon", "container": "12oz-can" },
+   "Health-Ade Kombucha Blueberry Pomegranate": { "ref": "health-ade-pomegranate-blueberry-can", "container": "11.5oz-can" },
+   "Mott’s Apple Juice": { "ref": "motts-100-apple-juice", "container": "6.75oz-drink-box" }
+  },
+  "notInLabels": "Harney & Sons Organic Lemonade: harney.com's own lemonade (16 oz, 170 cal, cane sugar) is not the maple lemonade Sweetgreen sells (80 cal on Sweetgreen's table); no Harney label matches, so Sweetgreen's table is used."
+ },
+ "zeroWater": {
+  "why": "Plain water: Sweetgreen's table prints 0 for every nutrient and there is no maker's label to read (house still/sparkling water).",
+  "names": ["Still Water", "Sparkling Water", "Loonen Still Water (Large)"]
+ },
+ "edits": {
+  "rule": "Every default part is removable, with Sweetgreen's own per-portion numbers (exact: the parts add up to the card). Every option in the item's own modifier groups can be added. Online-ordering limits (featured wraps not modifiable, maximum counts) are not copied.",
+  "extraPaid": "Extra = 2 x Regular (calculated) on paid parts: Sweetgreen charges one more Regular portion for the second one (checked in the ordering app 2026-12-09: Harvest Bowl roasted chicken x2 +$3.95 +110 cal, roasted sweet potatoes x2 +$0.90 +60 cal).",
+  "extraDressing": "Dressings on salads, bowls and plates: Sweetgreen's dressing step offers 1, 2 or 3 portions and its own nutrition calculator adds one full portion per step (Harvest Bowl balsamic 2 portions: +210 cal, +22 g fat). Extra = 2 portions, from that calculator.",
+  "light": "Light = half of Regular (calculated) on dressings and sauces only: Sweetgreen sells half portions of dressing (wraps: 'one full portion or two half portions') but prints no number for one.",
+  "free": "No Extra on free parts with no portion step (bases, tortilla, on-the-side dressing, squeezes and seasonings priced $0)."
+ },
+ "catering": {
+  "source": "Sweetgreen catering menu PDF (sweetgreen_catering_menu_11.11.26.pdf, linked from sweetgreen.com/catering). Ordering is through ezCater; the PDF names every entree and what each bundle and bar holds. Bread is included with every catering order.",
+  "bread": { "ingredientId": "251", "why": "Bread: Sweetgreen's own Bread add-on (100 cal) from its ordering site, the same bread offered with every bowl and salad." },
+  "entrees": ["Kale Caesar", "Guacamole Greens", "Super Green Goddess", "Hummus Crunch", "Buffalo Chicken", "Harvest Bowl", "Chicken Pesto Parm", "Crispy Rice Bowl", "Omega Glow", "Chicken Avocado Ranch", "Shroomami", "Miso Glazed Salmon", "Hot Honey Chicken"],
+  "bundles": [
+   { "name": "Individually Packaged Entrée (catering, per person)", "options": "entrees", "default": "Harvest Bowl",
+     "why": "Each catering meal is one entree (salad, warm bowl or plate), individually packaged, dressing on the side, with bread." },
+   { "name": "Greatest Hits Bundle (per person)", "options": ["Harvest Bowl", "Kale Caesar", "Super Green Goddess", "Guacamole Greens", "Buffalo Chicken"], "default": "Harvest Bowl",
+     "why": "Sold in 10s; 'each bundle includes a combination of Harvest Bowls, Kale Caesar Salads, Super Green Goddess Salads, Guacamole Greens Salads and Buffalo Chicken Salads', individually packaged with bread. One person gets one entree plus bread." },
+   { "name": "Bold & Adventurous Bundle (per person)", "options": ["Crispy Rice Bowl", "Shroomami", "Buffalo Chicken", "Hummus Crunch", "Chicken Pesto Parm"], "default": "Crispy Rice Bowl",
+     "why": "Sold in 10s; 'each bundle includes a combination of Crispy Rice Bowls, Shroomami Bowls, Buffalo Chicken Salads, Hummus Crunch Salads and Chicken Pesto Parm Bowls', individually packaged with bread. One person gets one entree plus bread." }
+  ],
+  "bar": {
+   "name": "Build Your Own Sweetgreen Bar (per person)",
+   "why": "Feeds 10: 3 bases, 1 protein, 2 dressings and 6 toppings from the lists below, bread included. Sweetgreen does not say how much of each part one guest takes, so one plate is one standard Sweetgreen portion of each pick (Estimated).",
+   "bases": ["Organic Arugula", "Organic Baby Spinach", "Chopped Romaine", "Organic Shredded Kale", "Organic Spring Mix", "Golden Quinoa", "Umami Rice", "Wild Rice"],
+   "proteins": ["Antibiotic-Free Blackened Chicken", "Antibiotic-Free Grass-Fed Caramelized Garlic Steak", "Antibiotic-Free Miso Glazed Salmon", "Antibiotic-Free Roasted Chicken", "Roasted Tofu"],
+   "toppings": ["Apples", "Seasoned Chickpeas", "Cucumbers", "Raw Carrots", "Roasted Sweet Potatoes", "Shredded Cabbage", "Spicy Broccoli", "Warm Portobello Mix", "Goat Cheese", "Feta Crumble", "Shaved Parmesan", "Parmesan Crisps", "Napa Cabbage Slaw", "Crispy Rice", "Hummus", "Crispy Onions", "Corn Salsa", "White Cheddar", "Tomatoes", "Garlic Breadcrumbs"],
+   "dressings": ["Balsamic Vinaigrette", "Caesar", "Green Goddess Ranch", "Hot Honey Mustard Sauce", "Miso Sesame Ginger", "Pesto Vinaigrette", "Spicy Cashew", "Lime Cilantro Jalapeño Sauce", "Sweetgreen Hot Sauce"],
+   "defaults": { "base": "Chopped Romaine", "protein": "Antibiotic-Free Roasted Chicken", "dressing": "Balsamic Vinaigrette" },
+   "names": { "Raw Carrots": "the PDF's 'Shredded Carrots'", "Roasted Sweet Potatoes": "the PDF's 'Sweet Potatoes'", "Green Goddess Ranch": "the PDF's 'Green Goddess'", "Hot Honey Mustard Sauce": "the PDF's 'Hot Honey Mustard'" }
+  },
+  "leftOut": {
+   "Dressings by the bottle": "Sweetgreen prints no bottle size or bottle nutrition",
+   "Add-on trays (bases, proteins, toppings in 10 servings)": "covered by the Sweetgreen Bar's own picks; a 10-serving tray has no published size"
+  }
+ }
+}

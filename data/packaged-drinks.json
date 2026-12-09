@@ -8,7 +8,9 @@
     "12oz-glass-bottle": { "label": "12 oz glass bottle", "flOz": 12 },
     "16.9oz-bottle": { "label": "16.9 oz bottle", "flOz": 16.9 },
     "6oz-drink-box": { "label": "6 oz drink box", "flOz": 6 },
-    "12oz-serving": { "label": "12 fl oz serving", "flOz": 12 }
+    "12oz-serving": { "label": "12 fl oz serving", "flOz": 12 },
+    "11.5oz-can": { "label": "11.5 oz can", "flOz": 11.5 },
+    "6.75oz-drink-box": { "label": "6.75 oz drink box", "flOz": 6.75 }
   },
   "products": {
     "coca-cola-original": {
@@ -199,6 +201,55 @@
       "source": { "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, About 6 servings per container, Serving Size 12 fl oz (360 mL) (2-liter bottle, listed as 67 fl oz; Last updated on December 06, 2026; label service of pepsicoproductfacts.com, gtin 00012000221477). 'Not a significant source' nutrients count as 0." },
       "serving": { "flOz": 12, "text": "12 fl oz (360 mL), 2-liter bottle label" },
       "nutrition": { "calories": 150, "protein": 0, "carbs": 39, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0, "sodium": 35, "sugars": 39 }
+    },
+    "honest-kids-appley-ever-after": {
+      "name": "Honest Kids Appley Ever After",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/honest", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, Serving Size 1 Drink Box 6 FL OZ (177 mL); fat, cholesterol etc. 'not a significant source'" },
+      "serving": { "flOz": 6, "text": "1 drink box (6 fl oz)" },
+      "nutrition": { "calories": 35, "protein": 0, "carbs": 9, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 15, "fiber": 0, "sugars": 8 }
+    },
+    "olipop-lemon-lime": {
+      "name": "OLIPOP Lemon Lime (9g fiber)",
+      "maker": "Olipop, Inc.",
+      "source": { "url": "https://drinkolipop.com/products/lemon-lime", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, Serving Size 1 Can (355mL)" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 40, "protein": 0, "carbs": 15, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 30, "fiber": 9, "sugars": 4 }
+    },
+    "olipop-vintage-cola": {
+      "name": "OLIPOP Vintage Cola (9g fiber)",
+      "maker": "Olipop, Inc.",
+      "source": { "url": "https://drinkolipop.com/products/vintage-cola", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts, Serving Size 1 Can (355mL)" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 50, "protein": 0, "carbs": 17, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 30, "fiber": 9, "sugars": 5 }
+    },
+    "spindrift-raspberry-lime": {
+      "name": "Spindrift Raspberry Lime Sparkling Water",
+      "maker": "Spindrift",
+      "source": { "url": "https://drinkspindrift.com/products/raspberry-lime-sparkling-water", "retrievedAt": "2026-12-09", "printed": "Nutrition summary on the product page, 12 FL (355ML); sodium, fiber, cholesterol, trans fat not printed" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 5, "protein": 0, "carbs": 1, "totalFat": 0, "satFat": 0, "transFat": null, "cholesterol": null, "sodium": null, "fiber": null, "sugars": 1 }
+    },
+    "spindrift-lemon": {
+      "name": "Spindrift Lemon Sparkling Water",
+      "maker": "Spindrift",
+      "source": { "url": "https://drinkspindrift.com/products/lemon-sparkling-water", "retrievedAt": "2026-12-09", "printed": "Nutrition summary on the product page, 12 FL (355ML); sodium, fiber, cholesterol, trans fat not printed" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 3, "protein": 0, "carbs": 1, "totalFat": 0, "satFat": 0, "transFat": null, "cholesterol": null, "sodium": null, "fiber": null, "sugars": 0 }
+    },
+    "health-ade-pomegranate-blueberry-can": {
+      "name": "Health-Ade Kombucha Pomegranate Blueberry (can)",
+      "maker": "Health-Ade",
+      "source": { "url": "https://health-ade.com/products/kombucha-pomegranate-blueberry-cans", "retrievedAt": "2026-12-09", "printed": "Nutrition Facts label image on the product page, Serving Size 1 Can (11.5 fl oz)" },
+      "serving": { "flOz": 11.5, "text": "1 can (11.5 fl oz)" },
+      "nutrition": { "calories": 60, "protein": 0, "carbs": 14, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugars": 13 }
+    },
+    "motts-100-apple-juice": {
+      "name": "Mott's 100% Apple Juice",
+      "maker": "Mott's (Keurig Dr Pepper)",
+      "source": { "url": "https://www.kdpproductfacts.com/product/a0e3h000003LK2QAAW/motts-100-apple-juice-675-fl-oz-us", "retrievedAt": "2026-12-09", "printed": "Keurig Dr Pepper's product-facts page, linked from motts.com ('View nutrition facts here'); serving 6.75 fl oz; sat fat, trans fat, cholesterol, fiber not printed" },
+      "serving": { "flOz": 6.75, "text": "1 drink box (6.75 fl oz)" },
+      "nutrition": { "calories": 100, "protein": 0, "carbs": 24, "totalFat": 0, "satFat": null, "transFat": null, "cholesterol": null, "sodium": 25, "fiber": null, "sugars": 23 }
     }
   }
 }

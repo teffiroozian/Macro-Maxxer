@@ -1,0 +1,378 @@
+{
+ "url": "https://www.sweetgreen.com/menu",
+ "retrievedAt": "2026-12-09T22:00:18.168Z",
+ "items": [
+  {
+   "section": "The Pawnee Wraps Department",
+   "name": "Meat Tornado",
+   "calories": 1245,
+   "protein": 72,
+   "carbs": 107,
+   "fat": 49
+  },
+  {
+   "section": "The Pawnee Wraps Department",
+   "name": "Chicky Chicky Parm Parm",
+   "calories": 1005,
+   "protein": 56,
+   "carbs": 79,
+   "fat": 57
+  },
+  {
+   "section": "The Pawnee Wraps Department",
+   "name": "Literally The Best Ever",
+   "calories": 780,
+   "protein": 21,
+   "carbs": 75,
+   "fat": 54
+  },
+  {
+   "section": "The Pawnee Wraps Department",
+   "name": "JJ's Diner",
+   "calories": 965,
+   "protein": 37,
+   "carbs": 108,
+   "fat": 59
+  },
+  {
+   "section": "Featured",
+   "name": "Jammy Sunday Chicken",
+   "calories": 960,
+   "protein": 40,
+   "carbs": 99,
+   "fat": 47
+  },
+  {
+   "section": "Featured",
+   "name": "Wild Chicken Bello",
+   "calories": 965,
+   "protein": 39,
+   "carbs": 105,
+   "fat": 43
+  },
+  {
+   "section": "Featured",
+   "name": "Umami Chicken Rice",
+   "calories": 1070,
+   "protein": 55,
+   "carbs": 96,
+   "fat": 48
+  },
+  {
+   "section": "Featured",
+   "name": "Sourdough Chocolate Chip Cookie",
+   "calories": 240,
+   "protein": 3,
+   "carbs": 32,
+   "fat": 11
+  },
+  {
+   "section": "Wraps",
+   "name": "Classic Chicken Caesar",
+   "calories": 830,
+   "protein": 47,
+   "carbs": 64,
+   "fat": 60
+  },
+  {
+   "section": "Wraps",
+   "name": "Cali Chicken Club",
+   "calories": 1205,
+   "protein": 47,
+   "carbs": 73,
+   "fat": 84
+  },
+  {
+   "section": "Wraps",
+   "name": "Chicken Jalapeño Ranch",
+   "calories": 1190,
+   "protein": 42,
+   "carbs": 114,
+   "fat": 80
+  },
+  {
+   "section": "Bowls",
+   "name": "Harvest Bowl",
+   "calories": 740,
+   "protein": 32,
+   "carbs": 60,
+   "fat": 41
+  },
+  {
+   "section": "Bowls",
+   "name": "Crispy Rice Bowl",
+   "calories": 640,
+   "protein": 28,
+   "carbs": 61,
+   "fat": 30
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Pesto Parm",
+   "calories": 525,
+   "protein": 35,
+   "carbs": 38,
+   "fat": 23
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Avocado Ranch",
+   "calories": 715,
+   "protein": 27,
+   "carbs": 56,
+   "fat": 42
+  },
+  {
+   "section": "Bowls",
+   "name": "Shroomami",
+   "calories": 635,
+   "protein": 18,
+   "carbs": 50,
+   "fat": 42
+  },
+  {
+   "section": "Bowls",
+   "name": "Omega Glow",
+   "calories": 750,
+   "protein": 32,
+   "carbs": 52,
+   "fat": 45
+  },
+  {
+   "section": "Bowls",
+   "name": "Steak Honey Crunch",
+   "calories": 625,
+   "protein": 33,
+   "carbs": 48,
+   "fat": 33
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Sesame Crunch",
+   "calories": 615,
+   "protein": 35,
+   "sugar": 21,
+   "carbs": 54,
+   "fat": 29
+  },
+  {
+   "section": "Salads",
+   "name": "Kale Caesar",
+   "calories": 545,
+   "protein": 41,
+   "carbs": 18,
+   "fat": 35
+  },
+  {
+   "section": "Salads",
+   "name": "Guacamole Greens",
+   "calories": 505,
+   "protein": 27,
+   "carbs": 32,
+   "fat": 30
+  },
+  {
+   "section": "Salads",
+   "name": "Super Green Goddess",
+   "calories": 465,
+   "protein": 12,
+   "sugar": 8,
+   "carbs": 36,
+   "fat": 31
+  },
+  {
+   "section": "Salads",
+   "name": "Hummus Crunch",
+   "calories": 390,
+   "protein": 12,
+   "carbs": 39,
+   "fat": 18
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Chicken",
+   "calories": 555,
+   "protein": 31,
+   "carbs": 32,
+   "fat": 34
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Caramelized Garlic Steak",
+   "calories": 900,
+   "protein": 36,
+   "carbs": 95,
+   "fat": 41
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Miso Glazed Salmon",
+   "calories": 915,
+   "protein": 34,
+   "carbs": 84,
+   "fat": 50
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Hot Honey Chicken",
+   "calories": 875,
+   "protein": 50,
+   "carbs": 72,
+   "fat": 38
+  },
+  {
+   "section": "Kids' Meals",
+   "name": "RANCHY CHICKEN + RICE",
+   "calories": 530,
+   "protein": 27,
+   "carbs": 34,
+   "fat": 31
+  },
+  {
+   "section": "Kids' Meals",
+   "name": "LITTLE HARVEST",
+   "calories": 410,
+   "protein": 18,
+   "carbs": 23,
+   "fat": 27
+  },
+  {
+   "section": "Kids' Meals",
+   "name": "Mini Mezze",
+   "calories": 295,
+   "protein": 30,
+   "carbs": 26,
+   "fat": 8
+  },
+  {
+   "section": "Kids' Meals",
+   "name": "Honest Kids Apple Juice",
+   "calories": 35,
+   "sugar": 8,
+   "carbs": 9
+  },
+  {
+   "section": "Sides",
+   "name": "Rosemary Focaccia",
+   "calories": 230,
+   "protein": 8,
+   "carbs": 34,
+   "fat": 7
+  },
+  {
+   "section": "Sides",
+   "name": "Hummus + Focaccia",
+   "calories": 290,
+   "protein": 10,
+   "carbs": 37,
+   "fat": 11
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Sweet Potatoes + Dip",
+   "calories": 340,
+   "protein": 5,
+   "carbs": 31,
+   "fat": 22
+  },
+  {
+   "section": "Sides",
+   "name": "SG x Siete: Green Goddess Ranch Potato Chips",
+   "calories": 210,
+   "protein": 3,
+   "carbs": 27,
+   "fat": 10
+  },
+  {
+   "section": "Sides",
+   "name": "Siete Sea Salt Potato Chips",
+   "calories": 220,
+   "protein": 3,
+   "carbs": 23,
+   "fat": 13
+  },
+  {
+   "section": "Sweets",
+   "name": "Crispy Rice Treat",
+   "calories": 190,
+   "sugar": 6
+  },
+  {
+   "section": "Drinks",
+   "name": "Open Water Still Water",
+   "calories": 0,
+   "sugar": 0,
+   "carbs": 0
+  },
+  {
+   "section": "Drinks",
+   "name": "Open Water Sparkling Water",
+   "calories": 0,
+   "sugar": 0,
+   "carbs": 0
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Lemon Lime Soda",
+   "calories": 35,
+   "sugar": 2,
+   "carbs": 16
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Vintage Cola",
+   "calories": 25,
+   "sugar": 4,
+   "carbs": 16
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Raspberry Lime",
+   "calories": 5,
+   "sugar": 1,
+   "carbs": 1
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Grapefruit",
+   "calories": 17,
+   "sugar": 3,
+   "carbs": 4
+  },
+  {
+   "section": "Drinks",
+   "name": "Jasmine Green Tea",
+   "calories": 0,
+   "sugar": 0,
+   "carbs": 0
+  },
+  {
+   "section": "Drinks",
+   "name": "Hibiscus Berry Clover Tea",
+   "calories": 0,
+   "sugar": 0,
+   "carbs": 0
+  },
+  {
+   "section": "Drinks",
+   "name": "Harney + Sons Organic Lemonade",
+   "calories": 80,
+   "sugar": 20,
+   "carbs": 20
+  },
+  {
+   "section": "Drinks",
+   "name": "Health-ade kombucha pink lady apple",
+   "calories": 50,
+   "sugar": 11,
+   "carbs": 12
+  },
+  {
+   "section": "Drinks",
+   "name": "Health-ade kombucha passionfruit tangerine",
+   "calories": 50,
+   "sugar": 11,
+   "carbs": 12
+  }
+ ]
+}
