@@ -29,6 +29,8 @@ class AppBridgeViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
         webView?.allowsBackForwardNavigationGestures = true
+        // A long press on a link would open Safari's page preview; native apps don't do that.
+        webView?.allowsLinkPreview = false
         bridge?.registerPluginInstance(NativeTabBarPlugin())
     }
 }

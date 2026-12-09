@@ -28,7 +28,7 @@ const plural = (n: number, word: string) => `${n} ${word.toLowerCase()}${n === 1
 function StepButton({ kind, label, disabled, onClick }: { kind: "add" | "remove"; label: string; disabled?: boolean; onClick: () => void }) {
   return (
     <button type="button" aria-label={label} disabled={disabled} onClick={onClick}
-      className={`flex size-9 items-center justify-center rounded-full disabled:opacity-35 focus-ring ${kind === "add" ? "bg-accent-strong text-white" : "bg-white text-slate-700 shadow-[0_0_0_1.5px_#e2e8f0] dark:bg-surface-card dark:text-slate-200"}`}>
+      className={`relative flex size-9 items-center justify-center rounded-full before:absolute before:-inset-1 disabled:opacity-35 focus-ring ${kind === "add" ? "bg-accent-strong text-white" : "bg-white text-slate-700 shadow-[0_0_0_1.5px_#e2e8f0] dark:bg-surface-card dark:text-slate-200"}`}>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
         {kind === "add" ? <path d="M12 5v14M5 12h14" /> : <path d="M5 12h14" />}
       </svg>
