@@ -1,0 +1,2002 @@
+{
+  "id": "panera",
+  "name": "Panera Bread",
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "ordering": "evidence/ordering-500000.json",
+    "catering": "evidence/catering-500000.json"
+  },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.panerabread.com/en-us/home.html",
+      "sourceLocator": "Header logo on panerabread.com (panera-bread-logo-no-mother-bread.svg, inline in the site header); saved by hand from the page because the site blocks scripted downloads",
+      "retrievedAt": "2026-12-08"
+    },
+    "coverColor": {
+      "hex": "#657000",
+      "source": "fill color of Panera's own header logo SVG (#657000); the site CSS also defines --pnra-color-panera-green #576c1d"
+    }
+  },
+  "app": {
+    "brand": "Panera Bread",
+    "storeUrl": "https://www.panerabread.com/en-us/menu.html",
+    "storeLabel": "Panera ordering site, national menu (cafe 500000)",
+    "nutritionPage": "https://www.panerabread.com/content/dam/panerabread/documents/c10-26-nutrition-guide.pdf",
+    "showPartial": true,
+    "categoryOrder": [
+      "You Pick Two",
+      "Mix & Match",
+      "Soups & Mac",
+      "Sandwiches",
+      "Market Bowls",
+      "Salads",
+      "Breakfast",
+      "Bakery",
+      "Kids",
+      "Sides & Spreads",
+      "Coffee & Espresso",
+      "Drinks",
+      "Family Feasts",
+      "Grab & Go",
+      "Catering"
+    ]
+  },
+  "sourceRule": "Every card is Panera's own full panel from its ordering site (national menu, cafe 500000), per size. Panera's Nutrition Guide PDF (Effective 11/4/2026) is the cross-check, and supplies the part rows (sandwich-portion sauces, half/whole dressings, cream cheese, coffee add-ins) and the PDF-only items (Grab N Go, Salad Stuffers, pickle spear, icing cup).",
+  "nav": {
+    "skip": [
+      "What's New > New Items",
+      "What's New > Limited Time Only",
+      "What's New > Back & In Season",
+      "Soups & Mac > Bread Bowl",
+      "Soups & Mac > Group Serving",
+      "Beverages > Group Serving",
+      "Vegetarian"
+    ],
+    "leaves": {
+      "Soups & Mac > Soups & Mac": "Soups & Mac",
+      "Sandwiches > Hot Sandwiches": "Sandwiches",
+      "Sandwiches > Cold Sandwiches": "Sandwiches",
+      "Market Bowls > Market Bowls": "Market Bowls",
+      "Salads > Salads": "Salads",
+      "Bakery > Bagels": "Bakery",
+      "Bakery > Cookies & Brownies": "Bakery",
+      "Bakery > Pastries & Sweets": "Bakery",
+      "Bakery > Muffins & Scones": "Bakery",
+      "Bakery > Soufflés": "Breakfast",
+      "Bakery > Breads": "Bakery",
+      "Bakery > Parfaits, Fruit Cups, & Oatmeal": "Breakfast",
+      "Bakery > Spreads": "Sides & Spreads",
+      "Beverages > Energy Refreshers": "Drinks",
+      "Beverages > Frescas": "Drinks",
+      "Beverages > Soft & Bottled Drinks": "Drinks",
+      "Beverages > Coffee & Hot Tea": "Coffee & Espresso",
+      "Beverages > Teas & Lemonade": "Drinks",
+      "Beverages > Frozen Drinks & Smoothies": "Drinks",
+      "Beverages > Espresso Bar": "Coffee & Espresso",
+      "Beverages > Milk, Juice & More": "Drinks",
+      "Breakfast > Egg Sandwiches": "Breakfast",
+      "Kids > Kids": "Kids",
+      "Sides & Spreads > Sides": "Sides & Spreads",
+      "Sandwiches > Family Feast Value Meals": "Family Feasts",
+      "Family Feast Value Meals > Family Feast": "Family Feasts",
+      "Family Feast Value Meals > Premium Family Feast": "Family Feasts",
+      "Family Feast Value Meals > Breakfast Family Feast": "Family Feasts",
+      "Family Feast Value Meals > Group Soups & Mac": "Soups & Mac",
+      "Family Feast Value Meals > Group Bakery": "Bakery",
+      "Family Feast Value Meals > Group Beverages": "Drinks",
+      "Breakfast > Soufflés": "Breakfast",
+      "Breakfast > Parfaits, Fruit Cups, & Oatmeal": "Breakfast",
+      "Breakfast > Family Feast Value Meals": "Family Feasts",
+      "Breakfast > Coffee & Hot Tea": "Coffee & Espresso",
+      "Breakfast > Bagels": "Bakery",
+      "Breakfast > Spreads": "Sides & Spreads",
+      "Breakfast > Pastries & Sweets for One": "Bakery",
+      "Breakfast > Pastries & Sweets for a Group": "Bakery",
+      "Breakfast > Scones": "Bakery",
+      "Breakfast > Muffins & Muffies": "Bakery",
+      "Breakfast > Espresso Bar": "Coffee & Espresso",
+      "Sides & Spreads > Spreads": "Sides & Spreads"
+    },
+    "whatsNewOnly": {
+      "Everything Protein Bagel": "Bakery",
+      "PB&J Cookie": "Bakery",
+      "PB&J Cookie 4-Pack": "Bakery",
+      "Cinnamon Croissant Bites": "Bakery",
+      "Cinnamon Croissant Bites 12-Pack": "Bakery",
+      "Chocolate Chip Bagel": "Bakery",
+      "Pistachio White Mocha Latte": "Coffee & Espresso",
+      "Iced Pistachio White Mocha Latte": "Coffee & Espresso",
+      "Pistachio White Mocha Iced Coffee": "Coffee & Espresso",
+      "Pistachio White Mocha Frozen Java": "Drinks",
+      "Peppermint White Mocha Latte": "Coffee & Espresso",
+      "Iced Peppermint White Mocha Latte": "Coffee & Espresso",
+      "Peppermint White Mocha Iced Coffee": "Coffee & Espresso",
+      "Peppermint White Mocha Frozen Java": "Drinks",
+      "Cocoa Marshmallow Cake Slice": "Bakery",
+      "Heart Cookie": "Bakery",
+      "Heart Cookie 6-Pack": "Bakery",
+      "Mitten Cookie": "Bakery",
+      "Mitten Cookie 6-Pack": "Bakery"
+    },
+    "assortments": [
+      "Family Feast",
+      "Family Feast with Cookies",
+      "Premium Family Feast",
+      "Premium Family Feast with Cookies",
+      "Egg Sandwich Feast",
+      "Baked Goods Feast",
+      "Macaroon 3-Pack",
+      "Half Dozen Bagels",
+      "Baker's Dozen Bagels",
+      "Tuesday Baker's Dozen",
+      "Dozen & a Half Bagels",
+      "Bagel Pack"
+    ]
+  },
+  "aliases": {
+    "Cafe Blend Light Roast": "Cafe Blend Light Roast Coffee",
+    "Iced Tea": "Iced Unsweet Tea",
+    "Chocolate Chipper Cookie": "Chocolate Chipper Cookie"
+  },
+  "fold": {
+    "Three Cheese Lasagna Soup - Group": [
+      "Three Cheese Lasagna Soup",
+      "Group"
+    ],
+    "Autumn Squash Soup - Group": [
+      "Autumn Squash Soup",
+      "Group"
+    ],
+    "Rustic Baked Potato Soup - Group": [
+      "Rustic Baked Potato Soup",
+      "Group"
+    ],
+    "Bacon Mac & Cheese - Group": [
+      "Bacon Mac & Cheese",
+      "Group"
+    ],
+    "Mac & Cheese - Group": [
+      "Mac & Cheese",
+      "Group"
+    ],
+    "Broccoli Cheddar Soup - Group": [
+      "Broccoli Cheddar Soup",
+      "Group"
+    ],
+    "Homestyle Chicken Noodle Soup - Group": [
+      "Homestyle Chicken Noodle Soup",
+      "Group"
+    ],
+    "Cream of Chicken & Wild Rice Soup - Group": [
+      "Cream of Chicken & Wild Rice Soup",
+      "Group"
+    ],
+    "Creamy Tomato Soup - Group": [
+      "Creamy Tomato Soup",
+      "Group"
+    ],
+    "Bistro French Onion Soup - Group": [
+      "Bistro French Onion Soup",
+      "Group"
+    ],
+    "Cherry Lime Fresca - Half Gallon": [
+      "Cherry Lime Fresca",
+      "Half Gallon"
+    ],
+    "Strawberry Basil Lemonade Fresca - Half Gallon": [
+      "Strawberry Basil Lemonade Fresca",
+      "Half Gallon"
+    ],
+    "Passion Papaya Iced Green Tea - Naturally Flavored - Half Gallon": [
+      "Passion Papaya Iced Green Tea - Naturally Flavored",
+      "Half Gallon"
+    ],
+    "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon": [
+      "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea",
+      "Half Gallon"
+    ],
+    "Agave Lemonade - Half Gallon": [
+      "Agave Lemonade",
+      "Half Gallon"
+    ],
+    "Iced Unsweetened Tea - Half Gallon": [
+      "Iced Unsweet Tea",
+      "Half Gallon"
+    ],
+    "Cafe Blend Iced Coffee - Half Gallon": [
+      "Cafe Blend Iced Coffee",
+      "Half Gallon"
+    ],
+    "Hazelnut Coffee Tote": [
+      "Hazelnut Coffee",
+      "Tote"
+    ],
+    "Cafe Blend Light Roast Coffee Tote": [
+      "Cafe Blend Light Roast Coffee",
+      "Tote"
+    ],
+    "Cafe Blend Dark Roast Coffee Tote": [
+      "Cafe Blend Dark Roast Coffee",
+      "Tote"
+    ],
+    "Decaf Coffee Tote": [
+      "Decaf Coffee",
+      "Tote"
+    ],
+    "Hot Tea Tote": [
+      "Hot Tea",
+      "Tote"
+    ],
+    "Signature Hot Chocolate Tote": [
+      "Signature Hot Chocolate",
+      "Tote"
+    ]
+  },
+  "cateringFold": {
+    "Agave Lemonade - Two Half Gallons": [
+      "Agave Lemonade",
+      "Two Half Gallons"
+    ],
+    "Tea Unsweetened - Two Half Gallons": [
+      "Iced Unsweet Tea",
+      "Two Half Gallons"
+    ],
+    "Passion Papaya Iced Green Tea - Naturally Flavored - Two Half Gallons": [
+      "Passion Papaya Iced Green Tea - Naturally Flavored",
+      "Two Half Gallons"
+    ],
+    "Cherry Lime Fresca - Two Half Gallons": [
+      "Cherry Lime Fresca",
+      "Two Half Gallons"
+    ],
+    "Strawberry Basil Lemonade Fresca - Two Half Gallons": [
+      "Strawberry Basil Lemonade Fresca",
+      "Two Half Gallons"
+    ],
+    "Premium Orange Juice - Two Half Gallons": [
+      "Orange Juice",
+      "Two Half Gallons"
+    ],
+    "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Two Half Gallons": [
+      "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea",
+      "Two Half Gallons"
+    ],
+    "Cafe Blend Iced Coffee - Two Half Gallons": [
+      "Cafe Blend Iced Coffee",
+      "Two Half Gallons"
+    ]
+  },
+  "packs": {
+    "rule": "Panera's ordering site prints most packs per piece (a 4-pack of 390-calorie cookies shows 390). Those cards are the pack: count x Panera's per-piece panel. Where Panera prints the whole pack (Cinnamon Croissant Bites, One Dozen Mixed Cookies), that number is the card.",
+    "list": {
+      "PB&J Cookie 4-Pack": {
+        "count": 4,
+        "printed": "unit"
+      },
+      "Heart Cookie 6-Pack": {
+        "count": 6,
+        "printed": "unit"
+      },
+      "Mitten Cookie 6-Pack": {
+        "count": 6,
+        "printed": "unit"
+      },
+      "One Dozen Chocolate Chipper Cookies": {
+        "count": 12,
+        "printed": "unit"
+      },
+      "Dubai Style Chocolate Pistachio Cookie 4-Pack": {
+        "count": 4,
+        "printed": "unit"
+      },
+      "Chocolate Chipper Cookie 4-Pack": {
+        "count": 4,
+        "printed": "unit"
+      },
+      "Petite Chocolate Chipper Cookies 12-Pack": {
+        "count": 12,
+        "printed": "unit"
+      },
+      "Candy Cookie 4-Pack": {
+        "count": 4,
+        "printed": "unit"
+      },
+      "Oatmeal Raisin with Berries Cookie 4-Pack": {
+        "count": 4,
+        "printed": "unit"
+      },
+      "Cinnamon Rolls": {
+        "count": 4,
+        "printed": "unit",
+        "name": "Cinnamon Rolls 4-Pack"
+      },
+      "Mini Orange Scone 9-Pack": {
+        "count": 9,
+        "printed": "unit"
+      },
+      "Sourdough Bread Bowl 2-Pack": {
+        "count": 2,
+        "printed": "unit"
+      },
+      "Cinnamon Croissant Bites": {
+        "count": 4,
+        "printed": "total",
+        "name": "Cinnamon Croissant Bites 4-Pack"
+      },
+      "Cinnamon Croissant Bites 12-Pack": {
+        "count": 12,
+        "printed": "total"
+      },
+      "One Dozen Mixed Cookies": {
+        "count": 12,
+        "printed": "total"
+      },
+      "Heart Cookie 12-Pack [Dozen]": {
+        "count": 12,
+        "printed": "unit"
+      },
+      "Mitten Cookie 12-Pack [Dozen]": {
+        "count": 12,
+        "printed": "unit"
+      },
+      "Dubai Style Chocolate Pistachio Cookies [Dozen]": {
+        "count": 12,
+        "printed": "unit",
+        "name": "Dubai Style Chocolate Pistachio Cookies Dozen"
+      },
+      "PB&J Cookies [6 Pack]": {
+        "count": 6,
+        "printed": "unit",
+        "name": "PB&J Cookies 6-Pack"
+      },
+      "Petite Cookies [Individual]": {
+        "count": 12,
+        "printed": "unit",
+        "name": "Petite Chocolate Chipper Cookies (Catering, 12)",
+        "skip": "same product as the ordering site's Petite Chocolate Chipper Cookies 12-Pack"
+      },
+      "Asiago Croissant Twists [Dozen]": {
+        "count": 12,
+        "printed": "unit",
+        "name": "Asiago Croissant Twists Dozen"
+      },
+      "Cinnamon Croissant Bites [24 Pack]": {
+        "count": 24,
+        "printed": "total",
+        "name": "Cinnamon Croissant Bites 24-Pack"
+      },
+      "Brownies [Dozen]": {
+        "count": 12,
+        "printed": "unit",
+        "name": "Brownies Dozen"
+      },
+      "Greek Yogurt with Berries Parfait - 5 Pack [5 pack]": {
+        "count": 5,
+        "printed": "unit"
+      },
+      "Mini Orange Scones [Individual]": {
+        "count": 9,
+        "printed": "unit",
+        "skip": "same product as the ordering site's Mini Orange Scone 9-Pack"
+      },
+      "Cinnamon Rolls [4 Pack]": {
+        "count": 4,
+        "printed": "unit",
+        "skip": "same product as the ordering site's Cinnamon Rolls 4-Pack (the catering site prints one roll, 580)"
+      }
+    },
+    "cateringKey": "Catering packs are keyed \"name [portion]\"."
+  },
+  "tubs": {
+    "Plain Cream Cheese Spread – Tub 8 oz": "Plain Cream Cheese Spread - 8 oz",
+    "Honey Pecan Cream Cheese Spread – Tub 8 oz": "Honey Pecan Cream Cheese Spread - 8 oz",
+    "servings": 8,
+    "note": "Estimated: Panera prints a 2 Tbsp serving for the 8 oz tub; the whole tub is 8 servings (8 oz / 1 oz per 2 Tbsp)."
+  },
+  "baguetteLoaf": {
+    "item": "French Baguette Loaf",
+    "row": "Catering French Baguette",
+    "label": "Whole loaf"
+  },
+  "sides": {
+    "options": [
+      "French Baguette",
+      "Apple",
+      "Chips",
+      "Asiago Croissant Twists",
+      "Fruit Cup"
+    ],
+    "why": "Panera's entrées come with a side that is ordered on its own panel: the card is the entrée alone, and the Side tab adds one (none picked)."
+  },
+  "sandwichSauces": {
+    "Apple Cider BBQ": "Sauce - Apple Cider Vinegar BBQ Sauce - Sandwich Portion",
+    "Balsamic Glaze": "Sauce - Balsamic Glaze - Sandwich Portion",
+    "Basil Pesto Spread": "Sauce - Creamy Pesto - Sandwich Portion",
+    "Bravo Sauce": "Sauce - Signature Sauce -Sandwich Portion",
+    "Chipotle Aioli": "Sauce - Chipotle Aioli - Sandwich Portion",
+    "Farmhouse Ranch Dressing": "Dressing - Farmhouse Ranch Dressing - Sandwich Portion",
+    "Garlic Aioli": "Sauce - Garlic Aioli - Sandwich Portion",
+    "Greek Dressing": "Dressing - Greek Dressing - Sandwich Portion",
+    "Green Goddess Dressing": "Dressing - Green Goddess Dressing - Sandwich Portion",
+    "Hummus": "Spread - Hummus - Sandwich Portion",
+    "Mayonnaise": "Sauce - Mayonnaise - Sandwich Portion",
+    "Salsa Verde Spread": "Spread - Green Chile Salsa Verde - Sandwich Portion"
+  },
+  "sauceLabels": {
+    "Bravo Sauce": "Bravo Sauce",
+    "Basil Pesto Spread": "Basil Pesto Spread",
+    "Salsa Verde Spread": "Salsa Verde Spread"
+  },
+  "breakfastSauces": {
+    "Cheesy Benedict Sauce": "Sauce- Cheese Hollandaise - Breakfast Sandwich Portion",
+    "Chipotle Aioli": "Catering Chipotle Aioli for Breakfast Sandwiches",
+    "Garlic Aioli": "Catering Garlic Aioli for Breakfast Sandwiches",
+    "Green Goddess Dressing": "Dressing - Green Goddess Dressing - Sandwich Portion",
+    "Mayonnaise": "Sauce - Mayonnaise - Sandwich Portion"
+  },
+  "breakfastBreads": {
+    "Artisan Ciabatta": "Breakfast Portion - Artisan Ciabatta",
+    "Black Pepper Focaccia": "Breakfast Portion - Black Pepper Focaccia",
+    "Classic White Loaf": "Breakfast Portion - Classic White Miche",
+    "Country Rustic Sourdough": "Breakfast Portion - Country Rustic Sourdough",
+    "French Baguette": "Breakfast Portion - French Baguette",
+    "Tomato Basil Bread": "Breakfast Portion - Tomato Basil Miche",
+    "Croissant": "Bread Portion - Croissant",
+    "Asiago Bagel": "Asiago Cheese Bagel",
+    "Asiago Everything Bagel": "Asiago Everything Bagel",
+    "Blueberry Bagel": "Blueberry Bagel",
+    "Chocolate Chip Bagel": "Chocolate Chip Bagel",
+    "Cinnamon Crunch Bagel": "Cinnamon Crunch Bagel",
+    "Cinnamon Swirl & Raisin Bagel": "Cinnamon Swirl Raisin Bagel",
+    "Everything Bagel": "Everything Bagel",
+    "Multigrain Bagel Flat": "Multigrain Bagel Flat",
+    "Plain Bagel": "Plain Bagel",
+    "Sesame Bagel": "Sesame Bagel"
+  },
+  "dressings": {
+    "Asian Sesame Vinaigrette": [
+      "Asian Sesame Vinaigrette - Half Portion",
+      "Asian Sesame Vinaigrette - Whole Portion"
+    ],
+    "Balsamic Vinaigrette": [
+      "Balsamic Vinaigrette Dressing - Half Portion",
+      "Balsamic Vinaigrette Dressing - Whole Portion"
+    ],
+    "Caesar": [
+      "Dressing - Caesar - Half",
+      "Dressing - Caesar - Whole"
+    ],
+    "Creamy Garden Herb Dressing": [
+      "Creamy Garden Herb Dressing - Half Portion",
+      "Creamy Garden Herb Dressing - Whole Portion"
+    ],
+    "Farmhouse Ranch Dressing": [
+      "Farmhouse Ranch Dressing - Half Portion",
+      "Farmhouse Ranch Dressing - Whole Portion"
+    ],
+    "Greek Dressing": [
+      "Dressing Greek - Half",
+      "Dressing Greek - Whole"
+    ],
+    "Green Goddess Dressing": [
+      "Dressing - Green Goddess - Half Portion",
+      "Dressing - Green Goddess - Whole Portion"
+    ],
+    "Lemon Vinaigrette": [
+      "Zesty Smoky Lemon Vinaigrette - Half Portion",
+      "Zesty Smoky Lemon Vinaigrette - Whole Portion"
+    ],
+    "Sesame Ginger Dressing": [
+      "Sesame Ginger Dressing - Half Portion",
+      "Sesame Ginger Dressing - Whole Portion"
+    ],
+    "White Balsamic Apple Vinaigrette": [
+      "White Balsamic with Apple Vinaigrette - Half Portion",
+      "White Balsamic with Apple Vinaigrette - Whole Portion"
+    ]
+  },
+  "dressingLabels": {
+    "Lemon Vinaigrette": "Zesty Smoky Lemon Vinaigrette",
+    "Caesar": "Caesar Dressing"
+  },
+  "pairs": {
+    "why": "Panera prints these items both with and without one part; the difference is that part's exact panel, so removing it is exact.",
+    "list": [
+      {
+        "item": "Fuji Apple Chicken Salad",
+        "part": "Pecans",
+        "group": "Toppings",
+        "Half": [
+          "Fuji Apple Chicken Salad - Half",
+          "Fuji Apple Chicken Salad without pecans - Half"
+        ],
+        "Whole": [
+          "Fuji Apple Chicken Salad - Whole",
+          "Fuji Apple Chicken Salad without pecans - Whole"
+        ]
+      },
+      {
+        "item": "Fuji Apple Chicken Salad",
+        "part": "Grilled Sliced Chicken",
+        "group": "Proteins",
+        "Half": [
+          "Fuji Apple Chicken Salad - Half",
+          "Catering Fuji Apple Salad - Half"
+        ],
+        "Whole": [
+          "Fuji Apple Chicken Salad - Whole",
+          "Catering Fuji Apple Salad - Whole"
+        ]
+      },
+      {
+        "item": "Harvest Medley Chicken Salad",
+        "part": "Pecans",
+        "group": "Toppings",
+        "Half": [
+          "Harvest Medley Chicken Salad - Half",
+          "Harvest Medley Chicken Salad - Half - No Pecans"
+        ],
+        "Whole": [
+          "Harvest Medley Chicken Salad - Whole",
+          "Harvest Medley Chicken Salad - Whole - No Pecans"
+        ]
+      },
+      {
+        "item": "Harvest Medley Chicken Salad",
+        "part": "Grilled Sliced Chicken",
+        "group": "Proteins",
+        "Half": [
+          "Harvest Medley Chicken Salad - Half",
+          "Harvest Medley Salad - Half"
+        ],
+        "Whole": [
+          "Harvest Medley Chicken Salad - Whole",
+          "Harvest Medley Salad - Whole"
+        ]
+      },
+      {
+        "item": "Harvest Medley Salad",
+        "part": "Pecans",
+        "group": "Toppings",
+        "Half": [
+          "Harvest Medley Salad - Half",
+          "Harvest Medley Salad - Half - No Pecans"
+        ],
+        "Whole": [
+          "Harvest Medley Salad - Whole",
+          "Harvest Medley Salad - Whole - No Pecans"
+        ]
+      },
+      {
+        "item": "Asian Sesame Chicken Salad",
+        "part": "Almonds",
+        "group": "Toppings",
+        "Half": [
+          "Asian Sesame Chicken - Half",
+          "Asian Sesame Chicken- Half (no nuts)"
+        ],
+        "Whole": [
+          "Asian Sesame Chicken - Whole",
+          "Asian Sesame Chicken - Whole (no nuts)"
+        ]
+      },
+      {
+        "item": "Asian Sesame Chicken Salad",
+        "part": "Grilled Sliced Chicken",
+        "group": "Proteins",
+        "Half": [
+          "Asian Sesame Chicken - Half",
+          "Catering Asian Sesame Salad - Half"
+        ],
+        "Whole": [
+          "Asian Sesame Chicken - Whole",
+          "Catering Asian Sesame Salad - Whole"
+        ]
+      },
+      {
+        "item": "Farmhouse Crunch Salad",
+        "part": "Candied Black Pepper Almonds",
+        "group": "Toppings",
+        "Half": [
+          "Farmhouse Crunch Salad - Half",
+          "Farmhouse Crunch Salad - Half - No Almonds"
+        ],
+        "Whole": [
+          "Farmhouse Crunch Salad - Whole",
+          "Farmhouse Crunch Salad - Whole - No Almonds"
+        ]
+      },
+      {
+        "item": "Caesar Salad with Chicken",
+        "part": "Grilled Sliced Chicken",
+        "group": "Proteins",
+        "Half": [
+          "Caesar with Chicken Salad - Half",
+          "Caesar Salad - Half"
+        ],
+        "Whole": [
+          "Caesar with Chicken Salad - Whole",
+          "Caesar Salad - Whole"
+        ]
+      },
+      {
+        "item": "Greek Salad with Chicken",
+        "part": "Grilled Sliced Chicken",
+        "group": "Proteins",
+        "Half": [
+          "Greek Salad with Chicken - Half",
+          "Greek Salad - Half"
+        ],
+        "Whole": [
+          "Greek Salad with Chicken - Whole",
+          "Greek Salad - Whole"
+        ]
+      },
+      {
+        "item": "Sesame Ginger Chicken Market Bowl",
+        "part": "Candied Black Pepper Almonds",
+        "group": "Toppings",
+        "Half": [
+          "Market Bowl - Sesame Ginger Chicken - Half",
+          "Market Bowl - Sesame Ginger Chicken - Half - No Almonds"
+        ],
+        "Whole": [
+          "Market Bowl - Sesame Ginger Chicken - Whole",
+          "Market Bowl - Sesame Ginger Chicken - Whole - No Almonds"
+        ]
+      },
+      {
+        "item": "Steel Cut Oatmeal with Strawberries & Pecans",
+        "part": "Pecans",
+        "group": "Toppings",
+        "Individual": [
+          "Steel Cut Oatmeal with Strawberries, Pecans & Cinnamon Crunch Topping",
+          "Steel Cut Oatmeal with Strawberries & Cinnamon Crunch Topping without pecans"
+        ]
+      }
+    ]
+  },
+  "partLabels": {
+    "Grilled Sliced Chicken": "Chicken"
+  },
+  "bagelSpreads": {
+    "Plain Cream Cheese Spread – Individual 1.5 oz": "Plain Cream Cheese Spread - 1.5 oz",
+    "Honey Pecan Cream Cheese Spread – Individual 1.5 oz": "Honey Pecan Cream Cheese Spread - 1.5 oz",
+    "Butter": "Catering Butter Pat",
+    "Icing": "Add on - White Icing Portion Cup"
+  },
+  "spreadLabels": {
+    "Plain Cream Cheese Spread – Individual 1.5 oz": "Plain Cream Cheese (1.5 oz)",
+    "Honey Pecan Cream Cheese Spread – Individual 1.5 oz": "Honey Pecan Cream Cheese (1.5 oz)",
+    "Butter": "Butter Pat",
+    "Icing": "White Icing Cup"
+  },
+  "coffee": {
+    "syrups": {
+      "Caramel Syrup": "1 Pump Caramel Syrup",
+      "Chocolatey Hazelnut Flavored Syrup": "1 Pump Chocolatey Hazelnut Flavored Syrup",
+      "Chocolatey Sauce": "1 Pump Chocolate Flavored Sauce",
+      "Madagascar Vanilla Syrup": "1 Pump Madagascar Vanilla Syrup",
+      "Snickerdoodle Syrup": "1 Pump Snickerdoodle Syrup",
+      "White Chocolate Peppermint Flavored Sauce": "1 Pump of White Chocolate and Peppermint Flavored Sauce",
+      "White Chocolate Pistachio Flavored Sauce": "1 Pump of White Chocolate and Pistachio Flavored Sauce",
+      "Simple Sugar Syrup": "1 pump of Cane Sugar Syrup"
+    },
+    "foams": {
+      "Sweet Cream Cold Foam": "Sweet Cream Cold Foam"
+    },
+    "addIns": {
+      "Espresso Shot": [
+        "Additional Shot of Espresso",
+        "Extra Espresso Shot"
+      ],
+      "Sugar": [
+        "Sugar",
+        "Sugar Packet"
+      ],
+      "Turbinado Sugar": [
+        "Turbinado Cane Sugar Packet",
+        "Turbinado Sugar Packet"
+      ],
+      "Blue Packet - Aspartame": [
+        "Blue Packet Sweetener",
+        "Blue Packet Sweetener"
+      ],
+      "Pink Packet - Saccharin": [
+        "Pink Packet Sweetener",
+        "Pink Packet Sweetener"
+      ],
+      "Yellow Packet - Sucralose": [
+        "Yellow Packet Sweetener",
+        "Yellow Packet Sweetener"
+      ],
+      "Half & Half": [
+        "Half & Half - 1 fl oz",
+        "Half & Half (1 fl oz)"
+      ]
+    },
+    "why": "Panera prints each syrup per pump and its ordering site gives the pumps in each drink, so a drink's own syrup is removable (Estimated: the pumps fit inside the printed total) and any syrup can be added a pump at a time. Sweeteners, half & half (1 fl oz) and an extra espresso shot are add-ons from Panera's own rows. Milk swaps are not offered: Panera prints no milk panel."
+  },
+  "pdfOnly": {
+    "Grab & Go": [
+      [
+        "Chicken Caesar Wrap",
+        "Chicken Caesar Wrap"
+      ],
+      [
+        "Green Goddess Chicken Wrap",
+        "Green Goddess Chicken Wrap"
+      ],
+      [
+        "Frontega Chicken Wrap",
+        "Frontega Chicken Wrap"
+      ],
+      [
+        "Turkey & Cheddar Wrap",
+        "Turkey & Cheddar Wrap"
+      ],
+      [
+        "Hard Boiled Eggs",
+        "Hard Boiled Eggs"
+      ],
+      [
+        "Salad Stuffer - Asian Sesame Chicken",
+        "Salad Stuffer - Asian Sesame Chicken Salad"
+      ],
+      [
+        "Salad Stuffer - Caesar",
+        "Salad Stuffer - Caesar"
+      ],
+      [
+        "Salad Stuffer - Caesar with Chicken",
+        "Salad Stuffer - Caesar with Chicken"
+      ],
+      [
+        "Salad Stuffer - Farmhouse Crunch",
+        "Salad Stuffer - Farmhouse Crunch Salad"
+      ],
+      [
+        "Salad Stuffer - Fuji Apple Chicken",
+        "Salad Stuffer - Fuji Apple Chicken"
+      ],
+      [
+        "Salad Stuffer - Greek",
+        "Salad Stuffer - Greek"
+      ],
+      [
+        "Salad Stuffer - Green Goddess Cobb with Chicken",
+        "Salad Stuffer - Green Goddess Cobb with Chicken"
+      ],
+      [
+        "Salad Stuffer - Harvest Medley",
+        "Salad Stuffer - Harvest Medley Salad"
+      ],
+      [
+        "Salad Stuffer - Harvest Medley Chicken",
+        "Salad Stuffer - Harvest Medley Chicken Salad"
+      ],
+      [
+        "Salad Stuffer - Ranch Parm BLT",
+        "Salad Stuffer - Ranch Parm BLT"
+      ],
+      [
+        "Salad Stuffer - Southwest Chicken Ranch",
+        "Salad Stuffer - Southwest Chicken Ranch"
+      ],
+      [
+        "Salad Stuffer - Ultimate Garden Steak",
+        "Salad Stuffer - Ultimate Garden Steak Salad"
+      ]
+    ],
+    "Sides & Spreads": [
+      [
+        "Pickle Spear",
+        "Side - Pickle Spear"
+      ],
+      [
+        "White Icing Cup",
+        "Add on - White Icing Portion Cup"
+      ],
+      [
+        "Butter Pat",
+        "Catering Butter Pat"
+      ]
+    ],
+    "why": "Grab N Go wraps, hard boiled eggs, Salad Stuffers, the pickle spear and the icing cup are in Panera's Nutrition Guide but not on the national ordering menu; their cards are the PDF rows."
+  },
+  "stufferPairs": [
+    [
+      "Salad Stuffer - Asian Sesame Chicken",
+      "Almonds",
+      "Salad Stuffer - Asian Sesame Chicken - No Almonds"
+    ],
+    [
+      "Salad Stuffer - Farmhouse Crunch",
+      "Candied Black Pepper Almonds",
+      "Salad Stuffer - Farmhouse Crunch Salad - No Almonds"
+    ],
+    [
+      "Salad Stuffer - Fuji Apple Chicken",
+      "Pecans",
+      "Salad Stuffer - Fuji Apple Chicken - No Pecans"
+    ],
+    [
+      "Salad Stuffer - Harvest Medley",
+      "Pecans",
+      "Salad Stuffer - Harvest Medley Salad - No Pecans"
+    ],
+    [
+      "Salad Stuffer - Harvest Medley Chicken",
+      "Pecans",
+      "Salad Stuffer - Harvest Medley Chicken Salad - No Pecans"
+    ]
+  ],
+  "catering": {
+    "fruitBowls": {
+      "name": "Fruit Bowl",
+      "sizes": [
+        [
+          "Small Fruit Bowl",
+          "Small (Serves 5)",
+          "Catering Summer Fruit Bowl - Serves 5"
+        ],
+        [
+          "Large Fruit Bowl",
+          "Large (Serves 10)",
+          "Catering Summer Fruit Bowl - Serves 10"
+        ]
+      ]
+    },
+    "ham": {
+      "name": "Ham & Cheddar Sandwich",
+      "Half": "Catering Ham & Cheddar on Country Rustic Sourdough - Half",
+      "Whole": "Catering Ham & Cheddar on Country Rustic Sourdough - Whole"
+    },
+    "skipNames": [
+      "No Dessert",
+      "Pepsi 2-Liter",
+      "Diet Pepsi 2-Liter",
+      "Starry 2-Liter"
+    ],
+    "twoLiter": "Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
+    "boxMains": {
+      "Bacon Double Take Sandwich": "Bacon Double Take",
+      "Steak & Wake Sandwich": "Steak & Wake",
+      "Ham & Cheddar Sandwich": "Ham & Cheddar Sandwich"
+    },
+    "cookieOptions": [
+      "Chocolate Chipper Cookie",
+      "Candy Cookie",
+      "Oatmeal Raisin with Berries Cookie",
+      "Brownie"
+    ],
+    "cookieDefault": "Chocolate Chipper Cookie",
+    "cookieWhy": "Boxed lunches come with \"a cookie\"; the catering site lets you swap it (Chocolate Chipper, Candy, Oatmeal Raisin with Berries, Brownie and the seasonal shapes). Chocolate Chipper is the default, as Panera names it on two boxes.",
+    "boxWhy": "Boxed lunches and breakfasts are bundles: Panera's catering panel for a box is the main alone (it matches the retail item), and the box adds what its description says: chips or a piece of French Baguette, a cookie, a pickle spear when stated; breakfasts add a fruit cup, and bagels add a 1.5 oz cream cheese.",
+    "saladsWithoutChicken": {
+      "Asian Sesame Salad": [
+        "Catering Asian Sesame Salad - Half",
+        "Catering Asian Sesame Salad - Whole"
+      ],
+      "Fuji Apple Salad": [
+        "Catering Fuji Apple Salad - Half",
+        "Catering Fuji Apple Salad - Whole"
+      ]
+    },
+    "youPickTwoBox": {
+      "comboId": 414,
+      "defaults": [
+        [
+          "Broccoli Cheddar Soup",
+          "Cup"
+        ],
+        [
+          "Bacon Turkey Bravo®",
+          "Half"
+        ]
+      ],
+      "desserts": [
+        "Chocolate Chipper Cookie",
+        "Candy Cookie",
+        "Oatmeal Raisin with Berries Cookie",
+        "Heart Cookie",
+        "Mitten Cookie",
+        "Brownie",
+        "Apple",
+        "Fruit Cup"
+      ],
+      "why": "You Pick Two Boxed Lunch (catering): any 2 of Panera's catering list (a half salad, a half sandwich, a cup of soup or mac; Panera allows one from each group, the app lets you pick any 2), plus a side (French Baguette by default, as on Panera's catering site) and a dessert (Chocolate Chipper Cookie by default, as on Panera's site). Defaults for the two picks match the cafe You Pick Two (Panera sets none)."
+    },
+    "assortments": {
+      "why": "Panera's catering assortments print no panel, but each description names what goes in and how many. They are built from Panera's own items: sandwiches from Panera's catering lists (cold: the You Pick Two box sandwiches; hot: the hot boxed lunch mains), salads as Panera's catering Small salad platters, the baguette as the whole loaf. Where Panera does not name the pick, the default is spread evenly over its list in Panera's order (cookies default to Chocolate Chipper, Panera's own box cookie). Things named without a number (pickle spears on the Deluxe, cream cheese and butter servings, orange juice and coffee) are add-ons, none picked.",
+      "list": {
+        "Cold Assorted Sandwiches": [
+          {
+            "label": "Cold half sandwiches",
+            "kind": "mix",
+            "quantity": 10,
+            "options": [
+              [
+                "Grilled Chicken & Avo BLT",
+                "Half"
+              ],
+              [
+                "Bacon Turkey Bravo®",
+                "Half"
+              ],
+              [
+                "Tomato Basil BLT",
+                "Half"
+              ],
+              [
+                "Mediterranean Veggie",
+                "Half"
+              ],
+              [
+                "Tuna Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Cranberry Walnut Chicken Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Turkey & Cheddar Sandwich",
+                "Half"
+              ],
+              [
+                "Ham & Cheddar Sandwich",
+                "Half"
+              ]
+            ],
+            "def": "pairs"
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          },
+          {
+            "label": "Pickle Spears",
+            "kind": "addon",
+            "options": [
+              [
+                "Pickle Spear"
+              ]
+            ]
+          }
+        ],
+        "Hot Assorted Sandwiches": [
+          {
+            "label": "Hot half sandwiches",
+            "kind": "mix",
+            "quantity": 10,
+            "options": [
+              [
+                "French Ciabatta Dipper",
+                "Half"
+              ],
+              [
+                "Chicken Pesto Ciabatta Dipper",
+                "Half"
+              ],
+              [
+                "Chicken Bacon Rancher",
+                "Half"
+              ],
+              [
+                "Spicy Fiesta Chicken",
+                "Half"
+              ],
+              [
+                "Ciabatta Cheesesteak",
+                "Half"
+              ],
+              [
+                "Chipotle Chicken Avo Melt",
+                "Half"
+              ],
+              [
+                "Toasted Italiano",
+                "Half"
+              ],
+              [
+                "Toasted Frontega Chicken®",
+                "Half"
+              ],
+              [
+                "Toasted Caprese Focaccia",
+                "Half"
+              ],
+              [
+                "Smokehouse BBQ Chicken",
+                "Half"
+              ]
+            ],
+            "def": "pairs"
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          }
+        ],
+        "Deluxe Assortment": [
+          {
+            "label": "Cold half sandwiches",
+            "kind": "mix",
+            "quantity": 10,
+            "options": [
+              [
+                "Grilled Chicken & Avo BLT",
+                "Half"
+              ],
+              [
+                "Bacon Turkey Bravo®",
+                "Half"
+              ],
+              [
+                "Tomato Basil BLT",
+                "Half"
+              ],
+              [
+                "Mediterranean Veggie",
+                "Half"
+              ],
+              [
+                "Tuna Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Cranberry Walnut Chicken Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Turkey & Cheddar Sandwich",
+                "Half"
+              ],
+              [
+                "Ham & Cheddar Sandwich",
+                "Half"
+              ]
+            ],
+            "def": "pairs"
+          },
+          {
+            "label": "Cafe Salad to share",
+            "kind": "choice",
+            "quantity": 1,
+            "options": [
+              [
+                "Ultimate Garden Steak Salad Platter"
+              ],
+              [
+                "Farmhouse Crunch Salad Platter"
+              ],
+              [
+                "Harvest Medley Chicken Salad Platter"
+              ],
+              [
+                "Harvest Medley Salad Platter"
+              ],
+              [
+                "Green Goddess Chicken Cobb Salad Platter"
+              ],
+              [
+                "Southwest Chicken Ranch Salad Platter"
+              ],
+              [
+                "Fuji Apple Chicken Salad Platter"
+              ],
+              [
+                "Fuji Apple Salad Platter"
+              ],
+              [
+                "Ranch Parm BLT Salad Platter"
+              ],
+              [
+                "Asian Sesame Chicken Salad Platter"
+              ],
+              [
+                "Asian Sesame Salad Platter"
+              ],
+              [
+                "Caesar Salad with Chicken Platter"
+              ],
+              [
+                "Caesar Salad Platter"
+              ],
+              [
+                "Greek Salad with Chicken Platter"
+              ],
+              [
+                "Greek Salad Platter"
+              ]
+            ]
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          },
+          {
+            "label": "Cookies",
+            "kind": "mix",
+            "quantity": 5,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ],
+              [
+                "Candy Cookie"
+              ],
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ],
+              [
+                "Brownie"
+              ]
+            ],
+            "def": "first"
+          },
+          {
+            "label": "French Baguette",
+            "kind": "fixed",
+            "quantity": 1,
+            "options": [
+              [
+                "French Baguette",
+                "@loaf"
+              ]
+            ]
+          },
+          {
+            "label": "Pickle Spears",
+            "kind": "addon",
+            "options": [
+              [
+                "Pickle Spear"
+              ]
+            ]
+          }
+        ],
+        "Hot Deluxe Assortment": [
+          {
+            "label": "Hot half sandwiches",
+            "kind": "mix",
+            "quantity": 10,
+            "options": [
+              [
+                "French Ciabatta Dipper",
+                "Half"
+              ],
+              [
+                "Chicken Pesto Ciabatta Dipper",
+                "Half"
+              ],
+              [
+                "Chicken Bacon Rancher",
+                "Half"
+              ],
+              [
+                "Spicy Fiesta Chicken",
+                "Half"
+              ],
+              [
+                "Ciabatta Cheesesteak",
+                "Half"
+              ],
+              [
+                "Chipotle Chicken Avo Melt",
+                "Half"
+              ],
+              [
+                "Toasted Italiano",
+                "Half"
+              ],
+              [
+                "Toasted Frontega Chicken®",
+                "Half"
+              ],
+              [
+                "Toasted Caprese Focaccia",
+                "Half"
+              ],
+              [
+                "Smokehouse BBQ Chicken",
+                "Half"
+              ]
+            ],
+            "def": "pairs"
+          },
+          {
+            "label": "Cafe Salad to share",
+            "kind": "choice",
+            "quantity": 1,
+            "options": [
+              [
+                "Ultimate Garden Steak Salad Platter"
+              ],
+              [
+                "Farmhouse Crunch Salad Platter"
+              ],
+              [
+                "Harvest Medley Chicken Salad Platter"
+              ],
+              [
+                "Harvest Medley Salad Platter"
+              ],
+              [
+                "Green Goddess Chicken Cobb Salad Platter"
+              ],
+              [
+                "Southwest Chicken Ranch Salad Platter"
+              ],
+              [
+                "Fuji Apple Chicken Salad Platter"
+              ],
+              [
+                "Fuji Apple Salad Platter"
+              ],
+              [
+                "Ranch Parm BLT Salad Platter"
+              ],
+              [
+                "Asian Sesame Chicken Salad Platter"
+              ],
+              [
+                "Asian Sesame Salad Platter"
+              ],
+              [
+                "Caesar Salad with Chicken Platter"
+              ],
+              [
+                "Caesar Salad Platter"
+              ],
+              [
+                "Greek Salad with Chicken Platter"
+              ],
+              [
+                "Greek Salad Platter"
+              ]
+            ]
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          },
+          {
+            "label": "Cookies",
+            "kind": "mix",
+            "quantity": 5,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ],
+              [
+                "Candy Cookie"
+              ],
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ],
+              [
+                "Brownie"
+              ]
+            ],
+            "def": "first"
+          },
+          {
+            "label": "French Baguette",
+            "kind": "fixed",
+            "quantity": 1,
+            "options": [
+              [
+                "French Baguette",
+                "@loaf"
+              ]
+            ]
+          }
+        ],
+        "Entertaining Assortment": [
+          {
+            "label": "Cold half sandwiches",
+            "kind": "mix",
+            "quantity": 24,
+            "options": [
+              [
+                "Grilled Chicken & Avo BLT",
+                "Half"
+              ],
+              [
+                "Bacon Turkey Bravo®",
+                "Half"
+              ],
+              [
+                "Tomato Basil BLT",
+                "Half"
+              ],
+              [
+                "Mediterranean Veggie",
+                "Half"
+              ],
+              [
+                "Tuna Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Cranberry Walnut Chicken Salad Sandwich",
+                "Half"
+              ],
+              [
+                "Turkey & Cheddar Sandwich",
+                "Half"
+              ],
+              [
+                "Ham & Cheddar Sandwich",
+                "Half"
+              ]
+            ],
+            "def": "pairs"
+          },
+          {
+            "label": "Cafe Salads to share",
+            "kind": "mix",
+            "quantity": 2,
+            "options": [
+              [
+                "Ultimate Garden Steak Salad Platter"
+              ],
+              [
+                "Farmhouse Crunch Salad Platter"
+              ],
+              [
+                "Harvest Medley Chicken Salad Platter"
+              ],
+              [
+                "Harvest Medley Salad Platter"
+              ],
+              [
+                "Green Goddess Chicken Cobb Salad Platter"
+              ],
+              [
+                "Southwest Chicken Ranch Salad Platter"
+              ],
+              [
+                "Fuji Apple Chicken Salad Platter"
+              ],
+              [
+                "Fuji Apple Salad Platter"
+              ],
+              [
+                "Ranch Parm BLT Salad Platter"
+              ],
+              [
+                "Asian Sesame Chicken Salad Platter"
+              ],
+              [
+                "Asian Sesame Salad Platter"
+              ],
+              [
+                "Caesar Salad with Chicken Platter"
+              ],
+              [
+                "Caesar Salad Platter"
+              ],
+              [
+                "Greek Salad with Chicken Platter"
+              ],
+              [
+                "Greek Salad Platter"
+              ]
+            ]
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 12,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          },
+          {
+            "label": "Pickle Spears",
+            "kind": "fixed",
+            "quantity": 12,
+            "options": [
+              [
+                "Pickle Spear"
+              ]
+            ]
+          },
+          {
+            "label": "Cookies",
+            "kind": "mix",
+            "quantity": 14,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ],
+              [
+                "Candy Cookie"
+              ],
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ],
+              [
+                "Brownie"
+              ]
+            ],
+            "def": "first"
+          },
+          {
+            "label": "Mac & Cheese (quart)",
+            "kind": "fixed",
+            "quantity": 1,
+            "options": [
+              [
+                "Mac & Cheese",
+                "Group"
+              ]
+            ]
+          },
+          {
+            "label": "Large Fruit Bowl",
+            "kind": "fixed",
+            "quantity": 1,
+            "options": [
+              [
+                "Fruit Bowl",
+                "Large (Serves 10)"
+              ]
+            ]
+          },
+          {
+            "label": "French Baguette",
+            "kind": "fixed",
+            "quantity": 1,
+            "options": [
+              [
+                "French Baguette",
+                "@loaf"
+              ]
+            ]
+          }
+        ],
+        "Assorted Bagel Stacks": [
+          {
+            "label": "Bagel Stacks",
+            "kind": "mix",
+            "quantity": 5,
+            "options": [
+              [
+                "Chicken Roma Asiago Bagel Stack"
+              ],
+              [
+                "Spicy Steak Asiago Bagel Stack"
+              ]
+            ]
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          }
+        ],
+        "Kids Assorted Sandwiches": [
+          {
+            "label": "Kids sandwiches (whole, sliced in half)",
+            "kind": "mix",
+            "quantity": 5,
+            "options": [
+              [
+                "Kids Turkey & Cheese Sandwich"
+              ],
+              [
+                "Kids Ham & Cheese Sandwich"
+              ]
+            ]
+          },
+          {
+            "label": "Chips",
+            "kind": "fixed",
+            "quantity": 5,
+            "options": [
+              [
+                "Chips"
+              ]
+            ]
+          }
+        ],
+        "Cookies": [
+          {
+            "label": "Chocolate Chipper Cookies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Candy Cookies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Candy Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Oatmeal Raisin with Berries Cookies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ]
+            ]
+          }
+        ],
+        "Cookies & Brownies": [
+          {
+            "label": "Chocolate Chipper Cookies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Oatmeal Raisin with Berries Cookies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Brownies",
+            "kind": "fixed",
+            "quantity": 4,
+            "options": [
+              [
+                "Brownie"
+              ]
+            ]
+          }
+        ],
+        "Seasonal Cookies": [
+          {
+            "label": "Mitten Cookies",
+            "kind": "fixed",
+            "quantity": 3,
+            "options": [
+              [
+                "Mitten Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Chocolate Chipper Cookies",
+            "kind": "fixed",
+            "quantity": 3,
+            "options": [
+              [
+                "Chocolate Chipper Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Candy Cookies",
+            "kind": "fixed",
+            "quantity": 3,
+            "options": [
+              [
+                "Candy Cookie"
+              ]
+            ]
+          },
+          {
+            "label": "Oatmeal Raisin with Berries Cookies",
+            "kind": "fixed",
+            "quantity": 3,
+            "options": [
+              [
+                "Oatmeal Raisin with Berries Cookie"
+              ]
+            ]
+          }
+        ],
+        "Morning Pastries": [
+          {
+            "label": "Pastries",
+            "kind": "mix",
+            "quantity": 10,
+            "options": [
+              [
+                "Cinnamon Roll"
+              ],
+              [
+                "Almond Pastry"
+              ],
+              [
+                "Pecan Braid"
+              ],
+              [
+                "Cherry Pastry"
+              ],
+              [
+                "Cranberry Orange Slice"
+              ],
+              [
+                "Cocoa Marshmallow Cake Slice"
+              ],
+              [
+                "Chocolate Croissant"
+              ],
+              [
+                "Blueberry Muffin"
+              ],
+              [
+                "Chocolate Chip Muffie"
+              ],
+              [
+                "Orange Scone"
+              ]
+            ]
+          },
+          {
+            "label": "Butter",
+            "kind": "addon",
+            "options": [
+              [
+                "Butter Pat"
+              ]
+            ]
+          }
+        ],
+        "Seasonal Pastries": [
+          {
+            "label": "Pastries",
+            "kind": "mix",
+            "quantity": 6,
+            "options": [
+              [
+                "Cinnamon Roll"
+              ],
+              [
+                "Almond Pastry"
+              ],
+              [
+                "Pecan Braid"
+              ],
+              [
+                "Cherry Pastry"
+              ],
+              [
+                "Cranberry Orange Slice"
+              ],
+              [
+                "Cocoa Marshmallow Cake Slice"
+              ],
+              [
+                "Chocolate Croissant"
+              ],
+              [
+                "Blueberry Muffin"
+              ],
+              [
+                "Chocolate Chip Muffie"
+              ],
+              [
+                "Orange Scone"
+              ]
+            ]
+          }
+        ],
+        "Bagels & Morning Pastries": [
+          {
+            "label": "Bagels",
+            "kind": "mix",
+            "quantity": 4,
+            "options": [
+              [
+                "Plain Bagel"
+              ],
+              [
+                "Asiago Bagel"
+              ],
+              [
+                "Everything Bagel"
+              ],
+              [
+                "Asiago Everything Bagel"
+              ],
+              [
+                "Cinnamon Crunch Bagel"
+              ],
+              [
+                "Cinnamon Swirl & Raisin Bagel"
+              ],
+              [
+                "Blueberry Bagel"
+              ],
+              [
+                "Sesame Bagel"
+              ],
+              [
+                "Chocolate Chip Bagel"
+              ],
+              [
+                "Everything Protein Bagel"
+              ]
+            ]
+          },
+          {
+            "label": "Pastries",
+            "kind": "mix",
+            "quantity": 6,
+            "options": [
+              [
+                "Cinnamon Roll"
+              ],
+              [
+                "Almond Pastry"
+              ],
+              [
+                "Pecan Braid"
+              ],
+              [
+                "Cherry Pastry"
+              ],
+              [
+                "Cranberry Orange Slice"
+              ],
+              [
+                "Cocoa Marshmallow Cake Slice"
+              ],
+              [
+                "Chocolate Croissant"
+              ],
+              [
+                "Blueberry Muffin"
+              ],
+              [
+                "Chocolate Chip Muffie"
+              ],
+              [
+                "Orange Scone"
+              ]
+            ]
+          },
+          {
+            "label": "Cream cheese",
+            "kind": "addon",
+            "options": [
+              [
+                "Plain Cream Cheese Spread – Individual 1.5 oz"
+              ],
+              [
+                "Honey Pecan Cream Cheese Spread – Individual 1.5 oz"
+              ]
+            ]
+          },
+          {
+            "label": "Butter",
+            "kind": "addon",
+            "options": [
+              [
+                "Butter Pat"
+              ]
+            ]
+          }
+        ],
+        "Morning Continental": [
+          {
+            "label": "Bagels",
+            "kind": "mix",
+            "quantity": 4,
+            "options": [
+              [
+                "Plain Bagel"
+              ],
+              [
+                "Asiago Bagel"
+              ],
+              [
+                "Everything Bagel"
+              ],
+              [
+                "Asiago Everything Bagel"
+              ],
+              [
+                "Cinnamon Crunch Bagel"
+              ],
+              [
+                "Cinnamon Swirl & Raisin Bagel"
+              ],
+              [
+                "Blueberry Bagel"
+              ],
+              [
+                "Sesame Bagel"
+              ],
+              [
+                "Chocolate Chip Bagel"
+              ],
+              [
+                "Everything Protein Bagel"
+              ]
+            ]
+          },
+          {
+            "label": "Pastries",
+            "kind": "mix",
+            "quantity": 6,
+            "options": [
+              [
+                "Cinnamon Roll"
+              ],
+              [
+                "Almond Pastry"
+              ],
+              [
+                "Pecan Braid"
+              ],
+              [
+                "Cherry Pastry"
+              ],
+              [
+                "Cranberry Orange Slice"
+              ],
+              [
+                "Cocoa Marshmallow Cake Slice"
+              ],
+              [
+                "Chocolate Croissant"
+              ],
+              [
+                "Blueberry Muffin"
+              ],
+              [
+                "Chocolate Chip Muffie"
+              ],
+              [
+                "Orange Scone"
+              ]
+            ]
+          },
+          {
+            "label": "Cream cheese",
+            "kind": "addon",
+            "options": [
+              [
+                "Plain Cream Cheese Spread – Individual 1.5 oz"
+              ],
+              [
+                "Honey Pecan Cream Cheese Spread – Individual 1.5 oz"
+              ]
+            ]
+          },
+          {
+            "label": "Butter",
+            "kind": "addon",
+            "options": [
+              [
+                "Butter Pat"
+              ]
+            ]
+          },
+          {
+            "label": "Orange juice",
+            "kind": "addon",
+            "options": [
+              [
+                "Orange Juice",
+                "Can"
+              ]
+            ]
+          },
+          {
+            "label": "Coffee",
+            "kind": "addon",
+            "options": [
+              [
+                "Cafe Blend Light Roast Coffee",
+                "Regular"
+              ],
+              [
+                "Cafe Blend Dark Roast Coffee",
+                "Regular"
+              ],
+              [
+                "Decaf Coffee",
+                "Regular"
+              ]
+            ]
+          }
+        ]
+      },
+      "sameAsRetail": [
+        "Bagel Pack",
+        "Baker's Dozen Bagels",
+        "Dozen & a Half Bagels",
+        "Tuesday Baker's Dozen",
+        "Half Dozen Bagels"
+      ]
+    }
+  },
+  "bundles": {
+    "rule": "Bundles are built from Panera's own items: the card is the sum of the default picks and every option is a real menu item, so the total follows the picks.",
+    "youPickTwo": {
+      "defaults": [
+        [
+          "Broccoli Cheddar Soup",
+          "Cup"
+        ],
+        [
+          "Bacon Turkey Bravo®",
+          "Half"
+        ]
+      ],
+      "why": "You Pick Two: any 2 of a cup of soup or mac, a half sandwich, a half salad, a half Market Bowl or a bagel stack (Panera's own list), plus a side (French Baguette by default, as on Panera's site). Defaults: Broccoli Cheddar cup + half Bacon Turkey Bravo (Panera sets none)."
+    },
+    "mixAndMatch": {
+      "count": 2,
+      "defaults": [
+        [
+          "Bacon Turkey Bravo®",
+          "Half"
+        ],
+        [
+          "Creamy Tomato Soup",
+          "Cup"
+        ]
+      ],
+      "why": "Mix & Match: Panera's site allows 2 to 10 picks from its 10 items; the bundle is the 2-pick version, plus a side (French Baguette by default, as on Panera's site)."
+    },
+    "quartIs": "Group",
+    "quartWhy": "Family Feast \"Quart of Soup\" is the soup's Group size (Panera's group soup container, Serves 4).",
+    "toastAndSlice": "Toast & Slice choices (unsliced, sliced, toasted) change no numbers and are left out."
+  },
+  "leftOut": {
+    "No Side": "an empty side choice: the Side tab simply starts empty",
+    "Catering salads, Large": "Panera's catering site sells only the Small (Serves 5) salad platters at this cafe; the PDF's Serves 10 rows are not on its menu",
+    "Pickle counts": "assortments that list \"pickle spears\" without a number are not built (see above)",
+    "completeMeals": "Panera's catering meal planner sizes these to a head count (each category is so many servings per diner, and you pick the products), so they are not fixed packs; their contents were not captured (endpoint noted in capture-panera.mjs)"
+  }
+}

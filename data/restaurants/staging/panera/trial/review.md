@@ -1,0 +1,766 @@
+# Panera Bread trial import
+
+Cards: Panera's ordering site (national menu, cafe 500000) and catering site, full panels per size, read 2026-12-08. Cross-check and part rows: Panera's Nutrition Guide PDF (Effective: 11/4/2026 Edition: 1).
+
+## Score
+
+- 248 items in 376 versions + 102 bundles: 376 full panel, 0 partial, 0 calories only, 0 none.
+  - You Pick Two: 1 entries
+  - Mix & Match: 1 entries
+  - Soups & Mac: 10 entries
+  - Sandwiches: 20 entries
+  - Market Bowls: 3 entries
+  - Salads: 13 entries
+  - Breakfast: 20 entries
+  - Bakery: 62 entries
+  - Kids: 5 entries
+  - Sides & Spreads: 11 entries
+  - Coffee & Espresso: 28 entries
+  - Drinks: 36 entries
+  - Family Feasts: 5 entries
+  - Grab & Go: 17 entries
+  - Catering: 118 entries
+- Edits on 121 items (182 ingredient records). Removals: 28 exact, 130 Estimated, 0 skipped.
+- PDF cross-check of 301 ordering-site sizes: 282 match, 0 close, 5 conflict, 14 with no PDF row.
+
+## Rules
+
+- Every card is Panera's own full panel from its ordering site (national menu, cafe 500000), per size. Panera's Nutrition Guide PDF (Effective 11/4/2026) is the cross-check, and supplies the part rows (sandwich-portion sauces, half/whole dressings, cream cheese, coffee add-ins) and the PDF-only items (Grab N Go, Salad Stuffers, pickle spear, icing cup).
+- Panera's ordering site prints most packs per piece (a 4-pack of 390-calorie cookies shows 390). Those cards are the pack: count x Panera's per-piece panel. Where Panera prints the whole pack (Cinnamon Croissant Bites, One Dozen Mixed Cookies), that number is the card.
+- Panera's entrées come with a side that is ordered on its own panel: the card is the entrée alone, and the Side tab adds one (none picked).
+- Panera prints these items both with and without one part; the difference is that part's exact panel, so removing it is exact.
+- Panera prints each syrup per pump and its ordering site gives the pumps in each drink, so a drink's own syrup is removable (Estimated: the pumps fit inside the printed total) and any syrup can be added a pump at a time. Sweeteners, half & half (1 fl oz) and an extra espresso shot are add-ons from Panera's own rows. Milk swaps are not offered: Panera prints no milk panel.
+- Grab N Go wraps, hard boiled eggs, Salad Stuffers, the pickle spear and the icing cup are in Panera's Nutrition Guide but not on the national ordering menu; their cards are the PDF rows.
+- Bundles are built from Panera's own items: the card is the sum of the default picks and every option is a real menu item, so the total follows the picks.
+- Boxed lunches and breakfasts are bundles: Panera's catering panel for a box is the main alone (it matches the retail item), and the box adds what its description says: chips or a piece of French Baguette, a cookie, a pickle spear when stated; breakfasts add a fruit cup, and bagels add a 1.5 oz cream cheese.
+- Boxed lunches come with "a cookie"; the catering site lets you swap it (Chocolate Chipper, Candy, Oatmeal Raisin with Berries, Brownie and the seasonal shapes). Chocolate Chipper is the default, as Panera names it on two boxes.
+- Toast & Slice choices (unsliced, sliced, toasted) change no numbers and are left out.
+- Panera's catering assortments print no panel, but each description names what goes in and how many. They are built from Panera's own items: sandwiches from Panera's catering lists (cold: the You Pick Two box sandwiches; hot: the hot boxed lunch mains), salads as Panera's catering Small salad platters, the baguette as the whole loaf. Where Panera does not name the pick, the default is spread evenly over its list in Panera's order (cookies default to Chocolate Chipper, Panera's own box cookie). Things named without a number (pickle spears on the Deluxe, cream cheese and butter servings, orange juice and coffee) are add-ons, none picked.
+- You Pick Two Boxed Lunch (catering): any 2 of Panera's catering list (a half salad, a half sandwich, a cup of soup or mac; Panera allows one from each group, the app lets you pick any 2), plus a side (French Baguette by default, as on Panera's catering site) and a dessert (Chocolate Chipper Cookie by default, as on Panera's site). Defaults for the two picks match the cafe You Pick Two (Panera sets none).
+
+## PDF cross-check: conflicts and misses
+
+- Everything Protein Bagel Individual: card 300, PDF no row (none)
+- Heart Cookie Individual: card 400, PDF no row (none)
+- Sourdough Bread Bowl Individual: card 650, PDF no row (none)
+- Classic White Loaf Miche: card 190, PDF Grilled Cheese on Classic White Loaf - Half 400 (conflict)
+- Tomato Basil Bread Miche: card 150, PDF no row (none)
+- Black Pepper Focaccia Loaf: card 160, PDF Breakfast Portion - Black Pepper Focaccia 210 (conflict)
+- Artisan Ciabatta Loaf Loaf: card 150, PDF no row (none)
+- Tropical Mango Pineapple Energy Refresher - Naturally Flavored Large: card 270, PDF Island Mango Energy Refresher - Naturally Flavored - 20 fl oz with ice - With Pineapple 190 (conflict)
+- Bottled Passion Fruit Papaya Green Tea Individual: card 130, PDF no row (none)
+- Hot Tea Tote: card 0, PDF no row (none)
+- Peppermint White Mocha Latte Large: card 470, PDF Peppermint White Mocha Latte- 20 fl oz 390 (conflict)
+- Espresso Regular: card 5, PDF no row (none)
+- Horizon Reduced Fat Organic White Milk Can: card 110, PDF no row (none)
+- Horizon Reduced Fat Organic Chocolate Milk Can: card 150, PDF no row (none)
+- Orange Juice Can: card 160, PDF Premium Orange Juice - Serves 4 - Group 900 (conflict)
+- Garden Avo & Egg White Sandwich Individual: card 350, PDF no row (none)
+- Kids Grilled Cheese Whole: card 810, PDF no row (none)
+- Kids Mac & Cheese Cup: card 490, PDF no row (none)
+- Kids Broccoli Cheddar Soup Cup: card 280, PDF no row (none)
+
+## With/without pairs (card - part vs Panera's "without" row)
+
+- Sesame Ginger Chicken Market Bowl Half, Candied Black Pepper Almonds: card 470 - 50 = 420; PDF without 420 (match)
+- Sesame Ginger Chicken Market Bowl Whole, Candied Black Pepper Almonds: card 930 - 90 = 840; PDF without 840 (match)
+- Harvest Medley Chicken Salad Half, Pecans: card 440 - 50 = 390; PDF without 390 (match)
+- Harvest Medley Chicken Salad Half, Chicken: card 440 - 70 = 370; PDF without 370 (match)
+- Harvest Medley Chicken Salad Whole, Pecans: card 880 - 100 = 780; PDF without 780 (match)
+- Harvest Medley Chicken Salad Whole, Chicken: card 880 - 130 = 750; PDF without 750 (match)
+- Farmhouse Crunch Salad Half, Candied Black Pepper Almonds: card 400 - 50 = 350; PDF without 350 (match)
+- Farmhouse Crunch Salad Whole, Candied Black Pepper Almonds: card 790 - 90 = 700; PDF without 700 (match)
+- Fuji Apple Chicken Salad Half, Pecans: card 350 - 50 = 300; PDF without 300 (match)
+- Fuji Apple Chicken Salad Half, Chicken: card 350 - 70 = 280; PDF without 280 (match)
+- Fuji Apple Chicken Salad Whole, Pecans: card 700 - 110 = 590; PDF without 600 (match)
+- Fuji Apple Chicken Salad Whole, Chicken: card 700 - 140 = 560; PDF without 570 (match)
+- Asian Sesame Chicken Salad Half, Almonds: card 260 - 40 = 220; PDF without 220 (match)
+- Asian Sesame Chicken Salad Half, Chicken: card 260 - 60 = 200; PDF without 200 (match)
+- Asian Sesame Chicken Salad Whole, Almonds: card 530 - 90 = 440; PDF without 440 (match)
+- Asian Sesame Chicken Salad Whole, Chicken: card 530 - 140 = 390; PDF without 390 (match)
+- Caesar Salad with Chicken Half, Chicken: card 340 - 70 = 270; PDF without 270 (match)
+- Caesar Salad with Chicken Whole, Chicken: card 670 - 140 = 530; PDF without 530 (match)
+- Harvest Medley Salad Half, Pecans: card 370 - 50 = 320; PDF without 320 (match)
+- Harvest Medley Salad Whole, Pecans: card 750 - 110 = 640; PDF without 640 (match)
+- Greek Salad with Chicken Half, Chicken: card 380 - 70 = 310; PDF without 310 (match)
+- Greek Salad with Chicken Whole, Chicken: card 760 - 130 = 630; PDF without 630 (match)
+- Steel Cut Oatmeal with Strawberries & Pecans Individual, Pecans: card 330 - 100 = 230; PDF without 230 (match)
+
+## Bundles
+
+- You Pick Two: any 2 of a cup of soup or mac, a half sandwich, a half salad, a half Market Bowl or a bagel stack (Panera's own list), plus a side (French Baguette by default, as on Panera's site). Defaults: Broccoli Cheddar cup + half Bacon Turkey Bravo (Panera sets none).
+- Mix & Match: Panera's site allows 2 to 10 picks from its 10 items; the bundle is the 2-pick version, plus a side (French Baguette by default, as on Panera's site).
+- Family Feast: A meal to feed the whole family, including 4 half sandwiches, 1 whole salad, 1 group soup and 1 whole French Baguette. Serves 4-6. Built from Panera's own pick groups and defaults. Family Feast "Quart of Soup" is the soup's Group size (Panera's group soup container, Serves 4).
+- Family Feast with Cookies: A meal to feed the whole family, including 4 half sandwiches, 1 whole salad, 1 group soup, 1 whole French Baguette and 4 Chocolate Chipper Cookies. Serves 4-6. Built from Panera's own pick groups and defaults. Family Feast "Quart of Soup" is the soup's Group size (Panera's group soup container, Serves 4).
+- Premium Family Feast: A meal to feed the whole family. Includes 4 half sandwiches, 1 whole salad, 1 quart of soup, and 1 whole French Baguette. Serves 4-6. Built from Panera's own pick groups and defaults. Family Feast "Quart of Soup" is the soup's Group size (Panera's group soup container, Serves 4).
+- Premium Family Feast with Cookies: A meal to feed the whole family. Includes 4 half sandwiches, 1 whole salad, 1 quart of soup, 1 whole French Baguette, and 4 Chocolate Chippers. Serves 4-6. Built from Panera's own pick groups and defaults. Family Feast "Quart of Soup" is the soup's Group size (Panera's group soup container, Serves 4).
+- Egg Sandwich Feast: Breakfast for the whole family, includes 4 egg sandwiches. Built from Panera's own pick groups and defaults.
+- Baked Goods Feast: Six deliciously crafted pastries perfect for a group. Built from Panera's own pick groups and defaults.
+- Macaroon 3-Pack: Three deliciously crafted macaroons. Pick from Coconut Macaroon and Chocolate Coconut Macaroon flavors. Built from Panera's own pick groups and defaults.
+- Half Dozen Bagels: 6 bagels. Cream cheese tubs sold separately from the sides & spreads menu. Built from Panera's own pick groups and defaults.
+- Baker's Dozen Bagels: 13 bagels. Cream cheese tubs sold separately from the sides & spreads menu. Built from Panera's own pick groups and defaults.
+- Tuesday Baker's Dozen: 13 bagels. Cream Cheese Spread tubs sold separately from the Sides menu. Built from Panera's own pick groups and defaults.
+- Dozen & a Half Bagels: 18 bagels. Cream cheese tubs sold separately from the sides & spreads menu. Built from Panera's own pick groups and defaults.
+- Bagel Pack: Your choice of 13 bagels served with two tubs of cream cheese spreads. Serves 13. Built from Panera's own pick groups and defaults.
+- Ciabatta Egg & Cheese Sandwich Boxed Breakfast: "Scrambled egg with melty aged white cheddar with salt and pepper on our Ciabatta. Served with a fruit cup."
+- Asiago Everything Bagel Boxed Breakfast: "A bagel with Asiago cheese (inside & out!) topped with sesame seeds, poppy seeds, dried garlic & onion, and salt. Served with a fruit cup and cream cheese."
+- Spinach & Bacon Soufflé Boxed Breakfast: "Deliciously crafted souffle made with our savory egg mixture, spinach, a cheddar cheese blend, and applewood-smoked bacon with a hint of garlic. Served with a fruit cup."
+- Asian Sesame Chicken Salad Boxed Lunch: "Crisp romaine topped with grilled chicken, crunchy wonton strips, sesame seeds, sliced almonds, and fresh cilantro with sesame vinaigrette on the side. Served with a piece of French Baguette and a cookie."
+- Toasted Frontega Chicken® Boxed Lunch: "Smoked, pulled chicken with melted fresh mozzarella, vine-ripened tomatoes, red onion, fresh basil, and chipotle aioli drizzle on our Black Pepper Focaccia. Served with chips and a cookie."
+- Cocoa Marshmallow Cake Slice Boxed Breakfast: "A swirl of chocolatey and marshmallow flavored cake, topped with chocolatey chips and marshmallow flavored bark. Served with a fruit cup."
+- Farmhouse Crunch Salad Boxed Lunch: "Crisp romaine topped with glazed sweet potatoes, shaved parmesan, sliced cucumbers, grape tomatoes, fresh avocado, roasted pumpkin seeds, and candied black pepper almonds with farmhouse ranch dressing on the side. Served with a piece of French Baguette and a cookie."
+- Sesame Bagel Boxed Breakfast: "Bagel topped with nutty sesame seeds. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Spicy Fiesta Chicken Boxed Lunch: "Grilled chicken and creamy salsa verde spread with melty aged white cheddar, zesty sweet peppers, roasted corn, and cilantro on our Ciabatta. Served with chips and a cookie."
+- Ham & Cheddar Sandwich Boxed Lunch: "Black Forest ham, aged white cheddar, crisp mixed greens, vine-ripened tomatoes, red onions, mayo, salt and pepper on our Country Rustic Sourdough. Served with a bag of chips, a cookie and a pickle spear."
+- Croissant Sausage, Egg & Cheese Sandwich Boxed Breakfast: "Savory sausage and scrambled egg with melty aged white cheddar with salt and pepper on our flaky, all-butter Croissant. Served with a fruit cup."
+- Chocolate Croissant Boxed Breakfast: "A delicate, perfectly flaky butter croissant filled with semi-sweet chocolate, topped with chocolatey drizzle and powdered sugar. Served with a fruit cup."
+- Ciabatta Cheesesteak Boxed Lunch: "Tender, marinated sliced steak with melty provolone, caramelized onions, zesty sweet peppers, and garlic aioli drizzle on our Ciabatta.  Served with chips and a cookie."
+- Ultimate Garden Steak Salad Boxed Lunch: "Mixed greens and fresh arugula topped with tender, marinated sliced steak, glazed sweet potatoes, grilled broccoli, roasted corn, grape tomatoes, pickled red onions, fresh cilantro, and crispy onions with creamy garden herb dressing on the side. Served with a piece of French Baguette and a cookie."
+- Toasted Caprese Focaccia Boxed Lunch: "Melty fresh mozzarella, vine-ripened tomatoes, fresh arugula, basil pesto spread, with salt and pepper, and balsamic glaze drizzle on our Black Pepper Focaccia. Served with chips and a cookie."
+- Asiago Bagel Boxed Breakfast: "A bagel made with chunks of Asiago cheese baked inside and topped with more Asiago. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Southwest Chicken Ranch Salad Boxed Lunch: "Crisp romaine topped with grilled chicken, fresh avocado, grape tomatoes, roasted corn, fresh cilantro, blue corn tortilla strips and chipotle aioli drizzle with farmhouse ranch dressing on the side. Served with a piece of French Baguette and a cookie."
+- Chicken Bacon Rancher Boxed Lunch: "Grilled chicken, applewood smoked bacon, aged white cheddar, and farmhouse ranch on our Black Pepper Focaccia. Served with chips and a cookie."
+- Ranch Parm BLT Salad Boxed Lunch: "Mixed greens and crisp romaine topped with grape tomatoes, applewood smoked bacon, shaved parmesan, croissant croutons and green goddess dressing drizzle with farmhouse ranch dressing on the side. Served with a piece of French Baguette and a cookie."
+- Tuna Salad Sandwich Boxed Lunch: "Tuna salad with crisp mixed greens, vine-ripened tomatoes, with salt and pepper, on our Country Rustic Sourdough. Served with a bag of chips, a cookie and a pickle spear."
+- Bacon Turkey Bravo® Boxed Lunch: "Our take on a club starts with oven roasted turkey breast, applewood smoked bacon, aged white cheddar, crisp mixed greens, vine-ripened tomatoes, with salt and pepper, and drizzled with our Signature Bravo sauce on our Tomato Basil Miche. Served with chips, a cookie and a pickle."
+- Bacon Double Take Sandwich Boxed Breakfast: "Applewood smoked bacon (x2!) and scrambled egg, melty American cheese & provolone, with salt and pepper on our Black Pepper Focaccia. Served with a fruit cup."
+- Green Goddess Chicken Cobb Salad Boxed Lunch: "Mixed greens and crisp romaine topped with grilled chicken, grape tomatoes, pickled red onions, fresh avocado, applewood smoked bacon, and a hard-boiled egg with green goddess dressing on the side. Served with a piece of French Baguette and a cookie."
+- French Ciabatta Dipper Boxed Lunch: "A delicious sandwich dipping pair featuring tender, marinated sliced steak, melty provolone and asiago, and garlic aioli drizzle on our Ciabatta with a Bistro French Onion dipper. Served with chips and a cookie."
+- Greek Salad with Chicken Boxed Lunch: "Crisp romaine topped with grilled chicken, grape tomatoes, feta, sliced cucumbers, red onions, kalamata olives, sliced pepperoncini peppers, and salt and pepper with Greek dressing on the side. Served with a piece of French Baguette and a cookie."
+- Smokehouse BBQ Chicken Boxed Lunch: "Smoked, pulled chicken with melty aged white cheddar, red onions, and BBQ sauce drizzle on our Ciabatta. Served with chips and a cookie."
+- Chipotle Chicken Avo Melt Boxed Lunch: "Smoked, pulled chicken with melty aged white cheddar, fresh avocado, fresh cilantro, zesty sweet peppers, and chipotle aioli drizzle on our Black Pepper Focaccia. Served with chips and a cookie."
+- Toasted Italiano Boxed Lunch: "Black Forest ham and soppressata with melty provolone, romaine, red onions, sliced pepperoncini peppers, and Greek dressing and garlic aioli drizzle on our French Baguette. Served with chips and a cookie."
+- Croissant Egg & Cheese Sandwich Boxed Breakfast: "Scrambled egg with melty white cheddar with salt and pepper on our flaky, all-butter Croissant. Served with a fruit cup."
+- Asian Sesame Salad Boxed Lunch: "Crisp romaine, topped with crunchy wonton strips, sesame seeds, sliced almonds, and fresh cilantro with sesame vinaigrette on the side. Served with a piece of French Baguette and a cookie."
+- Chocolate Chip Bagel Boxed Breakfast: "A bagel made with semi-sweet chocolate chips. Served with a fruit cup and cream cheese."
+- Cinnamon Swirl & Raisin Bagel Boxed Breakfast: "Sourdough bagel swirled with cinnamon and cinnamon flavored chips, brown sugar and raisins. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Four Cheese Soufflé Boxed Breakfast: "Deliciously crafted souffle made with our savory egg mixture, Neufchatel, cheddar, Parmesan and romano cheeses. Served with a fruit cup."
+- Tomato Basil BLT Boxed Lunch: "Applewood smoked bacon with crisp mixed greens, vine-ripened tomatoes, mayo, salt and pepper on our Tomato Basil Miche. Served with a bag of chips, a cookie and a pickle spear."
+- Chicken Roma Asiago Bagel Stack Boxed Lunch: "Grilled chicken, melty fresh mozzarella, vine-ripened tomatoes, chopped basil, fresh arugula, Green Goddess dressing, salt and pepper with a garlic aioli drizzle on our Asiago Bagel. Served with chips and a cookie."
+- Almond Pastry Boxed Breakfast: "A buttery, flaky pastry with sweet almond filling, drizzled with icing and topped with sliced almonds. Served with a fruit cup."
+- Cranberry Walnut Chicken Salad Sandwich Boxed Lunch: "Chicken salad made with diced chicken, dried cranberries, and walnuts tossed with creamy dressing, topped with crisp mixed greens and vine-ripened tomatoes on our Country Rustic Sourdough. Served with a bag of chips, a cookie and a pickle spear."
+- Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast: "Applewood smoked bacon and scrambled egg, with vine-ripened tomatoes, fresh arugula, salt and pepper, and cheesy benedict sauce on our Asiago Everything Bagel. Served with a fruit cup."
+- Cinnamon Roll Boxed Breakfast: "A deliciously crafted roll made with our sweet dough, stuffed with cinnamon-sugar filling and topped with decadent icing. Served with a fruit cup."
+- Chicken Pesto Ciabatta Dipper Boxed Lunch: "A delicious sandwich dipping pair featuring grilled chicken, melty provolone and parmesan, and basil pesto spread on our Ciabatta with a Creamy Tomato dipper. Served with chips and a cookie."
+- Cranberry Orange Slice Boxed Breakfast: "A flavorful slice of cake with whole cranberries and sweet orange flavor, sour cream, and sprinkled with coarse sugar. Served with a fruit cup."
+- Fuji Apple Salad Boxed Lunch: "Mixed greens and crisp romaine topped with grape tomatoes, red onions, toasted pecan pieces, feta, and apple chips with sweet white balsamic vinaigrette on the side. Served with a piece of French Baguette and a cookie."
+- Blueberry Bagel Boxed Breakfast: "Bagel made with a mix of dried infused blueberries and blueberry flavors. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Garden Avo & Egg White Sandwich Boxed Breakfast: "Scrambled egg white with melty aged white cheddar, fresh avocado, vine-ripened tomatoes, with salt and pepper on our Multigrain Bagel Flat. Served with a fruit cup."
+- Ciabatta Sausage, Egg & Cheese Sandwich Boxed Breakfast: "Savory sausage and scrambled egg with melty aged white cheddar with salt and pepper on our Ciabatta. Served with a fruit cup."
+- Plain Bagel Boxed Breakfast: "Bagel lightly sweetened with brown sugar. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Blueberry Muffin Boxed Breakfast: "Deliciously crafted muffin with blueberries and topped with streusel. Served with a fruit cup."
+- Greek Salad Boxed Lunch: "Crisp romaine topped with grape tomatoes, feta, sliced cucumbers, red onions, kalamata olives, sliced pepperoncini peppers, and salt and pepper with Greek dressing on the side. Served with a piece of French Baguette and a cookie."
+- Cherry Pastry Boxed Breakfast: "A buttery, flaky pastry baked to perfection with tart cherry filling and drizzled with icing. Served with a fruit cup."
+- Chocolate Chip Muffie Boxed Breakfast: "Deliciously crafted muffie flavored with semi-sweet chocolate chips. Served with a fruit cup."
+- Mediterranean Veggie Boxed Lunch: "Zesty sweet peppers, feta, sliced cucumbers, crisp mixed greens, vine-ripened tomatoes, red onions, hummus, with salt and pepper on our Tomato Basil Miche. Served with a bag of chips, a cookie and a pickle spear."
+- Grilled Chicken & Avo BLT Boxed Lunch: "Grilled chicken with applewood smoked bacon, crisp mixed greens, vine-ripened tomatoes, aged white cheddar, fresh avocado, with salt and pepper, and garlic aioli drizzle on our Country Rustic Sourdough. Served with a bag of chips, a cookie and a pickle spear."
+- Caesar Salad Boxed Lunch: "Crisp romaine topped with shaved parmesan and croissant croutons with Caesar dressing on the side. Served with a piece of French Baguette and a cookie."
+- Chipotle Chicken, Egg & Avo Sandwich Boxed Breakfast: "Smoked, pulled chicken and scrambled egg with melty aged white cheddar, zesty sweet peppers, fresh avocado, cilantro, with salt and pepper and drizzled with chipotle aioli on our Ciabatta. Served with a fruit cup."
+- Ham Croissant Benny Boxed Breakfast: "Black Forest ham, scrambled egg, salt and pepper, with our cheesy benedict sauce on our flaky, all-butter Croissant. Served with a fruit cup."
+- Caesar Salad with Chicken Boxed Lunch: "Crisp romaine topped with grilled chicken, shaved parmesan, and croissant croutons with Caesar dressing on the side. Served with a piece of French Baguette and a Chocolate Chipper cookie."
+- Spicy Steak Asiago Bagel Stack Boxed Lunch: "Tender, marinated steak with melty provolone, creamy salsa verde spread, fresh arugula, red onions, and zesty sweet peppers on our Asiago Bagel. Served with chips and a cookie."
+- Ciabatta Ham, Egg & Cheese Sandwich Boxed Breakfast: "Black Forest ham and scrambled egg with melty aged white cheddar with salt and pepper on our Ciabatta. Served with a fruit cup."
+- Pecan Braid Boxed Breakfast: "Our pastry dough, twisted and braided made with butter and pecan filling topped with toasted pecan pieces and icing for sweetness. Served with a fruit cup."
+- Harvest Medley Chicken Salad Boxed Lunch: "Mixed greens and fresh arugula topped with our whole grain blend, grilled chicken, mandarin oranges, feta, dried cranberries, pumpkin seeds, toasted pecan pieces, and crunchy beet strips, with a side of balsamic vinaigrette. Served with a piece of French Baguette and a cookie."
+- Croissant Bacon, Egg & Cheese Sandwich Boxed Breakfast: "Applewood smoked bacon and scrambled egg with melty aged white cheddar with salt and pepper on our flaky, all-butter Croissant. Served with a fruit cup."
+- Turkey & Cheddar Sandwich Boxed Lunch: "Oven roasted turkey breast, aged white cheddar, crisp mixed greens, vine-ripened tomatoes, red onions, mayo, salt and pepper on our Country Rustic Sourdough. Served with a bag of chips, a Chocolate Chipper cookie and a pickle spear."
+- Steel Cut Oatmeal with Strawberries & Pecans Boxed Breakfast: "Steel cut oats, cooked to perfection and topped with strawberries, toasted pecan pieces and cinnamon crunch topping. Served with a fruit cup."
+- Sausage & Egg Asiago Bagel Stack Boxed Breakfast: "Savory sausage and scrambled egg with melty American cheese, salt and pepper, and garlic aioli drizzle on our Asiago Bagel. Served with a fruit cup."
+- Farmhouse Duo Asiago Bagel Stack Boxed Breakfast: "Applewood smoked bacon, savory sausage, scrambled egg, salt and pepper, and cheesy benedict sauce on our Asiago Bagel. Served with a fruit cup."
+- Orange Scone Boxed Breakfast: "A deliciously crafted, cream-based scone with orange flavors and topped with orange flavored icing. Served with a fruit cup."
+- Everything Bagel Boxed Breakfast: "Bagel topped with sesame seeds, poppy seeds, dried garlic, dried onion & salt. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Harvest Medley Salad Boxed Lunch: "Mixed greens and fresh arugula topped with our whole grain blend, mandarin oranges, feta, dried cranberries, pumpkin seeds, toasted pecan pieces, and crunchy beet strips, with a side of balsamic vinaigrette. Served with a piece of French Baguette and a cookie."
+- Ciabatta Bacon, Egg & Cheese Sandwich Boxed Breakfast: "Applewood smoked bacon and scrambled egg with melty aged white cheddar with salt and pepper on our Ciabatta. Served with a fruit cup."
+- Cinnamon Crunch Bagel Boxed Breakfast: "Bagel made with cinnamon and vanilla flavored chips and topped with our sweet cinnamon crunch topping. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Multigrain Bagel Flat Boxed Breakfast: "Multigrain bagel flat featuring whole wheat, rye, seeds and topped with oats. Served with a fruit cup and an individual 1.5 oz container of cream cheese."
+- Fuji Apple Chicken Salad Boxed Lunch: "Mixed greens and crisp romaine, topped with grilled chicken, grape tomatoes, red onions, toasted pecan pieces, feta, and apple chips with sweet white balsamic vinaigrette on the side. Served with a piece of French Baguette and a cookie."
+- Steak & Wake Sandwich Boxed Breakfast: "Tender, marinated sliced steak and scrambled egg with melty aged white cheddar with salt and pepper on our Ciabatta. Served with a fruit cup."
+- You Pick Two Boxed Lunch (catering): any 2 of Panera's catering list (a half salad, a half sandwich, a cup of soup or mac; Panera allows one from each group, the app lets you pick any 2), plus a side (French Baguette by default, as on Panera's catering site) and a dessert (Chocolate Chipper Cookie by default, as on Panera's site). Defaults for the two picks match the cafe You Pick Two (Panera sets none).
+- Bagels & Morning Pastries: "An assortment of 4 bagels and 6 deliciously crafted pastries served with individual servings of cream cheese spread and butter. Serves 10."
+- Seasonal Pastries: "An assortment of 6 deliciously crafted pastries. Serves 6."
+- Cold Assorted Sandwiches: "An assortment of 10 cold half sandwiches (5 whole sandwiches sliced in half) individually wrapped and labeled. Served with 5 bags of chips and pickle spears. Serves 5-7."
+- Deluxe Assortment: "An assortment of 10 cold half sandwiches (5 whole sandwiches sliced in half) individually wrapped and labeled. Served with a choice of any Cafe Salad to share, 5 bags of chips, pickle spears, 5 deliciously crafted cookies and a French Baguette. Serves 5-7."
+- Seasonal Cookies: "Twelve deliciously crafted cookies, 3 mitten cookies,  3 chocolate chipper cookies, 3 candy cookies, and 3 oatmeal raisin cookies. Serves 12."
+- Entertaining Assortment: "An assortment of 24 cold half sandwiches (12 whole sandwiches sliced in half) individually wrapped and labeled. Served with your choice of any 2 Cafe Salads to share, 12 bags of chips, 12 pickle spears, 14 cookies, a quart of Mac & Cheese, a Large Fruit Bowl, and a French Baguette. Serves 15-20."
+- Hot Assorted Sandwiches: "An assortment of 10 hot half sandwiches (5 whole hot sandwiches sliced in half) individually wrapped and labeled. Served with 5 bags of chips. Serves 5-7.  Contact cafe for orders more than 20 hot sandwiches."
+- Cookies: "An assortment of 4 deliciously crafted chocolate chipper cookies, 4 candy cookies, and 4 oatmeal raisin cookies. Serves 12."
+- Cookies & Brownies: "An assortment of 4 deliciously crafted Chocolate Chipper Cookies, 4 Oatmeal Raisin with Berries Cookies, and 4 Brownies. Serves 12."
+- Morning Pastries: "An assortment of 10 deliciously crafted pastries served with butter. Serves 10."
+- Assorted Bagel Stacks: "An assortment of  5 Bagel Stacks (5 whole sandwiches) individually wrapped and labeled. Served with 5 bags of chips. Serves 5."
+- Hot Deluxe Assortment: "An assortment of 10 hot half sandwiches (5 whole sandwiches sliced in half) individually wrapped and labeled. Served with your choice of any Cafe Salad to share, 5 bags of chips, 5 cookies and a French Baguette. Serves 5-7. Contact cafes for orders more than 20 hot sandwiches."
+- Morning Continental: "An assortment of 4 bagels and 6 deliciously crafted pastries. Served with individual servings of cream cheese spread and butter, plus orange juice and coffee. Serves 10."
+- Kids Assorted Sandwiches: "An assortment of 10 cold half kids sandwiches (5 whole kids sandwiches sliced in half) individually wrapped and labeled. Served with 5 bags of chips. Serves 5-7."
+
+- You Pick Two: Broccoli Cheddar Soup (Cup) 280 + Bacon Turkey Bravo® (Half) 430 + French Baguette 190 = 900 (shown 900)
+- Mix & Match: Bacon Turkey Bravo® (Half) 430 + Creamy Tomato Soup (Cup) 240 + French Baguette 190 = 860 (shown 860)
+- Family Feast: Chipotle Chicken Avo Melt (Half) 500 + Chipotle Chicken Avo Melt (Half) 500 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Caesar Salad (Whole) 530 + Broccoli Cheddar Soup (Group) 990 + French Baguette Loaf (Whole loaf) 1160 = 4540 (shown 4540)
+- Family Feast with Cookies: Chipotle Chicken Avo Melt (Half) 500 + Chipotle Chicken Avo Melt (Half) 500 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Caesar Salad (Whole) 530 + Broccoli Cheddar Soup (Group) 990 + French Baguette Loaf (Whole loaf) 1160 + Chocolate Chipper Cookie 4-Pack 1560 = 6100 (shown 6100)
+- Premium Family Feast: Chipotle Chicken Avo Melt (Half) 500 + Chipotle Chicken Avo Melt (Half) 500 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Southwest Chicken Ranch Salad (Whole) 810 + Broccoli Cheddar Soup (Group) 990 + French Baguette Loaf (Whole loaf) 1160 = 4820 (shown 4820)
+- Premium Family Feast with Cookies: Chipotle Chicken Avo Melt (Half) 500 + Chipotle Chicken Avo Melt (Half) 500 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Southwest Chicken Ranch Salad (Whole) 810 + Broccoli Cheddar Soup (Group) 990 + French Baguette Loaf (Whole loaf) 1160 + Chocolate Chipper Cookie 4-Pack 1560 = 6380 (shown 6380)
+- Egg Sandwich Feast: Ciabatta Bacon, Egg & Cheese Sandwich 470 + Ciabatta Bacon, Egg & Cheese Sandwich 470 + Chipotle Chicken, Egg & Avo Sandwich 600 + Garden Avo & Egg White Sandwich 350 = 1890 (shown 1890)
+- Baked Goods Feast: Almond Pastry 470 + Blueberry Muffin 530 + Blueberry Muffin 530 + Cinnamon Roll 580 + Orange Scone 540 + Chocolate Croissant 410 = 3060 (shown 3060)
+- Macaroon 3-Pack: Coconut Macaroon 180 + Coconut Macaroon 180 + Chocolate Coconut Macaroon 190 = 550 (shown 550)
+- Half Dozen Bagels: Asiago Bagel 350 + Asiago Bagel 350 + Plain Bagel 280 + Plain Bagel 280 + Everything Bagel 300 + Everything Bagel 300 = 1860 (shown 1860)
+- Baker's Dozen Bagels: Cinnamon Crunch Bagel 430 + Cinnamon Crunch Bagel 430 + Asiago Bagel 350 + Asiago Bagel 350 + Asiago Bagel 350 + Plain Bagel 280 + Plain Bagel 280 + Cinnamon Swirl & Raisin Bagel 300 + Cinnamon Swirl & Raisin Bagel 300 + Sesame Bagel 310 + Sesame Bagel 310 + Multigrain Bagel Flat 190 + Multigrain Bagel Flat 190 = 4070 (shown 4070)
+- Tuesday Baker's Dozen: Cinnamon Crunch Bagel 430 + Cinnamon Crunch Bagel 430 + Asiago Bagel 350 + Asiago Bagel 350 + Asiago Bagel 350 + Plain Bagel 280 + Plain Bagel 280 + Cinnamon Swirl & Raisin Bagel 300 + Cinnamon Swirl & Raisin Bagel 300 + Sesame Bagel 310 + Sesame Bagel 310 + Multigrain Bagel Flat 190 + Multigrain Bagel Flat 190 = 4070 (shown 4070)
+- Dozen & a Half Bagels: Cinnamon Crunch Bagel 430 + Cinnamon Crunch Bagel 430 + Cinnamon Crunch Bagel 430 + Asiago Bagel 350 + Asiago Bagel 350 + Asiago Bagel 350 + Plain Bagel 280 + Plain Bagel 280 + Plain Bagel 280 + Cinnamon Swirl & Raisin Bagel 300 + Cinnamon Swirl & Raisin Bagel 300 + Cinnamon Swirl & Raisin Bagel 300 + Sesame Bagel 310 + Sesame Bagel 310 + Sesame Bagel 310 + Multigrain Bagel Flat 190 + Multigrain Bagel Flat 190 + Multigrain Bagel Flat 190 = 5580 (shown 5580)
+- Bagel Pack: Cinnamon Crunch Bagel 430 + Cinnamon Crunch Bagel 430 + Asiago Bagel 350 + Asiago Bagel 350 + Asiago Bagel 350 + Plain Bagel 280 + Plain Bagel 280 + Cinnamon Swirl & Raisin Bagel 300 + Cinnamon Swirl & Raisin Bagel 300 + Sesame Bagel 310 + Sesame Bagel 310 + Multigrain Bagel Flat 190 + Multigrain Bagel Flat 190 + Plain Cream Cheese Spread – Tub 8 oz (Whole tub (8 oz)) 640 + Plain Cream Cheese Spread – Tub 8 oz (Whole tub (8 oz)) 640 = 5350 (shown 5350)
+- Ciabatta Egg & Cheese Sandwich Boxed Breakfast: Ciabatta Egg & Cheese Sandwich 430 + Fruit Cup 60 = 490 (shown 490)
+- Asiago Everything Bagel Boxed Breakfast: Asiago Everything Bagel 370 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 540 (shown 540)
+- Spinach & Bacon Soufflé Boxed Breakfast: Spinach & Bacon Soufflé 550 + Fruit Cup 60 = 610 (shown 610)
+- Asian Sesame Chicken Salad Boxed Lunch: Asian Sesame Chicken Salad (Whole) 530 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1110 (shown 1110)
+- Toasted Frontega Chicken® Boxed Lunch: Toasted Frontega Chicken® (Whole) 860 + Chips 150 + Chocolate Chipper Cookie 390 = 1400 (shown 1400)
+- Cocoa Marshmallow Cake Slice Boxed Breakfast: Cocoa Marshmallow Cake Slice 420 + Fruit Cup 60 = 480 (shown 480)
+- Farmhouse Crunch Salad Boxed Lunch: Farmhouse Crunch Salad (Whole) 790 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1370 (shown 1370)
+- Sesame Bagel Boxed Breakfast: Sesame Bagel 310 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 480 (shown 480)
+- Spicy Fiesta Chicken Boxed Lunch: Spicy Fiesta Chicken (Whole) 940 + Chips 150 + Chocolate Chipper Cookie 390 = 1480 (shown 1480)
+- Ham & Cheddar Sandwich Boxed Lunch: Ham & Cheddar Sandwich (Whole) 840 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1385 (shown 1390)
+- Croissant Sausage, Egg & Cheese Sandwich Boxed Breakfast: Croissant Sausage, Egg & Cheese Sandwich 620 + Fruit Cup 60 = 680 (shown 680)
+- Chocolate Croissant Boxed Breakfast: Chocolate Croissant 410 + Fruit Cup 60 = 470 (shown 470)
+- Ciabatta Cheesesteak Boxed Lunch: Ciabatta Cheesesteak (Whole) 1160 + Chips 150 + Chocolate Chipper Cookie 390 = 1700 (shown 1700)
+- Ultimate Garden Steak Salad Boxed Lunch: Ultimate Garden Steak Salad (Whole) 800 + French Baguette 190 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1385 (shown 1390)
+- Toasted Caprese Focaccia Boxed Lunch: Toasted Caprese Focaccia (Whole) 730 + Chips 150 + Chocolate Chipper Cookie 390 = 1270 (shown 1270)
+- Asiago Bagel Boxed Breakfast: Asiago Bagel 350 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 520 (shown 520)
+- Southwest Chicken Ranch Salad Boxed Lunch: Southwest Chicken Ranch Salad (Whole) 810 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1390 (shown 1390)
+- Chicken Bacon Rancher Boxed Lunch: Chicken Bacon Rancher (Whole) 1010 + Chips 150 + Chocolate Chipper Cookie 390 = 1550 (shown 1550)
+- Ranch Parm BLT Salad Boxed Lunch: Ranch Parm BLT Salad (Whole) 750 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1330 (shown 1330)
+- Tuna Salad Sandwich Boxed Lunch: Tuna Salad Sandwich (Whole) 590 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1135 (shown 1140)
+- Bacon Turkey Bravo® Boxed Lunch: Bacon Turkey Bravo® (Whole) 850 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1395 (shown 1400)
+- Bacon Double Take Sandwich Boxed Breakfast: Bacon Double Take 550 + Fruit Cup 60 = 610 (shown 610)
+- Green Goddess Chicken Cobb Salad Boxed Lunch: Green Goddess Chicken Cobb Salad (Whole) 580 + French Baguette 190 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1165 (shown 1170)
+- French Ciabatta Dipper Boxed Lunch: French Ciabatta Dipper (Whole) 1240 + Chips 150 + Chocolate Chipper Cookie 390 = 1780 (shown 1780)
+- Greek Salad with Chicken Boxed Lunch: Greek Salad with Chicken (Whole) 760 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1340 (shown 1340)
+- Smokehouse BBQ Chicken Boxed Lunch: Smokehouse BBQ Chicken (Whole) 820 + Chips 150 + Chocolate Chipper Cookie 390 = 1360 (shown 1360)
+- Chipotle Chicken Avo Melt Boxed Lunch: Chipotle Chicken Avo Melt (Whole) 1000 + Chips 150 + Chocolate Chipper Cookie 390 = 1540 (shown 1540)
+- Toasted Italiano Boxed Lunch: Toasted Italiano (Whole) 1330 + Chips 150 + French Baguette 190 + Chocolate Chipper Cookie 390 = 2060 (shown 2060)
+- Croissant Egg & Cheese Sandwich Boxed Breakfast: Croissant Egg & Cheese Sandwich 440 + Fruit Cup 60 = 500 (shown 500)
+- Asian Sesame Salad Boxed Lunch: Asian Sesame Salad (Whole) 390 + French Baguette 190 + Chocolate Chipper Cookie 390 = 970 (shown 970)
+- Chocolate Chip Bagel Boxed Breakfast: Chocolate Chip Bagel 330 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 500 (shown 500)
+- Cinnamon Swirl & Raisin Bagel Boxed Breakfast: Cinnamon Swirl & Raisin Bagel 300 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 470 (shown 470)
+- Four Cheese Soufflé Boxed Breakfast: Four Cheese Soufflé 470 + Fruit Cup 60 = 530 (shown 530)
+- Tomato Basil BLT Boxed Lunch: Tomato Basil BLT (Whole) 780 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1325 (shown 1330)
+- Chicken Roma Asiago Bagel Stack Boxed Lunch: Chicken Roma Asiago Bagel Stack 610 + Chips 150 + Chocolate Chipper Cookie 390 = 1150 (shown 1150)
+- Almond Pastry Boxed Breakfast: Almond Pastry 470 + Fruit Cup 60 = 530 (shown 530)
+- Cranberry Walnut Chicken Salad Sandwich Boxed Lunch: Cranberry Walnut Chicken Salad Sandwich (Whole) 690 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1235 (shown 1240)
+- Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast: Wake-Up BLT Asiago Everything Bagel Stack 570 + Fruit Cup 60 = 630 (shown 630)
+- Cinnamon Roll Boxed Breakfast: Cinnamon Roll 580 + Fruit Cup 60 = 640 (shown 640)
+- Chicken Pesto Ciabatta Dipper Boxed Lunch: Chicken Pesto Ciabatta Dipper (Whole) 1010 + Chips 150 + Chocolate Chipper Cookie 390 = 1550 (shown 1550)
+- Cranberry Orange Slice Boxed Breakfast: Cranberry Orange Slice 370 + Fruit Cup 60 = 430 (shown 430)
+- Fuji Apple Salad Boxed Lunch: Fuji Apple Salad (Whole) 560 + Chips 150 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1290 (shown 1290)
+- Blueberry Bagel Boxed Breakfast: Blueberry Bagel 290 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 460 (shown 460)
+- Garden Avo & Egg White Sandwich Boxed Breakfast: Garden Avo & Egg White Sandwich 350 + Fruit Cup 60 = 410 (shown 410)
+- Ciabatta Sausage, Egg & Cheese Sandwich Boxed Breakfast: Ciabatta Sausage, Egg & Cheese Sandwich 610 + Fruit Cup 60 = 670 (shown 670)
+- Plain Bagel Boxed Breakfast: Plain Bagel 280 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 450 (shown 450)
+- Blueberry Muffin Boxed Breakfast: Blueberry Muffin 530 + Fruit Cup 60 = 590 (shown 590)
+- Greek Salad Boxed Lunch: Greek Salad (Whole) 630 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1210 (shown 1210)
+- Cherry Pastry Boxed Breakfast: Cherry Pastry 330 + Fruit Cup 60 = 390 (shown 390)
+- Chocolate Chip Muffie Boxed Breakfast: Chocolate Chip Muffie 340 + Fruit Cup 60 = 400 (shown 400)
+- Mediterranean Veggie Boxed Lunch: Mediterranean Veggie (Whole) 520 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1065 (shown 1070)
+- Grilled Chicken & Avo BLT Boxed Lunch: Grilled Chicken & Avo BLT (Whole) 940 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1485 (shown 1490)
+- Caesar Salad Boxed Lunch: Caesar Salad (Whole) 530 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1110 (shown 1110)
+- Chipotle Chicken, Egg & Avo Sandwich Boxed Breakfast: Chipotle Chicken, Egg & Avo Sandwich 600 + Fruit Cup 60 = 660 (shown 660)
+- Ham Croissant Benny Boxed Breakfast: Ham Croissant Benny 430 + Fruit Cup 60 = 490 (shown 490)
+- Caesar Salad with Chicken Boxed Lunch: Caesar Salad with Chicken (Whole) 670 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1250 (shown 1250)
+- Spicy Steak Asiago Bagel Stack Boxed Lunch: Spicy Steak Asiago Bagel Stack 630 + Chips 150 + Chocolate Chipper Cookie 390 = 1170 (shown 1170)
+- Ciabatta Ham, Egg & Cheese Sandwich Boxed Breakfast: Ciabatta Ham, Egg & Cheese Sandwich 460 + Fruit Cup 60 = 520 (shown 520)
+- Pecan Braid Boxed Breakfast: Pecan Braid 450 + Fruit Cup 60 = 510 (shown 510)
+- Harvest Medley Chicken Salad Boxed Lunch: Harvest Medley Chicken Salad (Whole) 880 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1460 (shown 1460)
+- Croissant Bacon, Egg & Cheese Sandwich Boxed Breakfast: Croissant Bacon, Egg & Cheese Sandwich 480 + Fruit Cup 60 = 540 (shown 540)
+- Turkey & Cheddar Sandwich Boxed Lunch: Turkey & Cheddar Sandwich (Whole) 830 + Chips 150 + Chocolate Chipper Cookie 390 + Pickle Spear 5 = 1375 (shown 1380)
+- Steel Cut Oatmeal with Strawberries & Pecans Boxed Breakfast: Steel Cut Oatmeal with Strawberries & Pecans 330 + Fruit Cup 60 = 390 (shown 390)
+- Sausage & Egg Asiago Bagel Stack Boxed Breakfast: Sausage & Egg Asiago Bagel Stack 810 + Fruit Cup 60 = 870 (shown 870)
+- Farmhouse Duo Asiago Bagel Stack Boxed Breakfast: Farmhouse Duo Asiago Bagel Stack 730 + Fruit Cup 60 = 790 (shown 790)
+- Orange Scone Boxed Breakfast: Orange Scone 540 + Fruit Cup 60 = 600 (shown 600)
+- Everything Bagel Boxed Breakfast: Everything Bagel 300 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 470 (shown 470)
+- Harvest Medley Salad Boxed Lunch: Harvest Medley Salad (Whole) 750 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1330 (shown 1330)
+- Ciabatta Bacon, Egg & Cheese Sandwich Boxed Breakfast: Ciabatta Bacon, Egg & Cheese Sandwich 470 + Fruit Cup 60 = 530 (shown 530)
+- Cinnamon Crunch Bagel Boxed Breakfast: Cinnamon Crunch Bagel 430 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 600 (shown 600)
+- Multigrain Bagel Flat Boxed Breakfast: Multigrain Bagel Flat 190 + Fruit Cup 60 + Plain Cream Cheese Spread – Individual 1.5 oz 110 = 360 (shown 360)
+- Fuji Apple Chicken Salad Boxed Lunch: Fuji Apple Chicken Salad (Whole) 700 + Chips 150 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1430 (shown 1430)
+- Steak & Wake Sandwich Boxed Breakfast: Steak & Wake 520 + Fruit Cup 60 = 580 (shown 580)
+- You Pick Two Boxed Lunch: Broccoli Cheddar Soup (Cup) 280 + Bacon Turkey Bravo® (Half) 430 + French Baguette 190 + Chocolate Chipper Cookie 390 = 1290 (shown 1290)
+- Bagels & Morning Pastries: Plain Bagel 280 + Asiago Bagel 350 + Everything Bagel 300 + Asiago Everything Bagel 370 + Cinnamon Roll 580 + Almond Pastry 470 + Pecan Braid 450 + Cherry Pastry 330 + Cranberry Orange Slice 370 + Cocoa Marshmallow Cake Slice 420 = 3920 (shown 3920)
+- Seasonal Pastries: Cinnamon Roll 580 + Almond Pastry 470 + Pecan Braid 450 + Cherry Pastry 330 + Cranberry Orange Slice 370 + Cocoa Marshmallow Cake Slice 420 = 2620 (shown 2620)
+- Cold Assorted Sandwiches: Grilled Chicken & Avo BLT (Half) 470 + Grilled Chicken & Avo BLT (Half) 470 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Tomato Basil BLT (Half) 390 + Tomato Basil BLT (Half) 390 + Mediterranean Veggie (Half) 260 + Mediterranean Veggie (Half) 260 + Tuna Salad Sandwich (Half) 300 + Tuna Salad Sandwich (Half) 300 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 = 4450 (shown 4450)
+- Deluxe Assortment: Grilled Chicken & Avo BLT (Half) 470 + Grilled Chicken & Avo BLT (Half) 470 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Tomato Basil BLT (Half) 390 + Tomato Basil BLT (Half) 390 + Mediterranean Veggie (Half) 260 + Mediterranean Veggie (Half) 260 + Tuna Salad Sandwich (Half) 300 + Tuna Salad Sandwich (Half) 300 + Ultimate Garden Steak Salad Platter 1880 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + French Baguette Loaf (Whole loaf) 1160 = 9440 (shown 9440)
+- Seasonal Cookies: Mitten Cookie 410 + Mitten Cookie 410 + Mitten Cookie 410 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Candy Cookie 410 + Candy Cookie 410 + Candy Cookie 410 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 = 4650 (shown 4650)
+- Entertaining Assortment: Grilled Chicken & Avo BLT (Half) 470 + Grilled Chicken & Avo BLT (Half) 470 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Tomato Basil BLT (Half) 390 + Tomato Basil BLT (Half) 390 + Mediterranean Veggie (Half) 260 + Mediterranean Veggie (Half) 260 + Tuna Salad Sandwich (Half) 300 + Tuna Salad Sandwich (Half) 300 + Cranberry Walnut Chicken Salad Sandwich (Half) 350 + Cranberry Walnut Chicken Salad Sandwich (Half) 350 + Turkey & Cheddar Sandwich (Half) 410 + Turkey & Cheddar Sandwich (Half) 410 + Ham & Cheddar Sandwich (Half) 420 + Ham & Cheddar Sandwich (Half) 420 + Grilled Chicken & Avo BLT (Half) 470 + Grilled Chicken & Avo BLT (Half) 470 + Bacon Turkey Bravo® (Half) 430 + Bacon Turkey Bravo® (Half) 430 + Tomato Basil BLT (Half) 390 + Tomato Basil BLT (Half) 390 + Mediterranean Veggie (Half) 260 + Mediterranean Veggie (Half) 260 + Ultimate Garden Steak Salad Platter 1880 + Farmhouse Crunch Salad Platter 1860 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Pickle Spear 5 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Mac & Cheese (Group) 1950 + Fruit Bowl (Large (Serves 10)) 570 + French Baguette Loaf (Whole loaf) 1160 = 23900 (shown 23900)
+- Hot Assorted Sandwiches: French Ciabatta Dipper (Half) 640 + French Ciabatta Dipper (Half) 640 + Chicken Pesto Ciabatta Dipper (Half) 560 + Chicken Pesto Ciabatta Dipper (Half) 560 + Chicken Bacon Rancher (Half) 510 + Chicken Bacon Rancher (Half) 510 + Spicy Fiesta Chicken (Half) 470 + Spicy Fiesta Chicken (Half) 470 + Ciabatta Cheesesteak (Half) 580 + Ciabatta Cheesesteak (Half) 580 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 = 6270 (shown 6270)
+- Cookies: Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Candy Cookie 410 + Candy Cookie 410 + Candy Cookie 410 + Candy Cookie 410 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 = 4560 (shown 4560)
+- Cookies & Brownies: Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Oatmeal Raisin with Berries Cookie 340 + Brownie 520 + Brownie 520 + Brownie 520 + Brownie 520 = 5000 (shown 5000)
+- Morning Pastries: Cinnamon Roll 580 + Almond Pastry 470 + Pecan Braid 450 + Cherry Pastry 330 + Cranberry Orange Slice 370 + Cocoa Marshmallow Cake Slice 420 + Chocolate Croissant 410 + Blueberry Muffin 530 + Chocolate Chip Muffie 340 + Orange Scone 540 = 4440 (shown 4440)
+- Assorted Bagel Stacks: Chicken Roma Asiago Bagel Stack 610 + Spicy Steak Asiago Bagel Stack 630 + Chicken Roma Asiago Bagel Stack 610 + Spicy Steak Asiago Bagel Stack 630 + Chicken Roma Asiago Bagel Stack 610 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 = 3840 (shown 3840)
+- Hot Deluxe Assortment: French Ciabatta Dipper (Half) 640 + French Ciabatta Dipper (Half) 640 + Chicken Pesto Ciabatta Dipper (Half) 560 + Chicken Pesto Ciabatta Dipper (Half) 560 + Chicken Bacon Rancher (Half) 510 + Chicken Bacon Rancher (Half) 510 + Spicy Fiesta Chicken (Half) 470 + Spicy Fiesta Chicken (Half) 470 + Ciabatta Cheesesteak (Half) 580 + Ciabatta Cheesesteak (Half) 580 + Ultimate Garden Steak Salad Platter 1880 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + Chocolate Chipper Cookie 390 + French Baguette Loaf (Whole loaf) 1160 = 11260 (shown 11260)
+- Morning Continental: Plain Bagel 280 + Asiago Bagel 350 + Everything Bagel 300 + Asiago Everything Bagel 370 + Cinnamon Roll 580 + Almond Pastry 470 + Pecan Braid 450 + Cherry Pastry 330 + Cranberry Orange Slice 370 + Cocoa Marshmallow Cake Slice 420 = 3920 (shown 3920)
+- Kids Assorted Sandwiches: Kids Turkey & Cheese Sandwich 630 + Kids Ham & Cheese Sandwich 640 + Kids Turkey & Cheese Sandwich 630 + Kids Ham & Cheese Sandwich 640 + Kids Turkey & Cheese Sandwich 630 + Chips 150 + Chips 150 + Chips 150 + Chips 150 + Chips 150 = 3920 (shown 3920)
+
+## Combo and box numbers vs the items
+
+- Three Cheese Lasagna Soup Cup: combo 230 vs item 230 (match)
+- Autumn Squash Soup Cup: combo 220 vs item 220 (match)
+- Rustic Baked Potato Soup Cup: combo 280 vs item 280 (match)
+- Bacon Mac & Cheese Cup: combo 530 vs item 530 (match)
+- Mac & Cheese Cup: combo 490 vs item 490 (match)
+- Broccoli Cheddar Soup Cup: combo 280 vs item 280 (match)
+- Homestyle Chicken Noodle Soup Cup: combo 120 vs item 120 (match)
+- Cream of Chicken & Wild Rice Soup Cup: combo 200 vs item 200 (match)
+- Creamy Tomato Soup Cup: combo 240 vs item 240 (match)
+- Bistro French Onion Soup Cup: combo 200 vs item 200 (match)
+- Half Ultimate Garden Steak Salad Half: combo 400 vs item 400 (match)
+- Half Farmhouse Crunch Salad Half: combo 400 vs item 400 (match)
+- Half Harvest Medley Chicken Salad Half: combo 440 vs item 440 (match)
+- Half Green Goddess Chicken Cobb Salad Half: combo 290 vs item 290 (match)
+- Half Fuji Apple Chicken Salad Half: combo 350 vs item 350 (match)
+- Half Southwest Chicken Ranch Salad Half: combo 400 vs item 400 (match)
+- Half Asian Sesame Chicken Salad Half: combo 260 vs item 260 (match)
+- Half Caesar Salad with Chicken Half: combo 340 vs item 340 (match)
+- Half Caesar Salad Half: combo 270 vs item 270 (match)
+- Half Ranch Parm BLT Salad Half: combo 380 vs item 380 (match)
+- Half Greek Salad with Chicken Half: combo 380 vs item 380 (match)
+- Half Greek Salad Half: combo 310 vs item 310 (match)
+- Half Harvest Medley Salad Half: combo 370 vs item 370 (match)
+- Chicken Roma Asiago Bagel Stack Individual: combo 610 vs item 610 (match)
+- Spicy Steak Asiago Bagel Stack Individual: combo 630 vs item 630 (match)
+- Half French Ciabatta Dipper Half: combo 640 vs item 640 (match)
+- Half Chicken Pesto Ciabatta Dipper Half: combo 560 vs item 560 (match)
+- Half Spicy Fiesta Chicken Half: combo 470 vs item 470 (match)
+- Half Chicken Bacon Rancher Half: combo 510 vs item 510 (match)
+- Half Ciabatta Cheesesteak Half: combo 580 vs item 580 (match)
+- Half Chipotle Chicken Avo Melt Half: combo 500 vs item 500 (match)
+- Half Toasted Frontega Chicken® Half: combo 430 vs item 430 (match)
+- Half Grilled Chicken & Avo BLT Half: combo 470 vs item 470 (match)
+- Half Bacon Turkey Bravo® Half: combo 430 vs item 430 (match)
+- Half Toasted Italiano Half: combo 670 vs item 670 (match)
+- Half Smokehouse BBQ Chicken Half: combo 410 vs item 410 (match)
+- Half Grilled Cheese Half: combo 400 vs item 400 (match)
+- Half Turkey & Cheddar Sandwich Half: combo 410 vs item 410 (match)
+- Half Tuna Salad Sandwich Half: combo 300 vs item 300 (match)
+- Half Cranberry Walnut Chicken Salad Sandwich Half: combo 350 vs item 350 (match)
+- Half Toasted Caprese Focaccia Half: combo 370 vs item 370 (match)
+- Half Tomato Basil BLT Half: combo 390 vs item 390 (match)
+- Mediterranean Veggie Half: combo 260 vs item 260 (match)
+- Half Carnitas Elote Market Bowl Half: combo 550 vs item 550 (match)
+- Half Sesame Ginger Chicken Market Bowl Half: combo 470 vs item 470 (match)
+- Half All-In Veggie Market Bowl Half: combo 450 vs item 450 (match)
+- French Ciabatta Dipper Half: combo 640 vs item 640 (match)
+- Toasted Caprese Focaccia Half: combo 370 vs item 370 (match)
+- Bacon Turkey Bravo® Half: combo 430 vs item 430 (match)
+- Cranberry Walnut Chicken Salad Sandwich Half: combo 350 vs item 350 (match)
+- Farmhouse Crunch Salad Half: combo 400 vs item 400 (match)
+- Fuji Apple Chicken Salad Half: combo 350 vs item 350 (match)
+- Caesar Salad Half: combo 270 vs item 270 (match)
+- Creamy Tomato Soup Cup: combo 240 vs item 240 (match)
+- Homestyle Chicken Noodle Soup Cup: combo 120 vs item 120 (match)
+- Bistro French Onion Soup Cup: combo 200 vs item 200 (match)
+- You Pick Two box Bacon Turkey Bravo® Half: catering 430 vs item 430 (match)
+- You Pick Two box Grilled Chicken & Avo BLT Half: catering 470 vs item 470 (match)
+- You Pick Two box Tuna Salad Sandwich Half: catering 300 vs item 300 (match)
+- You Pick Two box Cranberry Walnut Chicken Salad Sandwich Half: catering 350 vs item 350 (match)
+- You Pick Two box Turkey & Cheddar Sandwich Half: catering 410 vs item 410 (match)
+- You Pick Two box Ham & Cheddar Sandwich Boxed Lunch Half: catering 420 vs item 420 (match)
+- You Pick Two box Tomato Basil BLT Half: catering 390 vs item 390 (match)
+- You Pick Two box Mediterranean Veggie Half: catering 260 vs item 260 (match)
+- You Pick Two box Ultimate Garden Steak Salad Half: catering 400 vs item 400 (match)
+- You Pick Two box Farmhouse Crunch Salad Half: catering 400 vs item 400 (match)
+- You Pick Two box Green Goddess Chicken Cobb Salad Half: catering 290 vs item 290 (match)
+- You Pick Two box Southwest Chicken Ranch Salad Half: catering 400 vs item 400 (match)
+- You Pick Two box Fuji Apple Chicken Salad Half: catering 350 vs item 350 (match)
+- You Pick Two box Fuji Apple Salad Half: catering 280 vs item 280 (match)
+- You Pick Two box Ranch Parm BLT Salad Half: catering 380 vs item 380 (match)
+- You Pick Two box Asian Sesame Chicken Salad Half: catering 260 vs item 260 (match)
+- You Pick Two box Asian Sesame Salad Half: catering 200 vs item 200 (match)
+- You Pick Two box Caesar Salad with Chicken Half: catering 340 vs item 340 (match)
+- You Pick Two box Caesar Salad Half: catering 270 vs item 270 (match)
+- You Pick Two box Greek Salad with Chicken Half: catering 380 vs item 380 (match)
+- You Pick Two box Greek Salad Half: catering 310 vs item 310 (match)
+- You Pick Two box Harvest Medley Salad Half: catering 370 vs item 370 (match)
+- You Pick Two box Harvest Medley Chicken Salad Half: catering 440 vs item 440 (match)
+- You Pick Two box Broccoli Cheddar Soup Cup: catering 280 vs item 280 (match)
+- You Pick Two box Rustic Baked Potato Soup Cup: catering 280 vs item 280 (match)
+- You Pick Two box Three Cheese Lasagna Soup Cup: catering 230 vs item 230 (match)
+- You Pick Two box Mac & Cheese Cup: catering 490 vs item 490 (match)
+- You Pick Two box Bacon Mac & Cheese Cup: catering 530 vs item 530 (match)
+- You Pick Two box Creamy Tomato Soup Cup: catering 240 vs item 240 (match)
+- You Pick Two box Homestyle Chicken Noodle Soup Cup: catering 120 vs item 120 (match)
+- You Pick Two box Cream of Chicken & Wild Rice Soup Cup: catering 200 vs item 200 (match)
+- You Pick Two box Bistro French Onion Soup Cup: catering 200 vs item 200 (match)
+- You Pick Two box Autumn Squash Soup Cup: catering 220 vs item 220 (match)
+- Ciabatta Egg & Cheese Sandwich Boxed Breakfast: catering 430 vs Ciabatta Egg & Cheese Sandwich Individual 430 (match)
+- Asiago Everything Bagel Boxed Breakfast: catering 370 vs Asiago Everything Bagel Individual 370 (match)
+- Spinach & Bacon Soufflé Boxed Breakfast: catering 550 vs Spinach & Bacon Soufflé Individual 550 (match)
+- Asian Sesame Chicken Salad Boxed Lunch: catering 530 vs Asian Sesame Chicken Salad Whole 530 (match)
+- Toasted Frontega Chicken® Boxed Lunch: catering 860 vs Toasted Frontega Chicken® Whole 860 (match)
+- Cocoa Marshmallow Cake Slice Boxed Breakfast: catering 420 vs Cocoa Marshmallow Cake Slice Individual 420 (match)
+- Farmhouse Crunch Salad Boxed Lunch: catering 790 vs Farmhouse Crunch Salad Whole 790 (match)
+- Sesame Bagel Boxed Breakfast: catering 310 vs Sesame Bagel Individual 310 (match)
+- Spicy Fiesta Chicken Boxed Lunch: catering 940 vs Spicy Fiesta Chicken Whole 940 (match)
+- Ham & Cheddar Sandwich Boxed Lunch: catering 840 vs Ham & Cheddar Sandwich Whole 840 (match)
+- Croissant Sausage, Egg & Cheese Sandwich Boxed Breakfast: catering 620 vs Croissant Sausage, Egg & Cheese Sandwich Individual 620 (match)
+- Chocolate Croissant Boxed Breakfast: catering 410 vs Chocolate Croissant Individual 410 (match)
+- Ciabatta Cheesesteak Boxed Lunch: catering 1160 vs Ciabatta Cheesesteak Whole 1160 (match)
+- Ultimate Garden Steak Salad Boxed Lunch: catering 800 vs Ultimate Garden Steak Salad Whole 800 (match)
+- Toasted Caprese Focaccia Boxed Lunch: catering 730 vs Toasted Caprese Focaccia Whole 730 (match)
+- Asiago Bagel Boxed Breakfast: catering 350 vs Asiago Bagel Individual 350 (match)
+- Southwest Chicken Ranch Salad Boxed Lunch: catering 810 vs Southwest Chicken Ranch Salad Whole 810 (match)
+- Chicken Bacon Rancher Boxed Lunch: catering 1010 vs Chicken Bacon Rancher Whole 1010 (match)
+- Ranch Parm BLT Salad Boxed Lunch: catering 750 vs Ranch Parm BLT Salad Whole 750 (match)
+- Tuna Salad Sandwich Boxed Lunch: catering 590 vs Tuna Salad Sandwich Whole 590 (match)
+- Bacon Turkey Bravo® Boxed Lunch: catering 850 vs Bacon Turkey Bravo® Whole 850 (match)
+- Bacon Double Take Sandwich Boxed Breakfast: catering 550 vs Bacon Double Take Individual 550 (match)
+- Green Goddess Chicken Cobb Salad Boxed Lunch: catering 580 vs Green Goddess Chicken Cobb Salad Whole 580 (match)
+- French Ciabatta Dipper Boxed Lunch: catering 1240 vs French Ciabatta Dipper Whole 1240 (match)
+- Greek Salad with Chicken Boxed Lunch: catering 760 vs Greek Salad with Chicken Whole 760 (match)
+- Smokehouse BBQ Chicken Boxed Lunch: catering 820 vs Smokehouse BBQ Chicken Whole 820 (match)
+- Chipotle Chicken Avo Melt Boxed Lunch: catering 1000 vs Chipotle Chicken Avo Melt Whole 1000 (match)
+- Toasted Italiano Boxed Lunch: catering 1330 vs Toasted Italiano Whole 1330 (match)
+- Croissant Egg & Cheese Sandwich Boxed Breakfast: catering 440 vs Croissant Egg & Cheese Sandwich Individual 440 (match)
+- Asian Sesame Salad Boxed Lunch: catering 390 vs Asian Sesame Salad Whole 390 (match)
+- Chocolate Chip Bagel Boxed Breakfast: catering 330 vs Chocolate Chip Bagel Individual 330 (match)
+- Cinnamon Swirl & Raisin Bagel Boxed Breakfast: catering 300 vs Cinnamon Swirl & Raisin Bagel Individual 300 (match)
+- Four Cheese Soufflé Boxed Breakfast: catering 470 vs Four Cheese Soufflé Individual 470 (match)
+- Tomato Basil BLT Boxed Lunch: catering 780 vs Tomato Basil BLT Whole 780 (match)
+- Chicken Roma Asiago Bagel Stack Boxed Lunch: catering 610 vs Chicken Roma Asiago Bagel Stack Individual 610 (match)
+- Almond Pastry Boxed Breakfast: catering 470 vs Almond Pastry Individual 470 (match)
+- Cranberry Walnut Chicken Salad Sandwich Boxed Lunch: catering 690 vs Cranberry Walnut Chicken Salad Sandwich Whole 690 (match)
+- Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast: catering 570 vs Wake-Up BLT Asiago Everything Bagel Stack Individual 570 (match)
+- Cinnamon Roll Boxed Breakfast: catering 580 vs Cinnamon Roll Individual 580 (match)
+- Chicken Pesto Ciabatta Dipper Boxed Lunch: catering 1010 vs Chicken Pesto Ciabatta Dipper Whole 1010 (match)
+- Cranberry Orange Slice Boxed Breakfast: catering 370 vs Cranberry Orange Slice Individual 370 (match)
+- Fuji Apple Salad Boxed Lunch: catering 560 vs Fuji Apple Salad Whole 560 (match)
+- Blueberry Bagel Boxed Breakfast: catering 290 vs Blueberry Bagel Individual 290 (match)
+- Garden Avo & Egg White Sandwich Boxed Breakfast: catering 350 vs Garden Avo & Egg White Sandwich Individual 350 (match)
+- Ciabatta Sausage, Egg & Cheese Sandwich Boxed Breakfast: catering 610 vs Ciabatta Sausage, Egg & Cheese Sandwich Individual 610 (match)
+- Plain Bagel Boxed Breakfast: catering 280 vs Plain Bagel Individual 280 (match)
+- Blueberry Muffin Boxed Breakfast: catering 530 vs Blueberry Muffin Individual 530 (match)
+- Greek Salad Boxed Lunch: catering 630 vs Greek Salad Whole 630 (match)
+- Cherry Pastry Boxed Breakfast: catering 330 vs Cherry Pastry Individual 330 (match)
+- Chocolate Chip Muffie Boxed Breakfast: catering 340 vs Chocolate Chip Muffie Individual 340 (match)
+- Mediterranean Veggie Boxed Lunch: catering 520 vs Mediterranean Veggie Whole 520 (match)
+- Grilled Chicken & Avo BLT Boxed Lunch: catering 940 vs Grilled Chicken & Avo BLT Whole 940 (match)
+- Caesar Salad Boxed Lunch: catering 530 vs Caesar Salad Whole 530 (match)
+- Chipotle Chicken, Egg & Avo Sandwich Boxed Breakfast: catering 600 vs Chipotle Chicken, Egg & Avo Sandwich Individual 600 (match)
+- Ham Croissant Benny Boxed Breakfast: catering 430 vs Ham Croissant Benny Individual 430 (match)
+- Caesar Salad with Chicken Boxed Lunch: catering 670 vs Caesar Salad with Chicken Whole 670 (match)
+- Spicy Steak Asiago Bagel Stack Boxed Lunch: catering 630 vs Spicy Steak Asiago Bagel Stack Individual 630 (match)
+- Ciabatta Ham, Egg & Cheese Sandwich Boxed Breakfast: catering 460 vs Ciabatta Ham, Egg & Cheese Sandwich Individual 460 (match)
+- Pecan Braid Boxed Breakfast: catering 450 vs Pecan Braid Individual 450 (match)
+- Harvest Medley Chicken Salad Boxed Lunch: catering 880 vs Harvest Medley Chicken Salad Whole 880 (match)
+- Croissant Bacon, Egg & Cheese Sandwich Boxed Breakfast: catering 480 vs Croissant Bacon, Egg & Cheese Sandwich Individual 480 (match)
+- Turkey & Cheddar Sandwich Boxed Lunch: catering 830 vs Turkey & Cheddar Sandwich Whole 830 (match)
+- Steel Cut Oatmeal with Strawberries & Pecans Boxed Breakfast: catering 330 vs Steel Cut Oatmeal with Strawberries & Pecans Individual 330 (match)
+- Sausage & Egg Asiago Bagel Stack Boxed Breakfast: catering 810 vs Sausage & Egg Asiago Bagel Stack Individual 810 (match)
+- Farmhouse Duo Asiago Bagel Stack Boxed Breakfast: catering 730 vs Farmhouse Duo Asiago Bagel Stack Individual 730 (match)
+- Orange Scone Boxed Breakfast: catering 540 vs Orange Scone Individual 540 (match)
+- Everything Bagel Boxed Breakfast: catering 300 vs Everything Bagel Individual 300 (match)
+- Harvest Medley Salad Boxed Lunch: catering 750 vs Harvest Medley Salad Whole 750 (match)
+- Ciabatta Bacon, Egg & Cheese Sandwich Boxed Breakfast: catering 470 vs Ciabatta Bacon, Egg & Cheese Sandwich Individual 470 (match)
+- Cinnamon Crunch Bagel Boxed Breakfast: catering 430 vs Cinnamon Crunch Bagel Individual 430 (match)
+- Multigrain Bagel Flat Boxed Breakfast: catering 190 vs Multigrain Bagel Flat Individual 190 (match)
+- Fuji Apple Chicken Salad Boxed Lunch: catering 700 vs Fuji Apple Chicken Salad Whole 700 (match)
+- Steak & Wake Sandwich Boxed Breakfast: catering 520 vs Steak & Wake Individual 520 (match)
+
+## Duplicates, folds, catering
+
+- dup: Diet Pepsi (-11900) = Diet Pepsi (-11805): Regular match, Large match
+- dup: Pepsi (-11804) = Pepsi (-11899): Regular match, Large match
+- dup: Dr Pepper (-11901) = Dr Pepper (-11806): Regular match, Large match
+- dup: Mountain Dew (-11902) = Mountain Dew (-11807): Regular match, Large match
+- dup: Starry (-11903) = Starry (-11808): Regular match, Large match
+- dup: Bubly Lime (-11932) = Bubly Lime (-11933): Regular match, Large match
+- dup: Canada Dry Ginger Ale (-11930) = Canada Dry Ginger Ale (-11931): Regular match, Large match
+- dup: Cafe Blend Iced Coffee (-12555) = Cafe Blend Iced Coffee (-12554): Regular match, Large match
+- dup: Hazelnut Coffee (-11868) = Hazelnut Coffee (-11272): Regular match, Large match
+- dup: Cafe Blend Dark Roast Coffee (-11870) = Cafe Blend Dark Roast Coffee (-11663): Regular match, Large match
+- dup: Cafe Blend Light Roast (-11869) = Cafe Blend Light Roast Coffee (-11275): Regular match, Large match
+- dup: Decaf Coffee (-11877) = Decaf Coffee (-11273): Regular match, Large match
+- dup: Hot Tea (-12104) = Hot Tea (-12103): Regular match
+- dup: Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea (-12583) = Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea (-12582): Regular match, Large match
+- dup: Passion Papaya Iced Green Tea - Naturally Flavored (-11879) = Passion Papaya Iced Green Tea - Naturally Flavored (-10215): Regular match, Large match
+- dup: Iced Unsweet Tea (-11875) = Iced Tea (-11389): Regular match, Large match
+- dup: Agave Lemonade (-11871) = Agave Lemonade (-10192): Regular match, Large match
+- dup: Brisk Raspberry Tea (-11929) = Brisk Raspberry Tea (-11928): Regular match, Large match
+- dup: Signature Hot Chocolate (-12393) = Signature Hot Chocolate (-12393): Regular match, Large match
+- dup: One Dozen Chocolate Chipper Cookies (645208) = One Dozen Chocolate Chipper Cookies (645208): 12-Pack match
+- dup: One Dozen Mixed Cookies (645211) = One Dozen Mixed Cookies (645211): 12-Pack match
+- dup: Chocolate Chipper Cookie 4-Pack (781790) = Chocolate Chipper Cookie 4-Pack (781790): 4-Pack match
+- dup: Petite Chocolate Chipper Cookies 12-Pack (781503) = Petite Chocolate Chipper Cookies 12-Pack (781503): 12-Pack match
+- dup: Cinnamon Rolls 4-Pack (781720) = Cinnamon Rolls 4-Pack (781720): 4-Pack match
+- dup: Mini Orange Scone 9-Pack (648991) = Mini Orange Scone 9-Pack (648991): 9-Pack match
+- dup: Heart Cookie 6-Pack (650263) = Heart Cookie 6-Pack (650263): 6-Pack match
+- dup: Candy Cookie 4-Pack (781789) = Candy Cookie 4-Pack (781789): 4-Pack match
+- dup: Oatmeal Raisin with Berries Cookie 4-Pack (781791) = Oatmeal Raisin with Berries Cookie 4-Pack (781791): 4-Pack match
+- dup: Spinach & Bacon Soufflé (780778) = Spinach & Bacon Soufflé (780778): Individual match
+- dup: Four Cheese Soufflé (780780) = Four Cheese Soufflé (780780): Individual match
+- dup: Greek Yogurt with Berries Parfait (781528) = Greek Yogurt with Berries Parfait (781528): Individual match
+- dup: Steel Cut Oatmeal with Strawberries & Pecans (4219) = Steel Cut Oatmeal with Strawberries & Pecans (4219): Individual match
+- dup: Fruit Cup (780614) = Fruit Cup (780614): Individual match
+- dup: Pistachio White Mocha Iced Coffee (-12627) = Pistachio White Mocha Iced Coffee (-12627): Regular match, Large match
+- dup: Peppermint White Mocha Iced Coffee (-12630) = Peppermint White Mocha Iced Coffee (-12630): Regular match, Large match
+- dup: Hazelnut Mocha Iced Coffee (-12565) = Hazelnut Mocha Iced Coffee (-12565): Regular match, Large match
+- dup: Snickerdoodle Iced Coffee (-12559) = Snickerdoodle Iced Coffee (-12559): Regular match, Large match
+- dup: Cafe Blend Iced Coffee (-12554) = Cafe Blend Iced Coffee (-12554): Regular match, Large match
+- dup: Cafe Blend Iced Coffee (-12555) = Cafe Blend Iced Coffee (-12554): Regular match, Large match
+- dup: Hazelnut Coffee (-11272) = Hazelnut Coffee (-11272): Regular match, Large match
+- dup: Hazelnut Coffee (-11868) = Hazelnut Coffee (-11272): Regular match, Large match
+- dup: Cafe Blend Dark Roast Coffee (-11663) = Cafe Blend Dark Roast Coffee (-11663): Regular match, Large match
+- dup: Cafe Blend Dark Roast Coffee (-11870) = Cafe Blend Dark Roast Coffee (-11663): Regular match, Large match
+- dup: Cafe Blend Light Roast Coffee (-11275) = Cafe Blend Light Roast Coffee (-11275): Regular match, Large match
+- dup: Cafe Blend Light Roast (-11869) = Cafe Blend Light Roast Coffee (-11275): Regular match, Large match
+- dup: Decaf Coffee (-11273) = Decaf Coffee (-11273): Regular match, Large match
+- dup: Decaf Coffee (-11877) = Decaf Coffee (-11273): Regular match, Large match
+- dup: Hot Tea (-12103) = Hot Tea (-12103): Regular match
+- dup: Hot Tea (-12104) = Hot Tea (-12103): Regular match
+- dup: Signature Hot Chocolate (-12393) = Signature Hot Chocolate (-12393): Regular match, Large match
+- dup: Everything Protein Bagel (653497) = Everything Protein Bagel (653497): Individual match
+- dup: Chocolate Chip Bagel (653502) = Chocolate Chip Bagel (653502): Individual match
+- dup: Asiago Everything Bagel (651816) = Asiago Everything Bagel (651816): Individual match
+- dup: Cinnamon Crunch Bagel (647606) = Cinnamon Crunch Bagel (647606): Individual match
+- dup: Asiago Bagel (647903) = Asiago Bagel (647903): Individual match
+- dup: Everything Bagel (647654) = Everything Bagel (647654): Individual match
+- dup: Plain Bagel (647646) = Plain Bagel (647646): Individual match
+- dup: Blueberry Bagel (647590) = Blueberry Bagel (647590): Individual match
+- dup: Cinnamon Swirl & Raisin Bagel (647614) = Cinnamon Swirl & Raisin Bagel (647614): Individual match
+- dup: Sesame Bagel (647662) = Sesame Bagel (647662): Individual match
+- dup: Multigrain Bagel Flat (648407) = Multigrain Bagel Flat (648407): Individual match
+- dup: Plain Cream Cheese Spread – Individual 1.5 oz (651367) = Plain Cream Cheese Spread – Individual 1.5 oz (651367): Plain Cream Cheese Spread – Individual 1.5 oz match
+- dup: Honey Pecan Cream Cheese Spread – Individual 1.5 oz (654014) = Honey Pecan Cream Cheese Spread – Individual 1.5 oz (654014): Honey Pecan Cream Cheese Spread – Individual 1.5 oz match
+- dup: Plain Cream Cheese Spread – Tub 8 oz (651369) = Plain Cream Cheese Spread – Tub 8 oz (651369): Plain Cream Cheese Spread – Tub 8 oz match
+- dup: Honey Pecan Cream Cheese Spread – Tub 8 oz (654016) = Honey Pecan Cream Cheese Spread – Tub 8 oz (654016): Honey Pecan Cream Cheese Spread – Tub 8 oz match
+- dup: Cocoa Marshmallow Cake Slice (653810) = Cocoa Marshmallow Cake Slice (653810): Individual match
+- dup: Cinnamon Roll (781834) = Cinnamon Roll (781834): Individual match
+- dup: Almond Pastry (650115) = Almond Pastry (650115): Individual match
+- dup: Cherry Pastry (650127) = Cherry Pastry (650127): Individual match
+- dup: Cranberry Orange Slice (650137) = Cranberry Orange Slice (650137): Individual match
+- dup: Pecan Braid (780628) = Pecan Braid (780628): Individual match
+- dup: Chocolate Croissant (781810) = Chocolate Croissant (781810): Individual match
+- dup: Cinnamon Rolls 4-Pack (781720) = Cinnamon Rolls 4-Pack (781720): 4-Pack match
+- dup: Heart Cookie 6-Pack (650263) = Heart Cookie 6-Pack (650263): 6-Pack match
+- dup: Mitten Cookie 6-Pack (650251) = Mitten Cookie 6-Pack (650251): 6-Pack match
+- dup: One Dozen Chocolate Chipper Cookies (645208) = One Dozen Chocolate Chipper Cookies (645208): 12-Pack match
+- dup: One Dozen Mixed Cookies (645211) = One Dozen Mixed Cookies (645211): 12-Pack match
+- dup: Dubai Style Chocolate Pistachio Cookie 4-Pack (652612) = Dubai Style Chocolate Pistachio Cookie 4-Pack (652612): 4-Pack match
+- dup: PB&J Cookie 4-Pack (653493) = PB&J Cookie 4-Pack (653493): 4-Pack match
+- dup: Chocolate Chipper Cookie 4-Pack (781790) = Chocolate Chipper Cookie 4-Pack (781790): 4-Pack match
+- dup: Candy Cookie 4-Pack (781789) = Candy Cookie 4-Pack (781789): 4-Pack match
+- dup: Oatmeal Raisin with Berries Cookie 4-Pack (781791) = Oatmeal Raisin with Berries Cookie 4-Pack (781791): 4-Pack match
+- dup: Petite Chocolate Chipper Cookies 12-Pack (781503) = Petite Chocolate Chipper Cookies 12-Pack (781503): 12-Pack match
+- dup: Orange Scone (642671) = Orange Scone (642671): Individual match
+- dup: Mini Orange Scone 9-Pack (648991) = Mini Orange Scone 9-Pack (648991): 9-Pack match
+- dup: Blueberry Muffin (645439) = Blueberry Muffin (645439): Individual match
+- dup: Chocolate Chip Muffie (780619) = Chocolate Chip Muffie (780619): Individual match
+- dup: Pistachio White Mocha Latte (-12625) = Pistachio White Mocha Latte (-12625): Regular match, Large match
+- dup: Peppermint White Mocha Latte (-12628) = Peppermint White Mocha Latte (-12628): Regular match, Large match
+- dup: Chai Tea Latte (-11047) = Chai Tea Latte (-11047): Regular match, Large match
+- dup: Caramel Latte (-10127) = Caramel Latte (-10127): Regular match, Large match
+- dup: Mocha Latte (-12394) = Mocha Latte (-12394): Regular match, Large match
+- dup: Madagascar Vanilla Latte (-11253) = Madagascar Vanilla Latte (-11253): Regular match, Large match
+- dup: Caffe Latte (-10353) = Caffe Latte (-10353): Regular match, Large match
+- dup: Cappuccino (-10220) = Cappuccino (-10220): Regular match, Large match
+- dup: Americano (644446) = Americano (644446): Regular match
+- dup: Espresso (781058) = Espresso (781058): Regular match
+- dup: Iced Pistachio White Mocha Latte (653777) = Iced Pistachio White Mocha Latte (653777): Regular match
+- dup: Iced Peppermint White Mocha Latte (653797) = Iced Peppermint White Mocha Latte (653797): Regular match
+- dup: Iced Mocha Latte (650600) = Iced Mocha Latte (650600): Regular match
+- dup: Iced Caramel Latte (781345) = Iced Caramel Latte (781345): Regular match
+- dup: Iced Chai Tea Latte (781771) = Iced Chai Tea Latte (781771): Regular match
+- dup: Iced Madagascar Vanilla Latte (640844) = Iced Madagascar Vanilla Latte (640844): Regular match
+- dup: Iced Caffe Latte (781346) = Iced Caffe Latte (781346): Regular match
+- dup: Asiago Croissant Twists (651832) = Asiago Croissant Twists (651832): Individual match
+- dup: Fruit Cup (780614) = Fruit Cup (780614): Individual match
+- dup: Greek Yogurt with Berries Parfait (781528) = Greek Yogurt with Berries Parfait (781528): Individual match
+- dup: Plain Cream Cheese Spread – Individual 1.5 oz (651367) = Plain Cream Cheese Spread – Individual 1.5 oz (651367): Plain Cream Cheese Spread – Individual 1.5 oz match
+- dup: Honey Pecan Cream Cheese Spread – Individual 1.5 oz (654014) = Honey Pecan Cream Cheese Spread – Individual 1.5 oz (654014): Honey Pecan Cream Cheese Spread – Individual 1.5 oz match
+- dup: Plain Cream Cheese Spread – Tub 8 oz (651369) = Plain Cream Cheese Spread – Tub 8 oz (651369): Plain Cream Cheese Spread – Tub 8 oz match
+- dup: Honey Pecan Cream Cheese Spread – Tub 8 oz (654016) = Honey Pecan Cream Cheese Spread – Tub 8 oz (654016): Honey Pecan Cream Cheese Spread – Tub 8 oz match
+- Three Cheese Lasagna Soup - Group -> Three Cheese Lasagna Soup / Group (820 cal)
+- Autumn Squash Soup - Group -> Autumn Squash Soup / Group (760 cal)
+- Rustic Baked Potato Soup - Group -> Rustic Baked Potato Soup / Group (990 cal)
+- Bacon Mac & Cheese - Group -> Bacon Mac & Cheese / Group (2110 cal)
+- Mac & Cheese - Group -> Mac & Cheese / Group (1950 cal)
+- Broccoli Cheddar Soup - Group -> Broccoli Cheddar Soup / Group (990 cal)
+- Homestyle Chicken Noodle Soup - Group -> Homestyle Chicken Noodle Soup / Group (420 cal)
+- Cream of Chicken & Wild Rice Soup - Group -> Cream of Chicken & Wild Rice Soup / Group (700 cal)
+- Creamy Tomato Soup - Group -> Creamy Tomato Soup / Group (840 cal)
+- Bistro French Onion Soup - Group -> Bistro French Onion Soup / Group (810 cal)
+- Cafe Blend Iced Coffee - Half Gallon -> Cafe Blend Iced Coffee / Half Gallon (20 cal)
+- Hazelnut Coffee Tote -> Hazelnut Coffee / Tote (35 cal)
+- Cafe Blend Light Roast Coffee Tote -> Cafe Blend Light Roast Coffee / Tote (35 cal)
+- Cafe Blend Dark Roast Coffee Tote -> Cafe Blend Dark Roast Coffee / Tote (35 cal)
+- Decaf Coffee Tote -> Decaf Coffee / Tote (15 cal)
+- Hot Tea Tote -> Hot Tea / Tote (0 cal)
+- Signature Hot Chocolate Tote -> Signature Hot Chocolate / Tote (3530 cal)
+- Cherry Lime Fresca - Half Gallon -> Cherry Lime Fresca / Half Gallon (960 cal)
+- Strawberry Basil Lemonade Fresca - Half Gallon -> Strawberry Basil Lemonade Fresca / Half Gallon (880 cal)
+- Passion Papaya Iced Green Tea - Naturally Flavored - Half Gallon -> Passion Papaya Iced Green Tea - Naturally Flavored / Half Gallon (460 cal)
+- Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon -> Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea / Half Gallon (0 cal)
+- Agave Lemonade - Half Gallon -> Agave Lemonade / Half Gallon (670 cal)
+- Cafe Blend Iced Coffee - Half Gallon: already a size
+- Iced Unsweetened Tea - Half Gallon -> Iced Tea / Half Gallon (20 cal)
+- Hazelnut Coffee Tote: already a size
+- Cafe Blend Dark Roast Coffee Tote: already a size
+- Cafe Blend Light Roast Coffee Tote: already a size
+- Decaf Coffee Tote: already a size
+- Hot Tea Tote: already a size
+- Signature Hot Chocolate Tote: already a size
+- Autumn Squash Soup - Group: already a size
+- Bacon Mac & Cheese - Group: already a size
+- Mac & Cheese - Group: already a size
+- Broccoli Cheddar Soup - Group: already a size
+- Rustic Baked Potato Soup - Group: already a size
+- Three Cheese Lasagna Soup - Group: already a size
+- Homestyle Chicken Noodle Soup - Group: already a size
+- Cream of Chicken & Wild Rice Soup - Group: already a size
+- Creamy Tomato Soup - Group: already a size
+- Bistro French Onion Soup - Group: already a size
+- Passion Papaya Iced Green Tea - Naturally Flavored - Half Gallon: already a size
+- Cherry Lime Fresca - Half Gallon: already a size
+- Strawberry Basil Lemonade Fresca - Half Gallon: already a size
+- Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Half Gallon: already a size
+- Agave Lemonade - Half Gallon: already a size
+- Iced Unsweetened Tea - Half Gallon: already a size
+- Cafe Blend Iced Coffee - Half Gallon: already a size
+- Cafe Blend Iced Coffee - Half Gallon: already a size
+- Hazelnut Coffee Tote: already a size
+- Cafe Blend Light Roast Coffee Tote: already a size
+- Cafe Blend Dark Roast Coffee Tote: already a size
+- Decaf Coffee Tote: already a size
+- Hot Tea Tote: already a size
+- Signature Hot Chocolate Tote: already a size
+- catering Agave Lemonade - Two Half Gallons -> Agave Lemonade / Two Half Gallons (1350 cal)
+- catering Tea Unsweetened - Two Half Gallons -> Iced Tea / Two Half Gallons (40 cal)
+- catering Passion Papaya Iced Green Tea - Naturally Flavored - Two Half Gallons -> Passion Papaya Iced Green Tea - Naturally Flavored / Two Half Gallons (920 cal)
+- catering Cherry Lime Fresca - Two Half Gallons -> Cherry Lime Fresca / Two Half Gallons (1930 cal)
+- catering Strawberry Basil Lemonade Fresca - Two Half Gallons -> Strawberry Basil Lemonade Fresca / Two Half Gallons (1750 cal)
+- catering Premium Orange Juice - Two Half Gallons -> Orange Juice / Two Half Gallons (1800 cal)
+- catering Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Two Half Gallons -> Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea / Two Half Gallons (0 cal)
+- catering Cafe Blend Iced Coffee - Two Half Gallons -> Cafe Blend Iced Coffee / Two Half Gallons (40 cal)
+- Bread Bowl placard Three Cheese Lasagna Soup 880: match
+- Bread Bowl placard Autumn Squash Soup 860: match
+- Bread Bowl placard Rustic Baked Potato Soup 920: match
+- Bread Bowl placard Bacon Mac & Cheese 1170: match
+- Bread Bowl placard Mac & Cheese 1140: match
+- Bread Bowl placard Broccoli Cheddar Soup 930: match
+- Bread Bowl placard Homestyle Chicken Noodle Soup 770: match
+- Bread Bowl placard Cream of Chicken & Wild Rice Soup 850: match
+- Bread Bowl placard Creamy Tomato Soup 880: match
+- Bread Bowl placard Bistro French Onion Soup 850: match
+- Brownie: same as retail Brownie (Individual match)
+- Creamy Tomato Soup: same as retail Creamy Tomato Soup (Cup match)
+- Broccoli Cheddar Soup: same as retail Broccoli Cheddar Soup (Cup match)
+- Mediterranean Veggie (You Pick Two box half): match
+- Caesar Salad with Chicken (You Pick Two box half): match
+- Greek Salad with Chicken (You Pick Two box half): match
+- Asian Sesame Chicken Salad (You Pick Two box half): match
+- Steel Cut Oatmeal with Strawberries & Pecans: same as retail Steel Cut Oatmeal with Strawberries & Pecans (Individual match)
+- Honey Pecan Cream Cheese Spread – Tub 8 oz: same as retail Honey Pecan Cream Cheese Spread – Tub 8 oz (Regular size not sold retail)
+- Southwest Chicken Ranch Salad (You Pick Two box half): match
+- Ciabatta Egg & Cheese Sandwich: same as retail Ciabatta Egg & Cheese Sandwich (Individual match)
+- Bacon Mac & Cheese: same as retail Bacon Mac & Cheese (Cup match)
+- Ham Croissant Benny: same as retail Ham Croissant Benny (Individual match)
+- Spinach & Bacon Soufflé: same as retail Spinach & Bacon Soufflé (Individual match)
+- Bistro French Onion Soup: same as retail Bistro French Onion Soup (Group match)
+- Apple: same as retail Apple (Individual match)
+- Ultimate Garden Steak Salad (You Pick Two box half): match
+- Farmhouse Duo Asiago Bagel Stack: same as retail Farmhouse Duo Asiago Bagel Stack (Individual match)
+- Cream of Chicken & Wild Rice Soup: same as retail Cream of Chicken & Wild Rice Soup (Cup match)
+- Croissant Egg & Cheese Sandwich: same as retail Croissant Egg & Cheese Sandwich (Individual match)
+- Garden Avo & Egg White Sandwich: same as retail Garden Avo & Egg White Sandwich (Individual match)
+- Chips: same as retail Chips (Individual match)
+- Croissant Bacon, Egg & Cheese Sandwich: same as retail Croissant Bacon, Egg & Cheese Sandwich (Individual match)
+- Organic Apple Juice: same as retail Organic Apple Juice (Can match)
+- Grilled Chicken & Avo BLT (You Pick Two box half): match
+- Harvest Medley Salad (You Pick Two box half): match
+- Heart Cookie: same as retail Heart Cookie (Individual match)
+- Diet Pepsi Can: same as retail Diet Pepsi Can (Can match)
+- Homestyle Chicken Noodle Soup: same as retail Homestyle Chicken Noodle Soup (Group match)
+- Mini Orange Scones [Individual]: same product as the ordering site's Mini Orange Scone 9-Pack
+- Bacon Turkey Bravo® (You Pick Two box half): match
+- Autumn Squash Soup: same as retail Autumn Squash Soup (Cup match)
+- Ciabatta Bacon, Egg & Cheese Sandwich: same as retail Ciabatta Bacon, Egg & Cheese Sandwich (Individual match)
+- Mac & Cheese: same as retail Mac & Cheese (Cup match)
+- Baker's Dozen Bagels: same as the ordering site's Baker's Dozen Bagels (built once, from the ordering site's pick groups)
+- Plain Cream Cheese Spread – Tub 8 oz: same as retail Plain Cream Cheese Spread – Tub 8 oz (Regular size not sold retail)
+- Caesar Salad (You Pick Two box half): match
+- Candy Cookie: same as retail Candy Cookie (Individual match)
+- Cafe Blend Light Roast Coffee Tote: same as Cafe Blend Light Roast Coffee / Tote (match)
+- Ciabatta Sausage, Egg & Cheese Sandwich: same as retail Ciabatta Sausage, Egg & Cheese Sandwich (Individual match)
+- Cafe Blend Dark Roast Coffee Tote: same as Cafe Blend Dark Roast Coffee / Tote (match)
+- Fuji Apple Chicken Salad (You Pick Two box half): match
+- Ranch Parm BLT Salad (You Pick Two box half): match
+- Plain Cream Cheese Spread – Individual 1.5 oz: same as retail Plain Cream Cheese Spread – Individual 1.5 oz (Regular match)
+- Steak & Wake Sandwich: same as retail Steak & Wake (Individual match)
+- Rustic Baked Potato Soup: same as retail Rustic Baked Potato Soup (Group match)
+- Fuji Apple Salad (You Pick Two box half): catering-only salad (built below)
+- Fruit Cup: same as retail Fruit Cup (Individual match)
+- Three Cheese Lasagna Soup: same as retail Three Cheese Lasagna Soup (Cup match)
+- Chipotle Chicken, Egg & Avo Sandwich: same as retail Chipotle Chicken, Egg & Avo Sandwich (Individual match)
+- Honey Pecan Cream Cheese Spread – Individual 1.5 oz: same as retail Honey Pecan Cream Cheese Spread – Individual 1.5 oz (Regular match)
+- Bacon Double Take Sandwich: same as retail Bacon Double Take (Individual match)
+- Cranberry Walnut Chicken Salad Sandwich (You Pick Two box half): match
+- Greek Salad (You Pick Two box half): match
+- Greek Yogurt with Berries Parfait: same as retail Greek Yogurt with Berries Parfait (Individual match)
+- Four Cheese Soufflé: same as retail Four Cheese Soufflé (Individual match)
+- Petite Cookies [Individual]: same product as the ordering site's Petite Chocolate Chipper Cookies 12-Pack
+- Bagel Pack: same as the ordering site's Bagel Pack (built once, from the ordering site's pick groups)
+- Cinnamon Rolls [4 Pack]: same product as the ordering site's Cinnamon Rolls 4-Pack (the catering site prints one roll, 580)
+- Decaf Coffee Tote: same as Decaf Coffee / Tote (match)
+- Orange Juice: same as retail Orange Juice (Can match)
+- Pepsi Can: same as retail Pepsi Can (Can match)
+- Wake-Up BLT Asiago Everything Bagel Stack: same as retail Wake-Up BLT Asiago Everything Bagel Stack (Individual match)
+- Mitten Cookie: same as retail Mitten Cookie (Individual match)
+- Signature Hot Chocolate Tote: same as Signature Hot Chocolate / Tote (match)
+- Croissant Sausage, Egg & Cheese Sandwich: same as retail Croissant Sausage, Egg & Cheese Sandwich (Individual match)
+- Dozen & a Half Bagels: same as the ordering site's Dozen & a Half Bagels (built once, from the ordering site's pick groups)
+- Tuesday Baker's Dozen: same as the ordering site's Tuesday Baker's Dozen (built once, from the ordering site's pick groups)
+- Turkey & Cheddar Sandwich (You Pick Two box half): match
+- Asian Sesame Salad (You Pick Two box half): catering-only salad (built below)
+- Ciabatta Ham, Egg & Cheese Sandwich: same as retail Ciabatta Ham, Egg & Cheese Sandwich (Individual match)
+- Chocolate Chipper Cookie: same as retail Chocolate Chipper Cookie (Individual match)
+- Bottled Water: same as retail Bottled Water (Individual match)
+- Sausage & Egg Asiago Bagel Stack: same as retail Sausage & Egg Asiago Bagel Stack (Individual match)
+- Hot Tea Tote: same as Hot Tea / Tote (match)
+- Tuna Salad Sandwich (You Pick Two box half): match
+- Farmhouse Crunch Salad (You Pick Two box half): match
+- Oatmeal Raisin with Berries Cookie: same as retail Oatmeal Raisin with Berries Cookie (Individual match)
+- Tomato Basil BLT (You Pick Two box half): match
+- Green Goddess Chicken Cobb Salad (You Pick Two box half): match
+- Half Dozen Bagels: same as the ordering site's Half Dozen Bagels (built once, from the ordering site's pick groups)
+- Harvest Medley Chicken Salad (You Pick Two box half): match
+- French Baguette: same as retail French Baguette (Piece match)
+- Hazelnut Coffee Tote: same as Hazelnut Coffee / Tote (match)
+- Asian Sesame Salad Half: catering 200, PDF "Catering Asian Sesame Salad - Half" 200 (match)
+- Asian Sesame Salad Whole: catering 390, PDF "Catering Asian Sesame Salad - Whole" 390 (match)
+- Fuji Apple Salad Half: catering 280, PDF "Catering Fuji Apple Salad - Half" 280 (match)
+- Fuji Apple Salad Whole: catering 560, PDF "Catering Fuji Apple Salad - Whole" 570 (match)
+- Small Fruit Bowl: catering 280, PDF "Catering Summer Fruit Bowl - Serves 5" 340 (conflict)
+- Large Fruit Bowl: catering 570, PDF "Catering Summer Fruit Bowl - Serves 10" 680 (conflict)
+
+## Removals skipped (parts exceed the card)
+
+- none
+
+## Checks
+
+- Built-in: all pass.
+- App structure: OK.
+
+## Left out
+
+- Diet Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.
+- Starry 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.
+- Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.
+- Catering complete meals: 19 catering bundle pages (68 meals, e.g. Soup and Salad 5-30 Diners): Panera's catering meal planner sizes these to a head count (each category is so many servings per diner, and you pick the products), so they are not fixed packs; their contents were not captured (endpoint noted in capture-panera.mjs)
+
+## PDF rows not used by any card or part (229)
+
+BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 1.5 oz 130; BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 8 oz 90; BAGELS & SPREADS: Plain Cream Cheese Spread - 8 oz 80; BAGELS & SPREADS: Honey Pecan Cream Cheese Spread - 8 oz 80; BREADS: Bread Portion - Italian Style Roll 230; BREADS: 2 oz (about 2 3/4 inch slice / 57g) Artisan Ciabatta 150; BREADS: 2 oz (about 1 3/4 inch slice / 57g) Black Pepper Focaccia 160; BREADS: 2.2 oz (about 3/4 inch slice / 62g) Classic White Loaf 190; BREADS: 2 oz (about 2/3 inch slice / 57g) Country Rustic Sourdough 140; BREADS: 2 oz (about 2 3/4 inch slice / 57g) French Baguette 150; BREADS: Sourdough Soup Bowl 650; BREADS: 2 oz (about 1/2 inch slice / 57g) Tomato Basil Miche 150; BREADS: 2 oz (about 2.5 inch slice / 57g) Italian Style Roll 150; BREADS: Whole Grain Lahvash 170; BREAKFAST: Breakfast Portion - French Baguette 290; BREAKFAST: Breakfast Portion - Tomato Basil Miche 160; BREAKFAST: Egg Whites 30; BREAKFAST: Scrambled Egg 90; DRESSINGS/SAUCES/SPREADS: Sauce- Creamy Basil Pesto- Sandwich Portion 25; DRINKS: 1 Pump Pumpkin Spice Sauce 45; DRINKS: AHA Blueberry Pomegranate Sparkling Water- 12 fl oz can 0; DRINKS: AHA Lime Watermelon Sparkling Water- 12 fl oz can 0; DRINKS: Substitute Almondmilk - 20 fl oz 50; DRINKS: Bottled Passionfruit Papaya Naturally Flavored Iced Green Tea 130; DRINKS: British Breakfast Tea - 16 fl oz 0; DRINKS: Bubly Sparkling Water 12 fl oz Can- Lemon 0; DRINKS: Bubly Sparkling Water 12 fl oz - Lime 0; DRINKS: Caffeine Free Diet Pepsi - 20 fl oz 0; DRINKS: Caffeine Free Diet Pepsi - 30 fl oz 0; DRINKS: Half & Half - 1 fl oz 40; DRINKS: Coke - 20 fl oz 240; DRINKS: Coke - 30 fl oz 370; DRINKS: 20 fl oz bottle (591 mL) Coke 20 fl oz Bottle 250; DRINKS: Coke Zero - 20 fl oz 0; DRINKS: 20 fl oz bottle (591 mL) Coke Zero - 20 fl oz bottle 0; DRINKS: Coke Zero - 30 fl oz 0; DRINKS: Dasani Lemon - 12 fl oz can 0; DRINKS: Dasani Lime - 12 fl oz can 0; DRINKS: Diet Coke - 20 fl oz 0; DRINKS: Diet Coke - 30 fl oz 0; DRINKS: 20 fl oz bottle (591 mL) 20 oz Diet Coke Bottle 0; DRINKS: Diet Dr. Pepper - 20 fl oz 0; DRINKS: Diet Dr. Pepper - 30 fl oz 0; DRINKS: Diet Mountain Dew - 20 fl oz 10; DRINKS: Diet Mountain Dew - 30 fl oz 10; DRINKS: 12 fl oz Can (355 mL) Diet Mountain Dew - 12 fl oz can 0; DRINKS: 20 fl oz bottle (591 mL) Diet Pepsi - 20 fl oz bottle 0; DRINKS: Diet Pepsi - 30 fl oz 0; DRINKS: 20 fl oz bottle (591 mL) Dr Pepper - 20 fl oz bottle 250; DRINKS: Drive Thru - Agave Lemonade - 20 fl oz with Ice 130; DRINKS: Drive Thru - Agave Lemonade - 30 fl oz with Ice 190; DRINKS: Drive Thru - Caffeine Free Diet Pepsi - 20 fl oz with Ice 0; DRINKS: Drive Thru - Caffeine Free Diet Pepsi - 30 fl oz with Ice 0; DRINKS: Drive Thru - Canada Dry Ginger Ale - 20 fl oz with Ice 140; DRINKS: Drive Thru - Canada Dry Ginger Ale - 30 fl oz with Ice 210; DRINKS: Drive Thru - Coke - 20 fl oz with Ice 150; DRINKS: Drive Thru - Coke - 30 fl oz with Ice 230; DRINKS: Drive Thru - Coke Zero - 20 fl oz with Ice 0; DRINKS: Drive Thru - Coke Zero - 30 fl oz with Ice 0; DRINKS: Drive Thru - Diet Coke - 20 fl oz with Ice 0; DRINKS: Drive Thru - Diet Coke - 30 fl oz with Ice 0; DRINKS: Drive Thru - Diet Dr. Pepper - 20 fl oz with Ice 0; DRINKS: Drive Thru - Diet Dr. Pepper - 30 fl oz with Ice 0; DRINKS: Drive Thru - Diet Mountain Dew - 20 fl oz with Ice 0; DRINKS: Drive Thru - Diet Mountain Dew - 30 fl oz with Ice 5; DRINKS: Drive Thru - Diet Pepsi - 20 fl oz with Ice 0; DRINKS: Drive Thru - Diet Pepsi - 30 fl oz with Ice 0; DRINKS: Drive Thru - Dr. Pepper - 20 fl oz with Ice 150; DRINKS: Drive Thru - Dr. Pepper - 30 fl oz with Ice 220; DRINKS: Drive Thru - Fanta Orange - 20 fl oz with Ice 160; DRINKS: Drive Thru - Fanta Orange - 30 fl oz with Ice 230; DRINKS: Drive Thru - Lipton Brisk Raspberry Tea - 20 fl oz with Ice 70; DRINKS: Drive Thru - Lipton Brisk Raspberry Tea - 30 fl oz with Ice 110; DRINKS: Drive Thru - Mountain Dew - 20 fl oz with Ice 180; DRINKS: Drive Thru - Mountain Dew - 30 fl oz with Ice 260; DRINKS: Drive Thru - Mug Root Beer - 20 fl oz with Ice 150; DRINKS: Drive Thru - Mug Root Beer - 30 fl oz with Ice 230; DRINKS: Drive Thru - Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - 20 fl oz with Ice 0; DRINKS: Drive Thru - Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - 30 fl oz with Ice 0; DRINKS: Drive Thru - Passion Papaya Naturally Flavored Iced Green Tea - 20 fl oz with Ice 80; DRINKS: Drive Thru - Passion Papaya Naturally Flavored Iced Green Tea - 30 fl oz with 120; DRINKS: Ice Drive Thru - Pepsi - 20 fl oz with Ice 160; DRINKS: Drive Thru - Pepsi - 30 fl oz with Ice 240; DRINKS: Drive Thru - Pepsi Zero - 20 fl oz with Ice 0; DRINKS: Drive Thru - Pibb Xtra - 20 fl oz with Ice 150; DRINKS: Drive Thru - Pibb Xtra - 30 fl oz with Ice 230; DRINKS: Drive Thru - Powerade Mountain Blast - 20 fl oz with Ice 90; DRINKS: Drive Thru - Powerade Mountain Blast - 30 Fl oz with Ice 130; DRINKS: Drive Thru - SoBe Life Water Yumberry Pomegranate - 20 fl oz with Ice 0; DRINKS: Drive Thru - SoBe Life Water Yumberry Pomegranate - 30 fl oz with Ice 0; DRINKS: Drive Thru - Sprite - 20 fl oz with Ice 140; DRINKS: Drive Thru - Sprite - 30 fl oz with Ice 210; DRINKS: Drive Thru - Starry Lemon Lime - 20 fl oz with Ice 160; DRINKS: Drive Thru - Starry Lemon Lime - 30 fl oz with Ice 230; DRINKS: Drive Thru - Sweet Iced Tea - 20 fl oz with Ice 130; DRINKS: Drive Thru - Sweet Tea - 30 fl oz with Ice 190; DRINKS: Drive Thru - Tropicana Fruit Punch - 20 fl oz with Ice 190; DRINKS: Drive Thru - Tropicana Fruit Punch - 30 fl oz with Ice 270; DRINKS: Drive Thru - Tropicana Lemonade - 20 fl oz with Ice 160; DRINKS: Drive Thru - Tropicana Lemonade - 30 fl oz with Ice 240; DRINKS: Drive Thru - Tropicana Light Lemonade - 20 fl oz with Ice 5; DRINKS: Drive Thru - Tropicana Light Lemonade - 30 fl oz with Ice 10; DRINKS: Drive Thru - Unsweetened Iced Tea - 20 fl oz with Ice 5; DRINKS: Drive Thru - Unsweetened Iced Tea - 30 fl oz with Ice 5; DRINKS: Drive Thru - Wild Cherry Pepsi 20 fl oz with Ice 160; DRINKS: Drive Thru - Wild Cherry Pepsi 30 fl oz with Ice 240; DRINKS: Drive-Thru - Lime Bubly Sparkling Water - 20 fl oz with Ice 0; DRINKS: Drive-Thru - Lime Bubly Sparkling Water - 30 fl oz with Ice 5; DRINKS: Espresso 5; DRINKS: Fanta Orange - 20 fl oz 250; DRINKS: Fanta Orange - 30 fl oz 370; DRINKS: Gold Peak Unsweetened Iced Tea - 18.5 fl oz 0; DRINKS: Honest Berry Hibiscus Iced Tea - 16.9 fl oz bottle 100; DRINKS: Honey Ginseng Green Tea - 16 fl oz 0; DRINKS: Cafe Blend Iced Coffee - 20 fl oz - no ice 5; DRINKS: Cafe Blend Iced Coffee - 30 fl oz 5; DRINKS: Café Blend Iced Coffee - 30 fl oz - no ice 10; DRINKS: Iced Pumpkin Spice Latte - 20 fl oz 370; DRINKS: Island Mango Energy Refresher - Naturally Flavored - 30 fl oz with ice - 270; DRINKS: Kids Organic Chocolate Milk 150; DRINKS: Kids Organic White Milk 110; DRINKS: Minute Maid Orange Juice - 12 fl oz bottle 220; DRINKS: Mountain Dew - 12 fl oz can 170; DRINKS: 20 fl oz bottle (591 mL) Mountain Dew- 20 fl oz bottle 290; DRINKS: Mug Root Beer - 20 fl oz 240; DRINKS: Mug Root Beer - 30 fl oz 360; DRINKS: Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - 30 fl oz 0; DRINKS: Orange Ginger Mint Tea - 16 fl oz 0; DRINKS: 20 fl oz bottle (591 mL) Pepsi - 20 fl oz bottle 250; DRINKS: Pepsi Zero - 20 fl oz 0; DRINKS: 20 fl oz bottle (591 mL) Pepsi Zero - 20 fl oz bottle 0; DRINKS: Peppermint White Mocha Latte- 16 fl oz 470; DRINKS: Pibb Xtra - 20 fl oz 240; DRINKS: Pibb Xtra - 30 fl oz 370; DRINKS: Powerade Mountain Blast - 20 fl oz 140; DRINKS: Powerade Mountain Blast - 30 Fl oz 210; DRINKS: Premium OJ 11.5 fl oz 160; DRINKS: Pumpkin Spice Frozen Java - 20 fl oz 490; DRINKS: Pumpkin Spice Iced Coffee - 20 fl oz 240; DRINKS: Pumpkin Spice Iced Coffee - 30 fl oz 290; DRINKS: Pumpkin Spice Latte - 16 fl oz 340; DRINKS: Pumpkin Spice Latte -20 fl oz 420; DRINKS: SoBe Life Water Yumberry Pomegranate - 20 fl oz 0; DRINKS: SoBe Life Water Yumberry Pomegranate - 30 fl oz 5; DRINKS: Sprite - 20 fl oz 230; DRINKS: Sprite - 30 fl oz 340; DRINKS: 20 fl oz bottle (591 mL) Sprite 20 fl oz Bottle 230; DRINKS: Sprite Zero - 20 fl oz bottle 0; DRINKS: Starry Lemon Lime 12 fl oz Can 150; DRINKS: 20 fl oz bottle (591mL) Starry Lemon Lime 20 fl oz bottle 250; DRINKS: Sweet Iced Tea - 20 fl oz 170; DRINKS: Sweet Iced Tea - 30 fl oz 260; DRINKS: 1 Container (1893 mL) Sweet Tea - Serves 4 - Group 560; DRINKS: 2 Containers (3785 mL) Sweet Tea - Serves 8 - Group 1120; DRINKS: Tropicana Fruit Punch - 20 fl oz 290; DRINKS: Tropicana Fruit Punch - 30 fl oz 420; DRINKS: Tropicana Lemonade - 20 fl oz 250; DRINKS: Tropicana Lemonade - 30 fl oz 380; DRINKS: Tropicana Light Lemonade - 20 fl oz 10; DRINKS: Tropicana Light Lemonade - 30 fl oz 15; DRINKS: Wild Cherry Pepsi 20 fl oz 260; DRINKS: Wild Cherry Pepsi 30 fl oz 390; PASTRIES & SWEETS: Cookie - Pumpkin Shaped Shortbread 460; PASTRIES & SWEETS: Pumpkin Spice Cinnamon Roll 650; PASTRIES & SWEETS: Mini Scone - Orange 180; PASTRIES & SWEETS: Pastry - Cinnamon Croissant Bites with Icing - 12 Count 750; PASTRIES & SWEETS: Pastry - Cinnamon Croissant Bites with Icing - 24 Count 2180; PASTRIES & SWEETS: Pastry - Cinnamon Croissant Bites with Icing - 4 Count 360; PASTRIES & SWEETS: Cookie - Petite Chocolate Chipper 100; SANDWICHES: Grilled Cheese on Classic White Loaf - Whole 810; SOUPS & MAC: Broccoli Cheddar - Cup 280; SOUPS & MAC: Broccoli Cheddar - Bowl 420; SOUPS & MAC: Broccoli Cheddar - Cup 280; SOUPS & MAC: Broccoli Cheddar Soup - Group 990; SOUPS & MAC: Mac & Cheese- Cup 490; SOUPS & MAC: Hearty Fireside Chili - Bowl 410; SOUPS & MAC: 1 Bread bowl with soup Hearty Fireside Chili - Bread Bowl 940; SOUPS & MAC: Hearty Fireside Chili - Cup 270; SOUPS & MAC: Hearty Fireside Chili - Group 950; CATERING: Catering Asian Sesame Chicken Salad - serves 10 2530; CATERING: Catering Asian Sesame Chicken Salad - serves 10 (no nuts) 2100; CATERING: Catering Asian Sesame Chicken Salad - serves 5 1260; CATERING: Catering Asian Sesame Chicken Salad - serves 5 (no nuts) 1050; CATERING: Catering Asian Sesame Salad - serves 10 1840; CATERING: Catering Asian Sesame Salad - serves 5 920; CATERING: Catering Asian Sesame Salad - Half (no nuts and no chicken) 150; CATERING: Catering Asian Sesame Salad - Whole (no nuts and no chicken) 310; CATERING: Catering Asian Sesame Salad - serves 10 (no nuts and no chicken) 1420; CATERING: Catering Asian Sesame Salad - serves 5 (no nuts and no chicken) 710; CATERING: Catering Caesar Salad - Serves 10 2500; CATERING: Catering Caesar Salad - Serves 5 1250; CATERING: Catering Caesar Salad with Chicken - Serves 10 3190; CATERING: Catering Caesar Salad with Chicken - Serves 5 1590; CATERING: Catering Fuji Apple Salad - serves 10 2630; CATERING: Catering Fuji Apple Salad - serves 5 1310; CATERING: Catering Fuji Apple without pecans - Half 230; CATERING: Catering Fuji Apple Salad without pecans - serves 10 2090; CATERING: Catering Fuji Apple Salad without pecans - serves 5 1050; CATERING: Catering Fuji Apple without pecans - Whole 460; CATERING: Catering Fuji Apple with Chicken Salad without Pecans- Serves 5 1390; CATERING: Catering Fuji Apple with Chicken Salad - Serves 10 3310; CATERING: Catering Fuji Apple with Chicken Salad - Serves 5 1660; CATERING: Catering Fuji Apple with Chicken Salad without Pecans- Serves 10 2780; CATERING: Catering Greek Salad - Serves 10 2780; CATERING: Catering Greek Salad - Serves 5 1390; CATERING: Catering Greek Salad with Chicken - Serves 10 3470; CATERING: Catering Greek Salad with Chicken - Serves 5 1740; CATERING: Catering Green Goddess Cobb Salad with Chicken - Serves 10 2840; CATERING: Catering Green Goddess Cobb Salad with Chicken - Serves 5 1420; CATERING: Catering Ranch Parm BLT Salad - Serves 10 3490; CATERING: Catering Ranch Parm BLT Salad - Serves 5 1740; CATERING: Catering Southwest Chicken Ranch Salad - Serves 10 3780; CATERING: Catering Southwest Chicken Ranch Salad - Serves 5 1890; CATERING: Pastry - Asiago Croissant Twist 100; CATERING: Catering Farmhouse Crunch Salad - Serves 10 3720; CATERING: Catering Farmhouse Crunch Salad - Serves 5 1860; CATERING: Catering Farmhouse Crunch Salad - Serves 10 - No Almonds 3250; CATERING: Catering Farmhouse Crunch Salad - Serves 5 - No Almonds 1630; CATERING: Catering Ultimate Garden Steak Salad - Serves 10 3760; CATERING: Catering Ultimate Garden Steak Salad - Serves 5 1880; CATERING: Catering Harvest Medley Chicken Salad - Serves 10 4230; CATERING: Catering Harvest Medley Chicken Salad - Serves 10 - No Pecans 3720; CATERING: Catering Harvest Medley Chicken Salad - Serves 5 2110; CATERING: Catering Harvest Medley Chicken Salad - Serves 5 - No Pecans 1860; CATERING: Catering Harvest Medley Salad - Serves 10 3540; CATERING: Catering Harvest Medley Salad - Serves 10 - No Pecans 3030; CATERING: Catering Harvest Medley Salad - Serves 5 1770; CATERING: Catering Harvest Medley Salad - Serves 5 - No Pecans 1520; CATERING: Catering White Icing Portion 1040
+
+## Known gaps
+
+- **Proteins, cheeses and veggies** (L1): Panera publishes no per-part numbers for them (its nutrition API ignores customizations and the PDF has no part rows), so they are not editable; exceptions are Panera's with/without pairs (chicken, pecans, almonds), which are exact
+- **Sauces and dressings** (L1): removal Estimated from Panera's sandwich-portion and half/whole dressing rows; Light is half of Regular (calculated); half sandwiches use half the sandwich portion (calculated)
+- **Lunch sandwich breads** (L2): Panera's bread rows are 2 oz or breakfast portions, not the amount on a lunch sandwich, so lunch bread swaps are not offered
+- **Extra** (L2): Panera offers Extra on most parts but prints no Extra number, so Extra is not offered
+- **Milk swaps** (L2): Panera prints no milk panel (only an almondmilk substitution row), so milk swaps are not offered
+- **Eggs** (L2): Panera prints one scrambled egg (90) and an egg-white portion, but not how many eggs each sandwich holds, so eggs are not editable
+
