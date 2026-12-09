@@ -129,15 +129,16 @@ final class GlassTabBar: UIView, UITabBarDelegate {
     private struct Tab {
         let id: String
         let label: String
-        let symbol: String
-        let selectedSymbol: String
+        // Tabler icons, kept as vector template images in the asset catalog.
+        var image: String { "tab-\(id)" }
+        var selectedImage: String { "tab-\(id)-fill" }
     }
 
     private let tabs = [
-        Tab(id: "home", label: "Home", symbol: "house", selectedSymbol: "house.fill"),
-        Tab(id: "search", label: "Search", symbol: "magnifyingglass", selectedSymbol: "magnifyingglass"),
-        Tab(id: "saved", label: "Saved", symbol: "bookmark", selectedSymbol: "bookmark.fill"),
-        Tab(id: "profile", label: "Profile", symbol: "person.crop.circle", selectedSymbol: "person.crop.circle.fill"),
+        Tab(id: "home", label: "Home"),
+        Tab(id: "search", label: "Search"),
+        Tab(id: "saved", label: "Saved"),
+        Tab(id: "profile", label: "Profile"),
     ]
     // The app's green: emerald 700 in light, emerald 500 in dark.
     private let green = UIColor { traits in
@@ -165,12 +166,15 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         alpha = 0
 
         items = tabs.enumerated().map { index, tab in
-            let config = UIImage.SymbolConfiguration(pointSize: 22, weight: .medium)
             let item = UITabBarItem(
-                title: nil,
-                image: UIImage(systemName: tab.symbol, withConfiguration: config),
-                selectedImage: UIImage(systemName: tab.selectedSymbol, withConfiguration: config)
+                title: tab.label,
+                image: UIImage(named: tab.image),
+                selectedImage: UIImage(named: tab.selectedImage)
             )
+            // Small labels under the icons.
+            let font = UIFont.systemFont(ofSize: 10, weight: .semibold)
+            item.setTitleTextAttributes([.font: font], for: .normal)
+            item.setTitleTextAttributes([.font: font], for: .selected)
             item.tag = index
             item.accessibilityLabel = tab.label
             item.accessibilityIdentifier = "tab-\(tab.id)"
