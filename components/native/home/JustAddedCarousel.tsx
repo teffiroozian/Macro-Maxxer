@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { brandCoverColor, isLightCover } from "@/lib/native/brandColors";
 import { formatAddedOn, JUST_ADDED } from "@/lib/native/justAdded";

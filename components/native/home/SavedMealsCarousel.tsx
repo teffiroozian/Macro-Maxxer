@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { useCallback, useRef, useState } from "react";
 import { Copy, Pencil, Type } from "lucide-react";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";

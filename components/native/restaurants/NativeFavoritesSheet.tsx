@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { useEffect, useRef, useState } from "react";
 import { ChevronRight, Minus, Plus } from "lucide-react";
 import Dialog from "@/components/ui/Dialog";

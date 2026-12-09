@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { ArrowRight, Heart } from "lucide-react";
 import type { NativeRestaurantSummary } from "@/lib/restaurants/useNativeRecentRestaurants";
 import NativeRestaurantLogo from "./NativeRestaurantLogo";

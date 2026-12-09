@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import RestaurantLogoBadge from "@/components/ui/RestaurantLogoBadge";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import HomeSectionTitle from "./HomeSectionTitle";

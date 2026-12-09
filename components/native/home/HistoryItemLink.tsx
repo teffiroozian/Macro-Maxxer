@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import type { ReactNode } from "react";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import type { resolveHistoryEntry } from "./historyPresentation";

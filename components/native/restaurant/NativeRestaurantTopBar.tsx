@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import type { RefObject } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
+import { slideBack } from "@/lib/native/pageTransition";
 
 const ease = "transition-[background-color,color,box-shadow,border-color,opacity,width] duration-[250ms] ease-in-out motion-reduce:transition-none";
 
@@ -15,7 +16,7 @@ export default function NativeRestaurantTopBar({ barRef, scrolled, name, logo }:
   const router = useRouter();
   const { guardNavigation } = useBuildInProgressGuard();
   const back = () => guardNavigation(() => {
-    if (window.history.length > 1) router.back();
+    if (window.history.length > 1) slideBack(() => router.back());
     else router.replace("/search");
   });
   const circle = scrolled

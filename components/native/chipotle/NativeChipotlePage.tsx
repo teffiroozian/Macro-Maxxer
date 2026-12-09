@@ -35,6 +35,7 @@ import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./Chipotl
 import ChipotleBuilder from "./ChipotleBuilder";
 import NativeOrderBar from "@/components/native/order/NativeOrderBar";
 import { BUILD_ENTREES, isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ReadyMadeGroup } from "./useChipotleBuild";
+import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
 const BUILD_TITLES: Record<BuildEntree, string> = {
   bowl: "Bowl", burrito: "Burrito", quesadilla: "Quesadilla", salad: "Salad", tacos: "Tacos", "kids-meal": "Kid's Meal",
@@ -125,9 +126,9 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [screen]);
 
-  const open = (key: "build" | "menu", value: string) => router.push(`${pathname}?${key}=${value}`, { scroll: false });
+  const open = (key: "build" | "menu", value: string) => slideForward(() => router.push(`${pathname}?${key}=${value}`, { scroll: false }));
   const back = () => {
-    if (window.history.length > 1) router.back();
+    if (window.history.length > 1) slideBack(() => router.back());
     else router.replace(pathname, { scroll: false });
   };
 

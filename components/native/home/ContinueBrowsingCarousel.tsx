@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { ChevronRight } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";

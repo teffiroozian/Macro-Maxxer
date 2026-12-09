@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { Plus } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import type { CartItem } from "@/types/cart";

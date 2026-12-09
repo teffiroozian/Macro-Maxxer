@@ -1127,3 +1127,32 @@ html.capacitor-native.dark .native-order-active:active { background-color: var(-
 @media (prefers-reduced-motion: reduce) {
   .native-grow-in { animation: none; }
 }
+
+/* Screen push and pop (lib/native/pageTransition.ts). Forward: the new screen
+   slides in from the right over the old one, which drifts left and dims.
+   Back: the old screen slides off to the right, uncovering the one before. */
+@keyframes native-push-in { from { transform: translateX(100%); } }
+@keyframes native-push-out { to { transform: translateX(-30%); filter: brightness(.9); } }
+@keyframes native-pop-in { from { transform: translateX(-30%); filter: brightness(.9); } }
+@keyframes native-pop-out { to { transform: translateX(100%); } }
+html[data-nav]::view-transition-group(root) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(.32, .72, 0, 1);
+}
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(.32, .72, 0, 1);
+    animation-fill-mode: both;
+    mix-blend-mode: normal;
+}
+html[data-nav="forward"]::view-transition-old(root) { animation-name: native-push-out; }
+html[data-nav="forward"]::view-transition-new(root) { animation-name: native-push-in; box-shadow: -8px 0 24px rgb(15 23 42 / .12); }
+html[data-nav="back"]::view-transition-old(root) { animation-name: native-pop-out; z-index: 1; box-shadow: -8px 0 24px rgb(15 23 42 / .12); }
+html[data-nav="back"]::view-transition-new(root) { animation-name: native-pop-in; }
+@media (prefers-reduced-motion: reduce) {
+    html[data-nav]::view-transition-old(root),
+    html[data-nav]::view-transition-new(root) { animation: 160ms ease-out both native-fade; z-index: auto; box-shadow: none; }
+    html[data-nav]::view-transition-old(root) { animation-direction: reverse; }
+}
+@keyframes native-fade { from { opacity: 0; } }

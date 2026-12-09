@@ -41,6 +41,7 @@ import RestaurantShortcuts, { type YoursTab } from "./RestaurantShortcuts";
 import RestaurantTopBar from "./RestaurantTopBar";
 import RestaurantYoursSheet from "./RestaurantYoursSheet";
 import { useRestaurantScroll } from "./useRestaurantScroll";
+import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
 // Shared with the earlier full menu, so a chosen grid carries over.
 const LAYOUT_KEY = "native-full-menu-layout";
@@ -236,7 +237,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
         <ExploreCategoryPage
           restaurantId={id} restaurantName={name} restaurantLogo={logo} sections={exploreSections} current={exploring} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
           onPick={(category) => router.replace(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })}
-          onBack={() => { if (window.history.length > 1) router.back(); else router.replace(pathname, { scroll: false }); }}
+          onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
         <NativeOrderBar />
@@ -259,7 +260,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
             <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
               <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
               {builderSection}
-              <RestaurantCategories categories={categories} onPick={(category) => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })} />
+              <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
             </div>
           </>
         )}

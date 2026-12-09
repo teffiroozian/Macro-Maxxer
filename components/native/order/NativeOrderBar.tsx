@@ -12,6 +12,7 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
+import { slideForward } from "@/lib/native/pageTransition";
 
 // The order, always in reach while you browse: item count and live totals above the
 // tab bar. Tap it to review every item (change a count, or take one off with the trash
@@ -64,7 +65,7 @@ export default function NativeOrderBar() {
         <div className="mx-2 h-px bg-[#eef2f6]" />
         <MacroTotalRow result={coverage} />
         {expanded ? (
-          <button type="button" onClick={() => { setOpen(false); router.push("/cart"); }}
+          <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
             className="mt-1 h-[50px] cursor-pointer rounded-[25px] bg-accent-strong text-[16px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[0.98] motion-reduce:active:scale-100 focus-ring">
             View order
           </button>

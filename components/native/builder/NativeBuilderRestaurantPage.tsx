@@ -11,6 +11,7 @@ import type { CartItem } from "@/types/cart";
 import type { RestaurantData } from "@/types/restaurant";
 import NativeOrderingBuilder from "./NativeOrderingBuilder";
 import { orderingIngredientItems } from "@/lib/ordering/ingredientMenu";
+import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
 // "Whole Pita" for a fixed base; "Choice of greens + grains" where the
 // user picks, instead of naming the lowest-calorie option used for the macros.
@@ -56,7 +57,7 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
   }), [builderOptions, builders]);
 
   const back = () => {
-    if (window.history.length > 1) router.back();
+    if (window.history.length > 1) slideBack(() => router.back());
     else router.replace(pathname, { scroll: false });
   };
   const addBuild = (added: CartItem, done: () => void) => {
@@ -88,7 +89,7 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
       menuItems={menuItems}
       ingredientItems={ingredientItems}
       builderSection={bases.length ? (
-        <ChipotleBasePicker<string, string> bases={bases} readyMade={[]} onBuild={(build) => router.push(`${pathname}?build=${encodeURIComponent(build)}`, { scroll: false })} onMenu={() => {}} />
+        <ChipotleBasePicker<string, string> bases={bases} readyMade={[]} onBuild={(build) => slideForward(() => router.push(`${pathname}?build=${encodeURIComponent(build)}`, { scroll: false }))} onMenu={() => {}} />
       ) : null}
     />
   );

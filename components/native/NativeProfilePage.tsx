@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useState, useSyncExternalStore, type ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Moon, Shield, Store, Zap, type LucideIcon } from "lucide-react";
 import OrderSheet from "@/components/native/order/OrderSheet";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";

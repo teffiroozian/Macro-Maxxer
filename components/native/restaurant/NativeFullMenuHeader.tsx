@@ -2,12 +2,13 @@
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
+import { slideBack } from "@/lib/native/pageTransition";
 
 export default function NativeFullMenuHeader({ restaurantId, name, logo }: { restaurantId: string; name: string; logo: string }) {
   const router = useRouter();
   const { guardNavigation } = useBuildInProgressGuard();
   const back = () => guardNavigation(() => {
-    if (window.history.length > 1) router.back();
+    if (window.history.length > 1) slideBack(() => router.back());
     else router.replace(`/restaurant/${restaurantId}`);
   });
   return (

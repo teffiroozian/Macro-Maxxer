@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 
 export default function HomeSectionTitle({ title, href }: { title: string; href?: string }) {
   return (

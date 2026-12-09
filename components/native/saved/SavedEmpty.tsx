@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import type { SavedTab } from "@/lib/native/savedLibrary";
 import type { RestaurantIndexEntry } from "@/types/restaurant";

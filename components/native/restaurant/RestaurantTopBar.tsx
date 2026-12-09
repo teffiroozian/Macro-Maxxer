@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { ChevronLeft, Heart, Search, X } from "lucide-react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
+import { slideBack } from "@/lib/native/pageTransition";
 
 const ease = "transition-[background-color,color,box-shadow,opacity] duration-200 ease-out motion-reduce:transition-none";
 
@@ -27,7 +28,7 @@ export default function RestaurantTopBar({ barRef, inputRef, searchButtonRef, na
   const router = useRouter();
   const { guardNavigation } = useBuildInProgressGuard();
   const back = () => guardNavigation(() => {
-    if (window.history.length > 1) router.back();
+    if (window.history.length > 1) slideBack(() => router.back());
     else router.replace("/search");
   });
   const solid = compact || searching;

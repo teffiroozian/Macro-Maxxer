@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { formatOrderDate, orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
 import SavedMacros from "@/components/native/saved/SavedMacros";
 import SavedPlace from "@/components/native/saved/SavedPlace";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import type { NativeRecentRestaurantView } from "@/lib/restaurants/useNativeRecentRestaurants";
 import { formatViewedAgo } from "@/lib/restaurants/formatViewedAgo";
 import NativeRestaurantLogo from "./NativeRestaurantLogo";

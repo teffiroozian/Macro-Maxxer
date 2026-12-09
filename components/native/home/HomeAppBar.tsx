@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/native/NativeLink";
 import { Clock, Search } from "lucide-react";
 import { useRecentQueries } from "@/lib/search/useRecentQueries";
 import { recordQuery } from "@/lib/search/recentQueries";
