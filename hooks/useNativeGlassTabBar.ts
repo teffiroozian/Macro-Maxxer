@@ -93,13 +93,18 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       if (!nav) return;
       const { active: current, badge: count, keyboardOpen: typing } = stateRef.current;
       const rect = nav.getBoundingClientRect();
+      // A bounce past either end drags fixed elements along with the page.
+      // Take that offset back out so the native bar stays put, like a real
+      // tab bar, while the page lifts or drops under it.
+      const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      const overscroll = window.scrollY - Math.min(Math.max(window.scrollY, 0), maxScroll);
       const options = {
         visible: !typing && !isCovered(nav),
         active: current ?? "",
         badge: count,
         dark: getTheme() === "dark",
         x: Math.round(rect.left * 2) / 2,
-        y: Math.round(rect.top * 2) / 2,
+        y: Math.round((rect.top + overscroll) * 2) / 2,
         width: Math.round(rect.width * 2) / 2,
         height: Math.round(rect.height * 2) / 2,
       };

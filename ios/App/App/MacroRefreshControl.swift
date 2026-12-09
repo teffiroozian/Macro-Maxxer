@@ -1,11 +1,11 @@
 import UIKit
 import WebKit
 
-// Pull-to-refresh for the tab pages, done in UIKit so it moves with the
-// scroll view frame for frame. Pull past the top and a protein, carbs and fat
-// ring fills in; let go once it's full and the page is held open under the
-// spinning ring, then settles back. JS turns it on per page and gets a
-// "refresh" event to reload what it shows.
+// Pull-to-refresh for the tab pages with the system spinner, done in UIKit
+// so it moves with the scroll view frame for frame. Pull past the top and the
+// spinner fades in under the status bar; let go past the line and the page is
+// held open while it spins, then settles back. JS turns it on per page and
+// gets a "refresh" event to reload what it shows.
 final class MacroRefreshControl: NSObject {
     var onRefresh: (() -> Void)?
 
@@ -17,13 +17,13 @@ final class MacroRefreshControl: NSObject {
     }
 
     // Distance past the top that arms a refresh, and the gap held open while it spins.
-    private let threshold: CGFloat = 80
-    private let hold: CGFloat = 64
+    private let threshold: CGFloat = 90
+    private let hold: CGFloat = 56
     private let spinTime: TimeInterval = 0.7
 
     private weak var scrollView: UIScrollView?
     private weak var host: UIView?
-    private let ring = RingView(frame: CGRect(x: 0, y: 0, width: 30, height: 30))
+    private let ring = UIActivityIndicatorView(style: .medium)
     private var offsetObservation: NSKeyValueObservation?
     private var armed = false
     private var refreshing = false
@@ -33,6 +33,7 @@ final class MacroRefreshControl: NSObject {
         self.scrollView = webView.scrollView
         self.host = host
         super.init()
+        ring.hidesWhenStopped = false
         ring.isHidden = true
         ring.alpha = 0
         ring.isUserInteractionEnabled = false
@@ -44,7 +45,7 @@ final class MacroRefreshControl: NSObject {
     }
 
     func setDark(_ dark: Bool) {
-        ring.dark = dark
+        ring.overrideUserInterfaceStyle = dark ? .dark : .light
     }
 
     func bringToFront() {
@@ -65,11 +66,13 @@ final class MacroRefreshControl: NSObject {
         let top = host.safeAreaInsets.top
         // The ring rides in the middle of the gap the pull opens, and never
         // climbs under the status bar.
-        let centerY = top + max(18, min(distance, hold + 24) / 2)
+        let centerY = top + max(16, min(distance, hold + 24) / 2)
         ring.center = CGPoint(x: host.bounds.midX, y: centerY)
         if !refreshing {
-            ring.progress = progress
-            ring.alpha = min(1, max(0, (distance - 8) / 28))
+            ring.alpha = min(1, max(0, (distance - 12) / 40))
+            // Spins once the pull is far enough to refresh, like UIRefreshControl.
+            if progress >= 1 { if !ring.isAnimating { ring.startAnimating() } }
+            else if ring.isAnimating { ring.stopAnimating() }
         }
         if scrollView.isDragging && !refreshing {
             let ready = distance >= threshold
@@ -96,9 +99,8 @@ final class MacroRefreshControl: NSObject {
     private func begin() {
         guard let scrollView else { return }
         refreshing = true
-        ring.progress = 1
         ring.alpha = 1
-        ring.spin()
+        ring.startAnimating()
         // Hold the page open under the ring; the scroll view settles onto the
         // new inset by itself as the finger lets go.
         var inset = scrollView.contentInset
@@ -125,91 +127,36 @@ final class MacroRefreshControl: NSObject {
         }
         if animated && !UIAccessibility.isReduceMotionEnabled {
             UIView.animate(withDuration: 0.35, delay: 0, usingSpringWithDamping: 1, initialSpringVelocity: 0, options: [.allowUserInteraction, .beginFromCurrentState], animations: settle) { _ in
-                self.ring.stopSpinning()
+                self.ring.stopAnimating()
             }
         } else {
             settle()
-            ring.stopSpinning()
+            ring.stopAnimating()
         }
     }
 }
 
-// Three macro arcs on a faint track, the same ring as the app's macro bars.
-private final class RingView: UIView {
-    var progress: CGFloat = 0 { didSet { layoutArcs() } }
-    var dark = false { didSet { applyColors() } }
 
-    private let track = CAShapeLayer()
-    private let arcs = [CAShapeLayer(), CAShapeLayer(), CAShapeLayer()]
-    // Share of one lap each arc reaches when full, and where it starts.
-    private let lengths: [CGFloat] = [0.32, 0.27, 0.2]
-    private let starts: [CGFloat] = [0, 0.37, 0.69]
+// What shows when the page is pushed up past its end: black, like the space
+// under a lifted sheet in iOS. The top stays the page color (the scroll
+// view's own background), where the refresh spinner sits.
+final class BottomOverscrollBackdrop: NSObject {
+    private let backdrop = UIView()
+    private var sizeObservation: NSKeyValueObservation?
 
-    override init(frame: CGRect) {
-        super.init(frame: frame)
-        let lineWidth: CGFloat = 4
-        let path = UIBezierPath(
-            arcCenter: CGPoint(x: bounds.midX, y: bounds.midY),
-            radius: bounds.width / 2 - lineWidth / 2,
-            startAngle: -.pi / 2,
-            endAngle: .pi * 1.5,
-            clockwise: true
-        ).cgPath
-        for shape in [track] + arcs {
-            shape.path = path
-            shape.fillColor = nil
-            shape.lineWidth = lineWidth
-            shape.lineCap = .round
-            shape.frame = bounds
-            layer.addSublayer(shape)
+    init(scrollView: UIScrollView) {
+        super.init()
+        backdrop.backgroundColor = .black
+        backdrop.isUserInteractionEnabled = false
+        scrollView.insertSubview(backdrop, at: 0)
+        sizeObservation = scrollView.observe(\.contentSize, options: [.initial, .new]) { [weak self] scrollView, _ in
+            self?.place(in: scrollView)
         }
-        applyColors()
-        layoutArcs()
     }
 
-    required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
-
-    private func applyColors() {
-        // Protein, carbs, fat: the app's light and dark macro colors.
-        let light: [UInt32] = [0xc2410c, 0xca8a04, 0x2563eb]
-        let darkColors: [UInt32] = [0xf96306, 0xf9c406, 0x336dfa]
-        for (index, arc) in arcs.enumerated() {
-            arc.strokeColor = UIColor(hex: dark ? darkColors[index] : light[index]).cgColor
-        }
-        track.strokeColor = UIColor(hex: dark ? 0x334155 : 0xe2e8f0).cgColor
-    }
-
-    private func layoutArcs() {
-        CATransaction.begin()
-        CATransaction.setDisableActions(true)
-        for (index, arc) in arcs.enumerated() {
-            arc.strokeStart = starts[index]
-            arc.strokeEnd = starts[index] + max(0.001, lengths[index] * progress)
-        }
-        transform = CGAffineTransform(rotationAngle: progress * .pi * 0.8)
-        CATransaction.commit()
-    }
-
-    func spin() {
-        let spin = CABasicAnimation(keyPath: "transform.rotation.z")
-        spin.byValue = CGFloat.pi * 2
-        spin.duration = 0.8
-        spin.repeatCount = .infinity
-        layer.add(spin, forKey: "spin")
-    }
-
-    func stopSpinning() {
-        layer.removeAnimation(forKey: "spin")
-    }
-}
-
-private extension UIColor {
-    convenience init(hex: UInt32) {
-        self.init(
-            red: CGFloat((hex >> 16) & 0xff) / 255,
-            green: CGFloat((hex >> 8) & 0xff) / 255,
-            blue: CGFloat(hex & 0xff) / 255,
-            alpha: 1
-        )
+    private func place(in scrollView: UIScrollView) {
+        let height = max(scrollView.contentSize.height, scrollView.bounds.height)
+        backdrop.frame = CGRect(x: -500, y: height, width: scrollView.bounds.width + 1000, height: 2000)
+        scrollView.sendSubviewToBack(backdrop)
     }
 }

@@ -18,6 +18,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
 
     private var bar: UIView?
     private var refresher: MacroRefreshControl?
+    private var bottomBackdrop: BottomOverscrollBackdrop?
 
     // Turns the macro ring pull-to-refresh on for the page showing now.
     @objc func setRefresh(_ call: CAPPluginCall) {
@@ -55,6 +56,9 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             webView.backgroundColor = page
             webView.scrollView.backgroundColor = page
             self.bridge?.viewController?.view.backgroundColor = page
+            if self.bottomBackdrop == nil {
+                self.bottomBackdrop = BottomOverscrollBackdrop(scrollView: webView.scrollView)
+            }
             self.refresher?.setDark(dark)
             call.resolve()
         }
@@ -210,7 +214,11 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         select(tabs[item.tag].id)
     }
 
+    private let tapHaptic = UISelectionFeedbackGenerator()
+
     private func select(_ id: String) {
+        // A light tick on every tab tap, as system tab bars give.
+        tapHaptic.selectionChanged()
         tappedAt = Date()
         if shownActive != id {
             shownActive = id
