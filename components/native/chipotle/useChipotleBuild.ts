@@ -57,13 +57,47 @@ export function nutritionOf(item: MenuItem): Nutrition {
 // Same selection rules, portions and totals as the web builder
 // (ChipotleRestaurantBuilderView), kept as derived state so a base's
 // included ingredients never need to be copied in and out of the selection.
-export function useChipotleBuild({ restaurantId, entree, ingredients, config }: {
+// A saved build (a ready-made preset or a build already in the order) as
+// builder state: what it adds on top of the base, what it takes off, and
+// its portions.
+function stateFrom(initial: ChipotleBuildConfiguration, entree: BuildEntree, ingredients: IngredientItem[], config?: ChipotleBuilderConfig): BuildState {
+  const base: BuildState = {
+    ...INITIAL,
+    kidsMeal: initial.selectedKidsMeal ?? INITIAL.kidsMeal,
+    shell: initial.selectedTacoShell ?? INITIAL.shell,
+    count: initial.selectedTacoCount ?? INITIAL.count,
+    proteinMode: initial.proteinPortionMode ?? "normal",
+  };
+  const included = resolveIncludedIngredientIds({ selectedEntree: entree, selectedKidsMeal: base.kidsMeal, selectedTacoShell: base.shell, selectedTacoCount: base.count, builderConfig: config });
+  const chosen = Object.entries(initial.selectedIngredientItems ?? {}).filter(([, entry]) => entry.quantity > 0);
+  const chosenIds = chosen.map(([id]) => id);
+  const byId = new Map(ingredients.map((ingredient) => [ingredient.id ?? ingredient.name, ingredient]));
+  const portions: Record<string, SplitPortionMode> = { ...(initial.splitPortionModeById ?? {}) };
+  for (const [id, entry] of chosen) {
+    const ingredient = byId.get(id);
+    const category = ingredient ? categoryOf(ingredient) : "";
+    if ((category === "rice" || category === "beans" || category === "toppings") && !(id in portions)) {
+      portions[id] = entry.quantity <= 0.5 ? "light" : entry.quantity >= 2 ? "extra" : "normal";
+    }
+  }
+  return {
+    ...base,
+    portions,
+    picks: chosenIds.filter((id) => !included.includes(id)),
+    removed: included.filter((id) => !chosenIds.includes(id)),
+  };
+}
+
+export function useChipotleBuild({ restaurantId, entree, ingredients, config, initial, preset }: {
   restaurantId: string;
   entree: BuildEntree;
   ingredients: IngredientItem[];
   config?: ChipotleBuilderConfig;
+  initial?: ChipotleBuildConfiguration;
+  // A ready-made item being customized keeps its own name, photo and id.
+  preset?: { itemId: string; name: string; image?: string };
 }) {
-  const [state, setState] = useState<BuildState>(INITIAL);
+  const [state, setState] = useState<BuildState>(() => (initial ? stateFrom(initial, entree, ingredients, config) : INITIAL));
   const { kidsMeal, shell, count, proteinMode, portions } = state;
   const chipotle = config?.chipotle;
   const shellIds = useMemo(() => chipotle?.tacoShellIngredientIds ?? [], [chipotle]);
@@ -229,8 +263,8 @@ export function useChipotleBuild({ restaurantId, entree, ingredients, config }: 
   const label = entree === "kids-meal" ? (kidsMeal === "quesadilla" ? "Quesadilla" : "Build Your Own") : entreeOption?.label ?? titleCase(entree);
   const proteins = [...new Set(idsIn("proteins").map((id) => titleCase(byId.get(id)?.name ?? "")))].filter(Boolean);
   const proteinName = proteins.length === 0 ? "Veggie" : proteins.length === 1 ? proteins[0] : `${proteins[0]} and ${proteins[1]}`;
-  const name = entree === "kids-meal" ? `Kid's ${proteinName} ${label}` : `${proteinName} ${label}`;
-  const image = entree === "kids-meal"
+  const name = preset?.name ?? (entree === "kids-meal" ? `Kid's ${proteinName} ${label}` : `${proteinName} ${label}`);
+  const image = preset?.image ? preset.image : entree === "kids-meal"
     ? chipotle?.kidsMealOptions?.find((option) => option.id === kidsMeal)?.image ?? entreeOption?.image ?? ""
     : entreeOption?.image ?? "";
 
@@ -250,7 +284,7 @@ export function useChipotleBuild({ restaurantId, entree, ingredients, config }: 
   const cartItem = (quantity: number): CartItem => ({
     id: crypto.randomUUID(),
     restaurantId,
-    itemId: `${restaurantId}-build`,
+    itemId: preset?.itemId ?? `${restaurantId}-build`,
     name,
     image,
     quantity,

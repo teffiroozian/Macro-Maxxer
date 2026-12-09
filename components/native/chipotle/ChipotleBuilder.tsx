@@ -7,7 +7,7 @@ import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaura
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import { card, pressable } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import type { ChipotleBuilderConfig, ChipotleTacoCount } from "@/lib/restaurantBuilders/chipotle";
+import type { ChipotleBuildConfiguration, ChipotleBuilderConfig, ChipotleTacoCount } from "@/lib/restaurantBuilders/chipotle";
 import type { CartItem } from "@/types/cart";
 import type { IngredientItem, MenuItem } from "@/types/menu";
 import ChipotleBuildIsland from "./ChipotleBuildIsland";
@@ -20,7 +20,7 @@ const TACO_COUNTS: ChipotleTacoCount[] = [1, 3];
 type NavEntry = { id: string; label: string };
 
 // Keyed by base, so each base starts empty.
-export default function ChipotleBuilder({ restaurantId, entree, ingredients, config, logo, title, onBack, onAdd }: {
+export default function ChipotleBuilder({ restaurantId, entree, ingredients, config, logo, title, onBack, onAdd, initial, preset, submitLabel, quantity }: {
   restaurantId: string;
   entree: BuildEntree;
   ingredients: IngredientItem[];
@@ -29,8 +29,14 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
   title: string;
   onBack: () => void;
   onAdd: (item: CartItem, added: () => void) => void;
+  // Opens with a ready-made item's ingredients (or a build from the order)
+  // already picked, to customize from there.
+  initial?: ChipotleBuildConfiguration;
+  preset?: { itemId: string; name: string; image?: string };
+  submitLabel?: string;
+  quantity?: number;
 }) {
-  const build = useChipotleBuild({ restaurantId, entree, ingredients, config });
+  const build = useChipotleBuild({ restaurantId, entree, ingredients, config, initial, preset });
   const { sections } = build;
   const tacoImage = config?.entreeOptions?.tacos?.image;
   const base = entree === "tacos" || entree === "kids-meal";
@@ -187,7 +193,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
         </div>
       </main>
 
-      <ChipotleBuildIsland build={build} onAdd={(quantity) => onAdd(build.cartItem(quantity), build.clear)} />
+      <ChipotleBuildIsland build={build} submitLabel={submitLabel} initialQuantity={quantity} onAdd={(quantity) => onAdd(build.cartItem(quantity), build.clear)} />
       {confirmClear ? <ClearConfirm onCancel={() => setConfirmClear(false)} onClear={() => { build.clear(); setConfirmClear(false); }} /> : null}
     </>
   );

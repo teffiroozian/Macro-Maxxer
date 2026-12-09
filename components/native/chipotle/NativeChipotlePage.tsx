@@ -24,7 +24,9 @@ import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
 import { createRestaurantMenu, featuredPicks, rowKey, rowTitle, searchRows } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
 import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
-import type { ChipotleBuilderConfig } from "@/lib/restaurantBuilders/chipotle";
+import type { ChipotleBuildConfiguration, ChipotleBuilderConfig } from "@/lib/restaurantBuilders/chipotle";
+import { fromUniversalChipotleBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/cartAdapter";
+import { buildHighProteinBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/highProtein";
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
@@ -72,12 +74,32 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const buildParam = params.get("build");
   const menuParam = params.get("menu");
   const entree = isBuildEntree(buildParam) && config?.entreeOptions?.[buildParam] ? buildParam : null;
+  // ?preset=<item> opens a ready-made item in the builder with its
+  // ingredients picked; ?edit=<cart item> does the same for a build already
+  // in the order, and saves back to it.
+  const cart = useCart();
+  const { items: cartItems, updateItem } = cart;
+  const presetParam = params.get("preset");
+  const editParam = params.get("edit");
+  const editing = useMemo(
+    () => (editParam ? cartItems.find((item) => item.id === editParam && item.selection.type === "build-your-own") : undefined),
+    [editParam, cartItems],
+  );
+  const presetItem = useMemo(() => (presetParam ? items.find((item) => (item.id ?? item.name) === presetParam) : undefined), [presetParam, items]);
+  const startFrom = useMemo<ChipotleBuildConfiguration | undefined>(() => {
+    if (editing?.selection.type === "build-your-own") return fromUniversalChipotleBuildConfiguration(editing.selection.buildConfiguration);
+    if (presetItem) return buildHighProteinBuildConfiguration(presetItem, ingredients);
+    return undefined;
+  }, [editing, presetItem, ingredients]);
+  const presetInfo = editing
+    ? (editing.itemId !== `${id}-build` ? { itemId: editing.itemId, name: editing.name, image: editing.image } : undefined)
+    : presetItem ? { itemId: presetItem.id ?? presetItem.name, name: presetItem.name, image: presetItem.image } : undefined;
   const group = !entree && isReadyMadeGroup(menuParam) ? menuParam : null;
 
   const { openPreview } = useGlobalItemPreview();
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
-  const { dismissLastAddedPreview } = useCart();
+  const { dismissLastAddedPreview } = cart;
   const { favorites, toggle: toggleFavorite } = useFavoriteRestaurants();
   const savedMeals = useSavedMeals();
   const orderHistory = useOrderHistory();
@@ -200,7 +222,20 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   if (entree) {
     return (
       <>
-        <ChipotleBuilder key={entree} restaurantId={id} entree={entree} ingredients={ingredients} config={config} logo={logo} title={BUILD_TITLES[entree]} onBack={back} onAdd={addBuild} />
+        <ChipotleBuilder
+          key={`${entree}|${presetParam ?? ""}|${editParam ?? ""}|${startFrom ? "ready" : "empty"}`}
+          restaurantId={id} entree={entree} ingredients={ingredients} config={config} logo={logo}
+          title={presetInfo?.name ?? BUILD_TITLES[entree]} onBack={back}
+          initial={startFrom} preset={presetInfo}
+          submitLabel={editing ? "Update" : undefined} quantity={editing?.quantity}
+          onAdd={editing
+            ? (built) => {
+                const { id: _id, restaurantId: _restaurant, ...changes } = built;
+                updateItem(editing.id, changes);
+                back();
+              }
+            : presetItem ? (built) => requestAddItems([built], () => { confirmAdded(); back(); }) : addBuild}
+        />
       </>
     );
   }

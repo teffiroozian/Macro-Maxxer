@@ -15,9 +15,9 @@ import { nutritionOf, type ChipotleBuild } from "./useChipotleBuild";
 const NOUNS: Record<string, string> = { bowl: "bowl", burrito: "burrito", quesadilla: "quesadilla", salad: "salad", "kids-meal": "kid's meal" };
 
 // The floating macro card. Tapping its top row opens the review in place.
-export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleBuild; onAdd: (quantity: number) => void }) {
+export default function ChipotleBuildIsland({ build, onAdd, submitLabel = "Add to order", initialQuantity = 1 }: { build: ChipotleBuild; onAdd: (quantity: number) => void; submitLabel?: string; initialQuantity?: number }) {
   const [expanded, setOpen] = useState(false);
-  const [quantity, setQuantity] = useState(1);
+  const [quantity, setQuantity] = useState(initialQuantity);
   const items = build.selectedIds.flatMap((id) => { const item = build.byId.get(id); return item ? [item] : []; });
   const title = build.entree === "tacos" ? `${build.count} ${build.count === 1 ? "taco" : "tacos"}` : `Your ${NOUNS[build.entree] ?? "build"}`;
   const empty = items.length === 0;
@@ -92,7 +92,7 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
-          <button type="button" onClick={submit} disabled={empty} className="h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring">Add to order</button>
+          <button type="button" onClick={submit} disabled={empty} className="h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring">{submitLabel}</button>
         </div>
       </section>
     </>

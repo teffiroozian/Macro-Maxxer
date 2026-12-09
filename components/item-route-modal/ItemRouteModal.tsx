@@ -79,6 +79,8 @@ import {
 import { diffChipotleBuildConfigurations } from "@/lib/restaurantBuilders/chipotle/buildDiff";
 import { SORT_OPTION_VALUES } from "@/lib/menuSections/sortOptions";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { isBuildEntree } from "@/components/native/chipotle/useChipotleBuild";
+import { slideForward } from "@/lib/native/pageTransition";
 import {
     resolveIngredientRelationshipNutrition,
     resolveMenuItemVariantNutrition,
@@ -1701,6 +1703,34 @@ export default function ItemRouteModal({
         saveChangesInPlace();
         setCartPreviewStage("preview");
     }, [saveChangesInPlace]);
+    // In the iOS app a Chipotle ready-made item (or a build in the order)
+    // opens in the real builder with its ingredients already picked, not in
+    // this review sheet. Saved-page edits keep the sheet: they save to the
+    // saved item, not the order.
+    const nativeBuilderEntree = chipotleBuildConfiguration.selectedEntree;
+    const nativeBuilderUrl =
+        IS_CAPACITOR_BUILD &&
+        usesChipotleBuildReview &&
+        !savedItem &&
+        isBuildEntree(nativeBuilderEntree ?? null)
+            ? `${restaurantPath}?build=${nativeBuilderEntree}&${
+                  editingCartItem
+                      ? `edit=${encodeURIComponent(editingCartItem.id)}`
+                      : `preset=${encodeURIComponent(item.id ?? item.name)}`
+              }`
+            : null;
+    const redirectedToBuilder = useRef(false);
+    useEffect(() => {
+        if (!nativeBuilderUrl || redirectedToBuilder.current) return;
+        redirectedToBuilder.current = true;
+        if (closeBehavior === "local") {
+            onClose?.();
+            slideForward(() => router.push(nativeBuilderUrl, { scroll: false }));
+        } else {
+            router.replace(nativeBuilderUrl, { scroll: false });
+        }
+    }, [nativeBuilderUrl, closeBehavior, onClose, router]);
+
     const handleDecrementQuantity = () => {
         setQuantity((prev) => Math.max(1, prev - 1));
     };
@@ -1708,6 +1738,8 @@ export default function ItemRouteModal({
     const handleIncrementQuantity = () => {
         setQuantity((prev) => prev + 1);
     };
+
+    if (nativeBuilderUrl) return null;
 
     if (IS_CAPACITOR_BUILD && item.bundle && !editingCartItem) {
         const bundleItem = item as MenuItem & { bundle: NonNullable<MenuItem["bundle"]> };
