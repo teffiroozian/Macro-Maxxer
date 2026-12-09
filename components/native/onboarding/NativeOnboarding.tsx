@@ -106,7 +106,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
         <h1 className={`${heading} mt-5`}>Where do you usually eat?</h1>
         <p className="mt-2 text-base text-slate-500 dark:text-slate-400">Pick a few. They’ll be first on Home. You can change them anytime.</p>
         <label className="mt-[18px] flex h-[46px] items-center gap-2.5 rounded-full bg-slate-200/70 px-[15px] dark:bg-slate-800">
-          <Search size={18} strokeWidth={2.4} className="shrink-0 text-slate-500" aria-hidden="true" />
+          <Search size={18} strokeWidth={2.4} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
           <input
             type="search"
             value={query}
@@ -158,7 +158,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
             })}
           </ul>
         ) : (
-          <p className="mt-8 text-center text-[15px] text-slate-500">No restaurants match “{query.trim()}”.</p>
+          <p className="mt-8 text-center text-[15px] text-slate-500 dark:text-slate-400">No restaurants match “{query.trim()}”.</p>
         )}
       </div>
       <Footer>
@@ -203,7 +203,7 @@ function SortStep({ onDone }: { onDone: () => void }) {
                   <span className="block text-[16.5px] font-bold">{title}</span>
                   <span className="mt-0.5 block text-[13.5px] text-slate-500 dark:text-slate-400">{detail}</span>
                 </span>
-                <span className={`size-6 shrink-0 rounded-full bg-white ${on ? "border-[7px] border-accent-strong dark:border-accent" : "border-2 border-slate-300 dark:border-slate-600"}`} aria-hidden="true" />
+                <span className={`size-6 shrink-0 rounded-full bg-white dark:bg-surface-card ${on ? "border-[7px] border-accent-strong dark:border-accent" : "border-2 border-slate-300 dark:border-slate-600"}`} aria-hidden="true" />
               </button>
             );
           })}

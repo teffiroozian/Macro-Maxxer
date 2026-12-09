@@ -75,30 +75,30 @@ export default function NativeCartItemCard({ cartItem, open, onOpenChange, isEdi
             onTouchStart={onTouchStart} onTouchMove={onTouchMove} onTouchEnd={onTouchEnd} onTouchCancel={onTouchEnd}
             onClick={() => { if (!moved.current) onOpenChange(!open); }}
             style={{ transform: `translateX(${offset}px)`, transitionDuration: drag !== null ? "0ms" : undefined }}
-            className="relative flex touch-pan-y flex-col gap-[10px] rounded-[20px] border border-black/8 bg-white p-3 shadow-elev-2 transition-transform duration-[250ms] ease-in-out motion-reduce:transition-none"
+            className="relative flex touch-pan-y flex-col gap-[10px] rounded-[20px] border border-black/8 bg-white p-3 shadow-elev-2 transition-transform duration-[250ms] ease-in-out motion-reduce:transition-none dark:border-hairline dark:bg-surface-card"
           >
             <div className="flex items-center gap-3">
               <RestaurantItemImage src={cartItem.image} alt="" imagePresentation={getCartItemImagePresentation(cartItem)} fallbackClassName="object-cover" containerClassName="size-[52px] shrink-0 overflow-hidden rounded-[14px] bg-[#f1f5f9]" />
               <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                <p className="truncate text-base font-bold text-slate-900">{name}</p>
-                <p className="truncate text-[12.5px] text-slate-500">{detail}</p>
+                <p className="truncate text-base font-bold text-slate-900 dark:text-slate-50">{name}</p>
+                <p className="truncate text-[12.5px] text-slate-500 dark:text-slate-400">{detail}</p>
               </div>
-              <div className="flex h-[30px] shrink-0 items-center rounded-[15px] bg-[#f1f5f9] text-slate-600" onClick={(e) => e.stopPropagation()}>
+              <div className="flex h-[30px] shrink-0 items-center rounded-[15px] bg-[#f1f5f9] text-slate-600 dark:bg-surface-hover dark:text-slate-300" onClick={(e) => e.stopPropagation()}>
                 <button type="button" onClick={stop(cartItem.quantity <= 1 ? remove : onDecrement)} aria-label={cartItem.quantity <= 1 ? `Remove ${name}` : `Decrease ${name}`} className="flex h-[30px] w-7 items-center justify-center focus-ring">
                   {cartItem.quantity <= 1
                     ? <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
                     : <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>}
                 </button>
-                <span aria-live="polite" aria-label={`${name}, quantity ${cartItem.quantity}`} className="min-w-3 text-center text-sm font-bold tabular-nums text-slate-900">{cartItem.quantity}</span>
+                <span aria-live="polite" aria-label={`${name}, quantity ${cartItem.quantity}`} className="min-w-3 text-center text-sm font-bold tabular-nums text-slate-900 dark:text-slate-50">{cartItem.quantity}</span>
                 <button type="button" onClick={stop(onIncrement)} aria-label={`Increase ${name}`} className="flex h-[30px] w-7 items-center justify-center focus-ring">
                   <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
                 </button>
               </div>
             </div>
-            <div className="grid grid-cols-4 gap-1.5 rounded-[14px] bg-slate-50 px-3 py-[10px]" aria-hidden="true">
+            <div className="grid grid-cols-4 gap-1.5 rounded-[14px] bg-slate-50 px-3 py-[10px] dark:bg-app-background" aria-hidden="true">
               {MACROS.map(([key, label]) => (
                 <div key={key} className="flex flex-col gap-1.5">
-                  <span className="flex items-center gap-1 text-[10px] font-semibold text-slate-500"><span className={`size-[5px] rounded-full ${macroColorTokens[key].segmentClassName.split(" ")[0]}`} />{label}</span>
+                  <span className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400"><span className={`size-[5px] rounded-full ${macroColorTokens[key].segmentClassName.split(" ")[0]}`} />{label}</span>
                   <span className={`font-heading text-sm font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatWhole(core[key] * qty, key === "calories" ? "" : "g")}</span>
                 </div>
               ))}

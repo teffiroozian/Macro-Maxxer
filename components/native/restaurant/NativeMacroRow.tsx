@@ -24,7 +24,7 @@ export default function NativeMacroRow({ nutrition, variant = "standard" }: { nu
       {STATS.map(([key, label]) => (
         <div key={key} className={s.stat}>
           <span className={`font-heading font-bold leading-none tabular-nums ${s.value} ${format(key, nutrition) === "—" ? "text-slate-300" : macroColorTokens[key].valueClassName}`}>{format(key, nutrition)}</span>
-          <span className={`font-bold uppercase leading-none text-slate-500 ${s.label}`}>{label}</span>
+          <span className={`font-bold uppercase leading-none text-slate-500 dark:text-slate-400 ${s.label}`}>{label}</span>
         </div>
       ))}
     </div>

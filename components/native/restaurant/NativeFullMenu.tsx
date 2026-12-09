@@ -93,7 +93,7 @@ export default function NativeFullMenu({ restaurantData }: { restaurantData: Res
   const reset = () => setFilters({ presetId: defaultPresetId, nutrition: {} });
 
   return (
-    <div className="min-h-[var(--app-viewport-height)] bg-slate-50 pt-[calc(var(--safe-area-top)+52px)]">
+    <div className="min-h-[var(--app-viewport-height)] bg-slate-50 pt-[calc(var(--safe-area-top)+52px)] dark:bg-app-background">
       <NativeFullMenuHeader restaurantId={id} name={name} logo={logo} />
       <NativeMenuControlsRow
         metric={metric}
@@ -108,14 +108,14 @@ export default function NativeFullMenu({ restaurantData }: { restaurantData: Res
         onOpenFilters={() => setSheetOpen(true)}
       />
       <div className="mx-5 mb-[10px] mt-[14px] flex min-h-7 items-center gap-[10px]">
-        <p className="shrink-0 text-[13px] text-slate-600"><b className="font-bold text-slate-950">{ranked.length}</b> of {preset?.items.length ?? 0} · {dirLabel}</p>
+        <p className="shrink-0 text-[13px] text-slate-600 dark:text-slate-300"><b className="font-bold text-slate-950">{ranked.length}</b> of {preset?.items.length ?? 0} · {dirLabel}</p>
         <NativeActiveFilterChips chips={chips} onClearAll={reset} />
       </div>
       <p className="sr-only" role="status" aria-live="polite">{ranked.length} items, ranked by {metricLabel(metric)}, {dirLabel.toLowerCase()}</p>
       <main className="pb-[var(--native-nav-clearance)]">
         {ranked.length === 0 ? (
           <div className="mx-5 my-10 flex flex-col items-center gap-2 text-center">
-            <p className="text-base font-bold text-slate-900">No items match these filters</p>
+            <p className="text-base font-bold text-slate-900 dark:text-slate-50">No items match these filters</p>
             <button type="button" onClick={reset} className="min-h-11 text-sm font-semibold text-accent-strong focus-ring">Reset filters</button>
           </div>
         ) : (

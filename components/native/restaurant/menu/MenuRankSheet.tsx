@@ -27,7 +27,7 @@ export default function MenuRankSheet({ sort, hasFiber, action, disabled, onChan
   const { metric: active, direction } = getRankState(sort);
   const option = (key: string, label: string, on: boolean, dot: string, pick: () => void) => (
     <button key={key} type="button" role="radio" aria-checked={on} onClick={pick} className="flex h-[52px] w-full cursor-pointer items-center gap-3 text-left focus-ring">
-      <span aria-hidden="true" className={`size-[22px] shrink-0 rounded-full ${on ? "border-[7px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
+      <span aria-hidden="true" className={`size-[22px] shrink-0 rounded-full ${on ? "border-[7px] border-accent-strong bg-white dark:border-accent dark:bg-surface-card" : "border-2 border-control bg-surface-card"}`} />
       <span aria-hidden="true" className={`size-[9px] shrink-0 rounded-full ${dot}`} />
       <span className={`text-base ${on ? "font-bold" : "font-medium"}`}>{label}</span>
     </button>

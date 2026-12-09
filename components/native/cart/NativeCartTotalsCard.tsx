@@ -9,14 +9,14 @@ const TILES = [["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] 
 
 export default function NativeCartTotalsCard({ totals, coverage, empty, onExport }: { totals: Totals; coverage?: NutritionCoverageTotals; empty: boolean; onExport: () => void }) {
   return (
-    <div className="mx-[18px] mt-4 rounded-[22px] border border-black/8 bg-white p-4 shadow-elev-1">
+    <div className="mx-[18px] mt-4 rounded-[22px] border border-black/8 bg-white p-4 shadow-elev-1 dark:border-hairline dark:bg-surface-card">
       <div className={empty ? "opacity-40" : undefined} aria-live="polite">
-        <p className="text-[12.5px] font-semibold text-slate-500">Total calories</p>
+        <p className="text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">Total calories</p>
         <p className="font-heading mt-1 text-[34px] font-bold leading-[1.1] tracking-[-0.03em] tabular-nums text-[#111318]">{empty ? "—" : coverage ? formatCoveredMacro("calories", coverage.totals.calories, coverage.coverage.calories) : formatWhole(totals.calories)}</p>
         <div className="mt-[14px] grid grid-cols-3 gap-2">
           {TILES.map(([key, label]) => (
-            <div key={key} className="flex flex-col gap-[5px] rounded-[14px] bg-slate-50 px-3 py-[10px]">
-              <span className="flex items-center gap-[5px] text-[11.5px] font-semibold text-slate-500">
+            <div key={key} className="flex flex-col gap-[5px] rounded-[14px] bg-slate-50 px-3 py-[10px] dark:bg-app-background">
+              <span className="flex items-center gap-[5px] text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">
                 <span aria-hidden="true" className={`size-1.5 rounded-full ${macroColorTokens[key].segmentClassName.split(" ")[0]}`} />{label}
               </span>
               <span className={`font-heading text-[17px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{empty ? "—" : coverage ? formatCoveredMacro(key, coverage.totals[key], coverage.coverage[key]) : formatWhole(totals[key], "g")}</span>

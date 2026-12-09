@@ -14,13 +14,13 @@ export default function JustAddedCarousel({ restaurants }: { restaurants: Restau
   if (!cards.length) return null;
   return (
     <section className="mt-5">
-      <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900">Just added</h2>
+      <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Just added</h2>
       <div className="native-home-carousel" aria-label="Restaurants just added">
         {cards.map(({ restaurant, addedOn }) => {
           const color = brandCoverColor(restaurant.id, restaurant.coverColor);
           const light = isLightCover(color);
           return (
-            <Link key={restaurant.id} href={`/restaurant/${restaurant.id}`} style={{ background: `linear-gradient(160deg, ${color}, ${color}d9)` }} className={`relative h-[190px] w-[70%] max-w-[320px] shrink-0 snap-start overflow-hidden rounded-3xl shadow-elev-2 active:scale-[.98] motion-reduce:active:scale-100 focus-ring ${light ? "text-slate-900" : "text-white"}`}>
+            <Link key={restaurant.id} href={`/restaurant/${restaurant.id}`} style={{ background: `linear-gradient(160deg, ${color}, ${color}d9)` }} className={`relative h-[190px] w-[70%] max-w-[320px] shrink-0 snap-start overflow-hidden rounded-3xl shadow-elev-2 active:scale-[.98] motion-reduce:active:scale-100 focus-ring ${light ? "text-slate-900 dark:text-slate-50" : "text-white"}`}>
               <span className="absolute inset-0 flex items-center justify-center pb-[34px]"><span className="flex rounded-full shadow-[0_4px_14px_rgba(0,0,0,.2)]"><NativeRestaurantLogo src={restaurant.logo} size={76} /></span></span>
               {light ? null : <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black/45 to-transparent to-50%" />}
               <span className={`absolute right-3 top-3 rounded-full px-2.5 py-[5px] text-xs font-bold backdrop-blur-md ${light ? "bg-black/10" : "bg-white/20"}`}>{formatAddedOn(addedOn)}</span>

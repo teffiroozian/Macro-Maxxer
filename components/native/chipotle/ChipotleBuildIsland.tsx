@@ -45,7 +45,7 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
   return (
     <>
       <div aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${open ? "opacity-100" : "pointer-events-none opacity-0"}`} />
-      <section aria-label={open ? `${title}, review` : title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
+      <section aria-label={open ? `${title}, review` : title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
         <button type="button" aria-expanded={open} disabled={empty} onClick={() => setOpen(!open)} className="flex h-11 cursor-pointer items-center gap-2 rounded-[22px] pl-1.5 pr-2 text-left disabled:cursor-default focus-ring">
           {open ? null : (
             <span aria-hidden="true" className="flex pl-2">
@@ -78,12 +78,12 @@ export default function ChipotleBuildIsland({ build, onAdd }: { build: ChipotleB
           </div>
         )}
 
-        <div className="mx-2 h-px bg-[#eef2f6]" />
+        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
         <MacroTotalRow result={islandCoverage} />
         {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9]">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
@@ -113,19 +113,19 @@ function ReviewRow({ item, build }: { item: MenuItem; build: ChipotleBuild }) {
         <span className="mt-1.5 block"><NativeMacroLine macros={{ calories: value("calories"), protein: value("protein"), carbs: value("carbs"), totalFat: value("totalFat") }} align="start" /></span>
       </span>
       {control && !control.disabled ? (
-        <label className="relative flex h-7 shrink-0 items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-within:ring-2 focus-within:ring-accent">
+        <label className="relative flex h-7 shrink-0 items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-within:ring-2 focus-within:ring-accent dark:bg-surface-hover dark:text-slate-200">
           {build.portionLabel(item)}<ChevronDown size={11} strokeWidth={3} aria-hidden="true" />
           <select aria-label={`${item.name} portion`} value={control.selected} onChange={(event) => build.setPortion(item, event.target.value)} className="absolute inset-0 cursor-pointer opacity-0">
             {control.options.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
           </select>
         </label>
       ) : control?.disabled ? (
-        <span className="flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold text-slate-700">Half</span>
+        <span className="flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold text-slate-700 dark:bg-surface-hover dark:text-slate-200">Half</span>
       ) : fixed ? (
-        <span className="flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold text-slate-500">Included</span>
+        <span className="flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold text-slate-500 dark:bg-surface-hover dark:text-slate-400">Included</span>
       ) : null}
       {fixed ? <span aria-hidden="true" className="w-7 shrink-0" /> : (
-        <button type="button" onClick={() => build.toggle(item)} aria-label={`Remove ${item.name}`} className="flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
+        <button type="button" onClick={() => build.toggle(item)} aria-label={`Remove ${item.name}`} className="flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
       )}
     </li>
   );

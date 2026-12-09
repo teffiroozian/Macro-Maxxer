@@ -137,7 +137,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
                 const Icon = getCategoryIcon(entry.id);
                 return (
                   <button key={entry.id} type="button" data-tab={entry.id} aria-current={on ? "page" : undefined} onClick={() => pick(entry.id)}
-                    className={`flex h-[38px] shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-sm font-bold focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100 dark:text-slate-200"}`}>
+                    className={`flex h-[38px] shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-sm font-bold focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100 dark:text-slate-200 dark:active:bg-surface-hover"}`}>
                     <Icon size={16} strokeWidth={2.1} aria-hidden="true" />{entry.label}
                   </button>
                 );
@@ -156,7 +156,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
                       <button type="button" role="option" aria-selected={on} onClick={() => pick(entry.id)} className={`flex h-[50px] w-full cursor-pointer items-center gap-3 rounded-2xl px-2.5 text-left focus-ring ${on ? "bg-accent-soft" : "active:bg-slate-100 dark:active:bg-surface-hover"}`}>
                         <Icon size={18} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
                         <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{entry.label}</span>
-                        <span className="text-sm tabular-nums text-slate-500">{entry.items.length}</span>
+                        <span className="text-sm tabular-nums text-slate-500 dark:text-slate-400">{entry.items.length}</span>
                         {on ? <Check size={16} strokeWidth={2.8} className="shrink-0 text-accent-strong" aria-hidden="true" /> : <span className="w-4" />}
                       </button>
                     </li>

@@ -22,21 +22,21 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
         return null;
     return (
         <section className="native-home-reveal mt-5">
-            <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900">Continue browsing</h2>
+            <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Continue browsing</h2>
             <div className="native-home-carousel" style={{ gap: 12 }} aria-label="Recently browsed restaurants" onScroll={e => { const el = e.currentTarget; const card = el.firstElementChild as HTMLElement | null; if (card) setPage(Math.round(el.scrollLeft / (card.offsetWidth + 12))); }}>{recent.map(group => {
                 const restaurant = restaurants.find(r => r.id === group.restaurantId)!;
                 const viewed = group.entries.flatMap(e => resolveHistoryEntry(e, index) ?? []).slice(0, 4);
                 // Fill to four with the restaurant's top picks when fewer were viewed.
                 const tiles = [...viewed, ...topPicks(restaurant.id, index).filter(p => !viewed.some(v => v.href === p.href))].slice(0, 4);
                 return (
-                    <article key={restaurant.id} className="w-full shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2">
+                    <article key={restaurant.id} className="w-full shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
                         <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-70 focus-ring">
                             <NativeRestaurantLogo src={restaurant.logo} size={40} />
                             <span className="min-w-0 flex-1">
                                 <span className="block truncate text-base font-bold leading-5">{restaurant.name}</span>
-                                <span className="block text-[13px] leading-[17px] text-slate-500">{formatRelativeTime(group.lastViewedAt)}</span>
+                                <span className="block text-[13px] leading-[17px] text-slate-500 dark:text-slate-400">{formatRelativeTime(group.lastViewedAt)}</span>
                             </span>
-                            <ChevronRight size={18} strokeWidth={2.2} className="text-slate-500" aria-hidden="true" />
+                            <ChevronRight size={18} strokeWidth={2.2} className="text-slate-500 dark:text-slate-400" aria-hidden="true" />
                         </Link>
                         {tiles.length ? (
                             <div className="mt-3.5 grid grid-cols-4 gap-2.5">{tiles.map(tile => (

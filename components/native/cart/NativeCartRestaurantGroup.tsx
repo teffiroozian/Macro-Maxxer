@@ -10,10 +10,10 @@ export default function NativeCartRestaurantGroup({ name, logo, items, openId, o
   return (
     <section className="mt-[34px]">
       <div className="mx-5 mb-3 flex items-center gap-2">
-        <span className="relative size-[22px] shrink-0 overflow-hidden rounded-full bg-slate-50 shadow-[0_0_0_1px_rgba(0,0,0,0.06)]">
+        <span className="relative size-[22px] shrink-0 overflow-hidden rounded-full bg-slate-50 shadow-[0_0_0_1px_rgba(0,0,0,0.06)] dark:bg-app-background">
           {logo ? <Image src={logo} alt="" fill sizes="22px" className="object-cover" /> : null}
         </span>
-        <h2 className="text-base font-bold text-slate-900">{name}</h2>
+        <h2 className="text-base font-bold text-slate-900 dark:text-slate-50">{name}</h2>
       </div>
       <ul className="flex flex-col px-[18px]">
         {items.map((item) => (

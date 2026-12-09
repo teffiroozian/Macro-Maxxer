@@ -27,7 +27,7 @@ function TileBody({ tile }: { tile: IngredientTile }) {
           </span>
         ) : null}
       </span>
-      <span className={`text-[13px] font-semibold leading-[1.2] text-slate-700 ${tile.status === "removed" ? "line-through" : ""}`}>
+      <span className={`text-[13px] font-semibold leading-[1.2] text-slate-700 dark:text-slate-200 ${tile.status === "removed" ? "line-through" : ""}`}>
         {tile.name}
         {tile.status !== "default" ? <span className="sr-only">, {STATUS_LABEL[tile.status]}</span> : null}
       </span>
@@ -58,7 +58,7 @@ export function NativeIngredientsGrid({ tiles, onOpenTab }: { tiles: IngredientT
       </ul>
       {tiles.length > PREVIEW ? (
         <button type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}
-          className="mx-auto mt-[22px] flex h-9 items-center gap-[5px] px-1.5 text-[13.5px] font-semibold text-slate-700 underline decoration-slate-300 underline-offset-[3px] focus-ring">
+          className="mx-auto mt-[22px] flex h-9 items-center gap-[5px] px-1.5 text-[13.5px] font-semibold text-slate-700 underline decoration-slate-300 underline-offset-[3px] focus-ring dark:text-slate-200">
           {open ? "Show less" : `See all ${tiles.length} ingredients`}
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className={`transition-transform duration-200 motion-reduce:transition-none ${open ? "rotate-180" : ""}`}>
             <path d="m2.5 4.5 3.5 3.5 3.5-3.5" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -71,7 +71,7 @@ export function NativeIngredientsGrid({ tiles, onOpenTab }: { tiles: IngredientT
 
 export function NativeEditButton({ onClick }: { onClick: () => void }) {
   return (
-    <button type="button" onClick={onClick} className="ml-auto flex h-8 items-center gap-1.5 rounded-full bg-[#f1f5f9] px-[13px] text-[13.5px] font-bold text-slate-900 focus-ring">
+    <button type="button" onClick={onClick} className="ml-auto flex h-8 items-center gap-1.5 rounded-full bg-[#f1f5f9] px-[13px] text-[13.5px] font-bold text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" /></svg>
       Edit
     </button>

@@ -144,8 +144,8 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
 
   return (
     <>
-      <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50" />
-      <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900">
+      <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
+      <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <button type="button" onClick={onBack} aria-label="Back to menu" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
         <div className="flex min-w-0 flex-1 items-center gap-[9px]">
           <NativeRestaurantLogo src={logo} size={32} />
@@ -154,14 +154,14 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
         <button type="button" onClick={() => setConfirmClear(true)} disabled={!selectedRows.length} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
       </header>
 
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {nav.length > 1 ? (
           <nav ref={navRef} aria-label="Ingredient categories" className="sticky z-[calc(var(--z-sticky)-1)] bg-linear-to-b from-slate-50 from-75% to-slate-50/0 px-3.5 pb-3 pt-1" style={{ top: `calc(var(--safe-area-top) + ${BAR}px)` }}>
-            <div className="flex gap-1 overflow-x-auto rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div className="flex gap-1 overflow-x-auto rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:bg-surface-card">
               {nav.map((entry) => {
                 const on = entry.id === active;
                 return (
-                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
+                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100 dark:text-slate-200 dark:active:bg-surface-hover"}`}>
                     {entry.label}
                   </button>
                 );
@@ -188,7 +188,7 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
             </section>
           ))}
           {result.nutritionEvidence.some((evidence) => evidence.estimated) ? (
-            <p className="px-1 pt-4 text-xs text-slate-500">Some values use estimates for the selected portions.</p>
+            <p className="px-1 pt-4 text-xs text-slate-500 dark:text-slate-400">Some values use estimates for the selected portions.</p>
           ) : null}
           <div aria-hidden="true" className="h-[210px]" />
         </div>
@@ -250,7 +250,7 @@ function Heading({ id, title, hint, level = 2 }: { id?: string; title: string; h
   return (
     <div className="flex items-baseline gap-3 px-1 pb-2.5 pt-[18px]">
       <Tag id={id} className={`flex-1 font-bold ${level === 2 ? "text-xl" : "text-lg"}`}>{title}</Tag>
-      {hint ? <span className="text-sm font-semibold text-slate-500">{hint}</span> : null}
+      {hint ? <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">{hint}</span> : null}
     </div>
   );
 }
@@ -320,12 +320,12 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         <span className="block min-w-0 flex-1">
           <span className="flex items-center gap-1.5">
             <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{entry.option.label}</span>
-            {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600">Half</span> : null}
+            {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300">Half</span> : null}
           </span>
           {nutrition ? <MenuMacros nutrition={nutrition} className="mt-1.5" /> : null}
         </span>
         {locked ? (
-          <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
+          <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
         ) : on ? (
           <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white"><Check size={15} strokeWidth={3.2} /></span>
         ) : (
@@ -336,7 +336,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         <Segmented label={`${entry.option.label} portion`} options={[{ id: "1", label: "Regular" }, { id: "2", label: "Double" }]} selected={String(entry.quantity)}
           onSelect={(id) => onDouble(id === "2")} />
       ) : null}
-      {split && on && entry.quantity === 0.5 ? <p className="-mt-0.5 px-4 pb-2.5 text-xs font-semibold text-slate-500">Half portion each when you pick two</p> : null}
+      {split && on && entry.quantity === 0.5 ? <p className="-mt-0.5 px-4 pb-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400">Half portion each when you pick two</p> : null}
       {on && serving && portions.length > 1 ? (
         <Segmented label={`${entry.option.label} portion`} options={portions.map((portion) => ({ id: portion.id, label: portion.label }))} selected={portionId}
           onSelect={(id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)])))} />
@@ -355,11 +355,11 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
 
 export function Segmented({ label, options, selected, onSelect }: { label: string; options: Array<{ id: string; label: string; disabled?: boolean }>; selected?: string; onSelect: (id: string) => void }) {
   return (
-    <div role="radiogroup" aria-label={label} className="mx-2 mb-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px]">
+    <div role="radiogroup" aria-label={label} className="mx-2 mb-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
       {options.map((option) => {
         const chosen = option.id === selected;
         return (
-          <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={option.disabled} onClick={() => onSelect(option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold disabled:cursor-default disabled:opacity-40 focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)]" : "text-slate-600"}`}>{option.label}</button>
+          <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={option.disabled} onClick={() => onSelect(option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold disabled:cursor-default disabled:opacity-40 focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card" : "text-slate-600 dark:text-slate-300"}`}>{option.label}</button>
         );
       })}
     </div>
@@ -374,7 +374,7 @@ function IncludedRow({ item }: { item: MenuItem }) {
         <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{item.name}</span>
         {item.nutrition ? <MenuMacros nutrition={item.nutrition} className="mt-1.5" /> : null}
       </span>
-      <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
+      <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
     </div>
   );
 }
@@ -393,7 +393,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
   return (
     <>
       {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
-      <section aria-label={title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
+      <section aria-label={title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
         <button type="button" aria-expanded={expanded} disabled={empty} onClick={() => setOpen(!open)} className="flex h-11 cursor-pointer items-center gap-2 rounded-[22px] pl-3 pr-2 text-left disabled:cursor-default focus-ring">
           <span className={`min-w-0 flex-1 truncate ${expanded ? "font-heading text-[17px] font-bold tracking-[-0.02em]" : "text-sm font-bold"}`}>
             {expanded ? title : empty ? `${title} · Pick your ingredients` : `${title} · ${rows.length} ${rows.length === 1 ? "item" : "items"}`}
@@ -419,17 +419,17 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
                           className="flex h-7 shrink-0 cursor-pointer items-center gap-1 rounded-full bg-accent-soft pl-2.5 pr-2 text-[12.5px] font-extrabold text-accent-strong focus-ring">
                           {row.portion}<ChevronDown size={13} strokeWidth={2.8} className={editing === row.path ? "rotate-180" : ""} aria-hidden="true" />
                         </button>
-                      ) : <span className="flex h-7 shrink-0 items-center px-1 text-[12.5px] font-bold italic text-slate-500">{row.portion}</span> : null}
-                      <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
+                      ) : <span className="flex h-7 shrink-0 items-center px-1 text-[12.5px] font-bold italic text-slate-500 dark:text-slate-400">{row.portion}</span> : null}
+                      <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
                     </span>
                     {row.nutrition ? <MenuMacros nutrition={row.nutrition} className="mt-1" /> : null}
                   </span>
                 </div>
                 {editing === row.path && row.choices ? (
-                  <div role="radiogroup" aria-label={`${row.label} portion`} className="mt-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px]">
+                  <div role="radiogroup" aria-label={`${row.label} portion`} className="mt-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
                     {row.choices.map((choice) => (
                       <button key={choice.label} type="button" role="radio" aria-checked={choice.on} onClick={() => { onChange(choice.changes); setEditing(null); }}
-                        className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold focus-ring ${choice.on ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)]" : "text-slate-600"}`}>{choice.label}</button>
+                        className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold focus-ring ${choice.on ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card" : "text-slate-600 dark:text-slate-300"}`}>{choice.label}</button>
                     ))}
                   </div>
                 ) : null}
@@ -437,18 +437,18 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
             ))}
           </ul>
         ) : null}
-        <div className="mx-2 h-px bg-[#eef2f6]" />
+        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
         <div className="flex" aria-live="polite" aria-atomic="true">
           {MACRO_KEYS.map((key, index) => (
             <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
               <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
-              <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500">{MACRO_LABELS[key]}</span>
+              <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
             </div>
           ))}
         </div>
         {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9]">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
@@ -474,11 +474,11 @@ function ClearConfirm({ onCancel, onClear }: { onCancel: () => void; onClear: ()
   }, [onCancel]);
   return (
     <div className="fixed inset-0 z-[var(--z-dialog)] flex items-center justify-center bg-slate-900/40 px-8" onClick={onCancel}>
-      <div role="alertdialog" aria-modal="true" aria-labelledby="clear-order-title" onClick={(event) => event.stopPropagation()} className="w-full max-w-[300px] rounded-3xl bg-white p-5 text-center shadow-[0_20px_40px_-12px_rgb(15_23_42/0.35)]">
-        <h2 id="clear-order-title" className="text-[17px] font-bold text-slate-900">Clear your selections?</h2>
-        <p className="mt-1.5 text-sm text-slate-500">This removes everything you&apos;ve picked so far.</p>
+      <div role="alertdialog" aria-modal="true" aria-labelledby="clear-order-title" onClick={(event) => event.stopPropagation()} className="w-full max-w-[300px] rounded-3xl bg-white p-5 text-center shadow-[0_20px_40px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
+        <h2 id="clear-order-title" className="text-[17px] font-bold text-slate-900 dark:text-slate-50">Clear your selections?</h2>
+        <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">This removes everything you&apos;ve picked so far.</p>
         <div className="mt-5 grid grid-cols-2 gap-2.5">
-          <button ref={cancelRef} type="button" onClick={onCancel} className="h-11 cursor-pointer rounded-full bg-slate-100 text-[15px] font-semibold text-slate-700 active:bg-slate-200 focus-ring">Cancel</button>
+          <button ref={cancelRef} type="button" onClick={onCancel} className="h-11 cursor-pointer rounded-full bg-slate-100 text-[15px] font-semibold text-slate-700 active:bg-slate-200 focus-ring dark:bg-surface-hover dark:text-slate-200">Cancel</button>
           <button type="button" onClick={onClear} className="h-11 cursor-pointer rounded-full bg-red-600 text-[15px] font-semibold text-white active:bg-red-700 focus-ring">Clear</button>
         </div>
       </div>

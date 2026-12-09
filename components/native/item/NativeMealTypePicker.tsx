@@ -28,9 +28,9 @@ export default function NativeMealTypePicker({ comboType, onChange, itemImage, s
         const selected = option.id === comboType;
         return (
           <button key={option.id} type="button" role="radio" aria-checked={selected} onClick={() => onChange(option.id)}
-            className={`relative flex flex-col gap-3 rounded-[22px] bg-white px-2 pb-[14px] pt-2 ${ringTransition} ${selected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+            className={`relative flex flex-col gap-3 rounded-[22px] bg-white px-2 pb-[14px] pt-2 dark:bg-surface-card ${ringTransition} ${selected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
             {option.id === "just-item" ? (
-              <span className="relative flex h-[136px] items-center justify-center overflow-hidden rounded-2xl bg-[#f1f5f9]">
+              <span className="relative flex h-[136px] items-center justify-center overflow-hidden rounded-2xl bg-[#f1f5f9] dark:bg-surface-hover">
                 {img(itemImage, bowl ? "relative h-[150px] w-[150px]" : "relative h-[118px] w-[118px]", {})}
               </span>
             ) : (
@@ -38,7 +38,7 @@ export default function NativeMealTypePicker({ comboType, onChange, itemImage, s
             )}
             <span className="absolute right-[10px] top-[10px]"><Radio selected={selected} /></span>
             <span className="flex flex-col items-center gap-1">
-              <span className="text-center font-heading text-[14px] font-semibold text-slate-900">{option.label}</span>
+              <span className="text-center font-heading text-[14px] font-semibold text-slate-900 dark:text-slate-50">{option.label}</span>
               {cal(option.id) ? <span className="font-heading text-[11.5px] font-semibold tabular-nums text-slate-400">{cal(option.id)}</span> : null}
             </span>
           </button>

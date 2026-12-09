@@ -226,20 +226,20 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         name={name} logo={logo} compact={compact} pinned={false} favorite={favorites.includes(id)} searching={searching} query={query}
         onFavorite={() => toggleFavorite(id)} onSearch={openSearch} onQuery={search} onClear={clearSearch} onCancel={closeSearch}
       />
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-[#eef2f6] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-[#eef2f6] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {searching ? (
           <section aria-label={`Search ${name}`} className="px-[18px] pt-[calc(var(--safe-area-top)+52px)]" onTouchMove={() => input.current?.blur()}>
             {text ? (
               <>
-                <p role="status" className="flex min-h-11 items-center px-0.5 text-[15px] text-slate-600"><span><b className="font-bold text-slate-900">{found.length}</b> {found.length === 1 ? "item" : "items"} for “{text}”</span></p>
+                <p role="status" className="flex min-h-11 items-center px-0.5 text-[15px] text-slate-600 dark:text-slate-300"><span><b className="font-bold text-slate-900 dark:text-slate-50">{found.length}</b> {found.length === 1 ? "item" : "items"} for “{text}”</span></p>
                 {found.length ? <ItemList rows={found} highlight={text} {...listProps} /> : (
                   <div className="px-6 pt-8 text-center">
                     <h3 className="text-xl font-bold [overflow-wrap:anywhere]">No items match “{text}”</h3>
-                    <p className="mt-1.5 text-base text-slate-600">Try another word, or build your own.</p>
+                    <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">Try another word, or build your own.</p>
                   </div>
                 )}
               </>
-            ) : <p className="px-0.5 pt-3 text-[15px] text-slate-600">Search sides, drinks and the High Protein Menu.</p>}
+            ) : <p className="px-0.5 pt-3 text-[15px] text-slate-600 dark:text-slate-300">Search sides, drinks and the High Protein Menu.</p>}
           </section>
         ) : (
           <>

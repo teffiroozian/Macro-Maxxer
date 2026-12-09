@@ -22,12 +22,12 @@ function SizeControl({ option, selectedVariantId, onSelectVariant }: { option: M
   const variants = option.variants ?? [];
   if (variants.length < 2 || option.hideVariantSelector || option.disableVariantSelector) return null;
   return (
-    <div role="radiogroup" aria-label={`${option.name} size`} className="flex rounded-xl bg-[#f1f5f9] p-[3px]">
+    <div role="radiogroup" aria-label={`${option.name} size`} className="flex rounded-xl bg-[#f1f5f9] p-[3px] dark:bg-surface-hover">
       {variants.map((variant) => {
         const selected = variant.id === selectedVariantId;
         return (
           <button key={variant.id} type="button" role="radio" aria-checked={selected} onClick={() => onSelectVariant(variant.id)}
-            className={`min-h-8 rounded-[9px] px-[11px] py-1.5 text-[12.5px] font-bold transition-[background-color,color,box-shadow] duration-200 motion-reduce:transition-none ${selected ? "bg-white text-slate-900 shadow-[0_1px_4px_rgba(15,23,42,0.14)]" : "text-slate-500"} focus-ring`}>
+            className={`min-h-8 rounded-[9px] px-[11px] py-1.5 text-[12.5px] font-bold transition-[background-color,color,box-shadow] duration-200 motion-reduce:transition-none ${selected ? "bg-white text-slate-900 shadow-[0_1px_4px_rgba(15,23,42,0.14)] dark:bg-surface-card dark:text-slate-50" : "text-slate-500 dark:text-slate-400"} focus-ring`}>
             {variant.label}
           </button>
         );
@@ -62,7 +62,7 @@ function ChoiceGroup({ title, options, selectedId, selectedVariantId, onSelect, 
         </div>
       ) : (
         <div className="flex min-h-8 items-center justify-between gap-3 px-5">
-          <h3 className="font-heading text-[15px] font-bold text-slate-900">{title}</h3>
+          <h3 className="font-heading text-[15px] font-bold text-slate-900 dark:text-slate-50">{title}</h3>
           {selected ? <SizeControl option={selected} selectedVariantId={selectedVariantId} onSelectVariant={onSelectVariant} /> : null}
         </div>
       )}

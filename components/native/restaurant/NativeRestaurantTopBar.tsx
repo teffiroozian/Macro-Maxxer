@@ -24,10 +24,10 @@ export default function NativeRestaurantTopBar({ barRef, scrolled, name, logo }:
     : "border border-white/[0.24] bg-[rgba(15,23,42,0.34)] text-white backdrop-blur-[12px]";
   return (
     <>
-      <div aria-hidden="true" className={`pointer-events-none fixed inset-x-0 top-0 z-[95] h-[var(--safe-area-top)] ${ease} ${scrolled ? "bg-white" : "bg-transparent"}`} />
+      <div aria-hidden="true" className={`pointer-events-none fixed inset-x-0 top-0 z-[95] h-[var(--safe-area-top)] ${ease} ${scrolled ? "bg-white dark:bg-surface-card" : "bg-transparent"}`} />
       <div
         ref={barRef}
-        className={`pointer-events-none fixed inset-x-0 top-[var(--safe-area-top)] z-[95] flex h-[52px] items-center gap-[10px] px-[14px] ${ease} ${scrolled ? "bg-white shadow-[0_1px_0_#e2e8f0]" : "bg-transparent shadow-[0_1px_0_transparent]"}`}
+        className={`pointer-events-none fixed inset-x-0 top-[var(--safe-area-top)] z-[95] flex h-[52px] items-center gap-[10px] px-[14px] ${ease} ${scrolled ? "bg-white shadow-[0_1px_0_#e2e8f0] dark:bg-surface-card" : "bg-transparent shadow-[0_1px_0_transparent]"}`}
       >
         <button type="button" onClick={back} aria-label="Back" className={`pointer-events-auto flex size-10 shrink-0 items-center justify-center rounded-full ${ease} ${circle} focus-ring`}>
           <svg width="10" height="17" viewBox="0 0 9 15" fill="none" aria-hidden="true"><path d="M7.5 1.5l-6 6 6 6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>

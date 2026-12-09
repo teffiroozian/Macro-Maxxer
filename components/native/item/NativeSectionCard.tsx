@@ -7,7 +7,7 @@ export const ringTransition = "transition-shadow duration-200 motion-reduce:tran
 
 export function Radio({ selected }: { selected: boolean }) {
   return (
-    <span aria-hidden="true" className={`flex size-[22px] shrink-0 items-center justify-center rounded-full border-2 bg-white ${ringTransition} ${selected ? "border-accent-strong" : "border-slate-300"}`}>
+    <span aria-hidden="true" className={`flex size-[22px] shrink-0 items-center justify-center rounded-full border-2 bg-white dark:bg-surface-card ${ringTransition} ${selected ? "border-accent-strong" : "border-slate-300"}`}>
       <span className={`size-2.5 rounded-full bg-accent-strong transition-opacity duration-200 motion-reduce:transition-none ${selected ? "opacity-100" : "opacity-0"}`} />
     </span>
   );
@@ -39,7 +39,7 @@ export default function NativeSectionCard({ step, title, aside, action, sub, chi
   const heading = (
     <>
       <span aria-hidden="true" className="font-heading text-[13px] font-bold text-slate-400">{String(step).padStart(2, "0")}</span>
-      <h2 className="text-lg font-bold tracking-[-0.01em] text-slate-900">{title}</h2>
+      <h2 className="text-lg font-bold tracking-[-0.01em] text-slate-900 dark:text-slate-50">{title}</h2>
     </>
   );
   // Stuck: the header is pinned and the card's top has scrolled past it. Then it covers the
@@ -59,10 +59,10 @@ export default function NativeSectionCard({ step, title, aside, action, sub, chi
   }, []);
   if (!collapsible) {
     return (
-      <section className="mt-2 flex flex-col gap-4 rounded-[28px] bg-white pb-6 pt-[22px]">
+      <section className="mt-2 flex flex-col gap-4 rounded-[28px] bg-white pb-6 pt-[22px] dark:bg-surface-card">
         <div className={`flex gap-[10px] px-5 ${action ? "items-center" : "items-baseline"}`}>
           {heading}
-          {aside ? <span className="ml-auto text-[12.5px] text-slate-500">{aside}</span> : null}
+          {aside ? <span className="ml-auto text-[12.5px] text-slate-500 dark:text-slate-400">{aside}</span> : null}
           {action}
         </div>
         {sub ? <div className="-mt-3 px-5 pl-[48px]">{sub}</div> : null}
@@ -87,12 +87,12 @@ export default function NativeSectionCard({ step, title, aside, action, sub, chi
     setOpen((v) => !v);
   };
   return (
-    <section ref={sectionRef} className={`mt-2 flex flex-col rounded-[28px] bg-white transition-[padding] duration-300 ease-out motion-reduce:transition-none ${open ? "pb-0" : "pb-[14px]"}`}>
+    <section ref={sectionRef} className={`mt-2 flex flex-col rounded-[28px] bg-white transition-[padding] duration-300 ease-out motion-reduce:transition-none dark:bg-surface-card ${open ? "pb-0" : "pb-[14px]"}`}>
       {/* The header sticks under the back button while its card scrolls by, so a long card can always be closed. */}
-      <div ref={headerRef} className={`sticky top-[calc(var(--safe-area-top)+52px)] z-10 flex min-h-8 items-center gap-2 bg-white px-5 pb-2 pt-[22px] ${stuck ? "shadow-[0_1px_0_#f1f5f9] before:pointer-events-none before:absolute before:inset-x-0 before:bottom-full before:h-[calc(var(--safe-area-top)+52px)] before:bg-white" : "rounded-t-[28px]"}`}>
+      <div ref={headerRef} className={`sticky top-[calc(var(--safe-area-top)+52px)] z-10 flex min-h-8 items-center gap-2 bg-white px-5 pb-2 pt-[22px] dark:bg-surface-card ${stuck ? "shadow-[0_1px_0_#f1f5f9] before:pointer-events-none before:absolute before:inset-x-0 before:bottom-full before:h-[calc(var(--safe-area-top)+52px)] before:bg-white" : "rounded-t-[28px]"}`}>
         <button type="button" aria-expanded={open} aria-controls={bodyId} onClick={toggle} className="flex min-h-8 flex-1 cursor-pointer items-center gap-[10px] text-left focus-ring">
           {heading}
-          {aside ? <span className="ml-auto text-[12.5px] text-slate-500">{aside}</span> : null}
+          {aside ? <span className="ml-auto text-[12.5px] text-slate-500 dark:text-slate-400">{aside}</span> : null}
         </button>
         {open ? action : null}
         {/* Same toggle as the title; kept out of the tab order so it isn't announced twice. */}

@@ -4,7 +4,7 @@ const seg = (active: boolean) => `flex size-[34px] items-center justify-center r
 
 export default function NativeLayoutToggle({ layout, onChange }: { layout: FullMenuLayout; onChange: (layout: FullMenuLayout) => void }) {
   return (
-    <div role="radiogroup" aria-label="Layout" className="flex rounded-full bg-slate-100 p-[3px]">
+    <div role="radiogroup" aria-label="Layout" className="flex rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">
       {(["rows", "grid"] as const).map((value) => (
         <button key={value} type="button" role="radio" aria-checked={layout === value} aria-label={value === "rows" ? "Rows" : "Grid"} onClick={() => onChange(value)} className="relative flex items-center justify-center focus-ring rounded-full before:absolute before:-inset-[5px] before:content-['']">
           <span className={seg(layout === value)}>

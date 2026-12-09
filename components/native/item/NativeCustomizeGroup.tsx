@@ -26,7 +26,7 @@ const noneKind = (name: string) => (/^(no\b|none$)/i.test(name.trim()) ? (/meat|
 
 function RowArt({ name, image }: { name: string; image?: string }) {
   const none = noneKind(name);
-  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-[#f1f5f9]"><NativeNoneArt kind={none} size={36} /></span>;
+  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-[#f1f5f9] dark:bg-surface-hover"><NativeNoneArt kind={none} size={36} /></span>;
   return <NativeImageWell src={image} className="size-12 shrink-0 rounded-[14px] p-1" />;
 }
 
@@ -35,7 +35,7 @@ function RowBody({ row }: { row: CustomizeRow }) {
     <>
       <RowArt name={row.name} image={row.image} />
       <span className="flex min-w-0 flex-1 flex-col gap-2 text-left">
-        <span className="text-[14.5px] font-bold text-slate-900">{row.name}</span>
+        <span className="text-[14.5px] font-bold text-slate-900 dark:text-slate-50">{row.name}</span>
         <NativeMacroLine macros={row.macros} align="start" />
       </span>
     </>
@@ -149,12 +149,12 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
   const openTab = (id: string) => { setActiveId(id); document.getElementById(`customize-tab-${id}`)?.scrollIntoView({ block: "nearest", inline: "nearest" }); };
   return (
     <div className="flex flex-col">
-      <div role="tablist" aria-label="Customize groups" className="flex gap-5 overflow-x-auto border-b border-slate-200 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div role="tablist" aria-label="Customize groups" className="flex gap-5 overflow-x-auto border-b border-slate-200 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:border-divider">
         {tabs.map((tab) => {
           const on = tab.id === active.id;
           return (
             <button key={tab.id} id={`customize-tab-${tab.id}`} type="button" role="tab" aria-selected={on} onClick={() => setActiveId(tab.id)}
-              className={`relative flex h-11 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap font-heading text-[15px] focus-ring ${on ? "font-bold text-slate-900" : "font-semibold text-slate-500"}`}>
+              className={`relative flex h-11 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap font-heading text-[15px] focus-ring ${on ? "font-bold text-slate-900 dark:text-slate-50" : "font-semibold text-slate-500 dark:text-slate-400"}`}>
               {tab.title}
               {tab.changed ? <span aria-label="changed" className="size-1.5 rounded-full bg-[#2f7a5a]" /> : null}
               {on ? <span aria-hidden="true" className="absolute inset-x-0 -bottom-px h-[2.5px] rounded-full bg-[#2f7a5a]" /> : null}
@@ -172,7 +172,7 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
               return (
                 <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>
                   <RowArt name={entry.part.name} image={entry.part.image} />
-                  <span className="min-w-0 flex-1 text-left text-[14.5px] font-bold text-slate-900">{entry.part.name}</span>
+                  <span className="min-w-0 flex-1 text-left text-[14.5px] font-bold text-slate-900 dark:text-slate-50">{entry.part.name}</span>
                 </div>
               );
             }

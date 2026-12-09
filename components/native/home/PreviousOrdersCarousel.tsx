@@ -70,7 +70,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   return (
     <section className="native-home-reveal mt-5">
       <div className="flex h-11 items-center justify-between px-0.5">
-        <h2 className="text-xl font-bold text-slate-900">Previous orders</h2>
+        <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Previous orders</h2>
         {orders.length > SHOWN ? <button type="button" onClick={seeAll} className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</button> : null}
       </div>
       <div className="flex flex-col gap-2" aria-label="Previous orders">
@@ -79,14 +79,14 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
           const logo = ids.length === 1 ? restaurants.find((r) => r.id === ids[0])?.logo : undefined;
           const photos = orderPhotos(order.items);
           return (
-            <button key={order.id} type="button" onClick={() => setViewing(order)} aria-label={`View ${orderPlaceName(order.items, restaurants)} order from ${formatOrderDate(order.placedAt)}`} className="w-full cursor-pointer rounded-[22px] border border-black/8 bg-white px-3.5 pb-3.5 pt-3 text-left shadow-elev-2 active:scale-[.98] motion-reduce:active:scale-100 focus-ring">
+            <button key={order.id} type="button" onClick={() => setViewing(order)} aria-label={`View ${orderPlaceName(order.items, restaurants)} order from ${formatOrderDate(order.placedAt)}`} className="w-full cursor-pointer rounded-[22px] border border-black/8 bg-white px-3.5 pb-3.5 pt-3 text-left shadow-elev-2 active:scale-[.98] motion-reduce:active:scale-100 focus-ring dark:border-hairline dark:bg-surface-card">
               <span className="flex h-7 items-center gap-2">
                 {logo ? <NativeRestaurantLogo src={logo} size={26} /> : null}
                 <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{orderPlaceName(order.items, restaurants)}</span>
-                <span className="shrink-0 text-[13px] text-slate-500">{formatOrderDate(order.placedAt)}</span>
+                <span className="shrink-0 text-[13px] text-slate-500 dark:text-slate-400">{formatOrderDate(order.placedAt)}</span>
               </span>
               <span className="mt-2 flex items-center gap-3">
-                <span className="line-clamp-2 min-w-0 flex-1 text-[13.5px] font-medium leading-[18px] text-slate-500">{orderItemNames(order.items)}</span>
+                <span className="line-clamp-2 min-w-0 flex-1 text-[13.5px] font-medium leading-[18px] text-slate-500 dark:text-slate-400">{orderItemNames(order.items)}</span>
                 {photos.length ? (
                   <span className="flex shrink-0" aria-hidden="true">
                     {photos.map((item, index) => (

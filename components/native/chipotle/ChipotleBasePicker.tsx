@@ -59,7 +59,7 @@ function StartsAt({ macros, label = "Starts at", note }: { macros: CoreMacros | 
     <span aria-hidden="true" className="mt-2 flex flex-col gap-2 rounded-[14px] bg-slate-50 px-2.5 py-2.5 dark:bg-surface-hover">
       {macros ? (
         <>
-          <span className="flex items-baseline justify-between text-[11px] font-bold text-slate-500">
+          <span className="flex items-baseline justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400">
             {label}
             <span className={`font-heading text-[17px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{Math.round(macros.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
           </span>
@@ -69,8 +69,8 @@ function StartsAt({ macros, label = "Starts at", note }: { macros: CoreMacros | 
             <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.totalFat.valueClassName}`}>{g(macros.totalFat)}</span><span className={small}>Fat</span></span>
           </span>
         </>
-      ) : <span className="text-[11px] font-bold text-slate-500">Varies by build</span>}
-      {note ? <span className="block text-[10.5px] leading-[14px] text-slate-500">{note}</span> : null}
+      ) : <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">Varies by build</span>}
+      {note ? <span className="block text-[10.5px] leading-[14px] text-slate-500 dark:text-slate-400">{note}</span> : null}
     </span>
   );
 }

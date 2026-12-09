@@ -26,8 +26,8 @@ export default function NativeRankMenu({ metrics, selected, top, left, onSelect,
   const option = (m: { key: FullMenuMetric; label: string }) => {
     const on = m.key === selected;
     return (
-      <button key={m.key} type="button" role="option" aria-selected={on} onClick={() => (on ? onClose() : onSelect(m.key))} className={`flex min-h-11 items-center gap-[10px] rounded-[10px] px-3 text-left text-[15px] text-slate-900 focus-ring ${on ? "bg-slate-100 font-semibold" : "font-medium"}`}>
-        <span className="text-slate-500">{METRIC_ICONS[m.key]()}</span>
+      <button key={m.key} type="button" role="option" aria-selected={on} onClick={() => (on ? onClose() : onSelect(m.key))} className={`flex min-h-11 items-center gap-[10px] rounded-[10px] px-3 text-left text-[15px] text-slate-900 focus-ring dark:text-slate-50 ${on ? "bg-slate-100 font-semibold dark:bg-surface-hover" : "font-medium"}`}>
+        <span className="text-slate-500 dark:text-slate-400">{METRIC_ICONS[m.key]()}</span>
         <span className="flex-1">{m.label}</span>
         {on ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#047857" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> : null}
       </button>
@@ -38,9 +38,9 @@ export default function NativeRankMenu({ metrics, selected, top, left, onSelect,
   return (
     <>
       <div className="fixed inset-0 z-[96]" onClick={onClose} aria-hidden="true" />
-      <div role="listbox" aria-label="Rank by" style={{ top, left }} className={`fixed z-[97] flex w-60 origin-top-left flex-col gap-0.5 rounded-2xl border border-black/[0.06] bg-white p-1.5 shadow-elev-3 transition-[opacity,transform] duration-150 ease-out motion-reduce:scale-100 ${shown ? "scale-100 opacity-100" : "scale-95 opacity-0"}`}>
+      <div role="listbox" aria-label="Rank by" style={{ top, left }} className={`fixed z-[97] flex w-60 origin-top-left flex-col gap-0.5 rounded-2xl border border-black/[0.06] bg-white p-1.5 shadow-elev-3 transition-[opacity,transform] duration-150 ease-out motion-reduce:scale-100 dark:bg-surface-card ${shown ? "scale-100 opacity-100" : "scale-95 opacity-0"}`}>
         {first.map(option)}
-        {rest.length ? <div className="mx-3 my-1.5 h-px bg-slate-200" role="separator" /> : null}
+        {rest.length ? <div className="mx-3 my-1.5 h-px bg-slate-200 dark:bg-divider" role="separator" /> : null}
         {rest.map(option)}
       </div>
     </>

@@ -36,17 +36,17 @@ export default function NativeMealBreakdownCard({ items, totals, onPreviewItem }
   const segments = [["Protein", "protein", "#c2410c"], ["Carbs", "carbs", "#ca8a04"], ["Fat", "totalFat", "#2563eb"]] as const;
 
   return (
-    <div className="rounded-2xl border border-black/10 bg-white p-[18px]">
-      <h3 className="text-[22px] font-bold text-slate-900">Meal Breakdown</h3>
-      <p className="mt-4 text-[13px] text-slate-500">Items</p>
+    <div className="rounded-2xl border border-black/10 bg-white p-[18px] dark:bg-surface-card">
+      <h3 className="text-[22px] font-bold text-slate-900 dark:text-slate-50">Meal Breakdown</h3>
+      <p className="mt-4 text-[13px] text-slate-500 dark:text-slate-400">Items</p>
       <ul className="mt-2 grid gap-2">
         {items.map((item) => (
           <li key={item.id}>
             <button type="button" onClick={() => onPreviewItem(item)} className="flex w-full items-center gap-3 rounded-xl border border-black/10 px-3 py-2 text-left focus-ring">
               <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} fallbackClassName="object-contain p-1" containerClassName="size-10 shrink-0 overflow-hidden rounded-lg border border-black/10 bg-slate-50" />
               <span className="min-w-0 flex-1">
-                <span className="block truncate text-sm font-medium text-slate-900">{formatCartItemName(item)}</span>
-                <span className="block truncate text-xs text-slate-500">{summarizeItem(item) || "Standard"}</span>
+                <span className="block truncate text-sm font-medium text-slate-900 dark:text-slate-50">{formatCartItemName(item)}</span>
+                <span className="block truncate text-xs text-slate-500 dark:text-slate-400">{summarizeItem(item) || "Standard"}</span>
               </span>
               {item.quantity > 1 ? <span className="rounded-md bg-black/5 px-1.5 py-0.5 text-[10px] font-semibold tracking-[0.02em] text-black/60">×{item.quantity}</span> : null}
             </button>
@@ -56,7 +56,7 @@ export default function NativeMealBreakdownCard({ items, totals, onPreviewItem }
 
       {typeof score === "number" && tier && style ? (
         <button type="button" onClick={() => setScoreOpen(true)} aria-haspopup="dialog" className={`mt-3 block w-full pt-2 text-left ${divider} focus-ring`}>
-          <span className="flex items-center justify-between py-[14px] pb-2 text-[13px] text-slate-500">Protein Score {chevron}</span>
+          <span className="flex items-center justify-between py-[14px] pb-2 text-[13px] text-slate-500 dark:text-slate-400">Protein Score {chevron}</span>
           <span className={`inline-flex items-center gap-1.5 rounded-full py-1 pl-1 pr-[10px] text-xs ${style.chip}`}>
             <span className={`flex size-4 items-center justify-center rounded-full ${style.iconWrap} ${style.icon}`}>
               <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" /></svg>
@@ -68,8 +68,8 @@ export default function NativeMealBreakdownCard({ items, totals, onPreviewItem }
       ) : null}
 
       <button type="button" onClick={() => setSplitOpen(true)} aria-haspopup="dialog" className={`mt-3 block w-full pt-2 text-left ${divider} focus-ring`}>
-        <span className="flex items-center justify-between pt-[14px] text-[13px] text-slate-500">Macro Split {chevron}</span>
-        <span className="mt-2 flex h-12 gap-1.5 rounded-xl border border-black/10 bg-[#f1f5f9] p-1.5" aria-label="Macro split">
+        <span className="flex items-center justify-between pt-[14px] text-[13px] text-slate-500 dark:text-slate-400">Macro Split {chevron}</span>
+        <span className="mt-2 flex h-12 gap-1.5 rounded-xl border border-black/10 bg-[#f1f5f9] p-1.5 dark:bg-surface-hover" aria-label="Macro split">
           {segments.map(([label, key, color]) => (
             <span key={key} className="flex items-center justify-center overflow-hidden whitespace-nowrap rounded-lg text-[11px] font-semibold text-white" style={{ width: `${widths[key]}%`, background: color }}>
               {label} {formatWhole(totals[key], "g")}

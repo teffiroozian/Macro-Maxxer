@@ -28,13 +28,13 @@ export default function RecentlyViewedCarousel({ entries, index }: {
         <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="aspect-[1.2] overflow-hidden rounded-[14px] bg-slate-100"/>
         <div className="px-1 pt-2.5">
         <h3 className="truncate text-sm font-bold">{item.name}</h3>
-        <div className="mt-0.5 flex items-center gap-[5px] text-xs text-slate-500">
+        <div className="mt-0.5 flex items-center gap-[5px] text-xs text-slate-500 dark:text-slate-400">
         <RestaurantLogoBadge src={item.restaurant.logo} alt="" ring={false} fit="cover" className="!size-3.5"/>
         <span className="truncate">{item.restaurant.name}</span>
         </div>
         </div>
-        <div className="mt-3 grid grid-cols-2 gap-x-2 gap-y-2.5 rounded-[14px] bg-slate-50 p-2.5">{macros.map(([key, label]) => <div key={key}>
-            <div className="flex items-center gap-1 text-[10px] font-semibold text-slate-500">
+        <div className="mt-3 grid grid-cols-2 gap-x-2 gap-y-2.5 rounded-[14px] bg-slate-50 p-2.5 dark:bg-app-background">{macros.map(([key, label]) => <div key={key}>
+            <div className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400">
             <span className={`size-[5px] rounded-full ${macroColorTokens[key].segmentClassName}`}/>{label}</div>
             <p className={`mt-[3px] font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{Math.round(item.nutrition[key] ?? 0).toLocaleString("en-US")}{key === "calories" ? "" : "g"}</p>
             </div>)}</div>

@@ -376,7 +376,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   const closeFacts = () => { setFactsOpen(false); window.setTimeout(() => factsTrigger.current?.focus({ preventScroll: true }), 0); };
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#eef2f6]">
+    <div className="relative h-full w-full overflow-hidden bg-[#eef2f6] dark:bg-app-background">
       <NativeItemTopBar onBack={p.onBack} title={title} image={p.image} presentation={item.imagePresentation} condensed={topBar.condensed} />
       <div onScroll={topBar.onScroll} className="h-full overflow-y-auto overscroll-contain pb-[calc(178px+var(--safe-area-bottom))]">
         <NativeItemHero

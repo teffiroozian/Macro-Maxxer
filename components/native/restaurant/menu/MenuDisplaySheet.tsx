@@ -61,7 +61,7 @@ export default function MenuDisplaySheet({ layout, mode, filters, onLayout, onCh
                 <span className="mt-0.5 block text-sm leading-[18px] text-slate-500 dark:text-slate-400">{text}</span>
               </span>
               <span aria-hidden="true" className={`relative h-[30px] w-[50px] shrink-0 rounded-full transition-colors duration-150 motion-reduce:transition-none ${on ? "bg-accent-strong dark:bg-accent" : "bg-slate-300 dark:bg-control"}`}>
-                <span className={`absolute left-0.5 top-0.5 size-[26px] rounded-full bg-white shadow-[0_1px_3px_rgba(15,23,42,0.25)] transition-transform duration-150 motion-reduce:transition-none ${on ? "translate-x-5" : ""}`} />
+                <span className={`absolute left-0.5 top-0.5 size-[26px] rounded-full bg-white shadow-[0_1px_3px_rgba(15,23,42,0.25)] transition-transform duration-150 motion-reduce:transition-none dark:bg-surface-card ${on ? "translate-x-5" : ""}`} />
               </span>
             </button>
           );

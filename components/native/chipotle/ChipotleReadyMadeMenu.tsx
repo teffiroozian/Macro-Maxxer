@@ -209,7 +209,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
                 highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" rowTrailing={linkSwitch} />
             ) : (
               <div className="flex h-11 items-center justify-between gap-3 px-0.5">
-                <h3 className="flex items-center gap-2 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500">{group.rows.length}</span></h3>
+                <h3 className="flex items-center gap-2 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{group.rows.length}</span></h3>
                 {linkSwitch}
               </div>
             )
@@ -240,7 +240,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
       {result.rows.length ? null : (
         <div className="px-10 pt-8 text-center">
           <h3 className="text-xl font-bold">{hasCategories(view.filters) ? "No items match" : "No categories selected"}</h3>
-          <p className="mt-1.5 text-base text-slate-600">{hasCategories(view.filters) ? "Loosen a filter to see more of this menu." : "Choose at least one category."}</p>
+          <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">{hasCategories(view.filters) ? "Loosen a filter to see more of this menu." : "Choose at least one category."}</p>
           <button type="button" onClick={() => (hasCategories(view.filters) ? setFilters(clearNutrition(view.filters)) : reset())} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{hasCategories(view.filters) ? "Reset filters" : "Show everything"}</button>
         </div>
       )}
@@ -257,7 +257,7 @@ function SizesLinked({ on, onToggle }: { on: boolean; onToggle: () => void }) {
       className="flex min-h-8 shrink-0 cursor-pointer items-center gap-[7px] text-[12.5px] font-semibold text-slate-500 focus-ring dark:text-slate-400">
       Sizes linked
       <span aria-hidden="true" className={`relative h-[18px] w-[30px] shrink-0 rounded-full transition-colors duration-200 motion-reduce:transition-none ${on ? "bg-accent-strong" : "bg-slate-300 dark:bg-control"}`}>
-        <span className={`absolute top-0.5 size-3.5 rounded-full bg-white shadow-[0_1px_2px_rgba(15,23,42,0.25)] transition-[left] duration-200 motion-reduce:transition-none ${on ? "left-[14px]" : "left-0.5"}`} />
+        <span className={`absolute top-0.5 size-3.5 rounded-full bg-white shadow-[0_1px_2px_rgba(15,23,42,0.25)] transition-[left] duration-200 motion-reduce:transition-none dark:bg-surface-card ${on ? "left-[14px]" : "left-0.5"}`} />
       </span>
     </button>
   );

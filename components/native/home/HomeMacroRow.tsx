@@ -17,7 +17,7 @@ export default function HomeMacroRow({ totals, large = false, approximate = fals
           <p className={`font-heading truncate font-bold leading-tight tracking-[-0.02em] tabular-nums ${large ? "text-[17px]" : "text-[15px]"} ${macroColorTokens[key].valueClassName}`}>
             {key === "calories" && approximate ? "~" : ""}{formatWhole(totals[key], key === "calories" ? "" : "g")}
           </p>
-          <p className="mt-0.5 text-xs text-slate-500">{label}</p>
+          <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{label}</p>
         </div>
       ))}
     </div>

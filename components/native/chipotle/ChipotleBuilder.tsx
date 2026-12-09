@@ -111,8 +111,8 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
 
   return (
     <>
-      <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50" />
-      <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900">
+      <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
+      <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <button type="button" onClick={onBack} aria-label="Back to bases" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
         <div className="flex min-w-0 flex-1 items-center gap-[9px]">
           <NativeRestaurantLogo src={logo} size={32} />
@@ -121,14 +121,14 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
         <button type="button" onClick={() => setConfirmClear(true)} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
       </header>
 
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {nav.length > 1 ? (
           <nav ref={navRef} aria-label="Ingredient categories" className="sticky z-[calc(var(--z-sticky)-1)] bg-linear-to-b from-slate-50 from-75% to-slate-50/0 px-3.5 pb-3 pt-1" style={{ top: `calc(var(--safe-area-top) + ${BAR}px)` }}>
-            <div className="flex gap-1 overflow-x-auto rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div className="flex gap-1 overflow-x-auto rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:bg-surface-card">
               {nav.map((entry) => {
                 const on = entry.id === active;
                 return (
-                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100"}`}>
+                  <button key={entry.id} type="button" data-nav={entry.id} aria-current={on ? "true" : undefined} onClick={() => jump(entry.id)} className={`flex h-[38px] min-w-[70px] flex-auto shrink-0 cursor-pointer items-center justify-center gap-[5px] whitespace-nowrap rounded-full px-4 text-sm font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 active:bg-slate-100 dark:text-slate-200 dark:active:bg-surface-hover"}`}>
                     {(() => { const Icon = navIcon(entry.id); return <Icon size={16} strokeWidth={2.1} aria-hidden="true" />; })()}{entry.label}
                   </button>
                 );
@@ -198,14 +198,14 @@ function Heading({ id, title, hint, level = 2 }: { id?: string; title: string; h
   return (
     <div className="flex items-baseline gap-3 px-1 pb-2.5 pt-[18px]">
       <Tag id={id} className={`flex-1 font-bold ${level === 2 ? "text-xl" : "text-lg"}`}>{title}</Tag>
-      {hint ? <span className="text-sm font-semibold text-slate-500">{hint}</span> : null}
+      {hint ? <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">{hint}</span> : null}
     </div>
   );
 }
 
 function ChoiceCard({ on, onSelect, label, children }: { on: boolean; onSelect: () => void; label: string; children: ReactNode }) {
   return (
-    <button type="button" role="radio" aria-checked={on} onClick={onSelect} className={`relative flex h-[104px] w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-[20px] bg-white focus-ring ${pressable} ${on ? "border border-transparent shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : card}`}>
+    <button type="button" role="radio" aria-checked={on} onClick={onSelect} className={`relative flex h-[104px] w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-[20px] bg-white focus-ring dark:bg-surface-card ${pressable} ${on ? "border border-transparent shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : card}`}>
       {on ? <span className="absolute right-2 top-2 flex size-[22px] items-center justify-center rounded-full bg-accent-strong text-white"><Check size={13} strokeWidth={3.4} aria-hidden="true" /></span> : null}
       {children}
       <span className="font-heading text-sm font-bold tracking-[-0.02em]">{label}</span>
@@ -254,7 +254,7 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
           <MenuMacros nutrition={nutrition} className="mt-1.5" />
         </span>
         {locked ? (
-          <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
+          <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
         ) : on ? (
           <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white"><Check size={15} strokeWidth={3.2} /></span>
         ) : (
@@ -262,16 +262,16 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
         )}
       </button>
       {control ? (
-        <div role="radiogroup" aria-label={`${item.name} portion`} className="native-grow-in mx-2 mb-2 flex gap-0.5 rounded-[14px] bg-slate-100 p-[3px]">
+        <div role="radiogroup" aria-label={`${item.name} portion`} className="native-grow-in mx-2 mb-2 flex gap-0.5 rounded-[14px] bg-slate-100 p-[3px] dark:bg-surface-hover">
           {control.options.map((option) => {
             const chosen = option.id === control.selected;
             return (
-              <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={control.disabled} onClick={() => build.setPortion(item, option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[11px] text-[13px] font-bold disabled:cursor-default focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)]" : "text-slate-600"} ${control.disabled ? "opacity-60" : ""}`}>{option.label}</button>
+              <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={control.disabled} onClick={() => build.setPortion(item, option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[11px] text-[13px] font-bold disabled:cursor-default focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card" : "text-slate-600 dark:text-slate-300"} ${control.disabled ? "opacity-60" : ""}`}>{option.label}</button>
             );
           })}
         </div>
       ) : null}
-      {control?.disabled ? <p className="-mt-1 px-4 pb-2.5 text-xs font-semibold text-slate-500">Half portion each when you pick two</p> : null}
+      {control?.disabled ? <p className="-mt-1 px-4 pb-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400">Half portion each when you pick two</p> : null}
     </div>
   );
 }
@@ -286,11 +286,11 @@ function ClearConfirm({ onCancel, onClear }: { onCancel: () => void; onClear: ()
   }, [onCancel]);
   return (
     <div className="fixed inset-0 z-[var(--z-dialog)] flex items-center justify-center bg-slate-900/40 px-8" onClick={onCancel}>
-      <div role="alertdialog" aria-modal="true" aria-labelledby="clear-build-title" aria-describedby="clear-build-detail" onClick={(event) => event.stopPropagation()} className="w-full max-w-[300px] rounded-3xl bg-white p-5 text-center shadow-[0_20px_40px_-12px_rgb(15_23_42/0.35)]">
-        <h2 id="clear-build-title" className="text-[17px] font-bold text-slate-900">Clear your selections?</h2>
-        <p id="clear-build-detail" className="mt-1.5 text-sm text-slate-500">This removes everything you&apos;ve picked so far.</p>
+      <div role="alertdialog" aria-modal="true" aria-labelledby="clear-build-title" aria-describedby="clear-build-detail" onClick={(event) => event.stopPropagation()} className="w-full max-w-[300px] rounded-3xl bg-white p-5 text-center shadow-[0_20px_40px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
+        <h2 id="clear-build-title" className="text-[17px] font-bold text-slate-900 dark:text-slate-50">Clear your selections?</h2>
+        <p id="clear-build-detail" className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">This removes everything you&apos;ve picked so far.</p>
         <div className="mt-5 grid grid-cols-2 gap-2.5">
-          <button ref={cancelRef} type="button" onClick={onCancel} className="h-11 cursor-pointer rounded-full bg-slate-100 text-[15px] font-semibold text-slate-700 active:bg-slate-200 focus-ring">Cancel</button>
+          <button ref={cancelRef} type="button" onClick={onCancel} className="h-11 cursor-pointer rounded-full bg-slate-100 text-[15px] font-semibold text-slate-700 active:bg-slate-200 focus-ring dark:bg-surface-hover dark:text-slate-200">Cancel</button>
           <button type="button" onClick={onClear} className="h-11 cursor-pointer rounded-full bg-red-600 text-[15px] font-semibold text-white active:bg-red-700 focus-ring">Clear</button>
         </div>
       </div>

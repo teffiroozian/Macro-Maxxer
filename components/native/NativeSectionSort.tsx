@@ -17,10 +17,10 @@ export function NativeSortRow<V extends string>({ title, value, options, onChang
   const current = label ?? options.find((o) => o.value === value)?.label;
   return (
     <div className={`relative flex items-center gap-1.5 ${className}`}>
-      <span className="text-[13px] text-slate-500">Sort</span>
+      <span className="text-[13px] text-slate-500 dark:text-slate-400">Sort</span>
       <button type="button" aria-haspopup="listbox" aria-expanded={menu} aria-label={`Sort ${title}, ${current}`} onClick={() => toggle(!menu)}
         className="flex h-8 cursor-pointer items-center gap-1 text-[13px] font-semibold text-slate-900 underline decoration-slate-300 underline-offset-[3px] focus-ring dark:text-slate-50">
-        {current}<ChevronDown size={11} strokeWidth={3} className="text-slate-500" aria-hidden="true" />
+        {current}<ChevronDown size={11} strokeWidth={3} className="text-slate-500 dark:text-slate-400" aria-hidden="true" />
       </button>
       {menu ? (
         <>
@@ -33,7 +33,7 @@ export function NativeSortRow<V extends string>({ title, value, options, onChang
                   className="flex h-11 w-full cursor-pointer items-center gap-2.5 border-t border-slate-100 text-left first:border-t-0 focus-ring dark:border-divider">
                   <Icon size={18} strokeWidth={on ? 2.4 : 2.1} className={`shrink-0 ${on ? "text-accent-strong" : "text-slate-500 dark:text-slate-400"}`} aria-hidden="true" />
                   <span className={`min-w-0 flex-1 truncate text-[14px] ${on ? "font-bold text-slate-900 dark:text-slate-50" : "font-medium text-slate-700 dark:text-slate-200"}`}>{optionLabel}</span>
-                  <span aria-hidden="true" className={`size-[18px] shrink-0 rounded-full ${on ? "border-[6px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
+                  <span aria-hidden="true" className={`size-[18px] shrink-0 rounded-full ${on ? "border-[6px] border-accent-strong bg-white dark:border-accent dark:bg-surface-card" : "border-2 border-control bg-surface-card"}`} />
                 </button>
               );
             })}
@@ -62,7 +62,7 @@ export function NativeSectionSort<V extends string>({ title, count, open, onTogg
           <button type="button" aria-expanded={open} aria-label={`${title}${count !== undefined ? `, ${count}` : ""}. Sort: ${label ?? options.find((o) => o.value === value)?.label}`} onClick={onToggle}
             className="flex min-h-8 cursor-pointer items-center gap-2 text-left focus-ring">
             <span>{title}</span>
-            {count !== undefined ? <span className="text-[15px] font-normal text-slate-500">{count}</span> : null}
+            {count !== undefined ? <span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{count}</span> : null}
             <span className={`-ml-0.5 flex size-6 items-center justify-center ${highlighted ? "text-accent-strong" : "text-slate-400"}`}>
               {open ? <ChevronUp size={15} strokeWidth={3} aria-hidden="true" /> : <ChevronDown size={15} strokeWidth={3} aria-hidden="true" />}
             </span>

@@ -28,7 +28,7 @@ const plural = (n: number, word: string) => `${n} ${word.toLowerCase()}${n === 1
 function StepButton({ kind, label, disabled, onClick }: { kind: "add" | "remove"; label: string; disabled?: boolean; onClick: () => void }) {
   return (
     <button type="button" aria-label={label} disabled={disabled} onClick={onClick}
-      className={`flex size-9 items-center justify-center rounded-full disabled:opacity-35 focus-ring ${kind === "add" ? "bg-accent-strong text-white" : "bg-white text-slate-700 shadow-[0_0_0_1.5px_#e2e8f0]"}`}>
+      className={`flex size-9 items-center justify-center rounded-full disabled:opacity-35 focus-ring ${kind === "add" ? "bg-accent-strong text-white" : "bg-white text-slate-700 shadow-[0_0_0_1.5px_#e2e8f0] dark:bg-surface-card dark:text-slate-200"}`}>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
         {kind === "add" ? <path d="M12 5v14M5 12h14" /> : <path d="M5 12h14" />}
       </svg>
@@ -47,10 +47,10 @@ function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; se
       {visible.map((option) => {
         const count = picks[option.id] ?? 0;
         return (
-          <div key={option.id} className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING}`}>
+          <div key={option.id} className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING}`}>
             <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className="size-12 flex-none rounded-xl p-1" />
             <span className="flex min-w-0 flex-1 flex-col gap-2">
-              <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{option.item.name}</span>
+              <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
               <NativeMacroLine macros={toMacros(option.nutrition)} align="start" />
             </span>
             <span className="flex flex-none items-center gap-0.5">
@@ -76,12 +76,12 @@ function FixedRow({ slot }: { slot: ResolvedBundleSlot }) {
   const quantity = slot.quantity ?? 1;
   return (
     <div className="flex flex-col gap-3 px-5">
-      <div className={`flex items-center gap-3 rounded-[18px] bg-white p-[10px] ${CARD_RING}`}>
+      <div className={`flex items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${CARD_RING}`}>
         <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-[#e5f2ec] px-2 font-heading text-[15px] font-bold text-accent-strong">{quantity}×</span>
         <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className="size-14 flex-none rounded-xl p-1" />
         <span className="flex min-w-0 flex-1 flex-col gap-1">
-          <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{option.item.name}</span>
-          <span className="text-xs text-slate-500">{formatMacro("calories", option.nutrition.calories)} cal each</span>
+          <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
+          <span className="text-xs text-slate-500 dark:text-slate-400">{formatMacro("calories", option.nutrition.calories)} cal each</span>
         </span>
       </div>
       {quantity > 1 ? <div className="px-1"><NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), quantity)} /></div> : null}
@@ -96,16 +96,16 @@ function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; s
   const selected = slot.resolved.find((o) => o.id === selectedId);
   return (
     <div className="flex flex-col gap-3 px-5">
-      <p className="text-[12.5px] text-slate-500">One pick sets all {quantity}.</p>
+      <p className="text-[12.5px] text-slate-500 dark:text-slate-400">One pick sets all {quantity}.</p>
       <div role="radiogroup" aria-label={slot.label} className="flex flex-col gap-2">
         {slot.resolved.map((option) => {
           const isSelected = option.id === selectedId;
           return (
             <button key={option.id} type="button" role="radio" aria-checked={isSelected} onClick={() => onSelect(option.id)}
-              className={`flex min-h-16 w-full items-center gap-3 rounded-[18px] bg-white p-[10px] text-left ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+              className={`flex min-h-16 w-full items-center gap-3 rounded-[18px] bg-white p-[10px] text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
               <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-[#e5f2ec] px-2 font-heading text-[15px] font-bold text-accent-strong">{quantity}×</span>
               <span className="flex min-w-0 flex-1 flex-col gap-2">
-                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{optionLabel(option)}</span>
+                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{optionLabel(option)}</span>
                 <NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), quantity)} align="start" />
               </span>
               <Radio selected={isSelected} />
@@ -114,8 +114,8 @@ function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; s
         })}
       </div>
       {selected ? (
-        <div className="flex flex-col gap-2 rounded-2xl bg-[#f8fafc] p-3">
-          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-slate-500">Group total · {quantity} {selected.item.name}</p>
+        <div className="flex flex-col gap-2 rounded-2xl bg-[#f8fafc] p-3 dark:bg-app-background">
+          <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">Group total · {quantity} {selected.item.name}</p>
           <NativeMacroLine macros={scaleMacros(toMacros(selected.nutrition), quantity)} />
         </div>
       ) : null}
@@ -140,21 +140,21 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
         const shown = picked ?? group[0];
         const hasVersions = group.length > 1;
         return (
-          <div key={shown.groupId} className={`flex flex-col gap-2 rounded-[18px] bg-white p-[10px] ${ringTransition} ${picked ? CARD_RING_SELECTED : CARD_RING}`}>
+          <div key={shown.groupId} className={`flex flex-col gap-2 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${picked ? CARD_RING_SELECTED : CARD_RING}`}>
             <button type="button" role="radio" aria-checked={Boolean(picked)} onClick={() => onSelect(shown.id)} className="flex min-h-14 w-full items-center gap-3 text-left focus-ring">
               <NativeImageWell src={shown.item.image} presentation={shown.item.imagePresentation} className="size-14 flex-none rounded-xl p-1.5" />
               <span className="flex min-w-0 flex-1 flex-col gap-2">
-                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900">{shown.item.name}</span>
+                <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{shown.item.name}</span>
                 <NativeMacroLine macros={toMacros(shown.nutrition)} align="start" />
               </span>
               <Radio selected={Boolean(picked)} />
             </button>
-            {hasVersions && !picked ? <p className="pl-[68px] text-xs text-slate-500">{group.map((o) => o.variantLabel).join(", ")}</p> : null}
+            {hasVersions && !picked ? <p className="pl-[68px] text-xs text-slate-500 dark:text-slate-400">{group.map((o) => o.variantLabel).join(", ")}</p> : null}
             {hasVersions && picked ? (
-              <div className="rounded-2xl bg-[#f8fafc] px-2 pb-1.5 pt-3">
+              <div className="rounded-2xl bg-[#f8fafc] px-2 pb-1.5 pt-3 dark:bg-app-background">
                 <table className="w-full border-collapse text-[12.5px] tabular-nums">
                   <thead>
-                    <tr className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-500">
+                    <tr className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">
                       <th scope="col" className="px-1.5 pb-2 text-left">Version</th>
                       <th scope="col" className="px-1.5 pb-2 text-right">Cal</th>
                       <th scope="col" className="px-1.5 pb-2 text-right">Protein</th>
@@ -168,13 +168,13 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
                       const cell = `h-11 border-t border-[#eef2f6] px-1.5 text-right ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
                       return (
                         <tr key={option.id} onClick={() => onSelect(option.id)} className="cursor-pointer">
-                          <td className={`${cell} rounded-l-[10px] text-left text-slate-700`}>
+                          <td className={`${cell} rounded-l-[10px] text-left text-slate-700 dark:text-slate-200`}>
                             <label className="flex min-h-11 cursor-pointer items-center gap-2">
                               <input type="radio" name={`${slot.id}-${option.groupId}`} checked={active} onChange={() => onSelect(option.id)} className="m-0 accent-[#2f7a5a]" />
                               {option.variantLabel}
                             </label>
                           </td>
-                          <td className={`${cell} text-slate-900`}>{fmt(option.nutrition.calories)}</td>
+                          <td className={`${cell} text-slate-900 dark:text-slate-50`}>{fmt(option.nutrition.calories)}</td>
                           <td className={`${cell} text-[#c2410c]`}>{fmt(option.nutrition.protein, "g")}</td>
                           <td className={`${cell} text-[#ca8a04]`}>{fmt(option.nutrition.carbs, "g")}</td>
                           <td className={`${cell} rounded-r-[10px] text-[#2563eb]`}>{fmt(option.nutrition.totalFat, "g")}</td>
@@ -196,8 +196,8 @@ function Pips({ picked, total }: { picked: number; total: number }) {
   if (total > 8) return null;
   return (
     <div className="flex items-center gap-1.5 px-5" aria-hidden="true">
-      {Array.from({ length: total }, (_, i) => <span key={i} className={`h-2 w-6 rounded ${i < picked ? "bg-accent-strong" : "bg-slate-200"}`} />)}
-      <span className="ml-1.5 text-[12.5px] text-slate-500">{picked >= total ? "All picked" : `Pick any mix · ${total - picked} left`}</span>
+      {Array.from({ length: total }, (_, i) => <span key={i} className={`h-2 w-6 rounded ${i < picked ? "bg-accent-strong" : "bg-slate-200 dark:bg-divider"}`} />)}
+      <span className="ml-1.5 text-[12.5px] text-slate-500 dark:text-slate-400">{picked >= total ? "All picked" : `Pick any mix · ${total - picked} left`}</span>
     </div>
   );
 }
@@ -248,13 +248,13 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   }));
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#eef2f6]">
+    <div className="relative h-full w-full overflow-hidden bg-[#eef2f6] dark:bg-app-background">
       <NativeItemTopBar onBack={onBack} title={item.name} image={image} presentation={item.imagePresentation} condensed={topBar.condensed} />
       <div onScroll={topBar.onScroll} className="h-full overflow-y-auto overscroll-contain pb-[calc(200px+var(--safe-area-bottom))]">
         <NativeItemHero image={image} presentation={item.imagePresentation} title={item.name} subtitle={subtitle}
           restaurantName={restaurantName} restaurantLogo={logo} editing={false} macros={macros} />
         {hasChoiceDefaults ? (
-          <div className="-mt-3 flex justify-center rounded-b-[28px] bg-white pb-3">
+          <div className="-mt-3 flex justify-center rounded-b-[28px] bg-white pb-3 dark:bg-surface-card">
             <button type="button" disabled={usingDefaults} onClick={() => setSelection(defaultBundleSelection(item.bundle.slots))}
               className="min-h-9 text-[13px] font-semibold text-accent-strong disabled:text-slate-400 focus-ring">
               {usingDefaults ? "Using defaults" : "Reset to defaults"}
@@ -304,13 +304,13 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
       </div>
 
       {/* White total island, same family as the build-your-own total. */}
-      <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6]">
-        {status ? <p className="px-3 text-center text-[13px] font-bold text-slate-900">{item.name} · {status}</p> : null}
+      <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card">
+        {status ? <p className="px-3 text-center text-[13px] font-bold text-slate-900 dark:text-slate-50">{item.name} · {status}</p> : null}
         {anyPicked ? <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" /> : null}
         <MacroTotalRow result={anyPicked ? islandCoverage : { ...islandCoverage, totals: EMPTY }} muted={!anyPicked} />
         {!complete && anyPicked ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total so far</p> : quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900 dark:bg-surface-hover dark:text-slate-50">
             <button type="button" onClick={() => setQuantity((q) => Math.max(1, q - 1))} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>

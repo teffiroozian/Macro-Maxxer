@@ -47,7 +47,7 @@ function ItemRows({ title, rows, grey }: { title: string; rows: MealRow[]; grey?
         <div key={row.key} className="flex items-center gap-3 py-[7px]">
           <NativeImageWell src={row.image} className="size-[42px] shrink-0 rounded-xl p-1" />
           <span className="flex min-w-0 flex-1 flex-col gap-[3px]">
-            <span className="truncate text-sm font-bold text-slate-900">{row.prefix}{row.name}</span>
+            <span className="truncate text-sm font-bold text-slate-900 dark:text-slate-50">{row.prefix}{row.name}</span>
             <MacroLine macros={row.macros} grey={grey} />
           </span>
         </div>
@@ -89,12 +89,12 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
 
   return (
     <div className="flex flex-col gap-[22px] px-5">
-      <p className="-mt-2 text-[13px] text-slate-500">{sub}</p>
+      <p className="-mt-2 text-[13px] text-slate-500 dark:text-slate-400">{sub}</p>
 
       <ul className={`overflow-hidden rounded-3xl ${card}`}>
         {rows.map(({ part, title, detail, Icon, icon, tag }) => (
           <li key={part} className={rowStyle}>
-            <button type="button" aria-haspopup="dialog" onClick={() => (part === "facts" ? onOpenFacts() : setOpen(part))} className="flex min-h-[70px] w-full cursor-pointer items-center gap-3.5 px-4 text-left active:bg-slate-50 focus-ring">
+            <button type="button" aria-haspopup="dialog" onClick={() => (part === "facts" ? onOpenFacts() : setOpen(part))} className="flex min-h-[70px] w-full cursor-pointer items-center gap-3.5 px-4 text-left active:bg-slate-50 focus-ring dark:active:bg-surface-hover">
               <span className={`flex size-10 shrink-0 items-center justify-center rounded-full ${icon}`}><Icon size={20} strokeWidth={2.2} fill={part === "score" ? "currentColor" : "none"} aria-hidden="true" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-base font-semibold leading-5">{title}</span>
@@ -116,7 +116,7 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-baseline gap-2">
                 <span className={`font-heading text-[28px] font-bold leading-none tracking-[-0.02em] tabular-nums ${tierStyle.value}`}>{(Math.round(score * 10) / 10).toFixed(1)}g</span>
-                <span className="text-[13px] font-semibold text-slate-500">protein / 100 cal</span>
+                <span className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">protein / 100 cal</span>
               </div>
               <span className={`rounded-full bg-white/70 px-[10px] py-[5px] text-xs font-bold ${tierStyle.value}`}>{PROTEIN_SCORE_TIER_SCALE[tier].label}</span>
             </div>
@@ -125,7 +125,7 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
                 const filled = index <= PROTEIN_SCORE_TIER_ORDER.indexOf(tier);
                 return (
                   <div key={t} className="flex flex-col gap-1.5">
-                    <span className={`h-1.5 rounded-[3px] ${filled ? proteinScoreTierStyles[tier].iconWrap : "bg-slate-200"}`} />
+                    <span className={`h-1.5 rounded-[3px] ${filled ? proteinScoreTierStyles[tier].iconWrap : "bg-slate-200 dark:bg-divider"}`} />
                     <span className={`text-[10px] font-bold ${t === tier ? tierStyle.value : "text-slate-400"}`}>{PROTEIN_SCORE_TIER_SCALE[t].label}</span>
                   </div>
                 );
@@ -140,18 +140,18 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
       {open === "breakdown" ? (
         <OrderSheet title="Macro breakdown" onClose={() => setOpen(null)}>
           <div className="flex flex-col gap-[22px]">
-      <div className="flex items-center gap-[18px] rounded-[22px] bg-slate-50 p-4">
+      <div className="flex items-center gap-[18px] rounded-[22px] bg-slate-50 p-4 dark:bg-app-background">
         <div className="relative size-[104px] shrink-0 rounded-full transition-[background] duration-300 motion-reduce:transition-none" style={{ background: empty ? "#e2e8f0" : donut }} role="img" aria-label={`${Math.round(macros.calories)} calories`}>
-          <div className="absolute inset-[13px] flex flex-col items-center justify-center rounded-full bg-slate-50">
-            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900">{coverage ? covered("calories") : formatPlainCalories(macros.calories)}</span>
-            <span className="mt-1 text-[9.5px] font-bold uppercase tracking-[0.08em] text-slate-500">Calories</span>
+          <div className="absolute inset-[13px] flex flex-col items-center justify-center rounded-full bg-slate-50 dark:bg-app-background">
+            <span className="font-heading text-lg font-bold leading-none tabular-nums text-slate-900 dark:text-slate-50">{coverage ? covered("calories") : formatPlainCalories(macros.calories)}</span>
+            <span className="mt-1 text-[9.5px] font-bold uppercase tracking-[0.08em] text-slate-500 dark:text-slate-400">Calories</span>
           </div>
         </div>
         <ul className="flex min-w-0 flex-1 flex-col gap-[10px]">
           {MACRO_KEYS.map((key) => (
             <li key={key} className="flex items-baseline gap-2">
-              <span className="text-[13px] text-slate-500">{MACRO_LABELS[key]}</span>
-              <span className="text-[11px] font-bold text-slate-500">{formatDelta(key, delta[key])}</span>
+              <span className="text-[13px] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
+              <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">{formatDelta(key, delta[key])}</span>
               <span className={`font-heading ml-auto text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{covered(key)}</span>
             </li>
           ))}
@@ -167,7 +167,7 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
 
       <div className="flex flex-col gap-[10px]">
         <p className={eyebrow}>Macro split</p>
-        <div className="flex h-3 gap-0.5 overflow-hidden rounded-md bg-slate-100" role="img" aria-label={`Protein ${shares.protein}%, carbs ${shares.carbs}%, fat ${shares.totalFat}%`}>
+        <div className="flex h-3 gap-0.5 overflow-hidden rounded-md bg-slate-100 dark:bg-surface-hover" role="img" aria-label={`Protein ${shares.protein}%, carbs ${shares.carbs}%, fat ${shares.totalFat}%`}>
           {([["protein", "#c2410c"], ["carbs", "#ca8a04"], ["totalFat", "#2563eb"]] as const).map(([key, color]) => (
             <span key={key} className="block h-full transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${shares[key]}%`, background: color }} />
           ))}
@@ -176,7 +176,7 @@ export default function NativeMealDetails({ nutrition, coverage, baseline, quant
           {(["protein", "carbs", "totalFat"] as const).map((key) => (
             <div key={key} className="flex flex-col gap-[5px]">
               <span className={`font-heading text-[17px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{shares[key]}%</span>
-              <span className="text-[10px] font-bold uppercase tracking-[0.07em] text-slate-500">{MACRO_LABELS[key]}</span>
+              <span className="text-[10px] font-bold uppercase tracking-[0.07em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
             </div>
           ))}
         </div>

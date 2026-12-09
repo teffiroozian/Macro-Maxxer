@@ -24,7 +24,7 @@ export default function NativeHomePage({ restaurants, itemCounts = {} }: {
   const browsed = history.entries.length > 0 || history.visits.length > 0;
   const { searchIndex } = useMenuItemSearch("", { enabled: browsed });
   return (
-    <main className="native-dashboard native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[calc(18px+var(--safe-area-left))] pr-[calc(18px+var(--safe-area-right))] pt-[calc(var(--safe-area-top)+6px)] text-slate-900">
+    <main className="native-dashboard native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[calc(18px+var(--safe-area-left))] pr-[calc(18px+var(--safe-area-right))] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <div className="mx-auto w-full max-w-2xl">
         <HomeHeader />
         <CurrentOrderCard restaurants={restaurants} />

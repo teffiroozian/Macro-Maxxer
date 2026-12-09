@@ -21,7 +21,7 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
   if (!picks.length) return null;
   return (
     <section>
-      <h2 className="mx-5 mb-3 mt-[30px] text-xl font-bold tracking-[-0.01em] text-slate-900">Top picks</h2>
+      <h2 className="mx-5 mb-3 mt-[30px] text-xl font-bold tracking-[-0.01em] text-slate-900 dark:text-slate-50">Top picks</h2>
       <div
         ref={rail}
         role="list"
@@ -29,11 +29,11 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
         className="-mb-3 flex snap-x snap-mandatory gap-[10px] overflow-x-auto px-[18px] pb-5 [scroll-padding:0_18px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {picks.map((pick) => (
-          <div key={pick.key} role="listitem" className="w-[322px] flex-none snap-start overflow-hidden rounded-[22px] border border-black/8 bg-white shadow-elev-2">
+          <div key={pick.key} role="listitem" className="w-[322px] flex-none snap-start overflow-hidden rounded-[22px] border border-black/8 bg-white shadow-elev-2 dark:border-hairline dark:bg-surface-card">
             <div className="flex items-start justify-between gap-[10px] px-[14px] pb-1 pt-[14px]">
               <div className="min-w-0">
-                <h3 className="text-[17px] font-bold leading-[1.2] text-slate-900">{pick.title}</h3>
-                <p className="text-[12.5px] leading-[1.35] text-slate-500">{pick.description}</p>
+                <h3 className="text-[17px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{pick.title}</h3>
+                <p className="text-[12.5px] leading-[1.35] text-slate-500 dark:text-slate-400">{pick.description}</p>
               </div>
               <button type="button" onClick={() => onSeeAll(pick.key)} aria-label={`See all ${pick.title}`} className="flex min-h-11 shrink-0 items-start gap-[3px] pt-0.5 text-[13.5px] font-semibold text-accent-strong focus-ring">
                 See all
@@ -50,12 +50,12 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
                       type="button"
                       onClick={() => void openPreview(restaurantId, item)}
                       aria-label={`${item.name}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`}
-                      className="flex w-full items-center gap-3 px-[14px] py-3 text-left transition-[transform,background-color] duration-120 active:scale-[0.98] active:bg-slate-50 motion-reduce:active:scale-100 focus-ring"
+                      className="flex w-full items-center gap-3 px-[14px] py-3 text-left transition-[transform,background-color] duration-120 active:scale-[0.98] active:bg-slate-50 motion-reduce:active:scale-100 focus-ring dark:active:bg-surface-hover"
                     >
                       <span className={`font-heading w-[18px] text-center text-base font-bold ${index === 0 ? "text-accent-strong" : "text-slate-400"}`} aria-hidden="true">{index + 1}</span>
                       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="size-[52px] shrink-0 overflow-hidden rounded-xl bg-slate-100" />
                       <span className="flex min-w-0 flex-1 flex-col gap-2">
-                        <span className="truncate text-[15px] font-bold text-slate-900">{item.name}</span>
+                        <span className="truncate text-[15px] font-bold text-slate-900 dark:text-slate-50">{item.name}</span>
                         <NativeMacroRow nutrition={shown} variant="dense" />
                       </span>
                     </button>

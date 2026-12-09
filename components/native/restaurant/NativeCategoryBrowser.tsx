@@ -20,17 +20,17 @@ export default function NativeCategoryBrowser({ restaurantId, categories, onSeeA
   if (!selected) return null;
   return (
     <section>
-      <h2 className="mx-5 mb-3 mt-[30px] text-xl font-bold tracking-[-0.01em] text-slate-900">Categories</h2>
+      <h2 className="mx-5 mb-3 mt-[30px] text-xl font-bold tracking-[-0.01em] text-slate-900 dark:text-slate-50">Categories</h2>
       <div role="tablist" aria-label="Categories" className={`flex gap-[10px] overflow-x-auto px-[18px] ${hideScrollbar}`}>
         {categories.map((category) => {
           const isSelected = category.id === selected.id;
           const first = category.items[0];
           return (
             <button key={category.id} type="button" role="tab" aria-selected={isSelected} onClick={() => setSelectedId(category.id)} className="flex w-[76px] flex-none flex-col items-center gap-1.5 focus-ring">
-              <span className={`size-[76px] rounded-full border-[2.5px] bg-white p-[3px] ${isSelected ? "border-accent-strong" : "border-transparent"}`}>
-                {first ? <RestaurantItemImage src={first.image} alt="" imagePresentation={first.imagePresentation} containerClassName="size-full overflow-hidden rounded-full bg-slate-100" /> : <span className="block size-full rounded-full bg-slate-100" />}
+              <span className={`size-[76px] rounded-full border-[2.5px] bg-white p-[3px] dark:bg-surface-card ${isSelected ? "border-accent-strong" : "border-transparent"}`}>
+                {first ? <RestaurantItemImage src={first.image} alt="" imagePresentation={first.imagePresentation} containerClassName="size-full overflow-hidden rounded-full bg-slate-100" /> : <span className="block size-full rounded-full bg-slate-100 dark:bg-surface-hover" />}
               </span>
-              <span className={`whitespace-nowrap text-[12.5px] ${isSelected ? "font-bold text-accent-strong" : "font-medium text-slate-500"}`}>{category.label}</span>
+              <span className={`whitespace-nowrap text-[12.5px] ${isSelected ? "font-bold text-accent-strong" : "font-medium text-slate-500 dark:text-slate-400"}`}>{category.label}</span>
             </button>
           );
         })}

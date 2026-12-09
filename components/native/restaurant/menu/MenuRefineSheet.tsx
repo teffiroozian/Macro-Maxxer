@@ -127,7 +127,7 @@ function RankRows({ menu, sort, onSort }: { menu: RestaurantMenu; sort: SortOpti
           {direction === "highest" ? "Highest" : "Lowest"}
         </button>
       ) : (
-        <span aria-hidden="true" className={`size-[22px] shrink-0 rounded-full ${on ? "border-[7px] border-accent-strong bg-white dark:border-accent" : "border-2 border-control bg-surface-card"}`} />
+        <span aria-hidden="true" className={`size-[22px] shrink-0 rounded-full ${on ? "border-[7px] border-accent-strong bg-white dark:border-accent dark:bg-surface-card" : "border-2 border-control bg-surface-card"}`} />
       )}
     </div>
   );
@@ -307,7 +307,7 @@ function Nutrition({ items, filters, matching, onChange }: { items: MenuItem[]; 
       <MainLimit label="Min protein" Icon={Drumstick} text={filters.proteinMin === undefined ? "Any" : `${filters.proteinMin}g or more`} value={filters.proteinMin} bounds={data.proteinBounds} values={data.proteins} color="#c2410c" presets={getMobileProteinShortcuts(data.maxProtein, data.proteinBounds.max)} minimum step={1} matching={matching} onChange={(value) => set("proteinMin", value)} />
       <button type="button" aria-expanded={more} onClick={() => setMore(!more)} className="flex h-12 w-full cursor-pointer items-center gap-2 text-left focus-ring">
         <span className="text-base font-bold">More nutrition</span>
-        <ChevronDown size={16} strokeWidth={2.5} className={`text-slate-500 transition-transform duration-150 motion-reduce:transition-none ${more ? "rotate-180" : ""}`} aria-hidden="true" />
+        <ChevronDown size={16} strokeWidth={2.5} className={`text-slate-500 transition-transform duration-150 motion-reduce:transition-none dark:text-slate-400 ${more ? "rotate-180" : ""}`} aria-hidden="true" />
         <span aria-hidden="true" className="h-px flex-1 bg-slate-200 dark:bg-divider" />
         {advanced ? <span className="text-[14px] font-semibold text-accent-strong">{advanced} set</span> : null}
       </button>
