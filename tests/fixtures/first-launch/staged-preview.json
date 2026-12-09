@@ -673738,7 +673738,7 @@
               "satFat": 0,
               "transFat": 0,
               "cholesterol": 0,
-              "sodium": 40,
+              "sodium": 35,
               "fiber": 0,
               "sugars": 0
             },
@@ -673759,11 +673759,11 @@
                 },
                 "nutrition": {
                   "method": "published",
-                  "url": "https://www.panerabread.com/en-us/menu.html",
+                  "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765",
                   "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                  "retrievedAt": "2026-12-08T22:48:03.195Z",
-                  "provider": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)",
-                  "panel": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)",
+                  "retrievedAt": "2026-12-09",
+                  "provider": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
+                  "panel": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
                   "matchedBy": "ordering placard + config map"
                 },
                 "image": {
@@ -673790,7 +673790,7 @@
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 40,
+                  "sodium": 35,
                   "fiber": 0,
                   "sugars": 0
                 },
@@ -673810,11 +673810,11 @@
                     },
                     "nutrition": {
                       "method": "published",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)",
-                      "panel": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)",
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
+                      "panel": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
                       "matchedBy": "ordering placard + config map"
                     },
                     "image": {
@@ -673841,12 +673841,10 @@
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 225.43,
+                  "sodium": 200,
                   "fiber": 0,
                   "sugars": 0
                 },
-                "nutritionEstimated": true,
-                "estimateNote": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -673863,13 +673861,12 @@
                     },
                     "nutrition": {
                       "method": "calculated",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)",
-                      "panel": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)",
-                      "matchedBy": "ordering placard + config map",
-                      "estimated": true
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
+                      "panel": "PepsiCo: Diet Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000171765)",
+                      "matchedBy": "ordering placard + config map"
                     },
                     "image": {
                       "fallback": "/logo.svg",
@@ -675253,11 +675250,11 @@
                 },
                 "nutrition": {
                   "method": "published",
-                  "url": "https://www.panerabread.com/en-us/menu.html",
+                  "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477",
                   "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                  "retrievedAt": "2026-12-08T22:48:03.195Z",
-                  "provider": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
-                  "panel": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+                  "retrievedAt": "2026-12-09",
+                  "provider": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
+                  "panel": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
                   "matchedBy": "ordering placard + config map"
                 },
                 "image": {
@@ -675304,11 +675301,11 @@
                     },
                     "nutrition": {
                       "method": "published",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
-                      "panel": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
+                      "panel": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
                       "matchedBy": "ordering placard + config map"
                     },
                     "image": {
@@ -675328,19 +675325,17 @@
                   "Catering"
                 ],
                 "nutrition": {
-                  "calories": 845.35,
+                  "calories": 850,
                   "protein": 0,
-                  "carbs": 219.79,
+                  "carbs": 220,
                   "totalFat": 0,
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 197.25,
+                  "sodium": 200,
                   "fiber": 0,
-                  "sugars": 219.79
+                  "sugars": 220
                 },
-                "nutritionEstimated": true,
-                "estimateNote": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -675357,13 +675352,12 @@
                     },
                     "nutrition": {
                       "method": "calculated",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
-                      "panel": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
-                      "matchedBy": "ordering placard + config map",
-                      "estimated": true
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
+                      "panel": "PepsiCo: Starry Lemon Lime 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000221477)",
+                      "matchedBy": "ordering placard + config map"
                     },
                     "image": {
                       "fallback": "/logo.svg",
@@ -675676,11 +675670,11 @@
                 },
                 "nutrition": {
                   "method": "published",
-                  "url": "https://www.panerabread.com/en-us/menu.html",
+                  "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304",
                   "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                  "retrievedAt": "2026-12-08T22:48:03.195Z",
-                  "provider": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
-                  "panel": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+                  "retrievedAt": "2026-12-09",
+                  "provider": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
+                  "panel": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
                   "matchedBy": "ordering placard + config map"
                 },
                 "image": {
@@ -675727,11 +675721,11 @@
                     },
                     "nutrition": {
                       "method": "published",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
-                      "panel": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
+                      "panel": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
                       "matchedBy": "ordering placard + config map"
                     },
                     "image": {
@@ -675751,19 +675745,17 @@
                   "Catering"
                 ],
                 "nutrition": {
-                  "calories": 845.35,
+                  "calories": 850,
                   "protein": 0,
-                  "carbs": 231.06,
+                  "carbs": 231,
                   "totalFat": 0,
                   "satFat": 0,
                   "transFat": 0,
                   "cholesterol": 0,
-                  "sodium": 169.07,
+                  "sodium": 170,
                   "fiber": 0,
-                  "sugars": 231.06
+                  "sugars": 231
                 },
-                "nutritionEstimated": true,
-                "estimateNote": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -675780,13 +675772,12 @@
                     },
                     "nutrition": {
                       "method": "calculated",
-                      "url": "https://www.panerabread.com/en-us/menu.html",
+                      "url": "https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304",
                       "linkedFrom": "https://www.panerabread.com/en-us/menu.html",
-                      "retrievedAt": "2026-12-08T22:48:03.195Z",
-                      "provider": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
-                      "panel": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
-                      "matchedBy": "ordering placard + config map",
-                      "estimated": true
+                      "retrievedAt": "2026-12-09",
+                      "provider": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
+                      "panel": "PepsiCo: Pepsi 2-Liter label, 12 fl oz (360 mL), 2-liter bottle label, x 5.64 for the 2-liter bottle (67.628 fl oz) (https://www.pepsicoproductfacts.com/services/labels/index?gtin=00012000002304)",
+                      "matchedBy": "ordering placard + config map"
                     },
                     "image": {
                       "fallback": "/logo.svg",
@@ -734597,7 +734588,7 @@
           }
         ]
       },
-      "reviewSha256": "c4f4e2c204062d30b70a9a96163ae79afc5b88ea2d380e8dcc03ba62fdf0f21a",
+      "reviewSha256": "a50b46137041c74420a42b825bfd30471ec9178a191865e496cc2686d6487838",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Panera ordering site, national menu (cafe 500000)",
@@ -734641,7 +734632,7 @@
         {
           "name": "Extra",
           "reasons": [
-            "Panera offers Extra on most parts but prints no Extra number, so Extra is not offered"
+            "Panera offers Extra on most parts but prints no Extra number, and its own price-and-nutrition endpoint returns the unchanged card for Extra (price changes, nutrition does not; evidence/extra-check-2026-12-09.json), so Extra is not offered"
           ],
           "level": 2
         },

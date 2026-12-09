@@ -71,10 +71,13 @@ test("proteins and eggs: archived 2021 protein portions and today's egg rows, al
   for (const g of [steak, egg]) assert.ok(s.estimate?.whenReducedIds?.includes(g.id), `${g.label} removal is Estimated`);
 });
 
-test("2-liters: Panera's 12 fl oz serving plus the whole bottle, calculated", () => {
+test("2-liters: PepsiCo's own 2-liter label (shared drinks reference), 12 fl oz serving plus the whole bottle", () => {
   const p = byName("Pepsi 2-Liter");
   assert.deepEqual(p.variants.map((v) => v.label), ["12 fl oz serving", "Whole bottle (2 L)"]);
-  assert.ok(byName("Diet Pepsi 2-Liter") && byName("Starry 2-Liter"));
+  assert.deepEqual([p.variants[0].nutrition.calories, p.variants[0].nutrition.sugars, p.variants[0].nutrition.sodium], [150, 41, 30]);
+  assert.equal(p.variants[1].nutrition.calories, 850, "150 x 67.6/12, label-rounded once");
+  for (const n of ["Pepsi 2-Liter", "Diet Pepsi 2-Liter", "Starry 2-Liter"])
+    for (const v of byName(n).variants) assert.match(v.source.generated.nutrition.url, /pepsicoproductfacts\.com/);
 });
 
 test("bundles: You Pick Two, Mix & Match, Family Feasts, boxed lunches, You Pick Two Boxed Lunch and catering assortments", () => {
