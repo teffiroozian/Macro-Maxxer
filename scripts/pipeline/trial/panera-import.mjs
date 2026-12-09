@@ -12,6 +12,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
+import { packagedDrink } from "./packaged-drinks.mjs";
 import { NUTRIENTS, known, completeness, missingOf, round2, norm, slug, label, ICE, panel, validateApp, stage,
   compareCalories, scale, minus, sumPanels, portionErrors, scoreOf, cellNumber, blank } from "./import-core.mjs";
 
@@ -119,7 +120,15 @@ const seenCat = new Set(), up2Halves = new Map(), cateringAssortments = [];
 for (const p of cplac) {
   const name = cName(p); if (!name || seenCat.has(name)) continue; seenCat.add(name);
   const vs = cVersions(p), portion = vs[0]?.label, ctx = (p.optSets ?? [])[0]?.itemContext;
-  if (cfg.catering.skipNames.includes(name)) { if (!/2-Liter/.test(name)) continue; leftOut.push({ name, why: cfg.catering.twoLiter }); continue; }
+  if (cfg.catering.skipNames.includes(name)) continue;
+  const TL = cfg.catering.twoLiters, tl = TL.list[name];
+  if (tl) { // 2-liter bottles: Panera prints a 12 fl oz serving (checked against the maker's label)
+    const lab = packagedDrink(tl, "12oz-can"), v = vs[0];
+    checks.catering.push(`${name}: Panera ${v.n.calories} cal / ${v.n.sugars} g sugar / ${v.n.sodium} mg sodium vs PepsiCo label at 12 fl oz ${round2(lab.n.calories)} / ${round2(lab.n.sugars)} / ${round2(lab.n.sodium)} (${compareCalories(lab.n.calories, v.n.calories)})`);
+    if (compareCalories(lab.n.calories, v.n.calories) === "conflict") throw new Error(`${name}: not a 12 fl oz serving`);
+    addItem({ name, category: "Catering", plc: `catering:${p.plcId}`, key: `catering-${p.plcId}`, versions: [{ ...v, label: "12 fl oz serving", from: `${v.from} (one 12 fl oz serving)` },
+      { ...v, label: "Whole bottle (2 L)", code: `${v.code}-bottle`, n: scale(v.n, TL.bottleFlOz / TL.servingFlOz), method: "calculated", estimated: [TL.note],
+        from: `calculated: ${round2(TL.bottleFlOz)} / ${TL.servingFlOz} x Panera's 12 fl oz serving (${v.n.calories} cal)` }] }); continue; }
   if (/BF_BOX|^BOX/.test(ctx ?? "") && / Boxed (Lunch|Breakfast)$/.test(name)) { boxes.push({ name, p, v: vs[0], desc: p.i18nDescVal ?? "" }); continue; }
   if (ctx === "UP2_BOX") { // the halves inside catering You Pick Two boxes: the retail item's half
     const it = findItem(name.replace(/ Sandwich$/, "")) ?? findItem(name);
@@ -170,6 +179,7 @@ for (const it of items) it.defaultCode ??= it.versions[0].code;
 // ---- 3. Edits. Panera publishes no per-part numbers for proteins, cheeses or veggies, so those are not editable.
 // Parts come from Panera's PDF part rows; each records how its number was reached.
 const half = (n) => scale(n, 0.5);
+const archive = JSON.parse(readFileSync(resolve(dir, cfg.archiveParts.file), "utf8"));
 const sizeKey = (l) => l === "Half" ? 0 : 1;
 const counts = { exact: 0, estimated: 0, skipped: 0, skippedItems: [] };
 const sideItems = cfg.sides.options.map(n => need(n));
@@ -230,10 +240,26 @@ function editsFor(it, v) {
       if (mod === "Espresso Shot" ? !espresso : mod === "Half & Half" ? (!sweet || milk) : !optionsIn(g, /^Sweeteners$/).some(m => m.name === mod)) continue;
       tab("Add-ins").parts.push(part(lbl, pdfN(row), `Panera PDF "${row}" ${pdfN(row).calories} cal`, { kind: "add-on" })); }
   }
+  // Proteins and eggs with no current per-portion row: one portion from Panera's archived June 2021 guide (half its
+  // "Double Protein" row), Estimated; scrambled egg and egg whites use the current guide's own rows. Removals only.
+  { const A = cfg.archiveParts, k = v.label === "Half" ? 0.5 : 1, kNote = k === 0.5 ? " x 0.5 (half, calculated)" : "";
+    const paired = new Set(cfg.pairs.list.filter(x => x.item === it.name).map(x => x.part));
+    for (const m of defaultsIn(g, /^(Proteins|Eggs|Toppings)$/)) { if (paired.has(m.name) || tabs.some(t => t.parts.some(p => p.mod === m.name))) continue;
+      const tname = /Egg/.test(m.name) ? "Egg" : "Protein", lbl = cfg.partLabels[m.name] ?? m.name;
+      if (A.list[m.name]) { const r = archive.rows[A.list[m.name]];
+        const n = scale(Object.fromEntries(NUTRIENTS.map(x => [x, known(r[x]) ? r[x] : null])), 0.5 * k);
+        tab(tname).parts.push(part(lbl, n, `estimated: half of Panera's June 2021 guide "${A.list[m.name]}" ${r.calories} cal (archived)${kNote}`, { kind: "default", estimated: true, mod: m.name, note: A.note })); }
+      else if (A.current[m.name]) { const row = A.current[m.name], n = scale(pdfN(row), k);
+        tab(tname).parts.push(part(lbl, n, `Panera PDF "${row}" ${pdfN(row).calories} cal${kNote}`, { kind: "default", estimated: true, mod: m.name })); } } }
   // Side (choice, none picked: Panera's card is the entrée alone).
   if (it.sides && !/Group|Tote|Gallon/.test(v.label)) { const t = tab("Side", { choice: true });
     for (const s of sideItems) { const sv = verOf(s); t.parts.push(part(s.name, sv.n, `${sv.from} (its own card)`, { kind: "choice", picked: false })); } }
   // Removals must fit inside Panera's printed total; otherwise they are not offered.
+  // An archived (2021) protein that pushes the parts past today's card is dropped first, and the rest kept.
+  { const all = tabs.flatMap(t => t.parts.filter(p => p.kind === "default" || p.picked)), tot = all.reduce((a, p) => a + (p.n.calories ?? 0), 0);
+    if (all.length && tot > v.n.calories && all.some(p => p.note)) { const rest = tot - all.filter(p => p.note).reduce((a, p) => a + p.n.calories, 0);
+      if (rest <= v.n.calories) { checks.fits.push(`${it.name} ${v.label}: parts ${round2(tot)} > card ${v.n.calories} with the 2021 protein row; that protein is not removable, the rest are`);
+        for (const t of tabs) t.parts = t.parts.filter(p => !p.note); } } }
   const removable = tabs.flatMap(t => t.parts.filter(p => p.kind === "default" || p.picked));
   const sum = removable.reduce((a, p) => a + (p.n.calories ?? 0), 0);
   if (removable.length && sum > v.n.calories) {
@@ -279,7 +305,7 @@ function customization(tabs) {
   }
   return { customization: { ingredientCategories: out }, defaults, estimated };
 }
-const ESTIMATE_NOTE = "Estimated: Panera prints this item's total and the part's own row; the part is taken off that total.";
+const ESTIMATE_NOTE = "Estimated: Panera prints this item's total and the part's own row (for some proteins, its archived June 2021 guide); the part is taken off that total.";
 const idOf = new Map(), vidOf = new Map();
 for (const it of items) {
   const itemId = `${cfg.id}-${slug(it.name)}`, position = order.indexOf(it.category);
@@ -562,6 +588,7 @@ const gaps = [
   { name: "Proteins, cheeses and veggies", reasons: ["Panera publishes no per-part numbers for them (its nutrition API ignores customizations and the PDF has no part rows), so they are not editable; exceptions are Panera's with/without pairs (chicken, pecans, almonds), which are exact"], level: 1 },
   { name: "Sauces and dressings", reasons: ["removal Estimated from Panera's sandwich-portion and half/whole dressing rows; Light is half of Regular (calculated); half sandwiches use half the sandwich portion (calculated)"], level: 1 },
   { name: "Lunch sandwich breads", reasons: ["Panera's bread rows are 2 oz or breakfast portions, not the amount on a lunch sandwich, so lunch bread swaps are not offered"], level: 2 },
+  { name: "Proteins and eggs", reasons: [cfg.archiveParts.why, ...Object.entries(cfg.archiveParts.leftOut).map(([k, w]) => `not removable: ${k} (${w})`)], level: 1 },
   { name: "Extra", reasons: ["Panera offers Extra on most parts but prints no Extra number, so Extra is not offered"], level: 2 },
   { name: "Milk swaps", reasons: ["Panera prints no milk panel (only an almondmilk substitution row), so milk swaps are not offered"], level: 2 },
   { name: "Eggs", reasons: ["Panera prints one scrambled egg (90) and an egg-white portion, but not how many eggs each sandwich holds, so eggs are not editable"], level: 2 },
@@ -602,7 +629,7 @@ const md = [
   ...order.map(c => `  - ${c}: ${cat(c).length} entries`),
   `- Edits on ${editItems} items (${ingredientRecords.length} ingredient records). Removals: ${counts.exact} exact, ${counts.estimated} Estimated, ${counts.skipped} skipped.`,
   `- PDF cross-check of ${pdfCheck.length} ordering-site sizes: ${pdfTally.match} match, ${pdfTally.close} close, ${pdfTally.conflict} conflict, ${pdfTally.none} with no PDF row.`, "",
-  `## Rules`, "", `- ${cfg.sourceRule}`, `- ${cfg.packs.rule}`, `- ${cfg.sides.why}`, `- ${cfg.pairs.why}`, `- ${cfg.coffee.why}`, `- ${cfg.pdfOnly.why}`, `- ${cfg.bundles.rule}`, `- ${cfg.catering.boxWhy}`, `- ${cfg.catering.cookieWhy}`, `- ${cfg.bundles.toastAndSlice}`, `- ${cfg.catering.assortments.why}`, `- ${cfg.catering.youPickTwoBox.why}`, "",
+  `## Rules`, "", `- ${cfg.sourceRule}`, `- ${cfg.packs.rule}`, `- ${cfg.sides.why}`, `- ${cfg.pairs.why}`, `- ${cfg.coffee.why}`, `- ${cfg.pdfOnly.why}`, `- ${cfg.bundles.rule}`, `- ${cfg.catering.boxWhy}`, `- ${cfg.catering.cookieWhy}`, `- ${cfg.catering.twoLiters.why}`, `- ${cfg.bundles.toastAndSlice}`, `- ${cfg.catering.assortments.why}`, `- ${cfg.catering.youPickTwoBox.why}`, "",
   `## PDF cross-check: conflicts and misses`, "", ...pdfCheck.filter(x => x.result === "conflict" || x.result === "none").map(x => `- ${x.item} ${x.size}: card ${x.card}, PDF ${x.pdf ?? "no row"} (${x.result})`), "",
   `## With/without pairs (card - part vs Panera's "without" row)`, "", ...checks.pairs.map(x => `- ${x.item} ${x.size}, ${x.part}: card ${x.card} - ${round2(x.card - x.cardMinusPart)} = ${x.cardMinusPart}; PDF without ${x.pdfWithout} (${x.result})`), "",
   `## Bundles`, "", ...bundles.map(b => `- ${b.why}`), "", ...bundleTotals.map(b => `- ${b.name}: ${b.picks.join(" + ")} = ${b.calories} (shown ${b.shown})`), "",

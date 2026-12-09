@@ -858,12 +858,8 @@
       "Whole": "Catering Ham & Cheddar on Country Rustic Sourdough - Whole"
     },
     "skipNames": [
-      "No Dessert",
-      "Pepsi 2-Liter",
-      "Diet Pepsi 2-Liter",
-      "Starry 2-Liter"
+      "No Dessert"
     ],
-    "twoLiter": "Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
     "boxMains": {
       "Bacon Double Take Sandwich": "Bacon Double Take",
       "Steak & Wake Sandwich": "Steak & Wake",
@@ -1963,6 +1959,17 @@
         "Tuesday Baker's Dozen",
         "Half Dozen Bagels"
       ]
+    },
+    "twoLiters": {
+      "list": {
+        "Pepsi 2-Liter": "pepsi",
+        "Diet Pepsi 2-Liter": "diet-pepsi",
+        "Starry 2-Liter": "starry"
+      },
+      "servingFlOz": 12,
+      "bottleFlOz": 67.628,
+      "why": "Pepsi, Diet Pepsi and Starry 2-Liters: Panera's catering site prints one 12 fl oz serving (Pepsi 150 cal / 41 g sugar is PepsiCo's own 20 oz label x 12/20, and the same holds for Starry and Diet Pepsi), so the 12 fl oz serving is Panera's panel and the whole bottle is that serving x 67.6/12, calculated and marked Estimated.",
+      "note": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64."
     }
   },
   "bundles": {
@@ -2006,5 +2013,29 @@
   "completeMeals": {
     "diners": 10,
     "why": "Catering complete meals (Panera's bundle pages, e.g. Soups & Salads Bundles) are built per person: Panera's meal planner gives each section so many servings per diner (read at 10 diners, the same per diner at 5, 20 and 30), and each slot is one diner's share of one product from that section, with the other products Panera lists as choices. A product's share is its own full panel, or the card of the same item elsewhere on this menu (a boxed lunch counts the whole box: main, side, cookie, pickle), times servings per diner / servings it feeds. The default pick is the product Panera's planner allocates most to (ties: Panera's first recommendation). Exact calories are summed and rounded once."
+  },
+  "archiveParts": {
+    "file": "evidence/archive-2021-rows.json",
+    "why": "Panera's current guide prints no per-portion protein rows. Its June 2021 guide (Internet Archive copy) printed a 'Double Protein' row for each protein; one portion is half of it. Removal uses that 2021 number, marked Estimated (recipes may have changed since). Scrambled egg and egg whites use the current guide's own rows.",
+    "note": "Estimated: one portion is half of Panera's June 2021 'Double Protein' row (archived guide); Panera's current guide prints no protein portion.",
+    "list": {
+      "Chopped Bacon": "Double Protein - Bacon Pieces",
+      "Black Forest Ham": "Double Protein - Ham",
+      "Turkey": "Double Protein - Sliced Turkey",
+      "Smoked Chicken": "Double Protein - Smoked Chicken",
+      "Steak": "Double Protein - Steak",
+      "Tuna Salad": "Double Protein - Tuna Salad"
+    },
+    "current": {
+      "Folded Scrambled Egg": "Scrambled Egg",
+      "Scrambled Egg White": "Egg Whites"
+    },
+    "leftOut": {
+      "Bacon": "strip bacon: the 2021 guide prints 4- and 6-half-slice doubles but the ordering site doesn't say how many slices each sandwich has",
+      "Grilled Sliced Chicken / Smoked Pulled Chicken / Seasoned Diced Chicken / chicken salads": "no row for these chickens in any archived guide (2021 lists Citrus Pepper, Smoked and Teriyaki chicken); exact chicken removals from with/without pairs stay",
+      "Hard Boiled Egg": "the current guide prints a container (150), not how many eggs a salad gets",
+      "Sausage": "no sausage portion row in any guide",
+      "Cheese, veggies, bread swaps on lunch sandwiches, milk swaps": "no per-portion rows in the 2014, 2021, 2024, Jan 2025 or Jan 2026 guides (bread rows are 2 oz slices; milk rows are 8 fl oz with no amount per drink)"
+    }
   }
 }

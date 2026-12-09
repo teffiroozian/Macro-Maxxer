@@ -1,6 +1,6 @@
 {
   "restaurant": "panera",
-  "generatedAt": "2026-12-09T18:21:45.849Z",
+  "generatedAt": "2026-12-09T18:31:39.629Z",
   "evidenceRetrievedAt": {
     "ordering": "2026-12-08T22:48:03.195Z",
     "catering": "2026-12-08T22:49:45.280Z",
@@ -24,18 +24,18 @@
     }
   ],
   "score": {
-    "full": 376,
+    "full": 382,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 248,
+    "items": 251,
     "bundles": 140,
-    "sizes": 376,
-    "ingredientRecords": 182,
+    "sizes": 382,
+    "ingredientRecords": 195,
     "itemsWithEdits": 121,
     "removals": {
       "exact": 28,
-      "estimated": 130,
+      "estimated": 175,
       "skipped": 0
     }
   },
@@ -4468,9 +4468,12 @@
         "result": "match"
       }
     ],
-    "fits": [],
+    "fits": [
+      "Ham Croissant Benny Individual: parts 470 > card 430 with the 2021 protein row; that protein is not removable, the rest are"
+    ],
     "catering": [
       "Brownie: same as retail Brownie (Individual match)",
+      "Diet Pepsi 2-Liter: Panera 0 cal / 0 g sugar / 40 mg sodium vs PepsiCo label at 12 fl oz 0 / 0 / 35 (match)",
       "Creamy Tomato Soup: same as retail Creamy Tomato Soup (Cup match)",
       "Broccoli Cheddar Soup: same as retail Broccoli Cheddar Soup (Cup match)",
       "Mediterranean Veggie (You Pick Two box half): match",
@@ -4543,6 +4546,7 @@
       "Ciabatta Ham, Egg & Cheese Sandwich: same as retail Ciabatta Ham, Egg & Cheese Sandwich (Individual match)",
       "Chocolate Chipper Cookie: same as retail Chocolate Chipper Cookie (Individual match)",
       "Bottled Water: same as retail Bottled Water (Individual match)",
+      "Starry 2-Liter: Panera 150 cal / 39 g sugar / 35 mg sodium vs PepsiCo label at 12 fl oz 140 / 39 / 35 (match)",
       "Sausage & Egg Asiago Bagel Stack: same as retail Sausage & Egg Asiago Bagel Stack (Individual match)",
       "Hot Tea Tote: same as Hot Tea / Tote (match)",
       "Tuna Salad Sandwich (You Pick Two box half): match",
@@ -4550,6 +4554,7 @@
       "Oatmeal Raisin with Berries Cookie: same as retail Oatmeal Raisin with Berries Cookie (Individual match)",
       "Tomato Basil BLT (You Pick Two box half): match",
       "Green Goddess Chicken Cobb Salad (You Pick Two box half): match",
+      "Pepsi 2-Liter: Panera 150 cal / 41 g sugar / 30 mg sodium vs PepsiCo label at 12 fl oz 150 / 41 / 35 (match)",
       "Half Dozen Bagels: same as the ordering site's Half Dozen Bagels (built once, from the ordering site's pick groups)",
       "Harvest Medley Chicken Salad (You Pick Two box half): match",
       "French Baguette: same as retail French Baguette (Piece match)",
@@ -4564,11 +4569,7 @@
     "builtIn": [],
     "appErrors": []
   },
-  "leftOut": [
-    "Diet Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
-    "Starry 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row.",
-    "Pepsi 2-Liter: Pepsi, Diet Pepsi and Starry 2-Liter bottles: Panera's catering site shows 150 / 0 / 150 without saying whether that is a serving or the bottle, and the PDF has no 2-liter row."
-  ],
+  "leftOut": [],
   "pdfUnused": [
     "BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 1.5 oz 130",
     "BAGELS & SPREADS: Honey Walnut Cream Cheese Spread - 8 oz 90",
@@ -4586,8 +4587,6 @@
     "BREADS: Whole Grain Lahvash 170",
     "BREAKFAST: Breakfast Portion - French Baguette 290",
     "BREAKFAST: Breakfast Portion - Tomato Basil Miche 160",
-    "BREAKFAST: Egg Whites 30",
-    "BREAKFAST: Scrambled Egg 90",
     "DRESSINGS/SAUCES/SPREADS: Sauce- Creamy Basil Pesto- Sandwich Portion 25",
     "DRINKS: 1 Pump Pumpkin Spice Sauce 45",
     "DRINKS: AHA Blueberry Pomegranate Sparkling Water- 12 fl oz can 0",
@@ -5940,6 +5939,9 @@
         }
       ],
       "edits": {
+        "Protein": [
+          "Chopped Bacon"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -7827,6 +7829,9 @@
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
         ],
+        "Protein": [
+          "Steak"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -8184,6 +8189,9 @@
           "Green Goddess Dressing",
           "Greek Dressing"
         ],
+        "Protein": [
+          "Steak"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -8349,6 +8357,9 @@
           "Garlic Aioli",
           "Greek Dressing"
         ],
+        "Protein": [
+          "Chopped Bacon"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -8513,6 +8524,9 @@
           "Green Goddess Dressing",
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
+        ],
+        "Protein": [
+          "Steak"
         ],
         "Side": [
           "French Baguette",
@@ -9008,6 +9022,9 @@
           "Chipotle Aioli",
           "Green Goddess Dressing",
           "Farmhouse Ranch Dressing"
+        ],
+        "Protein": [
+          "Black Forest Ham"
         ],
         "Side": [
           "French Baguette",
@@ -10164,6 +10181,9 @@
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
         ],
+        "Protein": [
+          "Turkey"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -10329,6 +10349,9 @@
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
         ],
+        "Protein": [
+          "Turkey"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -10493,6 +10516,9 @@
           "Garlic Aioli",
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
+        ],
+        "Protein": [
+          "Tuna Salad"
         ],
         "Side": [
           "French Baguette",
@@ -11648,6 +11674,9 @@
           "Sesame Ginger Dressing",
           "Green Goddess Dressing"
         ],
+        "Protein": [
+          "Steak"
+        ],
         "Side": [
           "French Baguette",
           "Apple",
@@ -11976,6 +12005,9 @@
           "Caesar Dressing",
           "Asian Sesame Vinaigrette",
           "Sesame Ginger Dressing"
+        ],
+        "Protein": [
+          "Chopped Bacon"
         ],
         "Side": [
           "French Baguette",
@@ -13135,6 +13167,9 @@
           "Caesar Dressing",
           "Asian Sesame Vinaigrette",
           "Sesame Ginger Dressing"
+        ],
+        "Protein": [
+          "Chopped Bacon"
         ],
         "Side": [
           "French Baguette",
@@ -27729,6 +27764,9 @@
           "Everything Bagel",
           "Plain Bagel",
           "Sesame Bagel"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -27818,6 +27856,9 @@
           "Everything Bagel",
           "Plain Bagel",
           "Sesame Bagel"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -27907,6 +27948,9 @@
           "Everything Bagel",
           "Plain Bagel",
           "Sesame Bagel"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28006,6 +28050,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28105,6 +28152,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28204,6 +28254,12 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
+        ],
+        "Protein": [
+          "Steak"
         ]
       }
     },
@@ -28303,6 +28359,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28402,6 +28461,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28501,6 +28563,9 @@
           "Everything Bagel",
           "Plain Bagel",
           "Sesame Bagel"
+        ],
+        "Egg": [
+          "Scrambled Egg White"
         ]
       }
     },
@@ -28600,6 +28665,12 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
+        ],
+        "Protein": [
+          "Smoked Chicken"
         ]
       }
     },
@@ -28699,6 +28770,12 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
+        ],
+        "Protein": [
+          "Black Forest Ham"
         ]
       }
     },
@@ -28798,6 +28875,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28897,6 +28977,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -28996,6 +29079,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -29095,6 +29181,9 @@
           "Plain Bagel",
           "Sesame Bagel",
           "Multigrain Bagel Flat"
+        ],
+        "Egg": [
+          "Folded Scrambled Egg"
         ]
       }
     },
@@ -29184,6 +29273,9 @@
           "Garlic Aioli",
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
+        ],
+        "Protein": [
+          "Turkey"
         ],
         "Side": [
           "French Baguette",
@@ -29280,6 +29372,9 @@
           "Garlic Aioli",
           "Farmhouse Ranch Dressing",
           "Greek Dressing"
+        ],
+        "Protein": [
+          "Black Forest Ham"
         ],
         "Side": [
           "French Baguette",
@@ -31328,6 +31423,149 @@
       ]
     },
     {
+      "name": "Diet Pepsi 2-Liter",
+      "category": "Catering",
+      "variants": [
+        {
+          "label": "12 fl oz serving",
+          "completeness": "full",
+          "missing": [],
+          "from": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "sodium": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Diet Pepsi 2-Liter, 2-Liter Bottle) 0 cal (one 12 fl oz serving)"
+            }
+          }
+        },
+        {
+          "label": "Whole bottle (2 L)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)",
+          "estimated": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "sodium": {
+              "value": 225.43,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (0 cal)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Asian Sesame Salad Platter",
       "category": "Catering",
       "variants": [
@@ -32861,6 +33099,149 @@
       ]
     },
     {
+      "name": "Starry 2-Liter",
+      "category": "Catering",
+      "variants": [
+        {
+          "label": "12 fl oz serving",
+          "completeness": "full",
+          "missing": [],
+          "from": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "carbs": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "sugars": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Starry 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            }
+          }
+        },
+        {
+          "label": "Whole bottle (2 L)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
+          "estimated": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
+          "numbers": {
+            "calories": {
+              "value": 845.35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "carbs": {
+              "value": 219.79,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "sodium": {
+              "value": 197.25,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "sugars": {
+              "value": 219.79,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Organic Chocolate Milk",
       "category": "Catering",
       "variants": [
@@ -33147,6 +33528,149 @@
               "level": "L1",
               "method": "published",
               "source": "Panera catering site (Small Southwest Chicken Ranch Salad, Small) 1890 cal"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pepsi 2-Liter",
+      "category": "Catering",
+      "variants": [
+        {
+          "label": "12 fl oz serving",
+          "completeness": "full",
+          "missing": [],
+          "from": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)",
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "carbs": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "sodium": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            },
+            "sugars": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "Panera catering site (Pepsi 2-Liter, 2-Liter Bottle) 150 cal (one 12 fl oz serving)"
+            }
+          }
+        },
+        {
+          "label": "Whole bottle (2 L)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)",
+          "estimated": "Estimated: Panera prints one 12 fl oz serving; the whole 2-liter bottle is that serving x 5.64.",
+          "numbers": {
+            "calories": {
+              "value": 845.35,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "carbs": {
+              "value": 231.06,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "sodium": {
+              "value": 169.07,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
+            },
+            "sugars": {
+              "value": 231.06,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: 67.63 / 12 x Panera's 12 fl oz serving (150 cal)"
             }
           }
         }
