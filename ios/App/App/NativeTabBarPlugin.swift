@@ -355,17 +355,36 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         let height = frame.height
         let gap: CGFloat = 10
         let tabsWidth = max(0, frame.width - height - gap)
-        tabBar.frame = CGRect(x: frame.minX, y: frame.minY, width: tabsWidth, height: height)
-        tabBar.layoutIfNeeded()
-
-        // iOS 26 draws the tab capsule inside the bar's frame, a little
-        // smaller than the frame. The Order circle copies that capsule's
-        // height and center line so the two always match.
-        var circle = CGRect(x: frame.minX + tabsWidth + gap, y: frame.minY, width: height, height: height)
-        if let capsule = tabCapsuleFrame() {
-            let size = capsule.height
-            circle = CGRect(x: capsule.maxX + gap, y: capsule.midY - size / 2, width: size, height: size)
+        // iOS 26 draws the tab capsule inside the bar's frame with insets of
+        // its own (on a 62pt bar it came out 41pt tall). Grow the bar's frame
+        // until the capsule itself fills the target rect, then put an Order
+        // circle of the same height beside it.
+        let target = CGRect(x: frame.minX, y: frame.minY, width: tabsWidth, height: height)
+        // Start from the last fitted frame for this target, so a settled bar
+        // is never knocked back to the small size and re-laid out.
+        var barFrame = fitted?.target == target ? fitted!.bar : target
+        fitLog = ""
+        for _ in 0..<4 {
+            if tabBar.frame != barFrame { tabBar.frame = barFrame }
+            tabBar.setNeedsLayout()
+            tabBar.layoutIfNeeded()
+            let found = tabCapsuleFrame()
+            fitLog += "fit bar \(tabBar.frame) capsule \(found.map { "\($0)" } ?? "none")\n"
+            guard let capsule = found else { break }
+            let dl = capsule.minX - target.minX, dt = capsule.minY - target.minY
+            let dr = target.maxX - capsule.maxX, db = target.maxY - capsule.maxY
+            if abs(dl) + abs(dt) + abs(dr) + abs(db) < 1 { break }
+            barFrame = CGRect(
+                x: barFrame.minX - dl,
+                y: barFrame.minY - dt,
+                width: barFrame.width + dl + dr,
+                height: barFrame.height + dt + db
+            )
         }
+        fitted = (target, tabBar.frame)
+        let capsule = tabCapsuleFrame() ?? target
+        let size = capsule.height
+        let circle = CGRect(x: capsule.maxX + gap, y: capsule.midY - size / 2, width: size, height: size)
         orderGlass.frame = circle
         orderButton.frame = orderGlass.bounds
 
@@ -392,7 +411,10 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         return best
     }
 
+    private var fitLog = ""
+    private var fitted: (target: CGRect, bar: CGRect)?
+
     var debugDescriptionForShots: String {
-        "tabBar \(tabBar.frame) capsule \(tabCapsuleFrame().map { "\($0)" } ?? "none") order \(orderGlass.frame)\n"
+        fitLog + "tabBar \(tabBar.frame) capsule \(tabCapsuleFrame().map { "\($0)" } ?? "none") order \(orderGlass.frame)\n"
     }
 }

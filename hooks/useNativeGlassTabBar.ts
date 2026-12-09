@@ -88,6 +88,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
     let frame = 0;
     let lastSent = "";
     let resting: { x: number; y: number; width: number; height: number } | null = null;
+    let restingVisible = false;
     const send = () => {
       frame = 0;
       const nav = navRef.current;
@@ -110,8 +111,11 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
           height: Math.round(rect.height * 2) / 2,
         };
       }
+      // Past either end the web bar is dragged partly off screen, so the
+      // cover check would wrongly hide the native bar. Keep the last answer.
+      if (overscroll === 0) restingVisible = !typing && !isCovered(nav);
       const options = {
-        visible: !typing && !isCovered(nav),
+        visible: typing ? false : restingVisible,
         active: current ?? "",
         badge: count,
         dark: getTheme() === "dark",
