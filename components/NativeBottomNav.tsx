@@ -2,13 +2,22 @@
 
 import { Bookmark, CircleUserRound, Home, Store } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useMemo, type ReactNode } from "react";
+import { useMemo, useRef, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
+import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
 import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
+
+const NATIVE_HREFS: Record<NativeDestination, string> = {
+  home: "/",
+  search: "/search",
+  saved: "/saved",
+  profile: "/profile",
+  order: "/cart",
+};
 
 // The last tab root visited: a restaurant page opened from it stays under that tab.
 let openedFrom: NativeDestination | null = null;
@@ -61,12 +70,24 @@ export default function NativeBottomNav() {
     guardNavigation(() => router.replace(href));
   };
 
+  // iOS 26+: a real Liquid Glass bar is drawn natively over this one. This
+  // bar stays in place, invisible, so the native one can copy its position.
+  const navRef = useRef<HTMLElement>(null);
+  const nativeGlass = useNativeGlassTabBar({
+    navRef,
+    active: destination,
+    badge: cartCount,
+    keyboardOpen,
+    onTap: (id) => navigate(NATIVE_HREFS[id]),
+  });
+
   return (
     <nav
+      ref={navRef}
       aria-label="Primary navigation"
-      aria-hidden={keyboardOpen ? true : undefined}
+      aria-hidden={keyboardOpen || nativeGlass ? true : undefined}
       inert={keyboardOpen}
-      className={`native-bottom-nav fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
+      className={`native-bottom-nav ${nativeGlass ? "native-glass-host" : ""} fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
       <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>

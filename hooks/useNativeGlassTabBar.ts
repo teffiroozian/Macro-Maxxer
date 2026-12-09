@@ -1,0 +1,120 @@
+"use client";
+
+import { useEffect, useRef, useState, type RefObject } from "react";
+import { Capacitor, registerPlugin, type Plugin, type PluginListenerHandle } from "@capacitor/core";
+import { getTheme, subscribeToTheme } from "@/lib/theme";
+import type { NativeDestination } from "@/lib/native/navigation";
+
+type NativeTabBarPlugin = Plugin & {
+  isSupported(): Promise<{ supported: boolean }>;
+  update(options: {
+    visible: boolean;
+    active: string;
+    badge: number;
+    dark: boolean;
+    x: number;
+    y: number;
+    width: number;
+    height: number;
+  }): Promise<void>;
+  addListener(event: "tap", listener: (data: { id: NativeDestination }) => void): Promise<PluginListenerHandle>;
+};
+
+const NativeTabBar = registerPlugin<NativeTabBarPlugin>("NativeTabBar");
+
+let supportPromise: Promise<boolean> | null = null;
+function nativeGlassSupported() {
+  if (!Capacitor.isNativePlatform() || !Capacitor.isPluginAvailable("NativeTabBar")) return Promise.resolve(false);
+  supportPromise ??= NativeTabBar.isSupported().then((result) => result.supported).catch(() => false);
+  return supportPromise;
+}
+
+// True when a sheet, dialog or anything else is drawn over the web tab bar:
+// the native bar then hides, exactly as the web bar would be covered.
+function isCovered(nav: HTMLElement) {
+  const rect = nav.getBoundingClientRect();
+  if (rect.width === 0 || rect.height === 0) return true;
+  const y = rect.top + rect.height / 2;
+  return [rect.left + 24, rect.left + rect.width / 2, rect.right - 24].some((x) => {
+    const top = document.elementFromPoint(x, y);
+    return !top || !nav.contains(top);
+  });
+}
+
+/**
+ * Mirrors the web tab bar into a native Liquid Glass bar on iOS 26+.
+ * Returns true while the native bar is in charge, so the web bar can hide.
+ */
+export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTap }: {
+  navRef: RefObject<HTMLElement | null>;
+  active: NativeDestination | null;
+  badge: number;
+  keyboardOpen: boolean;
+  onTap: (id: NativeDestination) => void;
+}) {
+  const [enabled, setEnabled] = useState(false);
+  const onTapRef = useRef(onTap);
+  useEffect(() => { onTapRef.current = onTap; }, [onTap]);
+  const stateRef = useRef({ active, badge, keyboardOpen });
+  const syncRef = useRef<() => void>(() => {});
+
+  useEffect(() => {
+    let cancelled = false;
+    nativeGlassSupported().then((supported) => { if (!cancelled) setEnabled(supported); });
+    return () => { cancelled = true; };
+  }, []);
+
+  useEffect(() => {
+    if (!enabled) return;
+    let frame = 0;
+    let lastSent = "";
+    const send = () => {
+      frame = 0;
+      const nav = navRef.current;
+      if (!nav) return;
+      const { active: current, badge: count, keyboardOpen: typing } = stateRef.current;
+      const rect = nav.getBoundingClientRect();
+      const options = {
+        visible: !typing && !isCovered(nav),
+        active: current ?? "",
+        badge: count,
+        dark: getTheme() === "dark",
+        x: Math.round(rect.left * 2) / 2,
+        y: Math.round(rect.top * 2) / 2,
+        width: Math.round(rect.width * 2) / 2,
+        height: Math.round(rect.height * 2) / 2,
+      };
+      const key = JSON.stringify(options);
+      if (key === lastSent) return;
+      lastSent = key;
+      NativeTabBar.update(options).catch(() => {});
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(send); };
+    syncRef.current = schedule;
+
+    const tap = NativeTabBar.addListener("tap", ({ id }) => onTapRef.current(id));
+    const observer = new MutationObserver(schedule);
+    observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "open", "hidden"] });
+    const events = ["resize", "transitionend", "animationend", "scroll"] as const;
+    events.forEach((name) => window.addEventListener(name, schedule, { passive: true, capture: true }));
+    const unsubscribeTheme = subscribeToTheme(schedule);
+    schedule();
+
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      syncRef.current = () => {};
+      observer.disconnect();
+      events.forEach((name) => window.removeEventListener(name, schedule, { capture: true }));
+      unsubscribeTheme();
+      tap.then((handle) => handle.remove()).catch(() => {});
+      NativeTabBar.update({ visible: false, active: "", badge: 0, dark: false, x: 0, y: 0, width: 0, height: 0 }).catch(() => {});
+    };
+  }, [enabled, navRef]);
+
+  useEffect(() => {
+    stateRef.current = { active, badge, keyboardOpen };
+    syncRef.current();
+  }, [active, badge, keyboardOpen]);
+
+  return enabled;
+}

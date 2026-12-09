@@ -29,5 +29,6 @@ class AppBridgeViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
         webView?.allowsBackForwardNavigationGestures = true
+        bridge?.registerPluginInstance(NativeTabBarPlugin())
     }
 }

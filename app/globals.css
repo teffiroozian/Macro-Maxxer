@@ -955,6 +955,10 @@ html.capacitor-native .native-bottom-nav {
     max-width: 448px;
     margin-inline: auto;
 }
+/* The native Liquid Glass bar (iOS 26+) draws on top; this one only marks the spot. */
+html.capacitor-native .native-bottom-nav.native-glass-host {
+    opacity: 0 !important;
+}
 html.capacitor-native .native-order-tab:not(.native-order-active):active {
     background-color: rgb(15 23 42 / .06);
 }
