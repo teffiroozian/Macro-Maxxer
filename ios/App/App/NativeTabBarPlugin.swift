@@ -135,7 +135,7 @@ final class GlassTabBar: UIView, UITabBarDelegate {
 
     private let tabs = [
         Tab(id: "home", label: "Home", symbol: "house", selectedSymbol: "house.fill"),
-        Tab(id: "search", label: "Restaurants", symbol: "fork.knife", selectedSymbol: "fork.knife"),
+        Tab(id: "search", label: "Search", symbol: "magnifyingglass", selectedSymbol: "magnifyingglass"),
         Tab(id: "saved", label: "Saved", symbol: "bookmark", selectedSymbol: "bookmark.fill"),
         Tab(id: "profile", label: "Profile", symbol: "person.crop.circle", selectedSymbol: "person.crop.circle.fill"),
     ]
