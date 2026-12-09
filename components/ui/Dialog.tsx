@@ -1,7 +1,8 @@
 "use client";
 
-import type { ReactNode, RefObject } from "react";
+import { useRef, type ReactNode, type RefObject } from "react";
 import { useDialogA11y } from "@/hooks/useDialogA11y";
+import { useSheetDragToClose } from "@/hooks/useSheetDragToClose";
 
 type DialogProps = {
   onClose: () => void;
@@ -35,6 +36,9 @@ export default function Dialog({
   presentation = "responsive",
 }: DialogProps) {
   useDialogA11y({ isOpen: true, onClose, initialFocusRef });
+  // Bottom sheets close with a pull down, like iOS sheets.
+  const panelRef = useRef<HTMLDivElement>(null);
+  useSheetDragToClose(panelRef, onClose, presentation === "bottom-sheet");
 
   return (
     <div
@@ -48,6 +52,7 @@ export default function Dialog({
       onClick={onClose}
     >
       <div
+        ref={panelRef}
         className={`${presentation === "bottom-sheet"
           ? "relative w-full rounded-t-[24px] bg-white px-5 pb-[max(1.25rem,var(--safe-area-bottom))] pt-5 shadow-elev-modal"
           : "relative w-full max-w-[420px] rounded-[24px] bg-white p-5 shadow-elev-modal"} ${panelClassName}`.trim()}

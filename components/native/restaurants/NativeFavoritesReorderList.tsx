@@ -61,7 +61,8 @@ export default function NativeFavoritesReorderList({ favorites, className, onMov
 
   return (
     <>
-      <ul className={className}>
+      {/* Reordering drags vertically: the sheet must not take it as a pull to close. */}
+      <ul className={className} data-sheet-no-drag>
         {favorites.map((restaurant, index) => {
           const dragging = drag?.id === restaurant.id;
           const settling = settle?.id === restaurant.id;
