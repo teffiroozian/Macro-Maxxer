@@ -113,7 +113,8 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       }
       // Past either end the web bar is dragged partly off screen, so the
       // cover check would wrongly hide the native bar. Keep the last answer.
-      if (overscroll === 0) restingVisible = !typing && !isCovered(nav);
+      const sliding = document.documentElement.dataset.nav !== undefined;
+      if (overscroll === 0 && !sliding) restingVisible = !typing && !isCovered(nav);
       const options = {
         visible: typing ? false : restingVisible,
         active: current ?? "",
@@ -132,6 +133,12 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
     const tap = NativeTabBar.addListener("tap", ({ id }) => onTapRef.current(id));
     const observer = new MutationObserver(schedule);
     observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "open", "hidden"] });
+    // During a page slide the old screen is a frozen picture, so the cover
+    // check can't see the web bar and hides the native one. Nothing in the
+    // page changes when the slide ends, so check again then (data-nav goes
+    // away), or the bar stays hidden until the next scroll.
+    const slideObserver = new MutationObserver(schedule);
+    slideObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-nav"] });
     const events = ["resize", "transitionend", "animationend", "scroll"] as const;
     events.forEach((name) => window.addEventListener(name, schedule, { passive: true, capture: true }));
     const unsubscribeTheme = subscribeToTheme(schedule);
@@ -141,6 +148,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       if (frame) cancelAnimationFrame(frame);
       syncRef.current = () => {};
       observer.disconnect();
+      slideObserver.disconnect();
       events.forEach((name) => window.removeEventListener(name, schedule, { capture: true }));
       unsubscribeTheme();
       tap.then((handle) => handle.remove()).catch(() => {});

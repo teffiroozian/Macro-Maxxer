@@ -109,7 +109,21 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + delay + 1.5) {
             scroll.setContentOffset(.zero, animated: false)
-            try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
+            // Then a page slide: open a restaurant the way a tap would, and
+            // check the tab bar is still there once the slide has ended.
+            webView.evaluateJavaScript("document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", completionHandler: nil)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { [weak self] in
+                shot("4-after-slide")
+                let state = self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)\n" } ?? "no bar\n"
+                // And a ready-made item, which opens in the builder.
+                webView.evaluateJavaScript("[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", completionHandler: nil)
+                DispatchQueue.main.asyncAfter(deadline: .now() + 3) { [weak self] in
+                    shot("5-builder")
+                    let builder = self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)\n" } ?? "no bar\n"
+                    try? (state + builder).write(to: folder.appendingPathComponent("after-slide.txt"), atomically: true, encoding: .utf8)
+                    try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
+                }
+            }
         }
     }
     #endif
