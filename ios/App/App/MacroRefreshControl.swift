@@ -44,8 +44,13 @@ final class MacroRefreshControl: NSObject {
         }
     }
 
+    // The spinner takes its color from the app's theme, not the phone's:
+    // the two can differ, and a white spinner on the light page is invisible.
     func setDark(_ dark: Bool) {
         ring.overrideUserInterfaceStyle = dark ? .dark : .light
+        ring.color = dark
+            ? UIColor(red: 148 / 255, green: 163 / 255, blue: 184 / 255, alpha: 1)
+            : UIColor(red: 71 / 255, green: 85 / 255, blue: 105 / 255, alpha: 1)
     }
 
     func bringToFront() {
@@ -136,27 +141,3 @@ final class MacroRefreshControl: NSObject {
     }
 }
 
-
-// What shows when the page is pushed up past its end: black, like the space
-// under a lifted sheet in iOS. The top stays the page color (the scroll
-// view's own background), where the refresh spinner sits.
-final class BottomOverscrollBackdrop: NSObject {
-    private let backdrop = UIView()
-    private var sizeObservation: NSKeyValueObservation?
-
-    init(scrollView: UIScrollView) {
-        super.init()
-        backdrop.backgroundColor = .black
-        backdrop.isUserInteractionEnabled = false
-        scrollView.insertSubview(backdrop, at: 0)
-        sizeObservation = scrollView.observe(\.contentSize, options: [.initial, .new]) { [weak self] scrollView, _ in
-            self?.place(in: scrollView)
-        }
-    }
-
-    private func place(in scrollView: UIScrollView) {
-        let height = max(scrollView.contentSize.height, scrollView.bounds.height)
-        backdrop.frame = CGRect(x: -500, y: height, width: scrollView.bounds.width + 1000, height: 2000)
-        scrollView.sendSubviewToBack(backdrop)
-    }
-}

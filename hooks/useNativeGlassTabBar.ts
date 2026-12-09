@@ -87,6 +87,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
     if (!enabled) return;
     let frame = 0;
     let lastSent = "";
+    let resting: { x: number; y: number; width: number; height: number } | null = null;
     const send = () => {
       frame = 0;
       const nav = navRef.current;
@@ -98,15 +99,23 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       // tab bar, while the page lifts or drops under it.
       const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
       const overscroll = window.scrollY - Math.min(Math.max(window.scrollY, 0), maxScroll);
+      // While the page is past either end, keep the last resting position
+      // instead of chasing the bounce: chasing it arrives a frame late and
+      // makes the bar jitter.
+      if (overscroll === 0 || !resting) {
+        resting = {
+          x: Math.round(rect.left * 2) / 2,
+          y: Math.round((rect.top + overscroll) * 2) / 2,
+          width: Math.round(rect.width * 2) / 2,
+          height: Math.round(rect.height * 2) / 2,
+        };
+      }
       const options = {
         visible: !typing && !isCovered(nav),
         active: current ?? "",
         badge: count,
         dark: getTheme() === "dark",
-        x: Math.round(rect.left * 2) / 2,
-        y: Math.round((rect.top + overscroll) * 2) / 2,
-        width: Math.round(rect.width * 2) / 2,
-        height: Math.round(rect.height * 2) / 2,
+        ...resting,
       };
       const key = JSON.stringify(options);
       if (key === lastSent) return;

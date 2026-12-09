@@ -18,7 +18,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
 
     private var bar: UIView?
     private var refresher: MacroRefreshControl?
-    private var bottomBackdrop: BottomOverscrollBackdrop?
+    private var dark = false
 
     // Turns the macro ring pull-to-refresh on for the page showing now.
     @objc func setRefresh(_ call: CAPPluginCall) {
@@ -31,6 +31,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             if self.refresher == nil {
                 let refresher = MacroRefreshControl(webView: webView, host: host)
                 refresher.onRefresh = { [weak self] in self?.notifyListeners("refresh", data: [:]) }
+                refresher.setDark(self.dark)
                 self.refresher = refresher
             }
             self.refresher?.enabled = enabled
@@ -41,7 +42,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     }
 
     // Paints everything behind the page in the page color, so a pull or a
-    // bounce past either end never shows black.
+    // bounce past either end shows the page color, never black.
     @objc func setAppearance(_ call: CAPPluginCall) {
         let dark = call.getBool("dark") ?? false
         DispatchQueue.main.async { [weak self] in
@@ -56,9 +57,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             webView.backgroundColor = page
             webView.scrollView.backgroundColor = page
             self.bridge?.viewController?.view.backgroundColor = page
-            if self.bottomBackdrop == nil {
-                self.bottomBackdrop = BottomOverscrollBackdrop(scrollView: webView.scrollView)
-            }
+            self.dark = dark
             self.refresher?.setDark(dark)
             call.resolve()
         }
@@ -118,12 +117,13 @@ struct GlassTabBarState {
     var frame: CGRect
 }
 
-// The four tabs are a real UITabBar, so they get everything iOS tab bars do:
-// Liquid Glass, the lens that follows your finger when you hold and slide
-// across the tabs, and instant selection. Icons only, no labels. The Order
-// bag is its own glass circle beside it.
+// The four tabs sit in one glass capsule that is exactly the frame the web
+// app reports, the same height as the Order circle beside it. Everything is
+// laid out by hand so the size never depends on what UITabBar decides. Press
+// and slide across the tabs and the highlight follows your finger; let go to
+// open that tab.
 @available(iOS 26.0, *)
-final class GlassTabBar: UIView, UITabBarDelegate {
+final class GlassTabBar: UIView {
     var onTap: ((String) -> Void)?
 
     private struct Tab {
@@ -147,8 +147,45 @@ final class GlassTabBar: UIView, UITabBarDelegate {
             : UIColor(red: 0.016, green: 0.47, blue: 0.34, alpha: 1)
     }
 
-    private let tabBar = UITabBar()
-    private var items: [UITabBarItem] = []
+    private final class ItemView: UIView {
+        let icon = UIImageView()
+        let title = UILabel()
+        var activate: (() -> Void)?
+
+        override init(frame: CGRect) {
+            super.init(frame: frame)
+            isUserInteractionEnabled = false
+            isAccessibilityElement = true
+            accessibilityTraits = .button
+            icon.contentMode = .scaleAspectFit
+            title.font = .systemFont(ofSize: 10, weight: .semibold)
+            title.textAlignment = .center
+            addSubview(icon)
+            addSubview(title)
+        }
+
+        required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
+
+        override func layoutSubviews() {
+            super.layoutSubviews()
+            // A 24pt icon over a 12pt label line, centered together.
+            let iconSize: CGFloat = 24
+            let gap: CGFloat = 2
+            let textHeight: CGFloat = 12
+            let top = (bounds.height - iconSize - gap - textHeight) / 2
+            icon.frame = CGRect(x: (bounds.width - iconSize) / 2, y: top, width: iconSize, height: iconSize)
+            title.frame = CGRect(x: 0, y: top + iconSize + gap, width: bounds.width, height: textHeight)
+        }
+
+        override func accessibilityActivate() -> Bool {
+            activate?()
+            return activate != nil
+        }
+    }
+
+    private let tabsGlass = UIVisualEffectView()
+    private let pill = UIView()
+    private var itemViews: [ItemView] = []
     private let orderGlass = UIVisualEffectView()
     private let orderButton = UIButton(type: .custom)
     private let badgeLabel = UILabel()
@@ -156,8 +193,11 @@ final class GlassTabBar: UIView, UITabBarDelegate {
     // What the bar shows right now. A tap sets it at once, so the icon turns
     // green on touch instead of after the page has changed.
     private var shownActive = ""
+    // The tab under the finger while it is held down on the bar.
+    private var trackingIndex: Int?
     private var tappedAt: Date?
     private var hasLaidOut = false
+    private let inset: CGFloat = 4
 
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -165,26 +205,31 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         isHidden = true
         alpha = 0
 
-        items = tabs.enumerated().map { index, tab in
-            let item = UITabBarItem(
-                title: tab.label,
-                image: UIImage(named: tab.image),
-                selectedImage: UIImage(named: tab.selectedImage)
-            )
-            // Small labels under the icons.
-            let font = UIFont.systemFont(ofSize: 10, weight: .semibold)
-            item.setTitleTextAttributes([.font: font], for: .normal)
-            item.setTitleTextAttributes([.font: font], for: .selected)
-            item.tag = index
-            item.accessibilityLabel = tab.label
-            item.accessibilityIdentifier = "tab-\(tab.id)"
-            return item
+        tabsGlass.effect = UIGlassEffect()
+        tabsGlass.clipsToBounds = true
+        tabsGlass.cornerConfiguration = .capsule()
+        addSubview(tabsGlass)
+
+        pill.isUserInteractionEnabled = false
+        pill.backgroundColor = UIColor.label.withAlphaComponent(0.08)
+        tabsGlass.contentView.addSubview(pill)
+
+        itemViews = tabs.map { tab in
+            let view = ItemView()
+            view.title.text = tab.label
+            view.accessibilityLabel = tab.label
+            view.accessibilityIdentifier = "tab-\(tab.id)"
+            view.activate = { [weak self] in self?.select(tab.id) }
+            tabsGlass.contentView.addSubview(view)
+            return view
         }
-        tabBar.items = items
-        tabBar.delegate = self
-        tabBar.tintColor = green
-        tabBar.unselectedItemTintColor = .label
-        addSubview(tabBar)
+        tabsGlass.contentView.accessibilityElements = itemViews
+
+        // Zero delay, so it reads a plain tap and a hold-and-slide alike.
+        let press = UILongPressGestureRecognizer(target: self, action: #selector(pressed(_:)))
+        press.minimumPressDuration = 0
+        press.allowableMovement = .greatestFiniteMagnitude
+        tabsGlass.addGestureRecognizer(press)
 
         let orderEffect = UIGlassEffect()
         orderEffect.isInteractive = true
@@ -214,20 +259,50 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         return hit === self ? nil : hit
     }
 
-    func tabBar(_ tabBar: UITabBar, didSelect item: UITabBarItem) {
-        select(tabs[item.tag].id)
+    private let tapHaptic = UISelectionFeedbackGenerator()
+
+    private func index(at x: CGFloat) -> Int {
+        let width = max(1, tabsGlass.bounds.width - inset * 2)
+        let slot = width / CGFloat(tabs.count)
+        return min(tabs.count - 1, max(0, Int((x - inset) / slot)))
     }
 
-    private let tapHaptic = UISelectionFeedbackGenerator()
+    @objc private func pressed(_ press: UILongPressGestureRecognizer) {
+        let point = press.location(in: tabsGlass)
+        switch press.state {
+        case .began:
+            tapHaptic.prepare()
+            trackingIndex = index(at: point.x)
+            configure(animated: true)
+        case .changed:
+            let next = index(at: point.x)
+            if next != trackingIndex {
+                trackingIndex = next
+                // A tick each time the highlight moves to another tab.
+                tapHaptic.selectionChanged()
+                configure(animated: true)
+            }
+        case .ended:
+            let final = trackingIndex ?? index(at: point.x)
+            trackingIndex = nil
+            // Lifting well outside the bar cancels, like sliding off a button.
+            if tabsGlass.bounds.insetBy(dx: -24, dy: -40).contains(point) {
+                select(tabs[final].id)
+            } else {
+                configure(animated: true)
+            }
+        default:
+            trackingIndex = nil
+            configure(animated: true)
+        }
+    }
 
     private func select(_ id: String) {
         // A light tick on every tab tap, as system tab bars give.
         tapHaptic.selectionChanged()
         tappedAt = Date()
-        if shownActive != id {
-            shownActive = id
-            configure(animated: true)
-        }
+        shownActive = id
+        configure(animated: true)
         onTap?(id)
     }
 
@@ -245,9 +320,11 @@ final class GlassTabBar: UIView, UITabBarDelegate {
                 shownActive = next.active
             }
         }
+        if next.frame != previous.frame || !hasLaidOut {
+            setNeedsLayout()
+            layoutIfNeeded()
+        }
         configure(animated: hasLaidOut)
-        setNeedsLayout()
-        layoutIfNeeded()
 
         if next.visible != previous.visible || !hasLaidOut {
             if next.visible { isHidden = false }
@@ -267,11 +344,45 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         hasLaidOut = true
     }
 
+    private func slotFrame(_ index: Int) -> CGRect {
+        let width = max(0, tabsGlass.bounds.width - inset * 2)
+        let slot = width / CGFloat(tabs.count)
+        return CGRect(x: inset + slot * CGFloat(index), y: inset, width: slot, height: max(0, tabsGlass.bounds.height - inset * 2))
+    }
+
     private func configure(animated: Bool) {
-        let index = tabs.firstIndex { $0.id == shownActive }
-        let item = index.map { items[$0] }
-        if tabBar.selectedItem !== item {
-            tabBar.selectedItem = item
+        let activeIndex = tabs.firstIndex { $0.id == shownActive }
+        let highlighted = trackingIndex ?? activeIndex
+
+        for (index, view) in itemViews.enumerated() {
+            let on = index == highlighted
+            view.icon.image = UIImage(named: on ? tabs[index].selectedImage : tabs[index].image)
+            view.icon.tintColor = on ? green : .label
+            view.title.textColor = on ? green : .label
+            view.accessibilityTraits = index == activeIndex ? [.button, .selected] : .button
+        }
+
+        let movePill = {
+            if let highlighted {
+                self.pill.frame = self.slotFrame(highlighted)
+                self.pill.layer.cornerRadius = self.pill.bounds.height / 2
+                self.pill.alpha = 1
+                // Swells a little while a finger is holding it.
+                self.pill.transform = self.trackingIndex == nil ? .identity : CGAffineTransform(scaleX: 1.06, y: 1.06)
+            } else {
+                self.pill.alpha = 0
+                self.pill.transform = .identity
+            }
+        }
+        // Set the frame with no transform on, then put the swell back.
+        if animated && !UIAccessibility.isReduceMotionEnabled && pill.alpha > 0 && highlighted != nil {
+            UIView.animate(withDuration: 0.32, delay: 0, usingSpringWithDamping: 0.82, initialSpringVelocity: 0.4, options: [.beginFromCurrentState, .allowUserInteraction]) {
+                self.pill.transform = .identity
+                movePill()
+            }
+        } else {
+            pill.transform = .identity
+            movePill()
         }
 
         let orderActive = shownActive == "order"
@@ -302,14 +413,19 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         let frame = state.frame
         guard frame.width > 0 else { return }
 
+        // The capsule and the circle share one height and one top edge.
         let height = frame.height
         let gap: CGFloat = 10
         let tabsWidth = max(0, frame.width - height - gap)
-        tabBar.frame = CGRect(x: frame.minX, y: frame.minY, width: tabsWidth, height: height)
+        tabsGlass.frame = CGRect(x: frame.minX, y: frame.minY, width: tabsWidth, height: height)
+        for (index, view) in itemViews.enumerated() {
+            view.frame = slotFrame(index)
+        }
         orderGlass.frame = CGRect(x: frame.minX + tabsWidth + gap, y: frame.minY, width: height, height: height)
         orderButton.frame = orderGlass.bounds
 
         let badgeWidth = max(18, badgeLabel.intrinsicContentSize.width + 10)
         badgeLabel.frame = CGRect(x: orderGlass.frame.maxX - badgeWidth - 6, y: orderGlass.frame.minY + 6, width: badgeWidth, height: 18)
+        if trackingIndex == nil { configure(animated: false) }
     }
 }
