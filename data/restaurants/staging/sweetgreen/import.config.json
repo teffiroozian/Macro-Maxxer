@@ -42,6 +42,17 @@
   ]
  },
  "sizes": { "pattern": "^(.*) \\((Regular|Large)\\)$" },
+ "missingParts": {
+  "why": "A part the item plainly includes but the ordering site does not list: its numbers are the card minus the listed parts (Estimated).",
+  "items": { "Hummus + Focaccia": { "label": "Rosemary Focaccia", "code": "missing-focaccia" } }
+ },
+ "menuPageNames": {
+  "why": "sweetgreen.com/menu names some items differently from the store menus; the ordering-site name is used.",
+  "map": { "Chicken Sesame Crunch": "Chicken Sesame Crunch Salad", "Jasmine Green Tea": "Organic Jasmine Green Tea", "Hibiscus Berry Clover Tea": "Organic Hibiscus Berry Tea",
+   "Harney + Sons Organic Lemonade": "Harney & Sons Organic Lemonade", "Open Water Still Water": "Still Water", "Open Water Sparkling Water": "Sparkling Water",
+   "Roasted Sweet Potatoes + Dip": ["Roasted Sweet Potatoes + Hot Honey Mustard", "Roasted Sweet Potatoes + Green Goddess Ranch"] },
+  "notSold": "Spindrift Grapefruit, Health-Ade Pink Lady Apple and Health-Ade Passionfruit Tangerine are on sweetgreen.com/menu but on no store's ordering menu (all 298 stores in sweetgreen.com's sitemap checked 2026-12-09; 294 answered), so they are left out."
+ },
  "packagedDrinks": {
   "why": "Bottled and canned drinks use the maker's own label from data/packaged-drinks.json; Sweetgreen's table row is checked against it.",
   "list": {

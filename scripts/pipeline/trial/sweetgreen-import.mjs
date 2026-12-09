@@ -81,7 +81,10 @@ for (const s of cfg.evidence.stores.filter(s => s !== PRIMARY)) for (const c of 
 }
 // Menu page vs the cards (the table and ordering site outrank the marketing page).
 for (const m of MENU_PAGE.items) {
-  const it = byName.get(m.name) ?? [...byName.values()].find(i => norm(i.name) === norm(m.name)); if (!it) { checks.menuPage.push(`${m.name}: on the menu page, not on the store menu`); continue; }
+  const alias = cfg.menuPageNames.map[m.name];
+  if (Array.isArray(alias)) { checks.menuPage.push(`${m.name}: on the store menus as ${alias.join(" and ")} (each its own item)`); continue; }
+  const want = alias ?? m.name;
+  const it = byName.get(want) ?? [...byName.values()].find(i => norm(i.name) === norm(want)); if (!it) { checks.menuPage.push(`${m.name}: on the menu page, not on any store menu (left out)`); continue; }
   const n = it.versions[0].n, res = compareCalories(n.calories, m.calories);
   checks.menuPage.push(`${m.name}: menu page ${m.calories} cal ${m.protein ?? "–"}P ${m.carbs ?? "–"}C ${m.fat ?? "–"}F vs card ${n.calories} ${n.protein}P ${n.carbs}C ${n.totalFat}F (${res})`);
   if (res !== "match") conflicts.push({ name: m.name, field: "calories", values: [{ source: "Sweetgreen table + ordering site", value: n.calories }, { source: "sweetgreen.com/menu", value: m.calories }], kept: "Sweetgreen table + ordering site", flagged: res === "conflict" });
@@ -117,6 +120,14 @@ function editsFor(v) {
     tab(tabName(g)).parts.push({ label: lbl, code: `${i.id}${count === 2 ? "x2" : ""}`, n: scale(n, count), count, kind: "default", exact: true,
       from: `Sweetgreen ordering site: ${i.name} ${i.calories} cal per portion${count > 1 ? ` x ${count} (listed ${count} times in this item)` : ""}`,
       light: count === 2 ? { n, how: `one portion (Sweetgreen's own number, ${i.calories} cal)`, exact: true } : lightFor(i, n), extra: count === 1 ? extraFor(g, m, n) : undefined });
+  }
+  // A part the ordering site leaves out (config.missingParts): the card minus the listed parts, Estimated.
+  const miss = cfg.missingParts.items[p.name];
+  if (miss) {
+    const listed = tabs.flatMap(t => t.parts.filter(x => x.kind === "default")), n = minus(v.n, sumPanels(listed.map(x => x.n)));
+    if (!(n.calories > 0)) throw new Error(`${p.name}: missing part ${miss.label} has ${n.calories} cal`);
+    tab("Included").parts.push({ label: miss.label, code: miss.code, n, count: 1, kind: "default", exact: false,
+      from: `Sweetgreen card ${v.n.calories} cal minus the listed parts ${round2(listed.reduce((a, x) => a + x.n.calories, 0))} cal (the ordering site does not list the ${miss.label.toLowerCase()})` });
   }
   // Add-ons: every other option in the item's own groups.
   for (const g of groups) for (const m of g.modifications) {
@@ -201,7 +212,7 @@ for (const it of items) {
     const c0 = per.find(x => x.v === first).c;
     if (c0) { rec.customization = c0.customization; if (c0.defaults.length) rec.ingredients = c0.defaults; }
     const reduced = per.flatMap(x => x.c?.reduced ?? []);
-    if (reduced.length) rec.estimate = { whenReducedIds: reduced, note: "Estimated: Sweetgreen's parts add up to more than its card, so each part was scaled down by the same factor to fit." };
+    if (reduced.length) rec.estimate = { whenReducedIds: reduced, note: cfg.missingParts.items[it.name] ? `Estimated: Sweetgreen does not list the ${cfg.missingParts.items[it.name].label.toLowerCase()}; it is the card minus the listed parts.` : "Estimated: Sweetgreen's parts add up to more than its card, so each part was scaled down by the same factor to fit." };
   }
   for (const x of per) x.v.defaultRecs = (x.v.tabs ?? []).flatMap(t => t.parts.filter(p => p.kind === "default"));
   menuItems.push(rec);
@@ -326,7 +337,7 @@ const md = [
   `- ${singles.length} items in ${variantRows.length} versions + ${bundles.length} bundles: ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none.`,
   ...order.map(c => `  - ${c}: ${cat(c).length} entries`),
   `- Edits on ${editItems} items (${ingredientRecords.length} ingredient records). Removals: ${counts.exact} exact, ${counts.estimated} Estimated, ${counts.skipped} skipped. ${counts.adds} add-ons, ${counts.extras} with Extra, ${counts.lights} with Light.`, "",
-  `## Rules`, "", `- ${cfg.sourceRule}`, `- ${cfg.edits.rule}`, `- ${cfg.edits.extraPaid}`, `- ${cfg.edits.extraDressing}`, `- ${cfg.edits.light}`, `- ${cfg.edits.free}`, `- ${cfg.packagedDrinks.why}`, `- ${cfg.packagedDrinks.notInLabels}`, `- ${cfg.zeroWater.why}`, `- ${cfg.regional.why}`, "",
+  `## Rules`, "", `- ${cfg.sourceRule}`, `- ${cfg.edits.rule}`, `- ${cfg.edits.extraPaid}`, `- ${cfg.edits.extraDressing}`, `- ${cfg.edits.light}`, `- ${cfg.edits.free}`, `- ${cfg.missingParts.why}`, `- ${cfg.menuPageNames.why}`, `- ${cfg.menuPageNames.notSold}`, `- ${cfg.packagedDrinks.why}`, `- ${cfg.packagedDrinks.notInLabels}`, `- ${cfg.zeroWater.why}`, `- ${cfg.regional.why}`, "",
   `## Card checks (table vs ordering site, parts vs card)`, "", ...checks.cards.filter(c => c.result !== "match").map(c => `- ${c.name}: table ${c.table}, ordering ${c.ordering}`),
   `- ${checks.cards.filter(c => c.result === "match").length} of ${checks.cards.length} table cards equal the ordering site's calories.`,
   `- ${checks.partsSum.filter(c => c.exact).length} of ${checks.partsSum.length} items: default parts add up exactly to the card.`, ...checks.partsSum.filter(c => !c.exact).map(c => `  - ${c.name}: parts ${c.parts} vs card ${c.card}`), "",

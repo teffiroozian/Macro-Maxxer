@@ -16,7 +16,7 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
   - Dessert: 4 entries
   - Drinks: 15 entries
   - Catering: 4 entries
-- Edits on 35 items (256 ingredient records). Removals: 256 exact, 9 Estimated, 0 skipped. 1817 add-ons, 1512 with Extra, 58 with Light.
+- Edits on 35 items (257 ingredient records). Removals: 256 exact, 10 Estimated, 0 skipped. 1817 add-ons, 1512 with Extra, 58 with Light.
 
 ## Rules
 
@@ -26,6 +26,9 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
 - Dressings on salads, bowls and plates: Sweetgreen's dressing step offers 1, 2 or 3 portions and its own nutrition calculator adds one full portion per step (Harvest Bowl balsamic 2 portions: +210 cal, +22 g fat). Extra = 2 portions, from that calculator.
 - Light = half of Regular (calculated) on dressings and sauces only: Sweetgreen sells half portions of dressing (wraps: 'one full portion or two half portions') but prints no number for one.
 - No Extra on free parts with no portion step (bases, tortilla, on-the-side dressing, squeezes and seasonings priced $0).
+- A part the item plainly includes but the ordering site does not list: its numbers are the card minus the listed parts (Estimated).
+- sweetgreen.com/menu names some items differently from the store menus; the ordering-site name is used.
+- Spindrift Grapefruit, Health-Ade Pink Lady Apple and Health-Ade Passionfruit Tangerine are on sweetgreen.com/menu but on no store's ordering menu (all 298 stores in sweetgreen.com's sitemap checked 2026-12-09; 294 answered), so they are left out.
 - Bottled and canned drinks use the maker's own label from data/packaged-drinks.json; Sweetgreen's table row is checked against it.
 - Harney & Sons Organic Lemonade: harney.com's own lemonade (16 oz, 170 cal, cane sugar) is not the maple lemonade Sweetgreen sells (80 cal on Sweetgreen's table); no Harney label matches, so Sweetgreen's table is used.
 - Plain water: Sweetgreen's table prints 0 for every nutrient and there is no maker's label to read (house still/sparkling water).
@@ -72,7 +75,7 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
 - Shroomami: menu page 635 cal 18P 50C 42F vs card 665 20P 51C 45F (close)
 - Omega Glow: menu page 750 cal 32P 52C 45F vs card 750 32P 52C 45F (match)
 - Steak Honey Crunch: menu page 625 cal 33P 48C 33F vs card 605 32P 43C 33F (close)
-- Chicken Sesame Crunch: on the menu page, not on the store menu
+- Chicken Sesame Crunch: menu page 615 cal 35P 54C 29F vs card 615 35P 54C 29F (match)
 - Kale Caesar: menu page 545 cal 41P 18C 35F vs card 545 41P 18C 35F (match)
 - Guacamole Greens: menu page 505 cal 27P 32C 30F vs card 505 27P 32C 30F (match)
 - Super Green Goddess: menu page 465 cal 12P 36C 31F vs card 465 12P 36C 32F (match)
@@ -87,21 +90,21 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
 - Honest Kids Apple Juice: menu page 35 cal –P 9C –F vs card 35 0P 9C 0F (match)
 - Rosemary Focaccia: menu page 230 cal 8P 34C 7F vs card 230 8P 34C 7F (match)
 - Hummus + Focaccia: menu page 290 cal 10P 37C 11F vs card 290 10P 37C 11F (match)
-- Roasted Sweet Potatoes + Dip: on the menu page, not on the store menu
+- Roasted Sweet Potatoes + Dip: on the store menus as Roasted Sweet Potatoes + Hot Honey Mustard and Roasted Sweet Potatoes + Green Goddess Ranch (each its own item)
 - SG x Siete: Green Goddess Ranch Potato Chips: menu page 210 cal 3P 27C 10F vs card 220 3P 23C 13F (match)
 - Siete Sea Salt Potato Chips: menu page 220 cal 3P 23C 13F vs card 210 3P 27C 10F (match)
 - Crispy Rice Treat: menu page 190 cal –P –C –F vs card 190 2P 23C 10F (match)
-- Open Water Still Water: on the menu page, not on the store menu
-- Open Water Sparkling Water: on the menu page, not on the store menu
+- Open Water Still Water: menu page 0 cal –P 0C –F vs card 0 0P 0C 0F (match)
+- Open Water Sparkling Water: menu page 0 cal –P 0C –F vs card 0 0P 0C 0F (match)
 - OLIPOP Lemon Lime Soda: menu page 35 cal –P 16C –F vs card 40 0P 15C 0F (match)
 - OLIPOP Vintage Cola: menu page 25 cal –P 16C –F vs card 50 0P 17C 0F (conflict)
 - Spindrift Raspberry Lime: menu page 5 cal –P 1C –F vs card 5 0P 1C 0F (match)
-- Spindrift Grapefruit: on the menu page, not on the store menu
-- Jasmine Green Tea: on the menu page, not on the store menu
-- Hibiscus Berry Clover Tea: on the menu page, not on the store menu
-- Harney + Sons Organic Lemonade: on the menu page, not on the store menu
-- Health-ade kombucha pink lady apple: on the menu page, not on the store menu
-- Health-ade kombucha passionfruit tangerine: on the menu page, not on the store menu
+- Spindrift Grapefruit: on the menu page, not on any store menu (left out)
+- Jasmine Green Tea: menu page 0 cal –P 0C –F vs card 0 0P 0C 0F (match)
+- Hibiscus Berry Clover Tea: menu page 0 cal –P 0C –F vs card 0 0P 0C 0F (match)
+- Harney + Sons Organic Lemonade: menu page 80 cal –P 20C –F vs card 80 0P 20C 0F (match)
+- Health-ade kombucha pink lady apple: on the menu page, not on any store menu (left out)
+- Health-ade kombucha passionfruit tangerine: on the menu page, not on any store menu (left out)
 
 ## Other stores
 
