@@ -41,9 +41,9 @@ test("Panera opens in the staged preview with its own section order; the live pl
   assert.ok(!list[0].isComingSoon && !/Staged Preview/.test(list[0].name), "the staged Panera, not the coming-soon placeholder");
 });
 
-test("248 items in 376 versions, all full panels, plus 140 bundles", () => {
-  assert.equal(orderable.length, 248);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 376);
+test("251 items in 382 versions, all full panels, plus 140 bundles", () => {
+  assert.equal(orderable.length, 251);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 382);
   assert.equal(bundles.length, 140);
   for (const i of orderable) for (const v of i.variants ?? [i]) for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.equal(typeof v.nutrition[k], "number", `${i.name} ${v.label ?? ""} ${k}`);
 });
@@ -61,6 +61,20 @@ test("removals: Panera's with/without rows are exact; sauces and dressings are E
   assert.ok(!(f.estimate?.whenReducedIds ?? []).includes(pecans.id), "pecans are exact");
   const dressing = ing.find((g) => g.label === "White Balsamic Apple Vinaigrette" && g.defaultCount > 0);
   assert.ok(f.estimate?.whenReducedIds?.includes(dressing.id), "the dressing removal is Estimated");
+});
+
+test("proteins and eggs: archived 2021 protein portions and today's egg rows, all Estimated", () => {
+  const s = byName("Steak & Wake"), { ing, conf } = setup(s);
+  const card = conf({}).nutrition.calories, steak = ing.find((g) => g.label === "Steak"), egg = ing.find((g) => g.label === "Folded Scrambled Egg");
+  assert.equal(conf({ [steak.id]: 0 }).nutrition.calories, card - 70, "half of Panera's June 2021 Double Protein - Steak (140)");
+  assert.equal(conf({ [egg.id]: 0 }).nutrition.calories, card - 90, "Panera's current Scrambled Egg row, 1 egg");
+  for (const g of [steak, egg]) assert.ok(s.estimate?.whenReducedIds?.includes(g.id), `${g.label} removal is Estimated`);
+});
+
+test("2-liters: Panera's 12 fl oz serving plus the whole bottle, calculated", () => {
+  const p = byName("Pepsi 2-Liter");
+  assert.deepEqual(p.variants.map((v) => v.label), ["12 fl oz serving", "Whole bottle (2 L)"]);
+  assert.ok(byName("Diet Pepsi 2-Liter") && byName("Starry 2-Liter"));
 });
 
 test("bundles: You Pick Two, Mix & Match, Family Feasts, boxed lunches, You Pick Two Boxed Lunch and catering assortments", () => {
