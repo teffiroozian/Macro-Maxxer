@@ -14,6 +14,7 @@ import HomeSectionHeading from "@/components/home/HomeSectionHeading";
 import HomeSectionContainer, { HOME_VISUAL_WIDTH_CLASS } from "@/components/home/HomeSectionContainer";
 import LiveRestaurantsBadge from "@/components/home/LiveRestaurantsBadge";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import NativePullToRefresh from "@/components/native/NativePullToRefresh";
 import NativeHomePage from "@/components/native/NativeHomePage";
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import { getAllRestaurants, getRestaurantData, toItemSlug } from "@/lib/restaurants";
@@ -141,7 +142,9 @@ export default async function Home() {
   if (IS_CAPACITOR_BUILD) {
     return (
       <Suspense fallback={null}>
-        <NativeHomePage restaurants={liveRestaurants} itemCounts={await getHomeItemCounts()} />
+        <NativePullToRefresh>
+          <NativeHomePage restaurants={liveRestaurants} itemCounts={await getHomeItemCounts()} />
+        </NativePullToRefresh>
       </Suspense>
     );
   }
