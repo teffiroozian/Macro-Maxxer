@@ -41,10 +41,10 @@ test("Panera opens in the staged preview with its own section order; the live pl
   assert.ok(!list[0].isComingSoon && !/Staged Preview/.test(list[0].name), "the staged Panera, not the coming-soon placeholder");
 });
 
-test("248 items in 376 versions, all full panels, plus 102 bundles", () => {
+test("248 items in 376 versions, all full panels, plus 140 bundles", () => {
   assert.equal(orderable.length, 248);
   assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 376);
-  assert.equal(bundles.length, 102);
+  assert.equal(bundles.length, 140);
   for (const i of orderable) for (const v of i.variants ?? [i]) for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.equal(typeof v.nutrition[k], "number", `${i.name} ${v.label ?? ""} ${k}`);
 });
 
@@ -69,6 +69,11 @@ test("bundles: You Pick Two, Mix & Match, Family Feasts, boxed lunches, You Pick
   assert.equal(total("Family Feast"), 4540);
   assert.equal(total("You Pick Two Boxed Lunch"), 1290);
   assert.equal(total("Cookies"), 4560, "4 Chocolate Chipper + 4 Candy + 4 Oatmeal Raisin");
+  // Catering complete meals, per person: one diner's share of each section, from Panera's meal planner.
+  const meals = bundles.filter((b) => / \(per person\)$/.test(b.name));
+  assert.equal(meals.length, 38);
+  assert.equal(total("Soups & Salads Bundle (per person)"), 812.5, "1/4 of a group Broccoli Cheddar 247.5 + 0.14 of a Small Caesar platter 175 + a Chocolate Chipper Cookie 390");
+  assert.ok(menu.items.filter((i) => i.sourceOnly).every((i) => i.category === "Catering" && !orderable.includes(i)), "meal portions stay hidden");
   for (const b of bundles) {
     const slots = resolveBundleSlots(b.bundle, menu.items);
     assert.ok(slots.every((s) => s.resolved.length === s.options.length), `${b.name}: every option resolves`);
