@@ -34,7 +34,7 @@ export const BROWSER_CAPTURE = `
   customizations/500000/version/{V.productCustomization}/{itemId}/{V.i18nPhraseCatalog} for every customizable size
   catering: https://catering.panerabread.com/foundation-api/public/cafe/500000/menu/version/{v}/{categories|placards|products/combos}
   (allergen lists, ingredient statements and image keys are dropped before saving; nothing else is changed)
-  not captured yet: catering "complete meals" (bundles for N diners), public/completemeals/500000/{diners}/{date}/{aggregateVersionId}
+  complete meals (evidence/complete-meals-500000.json, 2026-12-10, diners 5/10/20/30; handed from the page to a local receiver via the URL fragment): public/completemeals/500000/{diners}/{date}/{aggregateVersionId}
   (aggregateVersionId from public/menu/aggregate-version/500000/{date}?busUnit=cater, e.g. 124473 on 2026-12-09; 44 meals at 10 diners,
   each a list of categories with servings allocated per headcount and the products to choose from, each with its own full panel)`;
 
