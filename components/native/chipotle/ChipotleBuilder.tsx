@@ -118,7 +118,7 @@ export default function ChipotleBuilder({ restaurantId, entree, ingredients, con
           <NativeRestaurantLogo src={logo} size={32} />
           <h1 className="min-w-0 truncate text-[15px] font-bold">{title}</h1>
         </div>
-        <button type="button" onClick={() => setConfirmClear(true)} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
+        <button type="button" onClick={() => setConfirmClear(true)} disabled={!build.picked} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-80 disabled:opacity-40 focus-ring">Clear</button>
       </header>
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">

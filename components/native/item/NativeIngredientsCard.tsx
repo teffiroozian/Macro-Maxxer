@@ -47,7 +47,7 @@ export function NativeIngredientsGrid({ tiles, onOpenTab }: { tiles: IngredientT
           <li key={tile.key} className={tile.status === "removed" ? "opacity-40" : ""}>
             {tile.tabId && onOpenTab ? (
               <button type="button" onClick={() => onOpenTab(tile.tabId!)} aria-label={`${tile.name}${tile.status !== "default" ? `, ${STATUS_LABEL[tile.status]}` : ""}. Change`}
-                className="flex w-full cursor-pointer flex-col items-center gap-1.5 rounded-2xl text-center active:opacity-60 focus-ring">
+                className="flex w-full cursor-pointer flex-col items-center gap-1.5 rounded-2xl text-center active:opacity-80 focus-ring">
                 <TileBody tile={tile} />
               </button>
             ) : (

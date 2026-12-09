@@ -27,7 +27,7 @@ export default function SavedFilterBar({ restaurants, restaurantId, sort, onRest
         type="button"
         aria-label={newest ? "Newest first. Tap for oldest first" : "Oldest first. Tap for newest first"}
         onClick={() => onSort(newest ? "oldest" : "newest")}
-        className="flex h-11 shrink-0 cursor-pointer items-center gap-1 pl-2 pr-5 text-[15px] font-semibold text-accent-strong active:opacity-70 focus-ring"
+        className="flex h-11 shrink-0 cursor-pointer items-center gap-1 pl-2 pr-5 text-[15px] font-semibold text-accent-strong active:opacity-80 focus-ring"
       >
         {newest ? "Newest" : "Oldest"}
         <ArrowDownUp size={16} strokeWidth={2.3} aria-hidden="true" />

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+/* In the iOS app, presses come from data-pressed (lib/native/pressState.ts):
+   a short delay and cancel-on-move, so scrolling never flashes a card. */
+@custom-variant active {
+    &:where(html:not(.capacitor-native) *):active { @slot; }
+    &:where(html.capacitor-native *)[data-pressed] { @slot; }
+}
 
 :root {
     --background: #efefef;

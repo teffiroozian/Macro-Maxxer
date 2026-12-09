@@ -30,7 +30,7 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                 const tiles = [...viewed, ...topPicks(restaurant.id, index).filter(p => !viewed.some(v => v.href === p.href))].slice(0, 4);
                 return (
                     <article key={restaurant.id} className="w-full shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
-                        <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-70 focus-ring">
+                        <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-80 focus-ring">
                             <NativeRestaurantLogo src={restaurant.logo} size={40} />
                             <span className="min-w-0 flex-1">
                                 <span className="block truncate text-base font-bold leading-5">{restaurant.name}</span>
@@ -40,7 +40,7 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                         </Link>
                         {tiles.length ? (
                             <div className="mt-3.5 grid grid-cols-4 gap-2.5">{tiles.map(tile => (
-                                <HistoryItemLink key={tile.href} entry={tile} label={`View ${tile.name} at ${restaurant.name}`} className="min-w-0 active:scale-[.98] focus-ring">
+                                <HistoryItemLink key={tile.href} entry={tile} label={`View ${tile.name} at ${restaurant.name}`} className="min-w-0 active:scale-[.99] focus-ring">
                                     <RestaurantItemImage src={tile.image} alt="" imagePresentation={tile.imagePresentation} fallbackClassName="object-cover" containerClassName="aspect-square overflow-hidden rounded-[20px] bg-slate-100" />
                                     <p className="mt-[7px] truncate text-[13px] font-semibold">{tile.name}</p>
                                 </HistoryItemLink>

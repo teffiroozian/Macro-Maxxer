@@ -151,7 +151,7 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
           <NativeRestaurantLogo src={logo} size={32} />
           <h1 className="min-w-0 truncate text-[15px] font-bold">{item.name}</h1>
         </div>
-        <button type="button" onClick={() => setConfirmClear(true)} disabled={!selectedRows.length} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-70 disabled:opacity-40 focus-ring">Clear</button>
+        <button type="button" onClick={() => setConfirmClear(true)} disabled={!selectedRows.length} className="flex h-11 shrink-0 cursor-pointer items-center px-1.5 text-base font-semibold text-accent-strong active:opacity-80 disabled:opacity-40 focus-ring">Clear</button>
       </header>
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
@@ -457,7 +457,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
-          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[0.98] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring ${complete ? "" : "opacity-70"}`}>Add to order</button>
+          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring ${complete ? "" : "opacity-70"}`}>Add to order</button>
         </div>
       </section>
     </>

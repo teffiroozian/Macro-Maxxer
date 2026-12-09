@@ -50,7 +50,7 @@ export default function NativeTopPicks({ restaurantId, picks, onSeeAll }: {
                       type="button"
                       onClick={() => void openPreview(restaurantId, item)}
                       aria-label={`${item.name}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`}
-                      className="flex w-full items-center gap-3 px-[14px] py-3 text-left transition-[transform,background-color] duration-120 active:scale-[0.98] active:bg-slate-50 motion-reduce:active:scale-100 focus-ring dark:active:bg-surface-hover"
+                      className="flex w-full items-center gap-3 px-[14px] py-3 text-left transition-[transform,background-color] duration-120 active:scale-[.99] active:bg-slate-50 motion-reduce:active:scale-100 focus-ring dark:active:bg-surface-hover"
                     >
                       <span className={`font-heading w-[18px] text-center text-base font-bold ${index === 0 ? "text-accent-strong" : "text-slate-400"}`} aria-hidden="true">{index + 1}</span>
                       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="size-[52px] shrink-0 overflow-hidden rounded-xl bg-slate-100" />

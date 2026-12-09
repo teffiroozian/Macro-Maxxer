@@ -9,7 +9,7 @@ export default function NativeFactsCard({ nutrition, onOpen }: { nutrition: Nutr
   ].filter((cell): cell is typeof cell & { value: number } => typeof cell.value === "number" && Number.isFinite(cell.value));
   // The whole card opens the label: the numbers, the space between, and "Full label" at the bottom right.
   return (
-    <button type="button" aria-haspopup="dialog" onClick={onOpen} aria-label="Open the full nutrition label" className="flex w-full cursor-pointer flex-col gap-[18px] text-left active:opacity-70 focus-ring">
+    <button type="button" aria-haspopup="dialog" onClick={onOpen} aria-label="Open the full nutrition label" className="flex w-full cursor-pointer flex-col gap-[18px] text-left active:opacity-80 focus-ring">
       {cells.length ? (
         <span className="mx-5 flex self-stretch border-t border-[#f1f5f9] pt-[14px]">
           {cells.map((cell, index) => (

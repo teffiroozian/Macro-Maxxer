@@ -8,7 +8,7 @@ import type { RestaurantIndexEntry } from "@/types/restaurant";
 
 const FOOD = "/restaurants/chipotle/menu/high-protein";
 const PHOTOS = [`${FOOD}/high-protein-low-calorie-bowl.jpg`, `${FOOD}/double-high-protein-bowl.jpg`, `${FOOD}/double-high-protein-burrito.jpg`];
-const softButton = "flex w-full cursor-pointer items-center justify-center bg-accent-soft font-bold text-accent-strong active:opacity-70 focus-ring";
+const softButton = "flex w-full cursor-pointer items-center justify-center bg-accent-soft font-bold text-accent-strong active:opacity-80 focus-ring";
 
 export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderAgain }: {
   orders: PastOrder[];

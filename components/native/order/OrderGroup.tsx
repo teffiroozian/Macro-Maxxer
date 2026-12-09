@@ -20,7 +20,7 @@ export default function OrderGroup({ restaurant, items, loadingId, onEdit, onRem
         {restaurant ? <NativeRestaurantLogo src={restaurant.logo} size={28} /> : null}
         <h2 className="min-w-0 flex-1 truncate text-lg font-bold">{name}</h2>
         {restaurant ? (
-          <Link href={`/restaurant/${restaurant.id}`} aria-label={`Add items from ${name}`} className="flex h-11 shrink-0 items-center gap-1.5 px-1 text-[15px] font-semibold text-accent-strong active:opacity-70 focus-ring">
+          <Link href={`/restaurant/${restaurant.id}`} aria-label={`Add items from ${name}`} className="flex h-11 shrink-0 items-center gap-1.5 px-1 text-[15px] font-semibold text-accent-strong active:opacity-80 focus-ring">
             <Plus size={16} strokeWidth={2.8} aria-hidden="true" />Add items
           </Link>
         ) : null}

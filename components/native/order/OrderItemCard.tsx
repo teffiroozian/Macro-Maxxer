@@ -6,7 +6,7 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { customizationLine } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
 
-const step = "flex size-[34px] cursor-pointer items-center justify-center rounded-full active:opacity-60 focus-ring";
+const step = "flex size-[34px] cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring";
 
 // The whole card opens the item to edit; only the quantity stepper is its own control.
 export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuantity }: {

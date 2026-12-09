@@ -26,7 +26,7 @@ export default function SavedItemCard({ entry, restaurants, onOpen, onAdd }: {
           <SavedMacros items={[entry.item]} size="sm" className="mt-2.5" />
         </span>
       </button>
-      <button type="button" aria-label={`Add ${name} to order`} onClick={onAdd} className="absolute right-1.5 top-1.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring">
+      <button type="button" aria-label={`Add ${name} to order`} onClick={onAdd} className="absolute right-1.5 top-1.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
         <span className={`size-9 ${addCircle}`}><Plus size={17} strokeWidth={2.8} aria-hidden="true" /></span>
       </button>
     </article>

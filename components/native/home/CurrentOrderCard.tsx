@@ -48,7 +48,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     <section className="native-home-reveal mt-4">
       <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Your meal</h2>
       <article className="flex flex-col gap-3.5 rounded-3xl border border-black/8 bg-white p-4 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
-        <Link href="/cart" className="flex items-center gap-2 active:opacity-70 focus-ring">
+        <Link href="/cart" className="flex items-center gap-2 active:opacity-80 focus-ring">
           {logo ? <NativeRestaurantLogo src={logo} size={28} /> : null}
           <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{orderPlaceName(items, restaurants)} · {countLabel(itemCount(items))}</span>
           <span className="flex gap-1" aria-hidden="true">

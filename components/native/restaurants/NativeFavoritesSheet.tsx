@@ -9,7 +9,7 @@ import NativeRestaurantLogo from "./NativeRestaurantLogo";
 
 export type FavoritesSheetMode = "all" | "edit";
 
-const textButton = "flex h-11 min-w-11 cursor-pointer items-center justify-center px-1 text-base text-accent-strong active:opacity-70 focus-ring";
+const textButton = "flex h-11 min-w-11 cursor-pointer items-center justify-center px-1 text-base text-accent-strong active:opacity-80 focus-ring";
 const listCard = "rounded-[24px] border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline";
 
 export default function NativeFavoritesSheet({ mode, favorites, others, onMode, onToggle, onMove, onClose }: {

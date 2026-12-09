@@ -347,7 +347,7 @@ const displayOf = (filters: Filters): Filters => ({
 function Chip({ label, onRemove }: { label: string; onRemove: () => void }) {
   return (
     <li>
-      <button type="button" aria-label={`Remove ${label}`} onClick={onRemove} className="relative flex h-8 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-accent-soft px-[11px] text-sm font-semibold text-accent-strong before:absolute before:-inset-y-1.5 before:inset-x-0 before:content-[''] active:opacity-70 focus-ring">
+      <button type="button" aria-label={`Remove ${label}`} onClick={onRemove} className="relative flex h-8 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-accent-soft px-[11px] text-sm font-semibold text-accent-strong before:absolute before:-inset-y-1.5 before:inset-x-0 before:content-[''] active:opacity-80 focus-ring">
         {label}<X size={12} strokeWidth={3} aria-hidden="true" />
       </button>
     </li>

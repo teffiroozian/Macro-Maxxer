@@ -14,7 +14,7 @@ export default function NativeServingRow({ serving, query, onSelect }: { serving
         type="button"
         onClick={() => onSelect(restaurant)}
         aria-label={`${restaurant.name}, ${label}`}
-        className="flex h-[72px] w-full cursor-pointer items-center gap-3.5 rounded-3xl border border-black/8 bg-surface-card pl-3.5 pr-4 text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.98] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring"
+        className="flex h-[72px] w-full cursor-pointer items-center gap-3.5 rounded-3xl border border-black/8 bg-surface-card pl-3.5 pr-4 text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.99] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring"
       >
         <span className="flex"><NativeRestaurantLogo src={restaurant.logo} size={46} /></span>
         <span className="min-w-0 flex-1">

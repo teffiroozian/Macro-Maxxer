@@ -29,7 +29,7 @@ export default function NativeFavoritesSection({ favorites, onSeeAll, onEdit }: 
   return (
     <section>
       <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">
-        <button type="button" onClick={onSeeAll} aria-label={`Favorites, see all ${favorites.length}`} className="flex h-11 cursor-pointer items-center gap-1.5 px-0.5 active:opacity-70 focus-ring">
+        <button type="button" onClick={onSeeAll} aria-label={`Favorites, see all ${favorites.length}`} className="flex h-11 cursor-pointer items-center gap-1.5 px-0.5 active:opacity-80 focus-ring">
           Favorites
           <span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{favorites.length}</span>
           <ChevronRight size={18} strokeWidth={2.4} className="text-slate-400" aria-hidden="true" />
@@ -38,7 +38,7 @@ export default function NativeFavoritesSection({ favorites, onSeeAll, onEdit }: 
       <ul className="native-home-carousel pt-1.5" style={{ gap: 18, paddingBottom: 10 }}>
         {favorites.map((restaurant) => (
           <li key={restaurant.id} className="w-[76px] shrink-0 snap-start">
-            <Link href={`/restaurant/${restaurant.id}`} className="flex flex-col items-center gap-2.5 active:opacity-70 focus-ring">
+            <Link href={`/restaurant/${restaurant.id}`} className="flex flex-col items-center gap-2.5 active:opacity-80 focus-ring">
               <span className="flex rounded-full shadow-elev-2"><NativeRestaurantLogo src={restaurant.logo} size={72} /></span>
               <span className="block w-full truncate text-center text-xs font-semibold text-slate-600 dark:text-slate-300">{restaurant.name}</span>
             </Link>

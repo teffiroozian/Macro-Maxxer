@@ -34,7 +34,7 @@ export default function NativeCategoryItemCard({ restaurantId, item }: { restaur
 
   const open = () => void openPreview(restaurantId, item);
   const label = `${item.name}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
-  const press = "block w-full text-left transition-transform duration-120 active:scale-[0.98] motion-reduce:active:scale-100 focus-ring";
+  const press = "block w-full text-left transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring";
 
   return (
     <div role="listitem" className="w-[172px] flex-none snap-start rounded-[20px] border border-black/8 bg-white p-2 shadow-elev-2 dark:border-hairline dark:bg-surface-card">

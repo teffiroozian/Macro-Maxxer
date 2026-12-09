@@ -99,7 +99,7 @@ export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; 
   const toggle = tapToAdd ? increment : tapToClear ? clear : undefined;
   return (
     <div onClick={toggle ? (e) => { if (!(e.target as HTMLElement).closest("button")) toggle(); } : undefined}
-      className={`flex items-center gap-3 py-[10px] ${toggle ? "cursor-pointer active:opacity-70" : ""} ${border}`}>
+      className={`flex items-center gap-3 py-[10px] ${toggle ? "cursor-pointer active:opacity-80" : ""} ${border}`}>
       {body}
       <NativeStepper
         name={row.name}
@@ -181,7 +181,7 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
               const tab = tabs.find((t) => t.id === link);
               return (
                 <button key={entry.key} type="button" onClick={() => openTab(link)} aria-label={`${entry.row.name}. Change in ${tab?.title ?? "its tab"}`}
-                  className={`flex w-full cursor-pointer items-center gap-3 py-[10px] active:opacity-60 ${border} focus-ring`}>
+                  className={`flex w-full cursor-pointer items-center gap-3 py-[10px] active:opacity-80 ${border} focus-ring`}>
                   <RowBody row={entry.row} /><Chevron />
                 </button>
               );

@@ -23,10 +23,10 @@ export default function SavedMealCard({ meal, restaurants, onOpen, onMenu, onAdd
           <SavedMacros items={meal.items} size="md" className="mt-4" />
         </span>
       </button>
-      <button type="button" aria-label={`More for ${meal.name}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring">
+      <button type="button" aria-label={`More for ${meal.name}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
         <span className="flex size-9 items-center justify-center rounded-full bg-white/90 text-slate-900 dark:text-slate-50"><Ellipsis size={19} strokeWidth={2.4} aria-hidden="true" /></span>
       </button>
-      <button type="button" aria-label={`Add ${meal.name} to order`} onClick={onAdd} className="absolute right-3 top-[206px] flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring">
+      <button type="button" aria-label={`Add ${meal.name} to order`} onClick={onAdd} className="absolute right-3 top-[206px] flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
         <span className={`size-10 ${addCircle}`}><Plus size={19} strokeWidth={2.8} aria-hidden="true" /></span>
       </button>
     </article>

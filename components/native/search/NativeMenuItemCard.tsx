@@ -29,7 +29,7 @@ export default function NativeMenuItemCard({ result, layout, note = "", onSelect
       type="button"
       onClick={() => onSelect(result)}
       aria-label={[view.name, result.restaurant.name, view.nutrition ? `${caption ? "per slice " : ""}${macroName}` : view.note, caption, note].filter(Boolean).join(", ")}
-      className={`w-full min-w-0 cursor-pointer rounded-3xl border border-black/8 bg-surface-card text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.98] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring ${list ? "flex items-center gap-3.5 p-3" : "flex flex-col p-2.5 pb-3.5"}`}
+      className={`w-full min-w-0 cursor-pointer rounded-3xl border border-black/8 bg-surface-card text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.99] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring ${list ? "flex items-center gap-3.5 p-3" : "flex flex-col p-2.5 pb-3.5"}`}
     >
       <RestaurantItemImage
         src={view.image}

@@ -20,7 +20,7 @@ export default function MenuToolbar({ menuName, sort, filterCount, layout, onOpe
   const Arrow = direction === "highest" ? ArrowDown : ArrowUp;
   const LayoutIcon = layout === "grid" ? Rows3 : LayoutGrid;
   const item = (kind: MenuSheetKind, Icon: LucideIcon, text: string, label: string, arrow = false) => (
-    <button type="button" aria-haspopup="dialog" aria-label={label} onClick={() => onOpen(kind)} className="flex h-[58px] min-w-0 flex-auto cursor-pointer flex-col items-center justify-center gap-1 px-2 active:opacity-60 focus-ring">
+    <button type="button" aria-haspopup="dialog" aria-label={label} onClick={() => onOpen(kind)} className="flex h-[58px] min-w-0 flex-auto cursor-pointer flex-col items-center justify-center gap-1 px-2 active:opacity-80 focus-ring">
       <Icon size={17} strokeWidth={2.2} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
       <span className="flex max-w-full items-center gap-[3px] text-[13.5px] font-semibold leading-[17px]">
         <span className="truncate">{text}</span>

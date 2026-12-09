@@ -10,7 +10,7 @@ export default function NativeRestaurantRow({ restaurant, count, onSelect }: { r
         type="button"
         onClick={() => onSelect(restaurant)}
         aria-label={label ? `${restaurant.name}, ${label}` : restaurant.name}
-        className="flex h-[72px] w-full cursor-pointer items-center gap-3.5 rounded-3xl border border-black/8 bg-surface-card pl-3.5 pr-4 text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.98] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring"
+        className="flex h-[72px] w-full cursor-pointer items-center gap-3.5 rounded-3xl border border-black/8 bg-surface-card pl-3.5 pr-4 text-left shadow-elev-2 transition-transform duration-[120ms] active:scale-[.99] motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline focus-ring"
       >
         <RestaurantLogoBadge src={restaurant.logo} alt="" fit="cover" className="!size-[46px] !border-black/[.06] !shadow-none" />
         <span className="min-w-0 flex-1 truncate text-[17px] font-bold text-slate-900 dark:text-slate-50">{restaurant.name}</span>

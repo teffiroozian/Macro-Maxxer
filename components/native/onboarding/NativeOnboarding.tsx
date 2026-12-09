@@ -21,7 +21,7 @@ const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIco
 ];
 
 const primary = "flex h-14 w-full cursor-pointer items-center justify-center rounded-full bg-accent-strong text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(47,122,91,0.25)] active:opacity-90 focus-ring dark:bg-accent-strong dark:text-white";
-const quiet = "flex h-11 cursor-pointer items-center px-3 text-[15px] font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400";
+const quiet = "flex h-11 cursor-pointer items-center px-3 text-[15px] font-semibold text-slate-500 active:opacity-80 focus-ring dark:text-slate-400";
 const heading = "font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]";
 
 function Dots({ on }: { on: number }) {

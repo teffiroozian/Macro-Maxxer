@@ -63,7 +63,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
           const brands = [...new Set(m.items.map((i) => i.restaurantId))].flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
           const hero = m.items[0];
           return (
-            <button key={m.id} type="button" onClick={() => setOverlay({ kind: "meal", id: m.id })} className="w-[300px] shrink-0 cursor-pointer snap-start overflow-hidden rounded-[28px] border border-black/8 bg-white text-left shadow-elev-2 active:scale-[.98] focus-ring dark:border-hairline dark:bg-surface-card">
+            <button key={m.id} type="button" onClick={() => setOverlay({ kind: "meal", id: m.id })} className="w-[300px] shrink-0 cursor-pointer snap-start overflow-hidden rounded-[28px] border border-black/8 bg-white text-left shadow-elev-2 active:scale-[.99] focus-ring dark:border-hairline dark:bg-surface-card">
               <RestaurantItemImage src={hero.image} alt="" imagePresentation={hero.imagePresentation} fallbackClassName="object-cover" containerClassName="h-[200px] overflow-hidden bg-slate-100" />
               <div className="px-[18px] pb-5 pt-4">
                 <h3 className="font-heading truncate text-lg font-bold leading-6 tracking-[-0.02em]">{m.name}</h3>

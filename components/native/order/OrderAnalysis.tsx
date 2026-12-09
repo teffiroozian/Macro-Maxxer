@@ -98,7 +98,7 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
                   </div>
                 </div>
                 {parts.length ? (
-                  <button type="button" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : line.id)} className="ml-14 flex h-9 cursor-pointer items-center gap-1 text-sm font-semibold text-accent-strong active:opacity-70 focus-ring">
+                  <button type="button" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : line.id)} className="ml-14 flex h-9 cursor-pointer items-center gap-1 text-sm font-semibold text-accent-strong active:opacity-80 focus-ring">
                     {expanded ? `Hide ${noun(line.nestedKind)}` : `Show ${noun(line.nestedKind)}`}
                     <ChevronDown size={15} strokeWidth={2.4} className={`transition-transform motion-reduce:transition-none ${expanded ? "rotate-180" : ""}`} aria-hidden="true" />
                   </button>

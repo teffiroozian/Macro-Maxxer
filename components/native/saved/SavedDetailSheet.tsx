@@ -42,7 +42,7 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
             <h2 id="saved-detail-title" className="font-heading text-[21px] font-bold leading-7 tracking-[-0.02em] [overflow-wrap:anywhere]">{title}</h2>
             <p className={`mt-0.5 truncate text-[14.5px] leading-5 ${muted}`}>{subline}</p>
           </div>
-          {onMore ? <button type="button" aria-label="More" onClick={onMore} className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring ${card}`}><Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" /></button> : null}
+          {onMore ? <button type="button" aria-label="More" onClick={onMore} className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring ${card}`}><Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" /></button> : null}
         </div>
         <SavedMacros items={items} size="lg" className="mt-[18px]" />
         {changes && !changes.length ? null : (

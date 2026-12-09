@@ -13,7 +13,7 @@ export default function NativeRestaurantCard({ restaurant, favorite = false, onT
       <Link
         href={`/restaurant/${restaurant.id}`}
         aria-label={restaurant.name}
-        className="flex h-[68px] items-center gap-3 rounded-[24px] border border-black/8 bg-surface-card pl-3 pr-4 shadow-elev-2 transition-[transform,background-color] duration-120 active:scale-[0.98] active:bg-slate-50 motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline dark:active:bg-surface-hover focus-ring"
+        className="flex h-[68px] items-center gap-3 rounded-[24px] border border-black/8 bg-surface-card pl-3 pr-4 shadow-elev-2 transition-[transform,background-color] duration-120 active:scale-[.99] active:bg-slate-50 motion-reduce:transition-none motion-reduce:active:scale-100 dark:border-hairline dark:active:bg-surface-hover focus-ring"
       >
         <NativeRestaurantLogo src={restaurant.logo} size={44} />
         <span className={`min-w-0 flex-1 truncate font-heading text-[15px] font-bold tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${onToggleFavorite ? "pr-11" : ""}`}>{restaurant.name}</span>

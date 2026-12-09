@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 import SavedSheet from "@/components/native/saved/SavedSheet";
 import { primaryButton } from "@/components/native/saved/savedStyles";
 
-export const linkButton = "flex h-11 cursor-pointer items-center text-[15px] font-semibold text-accent-strong active:opacity-70 focus-ring";
+export const linkButton = "flex h-11 cursor-pointer items-center text-[15px] font-semibold text-accent-strong active:opacity-80 focus-ring";
 export const segments = "grid auto-cols-fr grid-flow-col rounded-2xl bg-slate-200/80 p-1 dark:bg-surface-card";
 export const segment = (on: boolean) => `flex h-11 min-w-0 cursor-pointer items-center justify-center gap-2 rounded-xl px-1 text-[14.5px] focus-ring ${on ? "bg-white font-bold text-slate-900 shadow-[0_1px_3px_rgba(15,23,42,0.14)] dark:bg-control dark:text-slate-50" : "font-semibold text-slate-600 dark:text-slate-300"}`;
 
@@ -30,7 +30,7 @@ export default function MenuSheet({ title, badge, action, disabled = false, onRe
       </div>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-3 pt-0.5">{children}</div>
       <div className="grid shrink-0 grid-cols-[108px_1fr] gap-2.5 border-t border-slate-200 px-5 pb-[max(1.25rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
-        <button type="button" onClick={onReset} className="flex h-[50px] cursor-pointer items-center justify-center rounded-2xl bg-slate-200/70 text-base font-semibold active:opacity-70 dark:bg-surface-hover focus-ring">Reset</button>
+        <button type="button" onClick={onReset} className="flex h-[50px] cursor-pointer items-center justify-center rounded-2xl bg-slate-200/70 text-base font-semibold active:opacity-80 dark:bg-surface-hover focus-ring">Reset</button>
         <button type="button" disabled={disabled} onClick={onClose} className={primaryButton}><span aria-live="polite">{action}</span></button>
       </div>
     </SavedSheet>

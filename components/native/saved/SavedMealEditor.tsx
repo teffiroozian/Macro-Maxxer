@@ -67,7 +67,7 @@ export default function SavedMealEditor({ meal, savedItems, onSave, onClose }: {
             ))}
           </ul>
         ) : <p className={`mt-2 text-[15px] leading-5 ${soft}`}>A meal needs at least one item.</p>}
-        <button type="button" aria-expanded={adding} onClick={() => setAdding((open) => !open)} className="mt-1 flex h-[52px] cursor-pointer items-center gap-2.5 px-1 text-base font-semibold text-accent-strong active:opacity-70 focus-ring">
+        <button type="button" aria-expanded={adding} onClick={() => setAdding((open) => !open)} className="mt-1 flex h-[52px] cursor-pointer items-center gap-2.5 px-1 text-base font-semibold text-accent-strong active:opacity-80 focus-ring">
           <Plus size={19} strokeWidth={2.4} aria-hidden="true" />Add an item
         </button>
         {adding ? (
@@ -75,7 +75,7 @@ export default function SavedMealEditor({ meal, savedItems, onSave, onClose }: {
             <ul aria-label="Your saved items" className={`rounded-3xl py-1 pl-3.5 pr-1 ${card}`}>
               {savedItems.map((entry) => (
                 <li key={entry.id} className={row}>
-                  <button type="button" aria-label={`Add ${formatCartItemName(entry.item)} to this meal`} onClick={() => setItems((current) => [...current, ...copyItems([{ ...entry.item, quantity: 1 }])])} className="flex w-full cursor-pointer items-center gap-3 py-2 text-left active:opacity-70 focus-ring">
+                  <button type="button" aria-label={`Add ${formatCartItemName(entry.item)} to this meal`} onClick={() => setItems((current) => [...current, ...copyItems([{ ...entry.item, quantity: 1 }])])} className="flex w-full cursor-pointer items-center gap-3 py-2 text-left active:opacity-80 focus-ring">
                     {line(entry.item)}
                     <span className="flex size-11 shrink-0 items-center justify-center text-accent-strong"><Plus size={18} strokeWidth={2.8} aria-hidden="true" /></span>
                   </button>

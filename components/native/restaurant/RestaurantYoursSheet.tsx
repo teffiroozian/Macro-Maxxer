@@ -47,7 +47,7 @@ export default function RestaurantYoursSheet({ name, meals, orders, initial, onA
                     <span className="block truncate text-base font-bold leading-5">{title}</span>
                     <span className={`mt-0.5 block truncate text-sm leading-[18px] ${muted}`}>{orderItemNames(items)}</span>
                   </span>
-                  <button type="button" aria-label={`Add ${title} to your order`} onClick={() => onAdd(title, items)} className="-mr-1 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring"><span className={`size-9 ${addCircle}`}><Plus size={17} strokeWidth={2.8} aria-hidden="true" /></span></button>
+                  <button type="button" aria-label={`Add ${title} to your order`} onClick={() => onAdd(title, items)} className="-mr-1 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring"><span className={`size-9 ${addCircle}`}><Plus size={17} strokeWidth={2.8} aria-hidden="true" /></span></button>
                 </div>
                 <SavedMacros items={items} size="sm" className="mt-2.5" />
               </li>

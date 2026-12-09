@@ -7,7 +7,7 @@ import { bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
 import NativeMacroRow from "./NativeMacroRow";
 import NativeProteinScorePill from "./NativeProteinScorePill";
 
-const press = "transition-transform duration-120 active:scale-[0.98] motion-reduce:active:scale-100 focus-ring";
+const press = "transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring";
 
 export function itemLabel(rank: number, item: MenuItem) {
   const n = getDefaultMenuItemNutrition(item);

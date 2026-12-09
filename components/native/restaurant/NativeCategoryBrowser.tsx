@@ -45,7 +45,7 @@ export default function NativeCategoryBrowser({ restaurantId, categories, onSeeA
           type="button"
           role="listitem"
           onClick={() => onSeeAll(selected.id)}
-          className="flex w-[120px] flex-none snap-start flex-col items-center justify-center gap-[10px] self-stretch rounded-[20px] border border-[#d1fae5] bg-[#ecfdf5] p-3 transition-transform duration-120 active:scale-[0.98] motion-reduce:active:scale-100 focus-ring"
+          className="flex w-[120px] flex-none snap-start flex-col items-center justify-center gap-[10px] self-stretch rounded-[20px] border border-[#d1fae5] bg-[#ecfdf5] p-3 transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring"
         >
           <span className="flex size-10 items-center justify-center rounded-full bg-accent-strong text-white" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>

@@ -7,7 +7,7 @@ import { bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
 import NativeMacroRow from "./NativeMacroRow";
 import { itemLabel } from "./NativeMenuItemRow";
 
-const press = "block w-full text-left transition-transform duration-120 active:scale-[0.98] motion-reduce:active:scale-100 focus-ring";
+const press = "block w-full text-left transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring";
 
 export default function NativeMenuItemTile({ item, rank, onOpen, onAdd }: { item: MenuItem; rank: number; onOpen: () => void; onAdd: () => void }) {
   const prompt = bundlePickPrompt(item);

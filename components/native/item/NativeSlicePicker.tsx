@@ -1,7 +1,7 @@
 "use client";
 import { slicesLabel } from "@/lib/pizzaPortions";
 
-const round = "flex size-11 items-center justify-center rounded-full bg-accent-soft text-accent-strong active:opacity-70 disabled:opacity-30 focus-ring";
+const round = "flex size-11 items-center justify-center rounded-full bg-accent-soft text-accent-strong active:opacity-80 disabled:opacity-30 focus-ring";
 
 // How much of the pizza: a slice stepper (1 to N) with a Whole pizza shortcut. Starts on the whole pizza.
 export default function NativeSlicePicker({ of, picked, onPick }: { of: number; picked: number; onPick: (slices: number) => void }) {
