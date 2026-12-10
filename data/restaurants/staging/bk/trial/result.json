@@ -1,6 +1,6 @@
 {
   "restaurant": "bk",
-  "generatedAt": "2026-12-05T07:22:39.704Z",
+  "generatedAt": "2026-12-10T01:33:13.012Z",
   "evidenceRetrievedAt": "2026-12-05T06:54:41.312Z",
   "sampledStore": {
     "id": "9866",
@@ -38,12 +38,12 @@
     }
   ],
   "score": {
-    "full": 226,
+    "full": 230,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 111,
-    "variants": 226,
+    "items": 112,
+    "variants": 230,
     "hiddenBundleVersions": 7,
     "bundles": 11,
     "combos": 46,
@@ -2377,12 +2377,7 @@
       "recheck": "never"
     }
   ],
-  "skipped": [
-    {
-      "name": "Mello Yello Zero",
-      "why": "left out by the config: bk.com lists 190 cal for its Value size, plainly wrong for a zero-calorie drink, and no calories for Small, Medium or Large"
-    }
-  ],
+  "skipped": [],
   "unsupported": [
     "Whopper: \"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)",
     "Texas Whopper®: \"Whopper® Patty\": BK's online ordering offers no None; the app allows removing it (exact subtraction)",
@@ -2438,7 +2433,7 @@
     "Spicy Royal Crispy Wrap: Pickle (no Regular portion with calories)",
     "Honey Mustard Royal Crispy Wrap: Pickle (no Regular portion with calories)"
   ],
-  "iceIgnored": 91,
+  "iceIgnored": 95,
   "bundleTotals": [
     {
       "name": "Duo",
@@ -13675,6 +13670,289 @@
       ]
     },
     {
+      "name": "Mello Yello Zero",
+      "category": "Drinks & Coffee",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Value",
+          "entryId": "item_43145",
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed 190 cal"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Small",
+          "entryId": "item_43146",
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Medium",
+          "entryId": "item_43147",
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Large",
+          "entryId": "item_43148",
+          "completeness": "full",
+          "missing": [
+            "sodium"
+          ],
+          "from": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "maker's label (https://www.coca-cola.com/us/en/brands/melloyello, checked 2026-12-10); bk.com listed no cal"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "Powerade®",
       "category": "Drinks & Coffee",
       "hidden": false,
@@ -21144,6 +21422,7 @@
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
+            "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
             "Fanta® Strawberry Freezee King"
@@ -21170,6 +21449,7 @@
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
+            "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
             "Fanta® Strawberry Freezee King"
@@ -21211,6 +21491,7 @@
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
+            "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
             "Fanta® Strawberry Freezee King"
@@ -21237,6 +21518,7 @@
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
+            "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
             "Fanta® Strawberry Freezee King"
@@ -21263,6 +21545,7 @@
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
+            "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
             "Fanta® Strawberry Freezee King"
@@ -21334,6 +21617,7 @@
             "Hi-C® Orange (Small/Medium/Large)",
             "Fanta Orange (Small/Medium/Large)",
             "Mello Yello (Small/Medium/Large)",
+            "Mello Yello Zero (Small/Medium/Large)",
             "Powerade Zero (Small/Medium)",
             "Brewed Coffee (Small/Medium/Large)",
             "Decaf Coffee (Small/Medium/Large)",
@@ -21413,6 +21697,7 @@
             "Hi-C® Orange (Small/Medium/Large)",
             "Fanta Orange (Small/Medium/Large)",
             "Mello Yello (Small/Medium/Large)",
+            "Mello Yello Zero (Small/Medium/Large)",
             "Powerade Zero (Small/Medium)",
             "Brewed Coffee (Small/Medium/Large)",
             "Decaf Coffee (Small/Medium/Large)",
@@ -21467,6 +21752,7 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
+            "Mello Yello Zero",
             "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
@@ -21525,6 +21811,7 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
+            "Mello Yello Zero",
             "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
@@ -21583,6 +21870,7 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
+            "Mello Yello Zero",
             "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
@@ -21641,6 +21929,7 @@
             "Value Sprite Zero",
             "Dr Pepper®",
             "Powerade Zero",
+            "Mello Yello Zero",
             "Sweetened Iced Tea",
             "Kids Signature Mango Peach Lemonade",
             "Signature Strawberry Lemonade"
@@ -21715,7 +22004,8 @@
             "HI-C Pink Lemonade (Small/Medium/Large)",
             "Unsweetened Iced Tea (Small/Medium/Large)",
             "Sweetened Iced Tea (Small/Medium/Large)",
-            "Pure Life® Purified Water"
+            "Pure Life® Purified Water",
+            "Mello Yello Zero"
           ],
           "default": "Brewed Coffee"
         }

@@ -146,20 +146,12 @@
     "Toy"
   ],
   "nonFoodNote": "0-cal merchandise and toys: never shown, never counted. Also anything BK marks NON_FOOD that has no calories.",
-  "excludeItems": [
-    {
-      "name": "Mello Yello Zero",
-      "why": "bk.com lists 190 cal for its Value size, plainly wrong for a zero-calorie drink, and no calories for Small, Medium or Large",
-      "gaps": [
-        { "level": 1, "reason": "left out: bk.com lists 190 cal for a zero-calorie drink, plainly wrong; its Small, Medium and Large have no calories either" },
-        { "level": 2, "reason": "Value: bk.com lists 190 cal for a zero-calorie drink (the other sizes have no calories on the site). Left out of the menu, meals and bundles" }
-      ]
-    }
-  ],
   "combos": {
     "attachRule": "A BK combo made of 'Main Item' (one item) + a sides slot + a drinks slot becomes 'Make it a combo' on that item, its Small/Medium/Large sizes merged. Every other combo (two mains, kids' meals, Duo/Trio, Mix n' Match) is a bundle.",
     "defaultDrink": "Coca-Cola",
-    "slotLabels": { "Jr Treats": "Treat" },
+    "slotLabels": {
+      "Jr Treats": "Treat"
+    },
     "sizeNote": "BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default."
   },
   "portionNote": "BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.",
@@ -233,5 +225,26 @@
     "bk.com/nutrition (Nutrition Explorer)",
     "BK app"
   ],
-  "mainDaypart": "Main Menu"
+  "mainDaypart": "Main Menu",
+  "makerLabel": {
+    "Mello Yello Zero": {
+      "why": "bk.com lists 190 cal for the Value size (a zero-sugar soda) and no calories for Small, Medium or Large. The Coca-Cola Company's own label for Mello Yello Zero is 0 calories, 0 g fat, 0 g carbs, 0 g sugars and 0 g protein in every serving, so every fountain size is 0 too. Sodium depends on the cup size and is left blank.",
+      "values": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "fiber": 0,
+        "sugars": 0
+      },
+      "note": "Zero-calorie soda: the numbers come from Coca-Cola's own Mello Yello Zero label, because bk.com lists a wrong 190 cal.",
+      "sources": [
+        "https://www.coca-cola.com/us/en/brands/melloyello"
+      ],
+      "checkedAt": "2026-12-10"
+    }
+  }
 }

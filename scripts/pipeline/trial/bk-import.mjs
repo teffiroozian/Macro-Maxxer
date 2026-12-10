@@ -34,7 +34,18 @@ const fromBk = (nut) => { const n = nut?.nutrients ?? {}; const c = nut?.calorie
 const explorerById = new Map();
 for (const s of explorerEv.sections) for (const it of s.options ?? []) explorerById.set(it._id, it);
 const fillNotes = { zeros: [], unrounded: 0, differ: [] };
+// A drink whose bk.com number is plainly wrong but whose maker publishes a label that holds at every
+// size (a zero-calorie soda): the label's numbers, flagged Estimated in the app (config.makerLabel).
+const makerRules = new Map(Object.entries(cfg.makerLabel ?? {}).map(([name, rule]) => [nameKey(name), { name, ...rule }]));
+const makerRuleFor = (name) => { const k = nameKey(name); return makerRules.get(k) ?? makerRules.get(k.replace(/^(small|medium|large|value) /, "")) ?? null; };
+const makerLabelUsed = new Set();
 function itemNutrition(e) {
+  const rule = makerRuleFor(nameOf(e));
+  if (rule) {
+    makerLabelUsed.add(rule.name);
+    const n = { calories: null, ...Object.fromEntries(Object.keys(FIELDS).map(k => [k, null])), ...rule.values };
+    return { n, from: `maker's label (${rule.sources.join(" ; ")}, checked ${rule.checkedAt}); bk.com listed ${fromBk(e.nutrition).calories ?? "no"} cal`, estimated: rule.note };
+  }
   const n = fromBk(e.nutrition), x = explorerById.get(e.id)?.nutritionWithModifiers;
   if (!x) return { n, from: "store menu" };
   let from = "store menu";
@@ -103,8 +114,8 @@ for (const sectionLink of mainFirst) {
     const key = e.type === "PICKER" ? e.id : `item:${e.id}`;
     const item = { key, name: nameOf(e), category, section: sName, entry: e, variants: [] };
     for (const l of itemLeaves) {
-      const { n, from } = itemNutrition(l.e);
-      item.variants.push({ entry: l.e, label: itemLeaves.length > 1 ? labelFor(e, l.path, l.e) : nameOf(l.e), itemName: nameOf(l.e), nutrition: n, from });
+      const { n, from, estimated } = itemNutrition(l.e);
+      item.variants.push({ entry: l.e, label: itemLeaves.length > 1 ? labelFor(e, l.path, l.e) : nameOf(l.e), itemName: nameOf(l.e), nutrition: n, from, estimated });
       itemByEntry.set(l.e.id, { item, variant: item.variants.at(-1) });
     }
     // BK's default version: follow the picker's defaults down to a leaf.
@@ -423,7 +434,9 @@ for (const item of [...items, ...hiddenItems]) {
     record.variants = item.variants.map(v => {
       const vid = vidOf(item, v);
       entries.push({ id: vid, kind: "variant", keys: [`${itemId}/variant-source:${v.entry.id}`, `${itemId}/variant:${norm(v.label)}`] });
-      return { id: vid, label: v.label, image: "/logo.svg", categories: [category], nutrition: panel(v.nutrition), source: source([v.entry.id], {}, { ...ns, panel: `BK entry ${v.entry.id}` }) };
+      return { id: vid, label: v.label, image: "/logo.svg", categories: [category], nutrition: panel(v.nutrition),
+        ...(v.estimated ? { nutritionEstimated: true, estimateNote: v.estimated } : {}),
+        source: source([v.entry.id], {}, v.estimated ? { ...ns, method: "maker-label", panel: v.from, matchedBy: "maker's published label" } : { ...ns, panel: `BK entry ${v.entry.id}` }) };
     });
     record.defaultVariantId = vidOf(item, first);
   }
@@ -481,6 +494,7 @@ const builtIn = [...bundleTotalErrors(menuItems), ...portionErrors(ingredientRec
 
 // ---- 7. Known gaps for the app.
 for (const x of cfg.excludeItems ?? []) for (const g of x.gaps) gaps.push({ name: x.name, reasons: [g.reason], level: g.level });
+for (const name of makerLabelUsed) gaps.push({ name, reasons: [`Estimated: ${cfg.makerLabel[name].why}`], level: 1 });
 for (const l of leftOut) gaps.push({ name: l.name, reasons: [l.all ? "no calories on the store menu or bk.com/nutrition: not shown" : `no calories for ${l.labels.join(", ")} on the store menu or bk.com/nutrition: those sizes left out`], level: 1 });
 if (lightSent) gaps.push({ name: `Ingredient edits: Light portions (${lightSent} options)`, reasons: [`BK's own Light value (half of Regular in ${portion.light.published} of ${portion.light.published + portion.light.calculated.length + portion.light.held.length}). The app labels the half portion "Easy"`], level: 3 });
 for (const x of portion.light.calculated) gaps.push({ name: x.split(":")[0], reasons: [`Light calculated as half of Regular: ${x.slice(x.indexOf(":") + 2)}`], level: 3 });
