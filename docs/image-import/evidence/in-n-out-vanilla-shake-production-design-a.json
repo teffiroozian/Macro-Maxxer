@@ -1,0 +1,57 @@
+{
+  "targetId": "in-n-out-vanilla-shake",
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "discovery": {
+    "registry": "docs/image-import/discovery/in-n-out/candidates.json",
+    "exactRegistryCandidate": [],
+    "officialMenu": "https://www.in-n-out.com/menu",
+    "officialImageUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/shakes.png?package=INNOUT",
+    "retrievalResult": "HTML response, no image bytes",
+    "orderingSystemExactReference": "None established"
+  },
+  "reference": {
+    "source": "docs/image-import/evidence/in-n-out-vanilla-shake-design-a.json",
+    "asset": "/restaurants/in-n-out/imported/35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a.webp",
+    "referenceSha256": "35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a",
+    "role": "Previously generated Design A shake image, used only as edit target",
+    "usedForGeneration": true
+  },
+  "corroboratingEvidence": [
+    {
+      "sourceUrl": "https://www.eatthis.com/fast-food-vanilla-milkshake-taste-test/",
+      "checkedOn": "2026-11-30",
+      "observedDate": "2024-06-02",
+      "details": "White tapered paper cup with dark green palm print and waves, low lid, white straw with a red stripe. The accompanying first-hand account describes pale yellow vanilla visible after opening.",
+      "usedForGeneration": false,
+      "rights": "Editorial photo. No commercial generation or republication grant established."
+    },
+    {
+      "sourceUrl": "https://www.lemon8-app.com/@adairtilghman/7570802383375090207?region=us",
+      "checkedOn": "2026-11-30",
+      "observedDate": "2025-11-09",
+      "details": "A second first-hand vanilla order shows dark green palms and waves on a white tapered cup, a low snap lid, and a red-striped white straw. The overlay obscures some print.",
+      "usedForGeneration": false,
+      "rights": "Public first-hand photo. No commercial generation or republication grant established."
+    }
+  ],
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "approvedAsset": "/restaurants/in-n-out/imported/35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a.webp",
+    "sha256": "35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a",
+    "scope": "Design A light, framing, and shadow"
+  },
+  "prompt": "Make a precise targeted edit of this existing Macro Maxxer Design A In-N-Out Vanilla Shake image. Preserve exact lighting, scale, camera, cup proportions, matte white tapered paper cup, centered square framing, padding, and faint soft grounding shadow. Correct the packaging to match documented vanilla shake service: turn all existing red ink on the CUP into dark forest-green (palm trees, top/bottom bands and waves). Keep the STRAW white and add one narrow red longitudinal stripe. Use a flat low snap-on lid with a subtle central straw boss and a clear rim, understated pale creamy vanilla barely visible through lid, no exposed mound or swirl above the lid. Preserve genuine transparent alpha outside the subject and short grounding shadow, zero detached pixels or pale fringes, no text, floor, or other items.",
+  "sourceChecks": {
+    "productName": "Vanilla Shake",
+    "defaultVariantId": null
+  },
+  "fidelityConcern": "Green print and striped straw match two newer exact servings. Exact lid material and local packaging variation remain unverified.",
+  "alphaQA": {
+    "marginAlphaMax": 0,
+    "transparentPixels": 458347,
+    "translucentContactPixels": 3236
+  },
+  "originalSha256": "68c4d2ba0fb12420d66cf21084711957f98fe3c1c2d782faafbbb16a459d5bcf",
+  "supersedes": "/restaurants/in-n-out/imported/35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a.webp"
+}

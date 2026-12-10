@@ -85,6 +85,12 @@ export default function SiteFooter() {
             >
               Terms
             </Link>
+            <Link
+              href="/support"
+              className="font-medium text-slate-500 dark:text-slate-400 transition hover:text-slate-900 dark:hover:text-slate-100 focus-ring"
+            >
+              Support
+            </Link>
             <a
               href={REPOSITORY_URL}
               target="_blank"

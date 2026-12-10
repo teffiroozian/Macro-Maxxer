@@ -1,0 +1,50 @@
+{
+  "targetId": "in-n-out-cheeseburger",
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "discovery": {
+    "registry": "docs/image-import/discovery/in-n-out/candidates.json",
+    "exactRegistryCandidate": [],
+    "officialMenu": "https://www.in-n-out.com/menu",
+    "officialImageUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/ingredients/cheeseburger.jpg?package=INNOUT&v=2023",
+    "retrievalResult": "HTML response, no image bytes",
+    "orderingSystemExactReference": "None established"
+  },
+  "reference": {
+    "source": "https://commons.wikimedia.org/wiki/File:In-N-Out_Cheeseburger.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/In-N-Out_Cheeseburger.jpg",
+    "creator": "Louiemantia",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captured": "2018-09-10 from EXIF",
+    "published": "2025-08-15",
+    "role": "Exact Cheeseburger; the current official ingredient description corroborates one patty and one slice of cheese",
+    "referenceSha256": "c2bfd71207fbd2f829bfdcaf5c04d0c03a56a1a63abb432e1ce4cfc09de21a2e",
+    "usedForGeneration": true,
+    "licenseRequirements": "Credit author, link license and source, indicate changes, and assess share-alike for any distributed adaptation."
+  },
+  "corroboratingEvidence": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current official default recipe and portion confirmation"
+    }
+  ],
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "approvedAsset": "/restaurants/in-n-out/imported/9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d.webp",
+    "sha256": "9e29575e653d42cda99569b00bbfc51a7c1dd9f0bab9c88875709f15a1c7405d",
+    "scope": "Design A light, framing, and shadow"
+  },
+  "prompt": "Create a fresh, original commercial menu photograph of one standard In-N-Out cheeseburger with raw onion. Reference 1 describes the actual food and proportion; reference 2 is approved Macro Maxxer Design A lighting, camera, and crop only (it is a double burger, so do not copy its layers or wrapper details). One thin grilled beef patty, golden plain toasted bun without seeds, iceberg lettuce, tomato, raw onion ring and spread. Exactly one thin melted orange American cheese slice. Simple folded white In-N-Out wrapper at lower rear/sides with restrained red palm print, open in front to see layers. Do not put 'Double-Double' on the wrapper. No tray, fries, ketchup packet, or other object. Realistic everyday proportions. Warm soft commercial side light, low front three-quarter view, full product alone centered in a square with generous ~10% margins, actual transparent alpha, short soft translucent contact shadow, clean antialiased silhouette with no stray pixels or pale fringes.",
+  "sourceChecks": {
+    "productName": "Cheeseburger",
+    "defaultVariantId": "in-n-out-cheeseburger-with-onion"
+  },
+  "fidelityConcern": "The reference was uploaded in 2025 but captured in 2018. Wrapper folds and serving proportions are approximate.",
+  "alphaQA": {
+    "marginAlphaMax": 1,
+    "transparentPixels": 306338,
+    "translucentContactPixels": 6051
+  },
+  "originalSha256": "713ad7642cccb65fef862220e737d2b60d4e46ff376a0a193a1a1192e5829124",
+  "supersedes": "/restaurants/in-n-out/imported/24901f70e9290381b8055f3a11555bc8b48dd17f93226e2e24b3f7b687d0f941.webp"
+}

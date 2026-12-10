@@ -1,0 +1,42 @@
+{
+  "productId": "in-n-out-french-fries",
+  "generator": "Codex image generation",
+  "reference": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fries_at_In-n-Out_Burger.jpg",
+    "creator": "Julianibarra",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "assetSha256": "ba09c69cd19252eaeff1778daeefa657323ad14c189a2f512ee8e121697f2ba5",
+    "role": "Exact product visual reference",
+    "officialAttempt": {
+      "status": "Returned HTML rather than image",
+      "requestedUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/fries/fries.jpg?v=2023&package=INNOUT"
+    }
+  },
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "path": "/restaurants/cava/imported/69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793.webp",
+    "sha256": "69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793"
+  },
+  "recipeEvidence": {
+    "productName": "French Fries",
+    "recipe": [
+      "Potatoes, Sunflower Oil (Dimethylpolysiloxane [foaming reducer]), Seasoning (Salt, Black Pepper, and Oil [Avocado Oil or Canola Oil]) We are proud of the quality of our ingredients, but we are working on opportunities to make further improvements."
+    ]
+  },
+  "prompt": "Original commercial menu photography for Macro Maxxer. Reference 1 guides real product or packaging. Reference 2 guides only warm bright soft daylight from upper left, natural highlights, texture, and 1:1 framing. Center the fully visible product with generous clear padding, longest dimension around 80% of frame. TRUE transparent alpha, small natural feathered grounding shadow directly below product, clean silhouette without halos, specks or fringe. No background or tabletop. One small standard serving of plain In-N-Out French Fries. Compare the reference: slim irregular fresh-cut straight sticks, pale straw gold not deeply browned, a few potato-skin tips, normal loose pile with believable quantity. Match the small shallow open white paper fry boat seen under fries in reference, omit the large red dine-in tray and any packets, no toppings. Three-quarter slightly overhead angle with fry boat visible.",
+  "alphaCleanupPrompt": "Refine the alpha matte of this exact fries photo. Keep the fries, physical shape and packaging, camera and lighting. Remove color spill, isolated specks and white fringing outside the silhouette. True transparent background and short soft translucent grounding shadow below. Adjust overall scale and position only as needed to center the full serving with approximately 10 percent clear margins horizontally. Clean square.",
+  "fidelityConcern": "The consumer reference is plain fries. Individual fry count and paper boat folds are approximate.",
+  "alphaQA": {
+    "outerAlphaMax": 0,
+    "transparentPixels": 377487,
+    "translucentPixels": 16241,
+    "subjectBounds": {
+      "left": 62,
+      "right": 731,
+      "top": 185,
+      "bottom": 632
+    }
+  },
+  "originalSha256": "400b94c9887cb9d35ee0a40fead5fe78e58e0eb883ec1cca2f38d22578d0caaf",
+  "supersedes": "/restaurants/in-n-out/imported/050eb9cc5d6756eb14914a5980b2c899dcfab911c5795fb779f59df9b38cfbd5.webp"
+}

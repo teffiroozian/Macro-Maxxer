@@ -1,0 +1,47 @@
+{
+  "productId": "in-n-out-double-double",
+  "generator": "Codex image generation",
+  "reference": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:In-N-Out_Burger_Double_Double_in_Fresno,_California.jpg",
+    "creator": "Thank You (21 Millions+) views",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "assetSha256": "37a26704b79f7220c578b2cde9273c3447ac0748ff4be1ed0ac7f8add42c4816",
+    "role": "Exact product visual reference",
+    "officialAttempt": {
+      "status": "Returned HTML rather than image",
+      "requestedUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/ingredients/double-double.jpg?package=INNOUT&v=2023_9"
+    }
+  },
+  "styleReference": {
+    "preset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+    "path": "/restaurants/cava/imported/69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793.webp",
+    "sha256": "69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793"
+  },
+  "recipeEvidence": {
+    "productName": "Double-Double®",
+    "recipe": [
+      "Beef",
+      "Lettuce",
+      "Tomato",
+      "Onion",
+      "Spread",
+      "Bun",
+      "American cheese"
+    ]
+  },
+  "prompt": "Original commercial menu photography for Macro Maxxer. Reference 1 guides real product or packaging. Reference 2 guides only warm bright soft daylight from upper left, natural highlights, texture, and 1:1 framing. Center the fully visible product with generous clear padding, longest dimension around 80% of frame. TRUE transparent alpha, small natural feathered grounding shadow directly below product, clean silhouette without halos, specks or fringe. No background or tabletop. Front three-quarter side angle near bun height showing layers clearly. Single real In-N-Out Double-Double: two thin seared beef patties and two thin melted American cheese slices, classic plain toasted smooth bun no sesame, tomato, fresh layered iceberg lettuce, moderate raw onion and spread. Shallow red-and-white folded paper wrapper around the base, front open enough to count the patties, understated accurate branding if visible and avoid invented lettering. Recognizable ordinary fast-food proportions, not tall gourmet construction. No fries or other items.",
+  "alphaCleanupPrompt": "Finish the exact existing product shot as a clean square transparent Web asset. Preserve all subject details, camera, approved presentation, silhouette and lighting. Precisely remove the thin white edge halo, small floating pixels and colored spill outside the product and shadow, with a clean natural antialiased edge. Fully zero exterior alpha. Keep only a subtle soft neutral gray grounding shadow beneath the product. Center the subject and maintain about 9–10% clear margins on the longest axis, all parts fully in frame. No floor or background. Preserve existing subject scale if it already meets the margin target.",
+  "fidelityConcern": "A consumer photo confirms the burger and wrapper. The lower studio angle and wrapper folds are reconstructed.",
+  "alphaQA": {
+    "outerAlphaMax": 1,
+    "transparentPixels": 293358,
+    "translucentPixels": 8879,
+    "subjectBounds": {
+      "left": 66,
+      "right": 688,
+      "top": 112,
+      "bottom": 667
+    }
+  },
+  "originalSha256": "82c02be2f481af6c98b350dcd240f69151703ec3586bcf4a4ca82276b194e4d9"
+}

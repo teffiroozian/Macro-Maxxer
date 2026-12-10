@@ -1,0 +1,82 @@
+{
+  "restaurant": "in-n-out",
+  "targetIds": [
+    "in-n-out-7-up",
+    "in-n-out-barq-s-root-beer",
+    "in-n-out-cherry-coke",
+    "in-n-out-coca-cola",
+    "in-n-out-diet-coke",
+    "in-n-out-dr-pepper"
+  ],
+  "productNames": [
+    "7-Up",
+    "Barq's Root Beer",
+    "Cherry Coke",
+    "Coca-Cola",
+    "Diet Coke",
+    "Dr. Pepper"
+  ],
+  "checkedOn": "2026-11-30",
+  "generator": "Codex image generation",
+  "stylePreset": "data/restaurant-images/styles/macro-maxxer-food-v1.json",
+  "registryPath": "docs/image-import/discovery/in-n-out/candidates.json",
+  "officialCategoryLead": {
+    "url": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/cups.png?v=1.2&package=INNOUT",
+    "result": "Returned HTML in the earlier production check. Category lead only."
+  },
+  "references": [
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "role": "Current menu identities and documented portions",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.in-n-out.com/menu",
+      "role": "Official menu category coverage",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:In-N-Out_drink_with_palm_trees.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/In-N-Out_drink_with_palm_trees.JPG",
+      "creator": "Johntex",
+      "sourceDate": "2006",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseRequirements": "Credit Johntex, link the source and license, indicate changes and assess share-alike before distributing any adaptation.",
+      "role": "Category packaging photo. Establishes white tapered paper cup, red palms and stripes, lid and straw. Historical size and markings may vary.",
+      "usedForGeneration": true,
+      "submittedInputSha256": "60db667abbfa7050b5582a1de8959bcef75d3c6274322ab4e8b2c79c66d2701a",
+      "originalPhotoSha256": "bbe11288888960961ca709fd4ee9da942393692f824ac11f6a7153e89177c599"
+    },
+    {
+      "sourceUrl": "https://gculopes.com/documents/download/2022/11/29/GCU_vs._Alcorn_St._Magazine_11-29.pdf#page=5",
+      "sourceDate": "2022-11-29",
+      "role": "Restaurant promotional image corroborates the red palm cold drink cup.",
+      "usedForGeneration": false
+    },
+    {
+      "sourceUrl": "https://www.sfgate.com/food/article/in-n-out-eliminates-ingredient-from-menu-20327196.php",
+      "sourceDate": "2025-05-14 publication, 2024 photographs",
+      "role": "Editorial photographs corroborate the red palm cup on a Diet Coke and pink lemonade. Reports a later lemonade and shake color reformulation.",
+      "usedForGeneration": false
+    },
+    {
+      "asset": "/restaurants/in-n-out/imported/01e9b9edc90c65bc0430f3276ae4e6e4b178490dc445aea6e5953e14f98b1a36.webp",
+      "evidencePath": "docs/image-import/evidence/in-n-out-vanilla-shake-production-design-a.json",
+      "sha256": "01e9b9edc90c65bc0430f3276ae4e6e4b178490dc445aea6e5953e14f98b1a36",
+      "role": "Internal Design A light, angle, padding and shadow only",
+      "usedForGeneration": true
+    }
+  ],
+  "prompt": "Use first reference only for the real In-N-Out cold fountain package: white tapered paper cup, authentic red palms and waves, low clear snap-on lid, white straw with a red stripe. Use reference two only for Design A subject scale, light and clean transparency; no green shake print. Reconstruct a modest standard fountain size, not the tall cup of the first photo. Represent the closed opaque cup as shared artwork for multiple fountain flavors. Keep the drink fill entirely obscured by the lid angle and subtle diffuse reflections. No brand-flavor logo, custom label, or visible colored liquid. Isolate a single cup. A single full product centered in a square with the established Design A padding, soft warm natural commercial lighting, genuinely transparent background, and a short faint neutral contact shadow. Clean natural antialiased edges, no white matte, stray specks, floor, extra props or text overlays.",
+  "sharedAsset": true,
+  "fidelityConcern": "Closed shared cup represents standard fountain service. Cup size and flavor markings can vary.",
+  "assetPath": "/restaurants/in-n-out/imported/5089c44c111a90766ee94117d26f77128c600cf61d63b8a25cddf3666ec26a2e.webp",
+  "assetSha256": "5089c44c111a90766ee94117d26f77128c600cf61d63b8a25cddf3666ec26a2e",
+  "originalSha256": "a79d725b5fb694b8b88e7a3bea48a59eaf39d410ddce5e95bb3b71ea494b41a0",
+  "alphaQA": {
+    "marginAlphaMax": 0,
+    "transparentPixels": 466723,
+    "translucentLowerPixels": 3868
+  }
+}

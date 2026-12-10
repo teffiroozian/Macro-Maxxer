@@ -29,7 +29,7 @@ export type RestaurantImageAsset = {
 export type RestaurantImageManifest = { version: 1; assets: RestaurantImageAsset[] };
 
 // The iOS build and its live development server use the approved library.
-// Web builds retain their existing image-preview behavior.
+// Web builds use the image-preview manifest when asked, else the released one.
 export function getRestaurantImageAssets(): RestaurantImageAsset[] {
   // A require behind the spelled-out flag (not IS_CAPACITOR_BUILD), so the
   // bundler drops this 1.3 MB manifest from the website, which never uses it.
@@ -41,7 +41,9 @@ export function getRestaurantImageAssets(): RestaurantImageAsset[] {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     return (require("@/data/restaurant-images/review.json") as RestaurantImageManifest).assets;
   }
-  return [];
+  // The website shows only images released to it (In-N-Out Design A).
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  return (require("@/data/restaurant-images/published.json") as RestaurantImageManifest).assets;
 }
 
 export function findRestaurantImage(restaurant: string, role: ImageRole, targetId: string,
