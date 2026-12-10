@@ -1,8 +1,13 @@
-import { nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
+import { NativeTabBar, nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
 
 // iOS-style push and pop between screens, with the View Transitions API.
 // The browser snapshots the old screen first, then runs the navigation, then
 // slides the new screen in over it (forward) or the old one away (back).
+//
+// In the app, UIKit runs the slide (NativeTabBarPlugin.beginSlide and
+// finishSlide): a live stand-in of the current screen covers the web view
+// while the next page renders, then the whole web view slides in. Nothing in
+// the page itself moves or changes.
 //
 // The swipe-back gesture never comes through here: WKWebView animates that
 // one itself. Tab switches don't either, as on iOS. Browsers without view
@@ -60,6 +65,45 @@ function afterPaint() {
   });
 }
 
+let sliding = false;
+
+// Images of the new screen within view, decoded before it slides in, so
+// none paints blank mid-slide. Capped: never holds the slide long.
+function decodeVisibleImages() {
+  const images = [...document.querySelectorAll("img")].filter((img) => {
+    const rect = img.getBoundingClientRect();
+    return rect.width > 0 && rect.bottom > 0 && rect.top < window.innerHeight && rect.right > 0 && rect.left < window.innerWidth;
+  });
+  return Promise.race([
+    Promise.all(images.map((img) => img.decode().catch(() => {}))),
+    new Promise((resolve) => window.setTimeout(resolve, 250)),
+  ]);
+}
+
+async function nativeSlide(direction: SlideDirection, navigate: () => void) {
+  if (sliding) {
+    navigate();
+    return;
+  }
+  sliding = true;
+  const before = window.location.href;
+  let navigated = false;
+  const go = () => { if (!navigated) { navigated = true; navigate(); } };
+  try {
+    const { ok } = await NativeTabBar.beginSlide({ direction });
+    go();
+    if (ok) {
+      await afterNavigation(before);
+      await decodeVisibleImages();
+      await NativeTabBar.finishSlide({ moved: window.location.href !== before });
+    }
+  } catch {
+    go();
+  } finally {
+    sliding = false;
+  }
+}
+
 export function slideTo(direction: SlideDirection, navigate: () => void) {
   if (typeof document === "undefined") {
     navigate();
@@ -68,11 +112,8 @@ export function slideTo(direction: SlideDirection, navigate: () => void) {
   const root = document.documentElement;
   const before = window.location.href;
 
-  // In the app: no slide and no native cover, just open the page. Both the
-  // WebKit view transition and a UIKit picture-slide glitched on the phone
-  // (jump mid-slide; black frame from the screen picture).
   if (nativeTabBarAvailable()) {
-    navigate();
+    void nativeSlide(direction, navigate);
     return;
   }
 
