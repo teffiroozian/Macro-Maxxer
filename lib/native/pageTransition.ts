@@ -48,6 +48,7 @@ function afterNavigation(before: string) {
 
 const nativeSlides = () => (nativeTabBarAvailable() ? NativeTabBar : null);
 
+let sliding = false;
 
 // Two animation frames: the second runs only after the browser has
 // painted the first, so the new screen is on the glass, not just in the DOM.
@@ -70,11 +71,33 @@ export function slideTo(direction: SlideDirection, navigate: () => void) {
   const root = document.documentElement;
   const before = window.location.href;
 
-  // In the app: no slide and no native cover, just open the page. Both the
-  // WebKit view transition and a UIKit picture-slide glitched on the phone
-  // (jump mid-slide; black frame from the screen picture).
-  if (nativeSlides()) {
-    navigate();
+  // In the app, UIKit runs the slide: a picture of the current screen stays
+  // up while the next page draws, then the page slides in over it
+  // (NativeTabBarPlugin.beginSlide/finishSlide). If the picture can't be
+  // taken, the page just opens.
+  const native = nativeSlides();
+  if (native) {
+    if (sliding) {
+      navigate();
+      return;
+    }
+    sliding = true;
+    root.dataset.nav = direction;
+    const done = () => {
+      sliding = false;
+      if (root.dataset.nav === direction) delete root.dataset.nav;
+    };
+    let navigated = false;
+    const go = () => { if (!navigated) { navigated = true; navigate(); } };
+    native.beginSlide({ direction })
+      .then(async ({ ok }) => {
+        go();
+        if (!ok) return;
+        await afterNavigation(before);
+        await native.finishSlide();
+      })
+      .catch(go)
+      .finally(done);
     return;
   }
 

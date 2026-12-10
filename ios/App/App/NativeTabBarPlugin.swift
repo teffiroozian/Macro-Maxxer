@@ -59,24 +59,54 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 return
             }
             self.endSlide(webView)
-            let image = UIGraphicsImageRenderer(bounds: webView.bounds).image { _ in
-                webView.drawHierarchy(in: webView.bounds, afterScreenUpdates: false)
+            // WebKit's own picture of the page. (Drawing the view hierarchy
+            // instead sometimes gave an all-black picture on the phone.)
+            let config = WKSnapshotConfiguration()
+            config.afterScreenUpdates = true // waits for unpainted parts, e.g. right after a scroll
+            webView.takeSnapshot(with: config) { [weak self] image, _ in
+                guard let self else { return }
+                let light = image.map { Self.brightness($0) } ?? 0
+                self.mark("old picture taken, brightness \(Int(light * 100))")
+                // No picture, or a black one: skip the slide and just navigate.
+                guard let image, light > 0.08 else {
+                    call.resolve(["ok": false])
+                    return
+                }
+                #if DEBUG
+                if ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1" {
+                    let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
+                    try? image.jpegData(compressionQuality: 0.5)?.write(to: folder.appendingPathComponent("cover\(self.slideCount + 1).jpg"))
+                }
+                #endif
+                let cover = UIImageView(image: image)
+                cover.frame = webView.frame
+                cover.isUserInteractionEnabled = true // swallow taps while the next page loads
+                // On top of the web view: the person keeps seeing the screen
+                // they were on while the next page renders underneath.
+                host.insertSubview(cover, aboveSubview: webView)
+                if let bar = self.bar { host.bringSubviewToFront(bar) }
+                self.slideCover = cover
+                self.slideDirection = direction
+                // Never leave the app stuck on a picture if the page doesn't report back.
+                DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self, weak cover] in
+                    guard let self, let cover, self.slideCover === cover else { return }
+                    self.endSlide(webView)
+                }
+                call.resolve(["ok": true])
             }
-            self.mark("old picture taken")
-            let cover = UIImageView(image: image)
-            cover.frame = webView.frame
-            host.insertSubview(cover, belowSubview: webView)
-            // Nearly invisible, not hidden, so WebKit keeps drawing the next page.
-            webView.alpha = 0.011
-            self.slideCover = cover
-            self.slideDirection = direction
-            // Never leave the app stuck on a picture if the page doesn't report back.
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self, weak cover] in
-                guard let self, let cover, self.slideCover === cover else { return }
-                self.endSlide(webView)
-            }
-            call.resolve(["ok": true])
         }
+    }
+
+    // Average brightness of a picture, 0 (black) to 1 (white).
+    private static func brightness(_ image: UIImage) -> CGFloat {
+        guard let cg = image.cgImage else { return 0 }
+        var pixels = [UInt8](repeating: 0, count: 8 * 8 * 4)
+        guard let context = CGContext(data: &pixels, width: 8, height: 8, bitsPerComponent: 8, bytesPerRow: 32,
+                                      space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return 0 }
+        context.draw(cg, in: CGRect(x: 0, y: 0, width: 8, height: 8))
+        var total = 0
+        for i in stride(from: 0, to: pixels.count, by: 4) { total += Int(pixels[i]) + Int(pixels[i + 1]) + Int(pixels[i + 2]) }
+        return CGFloat(total) / CGFloat(64 * 3 * 255)
     }
 
     @objc func finishSlide(_ call: CAPPluginCall) {
@@ -86,10 +116,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 call.resolve()
                 return
             }
-            // Default: no slide. The finished page simply replaces the old
-            // screen in one frame.
-            if call.getBool("animate") != true {
-                self.mark("finishSlide, swap")
+            if call.getBool("animate") == false {
                 self.endSlide(webView)
                 call.resolve()
                 return
@@ -108,7 +135,9 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             moving.layer.shadowRadius = 12
             moving.layer.shadowOffset = CGSize(width: -4, height: 0)
             if forward {
-                // Picture under, dimming as it drifts left; page comes in from the right.
+                // Picture goes under, dimming as it drifts left; page comes in
+                // from the right. Both changes land in the same frame.
+                host.insertSubview(cover, belowSubview: webView)
                 host.insertSubview(dim, aboveSubview: cover)
                 dim.alpha = 0
                 webView.transform = CGAffineTransform(translationX: width, y: 0)
@@ -143,7 +172,13 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             }
             animator.startAnimation()
             #if DEBUG
-            self.captureSlideFrames(host)
+            self.slideCount += 1
+            for delay in [0.03, 0.1, 0.2, 0.3] {
+                DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
+                    let x = { (v: UIView) in Int(v.layer.presentation()?.affineTransform().tx ?? -999) }
+                    self?.mark("at \(delay)s page x \(x(webView)), picture x \(x(cover)), page alpha \(webView.alpha)")
+                }
+            }
             #endif
             call.resolve()
         }
@@ -207,7 +242,6 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     // Pictures of the whole screen mid-slide (what the person sees).
     func captureSlideFrames(_ host: UIView) {
         guard ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1", let window = host.window else { return }
-        slideCount += 1
         let n = slideCount
         let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
         for delay in [0.0, 0.08, 0.16, 0.3] {
