@@ -1,4 +1,5 @@
 import { NativeTabBar, nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
+import { clearPressState } from "@/lib/native/pressState";
 
 // iOS-style push and pop between screens, with the View Transitions API.
 // The browser snapshots the old screen first, then runs the navigation, then
@@ -80,6 +81,24 @@ function decodeVisibleImages() {
   ]);
 }
 
+// Decoded copies of the images on screens the person has seen, kept so a
+// screen they come back to paints its logos and photos at once instead of
+// decoding them again (which showed as every logo blinking off and on).
+const held = new Map<string, HTMLImageElement>();
+const HELD_MAX = 300;
+
+function holdImages() {
+  for (const img of document.images) {
+    const src = img.currentSrc || img.src;
+    if (!src || held.has(src) || !img.complete || img.naturalWidth === 0) continue;
+    const copy = new Image();
+    copy.src = src;
+    copy.decode().catch(() => {});
+    held.set(src, copy);
+    if (held.size > HELD_MAX) held.delete(held.keys().next().value!);
+  }
+}
+
 async function nativeSlide(direction: SlideDirection, navigate: () => void) {
   if (sliding) {
     navigate();
@@ -87,6 +106,16 @@ async function nativeSlide(direction: SlideDirection, navigate: () => void) {
   }
   sliding = true;
   const before = window.location.href;
+  // No pressed look in the picture of the old screen: drop the press, and
+  // let that frame reach the screen before the picture is taken.
+  clearPressState();
+  // A press that eases back (transition) would still be half-way in the
+  // picture: end those transitions now.
+  for (const animation of document.getAnimations?.() ?? []) {
+    if (typeof CSSTransition !== "undefined" && animation instanceof CSSTransition) animation.finish();
+  }
+  holdImages();
+  await afterPaint();
   let navigated = false;
   const go = () => { if (!navigated) { navigated = true; navigate(); } };
   try {

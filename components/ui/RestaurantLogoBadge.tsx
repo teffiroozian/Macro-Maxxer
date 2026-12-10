@@ -85,6 +85,8 @@ export default function RestaurantLogoBadge({
           alt={alt}
           fill
           sizes="128px"
+          loading="eager"
+          decoding="sync"
           className={`${fitClassNames[fit]} ${grayscale ? "grayscale" : ""}`.trim()}
         />
       </span>
