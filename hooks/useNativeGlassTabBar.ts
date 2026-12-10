@@ -19,6 +19,9 @@ type NativeTabBarPlugin = Plugin & {
   }): Promise<void>;
   setRefresh(options: { enabled: boolean }): Promise<void>;
   setAppearance(options: { dark: boolean }): Promise<void>;
+  // Page slides run by UIKit (lib/native/pageTransition.ts).
+  beginSlide(options: { direction: "forward" | "back" }): Promise<{ ok: boolean }>;
+  finishSlide(): Promise<void>;
   addListener(event: "tap", listener: (data: { id: NativeDestination }) => void): Promise<PluginListenerHandle>;
   addListener(event: "refresh", listener: () => void): Promise<PluginListenerHandle>;
 };

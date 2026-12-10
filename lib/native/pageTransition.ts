@@ -1,3 +1,5 @@
+import { NativeTabBar, nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
+
 // iOS-style push and pop between screens, with the View Transitions API.
 // The browser snapshots the old screen first, then runs the navigation, then
 // slides the new screen in over it (forward) or the old one away (back).
@@ -35,7 +37,7 @@ function afterNavigation(before: string) {
           signature = next;
           stableSince = now;
         } else if (now - stableSince >= SETTLE_MS) {
-          return resolve();
+          return afterPaint().then(resolve);
         }
       }
       window.setTimeout(check, STEP_MS);
@@ -44,13 +46,63 @@ function afterNavigation(before: string) {
   });
 }
 
+const nativeSlides = () => (nativeTabBarAvailable() ? NativeTabBar : null);
+
+let sliding = false;
+
+// Two animation frames: the second runs only after the browser has
+// painted the first, so the new screen is on the glass, not just in the DOM.
+// A timer backs it up, since frames pause while a view transition holds the
+// old screen.
+function afterPaint() {
+  return new Promise<void>((resolve) => {
+    let done = false;
+    const finish = () => { if (!done) { done = true; resolve(); } };
+    requestAnimationFrame(() => requestAnimationFrame(finish));
+    window.setTimeout(finish, 120);
+  });
+}
+
 export function slideTo(direction: SlideDirection, navigate: () => void) {
-  if (typeof document === "undefined" || typeof document.startViewTransition !== "function") {
+  if (typeof document === "undefined") {
     navigate();
     return;
   }
   const root = document.documentElement;
   const before = window.location.href;
+
+  // In the app, UIKit runs the slide with pictures of the two screens
+  // (NativeTabBarPlugin.beginSlide/finishSlide).
+  const native = nativeSlides();
+  if (native) {
+    if (sliding) {
+      navigate();
+      return;
+    }
+    sliding = true;
+    root.dataset.nav = direction;
+    const done = () => {
+      sliding = false;
+      if (root.dataset.nav === direction) delete root.dataset.nav;
+    };
+    let navigated = false;
+    const go = () => { if (!navigated) { navigated = true; navigate(); } };
+    native.beginSlide({ direction })
+      .then(async ({ ok }) => {
+        go();
+        if (!ok) return;
+        await afterNavigation(before);
+        await native.finishSlide();
+      })
+      .catch(go)
+      .finally(done);
+    return;
+  }
+
+  if (typeof document.startViewTransition !== "function") {
+    navigate();
+    return;
+  }
   root.dataset.nav = direction;
   const transition = document.startViewTransition(() => {
     navigate();
