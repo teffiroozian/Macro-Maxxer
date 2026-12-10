@@ -87,6 +87,18 @@
       "retiredPlaceholders": [
         "panda"
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-10T01:31:53.120Z",
+      "restaurants": [
+        {
+          "id": "bk",
+          "reviewSha256": "544cee193f0686d1812a241e73a053d02a8a86010bb4321a26397dcc8d7c0b1f",
+          "menuSha256": "506adb43cc343cd1a9898e053328a873d3060d1ecdeca7496449de99aa49bfe9",
+          "items": 130
+        }
+      ]
     }
   ]
 }

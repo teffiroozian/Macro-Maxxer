@@ -13,10 +13,10 @@ const cava=catalog.restaurants.find(r=>r.entry.id==='cava').menu;
 const builders=cava.items.filter(item=>cava.experience.builderItemIds.includes(item.id));
 
 test('published restaurants come from the staged catalog, without staging labels',()=>{
-  // Published with npm run publish:restaurants (Tef, 2026-12-10: all staged except Burger King).
+  // Published with npm run publish:restaurants (2026-12-10: all 14 staged, Burger King after its Mello Yello Zero fix).
   const staged=new Set(catalog.restaurants.map(r=>r.entry.id));
   assert.ok(published.restaurants.every(r=>staged.has(r.entry.id)));
-  assert.ok(!published.restaurants.some(r=>r.entry.id==='bk'));
+  assert.equal(published.restaurants.length,staged.size);
   for(const {entry} of published.restaurants)for(const value of Object.values(entry))if(typeof value==='string')assert.doesNotMatch(value,/staged|preview|not published|trial import/i,entry.id);
   assert.deepEqual(catalog.restaurants.map(r=>r.entry.id).sort(),['bk','canes','cava','dominos','fiveguys','habit','in-n-out','mod','panda-express','panera','subway','sweetgreen','tacobell','wendys']);
 });
