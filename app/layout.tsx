@@ -134,9 +134,14 @@ export default async function RootLayout({
                         </GlobalItemPreviewProvider>
                     </GlobalSearchProvider>
                 </RestaurantCatalogProvider>
-                <Analytics />
-                <SpeedInsights />
-                <GoogleAnalytics gaId="G-LRJD1DEDVK" />
+                {/* Website only: the iOS app collects no data (App Store label "Data Not Collected"). */}
+                {!IS_CAPACITOR_BUILD ? (
+                    <>
+                        <Analytics />
+                        <SpeedInsights />
+                        <GoogleAnalytics gaId="G-LRJD1DEDVK" />
+                    </>
+                ) : null}
             </body>
         </html>
     );
