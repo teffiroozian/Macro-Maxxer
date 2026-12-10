@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200438",
+  "productName": "McChicken®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_4314-999_McChicken_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mcchicken.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "bfecc5a2a72e8f03fd07dc4f9c7de8ca6bd43caa270e0a56c204110fdb077d34",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200438",
+      "name": "McChicken®",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of McChicken. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. Plain smooth unseeded bun, one thin breaded chicken patty, shredded lettuce and mayonnaise, no tomato or cheese.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/57d1fe4950301ddc3cde9e98fb66a363b14563b81898f9ef3fe4613c049de4e0.webp",
+  "assetSha256": "57d1fe4950301ddc3cde9e98fb66a363b14563b81898f9ef3fe4613c049de4e0",
+  "originalSha256": "a8da9d302800cfc6af0e91d22e3abc074702afae41f9bca82eb38667e7057d33",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 106298,
+    "format": "webp",
+    "transparent": true
+  }
+}

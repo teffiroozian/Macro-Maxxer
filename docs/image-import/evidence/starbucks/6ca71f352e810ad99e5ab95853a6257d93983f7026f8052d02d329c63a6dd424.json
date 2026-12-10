@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-565-hot",
+  "productName": "Flat White",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20230406_FlatWhite?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/565/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "5f9b22de0a1edfe9d3c3c4f1c49a8524076492a2a69d83e26f033af9432426fa",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-565-hot",
+      "name": "Flat White",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/6ca71f352e810ad99e5ab95853a6257d93983f7026f8052d02d329c63a6dd424.webp",
+  "assetSha256": "6ca71f352e810ad99e5ab95853a6257d93983f7026f8052d02d329c63a6dd424",
+  "originalSha256": "6ca71f352e810ad99e5ab95853a6257d93983f7026f8052d02d329c63a6dd424",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24456,
+    "format": "webp",
+    "transparent": true
+  }
+}

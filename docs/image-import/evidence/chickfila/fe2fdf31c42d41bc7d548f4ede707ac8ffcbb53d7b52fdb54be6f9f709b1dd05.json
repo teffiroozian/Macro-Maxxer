@@ -1,0 +1,88 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000432",
+  "productName": "Small POWERADE®",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.640Z",
+    "referenceSha256": "13f7fca5e6b4a1791d5ad3cfd44326f8ab283aa384fdd6947ba90ab5fa20a9e4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000432",
+      "name": "Small POWERADE®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100435/cfa-item-1000432",
+      "name": "POWERADE® · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000431",
+      "name": "Medium POWERADE®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100435/cfa-item-1000431",
+      "name": "POWERADE® · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000430",
+      "name": "Large POWERADE®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100435/cfa-item-1000430",
+      "name": "POWERADE® · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000434",
+      "name": "Small POWERADE®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu%20Item/Edited_400x280/Powerade_mobile.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Small POWERADE®. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/fe2fdf31c42d41bc7d548f4ede707ac8ffcbb53d7b52fdb54be6f9f709b1dd05.webp",
+  "assetSha256": "fe2fdf31c42d41bc7d548f4ede707ac8ffcbb53d7b52fdb54be6f9f709b1dd05",
+  "originalSha256": "bd3febea39d0d43fa768823ca61780b66ca713cfa2034902129a4fffe73f439f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41720,
+    "format": "webp",
+    "transparent": true
+  }
+}

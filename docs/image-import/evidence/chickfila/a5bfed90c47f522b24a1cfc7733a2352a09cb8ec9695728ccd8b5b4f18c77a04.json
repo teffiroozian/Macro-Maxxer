@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100352/cfa-item-1001443",
+  "productName": "Spicy Deluxe Sandwich · No Cheese",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:26.257Z",
+    "referenceSha256": "2afa43ea97baba23c78c7c7537be6264a102a527e8d2844b0c5c57527dee3a41",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100352/cfa-item-1001443",
+      "name": "Spicy Deluxe Sandwich · No Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1001443",
+      "name": "Spicy Deluxe Sandwich w/ No Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Spicy Deluxe Sandwich — No Cheese. REMOVE cheese entirely; absolutely no cheese layer, yellow patches or cheese shreds. Preserve all other approved main product layers, bread, filet, lettuce, tomato, pickles and bacon where the parent actually has them. Reddish spicy breaded filet, plain shiny bun. Official restaurant references sometimes reuse a default cheese picture; explicit requested cheese identity takes precedence, change that layer accurately.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/a5bfed90c47f522b24a1cfc7733a2352a09cb8ec9695728ccd8b5b4f18c77a04.webp",
+  "assetSha256": "a5bfed90c47f522b24a1cfc7733a2352a09cb8ec9695728ccd8b5b4f18c77a04",
+  "originalSha256": "685b723253bddac4410ad546bc0c214f66abaa235c8f686d080746b801b39b39",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 69636,
+    "format": "webp",
+    "transparent": true
+  }
+}

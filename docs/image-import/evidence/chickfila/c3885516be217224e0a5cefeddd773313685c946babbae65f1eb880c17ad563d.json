@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000043",
+  "productName": "Pickles",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/pickles_2ct_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T01:16:27.196Z",
+    "referenceSha256": "b55025aee03bbb8255833065dea64efe6357bdb7b5ca58a91370de39bafdcc50",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000043",
+      "name": "Pickles",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/pickles_2ct_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: exactly two overlapping yellow-green crinkle-cut pickle slices on a small square of white deli paper, following reference. Top-down ingredient view. Preserve the paper as a real presentation support, with everything outside paper transparent. No plate or bowl, no extra pickles, no puddle. Paper occupies 65% canvas width.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/c3885516be217224e0a5cefeddd773313685c946babbae65f1eb880c17ad563d.webp",
+  "assetSha256": "c3885516be217224e0a5cefeddd773313685c946babbae65f1eb880c17ad563d",
+  "originalSha256": "7187da572fe792410eee01859fa1ba7b7b99723f7d034a762b077c97b33582bb",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41914,
+    "format": "webp",
+    "transparent": true
+  }
+}

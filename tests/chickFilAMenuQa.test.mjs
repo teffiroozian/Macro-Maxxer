@@ -432,7 +432,9 @@ test("category counts match visible generated menu items", () => {
     treats: 14,
     beverages: 28,
     salads: 3,
-    sauces: 12,
+    // The four 8 oz take-home sauce bottles list under Other (lib/menuSections/memberships.ts).
+    sauces: 8,
+    other: 4,
     condiments: 8,
     dressings: 7,
   });

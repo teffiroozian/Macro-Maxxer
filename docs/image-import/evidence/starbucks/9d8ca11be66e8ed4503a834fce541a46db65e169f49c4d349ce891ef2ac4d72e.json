@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122638-packaged",
+  "productName": "Spindrift® Raspberry Lime Sparkling Water",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20180201_SpindriftRaspberryLimeSparklingWater?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122638/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "966efc7b92f6d5ab5d43d4e6f99a105dff510de0c3801b30c873f843e4666ef6",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122638-packaged",
+      "name": "Spindrift® Raspberry Lime Sparkling Water",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/9d8ca11be66e8ed4503a834fce541a46db65e169f49c4d349ce891ef2ac4d72e.webp",
+  "assetSha256": "9d8ca11be66e8ed4503a834fce541a46db65e169f49c4d349ce891ef2ac4d72e",
+  "originalSha256": "9d8ca11be66e8ed4503a834fce541a46db65e169f49c4d349ce891ef2ac4d72e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 38390,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "action": "publish",
+      "at": "2026-12-10T01:23:12.384Z",
+      "restaurants": [
+        {
+          "id": "in-n-out",
+          "reviewSha256": "35812b85d6f5304887dd6e8f2d35bb274a5eb6d22f7a41cc239029773a82d439",
+          "menuSha256": "0e4f636be5812af9c774782933c29b34d9ea457d46c8f20ba94703e0a16148d1",
+          "items": 21
+        },
+        {
+          "id": "cava",
+          "reviewSha256": "5ff1738be4bf4cb205528dabf4250e152d9949b3d01ffa728b18d2d6b940be1b",
+          "menuSha256": "af8bb4114743cd8d95b1a848acf689e309fa3bc2a9c0756d0e1be7f3d4d1c20f",
+          "items": 44
+        },
+        {
+          "id": "wendys",
+          "reviewSha256": "6f98cc0f32a88ea4114dd756aa9ed249a2c9c415660d250b3f3ce8e7c77500cc",
+          "menuSha256": "67f1ce5c8468a6edcb4e5aae56407123dba452514c9992e753692f051f97df20",
+          "items": 145
+        },
+        {
+          "id": "tacobell",
+          "reviewSha256": "d14eaa95039b135d46e340064b79b8bc0de1c47415e8e44c9c18ea0d81a581fc",
+          "menuSha256": "fa7a1f2e7ee8a4ddc3bf65e6acef135d564795bd59687f425db81dce10040d1e",
+          "items": 155
+        },
+        {
+          "id": "canes",
+          "reviewSha256": "0a44d55a73bf479ac0affb0ad176737dd987adf84b723c6a888a38da17b37782",
+          "menuSha256": "c32feed3c5d3d8dde39c06407f50255da01b629be8da1bcea55803418562b829",
+          "items": 37
+        },
+        {
+          "id": "fiveguys",
+          "reviewSha256": "1111adb294c7a4a5bb934788de54bb0f9349dbc5b51d7abf7e2b16336e81ade5",
+          "menuSha256": "bb7edcef98e68119c77818777da5bc028a8294b8794b8933fe160c258525e74c",
+          "items": 34
+        },
+        {
+          "id": "dominos",
+          "reviewSha256": "8ab4cdb093d331095f8190e00c7e7272cb55ce9e7c24172461e373104dcd5335",
+          "menuSha256": "2fbb87559630d5864beb3750db77ed8bd9fe460641eaec94e3ffc9d99380084b",
+          "items": 65
+        },
+        {
+          "id": "panda-express",
+          "reviewSha256": "52bccb32e3e727271222adef88d4b11da9b44124a1239e26f72f39498224665f",
+          "menuSha256": "3bf6293481e5da3d2c11169c31d5c67cab704b7c9af94e68dae61c4ab96dac59",
+          "items": 80
+        },
+        {
+          "id": "subway",
+          "reviewSha256": "8bd610db8e6b5d84c75ace6dde1ec1c8873d2ca633d0d8219e46e493207e8e6d",
+          "menuSha256": "fa80ef57df9eab0ba5af3ce2e2357786e299c7c1c640933908670dec35481245",
+          "items": 144
+        },
+        {
+          "id": "habit",
+          "reviewSha256": "02e355fff14a2093344e3e9c24ff5645cbb7063a2f4a72bf85616c62f11595be",
+          "menuSha256": "3e707cd91117947ca457c0c420ce317ce8957e560102ad448622b148a36fc9c1",
+          "items": 86
+        },
+        {
+          "id": "mod",
+          "reviewSha256": "aae4345f78aabb49258713ae4d0554074d64accc81c35e465c6cce57ff0dcd61",
+          "menuSha256": "d106f81a376e0f4566e4c65cbdbbf5d2e54956594e5e5c47506abbc91f2abb33",
+          "items": 53
+        },
+        {
+          "id": "panera",
+          "reviewSha256": "a50b46137041c74420a42b825bfd30471ec9178a191865e496cc2686d6487838",
+          "menuSha256": "a555758d76d30a4ea7eb182974be775a5f5fbe417504f24846cf505cc72dc28d",
+          "items": 729
+        },
+        {
+          "id": "sweetgreen",
+          "reviewSha256": "e545933072bc2a8e3a39501be2c0d5c26f292d9a82998d9790a0988ca2778331",
+          "menuSha256": "30a80cefa2ac78156891e4ff77966221228bf7de2194b0e53e3c75ef4ae652dd",
+          "items": 107
+        }
+      ],
+      "retiredPlaceholders": [
+        "panda"
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-10T01:31:53.120Z",
+      "restaurants": [
+        {
+          "id": "bk",
+          "reviewSha256": "544cee193f0686d1812a241e73a053d02a8a86010bb4321a26397dcc8d7c0b1f",
+          "menuSha256": "506adb43cc343cd1a9898e053328a873d3060d1ecdeca7496449de99aa49bfe9",
+          "items": 130
+        }
+      ]
+    }
+  ]
+}

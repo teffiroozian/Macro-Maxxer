@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1009682",
+  "productName": "Chocolate Shortbread & Graham Cracker Crumbles",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/250718_CFA_US_SmoresTest_01_Inclusions_OH_00072_WebOrdering_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.238Z",
+    "referenceSha256": "b7f99d6ede67200a1846ea054732e093e4df6e1cc1cd812d0a4b87acd10cb034",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1009682",
+      "name": "Chocolate Shortbread & Graham Cracker Crumbles",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/250718_CFA_US_SmoresTest_01_Inclusions_OH_00072_WebOrdering_Desktop_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Chocolate Shortbread & Graham Cracker Crumbles. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1ab9530c2f6bbb5b5cbecb6228c6baf0e25c622aa94b678762c0b68f75dbda43.webp",
+  "assetSha256": "1ab9530c2f6bbb5b5cbecb6228c6baf0e25c622aa94b678762c0b68f75dbda43",
+  "originalSha256": "4456e8a6e11d431d2bb6e3fde02faa7bca0e2b804a2ae292ae7bb6f8b4ca55cb",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 61844,
+    "format": "webp",
+    "transparent": true
+  }
+}

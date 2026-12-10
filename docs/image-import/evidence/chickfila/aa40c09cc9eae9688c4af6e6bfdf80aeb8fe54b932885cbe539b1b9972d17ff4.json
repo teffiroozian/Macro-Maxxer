@@ -1,0 +1,56 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1001176",
+  "productName": "1% Chocolate Milk",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Kids%20Meals/Parent/220121_Milk_Choc_0009_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.428Z",
+    "referenceSha256": "396e2b72684bdad5418db42e082ffc25b63fc2e3519be54e4bf6709d43d53dc0",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1001176",
+      "name": "1% Chocolate Milk",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Kids%20Meals/Parent/220121_Milk_Choc_0009_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1001175",
+      "name": "1% Chocolate Milk",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Kids%20Meals/Parent/220121_Milk_Choc_0009_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1001178",
+      "name": "1% Chocolate Milk",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Kids%20Meals/Parent/220121_Milk_Choc_0009_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A 1% Chocolate Milk. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/aa40c09cc9eae9688c4af6e6bfdf80aeb8fe54b932885cbe539b1b9972d17ff4.webp",
+  "assetSha256": "aa40c09cc9eae9688c4af6e6bfdf80aeb8fe54b932885cbe539b1b9972d17ff4",
+  "originalSha256": "236c43fad7f3f23e0ef0e787befec2f571bd2edca849ab92a21a1fa52a8cad73",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 45226,
+    "format": "webp",
+    "transparent": true
+  }
+}

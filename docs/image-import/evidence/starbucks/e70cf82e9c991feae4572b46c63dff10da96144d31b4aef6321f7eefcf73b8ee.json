@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-410-iced",
+  "productName": "Iced Espresso",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190607_IcedEspresso?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/410/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "bfdb0a0c14a0c90acc267f2b168062cc040b2654439daeeda28db0a9e68f35f8",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-410-iced",
+      "name": "Iced Espresso",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/e70cf82e9c991feae4572b46c63dff10da96144d31b4aef6321f7eefcf73b8ee.webp",
+  "assetSha256": "e70cf82e9c991feae4572b46c63dff10da96144d31b4aef6321f7eefcf73b8ee",
+  "originalSha256": "e70cf82e9c991feae4572b46c63dff10da96144d31b4aef6321f7eefcf73b8ee",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 34844,
+    "format": "webp",
+    "transparent": true
+  }
+}

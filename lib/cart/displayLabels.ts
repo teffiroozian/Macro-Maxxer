@@ -6,6 +6,7 @@ import { getProteinMultiplier, getSplitPortionModeLabel, normalizeIngredientCate
 import { resolveChipotleIngredientDisplayName } from "@/lib/restaurantBuilders/chipotle/ingredientMenuItems";
 import type { ChipotleBuilderConfig, ChipotleEntreeSelection } from "@/lib/restaurantBuilders/chipotle/types";
 import { resolvePrimaryCategory } from "@/lib/ingredientTabs";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export function hasComboCustomization(item: CartItem) {
   return (item.customizations ?? []).some((customization) => customization.kind === "combo");
@@ -157,7 +158,7 @@ export function buildCartItemExportSummary(item: CartItem): CartExportSummaryIte
   // the build configuration. Preserve those structured choices as natural
   // "No …" rows without trying to infer omissions from the selected list.
   const removedItems = (item.customizations ?? [])
-    .filter((customization) => customization.kind !== "combo" && customization.action === "remove")
+    .filter((customization) => customization.kind !== "combo" && customization.action === "remove" && !(customization.quantity && customization.quantity > 0))
     .map((customization) => ({
       label: `No ${ingredientCustomizationDelta(customization).label}`,
       muted: true,
@@ -290,6 +291,9 @@ export type CartCustomizationDelta = {
 function ingredientCustomizationDelta(customization: CartCustomization): CartCustomizationDelta {
   const label = customization.ingredientLabel ?? "Ingredient";
 
+  if (customization.kind === "ingredient" && customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")) {
+    return { sign: customization.action === "remove" ? "remove" : "add", label: `${halfPortionLabel(customization.ingredientId)} ${label}` };
+  }
   if (customization.action === "remove") return { sign: "remove", label };
   if (customization.action === "light") return { sign: "remove", label: `Light ${label}` };
   if (customization.action === "extra") return { sign: "add", label: `Extra ${label}` };

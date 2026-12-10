@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100492/cfa-item-1004241",
+  "productName": "Market Salad · No Chicken",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/marketSalad_noMeat_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:28.472Z",
+    "referenceSha256": "bbc9ce237f6711c6d36f5eac3f2569e14885f5e01aa8c476fb25dd1885a00f38",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100492/cfa-item-1004241",
+      "name": "Market Salad · No Chicken",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/marketSalad_noMeat_Desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004241",
+      "name": "Market Salad w/ No Chicken",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/marketSalad_noMeat_Desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Market Salad — No Chicken. Absolutely no chicken of any type. Preserve other actual salad ingredients as reference, including bacon if present in Cobb Salad; do not remove those other ingredients. Preserve exact salad base ingredients, amount and bowl from official reference; no new toppings, no extra garnish or utensils. Preserve same restrained lighting and framing as approved parent image.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/aaf9e09c3cfc34116a1bb6642fe935c8226945ab793d4c9028981018d4fe9921.webp",
+  "assetSha256": "aaf9e09c3cfc34116a1bb6642fe935c8226945ab793d4c9028981018d4fe9921",
+  "originalSha256": "7cd0f14d9117f6949ed1fc2820efc6b416a9e87e5c1349aa95330b083b08c6e8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 86338,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100171",
+  "productName": "Hash Browns",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0009_%5BFeed%5D_0000s_0028_Breakfast_Hashbrowns_2.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.453Z",
+    "referenceSha256": "d2b7cdc37bd10399ff66ec6f11de65bcc0f24a316bfa980e5a03d8f0f6147858",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100171",
+      "name": "Hash Browns",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0009_%5BFeed%5D_0000s_0028_Breakfast_Hashbrowns_2.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100171/cfa-item-1000225",
+      "name": "Hash Browns · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0009_%5BFeed%5D_0000s_0028_Breakfast_Hashbrowns_2.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100171/cfa-item-1007828",
+      "name": "Hash Browns · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0009_%5BFeed%5D_0000s_0028_Breakfast_Hashbrowns_2.png",
+      "batch": "sizes",
+      "matchReason": "Official size variants share the same product photo; reuse approved main artwork."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007828",
+      "name": "Large Hash Browns",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0009_%5BFeed%5D_0000s_0028_Breakfast_Hashbrowns_2.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Hash Browns. Small serving of golden irregular oval hash brown potato bites on white paper, faithfully match reference amount. No invented carton.",
+  "notes": [
+    "Official size variants share the same product photo; reuse approved main artwork."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/c5ffa838757745bf8c785846cc7cafec3855ab760e73b7ec60a1a2b4de10759b.webp",
+  "assetSha256": "c5ffa838757745bf8c785846cc7cafec3855ab760e73b7ec60a1a2b4de10759b",
+  "originalSha256": "8d0189f34f5fd6167c7ee66e746c46f6cf842031853dbb4e174fe52414f90fea",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 70468,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203635",
+  "productName": "6 Piece McNuggets® Happy Meal®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_7780_6McNuggetsHappyMeal_AppleSlices_WhiteMilkCarton_Left_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/meal/6-piece-chicken-mcnuggets-happy-meal.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ca26b2c406a8503932d29763a152c791334a9d2d0c18b1eca53be06a0ca939b3",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-203635",
+      "name": "6 Piece McNuggets® Happy Meal®",
+      "batch": "happy-meals",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official meal photo, the sole composition authority. Preserve camera angle, perspective, overall silhouette, exact object count, relative scale, positions, overlaps and orientations, food and packaging. Apply warm soft studio light from upper left and restrained natural texture only. Keep recognizable McDonald's brand marks, arches and Happy Meal smile. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers, vitamin/low-fat claims and package nutrition copy, even if present in reference. On milk carton keep moustache, Milk and golden arches, omit 1%, Low Fat, vitamins, volume and nutrition fine print. Never leave blank badge shapes. True transparent alpha with clean antialiased edges and subtle translucent contact shadow fading to clear. Square centered full meal with 10% clear margin. Do not crop packaging handles or straw. No new props, sauce bowls or other food. Composition lock: Red Happy Meal box at rear left, golden double-arch handles and smile front. Blue milk carton behind right with bent white straw leaning upper left. Pale apple slices cluster lower left beside box. Red fries sleeve tipped on its side in front of milk carton, fries deliberately spilling right; preserve sleeve angle and exact fries/apple arrangement. Exactly six whole regular nuggets arranged in the source's compact overlapping front cluster; preserve specific low rear layers and forward leaning nugget. Do not substitute the four-piece cluster or spread nuggets apart.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-happy-meals/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/a559900dc0b0bff6cceaa3b48258acd0140090cd7e39d2cc6bb9d5b08351a874.webp",
+  "assetSha256": "a559900dc0b0bff6cceaa3b48258acd0140090cd7e39d2cc6bb9d5b08351a874",
+  "originalSha256": "ec40c44c3d27fd365f2648a08051724a31def0e4c3cfef7e16e2ee3c6caf39ff",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 75558,
+    "format": "webp",
+    "transparent": true
+  }
+}

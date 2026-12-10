@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5399",
+  "productName": "Large Roasted Chili-Corn Salsa",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5202-roasted-chili-corn-salsa/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ea68ec06513d68b59e5321d9731b9e89336b12aa6edc8ce3b0c028ce586ad673",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5399",
+      "name": "Large Roasted Chili-Corn Salsa",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Product and existing asset use the same official ordering reference."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/d09f2d9cbb7b03d39403faec48199e590c0db2f97f75f8f1de4c9c441a79b9be.webp",
+  "assetSha256": "d09f2d9cbb7b03d39403faec48199e590c0db2f97f75f8f1de4c9c441a79b9be",
+  "originalSha256": "d09f2d9cbb7b03d39403faec48199e590c0db2f97f75f8f1de4c9c441a79b9be",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 56350,
+    "format": "webp",
+    "transparent": true
+  }
+}

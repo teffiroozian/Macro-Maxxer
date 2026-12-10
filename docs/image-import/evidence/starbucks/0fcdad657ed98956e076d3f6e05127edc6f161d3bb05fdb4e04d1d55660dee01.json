@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123404-hot",
+  "productName": "Pistachio Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/PistachioLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2123404/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "01d160aae8f3ca068d857b5dddbe4dd3f0a4c5d921f76b826a1e5ec5a1d0877e",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123404-hot",
+      "name": "Pistachio Latte",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/0fcdad657ed98956e076d3f6e05127edc6f161d3bb05fdb4e04d1d55660dee01.webp",
+  "assetSha256": "0fcdad657ed98956e076d3f6e05127edc6f161d3bb05fdb4e04d1d55660dee01",
+  "originalSha256": "0fcdad657ed98956e076d3f6e05127edc6f161d3bb05fdb4e04d1d55660dee01",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29472,
+    "format": "webp",
+    "transparent": true
+  }
+}

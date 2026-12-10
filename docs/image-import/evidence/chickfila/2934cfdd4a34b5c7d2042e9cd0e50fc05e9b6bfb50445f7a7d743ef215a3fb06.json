@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100355",
+  "productName": "Chick-fil-A® Grilled Chicken Club Sandwich",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledClub_colbyJack_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.183Z",
+    "referenceSha256": "e09d19b2afae1210d6145caf58a7b5ba1a74329531f7e22518e556539e2febe9",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100355",
+      "name": "Chick-fil-A® Grilled Chicken Club Sandwich",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledClub_colbyJack_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100355/cfa-item-1004613",
+      "name": "Chick-fil-A® Grilled Chicken Club Sandwich · Colby Jack",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledClub_colbyJack_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Chick-fil-A® Grilled Chicken Club Sandwich. Grilled Chicken Club default Colby Jack: grilled filet, bacon, marbled Colby Jack cheese, leaf lettuce, tomato in multigrain bun, white paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/2934cfdd4a34b5c7d2042e9cd0e50fc05e9b6bfb50445f7a7d743ef215a3fb06.webp",
+  "assetSha256": "2934cfdd4a34b5c7d2042e9cd0e50fc05e9b6bfb50445f7a7d743ef215a3fb06",
+  "originalSha256": "31f2fa62d72a83f9d07c99ac9e8334553f84d1f2183dd5b3a0490d2b01e902b6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 85168,
+    "format": "webp",
+    "transparent": true
+  }
+}

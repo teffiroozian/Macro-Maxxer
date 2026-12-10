@@ -210,7 +210,7 @@ export default function ProductWalkthrough({
               <span
                 aria-hidden="true"
                 className={`mr-2 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${
-                  isActive ? "bg-accent text-white dark:text-slate-950" : "bg-slate-200 dark:bg-surface-hover text-slate-600 dark:text-slate-300"
+                  isActive ? "bg-accent text-white dark:text-white" : "bg-slate-200 dark:bg-surface-hover text-slate-600 dark:text-slate-300"
                 }`}
               >
                 {index + 1}
@@ -278,7 +278,7 @@ export default function ProductWalkthrough({
         <div className="mt-5 flex justify-center">
           <Link
             href={ctaHrefByStep[activeStep.key]}
-            className="group inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white dark:text-slate-950 shadow-sm transition-colors hover:bg-accent-strong focus-ring"
+            className="group inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white dark:text-white shadow-sm transition-colors hover:bg-accent-strong focus-ring"
           >
             {activeStep.ctaLabel}
             <ArrowRight

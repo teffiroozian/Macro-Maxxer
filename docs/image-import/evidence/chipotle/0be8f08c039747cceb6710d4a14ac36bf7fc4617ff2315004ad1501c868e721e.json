@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2805",
+  "productName": "San Pellegrino Sparkling",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2805-san-pellegrino-sparkling-water/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "89a1cd8465fc5dc6ba59abd81a42770b30dbc99e3507500437c3d5a3bc7c1f08",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2805",
+      "name": "San Pellegrino Sparkling",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial drink thumbnail for Chipotle San Pellegrino Sparkling. Image 1 is the exact official ordering reference for specific product, recognizable commercial packaging, label spelling, color, geometry, angle and fill. Image 2 is the approved Macro Maxxer beverage style for lighting, framing and alpha only. One green tapered glass S.Pellegrino mineral water bottle, with a small white cap, neck sleeve, pale blue main label with dark 'S.PELLEGRINO' lettering and single red star. Follow bottle shape and label and match reference colors. Create an original product studio photo with the front carefully aligned to camera, a subtle new light direction and centered upright square framing. Keep the container fully visible with soft even studio light, subtle short grounding shadow and clean natural textures. Match key readable branding and packaging colors, keep tiny label details understated and avoid invented text blocks. Object occupies 76–82 percent vertical height. Actual clean transparent background including well-defined bottle edge and true-to-glass highlights, clear canvas margins, no backdrop, reflected floor, white fringe, floating droplets, extraneous text or stray pixels.",
+  "notes": [
+    "The exact ordering reference guided packaging, package color, label and beverage identity. Small label text and regional packaging can vary."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/0be8f08c039747cceb6710d4a14ac36bf7fc4617ff2315004ad1501c868e721e.webp",
+  "assetSha256": "0be8f08c039747cceb6710d4a14ac36bf7fc4617ff2315004ad1501c868e721e",
+  "originalSha256": "0be8f08c039747cceb6710d4a14ac36bf7fc4617ff2315004ad1501c868e721e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 41196,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204159",
+  "productName": "Frozen Hawaiian Punch®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/Header_MediumFrozenHawaiianPunch_Glassv3_832x472?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/frozen-hawaiian-punch-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c803a1d62d8a7aa28995b598a146d3cacc0d8c8882b11365c7c1f030a962bb4d",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-204159",
+      "name": "Frozen Hawaiian Punch®",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One upright red Frozen Hawaiian Punch glass with pale base and tall pointed frozen swirl peak. Preserve logo and silhouette. Frame full drink clearly instead of retaining excessive source whitespace.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/97e37c29b1c14cda7988e1fd85e91cf08241b6ba80d7bb0ed3370e1448ff5026.webp",
+  "assetSha256": "97e37c29b1c14cda7988e1fd85e91cf08241b6ba80d7bb0ed3370e1448ff5026",
+  "originalSha256": "6cda9bd40b892ec56ccd92aedf47a940aca49ddf91948a6b96056b1a2cd6a726",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 73000,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -7,6 +7,9 @@ import LiveRestaurantsBadge from "@/components/home/LiveRestaurantsBadge";
 import { appButtonClassName } from "@/components/ui/AppButton";
 import RestaurantLogoBadge from "@/components/ui/RestaurantLogoBadge";
 import SurfaceCard from "@/components/ui/SurfaceCard";
+import { Suspense } from "react";
+import NativeSearchPage from "@/components/native/NativeSearchPage";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { getAllRestaurants, getRestaurantData } from "@/lib/restaurants";
 
 export const metadata: Metadata = {
@@ -22,6 +25,21 @@ export default async function RestaurantsPage() {
   const availableRestaurants = (
     await Promise.all(availableRestaurantEntries.map((restaurant) => getRestaurantData(restaurant.id)))
   ).filter((restaurant) => restaurant !== null);
+
+  if (IS_CAPACITOR_BUILD) {
+    return (
+      <Suspense fallback={null}>
+        <NativeSearchPage
+          restaurants={availableRestaurants.map((restaurant) => ({
+            id: restaurant.id,
+            name: restaurant.name,
+            logo: restaurant.logo,
+            itemCount: getCanonicalMenuItemCount(restaurant.items),
+          }))}
+        />
+      </Suspense>
+    );
+  }
 
   return (
     <>

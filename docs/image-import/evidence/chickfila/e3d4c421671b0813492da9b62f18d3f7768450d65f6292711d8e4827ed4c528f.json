@@ -1,0 +1,72 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100392",
+  "productName": "Iced Coffee",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.273Z",
+    "referenceSha256": "a3b344c57eefe2ffae9d29c428d73e09286b4d521035f87dcd95341226f5ad39",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100392",
+      "name": "Iced Coffee",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-group-100408",
+      "name": "Iced Coffee",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009678",
+      "name": "Iced Coffee",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100392/cfa-item-1009678",
+      "name": "Iced Coffee · Original",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100408/cfa-item-1009678",
+      "name": "Iced Coffee · Original",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Original_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Iced Coffee. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/e3d4c421671b0813492da9b62f18d3f7768450d65f6292711d8e4827ed4c528f.webp",
+  "assetSha256": "e3d4c421671b0813492da9b62f18d3f7768450d65f6292711d8e4827ed4c528f",
+  "originalSha256": "1960bab454adf29db255857e720c537383689c854ddfcc7124fb039a75d40f0b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 44500,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40484-iced",
+  "productName": "Iced Mango Cream Chai",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedMangoCreamChai?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/40484/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "4cde0d1cf86f52c6c748d3a377e74bf2f244218038a3132a14fb5a676b844bc8",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40484-iced",
+      "name": "Iced Mango Cream Chai",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/862f3cb7075d3ac6981a13a9cb5d78558a7ebbc0fd5e4dac31e510b161ca52d5.webp",
+  "assetSha256": "862f3cb7075d3ac6981a13a9cb5d78558a7ebbc0fd5e4dac31e510b161ca52d5",
+  "originalSha256": "862f3cb7075d3ac6981a13a9cb5d78558a7ebbc0fd5e4dac31e510b161ca52d5",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 23588,
+    "format": "webp",
+    "transparent": true
+  }
+}

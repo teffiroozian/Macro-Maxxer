@@ -16,6 +16,7 @@ import { sanitizeDisplayName } from "../lib/display-name";
 import { normalizeName } from "../lib/normalize-name";
 import { writeAtomically } from "../lib/write-atomically";
 import { VERIFIED_NUTRITION_MAPPINGS } from "./chick-fil-a-nutrition-mappings";
+import { backfillRecipeIngredients } from "./chick-fil-a-recipes";
 
 const MENU_PATH = resolve("data/restaurants/chick-fil-a/raw/menu.json");
 const NUTRITION_PATH = resolve("data/restaurants/chick-fil-a/raw/nutrition.csv");
@@ -3657,7 +3658,7 @@ async function main(): Promise<void> {
   };
   const restaurantOutput = {
     hasBuildYourOwn: false,
-    items: menuItems,
+    items: backfillRecipeIngredients(menuItems, ingredients, addonGroups),
     ingredients,
     addonGroups,
     customizationRules: {

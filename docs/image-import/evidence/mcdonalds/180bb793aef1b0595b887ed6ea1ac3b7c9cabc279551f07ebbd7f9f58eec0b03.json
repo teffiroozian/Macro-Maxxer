@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204623/mcd-item-204623",
+  "productName": "Blackberry Passion Fruit Refresher — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25682_MediumBlackberryPassionfruitRefresherLemonade_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/blackberry-passionfruit-refresher-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "3c64f6ff5fa07bdf155520e992fbd9fe0cf05b5c81bc4b6f8fe0111c1f1a53de",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-204623/mcd-item-204623",
+      "name": "Blackberry Passion Fruit Refresher · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-204623",
+      "name": "Blackberry Passion Fruit Refresher",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204623/mcd-item-204622",
+      "name": "Blackberry Passion Fruit Refresher · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204623/mcd-item-204621",
+      "name": "Blackberry Passion Fruit Refresher · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tapered McCafé glass of deep magenta seeded blackberry passionfruit drink with ice above rim. Preserve color, ice and silhouette; remove contains caffeine callout completely.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/180bb793aef1b0595b887ed6ea1ac3b7c9cabc279551f07ebbd7f9f58eec0b03.webp",
+  "assetSha256": "180bb793aef1b0595b887ed6ea1ac3b7c9cabc279551f07ebbd7f9f58eec0b03",
+  "originalSha256": "b2ae469819e840fdaea984d59825cb27f7f123fa2d4f49221a09e3059dd9b7c2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 90100,
+    "format": "webp",
+    "transparent": true
+  }
+}

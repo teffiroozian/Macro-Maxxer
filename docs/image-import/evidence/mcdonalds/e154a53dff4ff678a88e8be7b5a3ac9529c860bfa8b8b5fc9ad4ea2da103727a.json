@@ -1,0 +1,68 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200612/mcd-item-200612",
+  "productName": "Diet Coke® — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202604_0652_MediumDietCoke_ContourGlass_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/diet-coke-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "6d9a0dee833176b340351c9b136ecc90337bec209908508ec426d9536ce091ce",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200612/mcd-item-200612",
+      "name": "Diet Coke® · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200612",
+      "name": "Diet Coke®",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200612/mcd-item-200640",
+      "name": "Diet Coke® · Extra Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200612/mcd-item-200642",
+      "name": "Diet Coke® · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200612/mcd-item-200641",
+      "name": "Diet Coke® · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tall contour Diet Coke glass, dark cola, ice, pale foam rim, white Diet Coke wordmark. Preserve glass outline, liquid and ice positions.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/e154a53dff4ff678a88e8be7b5a3ac9529c860bfa8b8b5fc9ad4ea2da103727a.webp",
+  "assetSha256": "e154a53dff4ff678a88e8be7b5a3ac9529c860bfa8b8b5fc9ad4ea2da103727a",
+  "originalSha256": "fd09533df5ea817bcded630adc82b5506bc173f1c130b569df4b58c7ddcf3419",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 92032,
+    "format": "webp",
+    "transparent": true
+  }
+}

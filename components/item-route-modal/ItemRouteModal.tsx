@@ -1,8 +1,12 @@
 "use client";
+import { recordView } from "@/lib/history/browsingHistory";
 
 import { getDisplayVariantLabel } from "@/lib/menuItemCard/titlePresentation";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResolution";
+import { ingredientResets } from "@/components/native/item/nativeItemModel";
+import { cartItemPortion, countToppings, estimateFor, partialPortion, portionFactor, scaleNutrition, sliceCountOf } from "@/lib/pizzaPortions";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft, Pencil, Utensils, X } from "lucide-react";
 import ItemDetailsPanel, {
@@ -20,6 +24,7 @@ import NutritionFactsPanel from "@/components/nutrition/NutritionFactsPanel";
 import SelectedIngredientsReviewCard from "@/components/item-route-modal/SelectedIngredientsReviewCard";
 import { NutritionDetailsGrid } from "@/components/item-route-modal/SelectionSummaryPanels";
 import ItemModalStickyFooter from "@/components/item-route-modal/ItemModalStickyFooter";
+import NativeItemDetails from "@/components/native/item/NativeItemDetails";
 import type {
     MenuItem,
     ResolvedAddonGroup,
@@ -28,9 +33,13 @@ import type {
     RestaurantCustomizationRules,
 } from "@/types/menu";
 import type { RestaurantBuilderConfig } from "@/types/builder";
+import type { CartItem } from "@/types/cart";
 import type { Nutrition } from "@/types/nutrition";
 import { buildStructuredOptionSelections } from "@/lib/menuItemCard/cartLabelUtils";
 import { getDefaultVariantId } from "@/lib/menuItemCalculations";
+import { NO_DRINK_OPTION } from "@/lib/comboMeals";
+import NativeBundleDetails from "@/components/native/item/NativeBundleDetails";
+import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import {
     resolveJustItemIcon,
     resolveJustItemLabel,
@@ -70,6 +79,8 @@ import {
 import { diffChipotleBuildConfigurations } from "@/lib/restaurantBuilders/chipotle/buildDiff";
 import { SORT_OPTION_VALUES } from "@/lib/menuSections/sortOptions";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { isBuildEntree } from "@/components/native/chipotle/useChipotleBuild";
+import { slideForward } from "@/lib/native/pageTransition";
 import {
     resolveIngredientRelationshipNutrition,
     resolveMenuItemVariantNutrition,
@@ -195,6 +206,7 @@ export default function ItemRouteModal({
     closeBehavior = "back",
     onClose,
     editCartItemId: editCartItemIdProp,
+    savedItem,
     initialScrollSectionId,
     initialMode,
     initialVariantId,
@@ -211,6 +223,12 @@ export default function ItemRouteModal({
     closeBehavior?: "back" | "replace" | "local";
     onClose?: () => void;
     editCartItemId?: string | null;
+    // Edits an item kept outside the cart (native Saved page). Takes the
+    // place of the cart lookup, and changes go to its own handler.
+    savedItem?: {
+        item: CartItem;
+        onUpdate: (updates: Partial<Omit<CartItem, "id" | "restaurantId">>) => void;
+    };
     // Cart page "jump straight to this section" shortcut (Side/Drink arrow,
     // Customizations arrow) — scrolls to the matching standard-item section
     // once on mount. No effect on the Chipotle build-your-own path, which has
@@ -230,8 +248,10 @@ export default function ItemRouteModal({
     const searchParams = useSearchParams();
     const editCartItemId =
         editCartItemIdProp ?? searchParams.get("editCartItem");
-    const { items } = useCart();
+    const { items, removeItem } = useCart();
+    const savedCartItem = savedItem?.item;
     const editingCartItem = useMemo(() => {
+        if (savedCartItem) return savedCartItem;
         if (!editCartItemId) return null;
 
         return (
@@ -242,9 +262,10 @@ export default function ItemRouteModal({
                     cartItem.itemId === (item.id ?? item.name),
             ) ?? null
         );
-    }, [editCartItemId, item.id, item.name, items, restaurantId]);
+    }, [editCartItemId, item.id, item.name, items, restaurantId, savedCartItem]);
 
     useEffect(() => {
+        if (IS_CAPACITOR_BUILD) recordView({ restaurantId, kind: "menu-item", refId: item.id });
         trackMenuItemView({
             restaurantId,
             restaurantName,
@@ -311,6 +332,7 @@ export default function ItemRouteModal({
         comboDrinks: initialComboDrinks,
         comboBundles: initialComboBundles,
         initialVariantId,
+        defaultToLightestSide: IS_CAPACITOR_BUILD,
     });
     const comboConfig = useMemo(
         () => resolveComboMealConfig(restaurantId, item, menuItems, selectedVariantId),
@@ -337,6 +359,7 @@ export default function ItemRouteModal({
         (variant) => variant.id === selectedVariantId,
     );
     const selectedItemImage = selectedVariant?.image || item.image;
+    const { requestAddItem: requestAddBundle } = useCartAddConfirmation();
     const comparativeLabel = useMemo(
         () =>
             menuItems && menuItems.length > 0
@@ -846,6 +869,24 @@ export default function ItemRouteModal({
             }),
         [resolvedIngredients, selectedIngredientCounts],
     );
+
+    // Pizzas: how many slices of the pizza (undefined = the whole pizza), and whether the total is our estimate.
+    const sliceTotal = sliceCountOf(selectedVariant);
+    const [slicePick, setSlicePick] = useState<number | undefined>(() =>
+        editingCartItem ? cartItemPortion(editingCartItem)?.slices : undefined,
+    );
+    const slicePortion = partialPortion(slicePick, sliceTotal);
+    const estimate = useMemo(() => {
+        if (!item.estimate && !selectedVariant?.nutritionEstimated) return { estimated: false };
+        const tabs = resolvePanelIngredientTabs(item, ingredients, addons, menuItems, variants, selectedVariantId, customizationRules);
+        const resets = ingredientResets(tabs, ingredientCounts);
+        return estimateFor(item, selectedVariant, {
+            edited: resets.length > 0,
+            reducedIds: resets.filter((r) => (ingredientCounts[r.id] ?? r.count) < r.count).map((r) => r.id),
+            increasedIds: resets.filter((r) => (ingredientCounts[r.id] ?? r.count) > r.count).map((r) => r.id),
+            toppings: countToppings(tabs, ingredientCounts, item.estimate?.toppingTab),
+        });
+    }, [addons, customizationRules, ingredientCounts, ingredients, item, menuItems, selectedVariant, selectedVariantId, variants]);
 
     const ingredientCountTotals = useMemo(
         () =>
@@ -1617,14 +1658,18 @@ export default function ItemRouteModal({
         restaurantId,
         item,
         ingredients,
-        quantity,
+        // Part of a pizza is one line of that part: its numbers are the share of the pizza as built.
+        quantity: slicePortion ? 1 : quantity,
         editingCartItem,
+        onUpdateItem: savedItem?.onUpdate,
         standard: {
             selectedVariant,
             optionSelections,
             selectedIngredientCustomizations,
             ingredientCartCustomizations,
-            nutritionPerItem: nutrition,
+            nutritionPerItem: scaleNutrition(nutrition, portionFactor(slicePortion)),
+            portion: slicePortion,
+            nutritionEstimated: estimate.estimated,
             combo: {
                 isComboEligibleCategory,
                 comboType,
@@ -1658,6 +1703,34 @@ export default function ItemRouteModal({
         saveChangesInPlace();
         setCartPreviewStage("preview");
     }, [saveChangesInPlace]);
+    // In the iOS app a Chipotle ready-made item (or a build in the order)
+    // opens in the real builder with its ingredients already picked, not in
+    // this review sheet. Saved-page edits keep the sheet: they save to the
+    // saved item, not the order.
+    const nativeBuilderEntree = chipotleBuildConfiguration.selectedEntree;
+    const nativeBuilderUrl =
+        IS_CAPACITOR_BUILD &&
+        usesChipotleBuildReview &&
+        !savedItem &&
+        isBuildEntree(nativeBuilderEntree ?? null)
+            ? `${restaurantPath}?build=${nativeBuilderEntree}&${
+                  editingCartItem
+                      ? `edit=${encodeURIComponent(editingCartItem.id)}`
+                      : `preset=${encodeURIComponent(item.id ?? item.name)}`
+              }`
+            : null;
+    const redirectedToBuilder = useRef(false);
+    useEffect(() => {
+        if (!nativeBuilderUrl || redirectedToBuilder.current) return;
+        redirectedToBuilder.current = true;
+        if (closeBehavior === "local") {
+            onClose?.();
+            slideForward(() => router.push(nativeBuilderUrl, { scroll: false }));
+        } else {
+            router.replace(nativeBuilderUrl, { scroll: false });
+        }
+    }, [nativeBuilderUrl, closeBehavior, onClose, router]);
+
     const handleDecrementQuantity = () => {
         setQuantity((prev) => Math.max(1, prev - 1));
     };
@@ -1666,10 +1739,232 @@ export default function ItemRouteModal({
         setQuantity((prev) => prev + 1);
     };
 
+    if (nativeBuilderUrl) return null;
+
+    if (IS_CAPACITOR_BUILD && item.bundle && !editingCartItem) {
+        const bundleItem = item as MenuItem & { bundle: NonNullable<MenuItem["bundle"]> };
+        return (
+            <div className="native-item-sheet !pb-0 fixed inset-0 z-[var(--z-tooltip)] flex h-[var(--app-viewport-height)] items-stretch justify-center" role="dialog" aria-modal="true" aria-label={item.name}>
+                <div className="item-route-modal-root relative h-full w-full overflow-hidden bg-[#eef2f6]">
+                    <NativeBundleDetails
+                        restaurantId={restaurantId}
+                        restaurantName={restaurantName}
+                        item={bundleItem}
+                        menuItems={menuItems ?? []}
+                        image={selectedItemImage}
+                        onBack={handleClose}
+                        onSubmit={({ nutrition: bundleNutrition, picks, quantity: bundleQuantity }) => {
+                            handleClose();
+                            window.setTimeout(() => requestAddBundle({
+                                id: crypto.randomUUID(),
+                                restaurantId,
+                                itemId: item.id ?? item.name,
+                                name: item.name,
+                                image: item.image,
+                                imagePresentation: item.imagePresentation,
+                                quantity: bundleQuantity,
+                                macrosPerItem: { calories: bundleNutrition.calories, protein: bundleNutrition.protein, carbs: bundleNutrition.carbs, totalFat: bundleNutrition.totalFat },
+                                nutritionPerItem: bundleNutrition,
+                                customizations: picks.map((pick) => ({
+                                    action: "add" as const,
+                                    kind: "combo" as const,
+                                    bundleId: pick.slotId,
+                                    itemId: pick.item.id ?? pick.item.name,
+                                    itemLabel: pick.label,
+                                    quantity: pick.count,
+                                    nutritionSnapshot: pick.nutrition,
+                                })),
+                                selection: {
+                                    type: "standard",
+                                    optionSelections: picks.map((pick) => ({ optionId: pick.slotId, itemId: pick.item.id ?? pick.item.name, label: `${pick.count}× ${pick.item.name}`, quantity: pick.count })),
+                                },
+                            }), 0);
+                        }}
+                    />
+                </div>
+            </div>
+        );
+    }
+
+    if (IS_CAPACITOR_BUILD && !usesChipotleBuildReview) {
+        const incrementIngredient = (ingredientId: string) =>
+            setSelectedIngredientCounts((prev) => {
+                const ingredient = ingredientLookup.get(ingredientId) ?? ingredientLookup.get(ingredientId.toLowerCase());
+                const maxQuantity = ingredient?.maxQuantity;
+                if (typeof maxQuantity !== "number") return prev;
+                return incrementIngredientCountWithinCategoryLimit({
+                    ingredientId,
+                    resolvedIngredients,
+                    ingredientCounts,
+                    categoryMaxQuantity: ingredientId.startsWith("mcd-sauce-") ? maxQuantity : undefined,
+                });
+            });
+        const decrementIngredient = (ingredientId: string) =>
+            setSelectedIngredientCounts((prev) => {
+                const current = ingredientCounts[ingredientId] ?? 0;
+                const nextCount = Math.max(0, current - 1);
+                if (nextCount === current) return prev;
+                return { ...prev, [ingredientId]: nextCount };
+            });
+        const setIngredientCount = (ingredientId: string, count: number) =>
+            setSelectedIngredientCounts((prev) => (ingredientCounts[ingredientId] === count ? prev : { ...prev, [ingredientId]: count }));
+        const selectSingleIngredient = (ingredientId: string, ingredientIdsInTab: string[]) =>
+            setSelectedIngredientCounts((prev) => {
+                const next = { ...prev };
+                ingredientIdsInTab.forEach((id) => {
+                    next[id] = id === ingredientId ? 1 : 0;
+                });
+                const hasChanged = ingredientIdsInTab.some(
+                    (id) => (ingredientCounts[id] ?? ingredientLookup.get(id)?.defaultCount ?? 0) !== next[id],
+                );
+                return hasChanged ? next : prev;
+            });
+        const incrementSauce = (addon: MenuItem) =>
+            setSelectedSauceCounts((prev) => {
+                const group = resolveAddonGroupForAddon(addons, addon);
+                const groupTotal = sumSauceSelectionsInGroup(prev, group);
+                const groupMax = group?.maxPerItem ?? maxSauceSelections;
+                if (groupTotal >= groupMax) return prev;
+                return { ...prev, [addon.name]: (prev[addon.name] ?? 0) + 1 };
+            });
+        const decrementSauce = (addon: MenuItem) =>
+            setSelectedSauceCounts((prev) => {
+                const current = prev[addon.name] ?? 0;
+                if (current <= 0) return prev;
+                const next = { ...prev };
+                if (current === 1) delete next[addon.name];
+                else next[addon.name] = current - 1;
+                return next;
+            });
+        const selectComboSide = (sideId: string) => {
+            const nextSide = comboSides.find((side) => (side.id ?? side.name) === sideId);
+            setSelectedComboSideId(sideId);
+            setSelectedComboSideVariantId(getDefaultVariantId(nextSide));
+        };
+        const selectComboDrink = (drinkId: string) => {
+            const nextDrink = comboDrinks.find((drink) => (drink.id ?? drink.name) === drinkId);
+            setSelectedComboDrinkId(drinkId);
+            setSelectedComboDrinkVariantId(
+                resolveComboChoiceVariantId({
+                    config: comboConfig,
+                    role: "drink",
+                    itemId: drinkId,
+                    mealSize: comboMealSizeFromSideVariant(selectedComboSide, selectedComboSideVariantId),
+                }) ?? getDefaultVariantId(nextDrink),
+            );
+        };
+        // Switching to the combo picks the lowest-calorie real drink (drinks are
+        // shown lowest calorie first), nudging toward the lighter choice.
+        const changeComboType = (next: "just-item" | "combo-meal") => {
+            setComboType(next);
+            if (next !== "combo-meal" || comboType === "combo-meal") return;
+            // A side whose own default size is not a combo size (Wendy's Junior fries) starts on the combo's first size.
+            if (selectedComboSide && !selectedComboSide.variants?.some((v) => v.id === selectedComboSideVariantId)) {
+                setSelectedComboSideVariantId(getDefaultVariantId(selectedComboSide));
+            }
+            const calories = (drink: MenuItem) =>
+                resolveMenuItemVariantNutrition(drink, drink.variants?.find((v) => v.id === getDefaultVariantId(drink))).calories;
+            const lightest = comboDrinks
+                .filter((drink) => (drink.id ?? drink.name) !== NO_DRINK_OPTION.id && typeof calories(drink) === "number")
+                .sort((a, b) => (calories(a) ?? 0) - (calories(b) ?? 0))[0];
+            if (lightest) selectComboDrink(lightest.id ?? lightest.name);
+        };
+        const selectComboSideVariant = (variantId: string) => {
+            const mealSize = comboMealSizeFromSideVariant(selectedComboSide, variantId);
+            setSelectedComboSideVariantId(variantId);
+            setSelectedComboDrinkVariantId(
+                resolveComboChoiceVariantId({ config: comboConfig, role: "drink", itemId: selectedComboDrinkId, mealSize }) ??
+                    selectedComboDrinkVariantId,
+            );
+        };
+        return (
+            <div
+                className="native-item-sheet !pb-0 fixed inset-0 z-[var(--z-tooltip)] flex h-[var(--app-viewport-height)] items-stretch justify-center"
+                role="dialog"
+                aria-modal="true"
+                aria-label={item.name}
+            >
+                <div className="item-route-modal-root relative h-full w-full overflow-hidden bg-[#eef2f6]">
+                    <NativeItemDetails
+                        // A new item starts at the top, with its own top bar.
+                        key={item.id ?? item.name}
+                        restaurantId={restaurantId}
+                        restaurantName={restaurantName}
+                        item={item}
+                        addons={addons}
+                        ingredients={ingredients}
+                        menuItems={menuItems}
+                        customizationRules={customizationRules}
+                        variants={variants ?? undefined}
+                        selectedVariantId={selectedVariantId}
+                        selectedVariant={selectedVariant}
+                        onSelectVariant={setSelectedVariantId}
+                        image={selectedItemImage}
+                        baseNutrition={baseNutrition}
+                        nutrition={nutrition}
+                        quantity={quantity}
+                        onQuantityChange={setQuantity}
+                        slices={sliceTotal ? { of: sliceTotal, picked: slicePortion?.slices ?? sliceTotal, onPick: (n) => setSlicePick(n >= sliceTotal ? undefined : n) } : undefined}
+                        estimate={estimate}
+                        isEditing={Boolean(editingCartItem)}
+                        combo={{
+                            eligible: isComboEligibleCategory,
+                            comboType,
+                            onComboTypeChange: changeComboType,
+                            sides: comboSides,
+                            drinks: comboDrinks,
+                            bundles: comboBundles,
+                            selectedSideId: selectedComboSideId,
+                            selectedDrinkId: selectedComboDrinkId,
+                            selectedBundleId: selectedComboBundleId,
+                            selectedSideVariantId: selectedComboSideVariantId,
+                            selectedDrinkVariantId: selectedComboDrinkVariantId,
+                            selectedSide: selectedComboSide,
+                            selectedDrink: selectedComboDrink,
+                            selectedSideVariant: selectedComboSideVariant,
+                            selectedDrinkVariant: selectedComboDrinkVariant,
+                            selectedBundle: selectedComboBundle,
+                            onSelectSide: selectComboSide,
+                            onSelectDrink: selectComboDrink,
+                            onSelectBundle: setSelectedComboBundleId,
+                            onSelectSideVariant: selectComboSideVariant,
+                            onSelectDrinkVariant: setSelectedComboDrinkVariantId,
+                        }}
+                        ingredientCounts={ingredientCounts}
+                        selectedAddons={selectedAddons}
+                        sauceCounts={selectedSauceCounts}
+                        customizeHandlers={{
+                            incrementIngredient,
+                            setIngredientCount,
+                            decrementIngredient,
+                            selectSingleIngredient,
+                            incrementSauce,
+                            decrementSauce,
+                            selectAddon: (ref, addon) =>
+                                setSelectedAddons((prev) => ({ ...prev, [ref]: addon ?? emptyAddon })),
+                        }}
+                        submitLabel={editingCartItem ? "Update Item" : "Add to Order"}
+                        submitDisabled={!isComboSelectionComplete || !areIngredientSelectionsComplete}
+                        onSubmit={submitCartItem}
+                        onRemove={
+                            editingCartItem && !savedItem
+                                ? () => {
+                                      removeItem(editingCartItem.id);
+                                      handleClose();
+                                  }
+                                : undefined
+                        }
+                        onBack={handleClose}
+                    />
+                </div>
+            </div>
+        );
+    }
+
     return (
         <div
             className={IS_CAPACITOR_BUILD
-                ? "fixed inset-0 z-[var(--z-tooltip)] flex h-[var(--app-viewport-height)] items-stretch justify-center"
+                ? "native-item-sheet fixed inset-0 z-[var(--z-tooltip)] flex h-[var(--app-viewport-height)] items-stretch justify-center"
                 : "fixed inset-0 z-[235] flex h-[var(--app-viewport-height)] items-end justify-center pt-[var(--safe-area-top)] sm:items-center sm:p-6"}
             role="dialog"
             aria-modal="true"

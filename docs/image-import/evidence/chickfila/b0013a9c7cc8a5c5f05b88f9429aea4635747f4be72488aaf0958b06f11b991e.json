@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000025",
+  "productName": "Extra Ice",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/ice_desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.246Z",
+    "referenceSha256": "3304379152cd1bfe1005e6637a23980207c3cbfc74315d5cbfe9b30969f0883f",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000025",
+      "name": "Extra Ice",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/ice_desktop.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000037",
+      "name": "Lite Ice",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/ice_desktop.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Extra Ice. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/b0013a9c7cc8a5c5f05b88f9429aea4635747f4be72488aaf0958b06f11b991e.webp",
+  "assetSha256": "b0013a9c7cc8a5c5f05b88f9429aea4635747f4be72488aaf0958b06f11b991e",
+  "originalSha256": "c00b02fa31e7921f898db96a075fc227249b1ed1cccd17a8fefdd1649911524b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 72716,
+    "format": "webp",
+    "transparent": true
+  }
+}

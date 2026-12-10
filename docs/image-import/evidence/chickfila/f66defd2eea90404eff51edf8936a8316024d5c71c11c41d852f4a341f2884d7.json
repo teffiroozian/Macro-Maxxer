@@ -1,0 +1,50 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100164/cfa-item-1008141",
+  "productName": "Chick-fil-A Chick-n-Minis® · 10 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/10ctMinis_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:23.350Z",
+    "referenceSha256": "7609b9bfb012f620c70f356e2279de8e34205c4611c22279979bf9512158d699",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100164/cfa-item-1008141",
+      "name": "Chick-fil-A Chick-n-Minis® · 10 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/10ctMinis_Desk.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1008141",
+      "name": "10 ct Chick-fil-A Chick-n-Minis®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/10ctMinis_Desk.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Regenerate the supplied OFFICIAL menu photo as a polished photorealistic Macro Maxxer Design A transparent cutout. Image 1 is the authoritative composition reference. LOCK its camera angle, perspective, food positions, natural overlaps, silhouette, plate/tray/paper type, packaging, sauce containers and relative proportions. Keep the same setup recognizable immediately. Improve photographic texture and lighting only. Do not rearrange into a grid, do not switch to overhead, do not flatten or separate pieces to count them. Preserve the advertised serving with natural occlusion as in the reference; composition fidelity takes priority over exposing every piece. Transparent surround, no halo, no scenery, no added objects, full subject uncropped.\nSubject-specific invariants: Ten Chick-n-Minis piled in the SAME irregular overlapping mound on the SAME diagonal rectangular white plate over folded white paper; some buns are partially hidden. Preserve the reference's height, imperfect split rolls and offset top sandwiches.",
+  "notes": [
+    "Compared beside official reference on light and dark backgrounds: camera angle, serving arrangement, holder and packaging restored."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/f66defd2eea90404eff51edf8936a8316024d5c71c11c41d852f4a341f2884d7.webp",
+  "assetSha256": "f66defd2eea90404eff51edf8936a8316024d5c71c11c41d852f4a341f2884d7",
+  "originalSha256": "24ec8e7255e5f37f63b1fdf7d0798978a9a1b5fdd761dbb5147707e66e6499ac",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 83606,
+    "format": "webp",
+    "transparent": true
+  }
+}

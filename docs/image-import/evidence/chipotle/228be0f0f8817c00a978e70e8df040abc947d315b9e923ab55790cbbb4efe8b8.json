@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-tacos-3",
+  "productName": "Tacos (3)",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/tacos/soft-taco/web-desktop/three-tacos.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "5b5f7bfd5107af51b9832a27178b6bbb0c407ce75be39fe5f37e60d2fdfcf029",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "builder",
+      "id": "chipotle-tacos-3",
+      "name": "Tacos",
+      "batch": "builders",
+      "matchReason": "Mapped to the exact build-your-own option ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial menu photography for the Chipotle Build Your Own tacos-3 card. Image 1 is the official ordering reference for the food, container, count and grouping. Image 2 is our style reference only for lighting, alpha cutout and soft shadows. Exactly three distinct soft flour tacos next to one another, all open enough to see lettuce, fresh tomato salsa, browned chicken pieces and mild shredded cheese, with separate tortilla edges. No foil or plate. Slightly overhead three-quarter angle. Create a fresh composition with a slight natural rotation, all edges of food and holder fully visible. Square frame, clean centered presentation with 10–14% clear padding on the limiting axis, broad soft warm-neutral illumination, natural subdued microcontrast. Keep rice grains short, slightly flat, settled and overlapping with tapered organic edges, never wormlike or glossy. No excessive sharpening, pinprick shine or fake moisture. True transparent alpha outside the subject and a tiny natural contact shadow. No colored background, text, border, logo, checkerboard, props or halo.",
+  "notes": [
+    "Shown with three soft flour tortillas. Shell and fillings are customizable."
+  ],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/builders/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/228be0f0f8817c00a978e70e8df040abc947d315b9e923ab55790cbbb4efe8b8.webp",
+  "assetSha256": "228be0f0f8817c00a978e70e8df040abc947d315b9e923ab55790cbbb4efe8b8",
+  "originalSha256": "228be0f0f8817c00a978e70e8df040abc947d315b9e923ab55790cbbb4efe8b8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 133720,
+    "format": "webp",
+    "transparent": true
+  }
+}

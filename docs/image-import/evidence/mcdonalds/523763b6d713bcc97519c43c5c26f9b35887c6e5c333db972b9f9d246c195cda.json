@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204586/mcd-item-204586",
+  "productName": "Strawberry Watermelon Refresher — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25340_MediumStrawberryWatermelonRefresher_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/strawberry-watermelon-refresher-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c93a26587307f496195fe7beefe9316f5ba36ba8608623eb7c33212823348b4f",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-204586/mcd-item-204586",
+      "name": "Strawberry Watermelon Refresher · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-204586",
+      "name": "Strawberry Watermelon Refresher",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204586/mcd-item-204585",
+      "name": "Strawberry Watermelon Refresher · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-204586/mcd-item-204584",
+      "name": "Strawberry Watermelon Refresher · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tapered McCafé glass of translucent red strawberry watermelon refresher with red fruit slices in liquid and ice on top. Preserve fruit and ice placement and silhouette; remove contains caffeine callout.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/523763b6d713bcc97519c43c5c26f9b35887c6e5c333db972b9f9d246c195cda.webp",
+  "assetSha256": "523763b6d713bcc97519c43c5c26f9b35887c6e5c333db972b9f9d246c195cda",
+  "originalSha256": "1b00759a97002dfe065ae09bd2cbaa9b566d2779d9f49c3905afb74d97bf4812",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 92026,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-34829-iced",
+  "productName": "Iced Double Berry Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedDoubleBerryMatcha?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/34829/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "43579a3eaaca158cab6831d03eb3866902d78a867d75e6514342574a37eb6290",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-34829-iced",
+      "name": "Iced Double Berry Matcha",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/30a7ff7bf228a26397bdc5b4c834579d60626a1e94f678cc962f47bf03512e2f.webp",
+  "assetSha256": "30a7ff7bf228a26397bdc5b4c834579d60626a1e94f678cc962f47bf03512e2f",
+  "originalSha256": "30a7ff7bf228a26397bdc5b4c834579d60626a1e94f678cc962f47bf03512e2f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 30186,
+    "format": "webp",
+    "transparent": true
+  }
+}

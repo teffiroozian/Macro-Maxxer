@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-873068636-packaged",
+  "productName": "Ethos® Water",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190628_EthosWater?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/873068636/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "8b2ce34801e934c357d88d43c191b08114dfbdd92abfc6f6a19021f67d75da60",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-873068636-packaged",
+      "name": "Ethos® Water",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/dce2f5c07870ed74845bafee1fd72789fcd7694a457dee7af3023c1aea24aa4e.webp",
+  "assetSha256": "dce2f5c07870ed74845bafee1fd72789fcd7694a457dee7af3023c1aea24aa4e",
+  "originalSha256": "dce2f5c07870ed74845bafee1fd72789fcd7694a457dee7af3023c1aea24aa4e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29038,
+    "format": "webp",
+    "transparent": true
+  }
+}

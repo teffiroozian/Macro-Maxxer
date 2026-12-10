@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1004689",
+  "productName": "Colby Jack Cheese",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cheese_colbyJack_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.127Z",
+    "referenceSha256": "443993b279a6ba19c94921d18d3bd8cb3339080b6c4ee74db3b8949e77b220f5",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1004689",
+      "name": "Colby Jack Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cheese_colbyJack_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Colby Jack Cheese. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5eb26efebd46e6be4f09a7f218c64c3ee5d572e7b1cfc2f70a8cda69e812089a.webp",
+  "assetSha256": "5eb26efebd46e6be4f09a7f218c64c3ee5d572e7b1cfc2f70a8cda69e812089a",
+  "originalSha256": "5cbe7bdd83236da114612093b148c3bea86ea2b4b31e79efa9d216ecfd8617e1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 37540,
+    "format": "webp",
+    "transparent": true
+  }
+}

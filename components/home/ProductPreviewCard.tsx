@@ -127,7 +127,7 @@ export default function ProductPreviewCard({
                 between the two — it's the stats' own supporting detail, not
                 a card centered between two neighbors. */}
             <p className="mt-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-accent-soft py-1 pl-1 pr-2.5 text-xs text-emerald-700 dark:text-accent-strong sm:mt-4">
-              <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-600 dark:bg-accent">
+              <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-600 dark:bg-accent-strong">
                 <Zap className="h-2.5 w-2.5 text-emerald-50 dark:text-slate-950" strokeWidth={2.5} aria-hidden="true" />
               </span>
               <span className="font-bold">{proteinPer100Calories}g protein</span>

@@ -3,7 +3,8 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import { Outfit, Unbounded } from "next/font/google";
+import { Outfit } from "next/font/google";
+import localFont from "next/font/local";
 import { GlobalSearchProvider } from "@/components/GlobalSearchContext";
 import { GlobalItemPreviewProvider } from "@/components/GlobalItemPreviewContext";
 import { CartAddConfirmationProvider } from "@/components/CartAddConfirmationContext";
@@ -19,6 +20,7 @@ import { RestaurantUiProvider } from "@/components/RestaurantUiContext";
 import CartPreviewDrawer from "@/components/cart/CartPreviewDrawer";
 import SiteFooter from "@/components/SiteFooter";
 import NativeBottomNav from "@/components/NativeBottomNav";
+import NativeSystemBars from "@/components/native/NativeSystemBars";
 import CartIconDropdown from "@/components/cart/CartIconDropdown";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -45,10 +47,13 @@ const outfit = Outfit({
     display: "swap",
 });
 
-const unbounded = Unbounded({
+// Unbounded is self-hosted (variable weight, Latin) so the heading font never
+// depends on a Google Fonts download: a failed download made the dev server,
+// and the iPhone live build with it, fall back to Arial.
+const unbounded = localFont({
+    src: "./fonts/Unbounded-latin.woff2",
     variable: "--font-unbounded",
-    subsets: ["latin"],
-    weight: ["500", "600", "700", "800"],
+    weight: "200 900",
     display: "swap",
 });
 
@@ -129,6 +134,7 @@ export default async function RootLayout({
                                         <CartIconDropdown buttonClassName="" variant="sheet" showTrigger={false} />
                                     ) : null}
                                     {IS_CAPACITOR_BUILD ? <NativeBottomNav /> : null}
+                                    {IS_CAPACITOR_BUILD ? <NativeSystemBars /> : null}
                                 </BuildInProgressGuardProvider>
                             </CartAddConfirmationProvider>
                         </GlobalItemPreviewProvider>

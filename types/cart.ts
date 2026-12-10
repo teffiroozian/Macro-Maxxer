@@ -1,4 +1,5 @@
 import type { CoreMacros, Nutrition } from "@/types/nutrition";
+import type { SavedOrdering } from "@/types/ordering";
 import type { ItemImagePresentation } from "@/types/menu";
 
 export type CartMacros = CoreMacros;
@@ -57,6 +58,8 @@ export type CartCustomization = {
   toIngredientId?: string;
   toIngredientLabel?: string;
   quantity?: number;
+  // Picked as None / Easy (Light) / Regular / Extra, so a double reads "Extra", as on its chip.
+  portion?: boolean;
   comboRole?: CartComboRole;
   bundleId?: string;
   orderingGroupId?: string;
@@ -65,13 +68,20 @@ export type CartCustomization = {
   itemLabel?: string;
   variantId?: string;
   variantLabel?: string;
+  nutritionSnapshot?: Nutrition;
 };
 
+// Part of a pizza: nutritionPerItem is already this share of the whole.
+export type CartSlicePortion = { slices: number; of: number };
+
 export type StandardCartSelection = {
+  nutritionEstimated?: boolean;
+  portion?: CartSlicePortion;
   type: "standard";
   variantId?: string;
   variantLabel?: string;
   optionSelections?: CartSelectionOption[];
+  ordering?: SavedOrdering;
 };
 
 // build-your-own item selection

@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5398",
+  "productName": "Large Fresh Tomato Salsa",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5201-fresh-tomato-salsa/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "0a587d8b051e00fbba57490d9dfd02db5766b0faabdf9489b714b5f73d8d9498",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5398",
+      "name": "Large Fresh Tomato Salsa",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Product and existing asset use the same official ordering reference."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/cb3f9cc832ba3dcb3a623701c6daa609fcc97b9905af7382d96f18a19b9e3af0.webp",
+  "assetSha256": "cb3f9cc832ba3dcb3a623701c6daa609fcc97b9905af7382d96f18a19b9e3af0",
+  "originalSha256": "cb3f9cc832ba3dcb3a623701c6daa609fcc97b9905af7382d96f18a19b9e3af0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 56088,
+    "format": "webp",
+    "transparent": true
+  }
+}

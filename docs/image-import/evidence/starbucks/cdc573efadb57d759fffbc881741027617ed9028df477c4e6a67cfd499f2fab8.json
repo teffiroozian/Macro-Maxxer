@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-34912-iced",
+  "productName": "Iced Lavender Cream Chai",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedChaiTeaLatteLavenderCreamColdFoam?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/34912/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "9e7a20ed5e4d448236a59dc3aa7fa502c09d84f4ac6ac6ea32726c4256c49dc8",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-34912-iced",
+      "name": "Iced Lavender Cream Chai",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/cdc573efadb57d759fffbc881741027617ed9028df477c4e6a67cfd499f2fab8.webp",
+  "assetSha256": "cdc573efadb57d759fffbc881741027617ed9028df477c4e6a67cfd499f2fab8",
+  "originalSha256": "cdc573efadb57d759fffbc881741027617ed9028df477c4e6a67cfd499f2fab8",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24032,
+    "format": "webp",
+    "transparent": true
+  }
+}

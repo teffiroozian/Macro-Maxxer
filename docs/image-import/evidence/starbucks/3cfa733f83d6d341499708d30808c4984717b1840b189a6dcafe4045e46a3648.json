@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-479-hot",
+  "productName": "Featured Dark Roast - Starbucks 1971 RoastTM",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/479/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "3e08e8bf0093878d5df069b860ba62699e8816f7ba6eb1f844f7ce684bb34e71",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-479-hot",
+      "name": "Featured Dark Roast - Starbucks 1971 RoastTM",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Current rendered official hot coffee menu: the catalog 479 ID now names Christmas Blend; Starbucks 1971 Roast is listed as 34812 and displays this artwork. Dark brewed coffee presentation is representative of the saved 1971 roast."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/3cfa733f83d6d341499708d30808c4984717b1840b189a6dcafe4045e46a3648.webp",
+  "assetSha256": "3cfa733f83d6d341499708d30808c4984717b1840b189a6dcafe4045e46a3648",
+  "originalSha256": "3cfa733f83d6d341499708d30808c4984717b1840b189a6dcafe4045e46a3648",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 30438,
+    "format": "webp",
+    "transparent": true
+  }
+}

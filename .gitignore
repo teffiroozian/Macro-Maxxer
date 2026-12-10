@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next-ios/
 /out/
 
 # production
@@ -47,3 +48,8 @@ yarn-error.log*
 /.design-sync/.cache
 /.design-sync/learnings
 /.design-sync/node_modules
+
+# Local asset archive and image-pipeline evidence (lives in the data repo)
+/.byo-assets.tgz
+/docs/image-import/
+/.import-catalog/

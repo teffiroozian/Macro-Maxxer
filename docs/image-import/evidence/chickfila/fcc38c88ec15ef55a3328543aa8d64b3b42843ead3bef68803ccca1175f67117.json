@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1001214",
+  "productName": "Pepper Jack Cheese",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cheese_pepperJack_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.142Z",
+    "referenceSha256": "49795d628a482617f89b25019e95ceb863302eb7278553e07970199a8f815c8c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1001214",
+      "name": "Pepper Jack Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cheese_pepperJack_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Pepper Jack Cheese. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/fcc38c88ec15ef55a3328543aa8d64b3b42843ead3bef68803ccca1175f67117.webp",
+  "assetSha256": "fcc38c88ec15ef55a3328543aa8d64b3b42843ead3bef68803ccca1175f67117",
+  "originalSha256": "856b545ec56c3b024771a95e9863ea627d38fddd345757c7387f2a46592c69ac",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24058,
+    "format": "webp",
+    "transparent": true
+  }
+}

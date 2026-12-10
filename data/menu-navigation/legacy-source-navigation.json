@@ -1,0 +1,1639 @@
+{
+  "chickfila": {
+    "sourceUrl": "https://www.chick-fil-a.com/menu",
+    "captureFile": "data/restaurants/chick-fil-a/raw/menu.json",
+    "categories": [
+      "Breakfast",
+      "Meals",
+      "Kid's Meals",
+      "Entrées",
+      "Sides",
+      "Coffee",
+      "Beverages",
+      "Treats",
+      "Salads",
+      "Family Style Meals",
+      "8oz Sauces"
+    ]
+  },
+  "starbucks": {
+    "sourceUrl": "https://www.starbucks.com/menu",
+    "captureFile": "data/restaurants/starbucks/raw/menu.json",
+    "categories": [
+      "The Latest",
+      "Protein",
+      "Coffee & Espresso",
+      "Tea",
+      "Refreshment",
+      "Frappuccino® Blended Beverage",
+      "Other Sips",
+      "Food",
+      "At Home Coffee"
+    ]
+  },
+  "mcdonalds": {
+    "sourceUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+    "captureFile": "official public menu reviewed 2026-11-30",
+    "categories": [
+      "Extra Value Meals",
+      "McValue®",
+      "Breakfast",
+      "Burgers",
+      "Chicken & Fish Sandwiches",
+      "McNuggets® & McCrispy® Strips",
+      "Snack Wrap®",
+      "Fries & Sides",
+      "Happy Meal®",
+      "Sweets & Treats",
+      "McCafé®",
+      "Drinks",
+      "Sauces & Condiments"
+    ]
+  },
+  "cava": {
+    "sourceUrl": "https://cava.com/menu",
+    "captureFile": "tests/fixtures/first-launch/cava-builders-observation.json",
+    "categories": [
+      "Bowls",
+      "Pitas",
+      "Sides",
+      "Kids Meal",
+      "Drinks",
+      "Desserts"
+    ],
+    "memberships": {
+      "/menu/greek-goddess-steak-salad": [
+        {
+          "label": "Bowls",
+          "itemOrder": 0
+        }
+      ],
+      "/menu/greek-goddess-salmon-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 1
+        }
+      ],
+      "/builder/byo-greens-grains-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 2
+        }
+      ],
+      "/builder/grains-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 3
+        }
+      ],
+      "/builder/byo-salad-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 4
+        }
+      ],
+      "/builder/byo-pita": [
+        {
+          "label": "Pitas",
+          "itemOrder": 5
+        }
+      ],
+      "/menu/pomegranate-glazed-salmon-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 6
+        }
+      ],
+      "/menu/salmon-yogurt-dill-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 7
+        }
+      ],
+      "/menu/chicken-rice-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 8
+        }
+      ],
+      "/menu/harissa-avocado-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 9
+        }
+      ],
+      "/menu/steak-harissa-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 10
+        }
+      ],
+      "/menu/greek-salad-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 11
+        }
+      ],
+      "/menu/falafel-crunch-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 12
+        }
+      ],
+      "/menu/spicy-lamb-avocado-bowl": [
+        {
+          "label": "Bowls",
+          "itemOrder": 13
+        }
+      ],
+      "/menu/steak-feta-pita": [
+        {
+          "label": "Pitas",
+          "itemOrder": 14
+        }
+      ],
+      "/menu/greek-chicken-pita": [
+        {
+          "label": "Pitas",
+          "itemOrder": 15
+        }
+      ],
+      "/menu/spicy-chicken-avocado-pita": [
+        {
+          "label": "Pitas",
+          "itemOrder": 16
+        }
+      ],
+      "/menu/harissa-bbq-pita-chips": [
+        {
+          "label": "Sides",
+          "itemOrder": 17
+        }
+      ],
+      "/menu/pita-chips": [
+        {
+          "label": "Sides",
+          "itemOrder": 18
+        }
+      ],
+      "/menu/side-pita": [
+        {
+          "label": "Sides",
+          "itemOrder": 19
+        }
+      ],
+      "/menu/crazy-feta-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 20
+        }
+      ],
+      "/menu/hummus-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 21
+        }
+      ],
+      "/menu/harissa-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 22
+        }
+      ],
+      "/menu/tzatziki-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 23
+        }
+      ],
+      "/menu/red-pepper-hummus-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 24
+        }
+      ],
+      "/menu/roasted-eggplant-side": [
+        {
+          "label": "Sides",
+          "itemOrder": 25
+        }
+      ],
+      "/builder/kids-meal": [
+        {
+          "label": "Kids Meal",
+          "itemOrder": 26
+        }
+      ],
+      "/menu/pomegranate-apple": [
+        {
+          "label": "Drinks",
+          "itemOrder": 27
+        }
+      ],
+      "/menu/blueberry-lavender": [
+        {
+          "label": "Drinks",
+          "itemOrder": 28
+        }
+      ],
+      "/menu/cucumber-mint-lime": [
+        {
+          "label": "Drinks",
+          "itemOrder": 29
+        }
+      ],
+      "/menu/classic-lemonade": [
+        {
+          "label": "Drinks",
+          "itemOrder": 30
+        }
+      ],
+      "/menu/jasmine-tea": [
+        {
+          "label": "Drinks",
+          "itemOrder": 31
+        }
+      ],
+      "/menu/unsweet-tea": [
+        {
+          "label": "Drinks",
+          "itemOrder": 32
+        }
+      ],
+      "/menu/fountain_soda": [
+        {
+          "label": "Drinks",
+          "itemOrder": 33
+        }
+      ],
+      "/menu/spindrift-lemon": [
+        {
+          "label": "Drinks",
+          "itemOrder": 34
+        }
+      ],
+      "/menu/spindrift-half-tea-half-lemon": [
+        {
+          "label": "Drinks",
+          "itemOrder": 35
+        }
+      ],
+      "/menu/still-water": [
+        {
+          "label": "Drinks",
+          "itemOrder": 36
+        }
+      ],
+      "/menu/sparkling-water": [
+        {
+          "label": "Drinks",
+          "itemOrder": 37
+        }
+      ],
+      "/menu/kids-apple-juice": [
+        {
+          "label": "Drinks",
+          "itemOrder": 38
+        }
+      ],
+      "/menu/kids-milk": [
+        {
+          "label": "Drinks",
+          "itemOrder": 39
+        }
+      ],
+      "/menu/kids-chocolate-milk": [
+        {
+          "label": "Drinks",
+          "itemOrder": 40
+        }
+      ],
+      "/menu/salted-chocolate-oat-cookie": [
+        {
+          "label": "Desserts",
+          "itemOrder": 41
+        }
+      ],
+      "/menu/greyston-blondie": [
+        {
+          "label": "Desserts",
+          "itemOrder": 42
+        }
+      ],
+      "/menu/greyston-brownie": [
+        {
+          "label": "Desserts",
+          "itemOrder": 43
+        }
+      ]
+    }
+  },
+  "in-n-out": {
+    "sourceUrl": "https://www.in-n-out.com/menu",
+    "captureFile": "official public menu reviewed 2026-11-30",
+    "categories": [
+      "Burgers",
+      "Fries",
+      "Beverages",
+      "Shakes"
+    ],
+    "aliases": {
+      "Drinks": "Beverages"
+    }
+  },
+  "chipotle": {
+    "sourceUrl": "https://www.chipotle.com/order",
+    "captureFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+    "categories": [
+      "Build-Your-Own",
+      "Burrito",
+      "Burrito Bowl",
+      "High Protein Menu",
+      "Quesadilla",
+      "Salad",
+      "Tacos",
+      "Kid's Meal",
+      "Chips & Sides",
+      "Drinks"
+    ],
+    "memberships": {
+      "CMG-16": [
+        {
+          "label": "Burrito",
+          "itemOrder": 0
+        }
+      ],
+      "CMG-15": [
+        {
+          "label": "Burrito",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-8": [
+        {
+          "label": "Burrito",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-14": [
+        {
+          "label": "Burrito",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-10": [
+        {
+          "label": "Burrito",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-17": [
+        {
+          "label": "Burrito",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-11": [
+        {
+          "label": "Burrito",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-1": [
+        {
+          "label": "Burrito",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-13": [
+        {
+          "label": "Burrito",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-12": [
+        {
+          "label": "Burrito",
+          "itemOrder": 9
+        }
+      ],
+      "CMG-2": [
+        {
+          "label": "Burrito",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-4": [
+        {
+          "label": "Burrito",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-3": [
+        {
+          "label": "Burrito",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-7": [
+        {
+          "label": "Burrito",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-5": [
+        {
+          "label": "Burrito",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-6": [
+        {
+          "label": "Burrito",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-118": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 0
+        }
+      ],
+      "CMG-117": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-108": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-116": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-112": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-119": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-113": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-101": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-115": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-114": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 9
+        }
+      ],
+      "CMG-102": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-104": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-103": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-107": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-105": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-106": [
+        {
+          "label": "Burrito Bowl",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-429": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 0
+        }
+      ],
+      "CMG-428": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-409": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-425": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-410": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-431": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-412": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-401": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-422": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-413": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-402": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-404": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-403": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-406": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-405": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-407": [
+        {
+          "label": "Quesadilla",
+          "itemOrder": 16
+        }
+      ],
+      "CMG-316": [
+        {
+          "label": "Salad",
+          "itemOrder": 0
+        }
+      ],
+      "CMG-315": [
+        {
+          "label": "Salad",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-308": [
+        {
+          "label": "Salad",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-314": [
+        {
+          "label": "Salad",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-310": [
+        {
+          "label": "Salad",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-317": [
+        {
+          "label": "Salad",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-311": [
+        {
+          "label": "Salad",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-301": [
+        {
+          "label": "Salad",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-313": [
+        {
+          "label": "Salad",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-312": [
+        {
+          "label": "Salad",
+          "itemOrder": 9
+        }
+      ],
+      "CMG-302": [
+        {
+          "label": "Salad",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-304": [
+        {
+          "label": "Salad",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-303": [
+        {
+          "label": "Salad",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-307": [
+        {
+          "label": "Salad",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-305": [
+        {
+          "label": "Salad",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-306": [
+        {
+          "label": "Salad",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-5362": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 0
+        }
+      ],
+      "CMG-5363": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-5364": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-5366": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-5365": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-5367": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-5369": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-5370": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-5371": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-5372": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 9
+        }
+      ],
+      "CMG-5373": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-1013": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-1014": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-1032": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-1033": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-1006": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-4025": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 16
+        }
+      ],
+      "CMG-5354": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 17
+        }
+      ],
+      "CMG-1008": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 18
+        }
+      ],
+      "CMG-1007": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 19
+        }
+      ],
+      "CMG-1005": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 20
+        }
+      ],
+      "CMG-1002": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 21
+        }
+      ],
+      "CMG-1030": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 22
+        }
+      ],
+      "CMG-1031": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 23
+        }
+      ],
+      "CMG-5398": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 24
+        }
+      ],
+      "CMG-5500": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 25
+        }
+      ],
+      "CMG-5400": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 26
+        }
+      ],
+      "CMG-5399": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 27
+        }
+      ],
+      "CMG-1011": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 28
+        }
+      ],
+      "CMG-1009": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 29
+        }
+      ],
+      "CMG-1025": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 30
+        }
+      ],
+      "CMG-1003": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 31
+        }
+      ],
+      "CMG-1016": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 32
+        }
+      ],
+      "CMG-1015": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 33
+        }
+      ],
+      "CMG-9004": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 34
+        }
+      ],
+      "CMG-9005": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 35
+        }
+      ],
+      "CMG-9006": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 36
+        }
+      ],
+      "CMG-1410": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 37
+        }
+      ],
+      "CMG-1411": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 38
+        }
+      ],
+      "CMG-1413": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 39
+        }
+      ],
+      "CMG-1414": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 40
+        }
+      ],
+      "CMG-5358": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 41
+        }
+      ],
+      "CMG-5411": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 42
+        }
+      ],
+      "CMG-5413": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 43
+        }
+      ],
+      "CMG-5415": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 44
+        }
+      ],
+      "CMG-1125": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 45
+        }
+      ],
+      "CMG-1126": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 46
+        }
+      ],
+      "CMG-1127": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 47
+        }
+      ],
+      "CMG-1128": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 48
+        }
+      ],
+      "CMG-1129": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 49
+        }
+      ],
+      "CMG-1135": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 50
+        }
+      ],
+      "CMG-1130": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 51
+        }
+      ],
+      "CMG-1132": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 52
+        }
+      ],
+      "CMG-1131": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 53
+        }
+      ],
+      "CMG-1133": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 54
+        }
+      ],
+      "CMG-1134": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 55
+        }
+      ],
+      "CMG-1136": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 56
+        }
+      ],
+      "CMG-1138": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 57
+        }
+      ],
+      "CMG-1140": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 58
+        }
+      ],
+      "CMG-1141": [
+        {
+          "label": "Chips & Sides",
+          "itemOrder": 59
+        }
+      ],
+      "CMG-2026": [
+        {
+          "label": "Drinks",
+          "itemOrder": 1
+        }
+      ],
+      "CMG-2027": [
+        {
+          "label": "Drinks",
+          "itemOrder": 2
+        }
+      ],
+      "CMG-2019": [
+        {
+          "label": "Drinks",
+          "itemOrder": 3
+        }
+      ],
+      "CMG-2020": [
+        {
+          "label": "Drinks",
+          "itemOrder": 4
+        }
+      ],
+      "CMG-2010": [
+        {
+          "label": "Drinks",
+          "itemOrder": 5
+        }
+      ],
+      "CMG-2011": [
+        {
+          "label": "Drinks",
+          "itemOrder": 6
+        }
+      ],
+      "CMG-2014": [
+        {
+          "label": "Drinks",
+          "itemOrder": 7
+        }
+      ],
+      "CMG-2015": [
+        {
+          "label": "Drinks",
+          "itemOrder": 8
+        }
+      ],
+      "CMG-2012": [
+        {
+          "label": "Drinks",
+          "itemOrder": 9
+        }
+      ],
+      "CMG-2013": [
+        {
+          "label": "Drinks",
+          "itemOrder": 10
+        }
+      ],
+      "CMG-2017": [
+        {
+          "label": "Drinks",
+          "itemOrder": 11
+        }
+      ],
+      "CMG-2018": [
+        {
+          "label": "Drinks",
+          "itemOrder": 12
+        }
+      ],
+      "CMG-2001": [
+        {
+          "label": "Drinks",
+          "itemOrder": 13
+        }
+      ],
+      "CMG-2002": [
+        {
+          "label": "Drinks",
+          "itemOrder": 14
+        }
+      ],
+      "CMG-2810": [
+        {
+          "label": "Drinks",
+          "itemOrder": 15
+        }
+      ],
+      "CMG-2839": [
+        {
+          "label": "Drinks",
+          "itemOrder": 16
+        }
+      ],
+      "CMG-2808": [
+        {
+          "label": "Drinks",
+          "itemOrder": 17
+        }
+      ],
+      "CMG-2867": [
+        {
+          "label": "Drinks",
+          "itemOrder": 18
+        }
+      ],
+      "CMG-2849": [
+        {
+          "label": "Drinks",
+          "itemOrder": 19
+        }
+      ],
+      "CMG-2378": [
+        {
+          "label": "Drinks",
+          "itemOrder": 20
+        }
+      ],
+      "CMG-2816": [
+        {
+          "label": "Drinks",
+          "itemOrder": 21
+        }
+      ],
+      "CMG-2805": [
+        {
+          "label": "Drinks",
+          "itemOrder": 22
+        }
+      ],
+      "CMG-2880": [
+        {
+          "label": "Drinks",
+          "itemOrder": 23
+        }
+      ],
+      "CMG-2881": [
+        {
+          "label": "Drinks",
+          "itemOrder": 24
+        }
+      ],
+      "CMG-2884": [
+        {
+          "label": "Drinks",
+          "itemOrder": 25
+        }
+      ],
+      "CMG-2883": [
+        {
+          "label": "Drinks",
+          "itemOrder": 26
+        }
+      ],
+      "CMG-2052": [
+        {
+          "label": "Drinks",
+          "itemOrder": 27
+        }
+      ],
+      "CMG-2051": [
+        {
+          "label": "Drinks",
+          "itemOrder": 28
+        }
+      ],
+      "CMG-2877": [
+        {
+          "label": "Drinks",
+          "itemOrder": 29
+        }
+      ],
+      "CMG-2838": [
+        {
+          "label": "Drinks",
+          "itemOrder": 30
+        }
+      ],
+      "CMG-2101": [
+        {
+          "label": "Drinks",
+          "itemOrder": 31
+        }
+      ],
+      "CMG-2103": [
+        {
+          "label": "Drinks",
+          "itemOrder": 32
+        }
+      ],
+      "CMG-2879": [
+        {
+          "label": "Drinks",
+          "itemOrder": 33
+        }
+      ],
+      "CMG-2878": [
+        {
+          "label": "Drinks",
+          "itemOrder": 34
+        }
+      ],
+      "CMG-2021": [
+        {
+          "label": "Drinks",
+          "itemOrder": 35
+        }
+      ],
+      "CMG-2022": [
+        {
+          "label": "Drinks",
+          "itemOrder": 36
+        }
+      ],
+      "CMG-2023": [
+        {
+          "label": "Drinks",
+          "itemOrder": 37
+        }
+      ],
+      "CMG-2809": [
+        {
+          "label": "Drinks",
+          "itemOrder": 38
+        }
+      ],
+      "CMG-2826": [
+        {
+          "label": "Drinks",
+          "itemOrder": 39
+        }
+      ],
+      "CMG-2054": [
+        {
+          "label": "Drinks",
+          "itemOrder": 40
+        }
+      ],
+      "CMG-2837": [
+        {
+          "label": "Drinks",
+          "itemOrder": 41
+        }
+      ],
+      "CMG-2813": [
+        {
+          "label": "Drinks",
+          "itemOrder": 42
+        }
+      ],
+      "CMG-2811": [
+        {
+          "label": "Drinks",
+          "itemOrder": 43
+        }
+      ],
+      "CMG-2829": [
+        {
+          "label": "Drinks",
+          "itemOrder": 44
+        }
+      ],
+      "CMG-2828": [
+        {
+          "label": "Drinks",
+          "itemOrder": 45
+        }
+      ],
+      "CMG-2827": [
+        {
+          "label": "Drinks",
+          "itemOrder": 46
+        }
+      ],
+      "CMG-2201": [
+        {
+          "label": "Drinks",
+          "itemOrder": 47
+        }
+      ],
+      "CMG-2843": [
+        {
+          "label": "Drinks",
+          "itemOrder": 48
+        }
+      ],
+      "CMG-2844": [
+        {
+          "label": "Drinks",
+          "itemOrder": 49
+        }
+      ],
+      "CMG-2846": [
+        {
+          "label": "Drinks",
+          "itemOrder": 50
+        }
+      ],
+      "CMG-2848": [
+        {
+          "label": "Drinks",
+          "itemOrder": 51
+        }
+      ],
+      "CMG-2845": [
+        {
+          "label": "Drinks",
+          "itemOrder": 52
+        }
+      ],
+      "CMG-2847": [
+        {
+          "label": "Drinks",
+          "itemOrder": 53
+        }
+      ],
+      "CMG-2830": [
+        {
+          "label": "Drinks",
+          "itemOrder": 54
+        }
+      ],
+      "CMG-2102": [
+        {
+          "label": "Drinks",
+          "itemOrder": 55
+        }
+      ],
+      "CMG-2104": [
+        {
+          "label": "Drinks",
+          "itemOrder": 56
+        }
+      ],
+      "CMG-2818": [
+        {
+          "label": "Drinks",
+          "itemOrder": 57
+        }
+      ],
+      "CMG-2807": [
+        {
+          "label": "Drinks",
+          "itemOrder": 58
+        }
+      ],
+      "CMG-2381": [
+        {
+          "label": "Drinks",
+          "itemOrder": 59
+        }
+      ],
+      "CMG-2382": [
+        {
+          "label": "Drinks",
+          "itemOrder": 60
+        }
+      ],
+      "CMG-2383": [
+        {
+          "label": "Drinks",
+          "itemOrder": 61
+        }
+      ],
+      "CMG-2855": [
+        {
+          "label": "Drinks",
+          "itemOrder": 62
+        }
+      ],
+      "CMG-2856": [
+        {
+          "label": "Drinks",
+          "itemOrder": 63
+        }
+      ],
+      "CMG-2857": [
+        {
+          "label": "Drinks",
+          "itemOrder": 64
+        }
+      ],
+      "CMG-2858": [
+        {
+          "label": "Drinks",
+          "itemOrder": 65
+        }
+      ],
+      "CMG-2859": [
+        {
+          "label": "Drinks",
+          "itemOrder": 66
+        }
+      ],
+      "CMG-2385": [
+        {
+          "label": "Drinks",
+          "itemOrder": 67
+        }
+      ],
+      "CMG-2398": [
+        {
+          "label": "Drinks",
+          "itemOrder": 68
+        }
+      ],
+      "CMG-2400": [
+        {
+          "label": "Drinks",
+          "itemOrder": 69
+        }
+      ],
+      "CMG-2420": [
+        {
+          "label": "Drinks",
+          "itemOrder": 70
+        }
+      ],
+      "CMG-2421": [
+        {
+          "label": "Drinks",
+          "itemOrder": 71
+        }
+      ],
+      "CMG-2423": [
+        {
+          "label": "Drinks",
+          "itemOrder": 72
+        }
+      ],
+      "CMG-2435": [
+        {
+          "label": "Drinks",
+          "itemOrder": 73
+        }
+      ],
+      "CMG-2815": [
+        {
+          "label": "Drinks",
+          "itemOrder": 74
+        }
+      ],
+      "CMG-2801": [
+        {
+          "label": "Drinks",
+          "itemOrder": 75
+        }
+      ],
+      "CMG-2817": [
+        {
+          "label": "Drinks",
+          "itemOrder": 76
+        }
+      ],
+      "CMG-2802": [
+        {
+          "label": "Drinks",
+          "itemOrder": 77
+        }
+      ],
+      "CMG-2820": [
+        {
+          "label": "Drinks",
+          "itemOrder": 78
+        }
+      ],
+      "CMG-2819": [
+        {
+          "label": "Drinks",
+          "itemOrder": 79
+        }
+      ],
+      "CMG-2351": [
+        {
+          "label": "Drinks",
+          "itemOrder": 80
+        }
+      ],
+      "CMG-2352": [
+        {
+          "label": "Drinks",
+          "itemOrder": 81
+        }
+      ],
+      "CMG-2353": [
+        {
+          "label": "Drinks",
+          "itemOrder": 82
+        }
+      ],
+      "CMG-2833": [
+        {
+          "label": "Drinks",
+          "itemOrder": 83
+        }
+      ],
+      "CMG-2832": [
+        {
+          "label": "Drinks",
+          "itemOrder": 84
+        }
+      ],
+      "CMG-2831": [
+        {
+          "label": "Drinks",
+          "itemOrder": 85
+        }
+      ],
+      "CMG-2834": [
+        {
+          "label": "Drinks",
+          "itemOrder": 86
+        }
+      ],
+      "CMG-2835": [
+        {
+          "label": "Drinks",
+          "itemOrder": 87
+        }
+      ],
+      "CMG-2153": [
+        {
+          "label": "Drinks",
+          "itemOrder": 88
+        }
+      ]
+    },
+    "itemTypes": {
+      "HighProtein": "High Protein Menu",
+      "BuildYourOwn": "Build-Your-Own",
+      "Beverage": "Drinks"
+    }
+  }
+}

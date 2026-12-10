@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-368-single",
+  "productName": "Turkey Bacon, Cheddar & Egg White Sandwich",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SmokedTurkeyBaconSandwich?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/368/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "bf4b8e213a3f43806535bbb35a4fb9bb1bbd4b61b24ff8c0fbf4c6e155b213c0",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-368-single",
+      "name": "Turkey Bacon, Cheddar & Egg White Sandwich",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/2127baf850ba71afed616dd87f279795c3c411e738a8dd0dd1f7ee4c8f75af05.webp",
+  "assetSha256": "2127baf850ba71afed616dd87f279795c3c411e738a8dd0dd1f7ee4c8f75af05",
+  "originalSha256": "2127baf850ba71afed616dd87f279795c3c411e738a8dd0dd1f7ee4c8f75af05",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 47828,
+    "format": "webp",
+    "transparent": true
+  }
+}

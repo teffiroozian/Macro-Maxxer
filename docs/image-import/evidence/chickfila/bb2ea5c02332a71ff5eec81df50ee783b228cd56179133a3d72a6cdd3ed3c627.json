@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1007366",
+  "productName": "Southwest Veggie Wrap",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Veggie_Wrp_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.787Z",
+    "referenceSha256": "089441eb52836d9c37e6723cf41a09955ce31c91e5bd05eaf849c5955e70ac34",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1007366",
+      "name": "Southwest Veggie Wrap",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Veggie_Wrp_800x800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Southwest Veggie Wrap. Southwest Veggie Wrap: two cut flatbread wrap halves with greens, tomato, corn, black beans and cheese as reference, no meat, with white deli paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/bb2ea5c02332a71ff5eec81df50ee783b228cd56179133a3d72a6cdd3ed3c627.webp",
+  "assetSha256": "bb2ea5c02332a71ff5eec81df50ee783b228cd56179133a3d72a6cdd3ed3c627",
+  "originalSha256": "14bff2a53e66ce2e28abdc02ecf0cb0f188a83c1a4a54829b137ba5000b34367",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 89180,
+    "format": "webp",
+    "transparent": true
+  }
+}

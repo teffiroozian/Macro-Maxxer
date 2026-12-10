@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2124649-hot",
+  "productName": "Cortado",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/Cortado?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2124649/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "31d8eaa693a83938bddfa5338d708015c78db82c415422130b620295670760ff",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2124649-hot",
+      "name": "Cortado",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/fa0cf31207aa4d4965885a69ed2ea2fdb5bd80af65a71388a902397f253280d3.webp",
+  "assetSha256": "fa0cf31207aa4d4965885a69ed2ea2fdb5bd80af65a71388a902397f253280d3",
+  "originalSha256": "fa0cf31207aa4d4965885a69ed2ea2fdb5bd80af65a71388a902397f253280d3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 25330,
+    "format": "webp",
+    "transparent": true
+  }
+}

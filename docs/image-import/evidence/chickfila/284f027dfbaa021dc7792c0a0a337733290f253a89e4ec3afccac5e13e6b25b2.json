@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1007472",
+  "productName": "Cookie Crumbles",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cookie_crumbles_desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.218Z",
+    "referenceSha256": "840ac16394aeb433bdffd22b134b722deb36c4d8c60d8abb14e98e321f53c7d4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007472",
+      "name": "Cookie Crumbles",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cookie_crumbles_desktop.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007260",
+      "name": "Cookie Crumbles",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/cookie_crumbles_desktop.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Cookie Crumbles. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/284f027dfbaa021dc7792c0a0a337733290f253a89e4ec3afccac5e13e6b25b2.webp",
+  "assetSha256": "284f027dfbaa021dc7792c0a0a337733290f253a89e4ec3afccac5e13e6b25b2",
+  "originalSha256": "8d684f5453a308c808067fcdc58358b52804a6543c6c930c43f5fd4fda75c005",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 112164,
+    "format": "webp",
+    "transparent": true
+  }
+}

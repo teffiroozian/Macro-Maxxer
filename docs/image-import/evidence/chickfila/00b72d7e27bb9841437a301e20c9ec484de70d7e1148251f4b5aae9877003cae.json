@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1007279",
+  "productName": "English Muffin",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/EnglishMuffin-800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.376Z",
+    "referenceSha256": "12c7154187a0c4124fb6416fd31c5c547d626957314e57505914267e37c6cc86",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1007279",
+      "name": "English Muffin",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/EnglishMuffin-800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of English Muffin. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/00b72d7e27bb9841437a301e20c9ec484de70d7e1148251f4b5aae9877003cae.webp",
+  "assetSha256": "00b72d7e27bb9841437a301e20c9ec484de70d7e1148251f4b5aae9877003cae",
+  "originalSha256": "c1c1386a93b2a0b2b77c6f1388b517e33fd6d26596129df6cdae377f1efa61c5",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 126978,
+    "format": "webp",
+    "transparent": true
+  }
+}

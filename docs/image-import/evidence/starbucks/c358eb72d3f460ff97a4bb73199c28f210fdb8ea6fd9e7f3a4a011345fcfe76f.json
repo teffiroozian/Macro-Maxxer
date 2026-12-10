@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-483-iced",
+  "productName": "Coffee Frappuccino® Blended Beverage",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/483/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "1d65c14c3ad4e67e1e7e4a7f9783f1b2793545aa080cb7ead5d4110e6144a87a",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-483-iced",
+      "name": "Coffee Frappuccino® Blended Beverage",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/c358eb72d3f460ff97a4bb73199c28f210fdb8ea6fd9e7f3a4a011345fcfe76f.webp",
+  "assetSha256": "c358eb72d3f460ff97a4bb73199c28f210fdb8ea6fd9e7f3a4a011345fcfe76f",
+  "originalSha256": "c358eb72d3f460ff97a4bb73199c28f210fdb8ea6fd9e7f3a4a011345fcfe76f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 33228,
+    "format": "webp",
+    "transparent": true
+  }
+}

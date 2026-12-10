@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123236-single",
+  "productName": "ImpossibleTM Breakfast Sandwich",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/2123236/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ea22167a99e846af96f960888baee70b83e4e96cd41ee5bc3877a64a01691ea5",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123236-single",
+      "name": "ImpossibleTM Breakfast Sandwich",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Archived official catalog image; product absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/23a24a26ee6ee4913afa37981c841cdd5abc2b41ae2f0d26c49e921c249cdc86.webp",
+  "assetSha256": "23a24a26ee6ee4913afa37981c841cdd5abc2b41ae2f0d26c49e921c249cdc86",
+  "originalSha256": "23a24a26ee6ee4913afa37981c841cdd5abc2b41ae2f0d26c49e921c249cdc86",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 47070,
+    "format": "webp",
+    "transparent": true
+  }
+}

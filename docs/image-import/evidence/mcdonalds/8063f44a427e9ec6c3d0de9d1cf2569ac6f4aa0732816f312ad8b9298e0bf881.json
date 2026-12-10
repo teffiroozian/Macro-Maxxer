@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203841/mcd-item-203839",
+  "productName": "Spicy Chicken McNuggets® — 6 piece",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/t-spicy-chicken-mcnuggets-6pc?fmt=png-alpha&wid=768&hei=768",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/spicy-chicken-mcnuggets-6-piece.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "df6ef894662f4a6e6e46f098a0322ad50134f73c5223929cb0b05378d3108491",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-203841/mcd-item-203839",
+      "name": "Spicy Chicken McNuggets® · 6 piece",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of Spicy Chicken McNuggets — 6 piece. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. Preserve official SIX-piece low loose arrangement of orange-red spicy nuggets with one split white-meat nugget at front center and ONE red dipping sauce bowl behind right. Keep exact source shapes, camera and natural overlap.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/8063f44a427e9ec6c3d0de9d1cf2569ac6f4aa0732816f312ad8b9298e0bf881.webp",
+  "assetSha256": "8063f44a427e9ec6c3d0de9d1cf2569ac6f4aa0732816f312ad8b9298e0bf881",
+  "originalSha256": "995103d3d9ee400508bbcdfc6f2f22e3fee0193905c38e492f9988b82c4a8ec3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 68584,
+    "format": "webp",
+    "transparent": true
+  }
+}

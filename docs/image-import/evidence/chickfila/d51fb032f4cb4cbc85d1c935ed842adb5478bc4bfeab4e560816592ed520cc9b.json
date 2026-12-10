@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100169/cfa-item-1005923",
+  "productName": "Hash Brown Scramble Bowl · Grilled Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0005_ChickenHashbrownBreakfastBowl-pdp_Hearty-Breakfast-Bowl_resize2.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:25.619Z",
+    "referenceSha256": "d0ba0919f20b6cf1984c548fdba0efc969bbeb5c40978b6022388bf774b9b504",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100169/cfa-item-1005923",
+      "name": "Hash Brown Scramble Bowl · Grilled Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0005_ChickenHashbrownBreakfastBowl-pdp_Hearty-Breakfast-Bowl_resize2.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1005923",
+      "name": "Hash Brown Scramble Bowl w/ Grilled Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0005_ChickenHashbrownBreakfastBowl-pdp_Hearty-Breakfast-Bowl_resize2.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: background-extraction. Edit the supplied finished food artwork ONLY to clean its alpha background. Preserve the physical food, every ingredient, bowl, small sauce cup if present, and real white deli paper exactly. Remove all stray white/gray/colored pixels and backdrop remnants outside the physical objects, including the band at the top or rim around the left edge. All empty space must be truly transparent alpha, with no halo, glow, fog, vignette, drop shadow or other backdrop. Preserve square framing, product identity, texture, color, portions and lighting; do not redraw or change the food. No new content. Clean crisp antialiased physical edges suitable on both dark and light backgrounds.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d51fb032f4cb4cbc85d1c935ed842adb5478bc4bfeab4e560816592ed520cc9b.webp",
+  "assetSha256": "d51fb032f4cb4cbc85d1c935ed842adb5478bc4bfeab4e560816592ed520cc9b",
+  "originalSha256": "72bdecfe2f7b328239d90a9353394b04c9089d99eaf5239786aa6467b8611b90",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 61132,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5365",
+  "productName": "Chili Lime Chips & Queso Blanco",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5365-chili-lime-chips-queso/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "02c638218b62b7286f8292d6832893810fa46a4ce5ac8d8affbef8cd506dd126",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5365",
+      "name": "Chili Lime Chips & Queso Blanco",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial restaurant menu thumbnail for Chipotle Chili Lime Chips & Queso Blanco. Image 1 is the exact ordering photo for food, portion, container, color and grouping. Image 2 is our existing Design A photography example for lighting and cutout style only. Overhead as reference. Show one standard handful of overlapping chips in natural triangular shapes with some curled edges. Warm orange-red chili seasoning, nuanced and evenly dusted. One round off-white side cup resting partly over the pile as the reference shows, holding smooth off-white queso with subtle little red and green pepper pieces. Use a small standard dip cup. Make a fresh composition, with a slightly different chip arrangement or camera orientation. Bright soft diffuse studio illumination, believable understated microcontrast, crisp appetizing food shapes with gentle texture. Avoid artificial tiny specular dots, excessive sharpening, wet glossy surfaces and heavy gritty texture. One centered square framing at 78–85 percent on longest axis, keep entire serving visible and leave even alpha padding. True transparent background with only close soft natural grounding shadow, no backdrop, border, halo, overlay text or stray pixels.",
+  "notes": [
+    "Chip seasoning, dip texture and cup presentation follow the exact reference."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/b6661f4fd36ebb0a9f309972db219edf1f2b77e1101e43e5776c5dc196f22ae0.webp",
+  "assetSha256": "b6661f4fd36ebb0a9f309972db219edf1f2b77e1101e43e5776c5dc196f22ae0",
+  "originalSha256": "b6661f4fd36ebb0a9f309972db219edf1f2b77e1101e43e5776c5dc196f22ae0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 112200,
+    "format": "webp",
+    "transparent": true
+  }
+}

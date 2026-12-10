@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000089",
+  "productName": "Sausage, Egg & Cheese Biscuit",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0026_%5BFeed%5D_0000s_0012_Breakfast_Sausage-Egg-Cheese-Biscuit.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.272Z",
+    "referenceSha256": "04501a875f3799d0b66a50814cdec31e6f4a01eca8930a36c24150eebbf5eb9e",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000089",
+      "name": "Sausage, Egg & Cheese Biscuit",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0026_%5BFeed%5D_0000s_0012_Breakfast_Sausage-Egg-Cheese-Biscuit.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: background-extraction. Image 1 is finished Sausage Egg & Cheese Biscuit artwork. Remove the pale halo behind the biscuit and ALL surrounding white/gray haze. Keep ONLY physical sandwich and real white deli paper, true transparent alpha immediately outside their clean natural edges. Preserve sausage patty, yellow egg, yellow cheese and biscuit, paper, food texture, lighting and viewing angle exactly. No new food. No glow, fog, luminous rim or matte. Only tiny neutral translucent contact shadow directly below paper, everywhere else clear alpha.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d009670cad246b2bb84ac01d4e4abe24ca0af47c3f1fc8e0f3cf04834ee3858e.webp",
+  "assetSha256": "d009670cad246b2bb84ac01d4e4abe24ca0af47c3f1fc8e0f3cf04834ee3858e",
+  "originalSha256": "dbdcb1a07ef1fe5452e4821fb3860cbe022327519f95ac0d433ade3bf63be44a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 75902,
+    "format": "webp",
+    "transparent": true
+  }
+}

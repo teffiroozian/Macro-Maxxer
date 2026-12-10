@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1010295",
+  "productName": "Toasted Marshmallow Hot Coffee",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/HotCoffee_Desktop_PDP_560x800.webp",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.276Z",
+    "referenceSha256": "6e4da9d59d1721d03696a0d504fa59b377b3f16f90e4fcdbf32d113bd8455538",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1010295",
+      "name": "Toasted Marshmallow Hot Coffee",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Menu+Item/Smores+and+Toasted+Marshmallow/HotCoffee_Desktop_PDP_560x800.webp",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Toasted Marshmallow Hot Coffee. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/46a0ced22ae9eb6805cbf60f519f36babb2a4c47f63af48223ece001fc062a00.webp",
+  "assetSha256": "46a0ced22ae9eb6805cbf60f519f36babb2a4c47f63af48223ece001fc062a00",
+  "originalSha256": "64f809ccf42ed0ca491fd38a6eaa971cf057d0d55235782e467474d22de83a5e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 45008,
+    "format": "webp",
+    "transparent": true
+  }
+}

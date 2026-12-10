@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1007201",
+  "productName": "8oz Barbeque Sauce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/8ozBottles/Apr2020_8ozBottle_BBQ_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.821Z",
+    "referenceSha256": "97444a534831a0a5226cd2e8b6d79f01c14d2b8f7ae79d89cf27a4b4cd30122c",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1007201",
+      "name": "8oz Barbeque Sauce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/8ozBottles/Apr2020_8ozBottle_BBQ_desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of 8oz Barbeque Sauce. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/823ca9a4722f477b5f00ffe1722c75ca19b5309c1b89f1357bee5af74e570c3d.webp",
+  "assetSha256": "823ca9a4722f477b5f00ffe1722c75ca19b5309c1b89f1357bee5af74e570c3d",
+  "originalSha256": "25a0db26921f173564aafbcbd53d578b3d120f81de1345b17c3a02aad1b5e539",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43402,
+    "format": "webp",
+    "transparent": true
+  }
+}

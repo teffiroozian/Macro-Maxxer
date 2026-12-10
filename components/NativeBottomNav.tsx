@@ -1,35 +1,50 @@
 "use client";
 
-import { Home, Search, ShoppingCart, Store, type LucideIcon } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Search } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useMemo } from "react";
+import { useMemo, useRef, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
-import CartItemCountBadge from "@/components/cart/CartItemCountBadge";
+import { hapticSelection } from "@/lib/native/haptics";
+import OrderBagIcon from "@/components/icons/OrderBagIcon";
+import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
+import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
+import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
 
-type NativeTabProps = {
-  label: string;
-  icon: LucideIcon;
-  active: boolean;
-  onClick: () => void;
-  badge?: number;
+const NATIVE_HREFS: Record<NativeDestination, string> = {
+  home: "/",
+  search: "/search",
+  saved: "/saved",
+  profile: "/profile",
+  order: "/cart",
 };
 
-function NativeTab({ label, icon: Icon, active, onClick, badge }: NativeTabProps) {
+// The last tab root visited: a restaurant page opened from it stays under that tab.
+let openedFrom: NativeDestination | null = null;
+
+function NativeTab({ label, active, onClick, children }: {
+  label: string;
+  active: boolean;
+  onClick: () => void;
+  children: ReactNode;
+}) {
   return (
     <button
       type="button"
       onClick={onClick}
+      aria-label={label}
       aria-current={active ? "page" : undefined}
-      className={`relative flex h-14 min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-xl transition-colors focus-ring ${
-        active ? "bg-accent-soft text-accent-strong" : "text-slate-500 dark:text-slate-400 active:bg-slate-100 dark:active:bg-surface-hover active:text-slate-900 dark:active:text-slate-100"
+      className={`native-floating-tab group flex min-w-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-[26px] px-0.5 transition-colors duration-200 ease-out focus-ring ${
+        active ? "text-accent-strong dark:text-accent" : "text-slate-700 dark:text-slate-300"
       }`}
     >
-      <span className="relative">
-        <Icon className="h-5 w-5" strokeWidth={active ? 2.6 : 2.2} aria-hidden="true" />
-        {badge ? <CartItemCountBadge count={badge} /> : null}
+      {/* Only the icon is highlighted, so a long label never changes the tab's shape. */}
+      <span className={`flex h-[30px] w-[52px] items-center justify-center rounded-full transition-colors duration-200 ease-out ${
+        active ? "bg-accent text-white dark:text-white" : "group-active:bg-slate-900/[.06] dark:group-active:bg-surface-hover"
+      }`}>
+        {children}
       </span>
-      <span className="truncate text-[10px] font-semibold leading-none">{label}</span>
+      <span className={`max-w-full truncate text-[10px] leading-none ${active ? "font-bold" : "font-semibold"}`}>{label}</span>
     </button>
   );
 }
@@ -40,28 +55,65 @@ export default function NativeBottomNav() {
   const { items } = useCart();
   const { guardNavigation } = useBuildInProgressGuard();
   const cartCount = useMemo(() => items.reduce((total, item) => total + item.quantity, 0), [items]);
+  const root = getActiveNativeDestination(pathname);
+  if (root && !pathname.startsWith("/restaurant/")) openedFrom = root;
+  const destination = getActiveNativeDestination(pathname, openedFrom);
+  const keyboardOpen = useNativeSearchKeyboard(destination === "search" || pathname === "/restaurants" || pathname === "/saved" || pathname.startsWith("/restaurant/"));
 
   const navigate = (href: string) => {
+    hapticSelection();
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
+      if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
       return;
     }
     guardNavigation(() => router.replace(href));
   };
 
-  const isRestaurantsActive = pathname === "/restaurants" || pathname.startsWith("/restaurant/");
+  // iOS 26+: a real Liquid Glass bar is drawn natively over this one. This
+  // bar stays in place, invisible, so the native one can copy its position.
+  const navRef = useRef<HTMLElement>(null);
+  const nativeGlass = useNativeGlassTabBar({
+    navRef,
+    active: destination,
+    badge: cartCount,
+    keyboardOpen,
+    onTap: (id) => navigate(NATIVE_HREFS[id]),
+  });
 
   return (
     <nav
+      ref={navRef}
       aria-label="Primary navigation"
-      className="native-bottom-nav fixed inset-x-0 bottom-0 z-[var(--z-nav)] border-t border-black/10 dark:border-hairline bg-white/95 dark:bg-surface-card px-[max(0.5rem,var(--safe-area-left))] pb-[var(--safe-area-bottom)] shadow-[0_-8px_24px_rgba(15,23,42,0.08)] backdrop-blur-lg"
+      aria-hidden={keyboardOpen || nativeGlass ? true : undefined}
+      inert={keyboardOpen}
+      className={`native-bottom-nav ${nativeGlass ? "native-glass-host" : ""} fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
-      <div className="mx-auto flex h-14 max-w-md items-center gap-1">
-        <NativeTab label="Home" icon={Home} active={pathname === "/"} onClick={() => navigate("/")} />
-        <NativeTab label="Search" icon={Search} active={pathname === "/search"} onClick={() => navigate("/search")} />
-        <NativeTab label="Restaurants" icon={Store} active={isRestaurantsActive} onClick={() => navigate("/restaurants")} />
-        <NativeTab label="My Meal" icon={ShoppingCart} active={pathname === "/cart"} onClick={() => navigate("/cart")} badge={cartCount} />
+      <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
+        <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>
+          <Home size={21} strokeWidth={2} aria-hidden="true" />
+        </NativeTab>
+        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search")}>
+          <Search size={21} strokeWidth={2} aria-hidden="true" />
+        </NativeTab>
+        <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved")}>
+          <Bookmark size={21} strokeWidth={2} aria-hidden="true" />
+        </NativeTab>
+        <NativeTab label="Profile" active={destination === "profile"} onClick={() => navigate("/profile")}>
+          <CircleUserRound size={21} strokeWidth={2} aria-hidden="true" />
+        </NativeTab>
       </div>
+      <button
+        type="button"
+        aria-label={getOrderCountLabel(cartCount)}
+        aria-current={destination === "order" ? "page" : undefined}
+        onClick={() => navigate("/cart")}
+        className={`glass-surface native-order-tab flex size-[62px] flex-none cursor-pointer items-center justify-center rounded-full transition-colors duration-200 ease-out focus-ring ${
+          destination === "order" ? "native-order-active text-white dark:text-slate-950" : "text-slate-700 dark:text-slate-300 active:bg-slate-900/[.06] dark:active:bg-surface-hover"
+        }`}
+      >
+        <OrderBagIcon count={cartCount} />
+      </button>
     </nav>
   );
 }

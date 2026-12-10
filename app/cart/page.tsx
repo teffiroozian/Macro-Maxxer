@@ -19,6 +19,8 @@ import { useCart } from "@/stores/cartStore";
 import { buildCartNutritionTotals, getCartViewAnalytics, type NutritionTotals } from "@/lib/cart/nutrition";
 import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { trackCartView } from "@/lib/analytics";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import NativeCartPage from "@/components/native/cart/NativeCartPage";
 
 // Ghost totals for the empty-cart state. Every field is NaN rather than 0 so
 // NutritionFactsPanel/MacroStat's own "value is missing" formatting renders
@@ -37,6 +39,10 @@ const EMPTY_CART_NUTRITION: NutritionTotals = {
 };
 
 export default function CartPage() {
+  return IS_CAPACITOR_BUILD ? <NativeCartPage /> : <WebCartPage />;
+}
+
+function WebCartPage() {
   const { items, totals, updateQuantity } = useCart();
   const { editState, loadingEditItemId, openModal, closeEditModal } = useCartItemEditModal();
   const [isExportOpen, setIsExportOpen] = useState(false);

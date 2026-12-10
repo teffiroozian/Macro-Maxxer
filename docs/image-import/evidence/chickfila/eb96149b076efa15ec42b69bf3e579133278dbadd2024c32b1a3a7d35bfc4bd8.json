@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1000034",
+  "productName": "Ketchup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Condiments/280x280/Ketchup.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.827Z",
+    "referenceSha256": "1a21298c59e4407dcd98a2f1df7432b72c67e86de3b93047bc7a41f68d4ff4b9",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1000034",
+      "name": "Ketchup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Condiments/280x280/Ketchup.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Ketchup. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/eb96149b076efa15ec42b69bf3e579133278dbadd2024c32b1a3a7d35bfc4bd8.webp",
+  "assetSha256": "eb96149b076efa15ec42b69bf3e579133278dbadd2024c32b1a3a7d35bfc4bd8",
+  "originalSha256": "6fb1689190b89405c29f05267833a7d773335f34114dcd98ff10f461907a6330",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 60990,
+    "format": "webp",
+    "transparent": true
+  }
+}

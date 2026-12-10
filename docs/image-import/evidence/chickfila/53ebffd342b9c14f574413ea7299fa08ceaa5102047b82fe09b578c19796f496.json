@@ -1,0 +1,56 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100357",
+  "productName": "Chick-fil-A® Nuggets",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_8ct_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.940Z",
+    "referenceSha256": "9eb7a979ecd420f02e8e4efae32656102b258de7efbce0c57dd3ab6d4d3c9545",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100357",
+      "name": "Chick-fil-A® Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_wSauce_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100357/cfa-item-1000161",
+      "name": "Chick-fil-A® Nuggets · 8 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_8ct_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    },
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1008149",
+      "name": "Extra Chick-fil-A® Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_8ct_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: exactly EIGHT separate irregular bite-size breaded chicken nuggets resting on a small sheet of white deli paper, no bowl or box. Clearly countable eight pieces, no hidden pieces. Three-quarter view slightly elevated; spread occupies 75% width. Correct thin rough golden coating, not smooth processed nugget shapes.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/53ebffd342b9c14f574413ea7299fa08ceaa5102047b82fe09b578c19796f496.webp",
+  "assetSha256": "53ebffd342b9c14f574413ea7299fa08ceaa5102047b82fe09b578c19796f496",
+  "originalSha256": "c787900c3ffb8cb510c87a3e15bac569c3f612a0151b3a5e515ab68dcb9e4550",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 94336,
+    "format": "webp",
+    "transparent": true
+  }
+}

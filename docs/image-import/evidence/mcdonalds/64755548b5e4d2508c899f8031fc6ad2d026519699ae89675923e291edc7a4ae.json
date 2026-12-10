@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200614/mcd-item-200614",
+  "productName": "Diet Dr Pepper® — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202509_3015_Medium_DietDrPepper_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/diet-dr-pepper-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "e867693c5724d3014dd35f2d38e5ab49aef46ab1941217a328fa10aa406091d5",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200614/mcd-item-200614",
+      "name": "Diet Dr Pepper® · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200614",
+      "name": "Diet Dr Pepper®",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200614/mcd-item-200645",
+      "name": "Diet Dr Pepper® · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200614/mcd-item-200644",
+      "name": "Diet Dr Pepper® · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tapered Diet Dr Pepper glass with dark cola, ice and tan foam rim. Preserve white Dr Pepper/Diet identity, contour and ice/liquid positions.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/64755548b5e4d2508c899f8031fc6ad2d026519699ae89675923e291edc7a4ae.webp",
+  "assetSha256": "64755548b5e4d2508c899f8031fc6ad2d026519699ae89675923e291edc7a4ae",
+  "originalSha256": "6f34f7d7c47db3db1f27e4575913dd8de7526b58e6204db78f5381c355d5ecb2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 89188,
+    "format": "webp",
+    "transparent": true
+  }
+}

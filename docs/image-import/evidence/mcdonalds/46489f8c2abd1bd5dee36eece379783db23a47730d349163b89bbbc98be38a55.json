@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200692/mcd-item-200577",
+  "productName": "Chicken McNuggets — 40 piece",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202208_1332_40McNuggets_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/chicken-mcnuggets-40-piece.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "92e3d162a45053e86999ef1edc1689623a1ac2209e110436b423f752afde3083",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200692/mcd-item-200577",
+      "name": "Chicken McNuggets® · 40 piece",
+      "batch": "nugget-corrections",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup / composition-preserving edit. Edit the supplied exact current official McDonald's product photo into Macro Maxxer Design A. The reference is the edit target and composition authority, NOT inspiration for a new arrangement. Preserve exact relative positions, orientations, contact points, lean, stack heights, overlaps, number of whole and broken pieces, visible white-meat cross sections, sauce-bowl count, placement and size, camera perspective and overall silhouette. Do not redesign or scatter the pieces, turn stacks into piles, change bowl positions, alter count or add any props. Apply soft warm upper-left studio lighting and restrained natural food texture only; avoid oversaturation and excessive glossy orange coating. Remove ALL promotional and nutrition text and badge shapes, including Protein grams. Remove the background to true transparent alpha with a small translucent grounding shadow. Center the complete unchanged arrangement on a square canvas with 10 percent margins, scaling the whole composition uniformly. Do not move its individual components. No captions, price labels, invented packaging, or text. Composition lock: Preserve ALL original small towers and stacks at their original positions and heights, intact nuggets scattered sparsely at front and both sides, five original sauce bowls: white rear left and rear right, orange center, red front left and front right. All nuggets whole. No dumped mound or new cut pieces.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-nugget-corrections/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/46489f8c2abd1bd5dee36eece379783db23a47730d349163b89bbbc98be38a55.webp",
+  "assetSha256": "46489f8c2abd1bd5dee36eece379783db23a47730d349163b89bbbc98be38a55",
+  "originalSha256": "71787a782cd567a916bc3487a7154231db87b47802c227b83de4140f5b44d72d",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 89720,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -330,7 +330,7 @@ export default function ControlsRow({
       {viewOpen ? <div className="grid gap-1 pb-5">{VIEW_OPTIONS.filter((option) => !hideIngredientsView || option.value !== "ingredients").map((option) => {
         const Icon = option.icon;
         const active = view === option.value;
-        return <button key={option.value} type="button" aria-pressed={active} onClick={() => onChange(option.value)} className={`flex items-center gap-2.5 rounded-full px-3 py-2.5 text-left text-sm font-semibold transition-colors focus-ring ${active ? "bg-accent-strong text-white dark:text-slate-950 hover:brightness-95 active:brightness-90" : "text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-surface-hover active:bg-slate-100 dark:active:bg-surface-hover"}`}><Icon className={`h-4 w-4 shrink-0 ${active ? "text-white dark:text-slate-950" : "text-slate-400 dark:text-slate-400"}`} strokeWidth={2.2} />{option.label}</button>;
+        return <button key={option.value} type="button" aria-pressed={active} onClick={() => onChange(option.value)} className={`flex items-center gap-2.5 rounded-full px-3 py-2.5 text-left text-sm font-semibold transition-colors focus-ring ${active ? "bg-accent-strong text-white dark:text-white hover:brightness-95 active:brightness-90" : "text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-surface-hover active:bg-slate-100 dark:active:bg-surface-hover"}`}><Icon className={`h-4 w-4 shrink-0 ${active ? "text-white dark:text-slate-950" : "text-slate-400 dark:text-slate-400"}`} strokeWidth={2.2} />{option.label}</button>;
       })}</div> : null}
     </section> : null}
     {showMobileSection("entree") && mobileEntreeOptions?.length ? <section className="border-b border-slate-200 dark:border-divider">
@@ -361,7 +361,7 @@ export default function ControlsRow({
     if (focus === "size") setSizeOpen(true);
     setIsMobileDrawerOpen(true);
   }} className={pillTriggerClassName({ className: `shrink-0 ${active ? "border-slate-950!" : ""}` })}>
-    {focus === "all" ? <><SlidersHorizontal className="h-4 w-4" />{appliedActiveFilterCount > 0 ? <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#047857] dark:bg-accent px-1 text-[11px] font-bold text-white dark:text-[#022c22]">{appliedActiveFilterCount}</span> : null}</> : <>{active ? <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" /> : null}{label}<ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-400 dark:text-slate-400" /></>}
+    {focus === "all" ? <><SlidersHorizontal className="h-4 w-4" />{appliedActiveFilterCount > 0 ? <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#047857] dark:bg-accent-strong px-1 text-[11px] font-bold text-white dark:text-[#022c22]">{appliedActiveFilterCount}</span> : null}</> : <>{active ? <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" /> : null}{label}<ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-400 dark:text-slate-400" /></>}
   </button>;
 
   const redesignedFiltersDialog = isFiltersOpen ? (

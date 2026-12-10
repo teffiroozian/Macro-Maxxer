@@ -1,3 +1,4 @@
+import { refreshApprovedNativeCartImage } from "@/lib/restaurantImages";
 import type { CartItem } from "@/types/cart";
 
 export const CART_STORAGE_KEY = "macro-maxxer:cart";
@@ -22,7 +23,12 @@ function hasFiniteCoreMacros(value: unknown) {
 function hasValidSelection(value: unknown) {
   if (!isRecord(value)) return false;
   if (value.type === "standard") {
-    return value.optionSelections === undefined || Array.isArray(value.optionSelections);
+    if (value.optionSelections !== undefined && !Array.isArray(value.optionSelections)) return false;
+    const ordering = value.ordering;
+    return ordering === undefined || (isRecord(ordering) && typeof ordering.planId === "string" &&
+      isRecord(ordering.quantities) && Object.values(ordering.quantities).every(
+        (quantity) => typeof quantity === "number" && Number.isSafeInteger(quantity) && quantity >= 0,
+      ));
   }
   if (value.type !== "build-your-own" || !isRecord(value.buildConfiguration)) return false;
   return Array.isArray(value.buildConfiguration.ingredients);
@@ -62,7 +68,7 @@ export function deserializeCartItems(serialized: string): CartItem[] | null {
     if (!isRecord(payload) || payload.version !== CART_STORAGE_VERSION || !Array.isArray(payload.items)) {
       return null;
     }
-    return payload.items.filter(isPersistableCartItem);
+    return payload.items.filter(isPersistableCartItem).map(refreshApprovedNativeCartImage);
   } catch {
     return null;
   }

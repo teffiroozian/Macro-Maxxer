@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100466/cfa-item-1007235",
+  "productName": "Cobb Salad · Grilled Filet (Warm)",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_grill_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:27.337Z",
+    "referenceSha256": "d0e1fcfd8721087e0ebb95e512e3610a3cc926c932ef597d817be6a69281754d",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100466/cfa-item-1007235",
+      "name": "Cobb Salad · Grilled Filet (Warm)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_grill_desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007235",
+      "name": "Cobb Salad w/ Grilled Filet (Warm)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_grill_desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Cobb Salad — Grilled Filet (Warm). Warm grilled chicken breast with dark parallel grill marks, cut across the breast but retain the coherent filet arrangement shown in official reference. Match its distinctive presentation rather than using loose cold chicken strips. Preserve exact salad base ingredients, amount and bowl from official reference; no new toppings, no extra garnish or utensils. Preserve same restrained lighting and framing as approved parent image.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/7c043d641befa563f53956c25e786bebd610901a9d4929f774de7953c65b29ff.webp",
+  "assetSha256": "7c043d641befa563f53956c25e786bebd610901a9d4929f774de7953c65b29ff",
+  "originalSha256": "7a0b4fac20c80abb7ec8cc133c7634783f6575d152046ae7e05c6abca8768082",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 113482,
+    "format": "webp",
+    "transparent": true
+  }
+}

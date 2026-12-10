@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100466/cfa-item-1004270",
+  "productName": "Cobb Salad · Chick-fil-A Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_CFA_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:27.085Z",
+    "referenceSha256": "23f4397cb3f29f456c60be0ad1890f9e6c0ad0c7a357452504155ae4ae9118f0",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100466/cfa-item-1004270",
+      "name": "Cobb Salad · Chick-fil-A Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_CFA_desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004270",
+      "name": "Cobb Salad w/ Chick-fil-A® Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_cobb_CFA_desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a square photorealistic Chick-fil-A Cobb Salad with one whole original golden breaded chicken breast filet on top, sliced hard-boiled egg, grape tomatoes, lettuce, corn, shredded cheese and bacon crumbles, matching official image 1. Shallow white oval bowl on real white deli paper. Image 2 supplies only the approved Macro Maxxer Design A lighting, warm restrained natural textures and centered composition. Entire bowl/paper fully visible with wide clear margins. Genuine transparent alpha surrounding the bowl, paper and salad, clean antialiased edges, no colored rim, white fringe, halo or background remnants. Only a tiny neutral contact shadow immediately under paper. No scene, tabletop, caption or added food.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/b63981b8fb37577d0ea8158cdd1cbbd9817d7591faacf3fbd872bc3c57f7e2a4.webp",
+  "assetSha256": "b63981b8fb37577d0ea8158cdd1cbbd9817d7591faacf3fbd872bc3c57f7e2a4",
+  "originalSha256": "2c4a22bd158ef45bc41cf471eb991b1e0450a30201ab8afd907882910effb972",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 89618,
+    "format": "webp",
+    "transparent": true
+  }
+}

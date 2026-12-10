@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100492/cfa-item-1004242",
+  "productName": "Market Salad · Chick-fil-A Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_market_CFA_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:28.497Z",
+    "referenceSha256": "b11a2548e822a172bd66474cf1a83cf9013653dde88bee41c04c380de2665162",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100492/cfa-item-1004242",
+      "name": "Market Salad · Chick-fil-A Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_market_CFA_desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004242",
+      "name": "Market Salad w/ Chick-fil-A® Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_market_CFA_desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Market Salad — Chick-fil-A Filet. One original golden breaded chicken breast filet on top of the salad, whole as official reference, not loose nugget chunks. Preserve exact salad base ingredients, amount and bowl from official reference; no new toppings, no extra garnish or utensils. Preserve same restrained lighting and framing as approved parent image.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1af785a05e4238766d302a291f26fc2538b7f280abcafa638cb09d9a58890697.webp",
+  "assetSha256": "1af785a05e4238766d302a291f26fc2538b7f280abcafa638cb09d9a58890697",
+  "originalSha256": "72400c8ff46d65027db8440a1c1bcc7550c043023904b93430b6c469d9268161",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 93436,
+    "format": "webp",
+    "transparent": true
+  }
+}

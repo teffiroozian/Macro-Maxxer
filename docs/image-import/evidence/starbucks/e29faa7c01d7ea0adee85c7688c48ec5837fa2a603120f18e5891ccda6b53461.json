@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-34806-hot",
+  "productName": "Pistachio Cortado",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/PistachioCortado?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/34806/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "3e51b09bb73852136d7bb297c673ed9982f372202ba072b8d4d11ebd244fa217",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-34806-hot",
+      "name": "Pistachio Cortado",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/e29faa7c01d7ea0adee85c7688c48ec5837fa2a603120f18e5891ccda6b53461.webp",
+  "assetSha256": "e29faa7c01d7ea0adee85c7688c48ec5837fa2a603120f18e5891ccda6b53461",
+  "originalSha256": "e29faa7c01d7ea0adee85c7688c48ec5837fa2a603120f18e5891ccda6b53461",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24312,
+    "format": "webp",
+    "transparent": true
+  }
+}

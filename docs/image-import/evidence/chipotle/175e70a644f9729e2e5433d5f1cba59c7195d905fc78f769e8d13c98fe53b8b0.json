@@ -1,0 +1,47 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-meal-1a3697bb-88c5-4f2e-a061-85ac3cfa0a28",
+  "productName": "Double High Protein Burrito",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/1a3697bb-88c5-4f2e-a061-85ac3cfa0a28/ed224dc0-57ca-4789-a2b8-f721539d800d.jpg",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "8f5adbe3ab01e442ab94e9a8c7d9058f30d48ea2138286106eb92bb65bc4e003",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-meal-1a3697bb-88c5-4f2e-a061-85ac3cfa0a28",
+      "name": "Double High Protein Burrito",
+      "batch": "samples",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "builder",
+      "id": "chipotle-burrito",
+      "name": "Burrito",
+      "batch": "builders",
+      "matchReason": "Mapped to the exact build-your-own option ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A menu photograph of the Chipotle Double High Protein Burrito, a single large rolled flour tortilla with crinkled plain foil around its rear two-thirds, tilted diagonally toward the camera, one open end showing double grilled chicken, sautéed peppers and onions, diced fresh tomato salsa, shredded cheese and romaine lettuce. Recipe verified from the exact menu entry. No black beans, rice, guacamole, extra taco, napkin or props. Use image 1 for preparation, foil packaging and relative ingredient portions and image 2 only for Design A lighting, square framing and subtle soft ground-contact shadow. Slightly elevated near three-quarter camera to show the open end, complete silhouette, centered with all sides 10% clear. Authentic food forms and soft broad highlights, no over-sharpening, fake droplets, overly porous texture or excessive shine. Genuine clean transparent background, no floor, text, halos or stray pixels.",
+  "notes": [],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/175e70a644f9729e2e5433d5f1cba59c7195d905fc78f769e8d13c98fe53b8b0.webp",
+  "assetSha256": "175e70a644f9729e2e5433d5f1cba59c7195d905fc78f769e8d13c98fe53b8b0",
+  "originalSha256": "175e70a644f9729e2e5433d5f1cba59c7195d905fc78f769e8d13c98fe53b8b0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 100048,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100439",
+  "productName": "Pineapple Dragonfruit Frosted Lemonade",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.460Z",
+    "referenceSha256": "f9fa72f7c397995ff75a1acde7a29a5f826fda474c3f86a0b13751e950956ac7",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100439",
+      "name": "Pineapple Dragonfruit Frosted Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009332",
+      "name": "Pineapple Dragonfruit Frosted Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100439/cfa-item-1009332",
+      "name": "Pineapple Dragonfruit Frosted Lemonade · Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009333",
+      "name": "Pineapple Dragonfruit Frosted Lemonade w/ Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100439/cfa-item-1009333",
+      "name": "Pineapple Dragonfruit Frosted Lemonade · Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitFrosted_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Faithful studio catalog recreation of the supplied official Chick-fil-A Pineapple Dragonfruit Frosted Lemonade photo. Match the pale blush pink frosted drink inside its completely plain, unbranded clear straight-sided glass, original slightly tapered proportions, visible clear glass base, front camera viewpoint and subtle uneven frosted texture at the open rim. No lettering, graphic, logo, mark or decoration anywhere on the glass. No cherry, ice cubes, straw, whipped topping or lid. Use soft natural studio lighting and transparent alpha around the entire drink.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/9dcc108d9144dbc796251aaa9e939219e53d43c964dd59541f06c482657b0dbb.webp",
+  "assetSha256": "9dcc108d9144dbc796251aaa9e939219e53d43c964dd59541f06c482657b0dbb",
+  "originalSha256": "b7ac08e4125a3f0b546dc600d342a60cc63d09ed80124dae701b666b139696df",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 26730,
+    "format": "webp",
+    "transparent": true
+  }
+}

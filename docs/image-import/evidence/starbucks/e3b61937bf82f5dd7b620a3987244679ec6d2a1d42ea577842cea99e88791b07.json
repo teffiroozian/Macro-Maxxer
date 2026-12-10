@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-873068655-hot",
+  "productName": "Coffee Traveler – Pike Place® Roast",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/873068655/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c27c73d68a26b827f5d4619861989ce6ee190c1d4a666466f5bdd213b188c690",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-873068655-hot",
+      "name": "Coffee Traveler – Pike Place® Roast",
+      "batch": "first-three",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-873068657-hot",
+      "name": "Coffee Traveler – Decaf Pike Place® Roast",
+      "batch": "first-three",
+      "matchReason": "Shares the starbucks-873068655-hot artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork only. Variant IDs are recorded for traceability, not independently verified size photos or explicit variant assignments.",
+    "Observed on rendered official category menu; representative menu artwork, independent size imagery not yet verified."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-first-three/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/e3b61937bf82f5dd7b620a3987244679ec6d2a1d42ea577842cea99e88791b07.webp",
+  "assetSha256": "e3b61937bf82f5dd7b620a3987244679ec6d2a1d42ea577842cea99e88791b07",
+  "originalSha256": "e3b61937bf82f5dd7b620a3987244679ec6d2a1d42ea577842cea99e88791b07",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 48506,
+    "format": "webp",
+    "transparent": true
+  }
+}

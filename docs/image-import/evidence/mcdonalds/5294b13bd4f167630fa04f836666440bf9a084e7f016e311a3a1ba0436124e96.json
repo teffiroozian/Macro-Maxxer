@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200463",
+  "productName": "Big Mac®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/big-mac.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "34490e720c0554c139ff8ac87fdb50dce209b0a679837f97ec9e0bc962dee986",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200463",
+      "name": "Big Mac®",
+      "batch": "burgers",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one photorealistic Macro Maxxer Design A menu cutout of Big Mac®. Image 1 is the exact official McDonald's product reference and is the authority for composition: preserve its camera angle, perspective, bun shape and seed type, exact patty count and cheese slice count, ingredient arrangement, stacking, natural overlaps, silhouette and relative proportions. Preserve any holder only if present; these burger references have no holder. Image 2 is a photographic treatment reference ONLY: use its warm soft studio light from the upper left, restrained highlights and realistic natural food detail; never copy its bowl, ingredients or overhead angle. Center the complete burger in a square image with about 8 percent clear margins. True transparent alpha surround with only a soft translucent grounding shadow fading to clear. No plate, wrapper, added garnish, props, text, watermark or other products. Do not add ingredients or make an exploded stack. Maintain recognizable McDonald's serving proportions. Big Mac specifics: two thin beef patties, three bun layers including the middle club bun, one cheese slice, shredded lettuce, pickles, diced onions and Big Mac sauce. Follow the reference stack.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-burgers/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/5294b13bd4f167630fa04f836666440bf9a084e7f016e311a3a1ba0436124e96.webp",
+  "assetSha256": "5294b13bd4f167630fa04f836666440bf9a084e7f016e311a3a1ba0436124e96",
+  "originalSha256": "66bc2ee2833c2ff0b07b45bce7728ef66fca507c149597554f2472c405ae7370",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 139594,
+    "format": "webp",
+    "transparent": true
+  }
+}

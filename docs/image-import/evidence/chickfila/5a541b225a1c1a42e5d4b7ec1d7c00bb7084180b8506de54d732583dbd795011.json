@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100351/cfa-item-1003018",
+  "productName": "Chick-fil-A® Deluxe Sandwich · Pepper Jack",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:25.766Z",
+    "referenceSha256": "1377f65fe181ee1bd0a014279d62bcc6ed2eb2587627b68403c730472b537010",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100351/cfa-item-1003018",
+      "name": "Chick-fil-A® Deluxe Sandwich · Pepper Jack",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1003018",
+      "name": "Chick-fil-A® Deluxe Sandwich w/ Pepper Jack",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Chick-fil-A® Deluxe Sandwich — Pepper Jack. One pale ivory Pepper Jack cheese slice with tiny green/red pepper flecks, not orange cheese. Preserve all other approved main product layers, bread, filet, lettuce, tomato, pickles and bacon where the parent actually has them. Golden original breaded filet, plain shiny bun. Official restaurant references sometimes reuse a default cheese picture; explicit requested cheese identity takes precedence, change that layer accurately.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5a541b225a1c1a42e5d4b7ec1d7c00bb7084180b8506de54d732583dbd795011.webp",
+  "assetSha256": "5a541b225a1c1a42e5d4b7ec1d7c00bb7084180b8506de54d732583dbd795011",
+  "originalSha256": "ff81324769cd5d7757176edc65529608559b26e2d7e52189294872e8b6f2db7b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 75360,
+    "format": "webp",
+    "transparent": true
+  }
+}

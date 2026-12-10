@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100351",
+  "productName": "Chick-fil-A® Deluxe Sandwich",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.961Z",
+    "referenceSha256": "1377f65fe181ee1bd0a014279d62bcc6ed2eb2587627b68403c730472b537010",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100351",
+      "name": "Chick-fil-A® Deluxe Sandwich",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100351/cfa-item-1003016",
+      "name": "Chick-fil-A® Deluxe Sandwich · American",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0003_NEWStack6200001CFAPDPDeluxeSandwich1085png.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Chick-fil-A® Deluxe Sandwich. Chick-fil-A Deluxe Sandwich default American cheese: golden breaded filet, American cheese slice, green leaf lettuce, tomato and pickles on plain buttered bun; paper underneath.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/33dd4a7845357775d52f2a2b6c90d45a3a48fa90ae73777826a3f3684ec43197.webp",
+  "assetSha256": "33dd4a7845357775d52f2a2b6c90d45a3a48fa90ae73777826a3f3684ec43197",
+  "originalSha256": "ab44cf60cfcfaca1584dabd69de59aa113125888a7d89f0f07d2c6f0101efa66",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 68894,
+    "format": "webp",
+    "transparent": true
+  }
+}

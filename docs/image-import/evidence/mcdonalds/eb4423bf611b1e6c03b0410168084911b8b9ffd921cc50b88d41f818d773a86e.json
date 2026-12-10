@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200301",
+  "productName": "Sausage Biscuit",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0062_SausageBiscuit_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/sausage-biscuit.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "6aa89c08f9c99223d471e663ec84fad62c596b98ffc9912f73f818ccbca571ef",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200301",
+      "name": "Sausage Biscuit",
+      "batch": "breakfast",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: Flaky biscuit containing only the sausage patty as reference, no egg or cheese.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-breakfast/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/eb4423bf611b1e6c03b0410168084911b8b9ffd921cc50b88d41f818d773a86e.webp",
+  "assetSha256": "eb4423bf611b1e6c03b0410168084911b8b9ffd921cc50b88d41f818d773a86e",
+  "originalSha256": "a6d94926e5bde5bea2bf4bea681d9633b22146e319792b3ba6bd389bbe54e6f9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 81392,
+    "format": "webp",
+    "transparent": true
+  }
+}

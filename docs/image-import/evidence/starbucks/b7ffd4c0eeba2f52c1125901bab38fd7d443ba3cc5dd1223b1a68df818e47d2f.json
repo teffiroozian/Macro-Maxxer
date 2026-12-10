@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-317-single",
+  "productName": "Petite Vanilla Bean Scone",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20230406_PetiteVanillaScone?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/317/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "1164cdfc8c8fa06989794f2588593fa298af42f330be878813e9cedfb5beb709",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-317-single",
+      "name": "Petite Vanilla Bean Scone",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/b7ffd4c0eeba2f52c1125901bab38fd7d443ba3cc5dd1223b1a68df818e47d2f.webp",
+  "assetSha256": "b7ffd4c0eeba2f52c1125901bab38fd7d443ba3cc5dd1223b1a68df818e47d2f",
+  "originalSha256": "b7ffd4c0eeba2f52c1125901bab38fd7d443ba3cc5dd1223b1a68df818e47d2f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 20884,
+    "format": "webp",
+    "transparent": true
+  }
+}

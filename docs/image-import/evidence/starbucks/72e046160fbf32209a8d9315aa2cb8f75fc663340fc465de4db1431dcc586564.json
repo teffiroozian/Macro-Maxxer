@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-26105-packaged",
+  "productName": "Sol-ti® GINGER SuperShot®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/Solti-SuperShot-Ginger-2oz?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/26105/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "f17988c6182c3e529c5d559d499f67fb639f46c8b6b5371a56ade51c9ee8ddc9",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-26105-packaged",
+      "name": "Sol-ti® GINGER SuperShot®",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/72e046160fbf32209a8d9315aa2cb8f75fc663340fc465de4db1431dcc586564.webp",
+  "assetSha256": "72e046160fbf32209a8d9315aa2cb8f75fc663340fc465de4db1431dcc586564",
+  "originalSha256": "72e046160fbf32209a8d9315aa2cb8f75fc663340fc465de4db1431dcc586564",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 34302,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122702-packaged",
+  "productName": "Evolution Fresh® Organic Defense Up®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/EvolutionFreshOrganicDefenseUp?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122702/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "69092159a72861c4af04fd525af78e84adf443964dda6897baf056cefbce8fa6",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122702-packaged",
+      "name": "Evolution Fresh® Organic Defense Up®",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/e25b93caf895c8c3b921fbf7736280084671ec3715e854081eacd3af5125306e.webp",
+  "assetSha256": "e25b93caf895c8c3b921fbf7736280084671ec3715e854081eacd3af5125306e",
+  "originalSha256": "e25b93caf895c8c3b921fbf7736280084671ec3715e854081eacd3af5125306e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 30568,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100375",
+  "productName": "Chicken Noodle Soup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/Chicken-Noodle-Soup_Small_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.689Z",
+    "referenceSha256": "6cc730b26418d99c12f9d1450f9a9589b40f11eea331f464a1ccb0a9335f39c9",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100375",
+      "name": "Chicken Noodle Soup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0002_Feed_Menu_0005_Sides_Chicken-Noodle-Soup.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100375/cfa-item-1000166",
+      "name": "Chicken Noodle Soup · Cup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/Chicken-Noodle-Soup_Small_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Chicken Noodle Soup. Chicken Noodle Soup default cup: white soup cup with broth, chicken pieces, noodles and vegetables. Preserve exact container and reference fill; no invented crackers or spoon.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/163f99c7b31ce5ecbba7c7194e7ffef035a64cc2d98e3bc266c40841ca062a59.webp",
+  "assetSha256": "163f99c7b31ce5ecbba7c7194e7ffef035a64cc2d98e3bc266c40841ca062a59",
+  "originalSha256": "fef26dfa32edeca6de36823e57480542e76a946ee5f68e35a4d1b937ae5bdea6",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 44254,
+    "format": "webp",
+    "transparent": true
+  }
+}

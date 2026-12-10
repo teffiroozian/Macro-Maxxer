@@ -32,7 +32,7 @@ export const macroColorTokens: Record<MacroKey, MacroColorToken> = {
     compactValueClassName: "text-[#047857] dark:text-accent-strong",
     valueClassName: "text-[#047857] dark:text-accent-strong",
     barValueClassName: "text-[#047857] dark:text-accent-strong",
-    segmentClassName: "bg-[#047857] text-white dark:bg-accent-strong dark:text-slate-950",
+    segmentClassName: "bg-[#047857] text-white dark:bg-accent-strong dark:text-white",
   },
   totalFat: {
     compactValueClassName: "text-[#2563eb] dark:text-slate-300",

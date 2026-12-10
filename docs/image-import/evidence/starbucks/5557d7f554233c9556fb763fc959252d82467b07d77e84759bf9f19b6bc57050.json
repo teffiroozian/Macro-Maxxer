@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40881-iced",
+  "productName": "Iced Pumpkin Cream Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedPumpkinCreamMatcha?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/40881/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "1a002ce474dc434e4274872fcaa0effaa12d454c45256fefbdef5897f7bd9de2",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40881-iced",
+      "name": "Iced Pumpkin Cream Matcha",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/5557d7f554233c9556fb763fc959252d82467b07d77e84759bf9f19b6bc57050.webp",
+  "assetSha256": "5557d7f554233c9556fb763fc959252d82467b07d77e84759bf9f19b6bc57050",
+  "originalSha256": "5557d7f554233c9556fb763fc959252d82467b07d77e84759bf9f19b6bc57050",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 27866,
+    "format": "webp",
+    "transparent": true
+  }
+}

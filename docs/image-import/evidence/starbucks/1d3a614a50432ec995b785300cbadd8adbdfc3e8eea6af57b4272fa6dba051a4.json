@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123883-iced",
+  "productName": "Nondairy Salted Caramel Cream Cold Brew",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/NonDairySaltedCaramelColdBrewColdFoam?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2123883/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a6beeb4c5109138c532321b99b308afde1c5c84a55a64ed9aa14138ee6230a23",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123883-iced",
+      "name": "Nondairy Salted Caramel Cream Cold Brew",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/1d3a614a50432ec995b785300cbadd8adbdfc3e8eea6af57b4272fa6dba051a4.webp",
+  "assetSha256": "1d3a614a50432ec995b785300cbadd8adbdfc3e8eea6af57b4272fa6dba051a4",
+  "originalSha256": "1d3a614a50432ec995b785300cbadd8adbdfc3e8eea6af57b4272fa6dba051a4",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29144,
+    "format": "webp",
+    "transparent": true
+  }
+}

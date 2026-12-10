@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122677-iced",
+  "productName": "Strawberry Açaí Lemonade Refresher",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/StrawberryAcaiLemonadeRefreshers?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122677/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "d875f27d1e411a28eef674ce69ff274489516a3e96633631a097f71e2ad55eca",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122677-iced",
+      "name": "Strawberry Açaí Lemonade Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-40495-iced",
+      "name": "Strawberry Açaí Lemonade Energy Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Shares the starbucks-2122677-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/47d5badde694a13215902f6ad4da62e69a02bf76d2fad3853aea1e1423e71dd0.webp",
+  "assetSha256": "47d5badde694a13215902f6ad4da62e69a02bf76d2fad3853aea1e1423e71dd0",
+  "originalSha256": "47d5badde694a13215902f6ad4da62e69a02bf76d2fad3853aea1e1423e71dd0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 44608,
+    "format": "webp",
+    "transparent": true
+  }
+}

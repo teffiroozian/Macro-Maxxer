@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-26103-packaged",
+  "productName": "Starbucks® Iced Energy Blueberry Lemonade",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/StarbucksIcedEnergyRTDBlueberryLemonade?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/26103/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "55e99e2e176c54f6845c9fec73976dbb9203d079bfd1cc5a8ce1d0a7df75e36a",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-26103-packaged",
+      "name": "Starbucks® Iced Energy Blueberry Lemonade",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/900f04e956fca7ada86851a665b79a87b3f553a35b2cfde4384aa3a27eac51b1.webp",
+  "assetSha256": "900f04e956fca7ada86851a665b79a87b3f553a35b2cfde4384aa3a27eac51b1",
+  "originalSha256": "900f04e956fca7ada86851a665b79a87b3f553a35b2cfde4384aa3a27eac51b1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 48482,
+    "format": "webp",
+    "transparent": true
+  }
+}

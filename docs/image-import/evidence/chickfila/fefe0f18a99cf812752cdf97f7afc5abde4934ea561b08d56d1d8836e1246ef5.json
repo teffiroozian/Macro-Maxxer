@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100352",
+  "productName": "Spicy Deluxe Sandwich",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0012_%5BFeed%5D_0001s_0023_Entrees_Spicy-Deluxe-Sandwich.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.761Z",
+    "referenceSha256": "cace18fdec3010668e0cf75533f91ae51c95d3005e2424e00db9d6b048436687",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100352",
+      "name": "Spicy Deluxe Sandwich",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0012_%5BFeed%5D_0001s_0023_Entrees_Spicy-Deluxe-Sandwich.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100352/cfa-item-1003021",
+      "name": "Spicy Deluxe Sandwich · Pepper Jack",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0012_%5BFeed%5D_0001s_0023_Entrees_Spicy-Deluxe-Sandwich.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Spicy Deluxe Sandwich. Spicy Deluxe Sandwich default Pepper Jack: spicy breaded filet, pale speckled Pepper Jack cheese, lettuce, tomato, pickles and plain buttered bun, white paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/fefe0f18a99cf812752cdf97f7afc5abde4934ea561b08d56d1d8836e1246ef5.webp",
+  "assetSha256": "fefe0f18a99cf812752cdf97f7afc5abde4934ea561b08d56d1d8836e1246ef5",
+  "originalSha256": "a0d12a1cd688f8680f5bd894af9dc1a6b1d4f6875f63cd677a7cb1f6912e7eed",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 69732,
+    "format": "webp",
+    "transparent": true
+  }
+}

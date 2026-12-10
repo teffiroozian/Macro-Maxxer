@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203082",
+  "productName": "Honest Kids® Appley Ever After® Organic Juice Drink",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_202008_0322_HonestKidsAppleJuice_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/honest-kids-appley-ever-after-6-fl-oz-drink-box.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "52d28f75ffdc533de4399e3e35eab43b4b589329d74d459ce9a572b2c98bba2e",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-203082",
+      "name": "Honest Kids® Appley Ever After® Organic Juice Drink",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One upright rectangular Honest Kids apple juice carton, white bent straw leaning left, green/white label, bird/apple illustration. Keep Honest Kids/Appley Ever After identity; remove no-added-sugar, organic seals, calories/volume/nutrition claims.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/671ff6e0d510b6fd61972fe951ff949a3d5a275ad1ddb9cb9805dd60bcade3af.webp",
+  "assetSha256": "671ff6e0d510b6fd61972fe951ff949a3d5a275ad1ddb9cb9805dd60bcade3af",
+  "originalSha256": "5a54bc3f52df1bba1c6d8a4610d2b533b79dbefefdd7d1eb7e8599462f85c1b5",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 40688,
+    "format": "webp",
+    "transparent": true
+  }
+}

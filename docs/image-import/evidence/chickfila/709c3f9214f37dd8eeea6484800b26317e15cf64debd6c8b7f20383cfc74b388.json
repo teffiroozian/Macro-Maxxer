@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1002035",
+  "productName": "Chicken, Egg & Cheese Biscuit",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/Biscuit_ChickenEggCheese_PROD_2182_rev17_RGB_800px.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.289Z",
+    "referenceSha256": "2491e91a28b4907a730001930dff6d435910f2455b5763b6b28fc3246d757da1",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1002035",
+      "name": "Chicken, Egg & Cheese Biscuit",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Breakfast/Biscuit_ChickenEggCheese_PROD_2182_rev17_RGB_800px.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Subject: Chicken, Egg & Cheese Biscuit. Chicken, Egg & Cheese Biscuit: breaded chicken breakfast filet, folded yellow egg, American cheese in flaky biscuit, white paper.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/709c3f9214f37dd8eeea6484800b26317e15cf64debd6c8b7f20383cfc74b388.webp",
+  "assetSha256": "709c3f9214f37dd8eeea6484800b26317e15cf64debd6c8b7f20383cfc74b388",
+  "originalSha256": "39ccba272804e6234d8a368c108127423618ca734d8ac93721182bdd046bc9ea",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 68306,
+    "format": "webp",
+    "transparent": true
+  }
+}

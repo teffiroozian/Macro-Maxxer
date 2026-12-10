@@ -6,6 +6,8 @@ import { useMemo, useSyncExternalStore } from "react";
 import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
 import { CART_STORAGE_KEY, deserializeCartItems, serializeCartItems } from "@/lib/cart/persistence";
 import type { CartItem, CartState } from "@/types/cart";
+import { hapticLight, hapticSuccess } from "@/lib/native/haptics";
+import { loadImportedMenus } from "@/lib/restaurantImports/catalog";
 export type { CartItem, CartMacros, CartState } from "@/types/cart";
 
 let cartState: CartState = {
@@ -59,9 +61,23 @@ const hydrateCartFromStorage = () => {
       lastAddedEventId: null,
       lastAddedPreviewDismissedEventId: null,
     };
+    ensureCartMenus();
   } catch {
     // Leave the current in-memory state intact if storage cannot be read.
   }
+};
+
+// On the website, imported restaurant menus load on demand. Cart details
+// (customizations, breakdowns, images) read them synchronously, so load the
+// menus the cart needs and refresh the cart once they arrive. Copying the
+// items gives every memoized lookup a new input to recompute from.
+const ensureCartMenus = () => {
+  if (typeof window === "undefined") return;
+  void loadImportedMenus(cartState.items.map((item) => item.restaurantId)).then((arrived) => {
+    if (!arrived) return;
+    cartState = { ...cartState, items: cartState.items.map((item) => ({ ...item })) };
+    notify();
+  });
 };
 
 // store all components listening to cart changes
@@ -87,6 +103,7 @@ const onCartStorage = (event: StorageEvent) => {
     lastAddedPreviewDismissedEventId: null,
   };
   notify();
+  ensureCartMenus();
 };
 
 // updates the cart when changes are made and calls notify
@@ -101,6 +118,7 @@ const setCartState = (updater: (prev: CartState) => CartState) => {
   cartState = recent ? next : { ...next, lastAddedItemId: null, lastAddedAt: null, lastAddedEventId: null, lastAddedPreviewDismissedEventId: null };
   persistCartItems();
   notify();
+  ensureCartMenus();
 };
 
 // lets React components subscribe to the cart store
@@ -126,6 +144,7 @@ const computeHasPartialNutritionData = hasPartialCartNutritionData;
 // add item
 const addItem = (item: CartItem) => {
   if (!item.id || !Number.isFinite(item.quantity) || item.quantity <= 0) return;
+  hapticSuccess();
   setCartState((prev) => {
     // checks for existing items in the cart
     const existingIndex = prev.items.findIndex((cartItem) => cartItem.id === item.id);
@@ -164,6 +183,7 @@ const addItem = (item: CartItem) => {
 
 // remove item 
 const removeItem = (id: string) => {
+  hapticLight();
   setCartState((prev) => {
     const isRemovingLastAddedItem = prev.lastAddedItemId === id;
 
@@ -184,6 +204,7 @@ const updateQuantity = (id: string, quantity: number, options?: { markAsJustAdde
     removeItem(id);
     return;
   }
+  hapticLight();
   setCartState((prev) => {
     const markAdded = options?.markAsJustAdded === true && quantity > (prev.items.find((item) => item.id === id)?.quantity ?? Infinity);
     let matched = false;
@@ -257,6 +278,18 @@ const clearCart = () => {
   }));
 };
 
+// Rewrites the cart in one step, for undoing a change. Nothing counts as just
+// added, so the preview stays closed.
+const changeItems = (change: (items: CartItem[]) => CartItem[]) => {
+  setCartState((prev) => ({
+    ...prev,
+    items: change(prev.items),
+    lastAddedItemId: null,
+    lastAddedAt: null,
+    lastAddedEventId: null,
+    lastAddedPreviewDismissedEventId: null,
+  }));
+};
 
 const dismissLastAddedPreview = () => {
   setCartState((prev) => {
@@ -292,6 +325,7 @@ export const __cartStoreTestUtils = {
   removeItem,
   updateQuantity,
   clearCart,
+  changeItems,
   dismissLastAddedPreview,
   resetPersistenceForTests() {
     hasHydratedFromStorage = false;
@@ -324,5 +358,6 @@ export const useCart = () => {
     updateQuantity,
     updateItem,
     clearCart,
+    changeItems,
   };
 };

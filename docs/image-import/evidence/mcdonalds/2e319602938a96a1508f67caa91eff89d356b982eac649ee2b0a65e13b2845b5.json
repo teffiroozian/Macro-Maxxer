@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203275/mcd-item-203275",
+  "productName": "McCafé® Iced Caramel Macchiato — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2743_MediumIcedCaramelMacchiato_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-macchiato-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ca1f088d9300af148d5e01da071031a1ac69a1d8f5172b7884b2ef2435710561",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-203275/mcd-item-203275",
+      "name": "Iced Caramel Macchiato · Small",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-203275",
+      "name": "Iced Caramel Macchiato",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-203275/mcd-item-203098",
+      "name": "Iced Caramel Macchiato · Medium",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-203275/mcd-item-203109",
+      "name": "Iced Caramel Macchiato · Large",
+      "batch": "mccafe",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact current official product photo and controls composition. Apply warm soft studio light from upper left with restrained realistic texture. Preserve camera angle, perspective, glass/handle silhouette, liquid levels and layers, ice, foam, whipped cream swirl, drizzle paths, garnish counts, positions and orientations, logos and all relative proportions. Keep exactly the source objects; do not redesign or add props. Keep recognizable brand marks and product-identifying details. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even when present in reference. Do not leave blank badge shapes. True transparent alpha surround with clean antialiased edges, no matte/white halo or luminous fringe, and a small subtle translucent contact shadow fading to clear. Square centered full product, about 10% clear margin. Use uniform scale only. Composition lock: One tall tapered McCafé glass of layered iced caramel macchiato: milky white bottom, caramel-tan middle, dark espresso top with ice. Caramel pieces and beans at lower left. Preserve exact layer boundaries, swirls and garnish.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-mccafe/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/2e319602938a96a1508f67caa91eff89d356b982eac649ee2b0a65e13b2845b5.webp",
+  "assetSha256": "2e319602938a96a1508f67caa91eff89d356b982eac649ee2b0a65e13b2845b5",
+  "originalSha256": "4f3a69fdcb3d288bf3706b11486899e2b34e6b2637512b65182eceb29a3839ce",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 62014,
+    "format": "webp",
+    "transparent": true
+  }
+}

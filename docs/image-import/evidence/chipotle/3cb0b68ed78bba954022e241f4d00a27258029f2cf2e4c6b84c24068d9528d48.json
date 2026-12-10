@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5369",
+  "productName": "Chili Lime Chips & Fresh Tomato Salsa",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5369-chili-lime-chips-fresh-tomato-salsa/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "9234608087ec327af7819b6cd7a06cb6d65e8cd1a6e859049b7b3bac960ddc8a",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5369",
+      "name": "Chili Lime Chips & Fresh Tomato Salsa",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial restaurant menu thumbnail for Chipotle Chili Lime Chips & Fresh Tomato Salsa. Image 1 is the exact ordering photo for food, portion, container, color and grouping. Image 2 is our existing Design A photography example for lighting and cutout style only. Overhead as reference. Show one standard handful of overlapping chips in natural triangular shapes with some curled edges. Warm orange-red chili seasoning, nuanced and evenly dusted. One round off-white side cup resting partly over the pile as the reference shows, holding freshly diced red tomato pico de gallo with little bits of white onion and cilantro. Use a small standard dip cup. Make a fresh composition, with a slightly different chip arrangement or camera orientation. Bright soft diffuse studio illumination, believable understated microcontrast, crisp appetizing food shapes with gentle texture. Avoid artificial tiny specular dots, excessive sharpening, wet glossy surfaces and heavy gritty texture. One centered square framing at 78–85 percent on longest axis, keep entire serving visible and leave even alpha padding. True transparent background with only close soft natural grounding shadow, no backdrop, border, halo, overlay text or stray pixels.",
+  "notes": [
+    "Chip seasoning, dip texture and cup presentation follow the exact reference."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/3cb0b68ed78bba954022e241f4d00a27258029f2cf2e4c6b84c24068d9528d48.webp",
+  "assetSha256": "3cb0b68ed78bba954022e241f4d00a27258029f2cf2e4c6b84c24068d9528d48",
+  "originalSha256": "3cb0b68ed78bba954022e241f4d00a27258029f2cf2e4c6b84c24068d9528d48",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 123134,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -4,6 +4,10 @@ import RecentRestaurantTracker from "@/components/RecentRestaurantTracker";
 import ScrollToTopOnMount from "@/components/ScrollToTopOnMount";
 import { resolveAddonMenuItems } from "@/lib/addonGroups";
 import type { RestaurantData } from "@/types/restaurant";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import NativeRestaurantPage from "@/components/native/restaurant/NativeRestaurantPage";
+import NativeChipotlePage from "@/components/native/chipotle/NativeChipotlePage";
+import NativeBuilderRestaurantPage from "@/components/native/builder/NativeBuilderRestaurantPage";
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 
 export default function RestaurantPageContent({
@@ -12,6 +16,38 @@ export default function RestaurantPageContent({
   restaurantData: RestaurantData;
 }) {
   const addons = resolveAddonMenuItems(restaurantData.addonGroups, restaurantData.items);
+
+  if (IS_CAPACITOR_BUILD && restaurantData.hasBuildYourOwn && restaurantData.id === "chipotle") {
+    return (
+      <>
+        <RecentRestaurantTracker restaurantId={restaurantData.id} />
+        <ScrollToTopOnMount />
+        <NativeChipotlePage restaurantData={restaurantData} />
+      </>
+    );
+  }
+
+  // Imported restaurants with Build Your Own (CAVA and future imports) use the
+  // universal ordering engine in the native design system.
+  if (IS_CAPACITOR_BUILD && restaurantData.experience?.builderItemIds.length && restaurantData.id !== "chipotle") {
+    return (
+      <>
+        <RecentRestaurantTracker restaurantId={restaurantData.id} />
+        <ScrollToTopOnMount />
+        <NativeBuilderRestaurantPage restaurantData={restaurantData} />
+      </>
+    );
+  }
+
+  if (IS_CAPACITOR_BUILD && !restaurantData.hasBuildYourOwn) {
+    return (
+      <>
+        <RecentRestaurantTracker restaurantId={restaurantData.id} />
+        <ScrollToTopOnMount />
+        <NativeRestaurantPage restaurantData={restaurantData} />
+      </>
+    );
+  }
 
   return (
     <>
@@ -29,7 +65,7 @@ export default function RestaurantPageContent({
           lastUpdated={restaurantData.lastUpdated}
         />
 
-        <main className="mx-auto w-full max-w-6xl px-3 pb-12 sm:px-4 lg:px-6">
+        <main className="native-nav-page mx-auto w-full max-w-6xl px-3 pb-12 sm:px-4 lg:px-6">
           <RestaurantView
             menuSizeSelector={restaurantData.menuSizeSelector}
             restaurantId={restaurantData.id}

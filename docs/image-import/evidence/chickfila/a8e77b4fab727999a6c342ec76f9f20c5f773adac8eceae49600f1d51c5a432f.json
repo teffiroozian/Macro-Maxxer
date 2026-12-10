@@ -1,0 +1,83 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100173",
+  "productName": "Fruit Cup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/_0006s_0010_%5BFeed%5D_0003s_0002_Sides_Fruit-Cup.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.534Z",
+    "referenceSha256": "ad905dbcbe6c6d42a39e161e8a90282c564a38b01bbdd0d7ce165806e25076c7",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100173",
+      "name": "Fruit Cup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/_0006s_0010_%5BFeed%5D_0003s_0002_Sides_Fruit-Cup.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100173/cfa-item-1004576",
+      "name": "Fruit Cup · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/_0006s_0010_%5BFeed%5D_0003s_0002_Sides_Fruit-Cup.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100173/cfa-item-1004575",
+      "name": "Fruit Cup · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/_0006s_0010_%5BFeed%5D_0003s_0002_Sides_Fruit-Cup.png",
+      "batch": "sizes",
+      "matchReason": "Official size variants share the same product photo; reuse approved main artwork."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004575",
+      "name": "Small Fruit Cup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/_0006s_0010_%5BFeed%5D_0003s_0002_Sides_Fruit-Cup.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100173/cfa-item-1004577",
+      "name": "Fruit Cup · Large",
+      "referenceUrl": "none",
+      "batch": "sizes",
+      "matchReason": "No dedicated official large-portion image in saved source; retain representative fruit-cup artwork rather than invent packaging."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004577",
+      "name": "Large Fruit Cup",
+      "referenceUrl": "none",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Fruit Cup. Fruit Cup default medium: clear short cup of blueberries, strawberry pieces, mandarin orange segments and green/red apple pieces, preserve white paper if reference uses it.",
+  "notes": [
+    "Official size variants share the same product photo; reuse approved main artwork.",
+    "No dedicated official large-portion image in saved source; retain representative fruit-cup artwork rather than invent packaging."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/a8e77b4fab727999a6c342ec76f9f20c5f773adac8eceae49600f1d51c5a432f.webp",
+  "assetSha256": "a8e77b4fab727999a6c342ec76f9f20c5f773adac8eceae49600f1d51c5a432f",
+  "originalSha256": "7127c47f442a0710792a961674abad142be6a27567ba61c0c099ec252676a4c1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65690,
+    "format": "webp",
+    "transparent": true
+  }
+}

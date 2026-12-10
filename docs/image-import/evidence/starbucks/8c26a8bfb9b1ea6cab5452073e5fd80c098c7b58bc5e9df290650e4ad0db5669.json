@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2121219-single",
+  "productName": "Double-Smoked Bacon, Cheddar & Egg Sandwich",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20210915_BaconCheddarEggSandwich?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2121219/single",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "5bf36bc93487250579965285a8cb948c7532096ab8e04f1f3dc5ca684ed97f79",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2121219-single",
+      "name": "Double-Smoked Bacon, Cheddar & Egg Sandwich",
+      "batch": "food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual sizes or customization images not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-food/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/8c26a8bfb9b1ea6cab5452073e5fd80c098c7b58bc5e9df290650e4ad0db5669.webp",
+  "assetSha256": "8c26a8bfb9b1ea6cab5452073e5fd80c098c7b58bc5e9df290650e4ad0db5669",
+  "originalSha256": "8c26a8bfb9b1ea6cab5452073e5fd80c098c7b58bc5e9df290650e4ad0db5669",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 57356,
+    "format": "webp",
+    "transparent": true
+  }
+}

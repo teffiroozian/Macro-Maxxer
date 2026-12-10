@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204377",
+  "productName": "Creamy Chili McCrispy® Strip Dip",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202504_03248-072__25195_CreamyChiliSauce_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/creamy-chili-sauce.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "458fdf07b9f5a8448809591117b3cfefc7da59f8384482797803b27e390b032e",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-204377",
+      "name": "Creamy Chili McCrispy® Strip Dip",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass sauce bowl at front lower left, filled with smooth creamy orange chili sauce with small specks and shallow surface swirl. Peach/orange sealed dip foil lid upright behind right, exact Creamy Chili / McCrispy Strip Dip product lettering, gold arches and small yellow decorative flecks. Preserve bowl/lid proportions, lid outline and overlap.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/7f58b70c4d6e28a8c0037050e10fe09c13accf241b78d0d21f67e71824c9adb6.webp",
+  "assetSha256": "7f58b70c4d6e28a8c0037050e10fe09c13accf241b78d0d21f67e71824c9adb6",
+  "originalSha256": "f6b1b0584d342dee0b8d3541237f007deb535d1bff970503abb4410a2d1f571a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 69878,
+    "format": "webp",
+    "transparent": true
+  }
+}

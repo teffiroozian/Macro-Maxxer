@@ -1,0 +1,49 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-204386/mcd-item-204386",
+  "productName": "McCrispy® Strips — 3 piece",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25157_3PieceMcCrispyStrips_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mccrispy-strips-3-piece.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "69cdf7a8088e211d83cc86d84554b6d9c38377719bc225cd1b633b7e43ed9df2",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-204386/mcd-item-204386",
+      "name": "McCrispy® Strips · 3 piece",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-204386",
+      "name": "McCrispy® Strips",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of McCrispy Strips — 3 piece. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. Preserve the overlapping craggy golden chicken strips, original broken/cut white-meat cross section in front and small glass dipping sauce container with orange sauce at the left. Match the three-piece serving composition, no added strips or sauces. Omit Protein 31g badge.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/89bb1a8e61b7fd9dee9fb74bd2318ab496ea2cb98fd367e05f5d43785f7b8719.webp",
+  "assetSha256": "89bb1a8e61b7fd9dee9fb74bd2318ab496ea2cb98fd367e05f5d43785f7b8719",
+  "originalSha256": "1f4a7fa3a42bd2c474058ccd0fc66305d846247d942f9ba1021049cc1c50e2d9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 80090,
+    "format": "webp",
+    "transparent": true
+  }
+}

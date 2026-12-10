@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100466/cfa-item-1004655",
+  "productName": "Cobb Salad · Grilled Nuggets",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/cobb_grillNug_deskV2.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:26.420Z",
+    "referenceSha256": "d9d4c114ad980dc3bd7f856ad2724e02f8690d52cf9f85bccbc66a15b303ee95",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100466/cfa-item-1004655",
+      "name": "Cobb Salad · Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/cobb_grillNug_deskV2.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004655",
+      "name": "Cobb Salad w/ Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Salads%26wraps/cobb_grillNug_deskV2.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: Cobb Salad with grilled nuggets, brown grill marks, lettuce, corn, grape tomatoes, shredded cheese, bacon crumbles and sliced egg. Preserve the official white shallow bowl, paper and small dressing cup. Three-quarter slightly overhead view; bowl occupies 80% width.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/401e621795e78abca22da7f43545d991581ddf472860cf7067e4a083dfe502fa.webp",
+  "assetSha256": "401e621795e78abca22da7f43545d991581ddf472860cf7067e4a083dfe502fa",
+  "originalSha256": "6aa8f1c7f42b6711bf1793f81f2acec7f06db3a747b12458dee0a6b71e1a2043",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 109480,
+    "format": "webp",
+    "transparent": true
+  }
+}

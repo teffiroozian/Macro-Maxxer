@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000231",
+  "productName": "Chick-fil-A® Chicken Sandwich",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Jul19_CFASandwich_desktop800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.612Z",
+    "referenceSha256": "7e0753587f3d1e45617507a23c67e20f1d748f45bb7ffb45bfaad995152d605a",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000231",
+      "name": "Chick-fil-A® Chicken Sandwich",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Jul19_CFASandwich_desktop800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: classic Chick-fil-A chicken sandwich with only breaded chicken filet and two pickle slices on a shiny buttered plain bun, white deli paper under it exactly as reference. Low three-quarter camera, food occupies about 78% width.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d7c06c59bfe2a6d17902ae5646ee487b3ee20c114bc6a2b7889f11bea347c5e4.webp",
+  "assetSha256": "d7c06c59bfe2a6d17902ae5646ee487b3ee20c114bc6a2b7889f11bea347c5e4",
+  "originalSha256": "1c8dca5deb1e2669ff66b34da8b3a782d370d26b09a27ee51634cee2ae6c69cf",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 86846,
+    "format": "webp",
+    "transparent": true
+  }
+}

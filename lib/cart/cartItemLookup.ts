@@ -2,6 +2,7 @@
 // lib/restaurants.ts for the matching getRestaurantData switch) rather than
 // the old hand-authored data/restaurants/chickfila.json, which stays in
 // place temporarily as a fallback/reference until runtime QA is complete.
+import { getLoadedImportedMenu } from "@/lib/restaurantImports/catalog";
 import chickfilaMenu from "@/data/restaurants/chick-fil-a/generated/restaurant.json";
 import { CHIPOTLE_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter";
 import { STARBUCKS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter";
@@ -11,13 +12,8 @@ import {
   resolveChipotleLegacyCartIngredientId,
   resolveChipotleLegacyCartMainItem,
 } from "@/lib/restaurantBuilders/chipotle/legacyCompatibility";
-import habitMenu from "@/data/restaurants/habit.json";
-import { inNOutMenu } from "@/lib/restaurantImports/in-n-out";
 import { MCDONALDS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
-import modMenu from "@/data/restaurants/mod.json";
 import pandaMenu from "@/data/restaurants/panda.json";
-import paneraMenu from "@/data/restaurants/panera.json";
-import subwayMenu from "@/data/restaurants/subway.json";
 import type { CartCustomization, CartItem, CartSelectionOption } from "@/types/cart";
 import type { IngredientItem, ItemImagePresentation, ItemVariant, MenuItem, RestaurantMenu } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -25,6 +21,7 @@ import type { MacroBreakdownEntry, MacroBreakdownNestedKind } from "@/types/macr
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import { resolveEffectiveIngredientNutrition } from "@/lib/ingredientNutrition";
 import { getRestaurantItemImagePresentation } from "@/lib/restaurantPresentation";
+import { halfPortionLabel } from "@/lib/portionLabels";
 
 export type CartDetailMenuItem = MenuItem | IngredientItem;
 
@@ -37,18 +34,15 @@ export type ResolvedCartItemDetail = {
 const restaurantMenusById: Record<string, RestaurantMenu> = {
   chickfila: chickfilaMenu as RestaurantMenu,
   chipotle: CHIPOTLE_GENERATED_RUNTIME_MENU,
-  habit: habitMenu as RestaurantMenu,
   mcdonalds: MCDONALDS_GENERATED_RUNTIME_MENU,
-  "in-n-out": inNOutMenu,
-  mod: modMenu as RestaurantMenu,
   panda: pandaMenu as RestaurantMenu,
-  panera: paneraMenu as RestaurantMenu,
   starbucks: STARBUCKS_GENERATED_RUNTIME_MENU,
-  subway: subwayMenu as RestaurantMenu,
 };
 
+// Imported menus load on demand on the website; the cart store loads the
+// ones its items need and refreshes once they arrive (stores/cartStore.ts).
 export function getCartRestaurantMenu(restaurantId: string): RestaurantMenu | null {
-  return restaurantMenusById[restaurantId] ?? null;
+  return getLoadedImportedMenu(restaurantId) ?? restaurantMenusById[restaurantId] ?? null;
 }
 
 export function getCartItemImagePresentation(
@@ -207,7 +201,7 @@ export function resolveCartItemComboSelections(cartItem: CartItem): ResolvedCart
       // (resolveMenuItemVariantNutrition), so a combo drink/side's full
       // nutrition set (not just calories/protein/carbs/fat) always matches
       // what the menu card showed when it was selected.
-      nutrition: item ? resolveMenuItemVariantNutrition(item as MenuItem, variant ?? undefined) : undefined,
+      nutrition: customization.nutritionSnapshot ?? (item ? resolveMenuItemVariantNutrition(item as MenuItem, variant ?? undefined) : undefined),
     };
   });
 }
@@ -256,7 +250,9 @@ export function resolveCartItemCustomizationCards(cartItem: CartItem): ResolvedC
         const { item } = resolveCartItemDetails(cartItem, customization);
         const name = item?.name ?? customization.ingredientLabel ?? "Ingredient";
         const qualifierLabel =
-          customization.action === "extra"
+          customization.quantity === 0.5 && (customization.action === "remove" || customization.action === "add")
+            ? halfPortionLabel(customization.ingredientId)
+            : customization.action === "extra"
             ? "Extra"
             : customization.action === "light"
               ? "Light"
@@ -277,7 +273,7 @@ export function resolveCartItemCustomizationCards(cartItem: CartItem): ResolvedC
           // variant (falling back to the item's declared default, then its
           // own direct nutrition), instead of a plain item?.nutrition read
           // silently coming back undefined and dropping the card.
-          nutrition: item ? resolveEffectiveIngredientNutrition(item, customization.variantId) : undefined,
+          nutrition: customization.nutritionSnapshot ?? (item ? resolveEffectiveIngredientNutrition(item, customization.variantId) : undefined),
         });
       });
 
@@ -491,6 +487,10 @@ export function resolveCartItemMacroBreakdown(cartItem: CartItem): {
     const addedCards = resolveCartItemCustomizationCards(cartItem).filter((card) => card.sign === "add");
     return { kind: "ingredients", entries: toMacroBreakdownEntries(addedCards) };
   }
+
+  // A nested recipe can change the nutrition of a combo component. Keep its
+  // saved total authoritative instead of recomputing from flat catalog cards.
+  if (cartItem.selection.ordering) return { kind: "items", entries: [] };
 
   const mainItem = resolveCartItemMainItem(cartItem);
   const mainItemCard: ResolvedCartItemCard[] = mainItem

@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28775-iced",
+  "productName": "Iced Dubai Chocolate Matcha",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/DubaiChocolateMatchaTeaLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/28775/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "be8ea69665735f3d9f1cf83ecc5e4ec526f9c6d1f8ec42866410da9a64a283b7",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28775-iced",
+      "name": "Iced Dubai Chocolate Matcha",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/108d640c8b5843c08d4463c2f394de08a157050d6028f76d0a4203e0247dba32.webp",
+  "assetSha256": "108d640c8b5843c08d4463c2f394de08a157050d6028f76d0a4203e0247dba32",
+  "originalSha256": "108d640c8b5843c08d4463c2f394de08a157050d6028f76d0a4203e0247dba32",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 27760,
+    "format": "webp",
+    "transparent": true
+  }
+}

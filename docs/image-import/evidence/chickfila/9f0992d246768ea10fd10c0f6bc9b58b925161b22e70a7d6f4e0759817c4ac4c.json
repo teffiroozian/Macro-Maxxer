@@ -1,0 +1,56 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009675",
+  "productName": "Caramel Iced Coffee",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Caramel_Web_Menu_1200x1200.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.517Z",
+    "referenceSha256": "89ba78be4806d61d64645c331c33cc793786ef9cd26d991ab3d0604870dae3de",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009675",
+      "name": "Caramel Iced Coffee",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Caramel_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100392/cfa-item-1009675",
+      "name": "Iced Coffee · Caramel",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Caramel_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100408/cfa-item-1009675",
+      "name": "Iced Coffee · Caramel",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Ordering_US_Iced_Coffee_Caramel_Web_Menu_1200x1200.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Caramel Iced Coffee. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/9f0992d246768ea10fd10c0f6bc9b58b925161b22e70a7d6f4e0759817c4ac4c.webp",
+  "assetSha256": "9f0992d246768ea10fd10c0f6bc9b58b925161b22e70a7d6f4e0759817c4ac4c",
+  "originalSha256": "aa8a0cf8fc5df5514966d4c778782cbe5ed8a4eb6e11b8fa17cabb237b5a541f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 46386,
+    "format": "webp",
+    "transparent": true
+  }
+}

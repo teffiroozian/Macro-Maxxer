@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-addon-1000029",
+  "productName": "Honey Mustard Sauce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Honey-Mustard_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-04T00:28:42.850Z",
+    "referenceSha256": "0ad7f76f24ba38aae236a34da61366dc813730a2b869e67f1dab4a855e19ac25",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-addon-1000029",
+      "name": "Honey Mustard Sauce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/Sauces/sauces_1ozDesk/Sauce_Honey-Mustard_Desk.png",
+      "batch": "sauces",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create a photorealistic Macro Maxxer Design A cutout of Honey Mustard Sauce. The attached official Chick-fil-A photo controls the composition. Preserve the exact packaging type, sealed or open state, camera angle, orientation, proportions, cap or lid, official logo, colors, and flavor wording. Keep every visible package or serving element where the reference places it. Match the supplied printed label and lettering without inventing text, upscaling small print into new copy, adding a dish or garnish, or showing sauce outside its package unless the official reference does. Use natural soft studio light with restrained highlights and a true transparent surround. Center the complete subject with clear margins and no clipping.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/f2340bbe91bf5d7fa62a706bd395708c59c904da07fdcb899a75913478a766d6.webp",
+  "assetSha256": "f2340bbe91bf5d7fa62a706bd395708c59c904da07fdcb899a75913478a766d6",
+  "originalSha256": "8228056921d60d9f214ccc55adfc4a9e18e513c16a772494b3da249b870f2033",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 60162,
+    "format": "webp",
+    "transparent": true
+  }
+}

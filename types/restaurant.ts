@@ -1,4 +1,4 @@
-import type { RestaurantBuilderConfig } from "@/types/builder";
+import type { RestaurantBuilderConfig, RestaurantExperience } from "@/types/builder";
 import type { IngredientItem, MenuItem, RestaurantAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 
 export type MenuSizeSelectorCapability = { enabled: boolean; defaultValue: string; allowedValues?: string[] };
@@ -9,6 +9,9 @@ export type RestaurantIndexEntry = {
   name: string;
   logo: string;
   cover: string;
+  // Flat cover color for the iOS restaurant page (#RRGGBB), set by the import
+  // pipeline from the restaurant's brand section. Falls back to lib/native/brandColors.ts.
+  coverColor?: string;
   menuFile: string;
   menuSizeSelector?: MenuSizeSelectorCapability;
   // Computed from normalized browse items, never raw records or ranking rows.
@@ -38,6 +41,7 @@ export type RestaurantIndexEntry = {
 // entire menu file for a restaurant
 export type RestaurantData = RestaurantIndexEntry & {
   hasBuildYourOwn: boolean;
+  experience?: RestaurantExperience;
   items: MenuItem[];
   ingredients: IngredientItem[];
   addonGroups: RestaurantAddonGroups;

@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1009683",
+  "productName": "Toasted Marshmallow Syrup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/2025_IHA_Tests_Smores_Marshmallow-Syrup_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.294Z",
+    "referenceSha256": "4b8183cc085271c57c7eebc8c92a099ab63f3eabcf5b2e5187691d25e7e97270",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1009683",
+      "name": "Toasted Marshmallow Syrup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/2025_IHA_Tests_Smores_Marshmallow-Syrup_Desktop_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Toasted Marshmallow Syrup. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/c2f3a1c6192546d02817d0ff77b530041b2375e6795bad4e70dba6998ce02997.webp",
+  "assetSha256": "c2f3a1c6192546d02817d0ff77b530041b2375e6795bad4e70dba6998ce02997",
+  "originalSha256": "da689b8903ef8af782ef0b3160dc1b9e5f0b8dcbef762aec355d289d18d9cb52",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 24954,
+    "format": "webp",
+    "transparent": true
+  }
+}

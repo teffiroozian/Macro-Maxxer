@@ -1,4 +1,5 @@
-import type { RestaurantBuilderConfig } from "@/types/builder";
+import type { RestaurantBuilderConfig, RestaurantExperience } from "@/types/builder";
+import type { OrderingPlan } from "@/types/ordering";
 import type { Nutrition } from "@/types/nutrition";
 
 export type ServingType = "addon" | "breakfast" | "combo" | "dessert" | "drink" | "entree" | "kids" | "shareable" | "side" | "single";
@@ -82,6 +83,7 @@ export type MenuSourceIdentity = {
 // item variants allow for different versions of the same base item, 
 // e.g. 8pc vs 10pc nuggets, small vs medium fries
 export type ItemVariant = {
+  portionScope?: "individual" | "shareable";
   category?: string;
   tags?: string[];
   id: string;
@@ -99,6 +101,25 @@ export type ItemVariant = {
   canonicalItemId?: string;
   // Parent-variant -> ingredient nutrition selected by an official source tag.
   ingredientNutritionContexts?: IngredientNutritionContexts;
+  // A pizza cut into this many slices (from the restaurant's own serving). No slice picker without it.
+  slices?: number;
+  // This version's numbers are worked out, not printed (a specialty pizza on another crust).
+  nutritionEstimated?: boolean;
+  estimateNote?: string;
+};
+
+// When an item's total becomes our estimate: once edited (a specialty pizza sharing a printed total),
+// once one of the listed ingredients is edited, or from a number of toppings up (a custom pizza counting each topping's 1-topping amount).
+export type MenuItemEstimate = {
+  whenEdited?: boolean;
+  // Taking any of these ingredients below their default makes it an estimate (a removal priced from a part whose amount
+  // on the item is not printed; adding a serving is the restaurant's own number and stays exact).
+  whenReducedIds?: string[];
+  // Raising any of these above their default makes it an estimate (an Extra calculated from a part that is itself estimated).
+  whenIncreasedIds?: string[];
+  minToppings?: number;
+  toppingTab?: string;
+  note: string;
 };
 
 // group of extra items that can be added to a menu item
@@ -115,6 +136,7 @@ export type ComboMealChoiceOption = {
   itemId: string;
   orderingOptionId?: string;
   fixedVariantId?: string;
+  assumedCompatibility?: boolean;
   variantIdByMealSize?: Partial<Record<"medium" | "large", string>>;
   // Restricts a parent item to the concrete source variants that may be
   // selected for this meal. The cart still stores both identities.
@@ -251,7 +273,63 @@ export type RestaurantCustomizationRules = {
 };
 
 // represents one menu item
+export type MealPreset = {
+  builderItemId: string;
+  selections: Array<{
+    itemId: string;
+    quantity: number;
+    // Nutrition of the selected portion in this preset's serving context.
+    nutrition: Nutrition;
+  }>;
+};
+
+export type MenuAvailability = { kind: "permanent" | "seasonal" | "promotional" | "regional"; locations?: string[]; endsAt?: string; note?: string };
+export type ImportClassification = {
+  capabilities: Array<"standard" | "variant" | "combo" | "builder">;
+  availability: MenuAvailability;
+  nutrition: "official" | "calculated" | "estimated" | "incomplete";
+};
+
+// Customer-facing source taxonomy; independent of nutrition/ranking classifications.
+export type NavigationCategory = {
+  label: string;
+  order: number;
+  itemOrder?: number;
+  parentLabel?: string;
+  sourceUrl: string;
+  orderEvidence: "source_display_order" | "source_sequence";
+};
+// A bundle (party pack, kit) has no nutrition of its own: its total is the
+// sum of what fills its slots. Slot options reference MenuItem ids from the
+// same restaurant menu, so every number comes from a real menu item.
+//   fixed  – always `quantity` × the one option (nothing to pick)
+//   choice – pick exactly one option (default pre-selected when known)
+//   mix    – pick `quantity` items in any mix (defaults optional)
+//   group  – one pick applies to all `quantity` units (Taco Bell swaps the
+//            whole group: 12 Crunchy Tacos -> 12 Soft Tacos, never a mix)
+//   addon  – optional counters, all starting at 0
+// `variantIds` offers versions of one item (Chalupa Supreme: chicken, steak,
+// beef); each becomes its own pickable entry keyed `itemId::variantId`.
+// exactCalories: unrounded official value, so a bundle total rounds once.
+export type BundleSlotOption = { itemId: string; variantId?: string; variantIds?: string[]; exactCalories?: number; exactCaloriesByVariantId?: Record<string, number> };
+export type BundleSlot = {
+  id: string;
+  label: string;
+  kind: "fixed" | "choice" | "group" | "mix" | "addon";
+  quantity?: number;
+  options: BundleSlotOption[];
+  // choice/group: one id; mix: item ids repeated per unit. Absent = no default.
+  defaultItemIds?: string[];
+  maxPerOption?: number;
+};
+export type BundleConfig = { slots: BundleSlot[] };
+
 export type MenuItem = {
+  bundle?: BundleConfig;
+  estimate?: MenuItemEstimate;
+  portionScope?: "individual" | "shareable";
+  navigationCategories?: NavigationCategory[];
+  importClassification?: ImportClassification;
   // One primary organization; tags carry cross-category classifications.
   category?: string;
   tags?: string[];
@@ -264,6 +342,8 @@ export type MenuItem = {
   categories: string[];
   servingType: ServingType;
   // explicit combo data for items that can be configured as combo meals.
+  orderingPlan?: OrderingPlan;
+  additionalOrderingPlans?: OrderingPlan[];
   comboConfig?: ComboMealConfig;
   comboConfigByVariantId?: Record<string, ComboMealConfig>;
   // Source ordering identity carried by resolved combo-only clones. It is
@@ -282,8 +362,11 @@ export type MenuItem = {
   rankingNutrition?: Nutrition;
   source?: MenuSourceIdentity;
 
+  mealPreset?: MealPreset;
   ingredientRef?: string;
   ingredients?: string[];
+  // Default ingredients for one version (a Chicken version includes chicken, not beef). Falls back to `ingredients`.
+  ingredientsByVariantId?: Record<string, string[]>;
   // Default components that are part of the product's composition but are
   // informational only in customization (for example, the fixed chicken
   // filet in a sandwich). They appear in Included and contribute no delta
@@ -349,6 +432,8 @@ export type IngredientItemBase = {
   contextualNutritionUnits?: IngredientRelationshipNutrition[];
 
   maxQuantity: number;
+  // The restaurant does not let it go below this (e.g. a burger's patty: 1, no None).
+  minQuantity?: number;
   defaultOrder: number;
 
   source?: MenuSourceIdentity;
@@ -404,10 +489,13 @@ export type IngredientItem =
 
 // Menu JSON files contain restaurant menu content only; identity/metadata lives in data/restaurants/index.json.
 export type RestaurantMenu = {
+  experience?: RestaurantExperience;
   hasBuildYourOwn?: boolean;
   items: MenuItem[];
   ingredients?: IngredientItem[];
   addonGroups?: RestaurantAddonGroups;
   customizationRules?: RestaurantCustomizationRules;
   builderConfig?: RestaurantBuilderConfig;
+  // The restaurant's own section order, written by the import engine from its config.
+  categoryOrder?: string[];
 };

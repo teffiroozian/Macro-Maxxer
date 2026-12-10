@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100360",
+  "productName": "Grilled Nuggets",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledNuggets_8ct_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.370Z",
+    "referenceSha256": "f22ca7a0e60e3fc677e2a395f422d7fb4c7aceb6d6db426fe4954e9c53f9e7a4",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100360",
+      "name": "Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledNuggets_8ct_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100360/cfa-item-1004667",
+      "name": "Grilled Nuggets · 8 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/grilledNuggets_8ct_PDP_Desk.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Eight distinct grilled chicken nugget pieces on white deli paper, separated sufficiently to count. Arrange three in back row, three in middle row, two in front row = EIGHT pieces. Match official grill-marked pale golden chicken appearance. Square studio food cutout.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/7342c760cb2843d37079f44511b9b799501df8b24554cc43d5597cac892ebd99.webp",
+  "assetSha256": "7342c760cb2843d37079f44511b9b799501df8b24554cc43d5597cac892ebd99",
+  "originalSha256": "7ee4eda7e7fd55b2dde02dc95ed08816cd587746ab73c99862ec7bc6b3bc031e",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 104466,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "Macro Maxxer Food Photography",
+  "referenceAsset": "/restaurants/cava/imported/69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793.webp",
+  "referenceSha256": "69fddd002f02a8262e4e03ce14dcd25f21c6619349b796a491433a12de0d6793",
+  "framing": "Square, centered, full container visible with clear margins. Slightly overhead three-quarter angle with front wall visible when appropriate.",
+  "lighting": "Bright warm soft studio light from the upper left with natural food texture.",
+  "background": "True transparent alpha with a soft translucent contact shadow that fades to clear.",
+  "fidelity": "Use the actual product container and recipe. Preserve recognizable ingredient forms, proportions, and grouping where supported by evidence. The generated style reference supplies lighting and framing only.",
+  "delivery": "768 × 768 WebP with alpha for staging."
+}

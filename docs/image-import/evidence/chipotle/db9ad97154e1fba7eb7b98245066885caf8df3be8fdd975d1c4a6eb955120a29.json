@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2884",
+  "productName": "Poppi Strawberry Lemon",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2884-poppi-strawberry-lemon/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "64663759ac42fb49eab8b9a3369cff6ace9f3d2d5de0c5ad1bbc215009d7c9b2",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2884",
+      "name": "Poppi Strawberry Lemon",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A commercial drink thumbnail for Chipotle Poppi Strawberry Lemon. Image 1 is the exact official ordering reference for specific product, recognizable commercial packaging, label spelling, color, geometry, angle and fill. Image 2 is the approved Macro Maxxer beverage style for lighting, framing and alpha only. One short bright deep pink-magenta soda can with silver top, vertical lowercase white 'poppi' and its recognizable chartreuse fruit graphic with red seeds from the reference. Follow current linked strawberry lemon can, including accurate colors and proportions for clear recognition. Create an original product studio photo with the front carefully aligned to camera, a subtle new light direction and centered upright square framing. Keep the container fully visible with soft even studio light, subtle short grounding shadow and clean natural textures. Match key readable branding and packaging colors, keep tiny label details understated and avoid invented text blocks. Object occupies 76–82 percent vertical height. Actual clean transparent background including well-defined bottle edge and true-to-glass highlights, clear canvas margins, no backdrop, reflected floor, white fringe, floating droplets, extraneous text or stray pixels.",
+  "notes": [
+    "The exact ordering reference guided packaging, package color, label and beverage identity. Small label text and regional packaging can vary."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/db9ad97154e1fba7eb7b98245066885caf8df3be8fdd975d1c4a6eb955120a29.webp",
+  "assetSha256": "db9ad97154e1fba7eb7b98245066885caf8df3be8fdd975d1c4a6eb955120a29",
+  "originalSha256": "db9ad97154e1fba7eb7b98245066885caf8df3be8fdd975d1c4a6eb955120a29",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 40796,
+    "format": "webp",
+    "transparent": true
+  }
+}

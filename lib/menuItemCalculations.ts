@@ -15,7 +15,8 @@ export function normalizeCategory(category: string) {
 // internal relationship (combo side/drink options, ingredient lookups, cart
 // items) should keep using the unfiltered list.
 export function isStandaloneMenuItem(item: MenuItem) {
-  return item.sourceOnly !== true;
+  const end = item.importClassification?.availability.endsAt;
+  return item.sourceOnly !== true && (!end || Date.parse(end) > Date.now());
 }
 
 export function compareByDefaultOrder(left: MenuItem, right: MenuItem) {

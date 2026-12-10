@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100479/cfa-item-1007236",
+  "productName": "Spicy Southwest Salad · Grilled Filet (Warm)",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_SSW_grill_desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:28.001Z",
+    "referenceSha256": "8b3661920f99e3fbc739d9a80b7da3c042547bcf9d5e7380c6939d116ba353ac",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100479/cfa-item-1007236",
+      "name": "Spicy Southwest Salad · Grilled Filet (Warm)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_SSW_grill_desk.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007236",
+      "name": "Spicy Southwest Salad w/ Grilled Filet (Warm)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Salads/Menu%20Item/Jun2020_SSW_grill_desk.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Spicy Southwest Salad — Grilled Filet (Warm). Warm grilled chicken breast with dark parallel grill marks, cut across the breast but retain the coherent filet arrangement shown in official reference. Match its distinctive presentation rather than using loose cold chicken strips. Preserve exact salad base ingredients, amount and bowl from official reference; no new toppings, no extra garnish or utensils. Preserve same restrained lighting and framing as approved parent image.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d8dee546a763616023ede0500f8fa6d7dcb43b7ed9f0e3906f2b414e7c074a68.webp",
+  "assetSha256": "d8dee546a763616023ede0500f8fa6d7dcb43b7ed9f0e3906f2b414e7c074a68",
+  "originalSha256": "7b5d314c520a5c08cec349ce8ba58f363925c8c3d431e5685eebbd3700502aba",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 95194,
+    "format": "webp",
+    "transparent": true
+  }
+}

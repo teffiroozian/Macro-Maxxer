@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100444/cfa-item-1004057",
+  "productName": "Chocolate Chunk Cookie · 6 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/ccCookieBag_6pk_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.355Z",
+    "referenceSha256": "bd7397cc2bec3f1a70dff930962b89a3174e17c2783dd152e5ec58cbf858879f",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100444/cfa-item-1004057",
+      "name": "Chocolate Chunk Cookie · 6 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/ccCookieBag_6pk_Desk.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004057",
+      "name": "6 pack Chocolate Chunk Cookie",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/ccCookieBag_6pk_Desk.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. SIX-COUNT Chocolate Chunk Cookies in the official upright sealed white Chick-fil-A paper cookie bag with red logo, subtle gray pattern, small transparent window revealing the stacked cookies inside. Preserve exact bag silhouette, window position, key branding and printed design from image1. Do not unpack into six loose cookies, do not add a plate, no invented label or extra bag. Entire bag including top seal visible.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/d2ce21776286450102616b6a2636b8fa7dbc769d175332e514adabc215cf0350.webp",
+  "assetSha256": "d2ce21776286450102616b6a2636b8fa7dbc769d175332e514adabc215cf0350",
+  "originalSha256": "282820c0b3672cc0e74995791aa4a8f01e6ab2fe527b9062f10abde758070839",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 91444,
+    "format": "webp",
+    "transparent": true
+  }
+}

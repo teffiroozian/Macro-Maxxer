@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1009747",
+  "productName": "Classic Syrup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_21_Maple-Syrup_ingredient_OH_0956_WebOrdering_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.115Z",
+    "referenceSha256": "5b9e5ac040c636f02ac20fcbd938d3683f800168a1b0edef1e8315acb9ad24ed",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1009747",
+      "name": "Classic Syrup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_21_Maple-Syrup_ingredient_OH_0956_WebOrdering_Desktop_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Classic Syrup. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/4a7b8531986ddeae8784a7f8077bc1b8f6614bd4ed084ae902db6f52357f612b.webp",
+  "assetSha256": "4a7b8531986ddeae8784a7f8077bc1b8f6614bd4ed084ae902db6f52357f612b",
+  "originalSha256": "41775fa822895674d917d184c2ee0717ec2cb3688157a6f52a8233b1764f43f0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 63464,
+    "format": "webp",
+    "transparent": true
+  }
+}

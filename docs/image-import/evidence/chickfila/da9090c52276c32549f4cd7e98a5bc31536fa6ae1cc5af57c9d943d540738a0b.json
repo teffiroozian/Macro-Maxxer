@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1009679",
+  "productName": "Caramel Syrup",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_IcedCoffeeTest_Sauce_Caramel_.com_Menu_2x_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.265Z",
+    "referenceSha256": "9ac913f8fd49371b4805ca6f42a5d51484428051ab4209ea044de99b5d9614f3",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1009679",
+      "name": "Caramel Syrup",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_IcedCoffeeTest_Sauce_Caramel_.com_Menu_2x_800x800.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Caramel Syrup. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/da9090c52276c32549f4cd7e98a5bc31536fa6ae1cc5af57c9d943d540738a0b.webp",
+  "assetSha256": "da9090c52276c32549f4cd7e98a5bc31536fa6ae1cc5af57c9d943d540738a0b",
+  "originalSha256": "d1a3a1323d09f4b05612d6661143117897bdb2398d596837296d345052d994ed",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 26778,
+    "format": "webp",
+    "transparent": true
+  }
+}

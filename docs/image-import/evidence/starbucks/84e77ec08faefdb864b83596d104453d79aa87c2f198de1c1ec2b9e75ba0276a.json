@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-41000-iced",
+  "productName": "Island Colada Drink",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/41000/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "9e5e42d6de695cd9143ab53cf3609bfa802c9462d725848e85f20030d072690f",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-41000-iced",
+      "name": "Island Colada Drink",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-41001-iced",
+      "name": "Island Colada Energy Drink",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Shares the starbucks-41000-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; product absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/84e77ec08faefdb864b83596d104453d79aa87c2f198de1c1ec2b9e75ba0276a.webp",
+  "assetSha256": "84e77ec08faefdb864b83596d104453d79aa87c2f198de1c1ec2b9e75ba0276a",
+  "originalSha256": "84e77ec08faefdb864b83596d104453d79aa87c2f198de1c1ec2b9e75ba0276a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 30150,
+    "format": "webp",
+    "transparent": true
+  }
+}

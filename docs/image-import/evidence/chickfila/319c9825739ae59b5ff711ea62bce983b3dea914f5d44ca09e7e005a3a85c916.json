@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009739",
+  "productName": "Chicken & Waffles Sandwich w/ Grilled Filet",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_12_CW-GrilledCFA-filet_0608_WebOrdering_Desktop_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.120Z",
+    "referenceSha256": "49da81e46ac931d2a322d1b1a5c979ba83a08a4d7737e96e6dad8c7d6335bc06",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009739",
+      "name": "Chicken & Waffles Sandwich w/ Grilled Filet",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Entrees/Menu+Item/250804_CFA_CW-TEST_12_CW-GrilledCFA-filet_0608_WebOrdering_Desktop_800x800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Chicken & Waffles Sandwich w/ Grilled Filet. Grilled chicken-and-waffles lunch sandwich: grill-marked chicken between two round golden waffles, exact visible fillings, no invented breakfast egg or bacon.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/319c9825739ae59b5ff711ea62bce983b3dea914f5d44ca09e7e005a3a85c916.webp",
+  "assetSha256": "319c9825739ae59b5ff711ea62bce983b3dea914f5d44ca09e7e005a3a85c916",
+  "originalSha256": "ee9acea537fc9b481b2424dd1851f69f73a4020cc25171970163d1041de7dc5b",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 78840,
+    "format": "webp",
+    "transparent": true
+  }
+}

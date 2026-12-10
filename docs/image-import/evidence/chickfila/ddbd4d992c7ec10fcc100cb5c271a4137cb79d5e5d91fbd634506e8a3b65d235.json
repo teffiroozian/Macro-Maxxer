@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1005312",
+  "productName": "Egg White Grill",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/EggWhiteGrill_Muffin-800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.233Z",
+    "referenceSha256": "c6e42e01cacb912f2ec096707996905981a22a0b2ea0062e3c492817aec8ab4d",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1005312",
+      "name": "Egg White Grill",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Breakfast/Menu%20Item/EggWhiteGrill_Muffin-800x800.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: background-extraction. Image 1 is the finished Egg White Grill food artwork. Remove ALL the pale luminous cloud, rectangular haze and broad background shadow surrounding it. Keep ONLY the physical sandwich and its real white deli paper with clean accurate edges and true transparent alpha outside. Preserve food, egg-white color, grilled chicken, American cheese, English muffin, camera angle, textures, composition and lighting exactly. No new food, no white fringe, no glow. At most a very small neutral translucent contact shadow directly under paper, otherwise empty clear alpha. Do not recreate or replace sandwich.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/ddbd4d992c7ec10fcc100cb5c271a4137cb79d5e5d91fbd634506e8a3b65d235.webp",
+  "assetSha256": "ddbd4d992c7ec10fcc100cb5c271a4137cb79d5e5d91fbd634506e8a3b65d235",
+  "originalSha256": "599317859fcdb3083127bc4f9b4d82996bd8058863ccfad528a63f5224f18d5a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 79702,
+    "format": "webp",
+    "transparent": true
+  }
+}

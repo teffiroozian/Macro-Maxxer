@@ -1,0 +1,131 @@
+{
+  "_note": "Restaurant identification marks only. Logo usage is tracked separately from product photography permissions and is pending legal review before publication. logo.svg is the unmodified source mark centered on a square white tile; logo-source.svg is the mark as retrieved.",
+  "logos": {
+    "cava": {
+      "path": "/restaurants/cava/brand/logo.svg",
+      "sourcePath": "/restaurants/cava/brand/logo-source.svg",
+      "sourceUrl": "https://cava.com/",
+      "sourceLocator": "Inline SVG in the site header home link (fill set to black, inline style removed)",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "in-n-out": {
+      "path": "/restaurants/in-n-out/brand/logo.svg",
+      "sourcePath": "/restaurants/in-n-out/brand/logo-source.svg",
+      "sourceUrl": "https://www.in-n-out.com/ResourcePackages/INNOUT/content/images/logo-2021.svg?package=INNOUT",
+      "sourceLocator": "Site header logo on https://www.in-n-out.com/",
+      "retrievedAt": "2026-12-01",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "tacobell": {
+      "path": "/restaurants/tacobell/brand/logo.svg",
+      "sourcePath": "/restaurants/tacobell/brand/logo-source.svg",
+      "sourceUrl": "https://www.tacobell.com/",
+      "sourceLocator": "Inline SVG sprite symbol #icon-tb-mobile-logo used by the site header home link",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "wendys": {
+      "path": "/restaurants/wendys/brand/logo.svg",
+      "sourcePath": "/restaurants/wendys/brand/logo-source.svg",
+      "sourceUrl": "https://order.wendys.com/us/en/national/menu",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
+      "retrievedAt": "2026-12-03",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "bk": {
+      "path": "/restaurants/bk/brand/logo.svg",
+      "sourcePath": "/restaurants/bk/brand/logo-source.svg",
+      "sourceUrl": "https://www.bk.com/",
+      "sourceLocator": "Inline SVG in the site header home link (aria-label \"Burger King Logo. Navigate to Home\"), class and style removed",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "canes": {
+      "path": "/restaurants/canes/brand/logo.svg",
+      "sourcePath": "/restaurants/canes/brand/logo-source.png",
+      "sourceUrl": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+      "sourceLocator": "Site header logo image (\"Raising Cane's Logo\") on https://www.raisingcanes.com/home/, 1000 × 1000 PNG with alpha",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "fiveguys": {
+      "path": "/restaurants/fiveguys/brand/logo.svg",
+      "sourcePath": "/restaurants/fiveguys/brand/logo-source.svg",
+      "sourceUrl": "https://www.fiveguys.com/wp-content/uploads/2024/11/logo-five-guys-square.svg",
+      "sourceLocator": "Square logo linked from the fiveguys.com page head (logo-five-guys-square.svg, 140 × 140 red tile with the white wordmark)",
+      "retrievedAt": "2026-12-06",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "dominos": {
+      "path": "/restaurants/dominos/brand/logo.svg",
+      "sourcePath": "/restaurants/dominos/brand/logo-source.svg",
+      "sourceUrl": "https://www.dominos.com/cms/assets/9ebd918e-98d6-40b8-b023-a9c5f242f99d",
+      "sourceLocator": "Image in the site header home link (\"Domino's logo link, home or home page\") on https://www.dominos.com/; SVG served as image/svg+xml, last modified 9 Sep 2026",
+      "retrievedAt": "2026-12-07",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "panda-express": {
+      "path": "/restaurants/panda-express/brand/logo.svg",
+      "sourcePath": "/restaurants/panda-express/brand/logo-source.svg",
+      "sourceUrl": "https://www.pandaexpress.com/assets/images/logo_drupal.svg",
+      "sourceLocator": "Header logo on Panda's ordering site (img.logo, alt \"Panda Express Chinese Kitchen\", data-cy=header-panda-icon), served as image/svg+xml",
+      "retrievedAt": "2026-12-07",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "subway": {
+      "path": "/restaurants/subway/brand/logo.svg",
+      "sourcePath": "/restaurants/subway/brand/logo-source.png",
+      "sourceUrl": "https://www.subway.com/en-us",
+      "sourceLocator": "Header wordmark on the subway.com home page (img alt 'subway logo', /en-us/media_118b07f773130fd94df02a1e88280b3985d3bad7c.png, 480 × 96 PNG). subway.com refuses plain HTTP clients, so the file was saved through the Claude app's browser pane as logo-source.png.",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "habit": {
+      "path": "/restaurants/habit/brand/logo.svg",
+      "sourcePath": "/restaurants/habit/brand/logo-source.svg",
+      "sourceUrl": "https://www.habitburger.com/dbcwp/wp-content/themes/habitburger/images/habit-logo-2025.svg",
+      "sourceLocator": "Header logo on habitburger.com (img alt 'Habit Burger & Grill', habit-logo-2025.svg, 360 × 188 SVG)",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "mod": {
+      "path": "/restaurants/mod/brand/logo.svg",
+      "sourcePath": "/restaurants/mod/brand/logo-source.svg",
+      "sourceUrl": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+      "sourceLocator": "Header logo on modpizza.com (mod_logo_v4.svg, 201 × 36 SVG: red shield and MOD PIZZA wordmark)",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "panera": {
+      "path": "/restaurants/panera/brand/logo.svg",
+      "sourcePath": "/restaurants/panera/brand/logo-source.svg",
+      "sourceUrl": "https://www.panerabread.com/en-us/home.html",
+      "sourceLocator": "Header logo on panerabread.com (panera-bread-logo-no-mother-bread.svg, inline in the site header); saved by hand from the page because the site blocks scripted downloads",
+      "retrievedAt": "2026-12-08",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    },
+    "sweetgreen": {
+      "path": "/restaurants/sweetgreen/brand/logo.svg",
+      "sourcePath": "/restaurants/sweetgreen/brand/logo-source.svg",
+      "sourceUrl": "https://www.sweetgreen.com/menu",
+      "sourceLocator": "Header wordmark on sweetgreen.com (inline SVG in a.branding, 'link to sweetgreen homepage'); saved from the page with the site's own .branding color (#00473c, screen.css) set as its fill, since the SVG itself takes currentColor",
+      "retrievedAt": "2026-12-09",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
+    }
+  }
+}

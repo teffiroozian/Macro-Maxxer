@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-203841/mcd-item-203838",
+  "productName": "Spicy Chicken McNuggets® — 40 piece",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/t-spicy-chicken-mcnuggets-40pc?fmt=png-alpha&wid=768&hei=768",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/spicy-chicken-mcnuggets-40-piece.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "25680470ca578685564500b364bb437e14afa931e151af9fc56e824e500b718d",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-203841/mcd-item-203838",
+      "name": "Spicy Chicken McNuggets® · 40 piece",
+      "batch": "chicken-sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE photorealistic Macro Maxxer Design A menu cutout of Spicy Chicken McNuggets — 40 piece. Image 1 is the official exact product reference: preserve camera angle, perspective, food arrangement, stacking, natural overlap, silhouette, recipe, portions and any original holder, wrapper, packaging and sauce placement. Never reorganize a pile into rows or expose every piece by changing the serving setup. Image 2 supplies photographic treatment ONLY: bright warm soft studio light from upper left, realistic restrained food texture, natural highlights. Do not copy its bowl, ingredients or overhead perspective. Square canvas, entire food and any holder visible, centered with generous 10 percent clear margins. True transparent alpha surround, soft subtle translucent grounding shadow fading to clear. Do not reproduce MARKETING TEXT of any kind: remove high-protein labels, protein gram claims, nutrition badges, calorie counts, prices, offers, advertising captions or callouts, including claims on packaging. No yellow badges or blank badge shapes. Preserve recognizable brand marks and product-identifying package details without promotional or nutrition-claim copy. Do not reproduce black border bars, whitespace panels, image borders or backgrounds from the reference. No invented props, text, extra food, plates or garnish. Preserve the official FORTY-piece wide arrangement of WHOLE orange-red spicy nuggets with natural overlaps and several original small vertical stacks. No split, cut or bitten nuggets and no exposed white meat: the official 40-piece reference has all nuggets intact. Keep all FIVE sauce bowls in their exact original positions: orange at rear left, white at front left, red at front center, red near middle right and white at rear right. Match the reference without rows, invented bowls or a new serving setup.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-chicken-sides/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/b34e24fe8db266c8d615a19832b3df868097267039822a5a2a9e949b979ebecb.webp",
+  "assetSha256": "b34e24fe8db266c8d615a19832b3df868097267039822a5a2a9e949b979ebecb",
+  "originalSha256": "653bdfd5d52f45407125636ac960e3e7163dd5228e8e784f5e59c6e9c99fb5de",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 95444,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100360/cfa-item-1004668",
+  "productName": "Grilled Nuggets · 12 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0041_%5BFeed%5D_0001s_0001_Entrees_Grilled-Nuggets_12ct.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:23.481Z",
+    "referenceSha256": "cf8aa916c57ed75022c207b2aac7fb33296ed8a513d39824f1cb3d4efbae1a46",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100360/cfa-item-1004668",
+      "name": "Grilled Nuggets · 12 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0041_%5BFeed%5D_0001s_0001_Entrees_Grilled-Nuggets_12ct.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1004668",
+      "name": "12 ct Grilled Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0041_%5BFeed%5D_0001s_0001_Entrees_Grilled-Nuggets_12ct.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Regenerate the supplied OFFICIAL menu photo as a polished photorealistic Macro Maxxer Design A transparent cutout. Image 1 is the authoritative composition reference. LOCK its camera angle, perspective, food positions, natural overlaps, silhouette, plate/tray/paper type, packaging, sauce containers and relative proportions. Keep the same setup recognizable immediately. Improve photographic texture and lighting only. Do not rearrange into a grid, do not switch to overhead, do not flatten or separate pieces to count them. Preserve the advertised serving with natural occlusion as in the reference; composition fidelity takes priority over exposing every piece. Transparent surround, no halo, no scenery, no added objects, full subject uncropped.\nSubject-specific invariants: Twelve grilled nuggets in the SAME compact overlapping mound on the narrow diagonal white rectangular plate with folded paper beneath; preserve the TWO stacked sealed sauce tubs at the back right exactly as shown. Do not omit sauces or replace plate with paper.",
+  "notes": [
+    "Compared beside official reference on light and dark backgrounds: camera angle, serving arrangement, holder and packaging restored."
+  ],
+  "assetPath": "/restaurants/chickfila/imported/35176affe738cc32899e97250d0d45be54270936cf563940e1076384b8904d44.webp",
+  "assetSha256": "35176affe738cc32899e97250d0d45be54270936cf563940e1076384b8904d44",
+  "originalSha256": "af4982bdf64fad697f3740e03ac9b0dc7ea0c099b03eac06ff9b1a087f583524",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 94828,
+    "format": "webp",
+    "transparent": true
+  }
+}

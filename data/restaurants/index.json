@@ -24,15 +24,6 @@
     "lastUpdated": "2026-08-31"
   },
   {
-    "id": "panera",
-    "name": "Panera Bread",
-    "logo": "/restaurants/panera/logo.jpeg",
-    "cover": "/restaurants/panera/cover.jpeg",
-    "menuFile": "panera.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
-  },
-  {
     "id": "mcdonalds",
     "name": "McDonald's",
     "logo": "/restaurants/mcdonalds/logo.png",
@@ -64,41 +55,5 @@
         "Venti"
       ]
     }
-  },
-  {
-    "id": "habit",
-    "name": "The Habit Burger Grill",
-    "logo": "/restaurants/habitburger/logo.jpeg",
-    "cover": "/restaurants/habitburger/cover.jpg",
-    "menuFile": "habit.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
-  },
-  {
-    "id": "panda",
-    "name": "Panda Express",
-    "logo": "/restaurants/pandaexpress/logo.jpeg",
-    "cover": "/restaurants/pandaexpress/cover.jpg",
-    "menuFile": "panda.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
-  },
-  {
-    "id": "mod",
-    "name": "MOD Pizza",
-    "logo": "/restaurants/modpizza/logo.jpeg",
-    "cover": "/restaurants/modpizza/cover.webp",
-    "menuFile": "mod.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
-  },
-  {
-    "id": "subway",
-    "name": "Subway",
-    "logo": "/restaurants/subway/logo.png",
-    "cover": "/restaurants/subway/cover.jpg",
-    "menuFile": "subway.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
   }
 ]

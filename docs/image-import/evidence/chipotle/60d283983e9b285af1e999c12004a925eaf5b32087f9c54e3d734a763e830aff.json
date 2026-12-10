@@ -1,0 +1,40 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-meal-2991ff70-3dfb-47af-84e0-cbe547e5395f",
+  "productName": "High Protein Taco",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/2991ff70-3dfb-47af-84e0-cbe547e5395f/da217cc8-49a0-49d1-8449-5f61ee28a66f.jpg",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "1de1356bd6c79f9aca46753721352373e583ac1125d96a9fb58175e31c93442c",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-meal-2991ff70-3dfb-47af-84e0-cbe547e5395f",
+      "name": "High Protein Taco",
+      "batch": "samples",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A menu photograph of the Chipotle High Protein Taco, a single soft folded flour taco cradled by a small crinkle of aluminum foil, open side facing camera, showing grilled chicken, sautéed peppers and onions, fresh tomato salsa, shredded cheese and romaine lettuce. Recipe verified from the exact menu entry. No black beans, rice, guacamole, extra taco, napkin or props. Use image 1 for preparation, foil packaging and relative ingredient portions and image 2 only for Design A lighting, square framing and subtle soft ground-contact shadow. Slightly elevated near three-quarter camera to show the open end, complete silhouette, centered with all sides 10% clear. Authentic food forms and soft broad highlights, no over-sharpening, fake droplets, overly porous texture or excessive shine. Genuine clean transparent background, no floor, text, halos or stray pixels.",
+  "notes": [],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/60d283983e9b285af1e999c12004a925eaf5b32087f9c54e3d734a763e830aff.webp",
+  "assetSha256": "60d283983e9b285af1e999c12004a925eaf5b32087f9c54e3d734a763e830aff",
+  "originalSha256": "60d283983e9b285af1e999c12004a925eaf5b32087f9c54e3d734a763e830aff",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 98120,
+    "format": "webp",
+    "transparent": true
+  }
+}

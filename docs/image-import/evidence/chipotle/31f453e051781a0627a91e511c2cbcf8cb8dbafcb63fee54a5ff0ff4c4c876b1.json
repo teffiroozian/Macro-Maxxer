@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-1009",
+  "productName": "Side of Guacamole",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1009-guacamole/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "7c0e3fcdd213014ce1c949882d7355be32c2cd592d4bf89f034c962d73f13dfb",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-1009",
+      "name": "Side of Guacamole",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "The official ordering images show the same cup form and food at different display scales. Used the matching artwork with the regular portion framed smaller than the large portion."
+  ],
+  "kind": "resized_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/31f453e051781a0627a91e511c2cbcf8cb8dbafcb63fee54a5ff0ff4c4c876b1.webp",
+  "assetSha256": "31f453e051781a0627a91e511c2cbcf8cb8dbafcb63fee54a5ff0ff4c4c876b1",
+  "originalSha256": "43c93a4168692b9cb8a3f369e6c5b1b44981af2ad27248dfe823bf263d66d3e3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 27578,
+    "format": "webp",
+    "transparent": true
+  }
+}

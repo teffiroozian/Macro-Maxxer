@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100357/cfa-item-1000162",
+  "productName": "Chick-fil-A® Nuggets · 12 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_12ct_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T01:16:26.760Z",
+    "referenceSha256": "87a3300d95aca7e3828ea369c2f4d3ee9cd289244aad8161fd1462dcb9517e50",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100357/cfa-item-1000162",
+      "name": "Chick-fil-A® Nuggets · 12 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_12ct_Desk.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000162",
+      "name": "12 ct Chick-fil-A® Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/nuggets_12ct_Desk.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one original Macro Maxxer Design A photorealistic Chick-fil-A menu thumbnail, not a collage. Image 1 is the official exact product appearance and presentation reference. Image 2 is the approved Design A reference for soft warm upper-left studio light, realistic restrained texture, centered square framing and true transparent alpha only; do not copy its food or container. Faithfully preserve image 1's food identity, proportions, packaging, holder or absence of holder. Entire subject visible, generous clear margins, no added props, no captions, no backdrop or floor, no fake condensation, no exaggerated grain or glossy food. A short subtle translucent grounding shadow fading to clear. Crisp natural edges without white fringe. Subject: exactly TWELVE separate irregular bite-size breaded chicken nuggets on a small sheet of white deli paper, no bowl or box. Clearly countable twelve pieces in a loose low cluster, no hidden pieces. Three-quarter view slightly elevated; spread occupies 78% width. Correct thin rough golden coating, not smooth processed nugget shapes.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/91dfb1e754f0f692b0d4b7b336e7046924660691fe4cb36163f3a123f0735b98.webp",
+  "assetSha256": "91dfb1e754f0f692b0d4b7b336e7046924660691fe4cb36163f3a123f0735b98",
+  "originalSha256": "5c81d7c84e3e247ccc0ba1b4cc9352bb869f2396b493cf6b1620ee09df8b0f20",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 83144,
+    "format": "webp",
+    "transparent": true
+  }
+}

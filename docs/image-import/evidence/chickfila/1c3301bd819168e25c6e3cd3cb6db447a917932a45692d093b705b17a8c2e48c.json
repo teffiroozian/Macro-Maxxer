@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100352/cfa-item-1003019",
+  "productName": "Spicy Deluxe Sandwich · American",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T19:08:26.268Z",
+    "referenceSha256": "2afa43ea97baba23c78c7c7537be6264a102a527e8d2844b0c5c57527dee3a41",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100352/cfa-item-1003019",
+      "name": "Spicy Deluxe Sandwich · American",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+      "batch": "variations",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1003019",
+      "name": "Spicy Deluxe Sandwich w/ American",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Entree/Entree%20Desktop/_0003s_0007_Final__0053_CFA_PDP_Spicy-Deluxe-Sandwich_1085.png",
+      "batch": "variations",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A product-variation image, square food catalog asset with true transparent alpha background. Image 1 is the official variation reference for its real food, protein presentation, bowl/paper/holder and arrangement. Image 2 is our approved generated main product, supplying consistent food-photo style, soft warm upper-left studio lighting, natural texture, overall product identity and framing. Keep entire food and holder visible centered with generous 10% clear margins, short subtle neutral translucent contact shadow only below food/paper. No glow, halo, fog, backdrop, floor, caption, white fringe or fake moisture. Do not add unrelated ingredients from other dishes. Preserve authentic supporting paper/bowl/container where shown. Spicy Deluxe Sandwich — American. One smooth saturated yellow-orange American cheese slice. Preserve all other approved main product layers, bread, filet, lettuce, tomato, pickles and bacon where the parent actually has them. Reddish spicy breaded filet, plain shiny bun. Official restaurant references sometimes reuse a default cheese picture; explicit requested cheese identity takes precedence, change that layer accurately.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1c3301bd819168e25c6e3cd3cb6db447a917932a45692d093b705b17a8c2e48c.webp",
+  "assetSha256": "1c3301bd819168e25c6e3cd3cb6db447a917932a45692d093b705b17a8c2e48c",
+  "originalSha256": "62b74eb5b42f4555abb0f7903e49b142e551db4d29a7773a2b23ea8486713bb9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 69208,
+    "format": "webp",
+    "transparent": true
+  }
+}

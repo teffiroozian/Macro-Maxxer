@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5413",
+  "productName": "Side of Cilantro Lime Sauce",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5413-side-of-cilantro-lime-sauce/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ecb4235cdba263ddf55b617e87b98ca5c18a25f71aed0ec65c83530cb134e876",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5413",
+      "name": "Side of Cilantro Lime Sauce",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "The official ordering images show the same cup form and food at different display scales. Used the matching artwork with the regular portion framed smaller than the large portion."
+  ],
+  "kind": "resized_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/1d2a80c62122499fd0ae970b3f079ac6988c9e40d50a00d493c9e533c50223f9.webp",
+  "assetSha256": "1d2a80c62122499fd0ae970b3f079ac6988c9e40d50a00d493c9e533c50223f9",
+  "originalSha256": "e5ed5e20d7ec2d876b0aee3bd132c3b31e29c288870d947ed1e74ba84b3975a2",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 18050,
+    "format": "webp",
+    "transparent": true
+  }
+}

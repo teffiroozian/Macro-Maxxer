@@ -1,0 +1,49 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2012",
+  "productName": "22 fl oz Tractor Organic Mandarin Agua Fresca",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-mandarin-agua-fresca/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "bb2306f74a36b46da2742509d5db6324c95d36a9a928feb2757214b185e90aa5",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2012",
+      "name": "Organic Mandarin Agua Fresca",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2013",
+      "name": "32 fl oz Tractor Organic Mandarin Agua Fresca",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Existing Mandarin Agua Fresca Design A asset. The official ordering thumbnails are identical across the 22 and 32 fl oz sizes."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/ccd45e1c579d13f075957f146c21703e096cfd1a135ce90cf6c13b19e40d7a3f.webp",
+  "assetSha256": "ccd45e1c579d13f075957f146c21703e096cfd1a135ce90cf6c13b19e40d7a3f",
+  "originalSha256": "ccd45e1c579d13f075957f146c21703e096cfd1a135ce90cf6c13b19e40d7a3f",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43682,
+    "format": "webp",
+    "transparent": true
+  }
+}

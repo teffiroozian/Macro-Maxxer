@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1000005",
+  "productName": "Lettuce",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/lettuce_PDP_Desk.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.362Z",
+    "referenceSha256": "ce685c665964ddb4b1bfe953b1a6118df8401b2dd34d0b3b01454c89626b32aa",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1000005",
+      "name": "Lettuce",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Modifiers/lettuce_PDP_Desk.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Lettuce. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/aa086339c782d3c1fbd2fa41e8231d7b2498b41dc8c6b61c31d95d6d46190363.webp",
+  "assetSha256": "aa086339c782d3c1fbd2fa41e8231d7b2498b41dc8c6b61c31d95d6d46190363",
+  "originalSha256": "275ffa0aace77a264332cd17175f0982258d0d37893dd7fc0ad3846e14c4ef84",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 73350,
+    "format": "webp",
+    "transparent": true
+  }
+}

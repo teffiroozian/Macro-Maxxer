@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200009",
+  "productName": "Chocolate Chip Cookie",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202211_1852_ChocolateChipCookie_Upright_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/chocolate-chip-cookie.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "c1fb0ef336014a62a97eb9ae8baf9100d47ae8d8bb9329f7239a7fd716f50420",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200009",
+      "name": "Chocolate Chip Cookie",
+      "batch": "sweets-treats",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup, composition-preserving edit. Transform the supplied exact current official McDonald's photo into one Macro Maxxer Design A catalog cutout. The image is the edit target, not inspiration for a newly designed serving. Keep the camera, perspective, food arrangement, relative size, silhouette, ingredient visibility, layering, count, original holder, plate, wrapper, sleeve, branding and sauce/butter placement unchanged. Change photographic treatment only: bright warm soft light from upper left, restrained realistic detail, natural color and highlights without excessive wetness, grain or sharpening. Remove ALL marketing text, promotional badges and nutrition claims including protein grams, calories, prices and offers, and leave no blank badge shapes. Preserve brand marks and product-identifying package artwork without promotional claims. True transparent alpha surrounding food and original holder, with a very subtle translucent contact shadow. Square canvas; scale entire unchanged arrangement uniformly and center it with 10 percent clear margins. No new props, food, holders, garnish, sauces, captions, backdrops or rearrangement. Composition lock: One upright round chocolate-chip cookie, same face-on slight angle, thickness, baked cracks and visible chocolate-chip placement. No stack, milk, plate or added chips.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sweets-treats/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/0a3e4c18b14f0efc851423fed4baf9026e446ed7f581b42bfe1be3485698568f.webp",
+  "assetSha256": "0a3e4c18b14f0efc851423fed4baf9026e446ed7f581b42bfe1be3485698568f",
+  "originalSha256": "12e50821c5340221617fc0a811f676758a7bd2f44b6497de7a5efb21bf1d5483",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 133866,
+    "format": "webp",
+    "transparent": true
+  }
+}

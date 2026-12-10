@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2123774-iced",
+  "productName": "Iced Pumpkin Cream Chai",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/IcedPumpkinCreamChaiTeaLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2123774/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "de12687f7a54cd1aa97f7b3519e8499ee350a09e761e5c19f64b8b310f8564cc",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2123774-iced",
+      "name": "Iced Pumpkin Cream Chai",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/dd924e332303c000d8898a4d687b0bcef78f06479fa421333f1727f8a7e14e50.webp",
+  "assetSha256": "dd924e332303c000d8898a4d687b0bcef78f06479fa421333f1727f8a7e14e50",
+  "originalSha256": "dd924e332303c000d8898a4d687b0bcef78f06479fa421333f1727f8a7e14e50",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 26794,
+    "format": "webp",
+    "transparent": true
+  }
+}

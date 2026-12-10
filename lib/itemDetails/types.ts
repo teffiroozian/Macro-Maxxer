@@ -8,6 +8,7 @@ export type ResolvedPanelIngredient = {
   tabLabel?: string;
   ingredientItem?: IngredientItem;
   maxQuantity?: number;
+  minQuantity?: number;
   nutrition: Nutrition;
   calories?: number;
   defaultCount: number;

@@ -1,0 +1,49 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-2019",
+  "productName": "22 fl oz Tractor Organic Watermelon Limeade",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-watermelon-limeade/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a60bea854c5113fdae39b37e32767b8d56dbb8bd80af815b8bfc16a96195962a",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2019",
+      "name": "Organic Watermelon Limeade",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-2020",
+      "name": "32 fl oz Tractor Organic Watermelon Limeade",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Create a plain unbranded fountain drink product photo, one open transparent flared disposable clear PET cup filled near its rim with pale coral-peach pink watermelon limeade and irregular cloudy cubical ice. Reference 1 is exact for hue (light red-peach, visibly warmer and paler than berry) and transparent cup, Reference 2 is only for lighting and framing, never color. The front is completely plain and unprinted, no words, brand names, logos, symbols, overlays, lid or straw. Original commercial photo with broad soft realistic studio lighting. Cup upright, camera at front slightly above rim, centered with comfortable padding. Transparent square alpha background, only a subtle close contact shadow, no fake checkerboard, droplets or edge haze.",
+  "notes": [
+    "Cup, approximate flavor color and ice follow the reference. Color and ice can vary between servings."
+  ],
+  "kind": "generated",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/ee81c695af83491843dc607d8c8aa0c2b7fe92d35db912f8cb99e1bc649a0844.webp",
+  "assetSha256": "ee81c695af83491843dc607d8c8aa0c2b7fe92d35db912f8cb99e1bc649a0844",
+  "originalSha256": "ee81c695af83491843dc607d8c8aa0c2b7fe92d35db912f8cb99e1bc649a0844",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43464,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200611/mcd-item-200639",
+  "productName": "Coca-Cola® — Medium",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202402_0521_MediumCoke_ContourGlassv1_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/coca-cola-medium.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "5d1f521bcf5fcc3a6705421db3b881b582dd5cd50a9800d8bc219a5a6d71d358",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-200611/mcd-item-200639",
+      "name": "Coca-Cola® · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200611/mcd-item-200611",
+      "name": "Coca-Cola® · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200611",
+      "name": "Coca-Cola®",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-200611/mcd-item-200632",
+      "name": "Coca-Cola® · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-200639",
+      "name": "Medium Coca-Cola®",
+      "batch": "drinks",
+      "matchReason": "Same drink as size mcd-item-200611/mcd-item-200639."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tall contour Coca-Cola glass with dark cola, ice, pale foam rim and white Coca-Cola wordmark. Preserve outline, liquid and ice positions.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/825fc0517c0b2c2ede96b601afb1f9995ab8f8d60ed31a955aca4778b75f5f50.webp",
+  "assetSha256": "825fc0517c0b2c2ede96b601afb1f9995ab8f8d60ed31a955aca4778b75f5f50",
+  "originalSha256": "67c3c8049e303021dcf86a23f630b0784f8e8b9854c61d66d4222bc25e5af3d0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 98546,
+    "format": "webp",
+    "transparent": true
+  }
+}

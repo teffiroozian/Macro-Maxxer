@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-28822-packaged",
+  "productName": "Tree Top® Organic Apple Juice – 6.75 fl oz",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/TreeTopAppleJuice675floz?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/28822/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "f9589d33a24594d564ab6ffb93ea5a37709a571ed441583c210a55ef9afe93f1",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-28822-packaged",
+      "name": "Tree Top® Organic Apple Juice – 6.75 fl oz",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/ef0a828c98bfdce22c6d8b27954064db9202168578114e532fd00c468b928dd1.webp",
+  "assetSha256": "ef0a828c98bfdce22c6d8b27954064db9202168578114e532fd00c468b928dd1",
+  "originalSha256": "ef0a828c98bfdce22c6d8b27954064db9202168578114e532fd00c468b928dd1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 35512,
+    "format": "webp",
+    "transparent": true
+  }
+}

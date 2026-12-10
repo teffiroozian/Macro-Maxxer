@@ -1,0 +1,56 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-fountain-22-fl-oz",
+  "productName": "22 fl oz Soda/Iced Tea",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/CMG-1019-Small-Drink/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "6c8f6db1ad5629aa6eecc2e1ea510c05e1596b9deaf24108c766f05bf9d2a6db",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-fountain-22-fl-oz",
+      "name": "Fountain Drink (22 fl oz)",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-fountain-32-fl-oz",
+      "name": "Fountain Drink (32 fl oz)",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5551",
+      "name": "16 fl oz Soda/Iced Tea",
+      "batch": "ingredients/batch-2",
+      "matchReason": "Kids item: same-name Design A image from the Chipotle ingredients batch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Chipotle uses the same branded paper cup photograph for both adult sizes and the smaller builder option. This is representative packaging."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/drinks/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/04e82e17c42e13d51e8f4eacf3b76efd799ea22febf2d72bf5ae25bc906a5ed1.webp",
+  "assetSha256": "04e82e17c42e13d51e8f4eacf3b76efd799ea22febf2d72bf5ae25bc906a5ed1",
+  "originalSha256": "04e82e17c42e13d51e8f4eacf3b76efd799ea22febf2d72bf5ae25bc906a5ed1",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 28374,
+    "format": "webp",
+    "transparent": true
+  }
+}

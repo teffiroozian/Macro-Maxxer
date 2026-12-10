@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200268",
+  "productName": "Ketchup Packet",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_02679-243__0912_Ketchup_1564x1564-1?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/ketchup-packet.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "308aa74463d6b352f7a6ee271cc8969b97f3d914c839363d97626cf921959e33",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200268",
+      "name": "Ketchup Packet",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass bowl of thick dark red ketchup with low peak/swirled top. Horizontal red/white Ketchup product identity graphic behind, label at upper left, small gold arches and red droplet at upper right, white wave border. Preserve exact graphic dimensions, bowl position and overlap; do not invent a squeezed packet or bottle.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/a3a9dcda04b15912d51681343c53ae404b1100ddeee08b2a887d7fd1d6247a16.webp",
+  "assetSha256": "a3a9dcda04b15912d51681343c53ae404b1100ddeee08b2a887d7fd1d6247a16",
+  "originalSha256": "ca7919578dde224e1687bef2fff92c1e80ca1ccd24e030c155a6d8ea4fb85270",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 59674,
+    "format": "webp",
+    "transparent": true
+  }
+}

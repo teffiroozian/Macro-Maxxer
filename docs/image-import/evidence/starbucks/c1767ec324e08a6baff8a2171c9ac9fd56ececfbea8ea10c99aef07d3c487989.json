@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2124651-hot",
+  "productName": "Brown Sugar Oatmilk Cortado",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/BrownSugarOatmilkCortado?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2124651/hot",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ae5399d5a0156dac1be1b79dd4c0d6dbcb2c89668a0c6b86e31abc9b3750e98b",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2124651-hot",
+      "name": "Brown Sugar Oatmilk Cortado",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/c1767ec324e08a6baff8a2171c9ac9fd56ececfbea8ea10c99aef07d3c487989.webp",
+  "assetSha256": "c1767ec324e08a6baff8a2171c9ac9fd56ececfbea8ea10c99aef07d3c487989",
+  "originalSha256": "c1767ec324e08a6baff8a2171c9ac9fd56ececfbea8ea10c99aef07d3c487989",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 38714,
+    "format": "webp",
+    "transparent": true
+  }
+}

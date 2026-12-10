@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100373/cfa-item-1006212",
+  "productName": "Mac & Cheese · Small",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacnCheese_4oz.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:24.301Z",
+    "referenceSha256": "aceb78230d61854382885e757ca117d561f4e835d293135f65b42f6f9a327ef7",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100373/cfa-item-1006212",
+      "name": "Mac & Cheese · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacnCheese_4oz.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1006212",
+      "name": "Small Mac & Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacnCheese_4oz.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. SMALL Mac & Cheese, exact small plain white cylindrical cup and modest fill from image1. Creamy elbow macaroni with golden baked melted-cheese top, preserve paper beneath. Do not use the larger cup size from approved main style.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/1f9ea2671cc115019d4db62210de37ce8708860b4944935f4c992f967085c01c.webp",
+  "assetSha256": "1f9ea2671cc115019d4db62210de37ce8708860b4944935f4c992f967085c01c",
+  "originalSha256": "72d9d6124e7a1b8a32ba6c498c68cff2bea418a37639dc9e1f41f6529f835f4d",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 45956,
+    "format": "webp",
+    "transparent": true
+  }
+}

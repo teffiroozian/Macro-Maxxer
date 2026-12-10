@@ -1,0 +1,80 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1000258",
+  "productName": "Small Diet Dr Pepper®",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.640Z",
+    "referenceSha256": "9c62a7894de98c8526f7259c4599896ed89f5d920949f701131199379db808ea",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1000258",
+      "name": "Small Diet Dr Pepper®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100426/cfa-item-1000258",
+      "name": "Diet Dr Pepper® · Small",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000257",
+      "name": "Medium Diet Dr Pepper®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100426/cfa-item-1000257",
+      "name": "Diet Dr Pepper® · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1000256",
+      "name": "Large Diet Dr Pepper®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100426/cfa-item-1000256",
+      "name": "Diet Dr Pepper® · Large",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Drinks/CFA_Digital_Menu_US_DrPepper_Diet_Med_iOS_Android_Web-Ordering_2x_800x560.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Small Diet Dr Pepper®. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5598520451d5e0c5c2930c79e9735711c2a98c82c13409f69ffc306efac33c1b.webp",
+  "assetSha256": "5598520451d5e0c5c2930c79e9735711c2a98c82c13409f69ffc306efac33c1b",
+  "originalSha256": "353a91723e3336026fee45e1421cc8816b2f87dff248f3ff0520896ab04b4823",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 39486,
+    "format": "webp",
+    "transparent": true
+  }
+}

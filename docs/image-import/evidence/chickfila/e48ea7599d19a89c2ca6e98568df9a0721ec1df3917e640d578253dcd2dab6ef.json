@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100168",
+  "productName": "Hash Brown Scramble Burrito",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:33.161Z",
+    "referenceSha256": "e9ec37c404ec303a2743d1965cd30b681a8ad2e024402d844a14b5e3d522ace1",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100168",
+      "name": "Hash Brown Scramble Burrito",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100168/cfa-item-1005924",
+      "name": "Hash Brown Scramble Burrito · Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Breakfast/Breakfast%20Desktop/_0000s_0004_ChickenSausageBurrito-pdp_1797v2_2880px_resize2.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Subject: Hash Brown Scramble Burrito. Hash Brown Scramble Burrito with default breaded nuggets, scrambled eggs, hash browns and cheese, rolled in flour tortilla with open cut end showing filling; preserve small salsa cup and paper if present.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/e48ea7599d19a89c2ca6e98568df9a0721ec1df3917e640d578253dcd2dab6ef.webp",
+  "assetSha256": "e48ea7599d19a89c2ca6e98568df9a0721ec1df3917e640d578253dcd2dab6ef",
+  "originalSha256": "f6617149895f3e326d02eadec8eee1e218c1a64fefbbefd3b1159c8f95272311",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 75572,
+    "format": "webp",
+    "transparent": true
+  }
+}

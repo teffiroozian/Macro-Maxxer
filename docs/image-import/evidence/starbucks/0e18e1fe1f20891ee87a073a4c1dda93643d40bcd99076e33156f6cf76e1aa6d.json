@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122164-iced",
+  "productName": "Iced Starbucks® Blonde Vanilla Latte",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/SBX20190422_IcedVanillaLatte?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122164/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "aa63fdb972304a843dce331951671edf4e77000e4fc480d2e1e97197a9f58354",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122164-iced",
+      "name": "Iced Starbucks® Blonde Vanilla Latte",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/0e18e1fe1f20891ee87a073a4c1dda93643d40bcd99076e33156f6cf76e1aa6d.webp",
+  "assetSha256": "0e18e1fe1f20891ee87a073a4c1dda93643d40bcd99076e33156f6cf76e1aa6d",
+  "originalSha256": "0e18e1fe1f20891ee87a073a4c1dda93643d40bcd99076e33156f6cf76e1aa6d",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 38270,
+    "format": "webp",
+    "transparent": true
+  }
+}

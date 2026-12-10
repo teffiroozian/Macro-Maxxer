@@ -1,0 +1,40 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200315",
+  "productName": "Sweet 'N Sour Sauce",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_Ingredient_Condiment_202203_00409-120__0901_SweetNSour_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/sweet-n-sour-sauce.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "55e5c8d9005e3252631f4463bdf28d457bac46e220c03bc8cd3d1a2188ace6b4",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200315",
+      "name": "Sweet 'N Sour Sauce",
+      "batch": "sauces-condiments",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer sauce menu image, Design A. Input image 1 is the exact official reference and controls composition. Apply warm soft upper-left studio light and restrained realistic sauce/glass texture. Preserve camera angle, perspective, bowl shape, sauce fill and swirl, packaging/identity-panel silhouette, positions, overlap, relative proportions and exact object count. Keep the source's product-identifying sauce name, colored identity artwork, brand marks and arches; these identify the item and should stay. Do not turn flat identity graphics into new containers or remove their product name. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy even if present in reference. No blank badge remnants. True transparent alpha, clean antialiased glass edges, no white matte halo, soft small translucent contact shadow fading to clear. Square centered full composition with clear margins; uniform scaling only. No extra food, spoons, hands, bottles, bowls or garnishes. Composition lock: One clear round glass bowl of translucent orange-brown Sweet 'N Sour sauce with visible specks and shallow surface ripple. Bright green rectangular identity panel behind right, white Sweet ‘N Sour lettering and gold arches lower right. Preserve exact panel/bowl overlap and liquid depth.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-sauces-condiments/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/b1ad6fdd2db1b229e7e2b1c8f1651a35d3e7785b6311df655c2cde8ebf1acfab.webp",
+  "assetSha256": "b1ad6fdd2db1b229e7e2b1c8f1651a35d3e7785b6311df655c2cde8ebf1acfab",
+  "originalSha256": "6c721f6434d5feb95e7f714b3e352420b87b46f27e5e30cf84346dc7a5f5d051",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 57876,
+    "format": "webp",
+    "transparent": true
+  }
+}

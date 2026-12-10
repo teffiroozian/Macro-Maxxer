@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "import-catalog": ["./lib/restaurantImports/runtimeCatalog.ts"]
     }
   },
   "include": [

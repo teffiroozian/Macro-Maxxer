@@ -6,6 +6,7 @@ import { loadSearchIndex } from "../lib/search/searchIndex.ts";
 import { getOfficialRankingItems, selectRankingItems } from "../lib/menuSections/ranking.ts";
 import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, selectCustomCategories } from "../lib/menuSections/categoryPresets.ts";
 import { filterMenuItems } from "../lib/menuSections/filtering.ts";
+import { sectionFor } from "../lib/menuSections/memberships.ts";
 
 const macro = (calories, protein) => ({ calories, protein, carbs: 10, totalFat: 5 });
 const family = {
@@ -90,7 +91,7 @@ test("six category presets, Only and Clear all share category state without losi
   assert.ok(sauceRows.every((row) => row.categories.map((category) => category.toLowerCase()).includes("sauces")));
   state = selectCategoryPreset(state, byId.all);
   assert.equal(getSelectedCategoryPreset(state, presets).id, "all");
-  assert.deepEqual(new Set(state.categories), new Set(rows.flatMap((row) => row.categories.map((category) => category.toLowerCase()))));
+  assert.deepEqual(new Set(state.categories), new Set(rows.flatMap((row) => row.categories.map((category) => sectionFor(category, row.name)))));
   state = selectCustomCategories(state, state.categories.filter((category) => category !== "sauces"));
   assert.equal(getSelectedCategoryPreset(state, presets), undefined);
 });

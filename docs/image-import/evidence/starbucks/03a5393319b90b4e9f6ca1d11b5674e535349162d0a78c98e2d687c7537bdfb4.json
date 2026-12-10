@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40486-packaged",
+  "productName": "Poppi® Shirley Temple Soda",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/PoppiShirleyTemplePrebioticSoda?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/40486/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "08977bc936c9bf73f6a21f0c71c3219356917046875f4b7f99ca1dbaa7788990",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40486-packaged",
+      "name": "Poppi® Shirley Temple Soda",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/03a5393319b90b4e9f6ca1d11b5674e535349162d0a78c98e2d687c7537bdfb4.webp",
+  "assetSha256": "03a5393319b90b4e9f6ca1d11b5674e535349162d0a78c98e2d687c7537bdfb4",
+  "originalSha256": "03a5393319b90b4e9f6ca1d11b5674e535349162d0a78c98e2d687c7537bdfb4",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 53134,
+    "format": "webp",
+    "transparent": true
+  }
+}

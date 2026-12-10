@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100373",
+  "productName": "Mac & Cheese",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacnCheese_5oz.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T17:49:34.754Z",
+    "referenceSha256": "5f31522d62a683224882a254c4731634caeda3673722f35362031a3357bc169f",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100373",
+      "name": "Mac & Cheese",
+      "referenceUrl": "https://www.cfacdn.com/img/order/COM/Menu_Refresh/Sides/Sides%20Desktop/MacnCheese_5oz_desk.png",
+      "batch": "main-food",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100373/cfa-item-1006280",
+      "name": "Mac & Cheese · Medium",
+      "referenceUrl": "https://www.cfacdn.com/img/order/Individual/Menu/Sides/MacnCheese_5oz.png",
+      "batch": "main-food",
+      "matchReason": "Uses the staged image of the product’s default serving."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate ONE original photorealistic Macro Maxxer Design A food catalog asset. Image 1 is the official exact Chick-fil-A product reference for recipe, food shape, layer order, amount, presentation, holder, packaging and viewing angle. Image 2 is the approved generated sandwich style reference ONLY for lighting, restrained food texture, centered framing and transparent isolation; do not copy its sandwich, paper or ingredients into other products. Preserve image 1's relevant bowl, cup, wrapper or deli paper. Do not invent a holder when absent. Entire food and holder visible, comfortably centered within a square canvas with 10–12% clear margins on all sides, subject occupies around 76–80% canvas width or height. Soft warm studio light from upper left, natural appetizing textures, no artificial grain, no fake wetness, no exaggerated crispy crust. Actual fully transparent background and clean natural alpha edges, a short very subtle translucent contact shadow fading to clear. No backdrop, surface, floor, border, caption, extra utensils or props. Keep packaging branding and key text faithful where present; tiny print understated. Critical alpha constraint: no luminous white glow or fog around the subject, no pale haze behind the upper edges. Outside the physical food/paper must be clear alpha, only a tiny neutral contact shadow below the bottom edge.Subject: Mac & Cheese. Mac & Cheese default medium: creamy elbow macaroni with a lightly baked golden cheese top in plain white cylindrical cup, white deli paper. Exact reference cup proportions.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/da9062e8276cbaba8b1fdae0de76803cff55eeebc31e75d2a292b0f5320d8a4d.webp",
+  "assetSha256": "da9062e8276cbaba8b1fdae0de76803cff55eeebc31e75d2a292b0f5320d8a4d",
+  "originalSha256": "ea23416fdfb17f0e91002f49686fab1687820da94565697e4402e56c91d663fc",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 49070,
+    "format": "webp",
+    "transparent": true
+  }
+}

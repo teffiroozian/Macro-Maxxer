@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-27527-packaged",
+  "productName": "Koia® Cacao Bean Nutrition Shake",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/KoiaProteinTetrapakCacaoBean?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/27527/packaged",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "8fd019e8bc61e11e4e1ef550d062ed730e7960e3a5378b6bd7d15af0e8dfd1c7",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-27527-packaged",
+      "name": "Koia® Cacao Bean Nutrition Shake",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/ca3009aeeddfc947fdf8ee78e61cc274a3d560ddc1fc4ef15045adf5f65f004d.webp",
+  "assetSha256": "ca3009aeeddfc947fdf8ee78e61cc274a3d560ddc1fc4ef15045adf5f65f004d",
+  "originalSha256": "ca3009aeeddfc947fdf8ee78e61cc274a3d560ddc1fc4ef15045adf5f65f004d",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 32522,
+    "format": "webp",
+    "transparent": true
+  }
+}

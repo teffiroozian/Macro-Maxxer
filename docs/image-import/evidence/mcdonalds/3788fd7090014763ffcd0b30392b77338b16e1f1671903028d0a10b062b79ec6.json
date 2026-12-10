@@ -1,0 +1,42 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-200491",
+  "productName": "McDouble®",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0592-999_McDouble_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/mcdouble.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "006e62bceb05e46f6af0585261f98e737fd336e3cf8ab9b62e0116c3cb97f83e",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "mcd-item-200491",
+      "name": "McDouble®",
+      "batch": "burgers",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create one photorealistic Macro Maxxer Design A menu cutout of McDouble®. Image 1 is the exact official McDonald's product reference and is the authority for composition: preserve its camera angle, perspective, bun shape and seed type, exact patty count and cheese slice count, ingredient arrangement, stacking, natural overlaps, silhouette and relative proportions. Preserve any holder only if present; these burger references have no holder. Image 2 is a photographic treatment reference ONLY: use its warm soft studio light from the upper left, restrained highlights and realistic natural food detail; never copy its bowl, ingredients or overhead angle. Center the complete burger in a square image with about 8 percent clear margins. True transparent alpha surround with only a soft translucent grounding shadow fading to clear. No plate, wrapper, added garnish, props, text, watermark or other products. Do not add ingredients or make an exploded stack. Maintain recognizable McDonald's serving proportions. Exactly TWO thin beef patties with only ONE American cheese slice BETWEEN the two patties. Plain smooth unseeded bun, pickles, diced onions, ketchup and mustard arranged as reference. Omit the yellow Protein 22g promotional badge completely. No labels or text, no second cheese slice, lettuce or tomato.",
+  "notes": [
+    "Exact saved menu product photo controls composition. Generated textures, folds, seed placement and apparent portions are approximate. Promotional protein badges omitted where present."
+  ],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-burgers/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/3788fd7090014763ffcd0b30392b77338b16e1f1671903028d0a10b062b79ec6.webp",
+  "assetSha256": "3788fd7090014763ffcd0b30392b77338b16e1f1671903028d0a10b062b79ec6",
+  "originalSha256": "d2d948fe65fdbe87b8b51b96f2f90b973dde2b6bab7a93bb92ddfd6c2b8cc101",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 109096,
+    "format": "webp",
+    "transparent": true
+  }
+}

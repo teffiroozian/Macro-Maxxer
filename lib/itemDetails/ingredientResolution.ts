@@ -158,7 +158,9 @@ export function resolvePanelIngredientTabs(
     (variant) => variant.id === selectedVariantId,
   );
   const selectedParentVariantLabel = selectedParentVariant?.label;
-  const ingredientDefaultsById = resolveIncludedIngredientDefaults(item.ingredients);
+  const ingredientDefaultsById = resolveIncludedIngredientDefaults(
+    (selectedVariantId ? item.ingredientsByVariantId?.[selectedVariantId] : undefined) ?? item.ingredients,
+  );
   const informationalIngredientLabels = new Map(
     (item.informationalIngredients ?? []).map((ingredient) => [ingredient.id.toLowerCase(), ingredient.label]),
   );
@@ -324,6 +326,7 @@ export function resolvePanelIngredientTabs(
           ...ingredient,
           tabLabel: tab,
           maxQuantity: ingredient.ingredientItem?.maxQuantity ?? tabMaxQuantity,
+          minQuantity: ingredient.ingredientItem?.minQuantity,
         }));
     const hasDefaultIngredient = scopedTabIngredients.some((ingredient) => ingredient.defaultCount > 0);
     const ingredients =

@@ -1,0 +1,61 @@
+import { variantLabelParts } from "@/lib/menuSections/ranking";
+import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import type { ItemVariant, MenuItem } from "@/types/menu";
+
+// Linked sizes on the menu: picking a size on one card moves the other cards
+// in its section to the matching size.
+
+export const sizeChoices = (item: MenuItem): ItemVariant[] => (item.variants?.length ?? 0) > 1 ? item.variants! : [];
+
+// The sizes of one recipe: variants that differ only by size (5/8/12 ct, Small/Medium/Large),
+// never flavors, cheeses or drinks. Fewer than two means no size bar.
+export function recipeSizes(item: MenuItem, variantId: string | undefined): ItemVariant[] {
+  if (item.variantGroupKind === "component") return [];
+  const variants = item.variants ?? [];
+  const current = variants.find((variant) => variant.id === variantId) ?? variants[0];
+  if (!current) return [];
+  const { size, recipe } = variantLabelParts(current.label);
+  if (!size) return [];
+  const sizes = variants.filter((variant) => {
+    const parts = variantLabelParts(variant.label);
+    return parts.size && parts.recipe === recipe;
+  });
+  return sizes.length > 1 ? sizes : [];
+}
+
+
+const norm = (label: string) => label.trim().toLowerCase().replace(/\s+/g, " ");
+
+const numbers = (item: MenuItem) => sizeChoices(item).map((variant) => {
+  const n = resolveMenuItemVariantNutrition(item, variant, NaN);
+  return { calories: n.calories ?? NaN, protein: n.protein ?? NaN };
+});
+
+// A last size more than twice the one before it is a party tray (30 ct): only another tray matches it.
+const isTray = (values: { calories: number }[], index: number) =>
+  index > 0 && index === values.length - 1 && values[index].calories > values[index - 1].calories * 2;
+
+// 1) the same size name; 2) the closest protein (amount of chicken), or
+// calories when the size has under 10g of protein; trays only match trays.
+export function matchSize(from: MenuItem, fromId: string, to: MenuItem): string | undefined {
+  const fromSizes = sizeChoices(from);
+  const toSizes = sizeChoices(to);
+  const index = fromSizes.findIndex((variant) => variant.id === fromId);
+  if (index < 0 || !toSizes.length) return undefined;
+  const same = toSizes.find((variant) => norm(variant.label) === norm(fromSizes[index].label));
+  if (same) return same.id;
+  const fromValues = numbers(from);
+  const toValues = numbers(to);
+  const picked = fromValues[index];
+  const key = Number.isFinite(picked.protein) && picked.protein >= 10 ? "protein" : "calories";
+  if (!Number.isFinite(picked[key])) return undefined;
+  const tray = isTray(fromValues, index);
+  let best: string | undefined;
+  let gap = Infinity;
+  toValues.forEach((value, k) => {
+    if (isTray(toValues, k) !== tray || !Number.isFinite(value[key])) return;
+    const d = Math.abs(value[key] - picked[key]);
+    if (d < gap) { gap = d; best = toSizes[k].id; }
+  });
+  return best;
+}

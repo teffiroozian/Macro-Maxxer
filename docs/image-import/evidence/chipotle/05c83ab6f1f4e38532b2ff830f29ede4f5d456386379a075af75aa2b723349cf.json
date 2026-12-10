@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5554",
+  "productName": "Organic Milk",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5554-organic-milk/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "f8079211c81243f6448397092f569ca575acebb812921f7b0fa6e03a8832ce84",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5554",
+      "name": "Organic Milk",
+      "batch": "ingredients/batch-2",
+      "matchReason": "Kids item: same-name Design A image from the Chipotle ingredients batch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A ingredient or builder-option photograph for Chipotle Organic Milk. Use the exact public Chipotle ordering reference (image 1) for color, food forms, preparation, portions and whether the ingredient has a supporting holder. One upright white and green Organic Valley milk carton, same purple top and purple main oval label as in photo. Distinctive plant-green lower pack and recognizable black cow cue. Keep recognizable short milk identifier; no invented fine print, cup or straw. Front-facing. Preserve the original holder shape and package when present, and keep holderless servings holderless. Give food a natural straight-overhead camera except where this brief specifies otherwise for packaging. Soft neutral restaurant studio light with broad gentle shadows and realistic surfaces, no stippling, exaggerated moist shine, harsh grain, or over-sharpening. Square composition, exact product centered, fully visible, widest dimension around 75–80 percent; leave clean padding. Genuine alpha transparency with only a tiny soft grounding shadow, clear corners and edges, no backdrop or halo.",
+  "notes": [
+    "Pack design follows the reference. Small label details can vary."
+  ],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/ingredients/batch-2/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/05c83ab6f1f4e38532b2ff830f29ede4f5d456386379a075af75aa2b723349cf.webp",
+  "assetSha256": "05c83ab6f1f4e38532b2ff830f29ede4f5d456386379a075af75aa2b723349cf",
+  "originalSha256": "05c83ab6f1f4e38532b2ff830f29ede4f5d456386379a075af75aa2b723349cf",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 56876,
+    "format": "webp",
+    "transparent": true
+  }
+}

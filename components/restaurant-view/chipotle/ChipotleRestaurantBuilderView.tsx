@@ -1,4 +1,6 @@
 "use client";
+import { recordView } from "@/lib/history/browsingHistory";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 
 import EntreeOptions from "@/components/controls/EntreeOptions";
 import ViewportMenu from "@/components/controls/ViewportMenu";
@@ -729,7 +731,9 @@ export default function ChipotleRestaurantBuilderView({
     window.scrollTo({ top: nextScrollTop, behavior: "smooth" });
   };
 
-
+  useEffect(() => {
+    if (IS_CAPACITOR_BUILD && selectedEntree && isChipotleBuildPage) recordView({ restaurantId: "chipotle", kind: "builder-entree", refId: selectedEntree });
+  }, [selectedEntree, isChipotleBuildPage]);
 
   const performKidsMealSelection = (kidsMeal: ChipotleKidsMealId) => {
     setSelectedKidsMeal(kidsMeal);

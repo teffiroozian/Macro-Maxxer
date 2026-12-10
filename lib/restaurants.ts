@@ -1,13 +1,17 @@
+import { hasListedCalories } from "@/lib/nutrition";
 // DATA LOADER FILE
 
 import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import restaurants from "@/data/restaurants/index.json";
-import { inNOutEntry } from "@/lib/restaurantImports/in-n-out";
 import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
+import { getImportedRestaurantEntries, loadImportedMenu } from "@/lib/restaurantImports/catalog";
+import { withRestaurantExperience } from "@/lib/restaurantExperience";
+import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { withRestaurantImages } from "@/lib/restaurantImages";
 
 // gives restaurant data the RestaurantIndexEntry shape
-const restaurantIndex: RestaurantIndexEntry[] = [...restaurants, inNOutEntry];
+const restaurantIndex = restaurants as RestaurantIndexEntry[];
 
 // Keep every runtime import explicit. A template import rooted at
 // data/restaurants causes Next/Turbopack to scan raw collector inputs and
@@ -15,25 +19,49 @@ const restaurantIndex: RestaurantIndexEntry[] = [...restaurants, inNOutEntry];
 // modules. Only production menu JSON and generated runtime adapters belong
 // in this graph.
 const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
-  chickfila: async () =>
-    (await import("@/lib/restaurantBuilders/chickfila/generatedRuntimeAdapter")).CHICKFILA_GENERATED_RUNTIME_MENU,
-  chipotle: async () =>
-    (await import("@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter")).CHIPOTLE_GENERATED_RUNTIME_MENU,
-  habit: async () => (await import("@/data/restaurants/habit.json")).default as RestaurantMenu,
-  mcdonalds: async () =>
-    (await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter")).MCDONALDS_GENERATED_RUNTIME_MENU,
-  "in-n-out": async () => (await import("@/lib/restaurantImports/in-n-out")).inNOutMenu,
-  mod: async () => (await import("@/data/restaurants/mod.json")).default as RestaurantMenu,
+  chickfila: async () => {
+    const { CHICKFILA_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/chickfila/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(CHICKFILA_GENERATED_RUNTIME_MENU, "chickfila")
+      : CHICKFILA_GENERATED_RUNTIME_MENU;
+  },
+  chipotle: async () => {
+    const { CHIPOTLE_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(CHIPOTLE_GENERATED_RUNTIME_MENU, "chipotle")
+      : CHIPOTLE_GENERATED_RUNTIME_MENU;
+  },
+  mcdonalds: async () => {
+    const { MCDONALDS_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(MCDONALDS_GENERATED_RUNTIME_MENU, "mcdonalds")
+      : MCDONALDS_GENERATED_RUNTIME_MENU;
+  },
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
-  panera: async () => (await import("@/data/restaurants/panera.json")).default as RestaurantMenu,
-  starbucks: async () =>
-    (await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter")).STARBUCKS_GENERATED_RUNTIME_MENU,
-  subway: async () => (await import("@/data/restaurants/subway.json")).default as RestaurantMenu,
+  starbucks: async () => {
+    const { STARBUCKS_GENERATED_RUNTIME_MENU } =
+      await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter");
+    return IS_CAPACITOR_BUILD
+      ? withRestaurantImages(STARBUCKS_GENERATED_RUNTIME_MENU, "starbucks")
+      : STARBUCKS_GENERATED_RUNTIME_MENU;
+  },
 };
 
 // gives other files access to the restaurant list
+// Imported restaurants (CAVA, In-N-Out, future pipeline imports) come from
+// lib/restaurantImports/catalog. Outside development only the published
+// catalog is used; staged previews never reach a production build.
+// Existing restaurants keep their own loaders and are never replaced.
 export function getAllRestaurants(): RestaurantIndexEntry[] {
-  return restaurantIndex;
+  const imported = getImportedRestaurantEntries();
+  const live = (id: string) => restaurantIndex.some(entry => entry.id === id && !entry.isComingSoon);
+  return [
+    ...restaurantIndex.filter(entry => !entry.isComingSoon || !imported.some(other => other.id === entry.id)),
+    ...imported.filter(entry => !live(entry.id)),
+  ];
 }
 
 // turns a string into a URL-safe slug
@@ -53,7 +81,7 @@ export function toItemSlug(item: Pick<MenuItem, "id" | "name">) {
 // takes the restaurant id from the URL and loads its full menu data
 export async function getRestaurantData(id: string): Promise<RestaurantData | null> {
   // searches in index json file for restaurant
-  const restaurant = restaurantIndex.find((entry) => entry.id === id);
+  const restaurant = getAllRestaurants().find((entry) => entry.id === id);
   if (!restaurant) return null;
 
   // dynamically loads the menu content for the selected restaurant.
@@ -71,12 +99,18 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
   // old file is kept in place as a fallback/reference until runtime QA on
   // the generated data is complete — remove this branch once it's promoted
   // and chickfila.json is retired.
-  const loadMenu = runtimeMenuLoaders[restaurant.id];
-  if (!loadMenu) return null;
-  const menu = await loadMenu();
+  const loadMenu = runtimeMenuLoaders[restaurant.id] as (() => Promise<RestaurantMenu>) | undefined;
+  const importedMenu = loadMenu ? undefined : await loadImportedMenu(id);
+  if (!loadMenu && !importedMenu) return null;
+  const menu = importedMenu
+    ? withRestaurantExperience(importedMenu)
+    : await loadMenu!();
 
   // pulling important pieces out of the menu
-  const items = (menu.items ?? []).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
+  // Items without listed calories are hidden entirely: calories are required to show an item.
+  // Meal containers (sourceOnly + comboConfig) have no calories of their own but must stay in
+  // the list: they're how an entrée finds its official sides and drinks (resolveLinkedComboConfig).
+  const items = (menu.items ?? []).filter((item) => item.addonEligible || (item.sourceOnly && item.comboConfig) || hasListedCalories(item.nutrition) || (item.variants ?? []).some((variant) => hasListedCalories(variant.nutrition))).map((item) => ({ ...item, category: item.category ?? item.categories?.[0], variants: item.variants?.map((variant) => ({ ...variant, category: variant.category ?? variant.categories?.[0] ?? item.category ?? item.categories?.[0] })) }));
   const ingredients = menu.ingredients ?? [];
   const addonGroups = menu.addonGroups ?? {};
   const hasBuildYourOwn = menu.hasBuildYourOwn ?? false;
@@ -88,6 +122,7 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
     name: restaurant.name,
     logo: restaurant.logo,
     cover: restaurant.cover,
+    coverColor: restaurant.coverColor,
     menuFile: restaurant.menuFile,
     menuSizeSelector: restaurant.menuSizeSelector,
     isMacroFriendly: restaurant.isMacroFriendly,
@@ -98,6 +133,7 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
     lastUpdated: restaurant.lastUpdated,
     // menu file data
     hasBuildYourOwn,
+    experience: menu.experience,
     items,
     menuItemCount: getCanonicalMenuItemCount(items),
     ingredients,
@@ -109,13 +145,14 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
 
 // finds a menu item based on the URL slug from the list
 export function getItemBySlug(items: MenuItem[], slug: string) {
-  return items.find((item) => toItemSlug(item) === slug);
+  return items.find((item) => toItemSlug(item) === slug &&
+    (!item.importClassification?.availability.endsAt || Date.parse(item.importClassification.availability.endsAt) > Date.now()));
 }
 
 // Lightweight shared metadata for selectors and restaurant search. Menu
 // contents stay server-side; only canonical counts accompany index identity.
 export async function getAllRestaurantsWithMenuCounts(): Promise<RestaurantIndexEntry[]> {
-  return Promise.all(restaurantIndex.map(async (entry) => {
+  return Promise.all(getAllRestaurants().map(async (entry) => {
     if (entry.isComingSoon) return entry;
     const restaurant = await getRestaurantData(entry.id);
     return { ...entry, menuItemCount: restaurant?.menuItemCount ?? 0 };

@@ -1,0 +1,49 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2122726-iced",
+  "productName": "Mango Dragonfruit Lemonade Refresher",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/MangoDragonfruitLemonadeRefreshers?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2122726/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "2674d8978d2722cc011a6b929e5ea0caf17c3467a29ef5fb59199aadf39fcd8f",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2122726-iced",
+      "name": "Mango Dragonfruit Lemonade Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "starbucks-40497-iced",
+      "name": "Mango Dragonfruit Lemonade Energy Refresher",
+      "batch": "matcha-refreshers-other",
+      "matchReason": "Shares the starbucks-2122726-iced artwork (same drink or food in another form)."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-matcha-refreshers-other/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/cdee31738e47c831bd3b163156ebaf7574439db1953162e9cb3eae10add2c1a3.webp",
+  "assetSha256": "cdee31738e47c831bd3b163156ebaf7574439db1953162e9cb3eae10add2c1a3",
+  "originalSha256": "cdee31738e47c831bd3b163156ebaf7574439db1953162e9cb3eae10add2c1a3",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 28490,
+    "format": "webp",
+    "transparent": true
+  }
+}

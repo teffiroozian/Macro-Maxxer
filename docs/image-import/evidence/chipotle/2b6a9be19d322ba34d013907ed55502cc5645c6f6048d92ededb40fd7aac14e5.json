@@ -1,0 +1,49 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-1002",
+  "productName": "Chips",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1002-chips/web-desktop/chips.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "aa13e2bb13dfa9554039df8d6b1d320ef7a36d235f809aea5dbad8b26d79d6b4",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-1002",
+      "name": "Chips",
+      "batch": "sides",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "chipotle-cmg-1401",
+      "name": "Kid's Chips",
+      "batch": "ingredients/batch-2",
+      "matchReason": "Kids item: same-name Design A image from the Chipotle ingredients batch."
+    }
+  ],
+  "prompt": null,
+  "notes": [
+    "Chipotle uses the same visual for the regular plain chips and Kid’s Chips. The photo represents the chip style; the product retains its existing serving size."
+  ],
+  "kind": "reused_existing",
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/sides/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/2b6a9be19d322ba34d013907ed55502cc5645c6f6048d92ededb40fd7aac14e5.webp",
+  "assetSha256": "2b6a9be19d322ba34d013907ed55502cc5645c6f6048d92ededb40fd7aac14e5",
+  "originalSha256": "2b6a9be19d322ba34d013907ed55502cc5645c6f6048d92ededb40fd7aac14e5",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65646,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+/* In the iOS app, presses come from data-pressed (lib/native/pressState.ts):
+   a short delay and cancel-on-move, so scrolling never flashes a card. */
+@custom-variant active {
+    &:where(html:not(.capacitor-native) *):active { @slot; }
+    &:where(html.capacitor-native *)[data-pressed] { @slot; }
+}
 
 :root {
     --background: #efefef;
@@ -135,10 +141,9 @@
     --safe-area-bottom: env(safe-area-inset-bottom, 0px);
     --safe-area-left: env(safe-area-inset-left, 0px);
     --app-viewport-height: 100vh;
-    --native-bottom-nav-content-height: 3.5rem;
-    --native-bottom-nav-height: calc(
-        var(--native-bottom-nav-content-height) + var(--safe-area-bottom)
-    );
+    --native-nav-bottom: max(12px, calc(var(--safe-area-bottom) - 4px));
+    --native-nav-clearance: calc(62px + var(--native-nav-bottom) + 24px);
+    --native-bottom-nav-height: var(--native-nav-clearance);
 
     /* Control-height scale (Design System PDF gap/height row: 32 / 40 / 48).
        Matches components/ui/AppButton.tsx's existing sm/md/lg heights
@@ -448,7 +453,10 @@
     --surface-app-background: #020617;
     --surface-image-placeholder: #e9edf2;
     --product-accent: #10b981;
-    --product-accent-strong: #6ee7b7;
+    /* A rich emerald that takes white text (3.8:1, bold buttons) and still
+       reads as green text on the dark page (5.4:1). The old mint #6ee7b7
+       was too pale behind white labels. */
+    --product-accent-strong: #059669;
     --product-accent-soft: rgb(52 211 153 / 0.14);
     --nutrition-range-track: #3a4a66;
     --nutrition-range-thumb: #f8fafc;
@@ -496,7 +504,19 @@ html.capacitor-native body {
 }
 
 html.capacitor-native body {
-    padding-bottom: var(--native-bottom-nav-height);
+    padding-bottom: 0;
+}
+
+/* iOS apps have no gray tap flash, no long-press link/image preview and no
+   text selection on controls. Inputs and real text stay selectable. */
+html.capacitor-native {
+    -webkit-tap-highlight-color: transparent;
+}
+
+html.capacitor-native :is(a, button, img, [role="button"], [role="tab"], label) {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
 
 /* Native has its own persistent tab bar. Web keeps every existing global
@@ -514,7 +534,7 @@ html.capacitor-native .native-home-page {
 }
 
 html.capacitor-native .native-sticky-action {
-    bottom: var(--native-bottom-nav-height);
+    bottom: var(--native-nav-clearance);
 }
 
 @supports (height: 100dvh) {
@@ -628,6 +648,13 @@ html.capacitor-native .native-sticky-action {
     border-radius: 9999px;
     background: var(--nutrition-range-thumb);
     box-shadow: 0 1px 3px rgb(15 23 42 / 0.18);
+}
+
+html.capacitor-native .native-menu-range::-webkit-slider-thumb {
+    width: 26px;
+    height: 26px;
+    border: 0;
+    box-shadow: 0 0 0 1px rgb(15 23 42 / 0.08), 0 2px 7px rgb(15 23 42 / 0.24);
 }
 
 .nutrition-range.compact::-webkit-slider-thumb { width: 16px; height: 16px; }
@@ -877,6 +904,137 @@ html.capacitor-native .native-sticky-action {
     }
 }
 
+/* Native Home only; the body already reserves the persistent tab bar. */
+html.capacitor-native .native-home-card {
+    border-radius: 22px;
+    border-color: rgb(0 0 0 / 0.08);
+}
+html.capacitor-native .native-home-carousel,
+html.capacitor-native .native-home-chips {
+    margin-inline: calc(-18px - var(--safe-area-left)) calc(-18px - var(--safe-area-right));
+    padding-inline: calc(18px + var(--safe-area-left)) calc(18px + var(--safe-area-right));
+    scrollbar-width: none;
+}
+html.capacitor-native .native-home-carousel {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: calc(18px + var(--safe-area-left));
+}
+html.capacitor-native .native-home-carousel::-webkit-scrollbar,
+html.capacitor-native .native-home-chips::-webkit-scrollbar { display: none; }
+html.capacitor-native .native-home-arches {
+    margin-inline: calc(-18px - var(--safe-area-left)) calc(-18px - var(--safe-area-right));
+    padding-inline: calc(50% + 18px - 64px);
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+html.capacitor-native .native-home-arches::-webkit-scrollbar { display: none; }
+html.capacitor-native .native-home-arch { transition: width 200ms ease-out, height 200ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+    html.capacitor-native .native-home-arch { transition: none; }
+}
+@keyframes native-home-appear { from { opacity: 0; } to { opacity: 1; } }
+html.capacitor-native .native-home-reveal { animation: native-home-appear 150ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+    html.capacitor-native .native-home-reveal { animation: none; }
+}
+
+
+/* Variation 2d: shared floating glass, scoped to the native WebView. */
+html.capacitor-native .glass-surface {
+    background-color: rgba(255, 255, 255, .92);
+    border: 1px solid rgba(255, 255, 255, .7);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 10px 30px rgba(15, 23, 42, .16);
+}
+@supports ((backdrop-filter: blur(24px)) or (-webkit-backdrop-filter: blur(24px))) {
+    html.capacitor-native .glass-surface {
+        background-color: rgba(255, 255, 255, .55);
+        -webkit-backdrop-filter: blur(24px) saturate(1.8);
+        backdrop-filter: blur(24px) saturate(1.8);
+    }
+}
+html.capacitor-native .native-bottom-nav {
+    left: max(16px, var(--safe-area-left));
+    right: max(16px, var(--safe-area-right));
+    bottom: var(--native-nav-bottom);
+    max-width: 448px;
+    margin-inline: auto;
+}
+/* The native Liquid Glass bar (iOS 26+) draws on top; this one only marks the spot. */
+html.capacitor-native .native-bottom-nav.native-glass-host {
+    opacity: 0 !important;
+}
+html.capacitor-native .native-order-tab:not(.native-order-active):active {
+    background-color: rgb(15 23 42 / .06);
+}
+html.capacitor-native .native-order-active {
+    background-color: var(--product-accent);
+}
+html.capacitor-native .native-order-active:active {
+    background-color: var(--product-accent-strong);
+}
+html.capacitor-native .native-nav-page {
+    padding-bottom: var(--native-nav-clearance);
+}
+/* Tab pages scroll under the clock and battery: a strip in the page color keeps
+   them readable. Solid, so it never reads as a dim band. */
+html.capacitor-native .native-status-scrim::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: var(--safe-area-top);
+    z-index: var(--z-nav);
+    pointer-events: none;
+    background: #f8fafc;
+}
+html.capacitor-native.dark .native-status-scrim::before {
+    background: #020617;
+}
+html.capacitor-native .native-sticky-action > div {
+    max-height: calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-clearance));
+}
+html.capacitor-native .native-item-sheet {
+    padding-bottom: var(--native-nav-clearance);
+}
+html.capacitor-native .native-item-sheet .item-route-modal-root {
+    height: 100%;
+}
+@keyframes native-order-count-pop {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+html.capacitor-native .native-order-count {
+    animation: native-order-count-pop 250ms ease;
+}
+@media (prefers-reduced-transparency: reduce) {
+    html.capacitor-native .glass-surface {
+        background-color: white;
+        border-color: rgb(0 0 0 / .08);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+    html.capacitor-native .native-order-active { background-color: var(--product-accent); }
+    html.capacitor-native .native-order-active:active { background-color: var(--product-accent-strong); }
+}
+@media (prefers-reduced-motion: reduce) {
+    html.capacitor-native .native-order-count { animation: none; }
+    html.capacitor-native .native-bottom-nav,
+    html.capacitor-native .native-floating-tab,
+    html.capacitor-native .native-order-tab { transition: none; }
+}
+
+html.capacitor-native .native-search-input::-webkit-search-decoration,
+html.capacitor-native .native-search-input::-webkit-search-cancel-button,
+html.capacitor-native .native-search-input::-webkit-search-results-button,
+html.capacitor-native .native-search-input::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+    display: none;
+}
+
 @layer components {
     .dark .text-label,
     .dark .text-micro,
@@ -907,3 +1065,101 @@ html.capacitor-native .native-sticky-action {
 .dark .focus-visible\:outline-slate-900:focus-visible {
     outline-color: var(--foreground);
 }
+
+/* Native geometry is shared across themes; dark surfaces follow the palette. */
+html.capacitor-native.dark,
+html.capacitor-native.dark body { background: var(--surface-app-background); }
+html.capacitor-native.dark .native-home-card { border-color: var(--border-hairline); }
+html.capacitor-native.dark .glass-surface {
+    background-color: var(--surface-card);
+    border-color: var(--border-hairline);
+    box-shadow: var(--elev-2);
+}
+@supports ((backdrop-filter: blur(24px)) or (-webkit-backdrop-filter: blur(24px))) {
+    html.capacitor-native.dark .glass-surface { background-color: rgb(22 32 51 / .85); }
+}
+html.capacitor-native.dark .native-order-tab:not(.native-order-active):active {
+    background-color: var(--surface-hover);
+}
+html.capacitor-native.dark .native-order-active { background-color: var(--product-accent); }
+html.capacitor-native.dark .native-order-active:active { background-color: var(--product-accent-strong); }
+@media (prefers-reduced-transparency: reduce) {
+    html.capacitor-native.dark .glass-surface { background-color: var(--surface-card); }
+    html.capacitor-native.dark .native-order-active { background-color: var(--product-accent); }
+    html.capacitor-native.dark .native-order-active:active { background-color: var(--product-accent-strong); }
+}
+
+/* iOS app: every heading uses the heading font (Unbounded). Base layer and
+   :where() keep this below utilities, so a heading can still opt out with an
+   explicit font class. */
+@layer base {
+  :where(html.capacitor-native) :where(h1, h2, h3) {
+    font-family: var(--font-unbounded);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Category picker: grows out of its button, fast. */
+@keyframes native-menu-pop {
+    from { opacity: 0; transform: translateY(-6px) scale(0.94); }
+    to { opacity: 1; transform: none; }
+}
+.native-menu-pop {
+    transform-origin: 24px 0;
+    animation: native-menu-pop 180ms cubic-bezier(0.2, 0.9, 0.3, 1.1);
+}
+@media (prefers-reduced-motion: reduce) {
+    .native-menu-pop { animation-duration: 1ms; }
+}
+
+/* Explore header: the category name slides in as it changes. */
+@keyframes native-title-swap {
+    from { opacity: 0; transform: translateY(60%); }
+    to { opacity: 1; transform: none; }
+}
+.native-title-swap { animation: native-title-swap 220ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) {
+    .native-title-swap { animation: none; }
+}
+
+/* A control that appears under a picked card (Chipotle portion bar): it grows in instead of jumping. */
+@keyframes native-grow-in {
+  from { opacity: 0; max-height: 0; margin-bottom: 0; }
+  to { opacity: 1; max-height: 48px; }
+}
+.native-grow-in {
+  overflow: hidden;
+  animation: native-grow-in 200ms cubic-bezier(0.25, 0.8, 0.3, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .native-grow-in { animation: none; }
+}
+
+/* Screen push and pop (lib/native/pageTransition.ts). Forward: the new screen
+   slides in from the right over the old one, which drifts left and dims.
+   Back: the old screen slides off to the right, uncovering the one before. */
+@keyframes native-push-in { from { transform: translateX(100%); } }
+@keyframes native-push-out { to { transform: translateX(-30%); filter: brightness(.9); } }
+@keyframes native-pop-in { from { transform: translateX(-30%); filter: brightness(.9); } }
+@keyframes native-pop-out { to { transform: translateX(100%); } }
+html[data-nav]::view-transition-group(root) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(.32, .72, 0, 1);
+}
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+    animation-duration: 420ms;
+    animation-timing-function: cubic-bezier(.32, .72, 0, 1);
+    animation-fill-mode: both;
+    mix-blend-mode: normal;
+}
+html[data-nav="forward"]::view-transition-old(root) { animation-name: native-push-out; }
+html[data-nav="forward"]::view-transition-new(root) { animation-name: native-push-in; box-shadow: -8px 0 24px rgb(15 23 42 / .12); }
+html[data-nav="back"]::view-transition-old(root) { animation-name: native-pop-out; z-index: 1; box-shadow: -8px 0 24px rgb(15 23 42 / .12); }
+html[data-nav="back"]::view-transition-new(root) { animation-name: native-pop-in; }
+@media (prefers-reduced-motion: reduce) {
+    html[data-nav]::view-transition-old(root),
+    html[data-nav]::view-transition-new(root) { animation: 160ms ease-out both native-fade; z-index: auto; box-shadow: none; }
+    html[data-nav]::view-transition-old(root) { animation-direction: reverse; }
+}
+@keyframes native-fade { from { opacity: 0; } }

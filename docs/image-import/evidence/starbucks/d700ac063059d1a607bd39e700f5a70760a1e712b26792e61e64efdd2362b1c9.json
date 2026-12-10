@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-27497-iced",
+  "productName": "Iced Horchata Shaken Espresso",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/27497/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a455ed74ef2011a93d68f84e7f201002766de2462ecbb1fa8483e1826efd4bd5",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-27497-iced",
+      "name": "Iced Horchata Shaken Espresso",
+      "batch": "espresso-drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-espresso-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/d700ac063059d1a607bd39e700f5a70760a1e712b26792e61e64efdd2362b1c9.webp",
+  "assetSha256": "d700ac063059d1a607bd39e700f5a70760a1e712b26792e61e64efdd2362b1c9",
+  "originalSha256": "d700ac063059d1a607bd39e700f5a70760a1e712b26792e61e64efdd2362b1c9",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 43684,
+    "format": "webp",
+    "transparent": true
+  }
+}

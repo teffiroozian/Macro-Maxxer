@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100357/cfa-item-1007115",
+  "productName": "Chick-fil-A® Nuggets · 5 Ct",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_CFANuggets_5ct_Desktop.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T20:29:23.429Z",
+    "referenceSha256": "f3954012b2f3a422615aeeeb13d09aad596969a956b30c8cc879a7c5843c1431",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "cfa-group-100357/cfa-item-1007115",
+      "name": "Chick-fil-A® Nuggets · 5 Ct",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_CFANuggets_5ct_Desktop.png",
+      "batch": "sizes",
+      "matchReason": "Exact parent and serving IDs from the staged batch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1007115",
+      "name": "5 ct Chick-fil-A® Nuggets",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Entrees/Dec2019_CFANuggets_5ct_Desktop.png",
+      "batch": "sizes",
+      "matchReason": "The exact serving is also a runtime menu item."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Create ONE original photorealistic Macro Maxxer Design A Chick-fil-A portion thumbnail on a true transparent alpha background. Image 1 is the exact official portion/presentation reference; image 2 is our approved generated main product for consistent natural texture, warm soft upper-left studio light and framing only. Preserve authentic holders, deli paper and packaging shown in image 1. No invented table, tray, garnish, captions, white halo, fog or backdrop. Entire physical product and any paper/container visible in square framing with generous 10% clear margins; a tiny neutral translucent grounding shadow below only. Restrained texture, no exaggerated crumbs or fake moisture. Portion/count specified below is essential; never copy a different count from a style reference. Exactly FIVE golden original breaded chicken nugget pieces on a small white deli paper sheet. Clearly countable five: three back, two front, loose natural spacing, no hidden or partial extra nuggets. No sauce tub or invented box.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/5dd1563d8347bab079647baa25c66c7db74c5e53fb641d64a19bb443977989cf.webp",
+  "assetSha256": "5dd1563d8347bab079647baa25c66c7db74c5e53fb641d64a19bb443977989cf",
+  "originalSha256": "4dba9575f1a005b7556ce60828db36289dda8211d802990bae64fa4433b7f363",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 65396,
+    "format": "webp",
+    "transparent": true
+  }
+}

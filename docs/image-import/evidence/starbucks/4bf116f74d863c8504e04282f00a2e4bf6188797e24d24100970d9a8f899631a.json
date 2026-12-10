@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-40719-iced",
+  "productName": "Iced Orange Cream Chai",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": null,
+    "sourcePage": "https://www.starbucks.com/menu/product/40719/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "d0d0c3b758a02c79400e66eeb8ecc5fd454900cd95720c24c4b4700b0764ff92",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-40719-iced",
+      "name": "Iced Orange Cream Chai",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Archived official catalog image; absent from current rendered category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/4bf116f74d863c8504e04282f00a2e4bf6188797e24d24100970d9a8f899631a.webp",
+  "assetSha256": "4bf116f74d863c8504e04282f00a2e4bf6188797e24d24100970d9a8f899631a",
+  "originalSha256": "4bf116f74d863c8504e04282f00a2e4bf6188797e24d24100970d9a8f899631a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 25936,
+    "format": "webp",
+    "transparent": true
+  }
+}

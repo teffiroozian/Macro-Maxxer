@@ -1,0 +1,42 @@
+{
+  "restaurant": "starbucks",
+  "targetId": "starbucks-2121255-iced",
+  "productName": "Cold Brew",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://cloudassets.starbucks.com/is/image/sbuxcorp/ColdBrew?impolicy=1by1_tight_288&crop=495,495,810,810&wid=288&hei=288&qlt=85",
+    "sourcePage": "https://www.starbucks.com/menu/product/2121255/iced",
+    "catalog": "lib/restaurantBuilders/starbucks/generatedRuntimeAdapter.ts",
+    "association": "Official Starbucks menu image for the same product, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "a16fa00120ee58ab92da11089abf16198a0baf849a0da6d94b5e556d67579181",
+    "ownerAuthorization": "User asked for the generated Starbucks images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "starbucks-2121255-iced",
+      "name": "Cold Brew",
+      "batch": "coffee-tea",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "notes": [
+    "Representative parent menu artwork. Individual size photos not independently verified or assigned.",
+    "Exact product-linked image observed on current rendered official category menu."
+  ],
+  "reviewSource": "docs/image-import/previews/starbucks-design-a-coffee-tea/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/starbucks/imported/bf259bf4d85421380ce42a56d03350be36dc1b61cca151d4561ca7304c1a4d1a.webp",
+  "assetSha256": "bf259bf4d85421380ce42a56d03350be36dc1b61cca151d4561ca7304c1a4d1a",
+  "originalSha256": "bf259bf4d85421380ce42a56d03350be36dc1b61cca151d4561ca7304c1a4d1a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 29788,
+    "format": "webp",
+    "transparent": true
+  }
+}

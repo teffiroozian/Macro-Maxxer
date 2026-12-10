@@ -1,0 +1,61 @@
+{
+  "restaurant": "mcdonalds",
+  "targetId": "mcd-item-201971/mcd-item-201971",
+  "productName": "Frozen Fanta® Blue Raspberry — Small",
+  "checkedOn": "2026-12-06",
+  "generator": "built-in image_gen",
+  "reference": {
+    "url": "https://s7d1.scene7.com/is/image/mcdonaldsstage/DC_202301_7959_MediumFrozenFantaBlueRaspberry_Glass_1564x1564?wid=1564&hei=1564&dpr=off&fmt=png-alpha",
+    "sourcePage": "https://www.mcdonalds.com/us/en-us/product/frozen-fanta-blue-raspberry-small.html",
+    "catalog": "data/restaurants/mcdonalds/generated/restaurant.json",
+    "association": "Official McDonald's product image for the same menu item, used as the composition reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "ccf282b89639281de647fb1dc4fc3803b9a885b7bf8768e26d7d1518803ccc46",
+    "ownerAuthorization": "User asked for the generated McDonald's images to show in the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "variant",
+      "id": "mcd-item-201971/mcd-item-201971",
+      "name": "Frozen Fanta® Blue Raspberry · Small",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "mcd-item-201971",
+      "name": "Frozen Fanta® Blue Raspberry",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201971/mcd-item-201970",
+      "name": "Frozen Fanta® Blue Raspberry · Medium",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "mcd-item-201971/mcd-item-201972",
+      "name": "Frozen Fanta® Blue Raspberry · Large",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Asset: Macro Maxxer menu image, Design A. Input image 1 is the exact official product photo and controls composition. Apply a composition-preserving photographic treatment: warm soft studio light from upper left, restrained realistic detail. Keep camera angle, perspective, silhouette, holder, packaging, straw, relative positions, ingredient visibility, liquid levels, ice arrangement and number of objects. Do not redesign or add props. Keep recognizable brand marks and product-identifying artwork. Remove ALL marketing text, promotional badges, callouts and nutrition claims including high protein, protein grams, calories, prices, offers and package nutrition copy, even if in reference. Do not leave blank badge shapes. Genuine transparent alpha surround, clean antialiased edges, no white/matte halo; retain glass readability and subtle translucent contact shadow fading to clear. Square centered full product with about 10% clear margin; one uniform scale change only. Composition lock: One tall tapered Frozen Fanta blue raspberry glass, pastel cyan frozen drink, asymmetrical soft peak leaning right. Preserve glass and Frozen Fanta blue raspberry identity.",
+  "notes": [],
+  "reviewSource": "docs/image-import/previews/mcdonalds-design-a-drinks/manifest.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/mcdonalds/imported/4b839409cf593952b283e8dc1b33c5fcac34b688a2c3ce9346509d716e702120.webp",
+  "assetSha256": "4b839409cf593952b283e8dc1b33c5fcac34b688a2c3ce9346509d716e702120",
+  "originalSha256": "c798a4c50f9581392da0d18b6f2ffb718650b9c3b2a6fc0012459345aa282388",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 55942,
+    "format": "webp",
+    "transparent": true
+  }
+}

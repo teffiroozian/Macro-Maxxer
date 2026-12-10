@@ -43,6 +43,11 @@ import {
 } from "lucide-react";
 
 export const CATEGORY_ICONS: Record<string, LucideIcon> = {
+  bowls: Soup,
+  bowl: Soup,
+  pitas: Sandwich,
+  "sides & dips": SquarePlus,
+  "kids meals": SquareUser,
   sandwich: Sandwich,
   sandwiches: Sandwich,
   "sandwich toppings": LeafyGreen,
@@ -101,6 +106,9 @@ export const CATEGORY_ICONS: Record<string, LucideIcon> = {
   "dipping sauces": ToggleLeft,
   sauces: ToggleLeft,
   "chips & dips": Triangle,
+  // Chipotle's ready-made menus (Explore tabs).
+  "high-protein-menu": Dumbbell,
+  "chips-sides": Triangle,
   "single sides": Cylinder,
   "protein meals": UtensilsCrossed,
   "protein cups": Ham,
@@ -140,3 +148,10 @@ export const MCDONALDS_INGREDIENT_CATEGORY_ICON_OVERRIDES: Record<string, Lucide
   sauces: Droplets,
   toppings: LeafyGreen,
 };
+
+// One icon per category name, shared by every restaurant. A restaurant can
+// override a name for an unusual case.
+export function getCategoryIcon(category: string, overrides?: Record<string, LucideIcon>): LucideIcon {
+  const key = category.trim().toLowerCase();
+  return overrides?.[key] ?? CATEGORY_ICONS[key] ?? Utensils;
+}

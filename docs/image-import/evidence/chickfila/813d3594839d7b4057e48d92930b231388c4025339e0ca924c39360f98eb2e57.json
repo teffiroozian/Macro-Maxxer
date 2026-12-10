@@ -1,0 +1,48 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-item-1009348",
+  "productName": "Frosted Sprite®",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/800x800desktop_SPRITE-SPIN.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.603Z",
+    "referenceSha256": "e2151542d5e4feafa3555da28de914a688fedbb64bb016a90ffbf926fe40fc44",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-item-1009348",
+      "name": "Frosted Sprite®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/800x800desktop_SPRITE-SPIN.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100441/cfa-item-1009348",
+      "name": "Frosted Sodas · Sprite",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Online/Sides%26treats/800x800desktop_SPRITE-SPIN.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Frosted Sprite®. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/813d3594839d7b4057e48d92930b231388c4025339e0ca924c39360f98eb2e57.webp",
+  "assetSha256": "813d3594839d7b4057e48d92930b231388c4025339e0ca924c39360f98eb2e57",
+  "originalSha256": "a0a096eab3b06e60ff374d04e6634d1bf4160fe1b2a32e81adb1fef06a72e153",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 26362,
+    "format": "webp",
+    "transparent": true
+  }
+}

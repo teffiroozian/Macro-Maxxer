@@ -1,0 +1,42 @@
+{
+  "restaurant": "chipotle",
+  "targetId": "chipotle-cmg-5552",
+  "productName": "Organic Apple Juice",
+  "checkedOn": "2026-12-06",
+  "generator": "Codex ImageGen",
+  "reference": {
+    "url": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5552-kids-organic-apple-juice/web-desktop/order.png",
+    "catalog": "lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts",
+    "association": "Official Chipotle ordering image for the same product, used as the visual reference.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "referenceSha256": "6992cc222617ed2757555747943b1be74317133c3b25bc694b1ae1501a8cc765",
+    "ownerAuthorization": "User asked for the generated Chipotle images to be added to the app.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "chipotle-cmg-5552",
+      "name": "Organic Apple Juice",
+      "batch": "ingredients/batch-2",
+      "matchReason": "Kids item: same-name Design A image from the Chipotle ingredients batch."
+    }
+  ],
+  "prompt": "Original Macro Maxxer Design A ingredient or builder-option photograph for Chipotle Organic Apple Juice. Use the exact public Chipotle ordering reference (image 1) for color, food forms, preparation, portions and whether the ingredient has a supporting holder. One small upright green Tree Top apple juice carton with the visible red apple brand cue and same closed rectangular pack shape. Preserve clean main green face and readable Apple Juice identifier as feasible; no invented fine print, cup, straw or props. Front-facing. Preserve the original holder shape and package when present, and keep holderless servings holderless. Give food a natural straight-overhead camera except where this brief specifies otherwise for packaging. Soft neutral restaurant studio light with broad gentle shadows and realistic surfaces, no stippling, exaggerated moist shine, harsh grain, or over-sharpening. Square composition, exact product centered, fully visible, widest dimension around 75–80 percent; leave clean padding. Genuine alpha transparency with only a tiny soft grounding shadow, clear corners and edges, no backdrop or halo.",
+  "notes": [
+    "Pack design follows the reference. Small label details can vary."
+  ],
+  "kind": null,
+  "reviewSource": "docs/image-import/previews/chipotle-design-a-samples/ingredients/batch-2/references.json (macro-maxxer-data)",
+  "assetPath": "/restaurants/chipotle/imported/815dc9bac58097b2b1bf7f6c38576d2bc9a781e6cbb669f97ae6cb889ab3406a.webp",
+  "assetSha256": "815dc9bac58097b2b1bf7f6c38576d2bc9a781e6cbb669f97ae6cb889ab3406a",
+  "originalSha256": "815dc9bac58097b2b1bf7f6c38576d2bc9a781e6cbb669f97ae6cb889ab3406a",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 33406,
+    "format": "webp",
+    "transparent": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-group-100399",
+  "productName": "Pineapple Dragonfruit Sunjoy®",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T22:32:21.345Z",
+    "referenceSha256": "266bea08c5653344020c2123ff1ab2d91d8916543d0dea0311bf73ad5d294a5d",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "product",
+      "id": "cfa-group-100399",
+      "name": "Pineapple Dragonfruit Sunjoy®",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009324",
+      "name": "Pineapple Dragonfruit Sunjoy® (Sweet Tea, Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100399/cfa-item-1009324",
+      "name": "Pineapple Dragonfruit Sunjoy® · Sweet Tea + Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009325",
+      "name": "Pineapple Dragonfruit Sunjoy® (Sweet Tea, Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100399/cfa-item-1009325",
+      "name": "Pineapple Dragonfruit Sunjoy® · Sweet Tea + Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009326",
+      "name": "Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100399/cfa-item-1009326",
+      "name": "Pineapple Dragonfruit Sunjoy® · Unsweet Tea + Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "product",
+      "id": "cfa-item-1009327",
+      "name": "Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Diet Lemonade)",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    },
+    {
+      "role": "variant",
+      "id": "cfa-group-100399/cfa-item-1009327",
+      "name": "Pineapple Dragonfruit Sunjoy® · Unsweet Tea + Diet Lemonade",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Beverages/Parent/CFA_Spring2025_PineappleDragonfruitSunjoy_800x800.png",
+      "batch": "drinks",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Generate one photorealistic Macro Maxxer Design A catalog cutout for Chick-fil-A Pineapple Dragonfruit Sunjoy®. The supplied OFFICIAL menu photo is the sole authority for composition and visible contents. Preserve the exact same viewpoint, vessel material, proportions and silhouette, lid or open top, fill level, drink colors and layers, ice, topping, and packaging graphics as supplied. Preserve label spelling and color as closely as possible. If the photo is a sealed package, keep it sealed and show the same face. Keep all objects in the same relative positions. Do not add straws, fruit, garnishes, lids, extra glasses, splashes or props. Refine only the natural soft studio lighting and photographic texture. A centered square cutout with a fully transparent surround, complete product visible, modest margins, no background haze or external text.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/971cbe60e556f7a21318b7831e475b777881d89d6cf60d3903043d77ac8e0cdd.webp",
+  "assetSha256": "971cbe60e556f7a21318b7831e475b777881d89d6cf60d3903043d77ac8e0cdd",
+  "originalSha256": "d6b27ee58dba5e87f4eb975489a17f81f1d7443103e453503c3828c8e93a97e0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 54740,
+    "format": "webp",
+    "transparent": true
+  }
+}

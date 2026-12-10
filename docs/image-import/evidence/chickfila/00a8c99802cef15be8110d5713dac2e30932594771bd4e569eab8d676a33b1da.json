@@ -1,0 +1,40 @@
+{
+  "restaurant": "chickfila",
+  "targetId": "cfa-modifier-1005314",
+  "productName": "Egg Whites",
+  "checkedOn": "2026-12-05",
+  "generator": "Codex built-in ImageGen",
+  "reference": {
+    "url": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Sandwich_mod/egg_whites.png",
+    "catalog": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "association": "Official ordering image associated with the staged product or option.",
+    "role": "Product appearance and serving presentation",
+    "usedForGeneration": true,
+    "retrievedAt": "2026-12-03T23:11:17.138Z",
+    "referenceSha256": "23f9286ec8441fe2601d1581c84088fbe0640d354773579cfa1c755d41c152fe",
+    "ownerAuthorization": "User requested generation and commit of the generated images.",
+    "thirdPartyGrantEstablished": false
+  },
+  "targets": [
+    {
+      "role": "ingredient",
+      "id": "cfa-modifier-1005314",
+      "name": "Egg Whites",
+      "referenceUrl": "https://www.cfacdn.com/img/order/menu/Mobile/Modifiers/Sandwich_mod/egg_whites.png",
+      "batch": "ingredients",
+      "matchReason": "Mapped to the exact menu ID in the iOS branch."
+    }
+  ],
+  "prompt": "Use case: product-mockup. Make one photorealistic Macro Maxxer Design A ingredient or add-on cutout of Egg Whites. The supplied official Chick-fil-A photograph controls the composition. Keep its exact camera angle, food form, count when visible, order, stacking, overlaps, color and proportions. Preserve exactly the existing holder and its angle, material, shape, color and relative size. If there is no holder, leave the item holderless. If packaged, preserve the sealed package, label artwork and lettering and do not display contents outside it. If source depicts an option such as No Ice with a symbol, preserve that visible symbol and composition. Do not add plates, paper, bowls, utensils, extra pieces, garnish, logos, decorations, invented text or background. Apply natural soft studio light and realistic texture without excess sheen. Center the complete subject with clear margins and a genuinely transparent alpha surround, with only a restrained contact shadow where appropriate.",
+  "notes": [],
+  "assetPath": "/restaurants/chickfila/imported/00a8c99802cef15be8110d5713dac2e30932594771bd4e569eab8d676a33b1da.webp",
+  "assetSha256": "00a8c99802cef15be8110d5713dac2e30932594771bd4e569eab8d676a33b1da",
+  "originalSha256": "9f4344964fe4e025cb6072ea1ceae82f76ea7222ddf7387b3670e9f6c3f9d1e0",
+  "output": {
+    "width": 768,
+    "height": 768,
+    "bytes": 56716,
+    "format": "webp",
+    "transparent": true
+  }
+}

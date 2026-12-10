@@ -5,7 +5,7 @@ export const RESTAURANT_MAIN_MENU_CATEGORIES: Record<string, readonly string[]> 
   mcdonalds: ["burgers", "breakfast", "mcnuggets & strips", "chicken & fish", "snack wraps"],
   starbucks: ["breakfast", "lunch", "snacks", "bakery & treats", "protein drinks"],
   chipotle: ["entrees", "lifestyle bowls", "kids meals"],
-  panera: ["sandwiches", "salads", "soups", "breakfast"],
+  cava: ["bowls", "pitas"],
 };
 
 
