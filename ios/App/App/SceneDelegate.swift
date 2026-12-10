@@ -41,5 +41,17 @@ class AppBridgeViewController: CAPBridgeViewController {
             webView?.scrollView.topEdgeEffect.isHidden = true
         }
         bridge?.registerPluginInstance(NativeTabBarPlugin())
+        // Capacitor makes the web view the screen's root view. Put it in a
+        // plain container instead, so the page slide can move the web view
+        // while the tab bar and the stand-in of the old screen sit beside it
+        // (NativeTabBarPlugin.beginSlide).
+        if let webView, view === webView {
+            let container = UIView(frame: webView.frame)
+            container.backgroundColor = webView.backgroundColor ?? .systemBackground
+            webView.frame = container.bounds
+            webView.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+            container.addSubview(webView)
+            view = container
+        }
     }
 }

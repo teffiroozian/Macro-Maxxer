@@ -1,6 +1,10 @@
 import UIKit
 import Capacitor
 import WebKit
+#if DEBUG
+import ReplayKit
+import AVFoundation
+#endif
 
 // Liquid Glass tab bar drawn by UIKit on top of the web view (iOS 26 and
 // later). The web app keeps its own bar in the DOM, invisible, and tells this
@@ -15,11 +19,146 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "update", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "setRefresh", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "setAppearance", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "beginSlide", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "finishSlide", returnType: CAPPluginReturnPromise),
     ]
 
     private var bar: UIView?
     private var refresher: MacroRefreshControl?
     private var dark = false
+
+    // MARK: Page slides
+    //
+    // A push or pop between screens, like UINavigationController. beginSlide
+    // puts a live stand-in of the current screen (snapshotView, a copy of
+    // what is on the glass, not a drawn picture) over the web view, so the
+    // person keeps seeing it while the next page renders underneath. Then
+    // finishSlide slides the whole web view in from the right over the
+    // stand-in (or, going back, the stand-in off to the right over the web
+    // view). The page itself never moves or changes; the tab bar stays on top.
+    private var standIn: UIView?
+    private var slideDim: UIView?
+    private var slideAnimator: UIViewPropertyAnimator?
+    private var slideToken = 0
+    private var slideDirection = "forward"
+    private let slideDuration = 0.38
+    #if DEBUG
+    var slideMarks: [String] = []
+    func mark(_ what: String) { slideMarks.append(String(format: "%.4f %@", CACurrentMediaTime(), what)) }
+    #else
+    func mark(_ what: String) {}
+    #endif
+
+    private func endSlide() {
+        slideAnimator?.stopAnimation(true)
+        slideAnimator = nil
+        standIn?.removeFromSuperview()
+        slideDim?.removeFromSuperview()
+        standIn = nil
+        slideDim = nil
+        if let webView = bridge?.webView {
+            webView.transform = .identity
+            webView.layer.shadowOpacity = 0
+        }
+        mark("end")
+    }
+
+    @objc func beginSlide(_ call: CAPPluginCall) {
+        let direction = call.getString("direction") == "back" ? "back" : "forward"
+        DispatchQueue.main.async { [weak self] in
+            guard let self, let webView = self.bridge?.webView, let host = self.bridge?.viewController?.view,
+                  webView.superview === host else {
+                self?.mark("no host view")
+                call.resolve(["ok": false])
+                return
+            }
+            self.endSlide()
+            guard let standIn = webView.snapshotView(afterScreenUpdates: false) else {
+                self.mark("no stand-in")
+                call.resolve(["ok": false])
+                return
+            }
+            standIn.frame = webView.frame
+            standIn.isUserInteractionEnabled = true // swallow taps while the next page renders
+            host.insertSubview(standIn, aboveSubview: webView)
+            if let bar = self.bar { host.bringSubviewToFront(bar) }
+            self.standIn = standIn
+            self.slideDirection = direction
+            self.slideToken += 1
+            let token = self.slideToken
+            self.mark("begin \(direction)")
+            // Never leave the app on a stand-in if the page doesn't report back.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { [weak self] in
+                guard let self, self.slideToken == token, self.standIn != nil else { return }
+                self.mark("failsafe")
+                self.endSlide()
+            }
+            call.resolve(["ok": true])
+        }
+    }
+
+    @objc func finishSlide(_ call: CAPPluginCall) {
+        let moved = call.getBool("moved") ?? true
+        DispatchQueue.main.async { [weak self] in
+            guard let self, let webView = self.bridge?.webView, let host = self.bridge?.viewController?.view,
+                  let standIn = self.standIn, self.slideAnimator == nil else {
+                call.resolve()
+                return
+            }
+            call.resolve()
+            // The page didn't change: just lift the stand-in.
+            guard moved else {
+                self.endSlide()
+                return
+            }
+            let width = host.bounds.width
+            let forward = self.slideDirection == "forward"
+            let dim = UIView(frame: host.bounds)
+            dim.backgroundColor = .black
+            dim.isUserInteractionEnabled = false
+            self.slideDim = dim
+            let shadowed: UIView = forward ? webView : standIn
+            shadowed.layer.shadowColor = UIColor.black.cgColor
+            shadowed.layer.shadowOpacity = 0.14
+            shadowed.layer.shadowRadius = 12
+            shadowed.layer.shadowOffset = CGSize(width: -4, height: 0)
+            shadowed.layer.shadowPath = UIBezierPath(rect: shadowed.bounds).cgPath
+            if forward {
+                // Stand-in under, drifting left and dimming; page in from the right.
+                host.insertSubview(standIn, belowSubview: webView)
+                host.insertSubview(dim, aboveSubview: standIn)
+                dim.alpha = 0
+                webView.transform = CGAffineTransform(translationX: width, y: 0)
+            } else {
+                // Page under, coming back from the left; stand-in off to the right.
+                host.insertSubview(dim, aboveSubview: webView)
+                dim.alpha = 0.12
+                webView.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
+            }
+            if let bar = self.bar { host.bringSubviewToFront(bar) }
+            let animator = UIViewPropertyAnimator(duration: self.slideDuration,
+                                                  controlPoint1: CGPoint(x: 0.32, y: 0.72),
+                                                  controlPoint2: CGPoint(x: 0, y: 1))
+            animator.addAnimations {
+                webView.transform = .identity
+                if forward {
+                    standIn.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
+                    dim.alpha = 0.12
+                } else {
+                    standIn.transform = CGAffineTransform(translationX: width, y: 0)
+                    dim.alpha = 0
+                }
+            }
+            animator.addCompletion { [weak self] _ in
+                guard let self, self.slideAnimator === animator else { return }
+                self.slideAnimator = nil
+                self.endSlide()
+            }
+            self.slideAnimator = animator
+            self.mark("animate \(self.slideDirection)")
+            animator.startAnimation()
+        }
+    }
 
     @objc func setRefresh(_ call: CAPPluginCall) {
         let enabled = call.getBool("enabled") ?? false
@@ -64,81 +203,106 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     }
 
     #if DEBUG
-    // Test mode for checking the native pieces on a real phone without
-    // anyone looking at it: launched with MM_DEBUG_SHOTS=1, the app saves
-    // pictures of its own screen and the tab bar's measurements to
+    // Test mode for checking page slides on a real phone: launched with
+    // MM_DEBUG_SHOTS=1, the app records its own screen (ReplayKit; the phone
+    // asks once to allow it) while it opens Chipotle, a builder item, and
+    // goes back twice, and saves the movie and slide timings to
     // Documents/debug, where they can be copied off the phone.
+    private var recorder: AVAssetWriter?
+    private var recorderInput: AVAssetWriterInput?
+    private var recorderStarted = false
+    private let recorderQueue = DispatchQueue(label: "mm.debug.recorder")
+
     public override func load() {
         guard ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1" else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 7) { [weak self] in self?.runDebugShots() }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 6) { [weak self] in self?.runDebugShots() }
     }
 
     private func runDebugShots() {
-        guard let webView = bridge?.webView, let window = webView.window else { return }
+        guard let webView = bridge?.webView else { return }
         let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
         try? FileManager.default.removeItem(at: folder)
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let scroll = webView.scrollView
-        func shot(_ name: String) {
-            let image = UIGraphicsImageRenderer(bounds: window.bounds).image { _ in
-                window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
+        let movie = folder.appendingPathComponent("slides.mp4")
+        let screen = UIScreen.main.bounds.size
+        let scale: CGFloat = 1.5 // 645 x 1398 on a 430 x 932 point screen
+        let writer = try? AVAssetWriter(outputURL: movie, fileType: .mp4)
+        let input = AVAssetWriterInput(mediaType: .video, outputSettings: [
+            AVVideoCodecKey: AVVideoCodecType.h264,
+            AVVideoWidthKey: Int(screen.width * scale),
+            AVVideoHeightKey: Int(screen.height * scale),
+            AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: 16_000_000, AVVideoMaxKeyFrameIntervalKey: 30],
+        ])
+        input.expectsMediaDataInRealTime = true
+        if let writer, writer.canAdd(input) { writer.add(input) }
+        recorder = writer
+        recorderInput = input
+        slideMarks = []
+        try? "waiting for screen recording permission".write(to: folder.appendingPathComponent("status.txt"), atomically: true, encoding: .utf8)
+        let rec = RPScreenRecorder.shared()
+        rec.isMicrophoneEnabled = false
+        rec.startCapture(handler: { [weak self] buffer, type, error in
+            guard let self, error == nil, type == .video, CMSampleBufferDataIsReady(buffer) else { return }
+            self.recorderQueue.sync {
+                guard let writer = self.recorder, let input = self.recorderInput else { return }
+                if !self.recorderStarted {
+                    guard writer.startWriting() else { return }
+                    writer.startSession(atSourceTime: CMSampleBufferGetPresentationTimeStamp(buffer))
+                    self.recorderStarted = true
+                    let start = CMSampleBufferGetPresentationTimeStamp(buffer).seconds
+                    DispatchQueue.main.async { self.mark("movie start pts \(start)") }
+                }
+                if input.isReadyForMoreMediaData { input.append(buffer) }
             }
-            try? image.pngData()?.write(to: folder.appendingPathComponent("\(name).png"))
-        }
-        func dump(_ view: UIView, _ depth: Int, _ out: inout String) {
-            let frame = view.convert(view.bounds, to: window)
-            out += String(repeating: "  ", count: depth) + "\(type(of: view)) \(Int(frame.minX)),\(Int(frame.minY)) \(Int(frame.width))x\(Int(frame.height)) hidden=\(view.isHidden) alpha=\(view.alpha)\n"
-            if depth < 7 { view.subviews.forEach { dump($0, depth + 1, &out) } }
-        }
-        var text = "window \(window.bounds) safe \(window.safeAreaInsets)\nscroll offset \(scroll.contentOffset) size \(scroll.contentSize) inset \(scroll.adjustedContentInset)\n"
-        if #available(iOS 26.0, *), let glass = bar as? GlassTabBar { text += glass.debugDescriptionForShots }
-        if let bar { dump(bar, 0, &text) }
-        try? text.write(to: folder.appendingPathComponent("layout.txt"), atomically: true, encoding: .utf8)
-        shot("1-rest")
-        let steps: [(String, CGFloat)] = [
-            ("2-pull", -110),
-            ("3-bottom-bounce", max(0, scroll.contentSize.height - scroll.bounds.height) + 90),
+        }, completionHandler: { [weak self] error in
+            DispatchQueue.main.async {
+                let status = error.map { "capture failed: \($0)" } ?? "recording"
+                try? status.write(to: folder.appendingPathComponent("status.txt"), atomically: true, encoding: .utf8)
+                guard error == nil else { return }
+                self?.mark("capture started")
+                // Let the first frames land, then open screens the way taps would.
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { self?.runSlideSteps(webView, folder) }
+            }
+        })
+    }
+
+    private func runSlideSteps(_ webView: WKWebView, _ folder: URL) {
+        let back = "[...document.querySelectorAll('button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
+        let steps: [(String, String, Double)] = [
+            ("restaurant", "document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
+            ("builder", "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", 2.5),
+            ("back-to-restaurant", back, 2.0),
+            ("back-to-home", back, 2.0),
         ]
-        var delay = 0.0
-        for (name, y) in steps {
-            delay += 1.2
-            DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
-                scroll.setContentOffset(CGPoint(x: 0, y: y), animated: false)
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { shot(name) }
-            }
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + delay + 1.5) {
-            scroll.setContentOffset(.zero, animated: false)
-            // Then open screens the way taps would, and check after each that
-            // the page sits at x 0 and the bar is still there.
-            let back = "[...document.querySelectorAll('button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
-            let steps: [(String, String, Double)] = [
-                ("4-restaurant", "document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
-                ("5-builder", "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", 2.5),
-                ("6-back-to-restaurant", back, 2.0),
-                ("7-back-to-home", back, 2.0),
-            ]
-            var bars = ""
-            func run(_ index: Int) {
-                guard index < steps.count else {
-                    DispatchQueue.main.async {
-                        try? bars.write(to: folder.appendingPathComponent("after-slide.txt"), atomically: true, encoding: .utf8)
-                        try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
-                    }
-                    return
-                }
-                let (name, script, wait) = steps[index]
-                webView.evaluateJavaScript(script, completionHandler: nil)
-                DispatchQueue.main.asyncAfter(deadline: .now() + wait) { [weak self] in
-                    shot(name)
-                    webView.evaluateJavaScript("location.pathname + location.search + ' left ' + [document.documentElement, document.body, ...document.body.children].map(e => Math.round(e.getBoundingClientRect().left)).filter(x => x !== 0).length + ' off-zero, transforms ' + [...document.body.querySelectorAll('*')].filter(e => e.style.transform).length") { url, _ in
-                        bars += "\(name) \((url as? String) ?? "?") " + (self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha) frame=\($0.frame)" } ?? "no bar") + "\n"
-                        run(index + 1)
+        var notes = ""
+        func run(_ index: Int) {
+            guard index < steps.count else {
+                RPScreenRecorder.shared().stopCapture { [weak self] _ in
+                    guard let self else { return }
+                    self.recorderQueue.sync {
+                        self.recorderInput?.markAsFinished()
+                        self.recorder?.finishWriting {
+                            DispatchQueue.main.async {
+                                let text = notes + "\nmarks (host seconds):\n" + self.slideMarks.joined(separator: "\n")
+                                try? text.write(to: folder.appendingPathComponent("slides.txt"), atomically: true, encoding: .utf8)
+                                try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
+                            }
+                        }
                     }
                 }
+                return
             }
-            run(0)
+            let (name, script, wait) = steps[index]
+            mark("tap \(name)")
+            webView.evaluateJavaScript(script, completionHandler: nil)
+            DispatchQueue.main.asyncAfter(deadline: .now() + wait) { [weak self] in
+                webView.evaluateJavaScript("location.pathname + location.search") { url, _ in
+                    notes += "\(name) \((url as? String) ?? "?") " + (self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)" } ?? "no bar") + " webView transform=\(webView.transform)\n"
+                    run(index + 1)
+                }
+            }
         }
+        run(0)
     }
     #endif
 
