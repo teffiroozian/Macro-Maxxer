@@ -23,12 +23,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 }
 
-// Edge swipe goes back, like a native app. The web app pushes a history entry
-// for each page (restaurant, builder, Explore), so the swipe walks those back.
+// The edge swipe back runs in the web page (lib/native/pageTransition.ts),
+// with the real previous screen under the finger. WebKit's own back swipe is
+// off: it had no picture of those screens and showed white first.
 class AppBridgeViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
-        webView?.allowsBackForwardNavigationGestures = true
+        webView?.allowsBackForwardNavigationGestures = false
         // A long press on a link would open Safari's page preview; native apps don't do that.
         webView?.allowsLinkPreview = false
         // Capacitor turns the rubber band off. iOS apps have it, and the
