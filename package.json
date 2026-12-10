@@ -14,6 +14,7 @@
     "ios:live": "node scripts/ios-install.mjs --live",
     "ios:install:staged": "NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW=staged node scripts/ios-install.mjs",
     "ios:sync-staged": "node scripts/sync-staged-imports.mjs",
+    "publish:restaurants": "node scripts/publish-restaurants.mjs",
     "start": "next start",
     "lint": "eslint",
     "test": "node --import tsx --test --test-concurrency=2 tests/*.test.mjs",

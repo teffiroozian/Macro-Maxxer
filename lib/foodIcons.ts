@@ -182,6 +182,19 @@ const RULES: Rule[] = [
   ["bun", /\bbagel\b|^(artisan ciabatta|classic white loaf|country rustic sourdough|french baguette)$/],
   ["coffee", /espresso shot/],
   ["whipped-cream", /cold foam/],
+  // Sweetgreen and Panera bowl toppings, seasonings and breads.
+  ["brown-rice", /quinoa/],
+  ["roasted-veggies", /carrots?/],
+  ["croutons", /breadcrumbs?/],
+  ["tortilla-strips", /crispy noodles?/],
+  ["nuts", /sesame crunch/],
+  ["mushroom", /portobello/],
+  ["sauce-vinaigrette", /miso sesame ginger/],
+  ["juice", /^(lime|lemon) squeeze$/],
+  ["spicy", /crushed red pepper/],
+  ["herbs", /seasoning/],
+  ["bun", /^bread$|focaccia/],
+  ["bowl", /^no bases?$/],
 ];
 
 export function normalizeFoodName(name: string): string {
