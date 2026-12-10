@@ -11,6 +11,8 @@ function parseIngredientPortion(value: string | undefined) {
   const normalized = value?.trim().toLowerCase();
   if (normalized === "light") return 0.5;
   if (normalized === "extra") return 2;
+  // A whole count, e.g. "vanilla-syrup:4" for a drink's four pumps.
+  if (normalized && /^\d+$/.test(normalized)) return Number(normalized);
   return 1;
 }
 
