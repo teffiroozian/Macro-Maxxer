@@ -5,6 +5,8 @@ export const THEME_EVENT = "macro-maxxer-theme";
 // Runs in the root head before paint. Light is always the first-visit
 // default, independent of device appearance. Storage may be unavailable in
 // private WebViews; manual selection still applies for the current session.
+// Inside the native app the theme is locked to light (dark mode is parked):
+// a stored 'dark' and theme events are ignored there.
 export const themeBootstrapScript = `(() => {
   const key = ${JSON.stringify(THEME_STORAGE_KEY)};
   const read = () => {
@@ -12,6 +14,9 @@ export const themeBootstrapScript = `(() => {
     catch { return 'light'; }
   };
   const apply = theme => document.documentElement.classList.toggle('dark', theme === 'dark');
+  let native = false;
+  try { native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()); } catch {}
+  if (native) { apply('light'); return; }
   apply(read());
   window.addEventListener('storage', event => {
     if (event.key === key || event.key === null) apply(read());

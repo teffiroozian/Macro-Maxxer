@@ -1,7 +1,7 @@
 "use client";
-import { useCallback, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useCallback, useState, type ReactNode } from "react";
 import Link from "@/components/native/NativeLink";
-import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Moon, Shield, Store, Zap, type LucideIcon } from "lucide-react";
+import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Shield, Store, Zap, type LucideIcon } from "lucide-react";
 import OrderSheet from "@/components/native/order/OrderSheet";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
@@ -11,7 +11,6 @@ import { buildCartMacroTotals } from "@/lib/cart/nutrition";
 import { DEFAULT_SORT_CHOICES, setPreferences, usePreferences } from "@/lib/native/preferences";
 import { getProteinPer100Calories } from "@/lib/nutrition";
 import { getAllRestaurants } from "@/lib/restaurants";
-import { getTheme, setTheme, subscribeToTheme, type Theme } from "@/lib/theme";
 
 const restaurants = getAllRestaurants();
 // Same address as the privacy policy and terms.
@@ -83,8 +82,7 @@ export default function NativeProfilePage() {
   const ready = useStorageReady();
   const { meals, items, orders } = useSavedLibrary();
   const prefs = usePreferences();
-  const theme = useSyncExternalStore(subscribeToTheme, getTheme, (): Theme => "light");
-  const [sheet, setSheet] = useState<"sort" | "theme" | null>(null);
+  const [sheet, setSheet] = useState<"sort" | null>(null);
   const close = useCallback(() => setSheet(null), []);
 
   // Stats come from what's saved on this device.
@@ -128,7 +126,6 @@ export default function NativeProfilePage() {
 
       <Group title="Preferences">
         <Row Icon={ArrowDownWideNarrow} title="Default sort" detail="Restaurant menus open sorted this way" onClick={() => setSheet("sort")}>{value(sortLabel)}</Row>
-        <Row Icon={Moon} title="Appearance" onClick={() => setSheet("theme")}>{value(theme === "dark" ? "Dark" : "Light")}</Row>
         <div className="flex min-h-[62px] items-center gap-3.5 px-4 py-2">
           <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Zap size={19} strokeWidth={2.1} fill="currentColor" aria-hidden="true" /></span>
           <span className="min-w-0 flex-1">
@@ -150,13 +147,6 @@ export default function NativeProfilePage() {
         <OrderSheet title="Default sort" onClose={close}>
           <div role="radiogroup" aria-label="Default sort" className="[&>*+*]:border-t [&>*+*]:border-slate-100 dark:[&>*+*]:border-divider">
             {DEFAULT_SORT_CHOICES.map((c) => <Choice key={c.value} label={c.label} on={c.value === prefs.defaultSort} onPick={() => { setPreferences({ defaultSort: c.value }); close(); }} />)}
-          </div>
-        </OrderSheet>
-      ) : null}
-      {sheet === "theme" ? (
-        <OrderSheet title="Appearance" onClose={close}>
-          <div role="radiogroup" aria-label="Appearance" className="[&>*+*]:border-t [&>*+*]:border-slate-100 dark:[&>*+*]:border-divider">
-            {(["light", "dark"] as const).map((t) => <Choice key={t} label={t === "dark" ? "Dark" : "Light"} on={theme === t} onPick={() => { setTheme(t); close(); }} />)}
           </div>
         </OrderSheet>
       ) : null}

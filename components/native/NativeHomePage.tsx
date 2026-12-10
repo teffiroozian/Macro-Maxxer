@@ -2,7 +2,6 @@
 import { useBrowsingHistory } from "@/lib/history/useBrowsingHistory";
 import { useMenuItemSearch } from "@/lib/search/useMenuItemSearch";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import ThemeToggle from "@/components/ThemeToggle";
 import HomeHeader from "./home/HomeHeader";
 import CurrentOrderCard from "./home/CurrentOrderCard";
 import FavoriteRestaurants from "./home/FavoriteRestaurants";
@@ -35,7 +34,6 @@ export default function NativeHomePage({ restaurants, itemCounts = {} }: {
         {!browsed || searchIndex ? <ContinueBrowsingCarousel history={history} restaurants={restaurants} index={searchIndex ?? []} /> : null}
         <JustAddedCarousel restaurants={restaurants} />
         <ExploreCarousel restaurants={restaurants} />
-        <div className="mt-8 flex justify-center"><ThemeToggle /></div>
       </div>
       <NativeOnboarding restaurants={restaurants} />
     </main>
