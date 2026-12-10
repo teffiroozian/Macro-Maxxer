@@ -15,176 +15,16 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "update", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "setRefresh", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "setAppearance", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "beginSlide", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "finishSlide", returnType: CAPPluginReturnPromise),
     ]
 
     private var bar: UIView?
     private var refresher: MacroRefreshControl?
     private var dark = false
 
-    // MARK: Page slides
-    //
-    // A push or pop between screens, run by UIKit. A picture of the current
-    // screen goes under the web view, and the web view turns almost fully
-    // transparent while the next page renders in it, so the person keeps
-    // seeing the old screen. Then the web view itself slides in from the
-    // right over the picture (or, going back, the picture slides off to the
-    // right over the web view). The web view is never covered: covering it
-    // made every picture of it show the cover instead of the new page.
-    private var slideCover: UIView?
-    private var slideDim: UIView?
-    private var slideDirection = "forward"
-    var slideLog = ""
-    private var slideCount = 0
-    private let slideClock = Date()
-    private func mark(_ what: String) { slideLog += "\(Int(Date().timeIntervalSince(slideClock) * 1000)) \(what)\n" }
+    // Page slides between screens run in the web page itself
+    // (lib/native/pageTransition.ts). Nothing native covers or pictures the
+    // web view, so this bar stays on top through every slide.
 
-    private func endSlide(_ webView: WKWebView) {
-        slideCover?.removeFromSuperview()
-        slideDim?.removeFromSuperview()
-        slideCover = nil
-        slideDim = nil
-        webView.alpha = 1
-        webView.transform = .identity
-        webView.layer.shadowOpacity = 0
-    }
-
-    @objc func beginSlide(_ call: CAPPluginCall) {
-        let direction = call.getString("direction") ?? "forward"
-        mark("beginSlide called")
-        DispatchQueue.main.async { [weak self] in
-            guard let self, let webView = self.bridge?.webView, let host = self.bridge?.viewController?.view else {
-                call.resolve(["ok": false])
-                return
-            }
-            self.endSlide(webView)
-            // WebKit's own picture of the page. (Drawing the view hierarchy
-            // instead sometimes gave an all-black picture on the phone.)
-            let config = WKSnapshotConfiguration()
-            config.afterScreenUpdates = true // waits for unpainted parts, e.g. right after a scroll
-            webView.takeSnapshot(with: config) { [weak self] image, _ in
-                guard let self else { return }
-                let light = image.map { Self.brightness($0) } ?? 0
-                self.mark("old picture taken, brightness \(Int(light * 100))")
-                // No picture, or a black one: skip the slide and just navigate.
-                guard let image, light > 0.08 else {
-                    call.resolve(["ok": false])
-                    return
-                }
-                #if DEBUG
-                if ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1" {
-                    let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
-                    try? image.jpegData(compressionQuality: 0.5)?.write(to: folder.appendingPathComponent("cover\(self.slideCount + 1).jpg"))
-                }
-                #endif
-                let cover = UIImageView(image: image)
-                cover.frame = webView.frame
-                cover.isUserInteractionEnabled = true // swallow taps while the next page loads
-                // On top of the web view: the person keeps seeing the screen
-                // they were on while the next page renders underneath.
-                host.insertSubview(cover, aboveSubview: webView)
-                if let bar = self.bar { host.bringSubviewToFront(bar) }
-                self.slideCover = cover
-                self.slideDirection = direction
-                // Never leave the app stuck on a picture if the page doesn't report back.
-                DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self, weak cover] in
-                    guard let self, let cover, self.slideCover === cover else { return }
-                    self.endSlide(webView)
-                }
-                call.resolve(["ok": true])
-            }
-        }
-    }
-
-    // Average brightness of a picture, 0 (black) to 1 (white).
-    private static func brightness(_ image: UIImage) -> CGFloat {
-        guard let cg = image.cgImage else { return 0 }
-        var pixels = [UInt8](repeating: 0, count: 8 * 8 * 4)
-        guard let context = CGContext(data: &pixels, width: 8, height: 8, bitsPerComponent: 8, bytesPerRow: 32,
-                                      space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return 0 }
-        context.draw(cg, in: CGRect(x: 0, y: 0, width: 8, height: 8))
-        var total = 0
-        for i in stride(from: 0, to: pixels.count, by: 4) { total += Int(pixels[i]) + Int(pixels[i + 1]) + Int(pixels[i + 2]) }
-        return CGFloat(total) / CGFloat(64 * 3 * 255)
-    }
-
-    @objc func finishSlide(_ call: CAPPluginCall) {
-        DispatchQueue.main.async { [weak self] in
-            guard let self, let webView = self.bridge?.webView, let host = self.bridge?.viewController?.view,
-                  let cover = self.slideCover else {
-                call.resolve()
-                return
-            }
-            if call.getBool("animate") == false {
-                self.endSlide(webView)
-                call.resolve()
-                return
-            }
-            self.mark("finishSlide, animating")
-            let width = host.bounds.width
-            let forward = self.slideDirection != "back"
-            let dim = UIView(frame: webView.frame)
-            dim.backgroundColor = .black
-            dim.isUserInteractionEnabled = false
-            self.slideDim = dim
-            // The screen that moves the whole width gets the edge shadow.
-            let moving: UIView = forward ? webView : cover
-            moving.layer.shadowColor = UIColor.black.cgColor
-            moving.layer.shadowOpacity = 0.12
-            moving.layer.shadowRadius = 12
-            moving.layer.shadowOffset = CGSize(width: -4, height: 0)
-            if forward {
-                // Picture goes under, dimming as it drifts left; page comes in
-                // from the right. Both changes land in the same frame.
-                host.insertSubview(cover, belowSubview: webView)
-                host.insertSubview(dim, aboveSubview: cover)
-                dim.alpha = 0
-                webView.transform = CGAffineTransform(translationX: width, y: 0)
-            } else {
-                // Page under, coming back from the left; picture slides off to the right.
-                host.insertSubview(cover, aboveSubview: webView)
-                host.insertSubview(dim, belowSubview: cover)
-                dim.alpha = 0.1
-                webView.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
-                dim.transform = webView.transform
-            }
-            webView.alpha = 1
-            if let bar = self.bar { host.bringSubviewToFront(bar) }
-            self.refresher?.bringToFront()
-            let animator = UIViewPropertyAnimator(duration: 0.42, timingParameters: UISpringTimingParameters(dampingRatio: 1))
-            animator.addAnimations {
-                if forward {
-                    webView.transform = .identity
-                    cover.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
-                    dim.transform = cover.transform
-                    dim.alpha = 0.1
-                } else {
-                    cover.transform = CGAffineTransform(translationX: width, y: 0)
-                    webView.transform = .identity
-                    dim.transform = .identity
-                    dim.alpha = 0
-                }
-            }
-            animator.addCompletion { [weak self] _ in
-                self?.mark("animation done")
-                if self?.slideCover === cover { self?.endSlide(webView) }
-            }
-            animator.startAnimation()
-            #if DEBUG
-            self.slideCount += 1
-            for delay in [0.03, 0.1, 0.2, 0.3] {
-                DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
-                    let x = { (v: UIView) in Int(v.layer.presentation()?.affineTransform().tx ?? -999) }
-                    self?.mark("at \(delay)s page x \(x(webView)), picture x \(x(cover)), page alpha \(webView.alpha)")
-                }
-            }
-            #endif
-            call.resolve()
-        }
-    }
-
-    // Turns the macro ring pull-to-refresh on for the page showing now.
     @objc func setRefresh(_ call: CAPPluginCall) {
         let enabled = call.getBool("enabled") ?? false
         DispatchQueue.main.async { [weak self] in
@@ -237,23 +77,6 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         DispatchQueue.main.asyncAfter(deadline: .now() + 7) { [weak self] in self?.runDebugShots() }
     }
 
-    // Mid-slide pictures, from the render server so they show the moving
-    // layers as they are on screen.
-    // Pictures of the whole screen mid-slide (what the person sees).
-    func captureSlideFrames(_ host: UIView) {
-        guard ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1", let window = host.window else { return }
-        let n = slideCount
-        let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
-        for delay in [0.0, 0.08, 0.16, 0.3] {
-            DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
-                let image = UIGraphicsImageRenderer(bounds: window.bounds, format: { let f = UIGraphicsImageRendererFormat(); f.scale = 1; return f }()).image { _ in
-                    window.drawHierarchy(in: window.bounds, afterScreenUpdates: false)
-                }
-                try? image.jpegData(compressionQuality: 0.6)?.write(to: folder.appendingPathComponent("slide\(n)-\(Int(delay * 1000)).jpg"))
-            }
-        }
-    }
-
     private func runDebugShots() {
         guard let webView = bridge?.webView, let window = webView.window else { return }
         let folder = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("debug")
@@ -290,35 +113,41 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + delay + 1.5) {
             scroll.setContentOffset(.zero, animated: false)
-            // Then a page slide: open a restaurant the way a tap would, and
-            // check the tab bar is still there once the slide has ended.
-            // Records what the page does during the slide (URL, loading
-            // skeleton, scroll, page height) and films the screen.
-            let probe = """
-            window.__navlog = []; const t0 = performance.now();
-            const tick = () => { const n = performance.now() - t0; window.__navlog.push([Math.round(n), location.pathname + location.search, !!document.querySelector('[data-route-loading]'), Math.round(scrollY), document.documentElement.scrollHeight, document.documentElement.dataset.nav || '-', document.body.getElementsByTagName('*').length].join(' ')); if (n < 1500) setTimeout(tick, 16); };
-            tick();
-            document.querySelector('a[href="/restaurant/chipotle"]')?.click(); 1
-            """
-            webView.evaluateJavaScript(probe, completionHandler: nil)
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) { [weak self] in
-                webView.evaluateJavaScript("window.__navlog.join('\\n')") { [weak self] result, _ in
-                    let log = ((result as? String) ?? "no log") + "\n\nnative:\n" + (self?.slideLog ?? "")
-                    try? log.write(to: folder.appendingPathComponent("navlog.txt"), atomically: true, encoding: .utf8)
+            // Then page slides, the way taps would: pushes and pops by path
+            // and by query, with the bar checked after each. Every slide
+            // logs its layers' positions frame by frame (window.__mmSlideLog,
+            // lib/native/pageTransition.ts), saved as slides.json.
+            let back = "[...document.querySelectorAll('[data-page-root] button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
+            let steps: [(String, String, Double)] = [
+                ("4-restaurant", "window.__mmSlideDebug = true; window.__mmSlideLog = []; document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
+                ("5-builder", "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", 2.5),
+                ("6-back-to-restaurant", back, 2.0),
+                ("7-back-to-home", back, 2.0),
+                ("8-restaurant2", "document.querySelector('[data-page-root] a[href^=\"/restaurant/\"]:not([href=\"/restaurant/chipotle\"])')?.click(); 1", 2.0),
+                ("9-category", "[...document.querySelectorAll('[data-page-root] button')].find(b => /, \\d+ items?$/.test(b.getAttribute('aria-label') || ''))?.click(); 1", 2.0),
+                ("10-category-back", back, 2.0),
+            ]
+            var bars = ""
+            func run(_ index: Int) {
+                guard index < steps.count else {
+                    webView.evaluateJavaScript("JSON.stringify(window.__mmSlideLog || [])") { result, _ in
+                        try? ((result as? String) ?? "[]").write(to: folder.appendingPathComponent("slides.json"), atomically: true, encoding: .utf8)
+                        try? bars.write(to: folder.appendingPathComponent("after-slide.txt"), atomically: true, encoding: .utf8)
+                        try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
+                    }
+                    return
+                }
+                let (name, script, wait) = steps[index]
+                webView.evaluateJavaScript(script, completionHandler: nil)
+                DispatchQueue.main.asyncAfter(deadline: .now() + wait) { [weak self] in
+                    shot(name)
+                    webView.evaluateJavaScript("location.pathname + location.search") { url, _ in
+                        bars += "\(name) \((url as? String) ?? "?") " + (self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha) frame=\($0.frame)" } ?? "no bar") + "\n"
+                        run(index + 1)
+                    }
                 }
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { [weak self] in
-                shot("4-after-slide")
-                let state = self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)\n" } ?? "no bar\n"
-                // And a ready-made item, which opens in the builder.
-                webView.evaluateJavaScript("[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", completionHandler: nil)
-                DispatchQueue.main.asyncAfter(deadline: .now() + 3) { [weak self] in
-                    shot("5-builder")
-                    let builder = self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)\n" } ?? "no bar\n"
-                    try? (state + builder + "\n" + (self?.slideLog ?? "")).write(to: folder.appendingPathComponent("after-slide.txt"), atomically: true, encoding: .utf8)
-                    try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
-                }
-            }
+            run(0)
         }
     }
     #endif

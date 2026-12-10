@@ -19,9 +19,6 @@ type NativeTabBarPlugin = Plugin & {
   }): Promise<void>;
   setRefresh(options: { enabled: boolean }): Promise<void>;
   setAppearance(options: { dark: boolean }): Promise<void>;
-  // Page slides run by UIKit (lib/native/pageTransition.ts).
-  beginSlide(options: { direction: "forward" | "back" }): Promise<{ ok: boolean }>;
-  finishSlide(): Promise<void>;
   addListener(event: "tap", listener: (data: { id: NativeDestination }) => void): Promise<PluginListenerHandle>;
   addListener(event: "refresh", listener: () => void): Promise<PluginListenerHandle>;
 };
@@ -136,8 +133,8 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
     const tap = NativeTabBar.addListener("tap", ({ id }) => onTapRef.current(id));
     const observer = new MutationObserver(schedule);
     observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "open", "hidden"] });
-    // During a page slide the old screen is a frozen picture, so the cover
-    // check can't see the web bar and hides the native one. Nothing in the
+    // During a page slide the old screen is a frozen copy over the page, so
+    // the cover check can't see the web bar and hides the native one. Nothing in the
     // page changes when the slide ends, so check again then (data-nav goes
     // away), or the bar stays hidden until the next scroll.
     const slideObserver = new MutationObserver(schedule);
