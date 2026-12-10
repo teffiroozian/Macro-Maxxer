@@ -86,6 +86,14 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 call.resolve()
                 return
             }
+            // Default: no slide. The finished page simply replaces the old
+            // screen in one frame.
+            if call.getBool("animate") != true {
+                self.mark("finishSlide, swap")
+                self.endSlide(webView)
+                call.resolve()
+                return
+            }
             self.mark("finishSlide, animating")
             let width = host.bounds.width
             let forward = self.slideDirection != "back"

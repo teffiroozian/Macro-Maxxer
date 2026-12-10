@@ -71,8 +71,9 @@ export function slideTo(direction: SlideDirection, navigate: () => void) {
   const root = document.documentElement;
   const before = window.location.href;
 
-  // In the app, UIKit runs the slide with pictures of the two screens
-  // (NativeTabBarPlugin.beginSlide/finishSlide).
+  // In the app there is no slide: the current screen stays up (a native
+  // picture of it) until the next page is fully drawn, then the two swap in
+  // a single frame (NativeTabBarPlugin.beginSlide/finishSlide).
   const native = nativeSlides();
   if (native) {
     if (sliding) {
