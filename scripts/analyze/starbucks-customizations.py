@@ -32,8 +32,8 @@ CANADA = ROOT / "data/restaurants/starbucks/estimates/canada-2016-beverage-nutri
 OUT = ROOT / "data/restaurants/starbucks/generated/customizations.json"
 
 SOURCE = "Starbucks Canada Beverage Nutrition Master List (2016), Add-Ons table"
-NOTE = ("Estimated: Starbucks no longer publishes US numbers for drink changes, "
-        "so edits use Starbucks Canada's own published add-on and milk numbers.")
+NOTE = ("Estimated: Starbucks no longer publishes numbers for drink changes, so edits are worked out "
+        "from Starbucks' own US drink panels and its Canadian add-on table.")
 
 
 def macros(cal, protein, carbs, fat, **extra):
@@ -74,6 +74,27 @@ CA_NAME = {  # US name -> Canada 2016 name, when they differ
     "Strawberry Crème Frappuccino Blended Beverage": "Strawberries & Crème Frappuccino Blended Beverage",
 }
 GATE_CAL = 10
+
+# US-derived parts (2026-12-10): Starbucks' own current US panels, by subtraction.
+# Cold Brew + N vanilla pumps + one part. Vanilla is 20 cal a pump in the US too:
+# Grande Vanilla Sweet Cream Cold Brew 110 - Cold Brew 5 - sweet cream 65
+# (Vanilla Sweet Cream Nitro 70 - Nitro 5) = 40 = 2 pumps x 20.
+US_COLD_BREW_PARTS = {
+    2121866: ("Vanilla Sweet Cream", "Vanilla Sweet Cream Cold Brew", "Creamer"),
+    2123906: ("Nondairy Vanilla Sweet Cream", "Nondairy Vanilla Sweet Cream Cold Brew", "Creamer"),
+    2123557: ("Salted Caramel Cream Cold Foam", "Salted Caramel Cream Cold Brew", "Cold Foam"),
+    2123643: ("Chocolate Cream Cold Foam", "Chocolate Cream Cold Brew", "Cold Foam"),
+    40729: ("Orange Cream Cold Foam", "Orange Cream Cold Brew", "Cold Foam"),
+    2123865: ("Nondairy Salted Caramel Cream Cold Foam", "Nondairy Salted Caramel Cream Cold Brew", "Cold Foam"),
+    2123870: ("Nondairy Vanilla Sweet Cream Cold Foam", "Cold Brew with Nondairy Vanilla Sweet Cream Cold Foam", "Cold Foam"),
+    2123868: ("Nondairy Chocolate Cream Cold Foam", "Nondairy Chocolate Cream Cold Brew", "Cold Foam"),
+    28493: ("Vanilla Protein Cold Foam", "Vanilla Protein Cream Cold Brew", "Cold Foam"),
+}
+# Same pumps, same drink, same US panel as the hazelnut version (Iced Hazelnut / Brown Sugar /
+# Horchata Oatmilk Shaken Espresso are equal at every size), so these pump like hazelnut.
+SAME_AS_HAZELNUT = {2123422: "Brown Sugar Syrup", 27524: "Horchata Syrup"}
+NUTR_KEYS = ["calories", "protein", "carbs", "totalFat", "satFat", "sodium", "fiber", "sugars"]
+US_NOTE = "US panels by subtraction"
 
 
 def clean(name):
@@ -121,6 +142,33 @@ def milk_gate(item, product, variant_by_sku, ca_rows, report):
     return checked > 0 and not failed
 
 
+def us_derived(menu, items_by_id):
+    """Per-size US part values from Starbucks' current US panels (see US_COLD_BREW_PARTS)."""
+    panel, recipe_of = {}, {}
+    for resp in menu["responses"]:
+        for p in resp["response"]["products"]:
+            item = items_by_id.get(f"starbucks-{p['productNumber']}-{p['formCode'].lower()}")
+            if not item:
+                continue
+            by_sku = {v["source"]["nutrition"]["sku"]: v for v in item.get("variants", [])}
+            for size in p["sizes"]:
+                v = by_sku.get(size["sku"])
+                if v:
+                    panel[(clean(item["name"]), size["name"])] = v["nutrition"]
+                    recipe_of[(clean(item["name"]), size["name"])] = {
+                        r["productOption"]["productNumber"]: r for r in (size.get("recipe") or {}).get("default") or []}
+    out = {}
+    for pn, (name, drink, _) in US_COLD_BREW_PARTS.items():
+        for size in ("Tall", "Grande", "Venti", "Trenta"):
+            a, base = panel.get((clean(drink), size)), panel.get(("Cold Brew", size))
+            if not a or not base:
+                continue
+            pumps = recipe_of[(clean(drink), size)].get(111, {}).get("quantity", 0)
+            n = {k: round((a.get(k) or 0) - (base.get(k) or 0) - pumps * (SYRUP.get(k) or 0), 2) for k in NUTR_KEYS}
+            out.setdefault(pn, {})[size] = (n, f"{drink} {size} {a['calories']} - Cold Brew {base['calories']} - {pumps} vanilla pumps x 20")
+    return out
+
+
 def main():
     menu = json.loads(MENU.read_text())
     generated = json.loads(GENERATED.read_text())
@@ -141,6 +189,7 @@ def main():
         })
         return iid
 
+    derived = us_derived(menu, items_by_id)
     items_out = {}
     report = {"items": 0, "itemsWithMilk": 0, "milkSkipped": [], "parts": {}}
 
@@ -200,7 +249,7 @@ def main():
 
                 # Syrups and mocha
                 syrup_ids = []
-                for pn, name in {**FLAVOURED_SYRUPS, **SF_SYRUPS}.items():
+                for pn, name in {**FLAVOURED_SYRUPS, **SF_SYRUPS, **SAME_AS_HAZELNUT}.items():
                     if pn in options or pn in recipe:
                         iid = ingredient(f"starbucks-syrup-{pn}", name, SF_SYRUP if pn in SF_SYRUPS else SYRUP, 12, "Syrups")
                         syrup_ids.append(iid)
@@ -234,6 +283,24 @@ def main():
                             entries.append(f"{iid}:1")
                 group("Toppings", topping_ids)
 
+                # Sweet cream splashes and cold foams (US-derived, by size; iced drinks only)
+                for tab in ("Creamer", "Cold Foam"):
+                    ids = []
+                    for pn, (name, _drink, kind) in US_COLD_BREW_PARTS.items():
+                        if kind != tab or temp != "cold" or not (pn in options or pn in recipe):
+                            continue
+                        value = derived.get(pn, {}).get(size["name"])
+                        if not value:
+                            continue
+                        iid = f"starbucks-us-{pn}-{size['name'].lower()}"
+                        if iid not in ingredients:
+                            ingredient(iid, name, value[0], 1, tab)
+                            ingredients[iid]["source"]["estimate"] = {"method": "us-panels-by-subtraction", "source": value[1]}
+                        ids.append(iid)
+                        if pn in recipe and recipe[pn].get("sizeCode") != "no":
+                            entries.append(f"{iid}:1")
+                    group(tab, ids)
+
                 if groups:
                     by_variant[variant["id"]] = entries
                     custom_by_variant[variant["id"]] = {"ingredientCategories": groups}
@@ -252,12 +319,13 @@ def main():
 
     for ing in ingredients.values():
         # Per-size records (milk swaps, whipped cream by size) stay out of the restaurant-wide Ingredients view.
-        if ing["id"].startswith(("starbucks-milk-", "starbucks-whip-")):
+        if ing["id"].startswith(("starbucks-milk-", "starbucks-whip-", "starbucks-us-")):
             ing["hideFromIngredientView"] = True
         report["parts"][ing["name"]] = report["parts"].get(ing["name"], 0) + 1
     rules = {g: {"maxQuantity": 1 if g == "starbucks-edits-milk" else 12, "allowNone": g != "starbucks-edits-milk"}
              for g in ("starbucks-edits-milk", "starbucks-edits-espresso", "starbucks-edits-syrups",
-                       "starbucks-edits-sauces", "starbucks-edits-matcha", "starbucks-edits-toppings")}
+                       "starbucks-edits-sauces", "starbucks-edits-matcha", "starbucks-edits-toppings",
+                       "starbucks-edits-creamer", "starbucks-edits-cold-foam")}
     OUT.write_text(json.dumps({
         "source": SOURCE, "decision": "Tef 2026-12-10: use Canada's official add-on numbers for US drinks, marked Estimated.",
         "ingredients": list(ingredients.values()), "items": items_out, "categoryRules": rules,

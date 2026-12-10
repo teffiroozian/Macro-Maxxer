@@ -39,8 +39,22 @@ test("Starbucks edits use Canada's published numbers", () => {
 
 test("Starbucks only offers parts with a published number", () => {
   const names = new Set(menu.ingredients.map((ingredient) => ingredient.name));
-  for (const missing of ["Brown Sugar Syrup", "Classic Syrup", "White Chocolate Mocha Sauce", "Vanilla Sweet Cream Cold Foam", "Oatmilk", "Almondmilk"]) {
+  for (const missing of ["Pecan Syrup", "Classic Syrup", "White Chocolate Mocha Sauce", "Vanilla Sweet Cream Cold Foam", "Oatmilk", "Almondmilk"]) {
     assert.equal(names.has(missing), false, missing);
   }
   assert.ok(menu.ingredients.every((ingredient) => !/ice/i.test(ingredient.name)));
+});
+
+test("Starbucks cold foams and sweet cream come from US panels by size", () => {
+  const drink = item("starbucks-2122795-iced"); // Salted Caramel Cream Cold Brew
+  const variant = grande(drink);
+  const ingredients = allIngredients(tabsFor(drink, variant));
+  const foam = ingredients.find((ingredient) => ingredient.id === "starbucks-us-2123557-grande");
+  assert.equal(foam.defaultCount, 1);
+  // 240 Grande - 5 Cold Brew - 2 vanilla pumps x 20 = 195.
+  assert.equal(calculateIngredientCountTotals({ "starbucks-us-2123557-grande": 0 }, ingredients).calories, -195);
+  const coldBrew = item("starbucks-2121255-iced");
+  const options = allIngredients(tabsFor(coldBrew, grande(coldBrew))).map((ingredient) => ingredient.label);
+  assert.ok(options.includes("Vanilla Sweet Cream"));
+  assert.ok(options.includes("Vanilla Protein Cold Foam"));
 });
