@@ -86,10 +86,7 @@ export default function GlobalNav({ children }: { children: ReactNode }) {
           />
         </>
       ) : null}
-      {IS_CAPACITOR_BUILD ? (
-        // The screen that slides on a push or pop (lib/native/pageTransition.ts).
-        <div data-page-root="">{children}</div>
-      ) : isRestaurant ? children : (
+      {IS_CAPACITOR_BUILD || isRestaurant ? children : (
         <div className="pt-[var(--global-mobile-nav-height)] lg:pt-16" style={{ "--global-mobile-nav-height": `${mobileNavHeight}px` } as CSSProperties}>
           {children}
         </div>

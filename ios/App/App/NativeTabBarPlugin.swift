@@ -21,10 +21,6 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     private var refresher: MacroRefreshControl?
     private var dark = false
 
-    // Page slides between screens run in the web page itself
-    // (lib/native/pageTransition.ts). Nothing native covers or pictures the
-    // web view, so this bar stays on top through every slide.
-
     @objc func setRefresh(_ call: CAPPluginCall) {
         let enabled = call.getBool("enabled") ?? false
         DispatchQueue.main.async { [weak self] in
@@ -113,43 +109,19 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + delay + 1.5) {
             scroll.setContentOffset(.zero, animated: false)
-            // Then page slides, the way taps would: pushes and pops by path
-            // and by query, with the bar checked after each. Every slide
-            // logs its layers' positions frame by frame (window.__mmSlideLog,
-            // lib/native/pageTransition.ts), saved as slides.json.
-            func swipe(_ to: Int, _ ms: Int) -> String {
-                return """
-                (async () => { try {
-                  const y = 420, frame = () => new Promise(r => requestAnimationFrame(r));
-                  const target = document.elementFromPoint(6, y) || document.body;
-                  const fire = (type, x) => { const t = new Touch({ identifier: 7, target, clientX: x, clientY: y, pageX: x, pageY: y + scrollY, screenX: x, screenY: y }); target.dispatchEvent(new TouchEvent(type, { touches: type === 'touchend' ? [] : [t], targetTouches: type === 'touchend' ? [] : [t], changedTouches: [t], bubbles: true, cancelable: true })); };
-                  fire('touchstart', 6); const n = Math.round(\(ms) / 16);
-                  for (let i = 1; i <= n; i++) { await frame(); fire('touchmove', 6 + (\(to) - 6) * i / n); }
-                  await frame(); fire('touchend', \(to));
-                } catch (e) { window.__mmSwipeError = String(e); } })(); 1
-                """
-            }
-            let back = "[...document.querySelectorAll('[data-page-root] button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
+            // Then open screens the way taps would, and check after each that
+            // the page sits at x 0 and the bar is still there.
+            let back = "[...document.querySelectorAll('button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
             let steps: [(String, String, Double)] = [
-                ("4-restaurant", "window.__mmSlideDebug = true; window.__mmSlideLog = []; document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
+                ("4-restaurant", "document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
                 ("5-builder", "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", 2.5),
                 ("6-back-to-restaurant", back, 2.0),
                 ("7-back-to-home", back, 2.0),
-                ("8-restaurant2", "document.querySelector('[data-page-root] a[href^=\"/restaurant/\"]:not([href=\"/restaurant/chipotle\"])')?.click(); 1", 2.0),
-                ("9-category", "[...document.querySelectorAll('[data-page-root] button')].find(b => /, \\d+ items?$/.test(b.getAttribute('aria-label') || ''))?.click(); 1", 2.0),
-                ("10-category-back", back, 2.0),
-                // Swipes from the left edge, driven by touch events: a short
-                // slow one springs back, a long one goes back to Home.
-                ("11-swipe-cancel", swipe(100, 420), 2.0),
-                ("12-swipe-back", swipe(270, 260), 2.5),
-                ("13-restaurant", "document.querySelector('[data-page-root] a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
-                ("14-swipe-back", swipe(300, 220), 2.5),
             ]
             var bars = ""
             func run(_ index: Int) {
                 guard index < steps.count else {
-                    webView.evaluateJavaScript("JSON.stringify({ slides: window.__mmSlideLog || [], swipeError: window.__mmSwipeError || null })") { result, _ in
-                        try? ((result as? String) ?? "[]").write(to: folder.appendingPathComponent("slides.json"), atomically: true, encoding: .utf8)
+                    DispatchQueue.main.async {
                         try? bars.write(to: folder.appendingPathComponent("after-slide.txt"), atomically: true, encoding: .utf8)
                         try? "done".write(to: folder.appendingPathComponent("done.txt"), atomically: true, encoding: .utf8)
                     }
@@ -159,7 +131,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 webView.evaluateJavaScript(script, completionHandler: nil)
                 DispatchQueue.main.asyncAfter(deadline: .now() + wait) { [weak self] in
                     shot(name)
-                    webView.evaluateJavaScript("location.pathname + location.search") { url, _ in
+                    webView.evaluateJavaScript("location.pathname + location.search + ' left ' + [document.documentElement, document.body, ...document.body.children].map(e => Math.round(e.getBoundingClientRect().left)).filter(x => x !== 0).length + ' off-zero, transforms ' + [...document.body.querySelectorAll('*')].filter(e => e.style.transform).length") { url, _ in
                         bars += "\(name) \((url as? String) ?? "?") " + (self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha) frame=\($0.frame)" } ?? "no bar") + "\n"
                         run(index + 1)
                     }
