@@ -13,3 +13,12 @@ export type ImportedRestaurant = {
   sampledLocation: { label: string; locationUrl: string };
 };
 export type ImportedCatalog = { version: 1; restaurants: ImportedRestaurant[] };
+
+// What the "import-catalog" alias provides: the restaurant list with each
+// menu's section order, plus menus either bundled (eagerMenus, iPhone app and
+// tests) or loaded on demand (menuLoaders, website).
+export type ImportedCatalogModule = {
+  restaurants: Array<{ entry: RestaurantIndexEntry; categoryOrder?: string[] }>;
+  eagerMenus: Record<string, RestaurantMenu>;
+  menuLoaders: Record<string, () => Promise<RestaurantMenu>>;
+};

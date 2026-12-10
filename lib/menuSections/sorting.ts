@@ -10,7 +10,7 @@ import {
 } from "@/lib/nutrition";
 import { isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import { MCDONALDS_MENU_SECTION_ORDER } from "@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
-import { getImportedRestaurant } from "@/lib/restaurantImports/catalog";
+import { getImportedCategoryOrder } from "@/lib/restaurantImports/catalog";
 
 export type CategoryMode = "menu" | "ingredients";
 
@@ -250,7 +250,7 @@ const MENU_SECTION_ORDERS: Record<string, readonly string[]> = {
 };
 // An imported restaurant carries its own section order (menu.categoryOrder) from the import config.
 const menuSectionOrder = (restaurantId: string): readonly string[] | undefined =>
-  MENU_SECTION_ORDERS[restaurantId] ?? getImportedRestaurant(restaurantId)?.menu.categoryOrder?.map(normalizeCategory);
+  MENU_SECTION_ORDERS[restaurantId] ?? getImportedCategoryOrder(restaurantId)?.map(normalizeCategory);
 export const hasDeclaredMenuOrder = (restaurantId: string) => Boolean(menuSectionOrder(restaurantId));
 
 // Section names as the restaurant's website writes them, where ours differ.

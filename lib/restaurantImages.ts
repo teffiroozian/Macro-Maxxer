@@ -1,4 +1,3 @@
-import approved from "@/data/restaurant-images/ios-approved.json";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantMenu } from "@/types/menu";
@@ -32,7 +31,10 @@ export type RestaurantImageManifest = { version: 1; assets: RestaurantImageAsset
 // The iOS build and its live development server use the approved library.
 // Web builds retain their existing image-preview behavior.
 export function getRestaurantImageAssets(): RestaurantImageAsset[] {
-  if (IS_CAPACITOR_BUILD) return (approved as RestaurantImageManifest).assets;
+  // A require behind the spelled-out flag (not IS_CAPACITOR_BUILD), so the
+  // bundler drops this 1.3 MB manifest from the website, which never uses it.
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  if (process.env.NEXT_PUBLIC_CAPACITOR_BUILD === "1") return (require("@/data/restaurant-images/ios-approved.json") as RestaurantImageManifest).assets;
   // A require, not an import, so builds without the preview flag leave the
   // review manifest out of the bundle.
   if (process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_RESTAURANT_IMAGE_PREVIEW === "1") {

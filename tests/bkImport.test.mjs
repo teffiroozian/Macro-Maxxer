@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 // BK is only in the staged catalog, so this file runs as the staged preview.
 process.env.NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW = "staged";
@@ -33,9 +34,16 @@ test("BK opens in the staged preview with its own section order", async () => {
   assert.ok(groups[0].rows.some(r => r.name === "Whopper"), "Whopper is under Burgers");
 });
 
-test("Mello Yello Zero is left out (bk.com lists 190 cal for a zero-calorie drink)", () => {
-  assert.equal(byName("Mello Yello Zero"), undefined);
-  assert.ok(!JSON.stringify(menu).includes("bk-mello-yello-zero"));
+test("Mello Yello Zero uses the maker's 0-calorie label, marked Estimated (bk.com lists a wrong 190 cal)", () => {
+  const item = byName("Mello Yello Zero");
+  assert.deepEqual(item.variants.map(v => v.label), ["Value", "Small", "Medium", "Large"]);
+  for (const v of item.variants) {
+    assert.equal(v.nutrition.calories, 0, v.label);
+    assert.equal(v.nutrition.carbs, 0, v.label);
+    assert.equal(v.nutritionEstimated, true, v.label);
+    assert.match(v.estimateNote, /Coca-Cola/);
+    assert.equal(v.nutrition.sodium, undefined, `${v.label}: sodium is not published per cup size`);
+  }
 });
 
 test("Whopper: Make it a combo with fries and a Coca-Cola by default", () => {
@@ -48,7 +56,7 @@ test("Whopper: Make it a combo with fries and a Coca-Cola by default", () => {
   assert.equal(side?.name, "French Fries");
   assert.equal(drink?.name, "Coca-Cola");
   assert.ok(sides.length >= 5 && drinks.length >= 20, "choices offered");
-  assert.ok(!drinks.some(d => d.name === "Mello Yello Zero"));
+  assert.equal(drinks.find(d => d.name === "Mello Yello Zero")?.nutrition.calories, 0);
   const sideVariant = side.variants[0], drinkVariant = drink.variants[0];
   const total = calculateFullComboNutritionTotals({ isComboEligibleCategory: true, comboType: "combo-meal", selectedComboSide: side, selectedComboSideVariant: sideVariant, selectedComboDrink: drink, selectedComboDrinkVariant: drinkVariant });
   assert.equal(total.calories, sideVariant.nutrition.calories + drinkVariant.nutrition.calories);
@@ -136,6 +144,7 @@ test("King Jr. Meals: the toy is the 0-cal default and Soft Serve treats can be 
   }
 });
 
-test("known gaps don't say Mello Yello Zero was kept", () => {
-  assert.ok(!bk.knownGaps.some(g => /Mello Yello Zero/.test(g.name) && /kept|held for review/.test(g.reasons.join(" "))));
+test("known gaps list Mello Yello Zero once, as Estimated", () => {
+  const { knownGaps } = JSON.parse(readFileSync(new URL("./fixtures/first-launch/staged-preview.json", import.meta.url), "utf8")).restaurants.find((r) => r.entry.id === "bk");
+  assert.deepEqual(knownGaps.filter(g => /Mello Yello Zero/.test(g.name)).map(g => g.reasons[0].slice(0, 10)), ["Estimated:"]);
 });

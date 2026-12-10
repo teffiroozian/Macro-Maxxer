@@ -2,7 +2,7 @@
 // lib/restaurants.ts for the matching getRestaurantData switch) rather than
 // the old hand-authored data/restaurants/chickfila.json, which stays in
 // place temporarily as a fallback/reference until runtime QA is complete.
-import { getImportedRestaurant } from "@/lib/restaurantImports/catalog";
+import { getLoadedImportedMenu } from "@/lib/restaurantImports/catalog";
 import chickfilaMenu from "@/data/restaurants/chick-fil-a/generated/restaurant.json";
 import { CHIPOTLE_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter";
 import { STARBUCKS_GENERATED_RUNTIME_MENU } from "@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter";
@@ -39,8 +39,10 @@ const restaurantMenusById: Record<string, RestaurantMenu> = {
   starbucks: STARBUCKS_GENERATED_RUNTIME_MENU,
 };
 
+// Imported menus load on demand on the website; the cart store loads the
+// ones its items need and refreshes once they arrive (stores/cartStore.ts).
 export function getCartRestaurantMenu(restaurantId: string): RestaurantMenu | null {
-  return getImportedRestaurant(restaurantId)?.menu ?? restaurantMenusById[restaurantId] ?? null;
+  return getLoadedImportedMenu(restaurantId) ?? restaurantMenusById[restaurantId] ?? null;
 }
 
 export function getCartItemImagePresentation(
