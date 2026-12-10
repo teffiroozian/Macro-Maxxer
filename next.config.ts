@@ -1,6 +1,7 @@
 import path from "node:path";
 import { networkInterfaces } from "node:os";
 import type { NextConfig } from "next";
+import { splitImportCatalog } from "./scripts/split-import-catalog.mjs";
 
 const isCapacitorBuild = process.env.CAPACITOR_BUILD === "1";
 // `npm run dev:ios`: serve the native iOS interface from the dev server. It
@@ -27,13 +28,19 @@ const importCatalogFile = isDev && importPreview === "1"
   : (isNativeTarget && isDev) || (importPreview === "staged" && (isDev || isNativeTarget))
     ? "./tests/fixtures/first-launch/staged-preview.json"
     : "./lib/restaurantImports/published.json";
+// Split into a small restaurant list plus one menu file per restaurant. The
+// website loads a menu only when it is needed (all of them were 15 MB of
+// JavaScript on every page); the app bundles them all, as before.
+const importCatalogModule = splitImportCatalog(process.cwd(), importCatalogFile, { eager: isNativeTarget });
 
 const nextConfig: NextConfig = {
   // Lower dev-server memory use (8 GB Mac).
   experimental: { webpackMemoryOptimizations: true },
-  turbopack: { resolveAlias: { "import-catalog": importCatalogFile } },
-  webpack: (config) => {
-    config.resolve.alias = { ...config.resolve.alias, "import-catalog$": path.resolve(importCatalogFile) };
+  turbopack: { resolveAlias: { "import-catalog": `./${path.relative(process.cwd(), importCatalogModule)}` } },
+  webpack: (config, { webpack }) => {
+    // A plain alias loses to the tsconfig "paths" entry the tests use, so
+    // swap the request itself.
+    config.plugins.push(new webpack.NormalModuleReplacementPlugin(/^import-catalog$/, importCatalogModule));
     return config;
   },
   ...(isCapacitorBuild ? { output: "export" as const } : {}),

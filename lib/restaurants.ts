@@ -5,7 +5,7 @@ import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import restaurants from "@/data/restaurants/index.json";
 import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
-import { getImportedRestaurant, getImportedRestaurants } from "@/lib/restaurantImports/catalog";
+import { getImportedRestaurantEntries, loadImportedMenu } from "@/lib/restaurantImports/catalog";
 import { withRestaurantExperience } from "@/lib/restaurantExperience";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { withRestaurantImages } from "@/lib/restaurantImages";
@@ -56,7 +56,7 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
 // catalog is used; staged previews never reach a production build.
 // Existing restaurants keep their own loaders and are never replaced.
 export function getAllRestaurants(): RestaurantIndexEntry[] {
-  const imported = getImportedRestaurants().map(({ entry }) => entry);
+  const imported = getImportedRestaurantEntries();
   const live = (id: string) => restaurantIndex.some(entry => entry.id === id && !entry.isComingSoon);
   return [
     ...restaurantIndex.filter(entry => !entry.isComingSoon || !imported.some(other => other.id === entry.id)),
@@ -100,10 +100,10 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
   // the generated data is complete — remove this branch once it's promoted
   // and chickfila.json is retired.
   const loadMenu = runtimeMenuLoaders[restaurant.id] as (() => Promise<RestaurantMenu>) | undefined;
-  const imported = loadMenu ? undefined : getImportedRestaurant(id);
-  if (!loadMenu && !imported) return null;
-  const menu = imported
-    ? withRestaurantExperience(imported.menu)
+  const importedMenu = loadMenu ? undefined : await loadImportedMenu(id);
+  if (!loadMenu && !importedMenu) return null;
+  const menu = importedMenu
+    ? withRestaurantExperience(importedMenu)
     : await loadMenu!();
 
   // pulling important pieces out of the menu

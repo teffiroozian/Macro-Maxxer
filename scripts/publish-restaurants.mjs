@@ -62,8 +62,10 @@ function releaseEntry(entry) {
     .replace(/^Trial import:\s*/i, "")
     .replace(/\s*Isolated staged preview; not published\.?/i, "")
     .trim();
+  const attribution = entry.nutritionSourceAttribution?.replace(/\s*Trial import, not published\.?/i, "").trim();
   return {
     ...entry,
+    ...(attribution === undefined ? {} : { nutritionSourceAttribution: attribution }),
     name: entry.name.replace(/\s*[—-]\s*Staged Preview$/i, ""),
     logo,
     menuFile: PUBLISHED,
@@ -110,7 +112,9 @@ function checkRestaurant(restaurant) {
     }
   }
   if (!release.logo || release.logo === PLACEHOLDER_LOGO) notes.push("no restaurant logo recorded (uses the app logo)");
-  if (/staged|preview|not published/i.test(`${release.name} ${release.description}`)) errors.push(`entry still says it is a preview: "${release.name}" / "${release.description}"`);
+  for (const [key, value] of Object.entries(release)) {
+    if (typeof value === "string" && /staged|preview|not published|trial import/i.test(value)) errors.push(`entry ${key} still says it is a preview: "${value}"`);
+  }
   if (!restaurant.registry) errors.push("no ID registry (saved meals could break on the next update)");
   if (hidden) notes.push(`${hidden} item(s) have no calories and stay hidden in the app`);
   if (restaurant.knownGaps?.length) notes.push(`${restaurant.knownGaps.length} known gap(s) carried from the import review`);

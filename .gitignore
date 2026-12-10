@@ -52,3 +52,4 @@ yarn-error.log*
 # Local asset archive and image-pipeline evidence (lives in the data repo)
 /.byo-assets.tgz
 /docs/image-import/
+/.import-catalog/

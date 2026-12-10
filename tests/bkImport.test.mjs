@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 // BK is only in the staged catalog, so this file runs as the staged preview.
 process.env.NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW = "staged";
@@ -137,5 +138,6 @@ test("King Jr. Meals: the toy is the 0-cal default and Soft Serve treats can be 
 });
 
 test("known gaps don't say Mello Yello Zero was kept", () => {
-  assert.ok(!bk.knownGaps.some(g => /Mello Yello Zero/.test(g.name) && /kept|held for review/.test(g.reasons.join(" "))));
+  const { knownGaps } = JSON.parse(readFileSync(new URL("./fixtures/first-launch/staged-preview.json", import.meta.url), "utf8")).restaurants.find((r) => r.entry.id === "bk");
+  assert.ok(!knownGaps.some(g => /Mello Yello Zero/.test(g.name) && /kept|held for review/.test(g.reasons.join(" "))));
 });

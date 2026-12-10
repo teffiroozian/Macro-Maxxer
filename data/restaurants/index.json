@@ -55,14 +55,5 @@
         "Venti"
       ]
     }
-  },
-  {
-    "id": "panda",
-    "name": "Panda Express",
-    "logo": "/restaurants/pandaexpress/logo.jpeg",
-    "cover": "/restaurants/pandaexpress/cover.jpg",
-    "menuFile": "panda.json",
-    "isMacroFriendly": true,
-    "isComingSoon": true
   }
 ]

@@ -7,6 +7,7 @@ import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nu
 import { CART_STORAGE_KEY, deserializeCartItems, serializeCartItems } from "@/lib/cart/persistence";
 import type { CartItem, CartState } from "@/types/cart";
 import { hapticLight, hapticSuccess } from "@/lib/native/haptics";
+import { loadImportedMenus } from "@/lib/restaurantImports/catalog";
 export type { CartItem, CartMacros, CartState } from "@/types/cart";
 
 let cartState: CartState = {
@@ -60,9 +61,23 @@ const hydrateCartFromStorage = () => {
       lastAddedEventId: null,
       lastAddedPreviewDismissedEventId: null,
     };
+    ensureCartMenus();
   } catch {
     // Leave the current in-memory state intact if storage cannot be read.
   }
+};
+
+// On the website, imported restaurant menus load on demand. Cart details
+// (customizations, breakdowns, images) read them synchronously, so load the
+// menus the cart needs and refresh the cart once they arrive. Copying the
+// items gives every memoized lookup a new input to recompute from.
+const ensureCartMenus = () => {
+  if (typeof window === "undefined") return;
+  void loadImportedMenus(cartState.items.map((item) => item.restaurantId)).then((arrived) => {
+    if (!arrived) return;
+    cartState = { ...cartState, items: cartState.items.map((item) => ({ ...item })) };
+    notify();
+  });
 };
 
 // store all components listening to cart changes
@@ -88,6 +103,7 @@ const onCartStorage = (event: StorageEvent) => {
     lastAddedPreviewDismissedEventId: null,
   };
   notify();
+  ensureCartMenus();
 };
 
 // updates the cart when changes are made and calls notify
@@ -102,6 +118,7 @@ const setCartState = (updater: (prev: CartState) => CartState) => {
   cartState = recent ? next : { ...next, lastAddedItemId: null, lastAddedAt: null, lastAddedEventId: null, lastAddedPreviewDismissedEventId: null };
   persistCartItems();
   notify();
+  ensureCartMenus();
 };
 
 // lets React components subscribe to the cart store

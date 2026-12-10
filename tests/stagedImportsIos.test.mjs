@@ -12,8 +12,12 @@ const published=JSON.parse(await readFile('lib/restaurantImports/published.json'
 const cava=catalog.restaurants.find(r=>r.entry.id==='cava').menu;
 const builders=cava.items.filter(item=>cava.experience.builderItemIds.includes(item.id));
 
-test('staged restaurants are absent from the published catalog used by bundled builds',()=>{
-  for(const id of ['bk','canes','cava','dominos','fiveguys','habit','in-n-out','mod','panda-express','panera','subway','sweetgreen','tacobell','wendys'])assert.ok(!published.restaurants.some(r=>r.entry.id===id),id);
+test('published restaurants come from the staged catalog, without staging labels',()=>{
+  // Published with npm run publish:restaurants (Tef, 2026-12-10: all staged except Burger King).
+  const staged=new Set(catalog.restaurants.map(r=>r.entry.id));
+  assert.ok(published.restaurants.every(r=>staged.has(r.entry.id)));
+  assert.ok(!published.restaurants.some(r=>r.entry.id==='bk'));
+  for(const {entry} of published.restaurants)for(const value of Object.values(entry))if(typeof value==='string')assert.doesNotMatch(value,/staged|preview|not published|trial import/i,entry.id);
   assert.deepEqual(catalog.restaurants.map(r=>r.entry.id).sort(),['bk','canes','cava','dominos','fiveguys','habit','in-n-out','mod','panda-express','panera','subway','sweetgreen','tacobell','wendys']);
 });
 
