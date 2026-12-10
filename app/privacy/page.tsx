@@ -5,7 +5,7 @@ import SurfaceCard from "@/components/ui/SurfaceCard";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Learn how Macro Maxxer handles information when you use the service.",
+  description: "How Macro Maxxer handles information on the website and in the iPhone app.",
   alternates: {
     canonical: "/privacy",
   },
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
               <h1 className="mt-3 font-heading text-3xl font-bold tracking-tight text-slate-950 dark:text-slate-50 sm:text-4xl">
                 Privacy Policy
               </h1>
-              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">Last updated: September 3, 2026</p>
+              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">Last updated: December 10, 2026</p>
             </div>
 
             <SurfaceCard
@@ -43,21 +43,52 @@ export default function PrivacyPage() {
               <section>
                 <h2 className={sectionHeadingClassName}>1. Introduction</h2>
                 <p className={paragraphClassName}>
-                  This Privacy Policy explains how Macro Maxxer handles information when you visit or use our restaurant nutrition and macro discovery service at macromaxxer.com.
+                  This Privacy Policy explains how Macro Maxxer handles information when you use our restaurant nutrition and macro tools, either on the website at macromaxxer.com or in the Macro Maxxer app for iPhone.
+                </p>
+                <p className={paragraphClassName}>
+                  The short version: Macro Maxxer has no accounts and no sign-in. The meals, orders, and preferences you create stay on your own device. The iPhone app does not collect any data, and the website uses analytics only to understand traffic and performance.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>2. Information you provide</h2>
                 <p className={paragraphClassName}>
-                  Macro Maxxer currently does not require user accounts and does not offer forms for submitting personal information. We do not intentionally collect names, email addresses, payment information, health information, or other personal information directly from users.
+                  Macro Maxxer does not require an account and does not offer forms for submitting personal information. We do not collect names, email addresses, phone numbers, payment information, health information, or other personal information from users. If you email us, we receive only what you choose to send in that email.
                 </p>
               </section>
 
               <section>
-                <h2 className={sectionHeadingClassName}>3. Analytics and technical information</h2>
+                <h2 className={sectionHeadingClassName}>3. Information stored on your device</h2>
                 <p className={paragraphClassName}>
-                  We use Google Analytics, Vercel Web Analytics, and Vercel Speed Insights. These third-party analytics and performance services may automatically collect limited technical and usage information, such as:
+                  To make the tools work, Macro Maxxer saves some information locally on your device, using your browser&rsquo;s storage on the website or the app&rsquo;s own storage on iPhone. This includes:
+                </p>
+                <ul className={listClassName}>
+                  <li>Meals and orders you build or save</li>
+                  <li>Restaurants and menu items you viewed recently</li>
+                  <li>Display settings and app preferences</li>
+                </ul>
+                <p className={paragraphClassName}>
+                  This information is never sent to us or to anyone else. It stays on your device until you delete it. You can remove it at any time by clearing your browser&rsquo;s site data for macromaxxer.com, or by deleting the Macro Maxxer app from your iPhone.
+                </p>
+              </section>
+
+              <section>
+                <h2 className={sectionHeadingClassName}>4. The iPhone app</h2>
+                <p className={paragraphClassName}>
+                  The Macro Maxxer iPhone app does not include analytics, advertising, or tracking tools, and it does not collect data that is linked to you or used to track you. All menu and nutrition data is built into the app.
+                </p>
+                <p className={paragraphClassName}>
+                  Some menu item images in the app may load from the restaurant&rsquo;s own image servers. Like any web request, this exposes standard technical information, such as your IP address, to that server. We do not receive or store this information.
+                </p>
+                <p className={paragraphClassName}>
+                  If you choose to share or export an order, the app uses your iPhone&rsquo;s share sheet, and the image or text goes only where you send it.
+                </p>
+              </section>
+
+              <section>
+                <h2 className={sectionHeadingClassName}>5. Website analytics</h2>
+                <p className={paragraphClassName}>
+                  On the website only, we use Google Analytics, Vercel Web Analytics, and Vercel Speed Insights. These services may automatically collect limited technical and usage information, such as:
                 </p>
                 <ul className={listClassName}>
                   <li>Pages viewed and interactions with the site</li>
@@ -65,61 +96,45 @@ export default function PrivacyPage() {
                   <li>Operating system</li>
                   <li>Referring source</li>
                   <li>Performance metrics</li>
-                  <li>Approximate location or IP-derived information, where applicable</li>
+                  <li>Approximate location derived from your IP address</li>
                 </ul>
                 <p className={paragraphClassName}>
-                  These services may use cookies or similar technologies where applicable, subject to their configurations and policies.
-                </p>
-              </section>
-
-              <section>
-                <h2 className={sectionHeadingClassName}>4. How information is used</h2>
-                <p className={paragraphClassName}>We use analytics and technical information to:</p>
-                <ul className={listClassName}>
-                  <li>Understand how Macro Maxxer is used</li>
-                  <li>Improve the product</li>
-                  <li>Diagnose performance or technical issues</li>
-                  <li>Understand traffic and feature usage</li>
-                </ul>
-              </section>
-
-              <section>
-                <h2 className={sectionHeadingClassName}>5. Nutrition and restaurant activity</h2>
-                <p className={paragraphClassName}>
-                  Browsing restaurants, viewing menu items, filtering meals, and using nutrition tools are not currently tied to an identified user account. General interactions with these features may still be included in the analytics information described above.
+                  Google Analytics may use cookies or similar technologies. We use this information only to understand how Macro Maxxer is used, improve the product, and diagnose performance or technical issues. You can limit Google Analytics with your browser&rsquo;s privacy settings or Google&rsquo;s opt-out browser add-on.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>6. Selling or sharing personal information</h2>
                 <p className={paragraphClassName}>
-                  Macro Maxxer does not sell personal information. Our analytics and performance providers may process information on our behalf or for their own applicable purposes according to their terms, settings, and privacy policies.
+                  Macro Maxxer does not sell or rent personal information, does not show ads, and does not share information with data brokers. Our website analytics providers process information on our behalf according to their own terms and privacy policies.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>7. Data retention</h2>
                 <p className={paragraphClassName}>
-                  Analytics data may be retained by the applicable analytics providers according to their settings and retention policies. Retention periods can vary by provider and configuration.
+                  Information stored on your device stays there until you delete it. Website analytics data is kept by the analytics providers according to their settings and retention policies.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>8. Third-party services and links</h2>
                 <p className={paragraphClassName}>
-                  Macro Maxxer may rely on or link to third-party services. Those services have their own terms and privacy practices, and Macro Maxxer is not responsible for how they handle information.
+                  Macro Maxxer may link to restaurant websites and other third-party services. Those services have their own terms and privacy practices, and Macro Maxxer is not responsible for how they handle information.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>9. Children</h2>
-                <p className={paragraphClassName}>Macro Maxxer is not specifically directed at children under 13.</p>
+                <p className={paragraphClassName}>
+                  Macro Maxxer is not directed at children under 13, and we do not knowingly collect personal information from children.
+                </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>10. Changes to this policy</h2>
                 <p className={paragraphClassName}>
-                  We may update this policy as Macro Maxxer adds features or changes its data practices. When we do, we will update the “Last updated” date above.
+                  We may update this policy as Macro Maxxer adds features or changes its data practices. When we do, we will update the &ldquo;Last updated&rdquo; date above.
                 </p>
               </section>
 
