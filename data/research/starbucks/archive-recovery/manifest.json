@@ -232,6 +232,15 @@
       "captureTimestamp": "20260204024910",
       "region": "US",
       "archiveUrl": "https://web.archive.org/web/20260204024910id_/https://www.starbucks.com/apiproxy/v1/ordering/2121341/iced"
+    },
+    {
+      "path": "raw/cdx/globalassets-pdf-full-sweep.tsv",
+      "sha256": "d6be2d8ce01ffa04612621aeb0797d143d971ebecca3b234e6149676238f8b87",
+      "bytes": 260083,
+      "originalUrl": "https://web.archive.org/web/<ts>id_/<globalassets PDF URL> (one row per PDF)",
+      "captureTimestamp": "various (column 1)",
+      "region": "all",
+      "archiveUrl": "see rows"
     }
   ]
 }
