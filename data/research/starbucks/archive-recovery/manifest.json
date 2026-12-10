@@ -1,0 +1,237 @@
+{
+  "generated": "2026-12-09",
+  "method": "Wayback Machine CDX + id_ raw captures",
+  "files": [
+    {
+      "path": "raw/cdx/app-bff.cdx.json",
+      "sha256": "7dca8b51ac71724c3bcdec93c5aa6c634dd608e2a00fee6c19725e5d9efa409c",
+      "bytes": 91508,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/globalassets-pdf-title-scan.tsv",
+      "sha256": "26a60db67a3705bb689000d064ad4b0655656c7480f42744fb39338d9ad90244",
+      "bytes": 19046,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/globalassets-pdfs.cdx.json",
+      "sha256": "30e1b0815b3f9d8bc1d41a40a1aec830f852b37e36f8707f6ba3baf69d8df3a6",
+      "bytes": 108263,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/us-drink-pages-with-milk-whip-selections.cdx.json",
+      "sha256": "874348501b748ee70fe8c2c46bf8ba86fc12ca733218ea2a3900cb006b1b6a86",
+      "bytes": 5436,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/www-apiproxy-ordering.cdx.json",
+      "sha256": "851f65b5b3f2ee5cd829d348a2f2c66f6aaabf4f76a26c32ad566e3ccc7f5142",
+      "bytes": 16999,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/www-bff-ordering.cdx.json",
+      "sha256": "adf01f3f1696cfbf206533e72f77b494299034ff49757e12b741900950e10801",
+      "bytes": 29988,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/cdx/www-menu-catalog-nutrition.cdx.json",
+      "sha256": "bee370ceb8ec8e51033c3b34e94b9ac824c2c7f9fd07ad7afcb86668b6c1078c",
+      "bytes": 43057,
+      "kind": "Wayback CDX listing or scan output generated 2026-12-09"
+    },
+    {
+      "path": "raw/pdf/canada-beverage-nutrition-brochure-2012.pdf",
+      "sha256": "018309d88f0cd73ec2abce8c29af9dbf88c18f42ec3f45028b6bc8f25adb10a7",
+      "bytes": 4103176,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/sjb12-19082-bev-nutrition-web.pdf",
+      "captureTimestamp": "20120324015857",
+      "region": "Canada",
+      "archiveUrl": "https://web.archive.org/web/20120324015857id_/http://globalassets.starbucks.com:80/assets/sjb12-19082-bev-nutrition-web.pdf"
+    },
+    {
+      "path": "raw/pdf/canada-beverage-nutrition-master-list-2016.pdf",
+      "sha256": "db25ef01dc2d16f0c9385e95ebb7a86b8989858ebbd562dd952eead1aa06374e",
+      "bytes": 2247402,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/94fbcc2ab1e24359850fa1870fc988bc.pdf",
+      "captureTimestamp": "20161019091806",
+      "region": "Canada",
+      "archiveUrl": "https://web.archive.org/web/20161019091806id_/http://globalassets.starbucks.com:80/assets/94fbcc2ab1e24359850fa1870fc988bc.pdf"
+    },
+    {
+      "path": "raw/pdf/de-drink-nutrition-information-2011.pdf",
+      "sha256": "473541fac4cf445586119426496cc1de9e47129ab6156f603d39e0383d421965",
+      "bytes": 173418,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/drink-nutrition-information.pdf",
+      "captureTimestamp": "20111027082926",
+      "region": "Germany",
+      "archiveUrl": "https://web.archive.org/web/20111027082926id_/http://globalassets.starbucks.com:80/assets/drink-nutrition-information.pdf"
+    },
+    {
+      "path": "raw/pdf/uk-beverage-nutritional-information-2011.pdf",
+      "sha256": "366d7bd66c0a68d5f979afebb7785de990fc7c8f070c193deade8a3c4d6432bc",
+      "bytes": 576278,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/beverage-nutritional-information-140611.pdf",
+      "captureTimestamp": "20111111154950",
+      "region": "UK",
+      "archiveUrl": "https://web.archive.org/web/20111111154950id_/http://globalassets.starbucks.com:80/assets/beverage-nutritional-information-140611.pdf"
+    },
+    {
+      "path": "raw/pdf/uk-beverage-nutritional-information-spring-2012.pdf",
+      "sha256": "af8f9df35bc648efe7735d47c3a243f9533c5cb32db1a564d62981282193f394",
+      "bytes": 503268,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/beverage-nutritional-information-spring-140312.pdf",
+      "captureTimestamp": "20120417010943",
+      "region": "UK",
+      "archiveUrl": "https://web.archive.org/web/20120417010943id_/http://globalassets.starbucks.com:80/assets/beverage-nutritional-information-spring-140312.pdf"
+    },
+    {
+      "path": "raw/pdf/uk-beverage-nutritional-spring-2011.pdf",
+      "sha256": "2a2b529e13906b60884146bb78edd9047da54106ab4ace44bfc9d05ed30ebb1e",
+      "bytes": 525886,
+      "originalUrl": "http://globalassets.starbucks.com/assets/beverage-nutritional-spring-2011.pdf",
+      "captureTimestamp": "20120510203709",
+      "region": "UK",
+      "archiveUrl": "https://web.archive.org/web/20120510203709id_/http://globalassets.starbucks.com/assets/beverage-nutritional-spring-2011.pdf"
+    },
+    {
+      "path": "raw/pdf/us-food-nutrition-brochure-2015.pdf",
+      "sha256": "d25874adcde45845c9b698f126bb9909d86b3938933f1d3770e1954d4a0b7320",
+      "bytes": 3081613,
+      "originalUrl": "http://globalassets.starbucks.com:80/assets/0f331575caa24563a446f6e6c0f6455b.PDF",
+      "captureTimestamp": "20150907160827",
+      "region": "US (food only)",
+      "archiveUrl": "https://web.archive.org/web/20150907160827id_/http://globalassets.starbucks.com:80/assets/0f331575caa24563a446f6e6c0f6455b.PDF"
+    },
+    {
+      "path": "raw/html/us-caffe-mocha-page-2013-06-06.html",
+      "sha256": "371bb0c55ed14c4ece01fb72f9f36bd7944d6a4d5a182dd861322dd45d595ac5",
+      "bytes": 41477,
+      "originalUrl": "http://www.starbucks.com/menu/drinks/espresso/caffe-mocha",
+      "captureTimestamp": "20130606145644",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20130606145644id_/http://www.starbucks.com/menu/drinks/espresso/caffe-mocha"
+    },
+    {
+      "path": "raw/html/us-caffe-mocha-page-2017-09-08.html",
+      "sha256": "1261d2ffaa160ae09ba9e7dcc60423c4d238433ec7e7d0736aefbd056c48a400",
+      "bytes": 83416,
+      "originalUrl": "https://www.starbucks.com/menu/drinks/espresso/caffe-mocha",
+      "captureTimestamp": "20170908201914",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20170908201914id_/https://www.starbucks.com/menu/drinks/espresso/caffe-mocha"
+    },
+    {
+      "path": "raw/html/us-customer-service-a_id-1957.html",
+      "sha256": "a4538f2c97c63b14c3a19608630e7d7b85de3ccf86df61a2577062afe9fc88e6",
+      "bytes": 32707,
+      "originalUrl": "http://customerservice.starbucks.com:80/app/answers/detail/a_id/1957/~/where-can-i-find-nutritional-information-on-starbucks-retail-products%3F",
+      "captureTimestamp": "20140816041018",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20140816041018id_/http://customerservice.starbucks.com:80/app/answers/detail/a_id/1957/~/where-can-i-find-nutritional-information-on-starbucks-retail-products%3F"
+    },
+    {
+      "path": "raw/html/us-customer-service-a_id-1958.html",
+      "sha256": "cdf60f32ca436dd94716a5532ac55e15da3ac852bdbe075eeb1c02f30c72970b",
+      "bytes": 32578,
+      "originalUrl": "http://customerservice.starbucks.com/app/answers/detail/a_id/1958/~/why-has-the-calorie-count-changed-on-many-of-your-beverages%3F",
+      "captureTimestamp": "20140919043536",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20140919043536id_/http://customerservice.starbucks.com/app/answers/detail/a_id/1958/~/why-has-the-calorie-count-changed-on-many-of-your-beverages%3F"
+    },
+    {
+      "path": "raw/html/us-customer-service-a_id-1959.html",
+      "sha256": "bf16e41953bb7193972b8ca273c00a1721edf4666fe3c9978b63d125b67fe576",
+      "bytes": 32518,
+      "originalUrl": "http://customerservice.starbucks.com/app/answers/detail/a_id/1959",
+      "captureTimestamp": "20140811231126",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20140811231126id_/http://customerservice.starbucks.com/app/answers/detail/a_id/1959"
+    },
+    {
+      "path": "raw/html/us-customer-service-a_id-1960.html",
+      "sha256": "0a0aef5e0e5e38b4b316fbe6ea89f7471bb8f2e86ae87356f3bbb1ec355c3eac",
+      "bytes": 32821,
+      "originalUrl": "http://customerservice.starbucks.com/app/answers/detail/a_id/1960",
+      "captureTimestamp": "20140811212221",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20140811212221id_/http://customerservice.starbucks.com/app/answers/detail/a_id/1960"
+    },
+    {
+      "path": "raw/html/us-green-tea-frappuccino-tall-2pct-nowhip-2015-03-30.html",
+      "sha256": "6787adf0585da1ab599940f677d4b0d2c6c66eb69e5128099a29176210f592e8",
+      "bytes": 51306,
+      "originalUrl": "http://www.starbucks.com:80/menu/drinks/frappuccino-blended-beverages/tazo-green-tea-frappuccino-blended-cr%C3%A8me?size=11002680&milk=63&whip=NA&sweetened=0",
+      "captureTimestamp": "20150330193719",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20150330193719id_/http://www.starbucks.com:80/menu/drinks/frappuccino-blended-beverages/tazo-green-tea-frappuccino-blended-cr%C3%A8me?size=11002680&milk=63&whip=NA&sweetened=0"
+    },
+    {
+      "path": "raw/html/us-green-tea-frappuccino-tall-2pct-whip-2015-03-11.html",
+      "sha256": "4dec898ddf11f60c759b9f5cdbe198cd351a7f66fb1e782cbbfa60fc8fb12d66",
+      "bytes": 53741,
+      "originalUrl": "http://www.starbucks.com:80/menu/drinks/frappuccino-blended-beverages/tazo-green-tea-frappuccino-blended-cr%C3%A8me?size=11002680&milk=63&whip=125",
+      "captureTimestamp": "20150311145427",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20150311145427id_/http://www.starbucks.com:80/menu/drinks/frappuccino-blended-beverages/tazo-green-tea-frappuccino-blended-cr%C3%A8me?size=11002680&milk=63&whip=125"
+    },
+    {
+      "path": "raw/html/us-news-customize-your-beverage-tips.html",
+      "sha256": "9125a8d4b83b3fdeb6a13361fec93be6fccfa116a9c67ec8486f6380a269153f",
+      "bytes": 10892,
+      "originalUrl": "https://news.starbucks.com/news/customize-your-beverage-tips-from-starbucks-baristas",
+      "captureTimestamp": "2017 (nearest capture)",
+      "region": "US",
+      "archiveUrl": null
+    },
+    {
+      "path": "raw/html/us-news-lighten-up-holiday-beverages.html",
+      "sha256": "4ecc17e77e70b018b73f1d6af0d21a84abf02e370b11d812f47217ce4489da93",
+      "bytes": 11642,
+      "originalUrl": "https://news.starbucks.com/news/barista-tips-to-lighten-up-holiday-beverages",
+      "captureTimestamp": "2017 (nearest capture)",
+      "region": "US",
+      "archiveUrl": null
+    },
+    {
+      "path": "raw/api/20191119201052-www.starbucks.com_bff_ordering_406_hot.json",
+      "sha256": "a87e9e2c9c777252d50c8e1013fd9612e2bbb301b7032895d7f5a59a1cdf368a",
+      "bytes": 92117,
+      "originalUrl": "https://www.starbucks.com/bff/ordering/406/hot",
+      "captureTimestamp": "20191119201052",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20191119201052id_/https://www.starbucks.com/bff/ordering/406/hot"
+    },
+    {
+      "path": "raw/api/20221206191027-www.starbucks.com_bff_ordering_1044_iced.json",
+      "sha256": "5fac3759c46e7b0390a58f4a2720cd9cde8d844e887c97acd49241418f9a258e",
+      "bytes": 36209,
+      "originalUrl": "https://www.starbucks.com/bff/ordering/1044/iced",
+      "captureTimestamp": "20221206191027",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20221206191027id_/https://www.starbucks.com/bff/ordering/1044/iced"
+    },
+    {
+      "path": "raw/api/20240926020551-app.starbucks.com_bff_ordering_2123927_iced.json",
+      "sha256": "ca61adcb0ccb19abdb25bc370b0fe07360d45dabc15ac6125b2f014e4d9337f3",
+      "bytes": 105735,
+      "originalUrl": "https://app.starbucks.com/bff/ordering/2123927/iced",
+      "captureTimestamp": "20240926020551",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20240926020551id_/https://app.starbucks.com/bff/ordering/2123927/iced"
+    },
+    {
+      "path": "raw/api/20260204024910-www.starbucks.com_apiproxy_v1_ordering_2121341_iced.json",
+      "sha256": "086de3f44f195a39c80ed2dfc5cdb2c1e34254f09458caaf83148051c8a0657f",
+      "bytes": 88454,
+      "originalUrl": "https://www.starbucks.com/apiproxy/v1/ordering/2121341/iced",
+      "captureTimestamp": "20260204024910",
+      "region": "US",
+      "archiveUrl": "https://web.archive.org/web/20260204024910id_/https://www.starbucks.com/apiproxy/v1/ordering/2121341/iced"
+    }
+  ]
+}
