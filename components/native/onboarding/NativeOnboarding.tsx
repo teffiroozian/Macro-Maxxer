@@ -72,7 +72,7 @@ function Welcome({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[];
       <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-7 pt-[var(--safe-area-top)]">
         <div className="relative size-[300px] shrink-0" aria-hidden="true">
           <span className="absolute inset-10 rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" />
-          <Image src="/logo.svg" alt="" width={90} height={90} priority className="absolute left-[105px] top-[105px] rounded-[22px] shadow-[0_8px_24px_rgba(15,23,42,0.14)]" />
+          <Image src="/logo.svg" alt="" width={90} height={90} priority className="absolute left-[105px] top-[105px]" />
           {ring.map((r, i) => {
             const a = ((-90 + i * 60) * Math.PI) / 180;
             return (
@@ -102,7 +102,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
   return (
     <>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-[calc(var(--safe-area-top)+24px)]">
-        <Image src="/logo.svg" alt="" width={44} height={44} className="rounded-[11px]" />
+        <Image src="/logo.svg" alt="" width={44} height={44} />
         <h1 className={`${heading} mt-5`}>Where do you usually eat?</h1>
         <p className="mt-2 text-base text-slate-500 dark:text-slate-400">Pick a few. They’ll be first on Home. You can change them anytime.</p>
         <label className="mt-[18px] flex h-[46px] items-center gap-2.5 rounded-full bg-slate-200/70 px-[15px] dark:bg-slate-800">

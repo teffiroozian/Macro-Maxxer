@@ -1,11 +1,13 @@
 // Regenerates every Macro Maxxer logo asset from the M mark.
 //
-//   node scripts/brand-assets.mjs            light tile (default, Tef's pick)
-//   node scripts/brand-assets.mjs --dark     dark tile
+//   node scripts/brand-assets.mjs            dark green legs, for light backgrounds (default)
+//   node scripts/brand-assets.mjs --dark     white legs, for dark backgrounds
 //
-// The tile theme only affects the logo.svg and favicon tile used in the app and
-// on the site. Home-screen icons and the iOS launch screen always use the light
-// mark, to match the iOS app icon (ios/App/App/AppIcon.icon).
+// logo.svg, the favicons and the og-image header logo are the bare mark: ribbon
+// and legs on a transparent background, no tile. favicon.svg also turns its legs
+// white in dark browser themes. Home-screen icons and the iOS launch screen are
+// opaque white squares with the light mark, to match the iOS app icon
+// (ios/App/App/AppIcon.icon).
 //
 // Writes: public/logo.svg, public/favicon.svg, public/favicon.ico,
 // public/apple-touch-icon.png, public/icon-192.png, public/icon-512.png,
@@ -53,15 +55,19 @@ function mark(legs, cx, cy, width) {
 </g>`;
 }
 
-// Rounded tile (same 24% corner as the old logo) with the mark centered.
-function tileSvg(size, { tileTheme = theme, markWidth = 0.62, radius = 0.24 } = {}) {
-  const c = COLORS[tileTheme];
-  return `<svg width="${size}" height="${size}" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+// The bare mark on a transparent background, with a small even margin.
+// adaptive: legs turn white when the viewer prefers a dark color scheme (favicon).
+function bareSvg({ legs = COLORS[theme].legs, adaptive = false } = {}) {
+  const pad = 12;
+  const viewBox = [192 - pad, 289 - pad, 871 + 2 * pad, 676 + 2 * pad].join(" ");
+  const style = adaptive ? `\n<style>@media (prefers-color-scheme: dark) { .mm-legs { fill: #ffffff; } }</style>` : "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" width="${871 + 2 * pad}" height="${676 + 2 * pad}">
 <title>Macro Maxxer</title>
-${DEFS}
-<rect width="100" height="100" rx="${radius * 100}" fill="${c.tile}"/>
-${tileTheme === "light" ? `<rect x="0.5" y="0.5" width="99" height="99" rx="${radius * 100 - 0.5}" stroke="rgba(15,23,42,0.1)"/>` : ""}
-${mark(c.legs, 50, 50, markWidth * 100)}
+${DEFS}${style}
+<path fill="url(#mm-ribbon)" d="${PATHS.ribbon}"/>
+<path fill="url(#mm-fold)" d="${PATHS.fold}"/>
+<path class="mm-legs" fill="${legs}" d="${PATHS.legLeft}"/>
+<path class="mm-legs" fill="${legs}" d="${PATHS.legRight}"/>
 </svg>
 `;
 }
@@ -77,7 +83,11 @@ ${mark(c.legs, 50, 50, markWidth * 100)}
 `;
 }
 
-const png = (svg, size) => sharp(Buffer.from(svg), { density: 144 }).resize(size, size).png();
+// Rasterize to a size x size square, centering non-square art on transparency.
+const png = (svg, size) =>
+  sharp(Buffer.from(svg), { density: 144 })
+    .resize(size, size, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
+    .png();
 
 // ICO with embedded PNG images (supported by every current browser).
 function ico(images) {
@@ -121,7 +131,7 @@ async function patchOgImage() {
       for (let k = 0; k < ch; k++) data[i + k] = Math.round(data[a + k] * (1 - t) + data[b + k] * t);
     }
   }
-  const tile = await png(tileSvg(TILE.size * 4), TILE.size * 4).resize(TILE.size, TILE.size).toBuffer();
+  const tile = await png(bareSvg(), TILE.size * 4).resize(TILE.size, TILE.size).toBuffer();
   const result = await sharp(data, { raw: { width: info.width, height: info.height, channels: ch } })
     .composite([{ input: tile, left: TILE.x, top: TILE.y }])
     .png({ compressionLevel: 9 })
@@ -130,10 +140,9 @@ async function patchOgImage() {
 }
 
 async function main() {
-  writeFileSync(out("public/logo.svg"), tileSvg(100));
-  // Favicons are tiny, so the mark fills more of the tile.
-  const faviconSvg = tileSvg(32, { markWidth: 0.7, radius: 0.1875 });
-  writeFileSync(out("public/favicon.svg"), faviconSvg);
+  writeFileSync(out("public/logo.svg"), bareSvg());
+  writeFileSync(out("public/favicon.svg"), bareSvg({ adaptive: true }));
+  const faviconSvg = bareSvg();
   const icoImages = [];
   for (const size of [16, 32, 48]) icoImages.push({ size, data: await png(faviconSvg, size).toBuffer() });
   writeFileSync(out("public/favicon.ico"), ico(icoImages));
@@ -150,7 +159,7 @@ async function main() {
   }
 
   await patchOgImage();
-  console.log(`Brand assets written (${theme} tile).`);
+  console.log(`Brand assets written (${theme} theme, bare mark).`);
 }
 
 main().catch((error) => {

@@ -7,7 +7,7 @@ export default function HomeAppBar() {
     const queries = useRecentQueries();
     return <>
     <header className="flex items-center gap-2.5">
-    <Image src="/logo.svg" alt="" width={36} height={36} priority className="rounded-[9px]"/>
+    <Image src="/logo.svg" alt="" width={36} height={36} priority />
     <h1 className="font-heading text-base font-bold tracking-[-0.015em]">Macro Maxxer</h1>
     </header>
     <Link href="/search" aria-label="Search restaurants and menu items" className="mt-[18px] flex h-[54px] items-center gap-2.5 rounded-2xl border border-black/8 bg-surface-card pl-2.5 pr-3.5 shadow-elev-2 active:bg-slate-50 focus-ring dark:border-hairline dark:active:bg-surface-hover">

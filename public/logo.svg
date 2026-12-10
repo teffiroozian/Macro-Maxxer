@@ -1,15 +1,11 @@
-<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 277 895 700" width="895" height="700">
 <title>Macro Maxxer</title>
 <defs>
 <linearGradient id="mm-fold" gradientUnits="userSpaceOnUse" x1="340" y1="290" x2="410" y2="585"><stop offset="0" stop-color="#02a96f"/><stop offset=".48" stop-color="#017e54"/><stop offset="1" stop-color="#01583b"/></linearGradient>
 <linearGradient id="mm-ribbon" gradientUnits="userSpaceOnUse" x1="933" y1="328" x2="645" y2="740"><stop offset="0" stop-color="#02d99c"/><stop offset=".32" stop-color="#02cb90"/><stop offset=".72" stop-color="#02b27a"/><stop offset="1" stop-color="#02915f"/></linearGradient>
 </defs>
-<rect width="100" height="100" rx="24" fill="#ffffff"/>
-<rect x="0.5" y="0.5" width="99" height="99" rx="23.5" stroke="rgba(15,23,42,0.1)"/>
-<g transform="translate(5.333 5.369) scale(0.071183)">
 <path fill="url(#mm-ribbon)" d="M192 520 V437 C192 355 258 289 340 289 C369 288 396 298 418 312 L640 466 L825 317 C851 297 880 289 912 289 C995 289 1062 355 1062 439 V520 C1032 499 999 499 972 515 L681 728 C648 749 606 749 570 725 L293 522 C259 497 224 499 192 520 Z"/>
 <path fill="url(#mm-fold)" d="M192 520 V437 C192 355 258 289 340 289 C369 288 396 298 418 312 L640 466 L548 542 C490 589 436 599 366 569 C341 556 314 538 293 522 C259 497 224 499 192 520 Z"/>
-<path fill="#01432f" d="M192 597 C192 568 215 547 242 547 C255 546 267 550 279 559 L457 687 C477 701 488 724 488 748 V899 C488 937 458 965 420 965 C405 965 391 960 378 952 L249 862 C212 836 192 795 192 749 Z"/>
-<path fill="#01432f" d="M1063 597 C1063 568 1040 547 1013 547 C1000 546 988 550 976 559 L798 687 C778 701 766 724 766 748 V899 C766 937 796 965 834 965 C849 965 863 960 876 952 L1006 862 C1043 836 1063 795 1063 749 Z"/>
-</g>
+<path class="mm-legs" fill="#01432f" d="M192 597 C192 568 215 547 242 547 C255 546 267 550 279 559 L457 687 C477 701 488 724 488 748 V899 C488 937 458 965 420 965 C405 965 391 960 378 952 L249 862 C212 836 192 795 192 749 Z"/>
+<path class="mm-legs" fill="#01432f" d="M1063 597 C1063 568 1040 547 1013 547 C1000 546 988 550 976 559 L798 687 C778 701 766 724 766 748 V899 C766 937 796 965 834 965 C849 965 863 960 876 952 L1006 862 C1043 836 1063 795 1063 749 Z"/>
 </svg>
