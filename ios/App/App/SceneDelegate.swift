@@ -53,5 +53,8 @@ class AppBridgeViewController: CAPBridgeViewController {
             container.addSubview(webView)
             view = container
         }
+        #if DEBUG
+        if let webView { StoreShots.startIfAsked(webView) }
+        #endif
     }
 }

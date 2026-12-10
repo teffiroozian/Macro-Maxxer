@@ -267,12 +267,33 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     }
 
     private func runSlideSteps(_ webView: WKWebView, _ folder: URL) {
-        let back = "[...document.querySelectorAll('button[aria-label^=Back]')].find(b => { const r = b.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.top < innerHeight; })?.click(); 1"
+        // Taps go through touch events first, so the press look (data-pressed,
+        // lib/native/pressState.ts) runs as it does under a finger, then click.
+        func tap(_ find: String) -> String {
+            return """
+            (async () => { try {
+              const el = (\(find));
+              if (!el) { window.__mmTapError = 'not found'; return; }
+              const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+              const t = new Touch({ identifier: 9, target: el, clientX: x, clientY: y, pageX: x, pageY: y + scrollY, screenX: x, screenY: y });
+              el.dispatchEvent(new TouchEvent('touchstart', { touches: [t], targetTouches: [t], changedTouches: [t], bubbles: true, cancelable: true }));
+              await new Promise(r => setTimeout(r, 60));
+              el.dispatchEvent(new TouchEvent('touchend', { touches: [], targetTouches: [], changedTouches: [t], bubbles: true, cancelable: true }));
+              el.click();
+            } catch (e) { window.__mmTapError = String(e); } })(); 1
+            """
+        }
+        let visible = "r => r.width > 0 && r.top >= 0 && r.bottom <= innerHeight"
+        let favorite = "[...document.querySelectorAll('a[href=\"/restaurant/chipotle\"]')].find(a => a.querySelector('img') && (\(visible))(a.getBoundingClientRect()) && a.getBoundingClientRect().width < 100)"
+        let back = "[...document.querySelectorAll('button[aria-label^=Back]')].find(b => (\(visible))(b.getBoundingClientRect()))"
+        let item = "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || '') && (\(visible))(b.getBoundingClientRect()))"
         let steps: [(String, String, Double)] = [
-            ("restaurant", "document.querySelector('a[href=\"/restaurant/chipotle\"]')?.click(); 1", 2.0),
-            ("builder", "[...document.querySelectorAll('button,a')].find(b => /Double High Protein Bowl/.test(b.getAttribute('aria-label') || b.textContent || ''))?.click(); 1", 2.5),
-            ("back-to-restaurant", back, 2.0),
-            ("back-to-home", back, 2.0),
+            ("favorite-logo", tap(favorite), 2.0),
+            ("back-to-home", tap(back), 2.0),
+            ("favorite-logo-again", tap(favorite), 2.0),
+            ("item", tap(item), 2.5),
+            ("back-to-restaurant", tap(back), 2.0),
+            ("back-to-home-2", tap(back), 2.0),
         ]
         var notes = ""
         func run(_ index: Int) {
@@ -296,7 +317,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             mark("tap \(name)")
             webView.evaluateJavaScript(script, completionHandler: nil)
             DispatchQueue.main.asyncAfter(deadline: .now() + wait) { [weak self] in
-                webView.evaluateJavaScript("location.pathname + location.search") { url, _ in
+                webView.evaluateJavaScript("location.pathname + location.search + (window.__mmTapError ? ' TAP ERROR ' + window.__mmTapError : '')") { url, _ in
                     notes += "\(name) \((url as? String) ?? "?") " + (self?.bar.map { "bar hidden=\($0.isHidden) alpha=\($0.alpha)" } ?? "no bar") + " webView transform=\(webView.transform)\n"
                     run(index + 1)
                 }

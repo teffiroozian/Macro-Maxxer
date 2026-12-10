@@ -7,7 +7,7 @@
 // in globals.css reads data-pressed in the native app.
 
 const PRESS_DELAY_MS = 90; // a finger resting this long is pressing, not scrolling
-const TAP_FLASH_MS = 110; // a quick tap still gets a short, visible press
+const RELEASE_MS = 110; // a held press lets go after the finger lifts
 const MOVE_SLOP_PX = 8;
 
 let pressed: Element[] = [];
@@ -34,6 +34,16 @@ function press() {
   pressed = chain;
 }
 
+// Drops any press at once. A tap that opens another screen calls this before
+// the old screen is pictured for the slide, so the picture never shows the
+// tapped logo or card pressed (lib/native/pageTransition.ts).
+export function clearPressState() {
+  window.clearTimeout(releaseTimer);
+  target = null;
+  start = null;
+  clear();
+}
+
 export function installPressState() {
   const onStart = (event: TouchEvent) => {
     window.clearTimeout(releaseTimer);
@@ -54,13 +64,15 @@ export function installPressState() {
   const onEnd = () => {
     if (!target) return;
     if (timer) {
-      // Lifted before the delay: show a brief press so the tap is felt.
+      // Lifted before the delay: a quick tap shows no press at all. A brief
+      // pressed look here was the flash on a tapped logo or card, which then
+      // showed again in the picture of the old screen during the page slide.
       window.clearTimeout(timer);
-      press();
+      timer = 0;
     }
     target = null;
     start = null;
-    releaseTimer = window.setTimeout(clear, TAP_FLASH_MS);
+    releaseTimer = window.setTimeout(clear, RELEASE_MS);
   };
   const options = { passive: true, capture: true } as const;
   document.addEventListener("touchstart", onStart, options);
