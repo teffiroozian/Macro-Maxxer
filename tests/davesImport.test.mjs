@@ -50,3 +50,14 @@ test("hidden combo pieces stay off the menu and Hot Boxes are flagged Estimated"
   for (const n of ["Combo Tender", "Combo Slider"]) assert.equal(byName(n).sourceOnly, true, n);
   assert.equal(byName("Hot Box - Sliders").nutritionEstimated, true);
 });
+
+test("drinks come from Dave's drinks sheet: fountain flavors, shakes, top-loaded shakes", () => {
+  const small = byName("Small Soft Drink");
+  assert.equal(small.variants.length, 13);
+  assert.equal(small.variants.find((v) => v.id === small.defaultVariantId).label, "Coca-Cola");
+  assert.equal(level(small, "Coca-Cola").nutrition.calories, 210);
+  assert.equal(level(byName("Chocolate Shake"), "Regular").nutrition.calories, 760);
+  assert.equal(level(byName("Small Oreo Top Loaded Shake"), "Chocolate").nutrition.calories, 880);
+  assert.equal(total("2 for $22 Bundle").calories, 2660);
+  assert.equal(byName("Strawberries and Creme Slusher").nutritionEstimated, true);
+});
