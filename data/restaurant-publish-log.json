@@ -123,6 +123,18 @@
           "items": 143
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-11T01:23:27.077Z",
+      "restaurants": [
+        {
+          "id": "daves-hot-chicken",
+          "reviewSha256": "e7fffd4797efc8817ae42170bf964384e5f54f9e08a46461ece4ba4b13a92b13",
+          "menuSha256": "51796c77b80a08d05c88055e74b68e02e11708a94f7072d651d8a1eb1edd2ef2",
+          "items": 78
+        }
+      ]
     }
   ]
 }
