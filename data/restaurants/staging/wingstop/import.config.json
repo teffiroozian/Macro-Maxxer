@@ -1,0 +1,454 @@
+{
+  "id": "wingstop",
+  "name": "Wingstop",
+  "sources": {
+    "pdf": {
+      "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+      "linkedFrom": "https://www.wingstop.com/nutrition",
+      "retrievedAt": "2026-12-10",
+      "lastModified": "Mon, 14 Apr 2025 18:44:15 GMT",
+      "level": "L1",
+      "what": "Wingstop's Nutritional Guide: full panel per wing, boneless wing and tender for each of 13 flavors, per sandwich flavor, sides, 3.25 oz dips, brownie, and fountain drinks per 20/32 oz cup (no protein column for drinks)."
+    },
+    "site": {
+      "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
+      "level": "L2",
+      "what": "wingstop.com ordering site, carryout at store #947 (800 N Harwood St, Dallas TX): every product, its flavor count, sides, dips, drinks and add-ons, and the calories it prints. Read in a real browser."
+    }
+  },
+  "evidence": {
+    "pdf": "evidence/pdf-rows.json",
+    "site": "evidence/ordering-menu.json"
+  },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.wingstop.com/menu",
+      "assetUrl": "https://www.wingstop.com/assets/images/wingstop-logo-green.svg",
+      "sourceLocator": "Header logo on wingstop.com (img alt 'Wingstop', wingstop-logo-green.svg, 340 × 118 SVG)",
+      "retrievedAt": "2026-12-10"
+    },
+    "coverColor": {
+      "hex": "#006938",
+      "source": "wingstop-logo-green.svg fill (every path fill #006938), read 2026-12-10"
+    }
+  },
+  "app": {
+    "brand": "Wingstop",
+    "storeUrl": "https://www.wingstop.com/menu",
+    "storeLabel": "wingstop.com ordering site, store #947 Dallas TX",
+    "nutritionPage": "https://www.wingstop.com/nutrition",
+    "categoryOrder": [
+      "Wing Combos",
+      "Wing Group Packs",
+      "Wings by the Piece",
+      "Crispy Tenders",
+      "Chicken Sandwich",
+      "Deals",
+      "Add-on Wings",
+      "Sides",
+      "Dips & Flavors",
+      "Drinks",
+      "Desserts"
+    ],
+    "showPartial": true
+  },
+  "sourceRule": "The guide is the nutrition source (full panels, per piece). The ordering site decides what is sold, how many flavors and pieces each product has, and its sides, dips and drinks; its calories are a cross-check. The site prints wing calories unrounded (a 10 Classic Wings low end of 860 is 86 per wing) while the guide rounds each wing to 10 (90), so a big pack can sit a few percent above the site's range. The guide's number is kept.",
+  "flavors": {
+    "guide": [
+      "Atomic",
+      "Cajun",
+      "Garlic Parmesan",
+      "Hawaiian",
+      "Hickory Smoked BBQ",
+      "Hot Honey Rub",
+      "Lemon Pepper",
+      "Louisiana Rub",
+      "Mango Habanero",
+      "Mild",
+      "Original Hot",
+      "Plain",
+      "Spicy Korean Q"
+    ],
+    "default": "Lemon Pepper",
+    "default why": "Wingstop's own menu photos use Lemon Pepper for the 5 Classic Wings add-on, and it is the flavor its press calls the most ordered.",
+    "notInGuide": {
+      "Sizzlin Sichuan": "Limited-time flavor (Club Wingstop exclusive): no nutrition in the guide and none on the ordering site.",
+      "Dallas Cowboys Hot Honey Gold": "Limited-time, Dallas-area flavor: no nutrition in the guide and none on the ordering site."
+    }
+  },
+  "pieces": {
+    "classic": {
+      "table": "Classic Wings",
+      "name": "Classic Wing",
+      "category": "Wings by the Piece"
+    },
+    "boneless": {
+      "table": "Boneless Wings",
+      "name": "Boneless Wing",
+      "category": "Wings by the Piece"
+    },
+    "tender": {
+      "table": "Chicken Tenders",
+      "name": "Crispy Tender",
+      "category": "Crispy Tenders"
+    },
+    "sandwich": {
+      "table": "Chicken Sandwich",
+      "name": "Chicken Sandwich",
+      "category": "Chicken Sandwich"
+    }
+  },
+  "items": [
+    {
+      "name": "Seasoned Fries",
+      "category": "Sides",
+      "versions": [
+        [
+          "Regular",
+          "Sides/Seasoned Fries Regular",
+          "Seasoned Fries"
+        ],
+        [
+          "Large",
+          "Sides/Seasoned Fries Large",
+          "Large Seasoned Fries"
+        ]
+      ]
+    },
+    {
+      "name": "Cheese Fries",
+      "category": "Sides",
+      "versions": [
+        [
+          "Regular",
+          "Sides/Cheese Fries Regular",
+          "Cheese Fries"
+        ],
+        [
+          "Large",
+          "Sides/Cheese Fries Large",
+          "Large Cheese Fries"
+        ]
+      ]
+    },
+    {
+      "name": "Louisiana Voodoo Fries",
+      "category": "Sides",
+      "versions": [
+        [
+          "Regular",
+          "Sides/Louisiana Voodoo Fries Regular",
+          "Louisiana Voodoo Fries"
+        ],
+        [
+          "Large",
+          "Sides/Louisiana Voodoo Fries Large",
+          "Large Louisiana Voodoo Fries"
+        ]
+      ]
+    },
+    {
+      "name": "Buffalo Ranch Fries",
+      "category": "Sides",
+      "versions": [
+        [
+          "Regular",
+          "Sides/Buffalo Ranch Fries Regular",
+          "Buffalo Ranch Fries"
+        ],
+        [
+          "Large",
+          "Sides/Buffalo Ranch Fries Large",
+          "Large Buffalo Ranch Fries"
+        ]
+      ]
+    },
+    {
+      "name": "Cajun Fried Corn",
+      "category": "Sides",
+      "versions": [
+        [
+          "5 pc",
+          "Sides/Fried Corn Regular",
+          "5 pc Cajun Fried Corn"
+        ],
+        [
+          "10 pc",
+          "Sides/Fried Corn Large",
+          "10 pc Cajun Fried Corn"
+        ]
+      ]
+    },
+    {
+      "name": "Veggie Sticks",
+      "category": "Sides",
+      "versions": [
+        [
+          "Carrots & Celery",
+          {
+            "site": "Veggie Sticks",
+            "why": "The guide prints carrots and celery only as separate 5-stick rows; the mixed cup is the site's 25 cal, calories only."
+          },
+          "Veggie Sticks"
+        ],
+        [
+          "Carrots Only",
+          "Sides/Veggie Sticks Carrots",
+          "Carrots Only"
+        ],
+        [
+          "Celery Only",
+          "Sides/Veggie Sticks Celery",
+          "Celery Only"
+        ],
+        [
+          "Large Carrots & Celery",
+          {
+            "site": "Large Veggie Sticks",
+            "why": "Calories only: the site prints 50 on the Large Veggie Sticks page (40 inside packs)."
+          },
+          "Large Veggie Sticks"
+        ],
+        [
+          "Large Carrots Only",
+          {
+            "scale": "Sides/Veggie Sticks Carrots",
+            "k": 2,
+            "why": "Twice the guide's 5 carrot sticks: the site prints 50 for Large All Carrots in every pack (34 on the Large Veggie Sticks page)."
+          },
+          "Large All Carrots"
+        ],
+        [
+          "Large Celery Only",
+          {
+            "scale": "Sides/Veggie Sticks Celery",
+            "k": 2,
+            "why": "Twice the guide's 5 celery sticks: the site prints 20 for Large All Celery in every pack (10 on the Large Veggie Sticks page)."
+          },
+          "Large All Celery"
+        ]
+      ]
+    },
+    {
+      "name": "Ranch",
+      "category": "Dips & Flavors",
+      "dip": true,
+      "versions": [
+        [
+          "Regular",
+          "Sides/Ranch Dip",
+          "Regular Ranch"
+        ],
+        [
+          "Large",
+          {
+            "scale": "Sides/Ranch Dip",
+            "siteCalories": "Large Ranch",
+            "why": "The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1620 cal (x 5.06), Estimated."
+          },
+          "Large Ranch"
+        ]
+      ]
+    },
+    {
+      "name": "Bleu Cheese",
+      "category": "Dips & Flavors",
+      "dip": true,
+      "versions": [
+        [
+          "Regular",
+          "Sides/Blue Cheese Dip",
+          "Regular Bleu Cheese"
+        ],
+        [
+          "Large",
+          {
+            "scale": "Sides/Blue Cheese Dip",
+            "siteCalories": "Large Bleu Cheese",
+            "why": "The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1630 cal (x 4.94), Estimated."
+          },
+          "Large Bleu Cheese"
+        ]
+      ]
+    },
+    {
+      "name": "Honey Mustard",
+      "category": "Dips & Flavors",
+      "dip": true,
+      "versions": [
+        [
+          "Regular",
+          "Sides/Honey Mustard Dip",
+          "Regular Honey Mustard"
+        ],
+        [
+          "Large",
+          {
+            "scale": "Sides/Honey Mustard Dip",
+            "siteCalories": "Large Honey Mustard",
+            "why": "The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1950 cal (x 5), Estimated."
+          },
+          "Large Honey Mustard"
+        ]
+      ]
+    },
+    {
+      "name": "Cheese Sauce",
+      "category": "Dips & Flavors",
+      "dip": true,
+      "versions": [
+        [
+          "Regular",
+          "Sides/Cheddar Cheese Sauce Dip",
+          "Regular Cheese Sauce"
+        ],
+        [
+          "Medium",
+          {
+            "scale": "Sides/Cheddar Cheese Sauce Dip",
+            "siteCalories": "Medium Cheese Sauce",
+            "why": "The guide has the 3.25 oz cup only; the medium cup is the guide's panel scaled to the site's 230 cal (x 1.92), Estimated."
+          },
+          "Medium Cheese Sauce"
+        ]
+      ]
+    },
+    {
+      "name": "Triple Chocolate Chunk Brownie",
+      "category": "Desserts",
+      "versions": [
+        [
+          "Brownie",
+          "Sides/Brownie",
+          "Triple Chocolate Chunk Brownie"
+        ]
+      ]
+    }
+  ],
+  "noDip": {
+    "name": "No Dip",
+    "why": "Wingstop's dip choice has a No Dip option; it adds nothing."
+  },
+  "sideOfFlavor": {
+    "name": "Side of Flavor",
+    "category": "Dips & Flavors",
+    "site": "Side of Flavor",
+    "why": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
+  },
+  "fountain": {
+    "sizes": [
+      [
+        "20 oz",
+        20,
+        "20oz",
+        "20 oz Soft Drink"
+      ],
+      [
+        "32 oz",
+        32,
+        "32oz",
+        "32 oz Soft Drink"
+      ]
+    ],
+    "drinks": [
+      {
+        "name": "Coke",
+        "guide": "Coke",
+        "label": "coca-cola-original"
+      },
+      {
+        "name": "Diet Coke",
+        "guide": "Diet Coke",
+        "label": "diet-coke"
+      },
+      {
+        "name": "Coke Zero",
+        "label": "coca-cola-zero-sugar"
+      },
+      {
+        "name": "Dr Pepper",
+        "guide": "Dr Pepper"
+      },
+      {
+        "name": "Sprite",
+        "guide": "Sprite",
+        "label": "sprite"
+      },
+      {
+        "name": "Fanta Orange",
+        "guide": "Fanta Orange",
+        "label": "fanta-orange"
+      },
+      {
+        "name": "Barq's Root Beer",
+        "label": "barqs-root-beer"
+      },
+      {
+        "name": "Powerade Mountain Berry Blast",
+        "label": "powerade-mountain-berry-blast"
+      },
+      {
+        "name": "Hi-C Fruit Punch",
+        "why": "Not in Wingstop's guide. Coca-Cola's only Hi-C Flashin' Fruit Punch label is the 6 oz drink box, a different recipe (sweetened partly with sucralose), so it can't stand in for the fountain drink. Left out."
+      },
+      {
+        "name": "Minute Maid Lemonade",
+        "guide": "Minute Maid Lemonade"
+      }
+    ],
+    "rule": "Wingstop's guide prints each fountain drink per 20 and 32 oz cup (no protein column). Where the maker's label prints 0 g protein for the same drink, protein is 0. A drink on the ordering site but not in the guide is the maker's label scaled to the cup by volume (calculated)."
+  },
+  "bottles": [
+    {
+      "name": "Dasani Bottled Water",
+      "site": "Dasani Bottled Water®",
+      "label": "dasani",
+      "flOz": 16.9,
+      "size": "16.9 oz bottle"
+    },
+    {
+      "name": "Simply Lemonade",
+      "site": "52 oz Simply Lemonade®",
+      "label": "simply-lemonade",
+      "flOz": 52,
+      "size": "52 oz carton"
+    }
+  ],
+  "notInGuideDrinks": {
+    "Lipton Tea - Sweet, Lipton Tea - Plain, Nestea Raspberry Tea, Nestea Peach Tea, Gold Peak Sweet Green Tea, Gold Peak Unsweet Tea, Gold Peak Southern Tea, Fanta Strawberry": "In the guide but not on the ordering site's drink list (store #947 and the national menu): left out."
+  },
+  "siteSkip": {
+    "categories": {
+      "club-exclusives": "Club Wingstop members only: 70 Cent Boneless Wings are the same 10/15/20 Boneless Wings at a member price, and Sizzlin' Sichuan 3 pc has no nutrition anywhere.",
+      "wing-day": "Same 5 Classic and 5 Boneless add-ons as Add Ons, on Wing Day."
+    },
+    "products": {
+      "add-on/10 Boneless Wings": "Same as 10 Boneless Wings under Wings by the Piece (one flavor instead of two).",
+      "deals/70 Cent 10 Boneless Wings": "Club Wingstop member price on the same 10 Boneless Wings",
+      "deals/70 Cent 15 Boneless Wings": "Club Wingstop member price on the same 15 Boneless Wings",
+      "deals/70 Cent 20 Boneless Wings": "Club Wingstop member price on the same 20 Boneless Wings"
+    },
+    "groups": {
+      "Select for Extra Cook Time": "cooking only",
+      "Choose All Flats or All Drums": "no published nutrition for all-flat or all-drum orders",
+      "What Others are Adding": "suggestions; the same items are in the other add-on lists",
+      "Add More Chicken": "the app can't put one bundle inside another; the same pieces are sold on their own under Add-on Wings",
+      "Modify Included Sandwich Topping": "No Pickles: pickles have no published number"
+    }
+  },
+  "categoryOf": {
+    "add-on": "Add-on Wings",
+    "deals": "Deals",
+    "wing-combos": "Wing Combos",
+    "wing-group-packs": "Wing Group Packs",
+    "wings-by-the-piece": "Wings by the Piece",
+    "crispy-tenders": "Crispy Tenders",
+    "chicken-sandwich": "Chicken Sandwich"
+  },
+  "leftOut": [
+    "Sizzlin' Sichuan and Dallas Cowboys Hot Honey Gold flavors: limited-time, no nutrition in the guide or on the ordering site",
+    "Fry and corn seasoning swaps (Hot Honey Rub, Lemon Pepper, Cajun, Parmesan, no seasoning, light or extra): Wingstop publishes no number for them",
+    "Removing cheese sauce, ranch or seasoning from Voodoo and Buffalo Ranch Fries: no published part numbers",
+    "All flats or all drums: no published numbers"
+  ]
+}

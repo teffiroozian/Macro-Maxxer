@@ -55,6 +55,20 @@
       "serving": { "flOz": 20, "text": "1 bottle (20 fl oz)" },
       "nutrition": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "transFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugars": 0 }
     },
+    "barqs-root-beer": {
+      "name": "Barq's Root Beer",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/barq-s", "retrievedAt": "2026-12-10", "printed": "Nutrition Facts, Serving Size 1 Can (355 mL); not a significant source of saturated fat, trans fat, cholesterol, dietary fiber, vitamin D, calcium, iron and potassium" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 180, "protein": 0, "carbs": 44, "totalFat": 0, "sodium": 65, "sugars": 44, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
+    },
+    "simply-lemonade": {
+      "name": "Simply Lemonade",
+      "maker": "The Coca-Cola Company (Simply)",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/simply/products/simply-lemonade/original", "retrievedAt": "2026-12-10", "printed": "Nutrition Facts, About 7 servings per container, Serving Size 8 fl oz (240 mL); not a significant source of saturated fat, trans fat, cholesterol, dietary fiber, vitamin D, calcium, iron and potassium" },
+      "serving": { "flOz": 8, "text": "8 fl oz (240 mL)" },
+      "nutrition": { "calories": 110, "protein": 0, "carbs": 29, "totalFat": 0, "sodium": 20, "sugars": 27, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
+    },
     "coca-cola-zero-sugar": {
       "name": "Coca-Cola Zero Sugar",
       "maker": "The Coca-Cola Company",

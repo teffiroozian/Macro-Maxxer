@@ -1,0 +1,5954 @@
+{
+ "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+ "linkedFrom": "https://www.wingstop.com/nutrition",
+ "retrievedAt": "2026-12-10",
+ "lastModified": "Mon, 14 Apr 2025 18:44:15 GMT",
+ "title": "Wingstop Nutritional Guide (WSR18-0009 Corporate Nutritional Guide)",
+ "tables": [
+  "Classic Wings",
+  "Boneless Wings",
+  "Chicken Tenders",
+  "Chicken Sandwich",
+  "Sides",
+  "Beverages"
+ ],
+ "foodColumns": [
+  "calories",
+  "totalFat",
+  "satFat",
+  "transFat",
+  "cholesterol",
+  "sodium",
+  "carbs",
+  "fiber",
+  "sugars",
+  "addedSugars",
+  "protein",
+  "vitaminD",
+  "calcium",
+  "iron",
+  "potassium"
+ ],
+ "drinkColumns": [
+  "ml",
+  "calories",
+  "fatCalories",
+  "totalFat",
+  "satFat",
+  "sugars",
+  "sodium",
+  "carbs"
+ ],
+ "note": "Food rows are per piece (wings, tenders), per sandwich, or per listed serving. Drink rows are per cup as served; the guide prints no protein, fiber, cholesterol or trans fat for drinks. values: {raw, value}.",
+ "rows": [
+  {
+   "page": 1,
+   "y": 390,
+   "table": "Classic Wings",
+   "name": "Atomic",
+   "serving": "1ea (38.77g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "220",
+     "value": 220
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "10",
+     "value": 10
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "94",
+     "value": 94
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 377,
+   "table": "Classic Wings",
+   "name": "Cajun",
+   "serving": "1ea (38.86g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "310",
+     "value": 310
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "14",
+     "value": 14
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "100",
+     "value": 100
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 365,
+   "table": "Classic Wings",
+   "name": "Garlic Parmesan",
+   "serving": "1ea (35.65g)",
+   "values": {
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "75",
+     "value": 75
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "15",
+     "value": 15
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "90",
+     "value": 90
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 353,
+   "table": "Classic Wings",
+   "name": "Hawaiian",
+   "serving": "1ea (39.28g)",
+   "values": {
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "85",
+     "value": 85
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "88",
+     "value": 88
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 340,
+   "table": "Classic Wings",
+   "name": "Hickory Smoked BBQ",
+   "serving": "1ea (39.78g)",
+   "values": {
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "150",
+     "value": 150
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "11",
+     "value": 11
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "122",
+     "value": 122
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 328,
+   "table": "Classic Wings",
+   "name": "Hot Honey Rub",
+   "serving": "1ea (36g)",
+   "values": {
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "160",
+     "value": 160
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "addedSugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "10",
+     "value": 10
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "89",
+     "value": 89
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 316,
+   "table": "Classic Wings",
+   "name": "Lemon Pepper",
+   "serving": "1ea (34.91g)",
+   "values": {
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "210",
+     "value": 210
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "16",
+     "value": 16
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "84",
+     "value": 84
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 303,
+   "table": "Classic Wings",
+   "name": "Louisiana Rub",
+   "serving": "1ea (33.99g)",
+   "values": {
+    "calories": {
+     "raw": "110",
+     "value": 110
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "140",
+     "value": 140
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "14",
+     "value": 14
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "91",
+     "value": 91
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 291,
+   "table": "Classic Wings",
+   "name": "Mango Habanero",
+   "serving": "1ea (39.28g)",
+   "values": {
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "80",
+     "value": 80
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "84",
+     "value": 84
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 279,
+   "table": "Classic Wings",
+   "name": "Mild",
+   "serving": "1ea (38.04g)",
+   "values": {
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "160",
+     "value": 160
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "86",
+     "value": 86
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 266,
+   "table": "Classic Wings",
+   "name": "Original Hot",
+   "serving": "1ea (38.29g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "230",
+     "value": 230
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "92",
+     "value": 92
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 254,
+   "table": "Classic Wings",
+   "name": "Plain",
+   "serving": "1ea (30.78g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "30",
+     "value": 30
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "80",
+     "value": 80
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 241,
+   "table": "Classic Wings",
+   "name": "Spicy Korean Q",
+   "serving": "1ea (39.11g)",
+   "values": {
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "135",
+     "value": 135
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "10",
+     "value": 10
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "93",
+     "value": 93
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 156,
+   "table": "Boneless Wings",
+   "name": "Atomic",
+   "serving": "1ea (33.53g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "380",
+     "value": 380
+    },
+    "carbs": {
+     "raw": "7",
+     "value": 7
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "73",
+     "value": 73
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 144,
+   "table": "Boneless Wings",
+   "name": "Cajun",
+   "serving": "1ea (33.6g)",
+   "values": {
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "450",
+     "value": 450
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "11",
+     "value": 11
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "77",
+     "value": 77
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 131,
+   "table": "Boneless Wings",
+   "name": "Garlic Parmesan",
+   "serving": "1ea (31.04g)",
+   "values": {
+    "calories": {
+     "raw": "110",
+     "value": 110
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "260",
+     "value": 260
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "12",
+     "value": 12
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "70",
+     "value": 70
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 119,
+   "table": "Boneless Wings",
+   "name": "Hawaiian",
+   "serving": "1ea (33.94g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "270",
+     "value": 270
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "7",
+     "value": 7
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "68",
+     "value": 68
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 107,
+   "table": "Boneless Wings",
+   "name": "Hickory Smoked BBQ",
+   "serving": "1ea (34.34g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "330",
+     "value": 330
+    },
+    "carbs": {
+     "raw": "9",
+     "value": 9
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "95",
+     "value": 95
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 94,
+   "table": "Boneless Wings",
+   "name": "Hot Honey Rub",
+   "serving": "1ea (32g)",
+   "values": {
+    "calories": {
+     "raw": "110",
+     "value": 110
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "360",
+     "value": 360
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "addedSugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "71",
+     "value": 71
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 82,
+   "table": "Boneless Wings",
+   "name": "Lemon Pepper",
+   "serving": "1ea (29.98g)",
+   "values": {
+    "calories": {
+     "raw": "110",
+     "value": 110
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "290",
+     "value": 290
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "63",
+     "value": 63
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 69,
+   "table": "Boneless Wings",
+   "name": "Louisiana Rub",
+   "serving": "1ea (29.25g)",
+   "values": {
+    "calories": {
+     "raw": "100",
+     "value": 100
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "260",
+     "value": 260
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "65",
+     "value": 65
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 57,
+   "table": "Boneless Wings",
+   "name": "Mango Habanero",
+   "serving": "1ea (33.94g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "270",
+     "value": 270
+    },
+    "carbs": {
+     "raw": "9",
+     "value": 9
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "7",
+     "value": 7
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "65",
+     "value": 65
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 45,
+   "table": "Boneless Wings",
+   "name": "Mild",
+   "serving": "1ea (32.94g)",
+   "values": {
+    "calories": {
+     "raw": "110",
+     "value": 110
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "330",
+     "value": 330
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "7",
+     "value": 7
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "66",
+     "value": 66
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 32,
+   "table": "Boneless Wings",
+   "name": "Original Hot",
+   "serving": "1ea (33.15g)",
+   "values": {
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "390",
+     "value": 390
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "7",
+     "value": 7
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "71",
+     "value": 71
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 20,
+   "table": "Boneless Wings",
+   "name": "Plain",
+   "serving": "1ea (27.14g)",
+   "values": {
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "230",
+     "value": 230
+    },
+    "carbs": {
+     "raw": "6",
+     "value": 6
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "7",
+     "value": 7
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "62",
+     "value": 62
+    }
+   }
+  },
+  {
+   "page": 1,
+   "y": 8,
+   "table": "Boneless Wings",
+   "name": "Spicy Korean Q",
+   "serving": "1ea (33.81g)",
+   "values": {
+    "calories": {
+     "raw": "90",
+     "value": 90
+    },
+    "totalFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "320",
+     "value": 320
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "72",
+     "value": 72
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 398,
+   "table": "Chicken Tenders",
+   "name": "Atomic",
+   "serving": "1ea (73.81g)",
+   "values": {
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "850",
+     "value": 850
+    },
+    "carbs": {
+     "raw": "12",
+     "value": 12
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "12",
+     "value": 12
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "199",
+     "value": 199
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 385,
+   "table": "Chicken Tenders",
+   "name": "Cajun",
+   "serving": "1ea (74g)",
+   "values": {
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "1020",
+     "value": 1020
+    },
+    "carbs": {
+     "raw": "11",
+     "value": 11
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "18",
+     "value": 18
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "210",
+     "value": 210
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 373,
+   "table": "Chicken Tenders",
+   "name": "Garlic Parmesan",
+   "serving": "1ea (67.58g)",
+   "values": {
+    "calories": {
+     "raw": "210",
+     "value": 210
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "550",
+     "value": 550
+    },
+    "carbs": {
+     "raw": "11",
+     "value": 11
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "20",
+     "value": 20
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "191",
+     "value": 191
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 361,
+   "table": "Chicken Tenders",
+   "name": "Hawaiian",
+   "serving": "1ea (74.85g)",
+   "values": {
+    "calories": {
+     "raw": "160",
+     "value": 160
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "580",
+     "value": 580
+    },
+    "carbs": {
+     "raw": "16",
+     "value": 16
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "5",
+     "value": 5
+    },
+    "addedSugars": {
+     "raw": "5",
+     "value": 5
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "10",
+     "value": 10
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "187",
+     "value": 187
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 348,
+   "table": "Chicken Tenders",
+   "name": "Hickory Smoked BBQ",
+   "serving": "1ea (75.84g)",
+   "values": {
+    "calories": {
+     "raw": "170",
+     "value": 170
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "710",
+     "value": 710
+    },
+    "carbs": {
+     "raw": "17",
+     "value": 17
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "addedSugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "13",
+     "value": 13
+    },
+    "iron": {
+     "raw": "1",
+     "value": 1
+    },
+    "potassium": {
+     "raw": "255",
+     "value": 255
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 336,
+   "table": "Chicken Tenders",
+   "name": "Hot Honey Rub",
+   "serving": "1ea (70g)",
+   "values": {
+    "calories": {
+     "raw": "220",
+     "value": 220
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "780",
+     "value": 780
+    },
+    "carbs": {
+     "raw": "14",
+     "value": 14
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "11",
+     "value": 11
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "193",
+     "value": 193
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 324,
+   "table": "Chicken Tenders",
+   "name": "Lemon Pepper",
+   "serving": "1ea (64.93g)",
+   "values": {
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "totalFat": {
+     "raw": "13",
+     "value": 13
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "620",
+     "value": 620
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "13",
+     "value": 13
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "173",
+     "value": 173
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 311,
+   "table": "Chicken Tenders",
+   "name": "Louisiana Rub",
+   "serving": "1ea (63.12g)",
+   "values": {
+    "calories": {
+     "raw": "180",
+     "value": 180
+    },
+    "totalFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "satFat": {
+     "raw": "2",
+     "value": 2
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "540",
+     "value": 540
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "10",
+     "value": 10
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "178",
+     "value": 178
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 299,
+   "table": "Chicken Tenders",
+   "name": "Mango Habanero",
+   "serving": "1ea (74.85g)",
+   "values": {
+    "calories": {
+     "raw": "170",
+     "value": 170
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "570",
+     "value": 570
+    },
+    "carbs": {
+     "raw": "17",
+     "value": 17
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "addedSugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "179",
+     "value": 179
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 287,
+   "table": "Chicken Tenders",
+   "name": "Mild",
+   "serving": "1ea (72.35g)",
+   "values": {
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "totalFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "730",
+     "value": 730
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "183",
+     "value": 183
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 274,
+   "table": "Chicken Tenders",
+   "name": "Original Hot",
+   "serving": "1ea (72.86g)",
+   "values": {
+    "calories": {
+     "raw": "140",
+     "value": 140
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "870",
+     "value": 870
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "9",
+     "value": 9
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "195",
+     "value": 195
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 262,
+   "table": "Chicken Tenders",
+   "name": "Plain",
+   "serving": "1ea (57.84g)",
+   "values": {
+    "calories": {
+     "raw": "140",
+     "value": 140
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "470",
+     "value": 470
+    },
+    "carbs": {
+     "raw": "10",
+     "value": 10
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "8",
+     "value": 8
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "171",
+     "value": 171
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 250,
+   "table": "Chicken Tenders",
+   "name": "Spicy Korean Q",
+   "serving": "1ea (74.51g)",
+   "values": {
+    "calories": {
+     "raw": "170",
+     "value": 170
+    },
+    "totalFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "satFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "680",
+     "value": 680
+    },
+    "carbs": {
+     "raw": "16",
+     "value": 16
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "addedSugars": {
+     "raw": "5",
+     "value": 5
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "12",
+     "value": 12
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "196",
+     "value": 196
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 167,
+   "table": "Chicken Sandwich",
+   "name": "Atomic",
+   "serving": "1ea (305g)",
+   "values": {
+    "calories": {
+     "raw": "650",
+     "value": 650
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "3230",
+     "value": 3230
+    },
+    "carbs": {
+     "raw": "74",
+     "value": 74
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "33",
+     "value": 33
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "144",
+     "value": 144
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "598",
+     "value": 598
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 154,
+   "table": "Chicken Sandwich",
+   "name": "Cajun",
+   "serving": "1ea (306g)",
+   "values": {
+    "calories": {
+     "raw": "640",
+     "value": 640
+    },
+    "totalFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "3940",
+     "value": 3940
+    },
+    "carbs": {
+     "raw": "70",
+     "value": 70
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "33",
+     "value": 33
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "170",
+     "value": 170
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "641",
+     "value": 641
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 142,
+   "table": "Chicken Sandwich",
+   "name": "Garlic Parmesan",
+   "serving": "1ea (280g)",
+   "values": {
+    "calories": {
+     "raw": "890",
+     "value": 890
+    },
+    "totalFat": {
+     "raw": "52",
+     "value": 52
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2060",
+     "value": 2060
+    },
+    "carbs": {
+     "raw": "71",
+     "value": 71
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "34",
+     "value": 34
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "179",
+     "value": 179
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "565",
+     "value": 565
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 129,
+   "table": "Chicken Sandwich",
+   "name": "Hawaiian",
+   "serving": "1ea (309g)",
+   "values": {
+    "calories": {
+     "raw": "710",
+     "value": 710
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2150",
+     "value": 2150
+    },
+    "carbs": {
+     "raw": "90",
+     "value": 90
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "30",
+     "value": 30
+    },
+    "addedSugars": {
+     "raw": "28",
+     "value": 28
+    },
+    "protein": {
+     "raw": "33",
+     "value": 33
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "136",
+     "value": 136
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "549",
+     "value": 549
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 116,
+   "table": "Chicken Sandwich",
+   "name": "Hickory Smoked BBQ",
+   "serving": "1ea (313g)",
+   "values": {
+    "calories": {
+     "raw": "730",
+     "value": 730
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2680",
+     "value": 2680
+    },
+    "carbs": {
+     "raw": "96",
+     "value": 96
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "36",
+     "value": 36
+    },
+    "addedSugars": {
+     "raw": "32",
+     "value": 32
+    },
+    "protein": {
+     "raw": "34",
+     "value": 34
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "149",
+     "value": 149
+    },
+    "iron": {
+     "raw": "6",
+     "value": 6
+    },
+    "potassium": {
+     "raw": "821",
+     "value": 821
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 104,
+   "table": "Chicken Sandwich",
+   "name": "Hot Honey Rub",
+   "serving": "1ea (289g)",
+   "values": {
+    "calories": {
+     "raw": "930",
+     "value": 930
+    },
+    "totalFat": {
+     "raw": "51",
+     "value": 51
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2970",
+     "value": 2970
+    },
+    "carbs": {
+     "raw": "81",
+     "value": 81
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "23",
+     "value": 23
+    },
+    "addedSugars": {
+     "raw": "21",
+     "value": 21
+    },
+    "protein": {
+     "raw": "33",
+     "value": 33
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "142",
+     "value": 142
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "572",
+     "value": 572
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 91,
+   "table": "Chicken Sandwich",
+   "name": "Lemon Pepper",
+   "serving": "1ea (270g)",
+   "values": {
+    "calories": {
+     "raw": "850",
+     "value": 850
+    },
+    "totalFat": {
+     "raw": "50",
+     "value": 50
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2320",
+     "value": 2320
+    },
+    "carbs": {
+     "raw": "67",
+     "value": 67
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "32",
+     "value": 32
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "148",
+     "value": 148
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "493",
+     "value": 493
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 78,
+   "table": "Chicken Sandwich",
+   "name": "Louisiana Rub",
+   "serving": "1ea (263g)",
+   "values": {
+    "calories": {
+     "raw": "790",
+     "value": 790
+    },
+    "totalFat": {
+     "raw": "43",
+     "value": 43
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2020",
+     "value": 2020
+    },
+    "carbs": {
+     "raw": "67",
+     "value": 67
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "32",
+     "value": 32
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "139",
+     "value": 139
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "513",
+     "value": 513
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 66,
+   "table": "Chicken Sandwich",
+   "name": "Mango Habanero",
+   "serving": "1ea (309g)",
+   "values": {
+    "calories": {
+     "raw": "740",
+     "value": 740
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2120",
+     "value": 2120
+    },
+    "carbs": {
+     "raw": "94",
+     "value": 94
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "36",
+     "value": 36
+    },
+    "addedSugars": {
+     "raw": "31",
+     "value": 31
+    },
+    "protein": {
+     "raw": "32",
+     "value": 32
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "132",
+     "value": 132
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "516",
+     "value": 516
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 53,
+   "table": "Chicken Sandwich",
+   "name": "Mild",
+   "serving": "1ea (299g)",
+   "values": {
+    "calories": {
+     "raw": "870",
+     "value": 870
+    },
+    "totalFat": {
+     "raw": "52",
+     "value": 52
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2750",
+     "value": 2750
+    },
+    "carbs": {
+     "raw": "67",
+     "value": 67
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "32",
+     "value": 32
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "130",
+     "value": 130
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "531",
+     "value": 531
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 40,
+   "table": "Chicken Sandwich",
+   "name": "Original Hot",
+   "serving": "1ea (301g)",
+   "values": {
+    "calories": {
+     "raw": "630",
+     "value": 630
+    },
+    "totalFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "3340",
+     "value": 3340
+    },
+    "carbs": {
+     "raw": "68",
+     "value": 68
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "33",
+     "value": 33
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "132",
+     "value": 132
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "580",
+     "value": 580
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 27,
+   "table": "Chicken Sandwich",
+   "name": "Plain",
+   "serving": "1ea (241g)",
+   "values": {
+    "calories": {
+     "raw": "610",
+     "value": 610
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "1720",
+     "value": 1720
+    },
+    "carbs": {
+     "raw": "66",
+     "value": 66
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "32",
+     "value": 32
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "128",
+     "value": 128
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "483",
+     "value": 483
+    }
+   }
+  },
+  {
+   "page": 2,
+   "y": 15,
+   "table": "Chicken Sandwich",
+   "name": "Spicy Korean Q",
+   "serving": "1ea (308g)",
+   "values": {
+    "calories": {
+     "raw": "720",
+     "value": 720
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "2570",
+     "value": 2570
+    },
+    "carbs": {
+     "raw": "90",
+     "value": 90
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "32",
+     "value": 32
+    },
+    "addedSugars": {
+     "raw": "27",
+     "value": 27
+    },
+    "protein": {
+     "raw": "34",
+     "value": 34
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "145",
+     "value": 145
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "585",
+     "value": 585
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 357,
+   "table": "Sides",
+   "name": "Veggie Sticks Celery",
+   "serving": "5 Sticks (56g)",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "45",
+     "value": 45
+    },
+    "carbs": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "0.5",
+     "value": 0.5
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "23",
+     "value": 23
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "145",
+     "value": 145
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 345,
+   "table": "Sides",
+   "name": "Veggie Sticks Carrots",
+   "serving": "5 Sticks (66g)",
+   "values": {
+    "calories": {
+     "raw": "25",
+     "value": 25
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "45",
+     "value": 45
+    },
+    "carbs": {
+     "raw": "6.5",
+     "value": 6.5
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "22",
+     "value": 22
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "210",
+     "value": 210
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 333,
+   "table": "Sides",
+   "name": "Ranch Dip",
+   "serving": "3.25oz Cup (85g)",
+   "values": {
+    "calories": {
+     "raw": "320",
+     "value": 320
+    },
+    "totalFat": {
+     "raw": "34",
+     "value": 34
+    },
+    "satFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "870",
+     "value": 870
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    },
+    "vitaminD": {
+     "raw": "1",
+     "value": 1
+    },
+    "calcium": {
+     "raw": "61",
+     "value": 61
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "79",
+     "value": 79
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 321,
+   "table": "Sides",
+   "name": "Blue Cheese Dip",
+   "serving": "3.25oz Cup (86g)",
+   "values": {
+    "calories": {
+     "raw": "330",
+     "value": 330
+    },
+    "totalFat": {
+     "raw": "33",
+     "value": 33
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "40",
+     "value": 40
+    },
+    "sodium": {
+     "raw": "570",
+     "value": 570
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "4",
+     "value": 4
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "103",
+     "value": 103
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "85",
+     "value": 85
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 309,
+   "table": "Sides",
+   "name": "Honey Mustard Dip",
+   "serving": "3.25oz Cup (93g)",
+   "values": {
+    "calories": {
+     "raw": "390",
+     "value": 390
+    },
+    "totalFat": {
+     "raw": "33",
+     "value": 33
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "660",
+     "value": 660
+    },
+    "carbs": {
+     "raw": "18",
+     "value": 18
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "18",
+     "value": 18
+    },
+    "addedSugars": {
+     "raw": "18",
+     "value": 18
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "0",
+     "value": 0
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 297,
+   "table": "Sides",
+   "name": "Cheddar Cheese Sauce Dip",
+   "serving": "3.25oz Cup (96g)",
+   "values": {
+    "calories": {
+     "raw": "120",
+     "value": 120
+    },
+    "totalFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "850",
+     "value": 850
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "2",
+     "value": 2
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "48",
+     "value": 48
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "39",
+     "value": 39
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 285,
+   "table": "Sides",
+   "name": "Seasoned Fries Regular",
+   "serving": "10oz (191g)",
+   "values": {
+    "calories": {
+     "raw": "500",
+     "value": 500
+    },
+    "totalFat": {
+     "raw": "21",
+     "value": 21
+    },
+    "satFat": {
+     "raw": "3.5",
+     "value": 3.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "620",
+     "value": 620
+    },
+    "carbs": {
+     "raw": "69",
+     "value": 69
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "67",
+     "value": 67
+    },
+    "iron": {
+     "raw": "2",
+     "value": 2
+    },
+    "potassium": {
+     "raw": "1530",
+     "value": 1530
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 273,
+   "table": "Sides",
+   "name": "Seasoned Fries Large",
+   "serving": "18oz (346g)",
+   "values": {
+    "calories": {
+     "raw": "900",
+     "value": 900
+    },
+    "totalFat": {
+     "raw": "37",
+     "value": 37
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1060",
+     "value": 1060
+    },
+    "carbs": {
+     "raw": "126",
+     "value": 126
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "121",
+     "value": 121
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "2782",
+     "value": 2782
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 260,
+   "table": "Sides",
+   "name": "Cheese Fries Regular",
+   "serving": "10oz (255g)",
+   "values": {
+    "calories": {
+     "raw": "580",
+     "value": 580
+    },
+    "totalFat": {
+     "raw": "27",
+     "value": 27
+    },
+    "satFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1190",
+     "value": 1190
+    },
+    "carbs": {
+     "raw": "75",
+     "value": 75
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "9",
+     "value": 9
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "99",
+     "value": 99
+    },
+    "iron": {
+     "raw": "2",
+     "value": 2
+    },
+    "potassium": {
+     "raw": "1556",
+     "value": 1556
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 248,
+   "table": "Sides",
+   "name": "Cheese Fries Large",
+   "serving": "18oz (442g)",
+   "values": {
+    "calories": {
+     "raw": "1020",
+     "value": 1020
+    },
+    "totalFat": {
+     "raw": "47",
+     "value": 47
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1910",
+     "value": 1910
+    },
+    "carbs": {
+     "raw": "134",
+     "value": 134
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "15",
+     "value": 15
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "169",
+     "value": 169
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "2820",
+     "value": 2820
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 236,
+   "table": "Sides",
+   "name": "Buffalo Ranch Fries Regular",
+   "serving": "10oz (249g)",
+   "values": {
+    "calories": {
+     "raw": "610",
+     "value": 610
+    },
+    "totalFat": {
+     "raw": "32",
+     "value": 32
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "1720",
+     "value": 1720
+    },
+    "carbs": {
+     "raw": "71",
+     "value": 71
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "addedSugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "89",
+     "value": 89
+    },
+    "iron": {
+     "raw": "2",
+     "value": 2
+    },
+    "potassium": {
+     "raw": "1604",
+     "value": 1604
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 224,
+   "table": "Sides",
+   "name": "Buffalo Ranch Fries Large",
+   "serving": "18oz (434g)",
+   "values": {
+    "calories": {
+     "raw": "1070",
+     "value": 1070
+    },
+    "totalFat": {
+     "raw": "55",
+     "value": 55
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "2710",
+     "value": 2710
+    },
+    "carbs": {
+     "raw": "129",
+     "value": 129
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "addedSugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "15",
+     "value": 15
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "154",
+     "value": 154
+    },
+    "iron": {
+     "raw": "3",
+     "value": 3
+    },
+    "potassium": {
+     "raw": "2893",
+     "value": 2893
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 212,
+   "table": "Sides",
+   "name": "Louisiana Voodoo Fries Regular",
+   "serving": "10oz (283g)",
+   "values": {
+    "calories": {
+     "raw": "680",
+     "value": 680
+    },
+    "totalFat": {
+     "raw": "38",
+     "value": 38
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "1270",
+     "value": 1270
+    },
+    "carbs": {
+     "raw": "75",
+     "value": 75
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "9",
+     "value": 9
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "139",
+     "value": 139
+    },
+    "iron": {
+     "raw": "2",
+     "value": 2
+    },
+    "potassium": {
+     "raw": "1617",
+     "value": 1617
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 200,
+   "table": "Sides",
+   "name": "Louisiana Voodoo Fries Large",
+   "serving": "18oz (483g)",
+   "values": {
+    "calories": {
+     "raw": "1180",
+     "value": 1180
+    },
+    "totalFat": {
+     "raw": "64",
+     "value": 64
+    },
+    "satFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "1870",
+     "value": 1870
+    },
+    "carbs": {
+     "raw": "133",
+     "value": 133
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "16",
+     "value": 16
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "226",
+     "value": 226
+    },
+    "iron": {
+     "raw": "4",
+     "value": 4
+    },
+    "potassium": {
+     "raw": "2908",
+     "value": 2908
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 188,
+   "table": "Sides",
+   "name": "Fried Corn Regular",
+   "serving": "5ea (154g)",
+   "values": {
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "totalFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "satFat": {
+     "raw": "1.5",
+     "value": 1.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "300",
+     "value": 300
+    },
+    "carbs": {
+     "raw": "24",
+     "value": 24
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "16",
+     "value": 16
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "380",
+     "value": 380
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 176,
+   "table": "Sides",
+   "name": "Fried Corn Large",
+   "serving": "10ea (308g)",
+   "values": {
+    "calories": {
+     "raw": "400",
+     "value": 400
+    },
+    "totalFat": {
+     "raw": "18",
+     "value": 18
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "600",
+     "value": 600
+    },
+    "carbs": {
+     "raw": "48",
+     "value": 48
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "19",
+     "value": 19
+    },
+    "addedSugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "12",
+     "value": 12
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "31",
+     "value": 31
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "759",
+     "value": 759
+    }
+   }
+  },
+  {
+   "page": 3,
+   "y": 164,
+   "table": "Sides",
+   "name": "Brownie",
+   "serving": "1ea (98g)",
+   "values": {
+    "calories": {
+     "raw": "430",
+     "value": 430
+    },
+    "totalFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "85",
+     "value": 85
+    },
+    "sodium": {
+     "raw": "160",
+     "value": 160
+    },
+    "carbs": {
+     "raw": "49",
+     "value": 49
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "33",
+     "value": 33
+    },
+    "addedSugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    },
+    "vitaminD": {
+     "raw": "0",
+     "value": 0
+    },
+    "calcium": {
+     "raw": "0",
+     "value": 0
+    },
+    "iron": {
+     "raw": "0",
+     "value": 0
+    },
+    "potassium": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 396,
+   "table": "Beverages",
+   "name": "Dr Pepper 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "230",
+     "value": 230
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "75",
+     "value": 75
+    },
+    "carbs": {
+     "raw": "65",
+     "value": 65
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 384,
+   "table": "Beverages",
+   "name": "Dr Pepper 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "360",
+     "value": 360
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "104",
+     "value": 104
+    },
+    "sodium": {
+     "raw": "120",
+     "value": 120
+    },
+    "carbs": {
+     "raw": "104",
+     "value": 104
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 371,
+   "table": "Beverages",
+   "name": "Coke 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "250",
+     "value": 250
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "68",
+     "value": 68
+    },
+    "sodium": {
+     "raw": "5",
+     "value": 5
+    },
+    "carbs": {
+     "raw": "68",
+     "value": 68
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 359,
+   "table": "Beverages",
+   "name": "Coke 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "400",
+     "value": 400
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "108",
+     "value": 108
+    },
+    "sodium": {
+     "raw": "8",
+     "value": 8
+    },
+    "carbs": {
+     "raw": "108",
+     "value": 108
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 347,
+   "table": "Beverages",
+   "name": "Diet Coke 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "sodium": {
+     "raw": "25",
+     "value": 25
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 334,
+   "table": "Beverages",
+   "name": "Diet Coke 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "sodium": {
+     "raw": "40",
+     "value": 40
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 322,
+   "table": "Beverages",
+   "name": "Sprite 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "240",
+     "value": 240
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "55",
+     "value": 55
+    },
+    "carbs": {
+     "raw": "65",
+     "value": 65
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 309,
+   "table": "Beverages",
+   "name": "Sprite 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "390",
+     "value": 390
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "104",
+     "value": 104
+    },
+    "sodium": {
+     "raw": "88",
+     "value": 88
+    },
+    "carbs": {
+     "raw": "104",
+     "value": 104
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 297,
+   "table": "Beverages",
+   "name": "Fanta Orange 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "280",
+     "value": 280
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "75",
+     "value": 75
+    },
+    "sodium": {
+     "raw": "35",
+     "value": 35
+    },
+    "carbs": {
+     "raw": "75",
+     "value": 75
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 285,
+   "table": "Beverages",
+   "name": "Fanta Orange 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "440",
+     "value": 440
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "120",
+     "value": 120
+    },
+    "sodium": {
+     "raw": "56",
+     "value": 56
+    },
+    "carbs": {
+     "raw": "120",
+     "value": 120
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 272,
+   "table": "Beverages",
+   "name": "Fanta Strawberry 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "280",
+     "value": 280
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "78",
+     "value": 78
+    },
+    "sodium": {
+     "raw": "23",
+     "value": 23
+    },
+    "carbs": {
+     "raw": "78",
+     "value": 78
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 260,
+   "table": "Beverages",
+   "name": "Fanta Strawberry 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "450",
+     "value": 450
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "124",
+     "value": 124
+    },
+    "sodium": {
+     "raw": "36",
+     "value": 36
+    },
+    "carbs": {
+     "raw": "124",
+     "value": 124
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 248,
+   "table": "Beverages",
+   "name": "Lipton Tea - Sweet 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "180",
+     "value": 180
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "45",
+     "value": 45
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 235,
+   "table": "Beverages",
+   "name": "Lipton Tea - Sweet 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "280",
+     "value": 280
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "72",
+     "value": 72
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "72",
+     "value": 72
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 223,
+   "table": "Beverages",
+   "name": "Lipton Tea - Plain 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 210,
+   "table": "Beverages",
+   "name": "Lipton Tea - Plain 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 198,
+   "table": "Beverages",
+   "name": "Minute Maid Lemonade 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "240",
+     "value": 240
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "63",
+     "value": 63
+    },
+    "sodium": {
+     "raw": "103",
+     "value": 103
+    },
+    "carbs": {
+     "raw": "65",
+     "value": 65
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 186,
+   "table": "Beverages",
+   "name": "Minute Maid Lemonade 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "390",
+     "value": 390
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "100",
+     "value": 100
+    },
+    "sodium": {
+     "raw": "164",
+     "value": 164
+    },
+    "carbs": {
+     "raw": "104",
+     "value": 104
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 173,
+   "table": "Beverages",
+   "name": "Nestea Raspberry Tea 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "52",
+     "value": 52
+    },
+    "sodium": {
+     "raw": "20",
+     "value": 20
+    },
+    "carbs": {
+     "raw": "52",
+     "value": 52
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 161,
+   "table": "Beverages",
+   "name": "Nestea Raspberry Tea 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "310",
+     "value": 310
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "84",
+     "value": 84
+    },
+    "sodium": {
+     "raw": "32",
+     "value": 32
+    },
+    "carbs": {
+     "raw": "84",
+     "value": 84
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 149,
+   "table": "Beverages",
+   "name": "Gold Peak Sweet Green Tea 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "55",
+     "value": 55
+    },
+    "sodium": {
+     "raw": "19",
+     "value": 19
+    },
+    "carbs": {
+     "raw": "55",
+     "value": 55
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 136,
+   "table": "Beverages",
+   "name": "Gold Peak Sweet Green Tea 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "320",
+     "value": 320
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "88",
+     "value": 88
+    },
+    "sodium": {
+     "raw": "30",
+     "value": 30
+    },
+    "carbs": {
+     "raw": "88",
+     "value": 88
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 124,
+   "table": "Beverages",
+   "name": "Gold Peak Unsweet Tea 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "20",
+     "value": 20
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 111,
+   "table": "Beverages",
+   "name": "Gold Peak Unsweet Tea 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "32",
+     "value": 32
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 99,
+   "table": "Beverages",
+   "name": "Gold Peak Southern Tea 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "260",
+     "value": 260
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "20",
+     "value": 20
+    },
+    "carbs": {
+     "raw": "66",
+     "value": 66
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 87,
+   "table": "Beverages",
+   "name": "Gold Peak Southern Tea 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "390",
+     "value": 390
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "104",
+     "value": 104
+    },
+    "sodium": {
+     "raw": "32",
+     "value": 32
+    },
+    "carbs": {
+     "raw": "105",
+     "value": 105
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 74,
+   "table": "Beverages",
+   "name": "Nestea Peach Tea 20oz",
+   "serving": "Regular",
+   "values": {
+    "ml": {
+     "raw": "600",
+     "value": 600
+    },
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "50",
+     "value": 50
+    },
+    "sodium": {
+     "raw": "20",
+     "value": 20
+    },
+    "carbs": {
+     "raw": "50",
+     "value": 50
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 62,
+   "table": "Beverages",
+   "name": "Nestea Peach Tea 32oz",
+   "serving": "Large",
+   "values": {
+    "ml": {
+     "raw": "900",
+     "value": 900
+    },
+    "calories": {
+     "raw": "310",
+     "value": 310
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "80",
+     "value": 80
+    },
+    "sodium": {
+     "raw": "30",
+     "value": 30
+    },
+    "carbs": {
+     "raw": "80",
+     "value": 80
+    }
+   }
+  }
+ ]
+}

@@ -78,7 +78,9 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
       }
       if (slot.kind === "fixed" && slot.options.length !== 1) errors.push(`${i.id} ${slot.id}: a fixed slot needs exactly one option`);
       if (slot.kind === "addon" && slot.defaultItemIds?.length) errors.push(`${i.id} ${slot.id}: an add-on slot starts empty, so it has no default`);
-      for (const d of slot.defaultItemIds ?? []) if (!slot.options.some(o => o.itemId === d)) errors.push(`${i.id} ${slot.id}: default ${d} is not an option`);
+      // A default is an option's item id, or "itemId::variantId" for one listed version (the app's optionKey).
+      for (const d of slot.defaultItemIds ?? []) { const [itemId, variantId] = d.split("::");
+        if (!slot.options.some(o => o.itemId === itemId && (!variantId || o.variantIds?.includes(variantId)))) errors.push(`${i.id} ${slot.id}: default ${d} is not an option`); }
     }
   }
   dupes("ingredient", ingredientRecords.map(i => i.id));

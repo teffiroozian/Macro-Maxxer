@@ -126,6 +126,15 @@
       "retrievedAt": "2026-12-09",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "wingstop": {
+      "path": "/restaurants/wingstop/brand/logo.svg",
+      "sourcePath": "/restaurants/wingstop/brand/logo-source.svg",
+      "sourceUrl": "https://www.wingstop.com/assets/images/wingstop-logo-green.svg",
+      "sourceLocator": "Header logo on wingstop.com (img alt 'Wingstop', wingstop-logo-green.svg, 340 × 118 SVG)",
+      "retrievedAt": "2026-12-10",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }
