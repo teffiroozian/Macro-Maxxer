@@ -97,9 +97,22 @@ siteNameOf.set(clean("No Dip"), { record: noDip, variant: cfg.noDip.name });
   for (const gid of it.modifierGroups) for (const e of siteEv.modifierGroups[gid].elements) {
     const f = clean(e.modifier.name);
     if (!known(e.modifier.minCalories)) continue; // Sizzlin Sichuan: no number
-    const n = blank(); n.calories = e.modifier.minCalories;
-    r.variants.push({ label: f, n, from: `ordering site "Side of Flavor: ${f}" (calories only)`, method: "published", level: "L2" });
-    caloriesOnly.push({ name: `Side of Flavor (${f})`, calories: n.calories, note: cfg.sideOfFlavor.why });
+    // The sandwich is one fillet with the flavor on it, so sandwich minus Plain sandwich is the sauce
+    // on it; the site's side cup prints the same calories for most flavors. That sauce panel, scaled to
+    // the site's calories, is the side (Estimated). A flavor the guide doesn't have stays calories only.
+    const site = e.modifier.minCalories, T = cfg.sideOfFlavor.sauceTable, fk = `${T}/${f}`;
+    if (rows.has(fk)) {
+      const a = fromPdf(fk), p = fromPdf(`${T}/Plain`);
+      const d = Object.fromEntries(NUTRIENTS.map(x => [x, known(a[x]) && known(p[x]) ? Math.max(0, a[x] - p[x]) : null]));
+      const k = d.calories > 0 ? site / d.calories : 1;
+      const n = scale(d, k); n.calories = site;
+      r.variants.push({ label: f, n, from: `calculated: guide "${fk}" minus "${T}/Plain" (the sauce on the sandwich, ${d.calories} cal) x ${round2(k)} to the site's ${site} cal`, method: "calculated", estimated: true });
+      estimated.push({ name: `Side of Flavor (${f})`, calories: site, note: `${cfg.sideOfFlavor.why} Sauce on the sandwich: ${d.calories} cal, scaled x ${round2(k)}.` });
+    } else {
+      const n = blank(); n.calories = site;
+      r.variants.push({ label: f, n, from: `ordering site "Side of Flavor: ${f}" (calories only)`, method: "published", level: "L2" });
+      caloriesOnly.push({ name: `Side of Flavor (${f})`, calories: n.calories, note: cfg.sideOfFlavor.why });
+    }
     siteNameOf.set(clean(`Side of ${f}`), { record: r, variant: f });
   }
 }

@@ -5373,7 +5373,16 @@
           }
         ],
         "nutrition": {
-          "calories": 260
+          "calories": 260,
+          "protein": 0.81,
+          "carbs": 12.19,
+          "totalFat": 21.94,
+          "satFat": 4.47,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 1015.63,
+          "fiber": 0.81,
+          "sugars": 10.56
         },
         "defaultOrder": 64,
         "source": {
@@ -5391,11 +5400,12 @@
               "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-              "retrievedAt": "2026-12-11T00:26:12.012Z",
-              "provider": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)",
-              "panel": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)",
+              "method": "calculated",
+              "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+              "linkedFrom": "https://www.wingstop.com/nutrition",
+              "retrievedAt": "2026-12-10",
+              "provider": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
+              "panel": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
               "matchedBy": "config name map"
             },
             "image": {
@@ -5415,7 +5425,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 260
+              "calories": 260,
+              "protein": 0.81,
+              "carbs": 12.19,
+              "totalFat": 21.94,
+              "satFat": 4.47,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 1015.63,
+              "fiber": 0.81,
+              "sugars": 10.56
             },
             "source": {
               "menu": {
@@ -5432,11 +5451,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5456,7 +5476,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 40
+              "calories": 40,
+              "protein": 1,
+              "carbs": 8,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 1510,
+              "fiber": 0,
+              "sugars": 1
             },
             "source": {
               "menu": {
@@ -5473,11 +5502,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Atomic\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Atomic\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5497,7 +5527,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 120
+              "calories": 120,
+              "protein": 0,
+              "carbs": 25.85,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 369.23,
+              "fiber": 0,
+              "sugars": 24
             },
             "source": {
               "menu": {
@@ -5514,11 +5553,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Mango Habanero\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Mango Habanero\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5538,7 +5578,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 20
+              "calories": 20,
+              "protein": 0.67,
+              "carbs": 2.67,
+              "totalFat": 0.67,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 1480,
+              "fiber": 0,
+              "sugars": 0.67
             },
             "source": {
               "menu": {
@@ -5555,11 +5604,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Cajun\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Cajun\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5579,7 +5629,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 20
+              "calories": 20,
+              "protein": 1,
+              "carbs": 2,
+              "totalFat": 1,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 1620,
+              "fiber": 0,
+              "sugars": 0
             },
             "source": {
               "menu": {
@@ -5596,11 +5655,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Original Hot\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Original Hot\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5620,7 +5680,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 110
+              "calories": 110,
+              "protein": 2,
+              "carbs": 24,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 850,
+              "fiber": 0,
+              "sugars": 22
             },
             "source": {
               "menu": {
@@ -5637,11 +5706,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Spicy Korean Q\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Spicy Korean Q\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5661,7 +5731,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 230
+              "calories": 230,
+              "protein": 0,
+              "carbs": 1.28,
+              "totalFat": 24.28,
+              "satFat": 4.47,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 383.33,
+              "fiber": 0,
+              "sugars": 0
             },
             "source": {
               "menu": {
@@ -5678,11 +5757,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Louisiana Rub\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Louisiana Rub\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5702,7 +5782,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 260
+              "calories": 260,
+              "protein": 0,
+              "carbs": 1,
+              "totalFat": 28,
+              "satFat": 5.5,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 1030,
+              "fiber": 0,
+              "sugars": 0
             },
             "source": {
               "menu": {
@@ -5719,11 +5808,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Mild\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Mild\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5743,7 +5833,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 120
+              "calories": 120,
+              "protein": 2,
+              "carbs": 30,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 960,
+              "fiber": 0,
+              "sugars": 26
             },
             "source": {
               "menu": {
@@ -5760,11 +5859,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Hickory Smoked BBQ\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Hickory Smoked BBQ\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5784,7 +5884,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 240
+              "calories": 240,
+              "protein": 0,
+              "carbs": 1,
+              "totalFat": 26,
+              "satFat": 4.5,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 600,
+              "fiber": 0,
+              "sugars": 0
             },
             "source": {
               "menu": {
@@ -5801,11 +5910,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Lemon Pepper\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Lemon Pepper\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5825,7 +5935,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 240
+              "calories": 240,
+              "protein": 1.71,
+              "carbs": 4.29,
+              "totalFat": 24,
+              "satFat": 4.71,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 291.43,
+              "fiber": 0,
+              "sugars": 0.86
             },
             "source": {
               "menu": {
@@ -5842,11 +5961,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Garlic Parmesan\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Garlic Parmesan\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5866,7 +5986,16 @@
               "Dips & Flavors"
             ],
             "nutrition": {
-              "calories": 100
+              "calories": 100,
+              "protein": 1,
+              "carbs": 24,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 430,
+              "fiber": 0,
+              "sugars": 20
             },
             "source": {
               "menu": {
@@ -5883,11 +6012,12 @@
                   "scope": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu"
                 },
                 "nutrition": {
-                  "method": "published",
-                  "url": "https://www.wingstop.com/location/wingstop-947-dallas-tx-75201/menu",
-                  "retrievedAt": "2026-12-11T00:26:12.012Z",
-                  "provider": "ordering site \"Side of Flavor: Hawaiian\" (calories only)",
-                  "panel": "ordering site \"Side of Flavor: Hawaiian\" (calories only)",
+                  "method": "calculated",
+                  "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+                  "linkedFrom": "https://www.wingstop.com/nutrition",
+                  "retrievedAt": "2026-12-10",
+                  "provider": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal",
+                  "panel": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal",
                   "matchedBy": "config name map"
                 },
                 "image": {
@@ -5900,7 +6030,24 @@
             }
           }
         ],
-        "defaultVariantId": "wingstop-side-of-flavor-hot-honey-rub"
+        "defaultVariantId": "wingstop-side-of-flavor-hot-honey-rub",
+        "estimate": {
+          "variantIds": [
+            "wingstop-side-of-flavor-hot-honey-rub",
+            "wingstop-side-of-flavor-atomic",
+            "wingstop-side-of-flavor-mango-habanero",
+            "wingstop-side-of-flavor-cajun",
+            "wingstop-side-of-flavor-original-hot",
+            "wingstop-side-of-flavor-spicy-korean-q",
+            "wingstop-side-of-flavor-louisiana-rub",
+            "wingstop-side-of-flavor-mild",
+            "wingstop-side-of-flavor-hickory-smoked-bbq",
+            "wingstop-side-of-flavor-lemon-pepper",
+            "wingstop-side-of-flavor-garlic-parmesan",
+            "wingstop-side-of-flavor-hawaiian"
+          ],
+          "note": "Scaled from Wingstop's own guide panel; Estimated."
+        }
       },
       {
         "id": "wingstop-coke",
@@ -6408,6 +6555,7 @@
         ],
         "nutrition": {
           "calories": 230,
+          "protein": 0,
           "carbs": 65,
           "totalFat": 0,
           "satFat": 0,
@@ -6434,7 +6582,7 @@
               "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
               "linkedFrom": "https://www.wingstop.com/nutrition",
               "retrievedAt": "2026-12-10",
-              "provider": "guide row \"Beverages/Dr Pepper 20oz\"",
+              "provider": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label",
               "panel": "guide row \"Beverages/Dr Pepper 20oz\"",
               "matchedBy": "config name map"
             },
@@ -6456,6 +6604,7 @@
             ],
             "nutrition": {
               "calories": 230,
+              "protein": 0,
               "carbs": 65,
               "totalFat": 0,
               "satFat": 0,
@@ -6481,7 +6630,7 @@
                   "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
                   "linkedFrom": "https://www.wingstop.com/nutrition",
                   "retrievedAt": "2026-12-10",
-                  "provider": "guide row \"Beverages/Dr Pepper 20oz\"",
+                  "provider": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label",
                   "panel": "guide row \"Beverages/Dr Pepper 20oz\"",
                   "matchedBy": "config name map"
                 },
@@ -6503,6 +6652,7 @@
             ],
             "nutrition": {
               "calories": 360,
+              "protein": 0,
               "carbs": 104,
               "totalFat": 0,
               "satFat": 0,
@@ -6528,7 +6678,7 @@
                   "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
                   "linkedFrom": "https://www.wingstop.com/nutrition",
                   "retrievedAt": "2026-12-10",
-                  "provider": "guide row \"Beverages/Dr Pepper 32oz\"",
+                  "provider": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label",
                   "panel": "guide row \"Beverages/Dr Pepper 32oz\"",
                   "matchedBy": "config name map"
                 },
@@ -7218,6 +7368,7 @@
         ],
         "nutrition": {
           "calories": 240,
+          "protein": 0,
           "carbs": 65,
           "totalFat": 0,
           "satFat": 0,
@@ -7244,7 +7395,7 @@
               "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
               "linkedFrom": "https://www.wingstop.com/nutrition",
               "retrievedAt": "2026-12-10",
-              "provider": "guide row \"Beverages/Minute Maid Lemonade 20oz\"",
+              "provider": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label",
               "panel": "guide row \"Beverages/Minute Maid Lemonade 20oz\"",
               "matchedBy": "config name map"
             },
@@ -7266,6 +7417,7 @@
             ],
             "nutrition": {
               "calories": 240,
+              "protein": 0,
               "carbs": 65,
               "totalFat": 0,
               "satFat": 0,
@@ -7291,7 +7443,7 @@
                   "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
                   "linkedFrom": "https://www.wingstop.com/nutrition",
                   "retrievedAt": "2026-12-10",
-                  "provider": "guide row \"Beverages/Minute Maid Lemonade 20oz\"",
+                  "provider": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label",
                   "panel": "guide row \"Beverages/Minute Maid Lemonade 20oz\"",
                   "matchedBy": "config name map"
                 },
@@ -7313,6 +7465,7 @@
             ],
             "nutrition": {
               "calories": 390,
+              "protein": 0,
               "carbs": 104,
               "totalFat": 0,
               "satFat": 0,
@@ -7338,7 +7491,7 @@
                   "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
                   "linkedFrom": "https://www.wingstop.com/nutrition",
                   "retrievedAt": "2026-12-10",
-                  "provider": "guide row \"Beverages/Minute Maid Lemonade 32oz\"",
+                  "provider": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label",
                   "panel": "guide row \"Beverages/Minute Maid Lemonade 32oz\"",
                   "matchedBy": "config name map"
                 },
@@ -35628,7 +35781,7 @@
       }
     ]
   },
-  "reviewSha256": "7cfd04757c8e7807e148e6c2d4789ec7d4a58983208cb4b8c00bd9a8fc94b4f8",
+  "reviewSha256": "1d5ecc778658b6ba655a4a9d38115c85eedfe08d20fce8eb1c4e2344ebc29e32",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "wingstop.com ordering site, store #947 Dallas TX",
@@ -35647,90 +35800,6 @@
       "name": "Veggie Sticks (Large Carrots & Celery)",
       "reasons": [
         "calories only (50): Calories only: the site prints 50 on the Large Veggie Sticks page (40 inside packs)."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Hot Honey Rub)",
-      "reasons": [
-        "calories only (260): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Atomic)",
-      "reasons": [
-        "calories only (40): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Mango Habanero)",
-      "reasons": [
-        "calories only (120): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Cajun)",
-      "reasons": [
-        "calories only (20): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Original Hot)",
-      "reasons": [
-        "calories only (20): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Spicy Korean Q)",
-      "reasons": [
-        "calories only (110): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Louisiana Rub)",
-      "reasons": [
-        "calories only (230): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Mild)",
-      "reasons": [
-        "calories only (260): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Hickory Smoked BBQ)",
-      "reasons": [
-        "calories only (120): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Lemon Pepper)",
-      "reasons": [
-        "calories only (240): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Garlic Parmesan)",
-      "reasons": [
-        "calories only (240): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Side of Flavor (Hawaiian)",
-      "reasons": [
-        "calories only (100): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
       ],
       "level": 2
     },
@@ -35777,32 +35846,88 @@
       "level": 2
     },
     {
-      "name": "Dr Pepper (20 oz)",
+      "name": "Side of Flavor (Hot Honey Rub)",
       "reasons": [
-        "protein, transFat, cholesterol, fiber blank: not printed in the guide"
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 320 cal, scaled x 0.81."
       ],
-      "level": 1
+      "level": 2
     },
     {
-      "name": "Dr Pepper (32 oz)",
+      "name": "Side of Flavor (Atomic)",
       "reasons": [
-        "protein, transFat, cholesterol, fiber blank: not printed in the guide"
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 40 cal, scaled x 1."
       ],
-      "level": 1
+      "level": 2
     },
     {
-      "name": "Minute Maid Lemonade (20 oz)",
+      "name": "Side of Flavor (Mango Habanero)",
       "reasons": [
-        "protein, transFat, cholesterol, fiber blank: not printed in the guide"
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 130 cal, scaled x 0.92."
       ],
-      "level": 1
+      "level": 2
     },
     {
-      "name": "Minute Maid Lemonade (32 oz)",
+      "name": "Side of Flavor (Cajun)",
       "reasons": [
-        "protein, transFat, cholesterol, fiber blank: not printed in the guide"
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 30 cal, scaled x 0.67."
       ],
-      "level": 1
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Original Hot)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 20 cal, scaled x 1."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Spicy Korean Q)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 110 cal, scaled x 1."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Louisiana Rub)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 180 cal, scaled x 1.28."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Mild)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 260 cal, scaled x 1."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Hickory Smoked BBQ)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 120 cal, scaled x 1."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Lemon Pepper)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 240 cal, scaled x 1."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Garlic Parmesan)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 280 cal, scaled x 0.86."
+      ],
+      "level": 2
+    },
+    {
+      "name": "Side of Flavor (Hawaiian)",
+      "reasons": [
+        "Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 100 cal, scaled x 1."
+      ],
+      "level": 2
     },
     {
       "name": "Hi-C Fruit Punch",

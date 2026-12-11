@@ -333,7 +333,8 @@
     "name": "Side of Flavor",
     "category": "Dips & Flavors",
     "site": "Side of Flavor",
-    "why": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
+    "sauceTable": "Chicken Sandwich",
+  "why": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated."
   },
   "fountain": {
     "sizes": [
@@ -367,7 +368,8 @@
       },
       {
         "name": "Dr Pepper",
-        "guide": "Dr Pepper"
+        "guide": "Dr Pepper",
+    "label": "dr-pepper"
       },
       {
         "name": "Sprite",
@@ -393,7 +395,8 @@
       },
       {
         "name": "Minute Maid Lemonade",
-        "guide": "Minute Maid Lemonade"
+        "guide": "Minute Maid Lemonade",
+    "label": "minute-maid-lemonade"
       }
     ],
     "rule": "Wingstop's guide prints each fountain drink per 20 and 32 oz cup (no protein column). Where the maker's label prints 0 g protein for the same drink, protein is 0. A drink on the ordering site but not in the guide is the maker's label scaled to the cup by volume (calculated)."

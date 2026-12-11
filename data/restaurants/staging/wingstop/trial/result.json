@@ -1,6 +1,6 @@
 {
   "restaurant": "wingstop",
-  "generatedAt": "2026-12-11T00:36:33.655Z",
+  "generatedAt": "2026-12-11T00:52:49.642Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-10",
     "site": "2026-12-11T00:26:12.012Z"
@@ -21,9 +21,9 @@
     }
   ],
   "score": {
-    "full": 92,
-    "partial": 4,
-    "calories-only": 14,
+    "full": 108,
+    "partial": 0,
+    "calories-only": 2,
     "none": 0,
     "items": 23,
     "hiddenPieces": 53,
@@ -3260,66 +3260,6 @@
       "name": "Veggie Sticks (Large Carrots & Celery)",
       "calories": 50,
       "note": "Calories only: the site prints 50 on the Large Veggie Sticks page (40 inside packs)."
-    },
-    {
-      "name": "Side of Flavor (Hot Honey Rub)",
-      "calories": 260,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Atomic)",
-      "calories": 40,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Mango Habanero)",
-      "calories": 120,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Cajun)",
-      "calories": 20,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Original Hot)",
-      "calories": 20,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Spicy Korean Q)",
-      "calories": 110,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Louisiana Rub)",
-      "calories": 230,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Mild)",
-      "calories": 260,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Hickory Smoked BBQ)",
-      "calories": 120,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Lemon Pepper)",
-      "calories": 240,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Garlic Parmesan)",
-      "calories": 240,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
-    },
-    {
-      "name": "Side of Flavor (Hawaiian)",
-      "calories": 100,
-      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only."
     }
   ],
   "estimated": [
@@ -3352,6 +3292,66 @@
       "name": "Cheese Sauce (Medium)",
       "calories": 230,
       "note": "The guide has the 3.25 oz cup only; the medium cup is the guide's panel scaled to the site's 230 cal (x 1.92), Estimated."
+    },
+    {
+      "name": "Side of Flavor (Hot Honey Rub)",
+      "calories": 260,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 320 cal, scaled x 0.81."
+    },
+    {
+      "name": "Side of Flavor (Atomic)",
+      "calories": 40,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 40 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Mango Habanero)",
+      "calories": 120,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 130 cal, scaled x 0.92."
+    },
+    {
+      "name": "Side of Flavor (Cajun)",
+      "calories": 20,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 30 cal, scaled x 0.67."
+    },
+    {
+      "name": "Side of Flavor (Original Hot)",
+      "calories": 20,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 20 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Spicy Korean Q)",
+      "calories": 110,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 110 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Louisiana Rub)",
+      "calories": 230,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 180 cal, scaled x 1.28."
+    },
+    {
+      "name": "Side of Flavor (Mild)",
+      "calories": 260,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 260 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Hickory Smoked BBQ)",
+      "calories": 120,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 120 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Lemon Pepper)",
+      "calories": 240,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 240 cal, scaled x 1."
+    },
+    {
+      "name": "Side of Flavor (Garlic Parmesan)",
+      "calories": 240,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 280 cal, scaled x 0.86."
+    },
+    {
+      "name": "Side of Flavor (Hawaiian)",
+      "calories": 100,
+      "note": "A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 100 cal, scaled x 1."
     }
   ],
   "unusedRows": [
@@ -8984,289 +8984,829 @@
       "variants": [
         {
           "label": "Hot Honey Rub",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 260,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Hot Honey Rub\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "protein": {
+              "value": 0.81,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "carbs": {
+              "value": 12.19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "totalFat": {
+              "value": 21.94,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "satFat": {
+              "value": 4.47,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "sodium": {
+              "value": 1015.63,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "fiber": {
+              "value": 0.81,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
+            },
+            "sugars": {
+              "value": 10.56,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal"
             }
           }
         },
         {
           "label": "Atomic",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Atomic\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 40,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Atomic\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "carbs": {
+              "value": 8,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "sodium": {
+              "value": 1510,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal"
             }
           }
         },
         {
           "label": "Mango Habanero",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Mango Habanero\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 120,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Mango Habanero\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "carbs": {
+              "value": 25.85,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "sodium": {
+              "value": 369.23,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
+            },
+            "sugars": {
+              "value": 24,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal"
             }
           }
         },
         {
           "label": "Cajun",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Cajun\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 20,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Cajun\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "protein": {
+              "value": 0.67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "carbs": {
+              "value": 2.67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "totalFat": {
+              "value": 0.67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "sodium": {
+              "value": 1480,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
+            },
+            "sugars": {
+              "value": 0.67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal"
             }
           }
         },
         {
           "label": "Original Hot",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Original Hot\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 20,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Original Hot\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "carbs": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "totalFat": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "sodium": {
+              "value": 1620,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal"
             }
           }
         },
         {
           "label": "Spicy Korean Q",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Spicy Korean Q\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 110,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Spicy Korean Q\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "carbs": {
+              "value": 24,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "sodium": {
+              "value": 850,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
+            },
+            "sugars": {
+              "value": 22,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal"
             }
           }
         },
         {
           "label": "Louisiana Rub",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Louisiana Rub\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 230,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Louisiana Rub\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "carbs": {
+              "value": 1.28,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "totalFat": {
+              "value": 24.28,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "satFat": {
+              "value": 4.47,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "sodium": {
+              "value": 383.33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal"
             }
           }
         },
         {
           "label": "Mild",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Mild\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 260,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Mild\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "carbs": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "totalFat": {
+              "value": 28,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "satFat": {
+              "value": 5.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "sodium": {
+              "value": 1030,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal"
             }
           }
         },
         {
           "label": "Hickory Smoked BBQ",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Hickory Smoked BBQ\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 120,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Hickory Smoked BBQ\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "carbs": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "sodium": {
+              "value": 960,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
+            },
+            "sugars": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal"
             }
           }
         },
         {
           "label": "Lemon Pepper",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Lemon Pepper\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 240,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Lemon Pepper\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "carbs": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "totalFat": {
+              "value": 26,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "satFat": {
+              "value": 4.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "sodium": {
+              "value": 600,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal"
             }
           }
         },
         {
           "label": "Garlic Parmesan",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Garlic Parmesan\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 240,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Garlic Parmesan\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "protein": {
+              "value": 1.71,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "carbs": {
+              "value": 4.29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "totalFat": {
+              "value": 24,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "satFat": {
+              "value": 4.71,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "sodium": {
+              "value": 291.43,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
+            },
+            "sugars": {
+              "value": 0.86,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal"
             }
           }
         },
         {
           "label": "Hawaiian",
-          "completeness": "calories-only",
-          "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "ordering site \"Side of Flavor: Hawaiian\" (calories only)",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal",
+          "estimated": true,
           "numbers": {
             "calories": {
               "value": 100,
-              "level": "L2",
-              "method": "published",
-              "source": "ordering site \"Side of Flavor: Hawaiian\" (calories only)"
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "carbs": {
+              "value": 24,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "sodium": {
+              "value": 430,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
+            },
+            "sugars": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal"
             }
           }
         }
@@ -9648,99 +10188,109 @@
       "variants": [
         {
           "label": "20 oz",
-          "completeness": "partial",
+          "completeness": "full",
           "missing": [
-            "protein",
             "transFat",
             "cholesterol",
             "fiber"
           ],
-          "from": "guide row \"Beverages/Dr Pepper 20oz\"",
+          "from": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label",
           "numbers": {
             "calories": {
               "value": 230,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "carbs": {
               "value": 65,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "totalFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "satFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "sodium": {
               "value": 75,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "sugars": {
               "value": 65,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 20oz\""
+              "source": "guide row \"Beverages/Dr Pepper 20oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             }
           }
         },
         {
           "label": "32 oz",
-          "completeness": "partial",
+          "completeness": "full",
           "missing": [
-            "protein",
             "transFat",
             "cholesterol",
             "fiber"
           ],
-          "from": "guide row \"Beverages/Dr Pepper 32oz\"",
+          "from": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label",
           "numbers": {
             "calories": {
               "value": 360,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "carbs": {
               "value": 104,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "totalFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "satFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "sodium": {
               "value": 120,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             },
             "sugars": {
               "value": 104,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Dr Pepper 32oz\""
+              "source": "guide row \"Beverages/Dr Pepper 32oz\"; protein 0 from Keurig Dr Pepper's Dr Pepper label"
             }
           }
         }
@@ -10264,99 +10814,109 @@
       "variants": [
         {
           "label": "20 oz",
-          "completeness": "partial",
+          "completeness": "full",
           "missing": [
-            "protein",
             "transFat",
             "cholesterol",
             "fiber"
           ],
-          "from": "guide row \"Beverages/Minute Maid Lemonade 20oz\"",
+          "from": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label",
           "numbers": {
             "calories": {
               "value": 240,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "carbs": {
               "value": 65,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "totalFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "satFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "sodium": {
               "value": 103,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "sugars": {
               "value": 63,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 20oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             }
           }
         },
         {
           "label": "32 oz",
-          "completeness": "partial",
+          "completeness": "full",
           "missing": [
-            "protein",
             "transFat",
             "cholesterol",
             "fiber"
           ],
-          "from": "guide row \"Beverages/Minute Maid Lemonade 32oz\"",
+          "from": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label",
           "numbers": {
             "calories": {
               "value": 390,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "carbs": {
               "value": 104,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "totalFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "satFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "sodium": {
               "value": 164,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             },
             "sugars": {
               "value": 100,
               "level": "L1",
               "method": "published",
-              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\""
+              "source": "guide row \"Beverages/Minute Maid Lemonade 32oz\"; protein 0 from The Coca-Cola Company's Minute Maid Lemonade label"
             }
           }
         }

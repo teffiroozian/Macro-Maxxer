@@ -5,7 +5,7 @@ Nutrition from Wingstop's Nutritional Guide (WSR18-0009-Corporate-NutritionalGui
 ## Score
 
 - 23 menu items and 67 bundles; 53 hidden per-piece records (13 flavors each of Classic Wing, Boneless Wing, Crispy Tender, Chicken Sandwich, plus No Dip).
-- Versions: 92 full panel, 4 partial, 14 calories only, 0 none.
+- Versions: 108 full panel, 0 partial, 2 calories only, 0 none.
 
 ## Checks
 
@@ -125,23 +125,23 @@ Nutrition from Wingstop's Nutritional Guide (WSR18-0009-Corporate-NutritionalGui
 - Bleu Cheese (Large): 1630 cal, The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1630 cal (x 4.94), Estimated.
 - Honey Mustard (Large): 1950 cal, The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1950 cal (x 5), Estimated.
 - Cheese Sauce (Medium): 230 cal, The guide has the 3.25 oz cup only; the medium cup is the guide's panel scaled to the site's 230 cal (x 1.92), Estimated.
+- Side of Flavor (Hot Honey Rub): 260 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 320 cal, scaled x 0.81.
+- Side of Flavor (Atomic): 40 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 40 cal, scaled x 1.
+- Side of Flavor (Mango Habanero): 120 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 130 cal, scaled x 0.92.
+- Side of Flavor (Cajun): 20 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 30 cal, scaled x 0.67.
+- Side of Flavor (Original Hot): 20 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 20 cal, scaled x 1.
+- Side of Flavor (Spicy Korean Q): 110 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 110 cal, scaled x 1.
+- Side of Flavor (Louisiana Rub): 230 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 180 cal, scaled x 1.28.
+- Side of Flavor (Mild): 260 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 260 cal, scaled x 1.
+- Side of Flavor (Hickory Smoked BBQ): 120 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 120 cal, scaled x 1.
+- Side of Flavor (Lemon Pepper): 240 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 240 cal, scaled x 1.
+- Side of Flavor (Garlic Parmesan): 240 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 280 cal, scaled x 0.86.
+- Side of Flavor (Hawaiian): 100 cal, A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 100 cal, scaled x 1.
 
 ## Calories only
 
 - Veggie Sticks (Carrots & Celery): 25 cal
 - Veggie Sticks (Large Carrots & Celery): 50 cal
-- Side of Flavor (Hot Honey Rub): 260 cal
-- Side of Flavor (Atomic): 40 cal
-- Side of Flavor (Mango Habanero): 120 cal
-- Side of Flavor (Cajun): 20 cal
-- Side of Flavor (Original Hot): 20 cal
-- Side of Flavor (Spicy Korean Q): 110 cal
-- Side of Flavor (Louisiana Rub): 230 cal
-- Side of Flavor (Mild): 260 cal
-- Side of Flavor (Hickory Smoked BBQ): 120 cal
-- Side of Flavor (Lemon Pepper): 240 cal
-- Side of Flavor (Garlic Parmesan): 240 cal
-- Side of Flavor (Hawaiian): 100 cal
 
 ## Left out
 
@@ -161,28 +161,24 @@ Nutrition from Wingstop's Nutritional Guide (WSR18-0009-Corporate-NutritionalGui
 
 - **Veggie Sticks (Carrots & Celery)** (L2): calories only (25): The guide prints carrots and celery only as separate 5-stick rows; the mixed cup is the site's 25 cal, calories only.
 - **Veggie Sticks (Large Carrots & Celery)** (L2): calories only (50): Calories only: the site prints 50 on the Large Veggie Sticks page (40 inside packs).
-- **Side of Flavor (Hot Honey Rub)** (L2): calories only (260): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Atomic)** (L2): calories only (40): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Mango Habanero)** (L2): calories only (120): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Cajun)** (L2): calories only (20): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Original Hot)** (L2): calories only (20): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Spicy Korean Q)** (L2): calories only (110): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Louisiana Rub)** (L2): calories only (230): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Mild)** (L2): calories only (260): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Hickory Smoked BBQ)** (L2): calories only (120): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Lemon Pepper)** (L2): calories only (240): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Garlic Parmesan)** (L2): calories only (240): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
-- **Side of Flavor (Hawaiian)** (L2): calories only (100): A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor, so these are calories only.
 - **Veggie Sticks (Large Carrots Only)** (L2): Estimated: Twice the guide's 5 carrot sticks: the site prints 50 for Large All Carrots in every pack (34 on the Large Veggie Sticks page).
 - **Veggie Sticks (Large Celery Only)** (L2): Estimated: Twice the guide's 5 celery sticks: the site prints 20 for Large All Celery in every pack (10 on the Large Veggie Sticks page).
 - **Ranch (Large)** (L2): Estimated: The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1620 cal (x 5.06), Estimated.
 - **Bleu Cheese (Large)** (L2): Estimated: The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1630 cal (x 4.94), Estimated.
 - **Honey Mustard (Large)** (L2): Estimated: The guide has the 3.25 oz cup only; the large cup is the guide's panel scaled to the site's 1950 cal (x 5), Estimated.
 - **Cheese Sauce (Medium)** (L2): Estimated: The guide has the 3.25 oz cup only; the medium cup is the guide's panel scaled to the site's 230 cal (x 1.92), Estimated.
-- **Dr Pepper (20 oz)** (L1): protein, transFat, cholesterol, fiber blank: not printed in the guide
-- **Dr Pepper (32 oz)** (L1): protein, transFat, cholesterol, fiber blank: not printed in the guide
-- **Minute Maid Lemonade (20 oz)** (L1): protein, transFat, cholesterol, fiber blank: not printed in the guide
-- **Minute Maid Lemonade (32 oz)** (L1): protein, transFat, cholesterol, fiber blank: not printed in the guide
+- **Side of Flavor (Hot Honey Rub)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 320 cal, scaled x 0.81.
+- **Side of Flavor (Atomic)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 40 cal, scaled x 1.
+- **Side of Flavor (Mango Habanero)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 130 cal, scaled x 0.92.
+- **Side of Flavor (Cajun)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 30 cal, scaled x 0.67.
+- **Side of Flavor (Original Hot)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 20 cal, scaled x 1.
+- **Side of Flavor (Spicy Korean Q)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 110 cal, scaled x 1.
+- **Side of Flavor (Louisiana Rub)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 180 cal, scaled x 1.28.
+- **Side of Flavor (Mild)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 260 cal, scaled x 1.
+- **Side of Flavor (Hickory Smoked BBQ)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 120 cal, scaled x 1.
+- **Side of Flavor (Lemon Pepper)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 240 cal, scaled x 1.
+- **Side of Flavor (Garlic Parmesan)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 280 cal, scaled x 0.86.
+- **Side of Flavor (Hawaiian)** (L2): Estimated: A cup of wing sauce or rub. The guide has no row for it; the site prints calories per flavor. The guide's flavored sandwich minus the Plain sandwich is that flavor's sauce (the same calories as the side for 7 of 12 flavors), so its panel is scaled to the site's calories, Estimated. Sauce on the sandwich: 100 cal, scaled x 1.
 - **Hi-C Fruit Punch** (L2): Not in Wingstop's guide. Coca-Cola's only Hi-C Flashin' Fruit Punch label is the 6 oz drink box, a different recipe (sweetened partly with sucralose), so it can't stand in for the fountain drink. Left out.
 - **Site option "Select for Extra Cook Time"** (L3): cooking only
 - **Site option "Choose All Flats or All Drums"** (L3): no published nutrition for all-flat or all-drum orders

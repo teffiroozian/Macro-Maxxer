@@ -69,6 +69,20 @@
       "serving": { "flOz": 8, "text": "8 fl oz (240 mL)" },
       "nutrition": { "calories": 110, "protein": 0, "carbs": 29, "totalFat": 0, "sodium": 20, "sugars": 27, "satFat": 0, "transFat": 0, "cholesterol": 0, "fiber": 0 }
     },
+    "dr-pepper": {
+      "name": "Dr Pepper",
+      "maker": "Keurig Dr Pepper",
+      "source": { "url": "https://www.shoprite.com/sm/delivery/rsid/207/product/dr-pepper-can-soda-12-fl-oz-12-count-id-00078000082166", "retrievedAt": "2026-12-11", "printed": "Nutrition Facts as printed on the can (UPC 078000082166), Serving Size 1 can (12 fl oz); drpepper.com product pages did not load their nutrition panel" },
+      "serving": { "flOz": 12, "text": "1 can (12 fl oz)" },
+      "nutrition": { "calories": 150, "protein": 0, "carbs": 40, "totalFat": 0, "sodium": 55, "sugars": 39 }
+    },
+    "minute-maid-lemonade": {
+      "name": "Minute Maid Lemonade",
+      "maker": "The Coca-Cola Company",
+      "source": { "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade", "retrievedAt": "2026-12-11", "printed": "Lemonade (59 fl oz carton) Nutrition Facts, Serving Size 8 fl oz (240 mL)" },
+      "serving": { "flOz": 8, "text": "8 fl oz (240 mL)" },
+      "nutrition": { "calories": 100, "protein": 0, "carbs": 29, "totalFat": 0, "sodium": 35, "sugars": 27 }
+    },
     "coca-cola-zero-sugar": {
       "name": "Coca-Cola Zero Sugar",
       "maker": "The Coca-Cola Company",
