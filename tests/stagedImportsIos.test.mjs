@@ -15,7 +15,7 @@ const builders=cava.items.filter(item=>cava.experience.builderItemIds.includes(i
 test('published restaurants come from the staged catalog, without staging labels',()=>{
   // Published with npm run publish:restaurants (2026-12-10: all 14 staged, Burger King after its Mello Yello Zero fix).
   // Wingstop is staged and waits for the owner's OK before it is published.
-  const awaiting=new Set(['wingstop']);
+  const awaiting=new Set([]);
   const staged=new Set(catalog.restaurants.map(r=>r.entry.id).filter(id=>!awaiting.has(id)));
   assert.ok(published.restaurants.every(r=>staged.has(r.entry.id)));
   assert.equal(published.restaurants.length,staged.size);
