@@ -29,20 +29,20 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                 // Fill to four with the restaurant's top picks when fewer were viewed.
                 const tiles = [...viewed, ...topPicks(restaurant.id, index).filter(p => !viewed.some(v => v.href === p.href))].slice(0, 4);
                 return (
-                    <article key={restaurant.id} className="w-full shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
+                    <article key={restaurant.id} className="w-[70%] max-w-[320px] shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
                         <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-80 focus-ring">
                             <NativeRestaurantLogo src={restaurant.logo} size={40} />
                             <span className="min-w-0 flex-1">
-                                <span className="block truncate text-base font-bold leading-5">{restaurant.name}</span>
+                                <span className="font-heading block truncate text-base font-bold leading-5 tracking-[-0.01em]">{restaurant.name}</span>
                                 <span className="block text-[13px] leading-[17px] text-slate-500 dark:text-slate-400">{formatRelativeTime(group.lastViewedAt)}</span>
                             </span>
                             <ChevronRight size={18} strokeWidth={2.2} className="text-slate-500 dark:text-slate-400" aria-hidden="true" />
                         </Link>
                         {tiles.length ? (
-                            <div className="mt-3.5 grid grid-cols-4 gap-2.5">{tiles.map(tile => (
+                            <div className="mt-3.5 grid grid-cols-4 gap-2">{tiles.map(tile => (
                                 <HistoryItemLink key={tile.href} entry={tile} label={`View ${tile.name} at ${restaurant.name}`} className="min-w-0 active:scale-[.99] focus-ring">
-                                    <RestaurantItemImage src={tile.image} alt="" imagePresentation={tile.imagePresentation} fallbackClassName="object-cover" containerClassName="aspect-square overflow-hidden rounded-[20px] bg-slate-100" />
-                                    <p className="mt-[7px] truncate text-[13px] font-semibold">{tile.name}</p>
+                                    <RestaurantItemImage src={tile.image} alt="" imagePresentation={tile.imagePresentation} fallbackClassName="object-cover" containerClassName="aspect-square overflow-hidden rounded-[16px] bg-slate-100" />
+                                    <p className="mt-1.5 truncate text-[12px] font-semibold">{tile.name}</p>
                                 </HistoryItemLink>
                             ))}</div>
                         ) : null}

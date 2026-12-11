@@ -6,6 +6,7 @@ import {
   moveFavorite, parseFavorites, parseOrderHistory, parseSavedItems, parseSavedMeals, serializeEntries, toggleFavorite,
   type PastOrder, type SavedItem, type SavedMeal,
 } from "@/lib/native/homeCollections";
+import { MEAL_EDIT_KEY, parseMealEdit, type MealEdit } from "@/lib/native/mealEdit";
 
 // Keeps toggles working for the session when storage is unavailable.
 const fallback = new Map<string, string>();
@@ -77,6 +78,21 @@ export function useSavedLibrary() {
     write(ORDER_HISTORY_KEY, serializeEntries(change(parseOrderHistory(read(ORDER_HISTORY_KEY)))));
   }, []);
   return { meals, items, orders, updateMeals, updateItems, updateOrders };
+}
+
+// The saved meal being edited on the Order page, if any.
+export function useMealEdit() {
+  const raw = useStored(MEAL_EDIT_KEY);
+  const edit = useMemo(() => parseMealEdit(raw), [raw]);
+  const setEdit = useCallback((next: MealEdit | null) => {
+    if (next) write(MEAL_EDIT_KEY, JSON.stringify(next));
+    else {
+      try { window.localStorage.removeItem(MEAL_EDIT_KEY); } catch { /* storage unavailable */ }
+      fallback.delete(MEAL_EDIT_KEY);
+      window.dispatchEvent(new Event(HOME_COLLECTIONS_EVENT));
+    }
+  }, []);
+  return { edit, setEdit };
 }
 
 const noSubscription = () => () => {};

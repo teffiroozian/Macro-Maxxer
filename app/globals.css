@@ -920,7 +920,9 @@ html.capacitor-native .native-home-carousel {
     align-items: flex-start;
     gap: 10px;
     overflow-x: auto;
-    padding-bottom: 6px;
+    /* Room for the card shadows, which a scroller would otherwise clip. */
+    padding-block: 6px 22px;
+    margin-block: -6px -16px;
     scroll-snap-type: x mandatory;
     scroll-padding-inline: calc(18px + var(--safe-area-left));
 }

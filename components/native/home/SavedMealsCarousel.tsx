@@ -1,15 +1,17 @@
 "use client";
 import Link from "@/components/native/NativeLink";
-import { useCallback, useRef, useState } from "react";
-import { Copy, Pencil, Type } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Copy, Pencil, Trash2, Type } from "lucide-react";
+import SavedDeleteSheet from "@/components/native/saved/SavedDeleteSheet";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import SavedDetailSheet from "@/components/native/saved/SavedDetailSheet";
-import SavedMealEditor from "@/components/native/saved/SavedMealEditor";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
+import { useMealEditActions } from "@/hooks/useMealEditActions";
+import { peekMealEditFlash, takeMealEditFlash } from "@/lib/native/mealEdit";
 import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import { restoreOrder } from "@/lib/native/orderWorkspace";
@@ -18,18 +20,21 @@ import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import HomeMacroRow from "./HomeMacroRow";
 
-type Overlay = { kind: "meal" | "edit" | "rename"; id: string };
+type Overlay = { kind: "meal" | "rename" | "delete"; id: string };
 
 // Tapping a meal opens its sheet right here, the same one Saved uses.
 export default function SavedMealsCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
-  const { meals, items: savedItems, updateMeals } = useSavedLibrary();
+  const { meals, updateMeals } = useSavedLibrary();
+  const mealEdit = useMealEditActions();
   const { items, changeItems, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
   const [overlay, setOverlay] = useState<Overlay | null>(null);
-  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  // Opens with "Meal updated" after saving an edit on the Order page.
+  const [notice, setNotice] = useState<SavedNotice | null>(() => { const text = peekMealEditFlash(); return text ? { id: Date.now(), text } : null; });
   const noticeId = useRef(0);
   const close = useCallback(() => setOverlay(null), []);
   const closeNotice = useCallback(() => setNotice(null), []);
+  useEffect(() => { takeMealEditFlash(); }, []);
   const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   // Hidden until there is a meal: first-time Home stays short.
   if (!meals.length) return toast;
@@ -82,14 +87,15 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
           key="meal" title={meal.name} items={meal.items} restaurants={restaurants} listTitle="In this meal" onClose={close}
           primary={{ label: "Add to order", run: () => add(meal) }}
           actions={[
-            { label: "Edit", icon: Pencil, run: () => setOverlay({ kind: "edit", id: meal.id }) },
+            { label: "Edit", icon: Pencil, run: () => { close(); mealEdit.start(meal); } },
             { label: "Rename", icon: Type, run: () => setOverlay({ kind: "rename", id: meal.id }) },
             { label: "Duplicate", icon: Copy, run: () => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); } },
+            { label: "Delete", icon: Trash2, danger: true, run: () => setOverlay({ kind: "delete", id: meal.id }) },
           ]}
         />
       ) : null}
-      {overlay?.kind === "edit" && meal ? (
-        <SavedMealEditor key="edit" meal={meal} savedItems={savedItems} onClose={close} onSave={(change) => { close(); updateMeals((current) => changeMeal(current, meal.id, change)); say(`${change.name} updated`); }} />
+      {overlay?.kind === "delete" && meal ? (
+        <SavedDeleteSheet key="delete" name={meal.name} onClose={close} onDelete={() => { close(); const removed = meal; updateMeals((current) => current.filter((m) => m.id !== removed.id)); say(`${removed.name} deleted`, () => updateMeals((current) => [...current, removed])); }} />
       ) : null}
       {overlay?.kind === "rename" && meal ? (
         <SavedMealNameSheet key="rename" title="Rename meal" initialName={meal.name} submitLabel="Save" onClose={close} onSubmit={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }} />

@@ -14,10 +14,13 @@ export default function SavedToast({ notice, onClose, raised = false }: {
     return () => window.clearTimeout(timer);
   }, [notice.id, onClose]);
   const { undo } = notice;
+  // A small light pill, centered and only as wide as its words.
   return (
-    <div className={`native-home-reveal fixed inset-x-4 ${raised ? "bottom-[calc(var(--native-nav-bottom)+138px)]" : "bottom-[calc(var(--native-nav-bottom)+74px)]"} z-[var(--z-nav)] mx-auto flex min-h-[54px] max-w-md items-center gap-3 rounded-[20px] bg-slate-900 pl-[18px] pr-1.5 text-white shadow-elev-3 dark:bg-slate-50 dark:text-slate-950`}>
-      <p className="min-w-0 flex-1 truncate text-[15px] font-semibold">{notice.text}</p>
-      {undo ? <button type="button" onClick={() => { undo(); onClose(); }} className="h-11 shrink-0 cursor-pointer px-3 text-[15px] font-bold text-emerald-300 active:opacity-80 dark:text-emerald-700 focus-ring">Undo</button> : null}
+    <div className={`pointer-events-none fixed inset-x-4 ${raised ? "bottom-[calc(var(--native-nav-bottom)+138px)]" : "bottom-[calc(var(--native-nav-bottom)+74px)]"} z-[var(--z-nav)] flex justify-center`}>
+      <div role="status" className={`native-home-reveal pointer-events-auto flex h-11 max-w-full items-center gap-1 rounded-full border border-black/8 bg-white text-slate-900 shadow-elev-3 ${undo ? "pl-4 pr-1" : "px-4"}`}>
+        <p className="min-w-0 truncate text-[14px] font-semibold">{notice.text}</p>
+        {undo ? <button type="button" onClick={() => { undo(); onClose(); }} className="h-9 shrink-0 cursor-pointer rounded-full px-3 text-[14px] font-bold text-accent-strong active:bg-slate-100 focus-ring">Undo</button> : null}
+      </div>
     </div>
   );
 }
