@@ -1,17 +1,17 @@
 # Dave's Hot Chicken trial import
 
-Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nutrition-Chart_FOODS.pdf), linked from the site's Allergen Info page. Menu, heat picks, swaps and add-ons from the daveshotchicken.com ordering site (Hollywood,CA-Western/Romaine, store #1001), read 2026-12-11.
+Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nutrition-Chart_FOODS.pdf), linked from the site's Allergen Info page, and its drinks sheet (revised 3/12/26, DHC26_Nutrition-Information-Sheet_Drinks.pdf) from the same site. Menu, heat picks, swaps and add-ons from the daveshotchicken.com ordering site (Hollywood,CA-Western/Romaine, store #1001), read 2026-12-11.
 
 ## Score
 
-- 40 menu items and 16 bundles; 4 hidden combo pieces.
-- Versions: 161 full panel, 0 partial, 1 calories only, 0 none.
+- 58 menu items and 16 bundles; 4 hidden combo pieces.
+- Versions: 233 full panel, 0 partial, 1 calories only, 0 none.
 
 ## Checks
 
 - Combos vs the guide's own combo rows (both heat tiers): Dave's #1: 2 Tenders w/ Fries 1230/1350 vs 1230/1350; Dave's #2: 2 Sliders w/ Fries 1500/1620 vs 1500/1620; Dave's #3: 1 Tender & 1 Slider w/ Fries 1370/1490 vs 1370/1490; Dave's #4: 1 Slider with Fries 1060/1120 vs 1060/1110; 10 pc. Dave's Bites w/ Fries 1090/1190 vs 1090/1190; Cauli Dave's #1: 2 Cauli Tenders w/ Fries 970/1040 vs 970/1040; Cauli Dave's #2: 2 Cauli Sliders w/ Fries 1230/1310 vs 1230/1310; Cauli Dave's #3: 1 Cauli Tender & 1 Cauli Slider w/ Fries 1100/1180 vs 1100/1180; Cauli Dave's #4: 1 Cauli Slider w/ Fries 930/960 vs 920/960.
-- Guide vs site calories: 12 of 27 match; conflicts (guide kept): Single Cauli Slider (No Spice / Not Hot) site 620 vs 490; Single Cauli Slider (Reaper) site 680 vs 520; Single Cauli Tender (No Spice / Not Hot) site 490 vs 350; Single Cauli Tender (Reaper) site 550 vs 390; Dave's Sauce Packet site 180 vs 150; Reaper Ranch Dipper site 180 vs 210; Dave's Sauce Dipper site 180 vs 290; Mike's Hot Honey Dipper site 180 vs 150; Spicy BBQ Dipper site 180 vs 80; Spicy Buffalo Dipper site 180 vs 30; Large Ranch Dipper site 1530 vs 530; Large Dave's Sauce site 1530 vs 760; 20 oz. Coke site 210 vs 240.
-- Site products not built: NEW Dave's XL Slider, NEW Dave's XL Slider w/ Fries, Mac Loaded Slider, Mac Loaded Slider w/ Fries, Regular Fried Pickles, Side of Fried Pickles, Peppermint Oreo Top-Loaded Shake, Build Your Own Big Trio, ***NEW ***Mac Loaded Slider w/ Fries, Dave's XL Slider w/ Fries, Dave's Mini Sliders, Dave's Mini Sliders w/ Fries, Hot Box of Minis, Dave's NOT Chicken Mini Sliders (Cauli), Dave's NOT Chicken Mini Sliders (Cauli) with fries, NOT CKN Mini Slider HotBox, Small Cauliflower Top Loaded Fries, Regular Cauliflower Top Loaded Fries, Large Cauliflower Top Loaded Fries, Small Top-Loaded Spicy Buffalo Cauli Mac, Regular Top-Loaded Spicy Buffalo Cauli Mac, Large Top-Loaded Spicy Buffalo Cauli Mac, Cauli Bites Hot Box, Spicy Buffalo Mac & Cheese, Large Cheese Sauce, Sliced Bread, Potato Roll, Vanilla Shake, Strawberry Shake, Chocolate Shake, Small Fruity Pebbles Top Loaded Shake, Regular Fruity Pebbles Top Loaded Shake, Large Fruity Pebbles Top Loaded Shake, Small Oreo Top Loaded Shake, Regular Oreo Top Loaded Shake, Large Oreo Top Loaded Shake, Small M&M Top Loaded Shake, Regular M&M Top Loaded Shake, Large M&M Top Loaded Shake, Frozen Minute Maid Strawberry Lemonade, Frozen Hi-C Flashin' Fruit Punch, Frozen Powerade Mountain Berry Blast, Rocket Creme Slusher, Strawberries and Creme Slusher, Small Soft Drink, Regular Soft Drink, Large Soft Drink, Bottled Water (see Left out).
+- Guide vs site calories: 13 of 31 match; conflicts (guide kept): Single Cauli Slider (No Spice / Not Hot) site 620 vs 490; Single Cauli Slider (Reaper) site 680 vs 520; Single Cauli Tender (No Spice / Not Hot) site 490 vs 350; Single Cauli Tender (Reaper) site 550 vs 390; Dave's Sauce Packet site 180 vs 150; Reaper Ranch Dipper site 180 vs 210; Dave's Sauce Dipper site 180 vs 290; Mike's Hot Honey Dipper site 180 vs 150; Spicy BBQ Dipper site 180 vs 80; Spicy Buffalo Dipper site 180 vs 30; Large Ranch Dipper site 1530 vs 530; Large Dave's Sauce site 1530 vs 760; Small Soft Drink (all flavors) site 0-290 vs 0-220; Regular Soft Drink (all flavors) site 0-330 vs 0-280; Large Soft Drink (all flavors) site 0-330 vs 0-420; 20 oz. Coke site 210 vs 240.
+- Site products not built: NEW Dave's XL Slider, NEW Dave's XL Slider w/ Fries, Mac Loaded Slider, Mac Loaded Slider w/ Fries, Regular Fried Pickles, Side of Fried Pickles, Peppermint Oreo Top-Loaded Shake, Build Your Own Big Trio, ***NEW ***Mac Loaded Slider w/ Fries, Dave's XL Slider w/ Fries, Dave's Mini Sliders, Dave's Mini Sliders w/ Fries, Hot Box of Minis, Dave's NOT Chicken Mini Sliders (Cauli), Dave's NOT Chicken Mini Sliders (Cauli) with fries, NOT CKN Mini Slider HotBox, Small Cauliflower Top Loaded Fries, Regular Cauliflower Top Loaded Fries, Large Cauliflower Top Loaded Fries, Small Top-Loaded Spicy Buffalo Cauli Mac, Regular Top-Loaded Spicy Buffalo Cauli Mac, Large Top-Loaded Spicy Buffalo Cauli Mac, Cauli Bites Hot Box, Spicy Buffalo Mac & Cheese, Large Cheese Sauce, Sliced Bread, Potato Roll, Small Fruity Pebbles Top Loaded Shake, Regular Fruity Pebbles Top Loaded Shake, Large Fruity Pebbles Top Loaded Shake (see Left out).
 - No ice options: none emitted. Every guide row used or explained: yes. App structure: OK.
 
 ## Decisions
@@ -26,7 +26,7 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 - Dave's #2: 2 Sliders w/ Fries: 1620 cal by default (site none)
 - Dave's #3: 1 Tender & 1 Slider w/ Fries: 1490 cal by default (site none)
 - Dave's #4: 1 Slider with Fries: 1120 cal by default (site none)
-- 2 for $22 Bundle: 2240 cal by default (site none). 2 sliders, 2 fries and 2 small soft drinks; Dave's doesn't publish its fountain drinks, so the drinks aren't counted.
+- 2 for $22 Bundle: 2660 cal by default (site none). 2 sliders, 2 fries and 2 small soft drinks (Coca-Cola until you pick).
 - 10 pc. Dave's Bites w/ Fries: 1190 cal by default (site none)
 - Cauli Dave's #1: 2 Cauli Tenders w/ Fries: 1040 cal by default (site none)
 - Cauli Dave's #2: 2 Cauli Sliders w/ Fries: 1310 cal by default (site none)
@@ -47,10 +47,17 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 - Combo Cauli Tender: 265 / 300 cal, Half of NOT Chicken #1 less the fries. (calculated: (guide "Dave's Not Chicken #1, Not Hot & Lite Mild Spice" - "French Fries") / 2)
 - Combo Cauli Slider: 395 / 435 cal, Half of NOT Chicken #2 less the fries. (calculated: (guide "Dave's Not Chicken #2, Not Hot & Lite Mild Spice" - "French Fries") / 2)
 - Box of Fries: 1320 cal, 18 oz of fries: 3 regular orders (170 g each is 510 g, 18 oz). The site prints 1320, 3 x 440.
+- Small Oreo Top Loaded Shake: 880 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Small/Reg Shakes)
+- Regular Oreo Top Loaded Shake: 1030 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Small/Reg Shakes)
+- Large Oreo Top Loaded Shake: 1630 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Large Shakes)
+- Small M&M Top Loaded Shake: 880 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Small/Reg Shakes)
+- Regular M&M Top Loaded Shake: 1030 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Small/Reg Shakes)
+- Large M&M Top Loaded Shake: 1620 cal, Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Large Shakes)
 - 20 oz. Diet Coke: 0 cal, The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)
 - 20 oz. Coke Zero: 0 cal, The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)
 - 20 oz. Sprite: 230 cal, The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)
 - 20 oz. Dr Pepper: 250 cal, Keurig Dr Pepper: Dr Pepper label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)
+- Strawberries and Creme Slusher: 330 cal, Estimated: the sheet has no Strawberries and Creme row; its only strawberry Creamy Slusher (Strawberry Lemonade) is used
 - Hot Box - Sliders: 6800 cal, Estimated: 10 Single Sliders; the guide has no Hot Box row.
 - Hot Box - Tenders: 5500 cal, Estimated: 10 Single Tenders (each with its bread, pickles and Dave's sauce); the guide has no Hot Box row.
 - Hot Box Roulette - Sliders: 6800 cal, Estimated: 10 Single Sliders (4 Mild, 5 Medium, 1 Reaper); the guide has no Hot Box row.
@@ -89,13 +96,13 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 - Build Your Own Big Trio: its picks (2 pc Hot Mozz, 4 Mini Sliders, 6 pc Bites, Fried Pickles) have no guide rows
 - Large Cheese Sauce: no guide row; the site's 1530 is the large sauce cups' number
 - Sliced Bread, Potato Roll: no numbers anywhere
-- Fountain soft drinks (Small, Regular, Large), Bottled Water: Dave's prints no cup sizes or brands
-- Shakes, Top-Loaded Shakes and Slushers: not in the guide and no calories on the site
+- Fruity Pebbles and Peppermint Oreo Top-Loaded Shakes, and the Extra topping add-ons: the drinks sheet has no Fruity Pebbles or peppermint topping row
 - Removals (No Bread, No Sauce, No Pickles, No Slaw, No Bun) and to-go extras: not published
 
 ## Known gaps
 
 - **Cup of Pickles** (L2): calories only (25): Not in the guide; the site prints 25 cal for the half pint, so calories only.
+- **Strawberries and Creme Slusher** (L2): Estimated: the sheet has no Strawberries and Creme row; its only strawberry Creamy Slusher (Strawberry Lemonade) is used
 - **Hot Box - Sliders** (L2): Estimated: 10 Single Sliders; the guide has no Hot Box row.
 - **Hot Box - Tenders** (L2): Estimated: 10 Single Tenders (each with its bread, pickles and Dave's sauce); the guide has no Hot Box row.
 - **Hot Box Roulette - Sliders** (L2): Estimated: 10 Single Sliders (4 Mild, 5 Medium, 1 Reaper); the guide has no Hot Box row.
@@ -113,6 +120,9 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 - **Site calories: Spicy Buffalo Dipper** (L3): site 180, guide 30; the guide is kept
 - **Site calories: Large Ranch Dipper** (L3): site 1530, guide 530; the guide is kept
 - **Site calories: Large Dave's Sauce** (L3): site 1530, guide 760; the guide is kept
+- **Site calories: Small Soft Drink (all flavors)** (L3): site 0-290, guide 0-220; the guide is kept
+- **Site calories: Regular Soft Drink (all flavors)** (L3): site 0-330, guide 0-280; the guide is kept
+- **Site calories: Large Soft Drink (all flavors)** (L3): site 0-330, guide 0-420; the guide is kept
 - **Site calories: 20 oz. Coke** (L3): site 210, guide 240; the guide is kept
 - **Dave's XL Slider, Mac Loaded Slider (alone and w/ Fries)** (L3): new items, not in the guide; the site shows the Single Slider's 620-680 for both, which can't be right for two tenders or a mac topping
 - **Fried Pickles (Regular, Side, and as a fries swap)** (L3): new, not in the guide and no calories on the site
@@ -122,7 +132,6 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 - **Build Your Own Big Trio** (L3): its picks (2 pc Hot Mozz, 4 Mini Sliders, 6 pc Bites, Fried Pickles) have no guide rows
 - **Large Cheese Sauce** (L3): no guide row; the site's 1530 is the large sauce cups' number
 - **Sliced Bread, Potato Roll** (L3): no numbers anywhere
-- **Fountain soft drinks (Small, Regular, Large), Bottled Water** (L3): Dave's prints no cup sizes or brands
-- **Shakes, Top-Loaded Shakes and Slushers** (L3): not in the guide and no calories on the site
+- **Fruity Pebbles and Peppermint Oreo Top-Loaded Shakes, and the Extra topping add-ons** (L3): the drinks sheet has no Fruity Pebbles or peppermint topping row
 - **Removals (No Bread, No Sauce, No Pickles, No Slaw, No Bun) and to-go extras** (L3): not published
 

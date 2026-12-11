@@ -9,7 +9,16 @@
       "lastModified": "Mon, 03 Aug 2026 22:51:26 GMT",
       "revised": "3/16/26",
       "level": "L1",
-      "what": "Dave's Hot Chicken - Nutrition Information (Revised 3/16/26, by NewWellness, Inc.): full panels for combos #1-#5 and NOT Chicken combos, single sliders and tenders, Dave's Bites, sides, sauces, top-loaded fries and mac, and Hot Mozz, each in two heat tiers (Not Hot & Lite Mild, Mild-Reaper). No drinks or shakes."
+      "what": "Dave's Hot Chicken - Nutrition Information (Revised 3/16/26, by NewWellness, Inc.): full panels for combos #1-#5 and NOT Chicken combos, single sliders and tenders, Dave's Bites, sides, sauces, top-loaded fries and mac, and Hot Mozz, each in two heat tiers (Not Hot & Lite Mild, Mild-Reaper). Drinks are on a separate sheet."
+    },
+    "drinks": {
+      "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+      "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=drinks",
+      "retrievedAt": "2026-12-11",
+      "lastModified": "Sat, 14 Mar 2026 21:03:05 GMT",
+      "revised": "3/12/26",
+      "level": "L1",
+      "what": "Dave's Hot Chicken - Nutrition Information, drinks sheet (Revised 3/12/26, NewWellness, Inc.): shakes in 3 sizes, the Oreo and M&M's shake toppings, every fountain drink in Small 16 / Regular 20 / Large 30 fl oz (filled without ice), and the frozen drinks. Uploaded to Dave's own site; the nutrition page links only the food sheet."
     },
     "site": {
       "url": "https://daveshotchicken.com/menu/129981",
@@ -17,7 +26,7 @@
       "what": "daveshotchicken.com ordering site (Olo menu 129981, store #1001 Hollywood, CA, 970 N Western Ave): every product, heat level picks, sides, substitutions and add-ons. Read in a real browser. Its calories are a cross-check only: many products repeat another product's number."
     }
   },
-  "evidence": { "pdf": "evidence/pdf-rows.json", "site": "evidence/ordering-menu.json" },
+  "evidence": { "pdf": "evidence/pdf-rows.json", "drinks": "evidence/pdf-drinks-rows.json", "site": "evidence/ordering-menu.json" },
   "brand": {
     "logo": {
       "sourceUrl": "https://daveshotchicken.com/",
@@ -31,7 +40,7 @@
     "brand": "Dave's Hot Chicken",
     "storeLabel": "daveshotchicken.com ordering site, store #1001 Hollywood CA",
     "nutritionPage": "https://store.daveshotchicken.com/nutrition-information/",
-    "categoryOrder": ["Dave's Meals", "Sliders & Tenders", "Dave's Hot Mozz", "Dave's Bites & Top Loaded", "NOT Chicken (Cauli)", "Feed a Crowd", "Sides", "Dipper Sauces", "Drinks"],
+    "categoryOrder": ["Dave's Meals", "Sliders & Tenders", "Dave's Hot Mozz", "Dave's Bites & Top Loaded", "NOT Chicken (Cauli)", "Feed a Crowd", "Sides", "Dipper Sauces", "Shakes & Frozen Drinks", "Drinks"],
     "showPartial": true
   },
   "sourceRule": "The guide is the nutrition source. It prints every chicken item twice: Not Hot & Lite Mild, and Mild through Reaper (the hotter seasoning adds 40-110 cal). Each of the site's 7 heat levels takes its tier's numbers. The ordering site decides what is sold and how it is built (pieces, heat per piece, side swaps, add-ons); its calories are only a cross-check, since many products just repeat another product's number (every dipper shows 180, both large sauces 1530).",
@@ -93,7 +102,7 @@
     { "name": "Dave's #2: 2 Sliders w/ Fries", "site": "Dave's #2: 2 Sliders w/ Fries", "category": "Dave's Meals", "check": "Dave's #2", "pieces": [["First slider", "comboSlider"], ["Second slider", "comboSlider"]], "side": true, "cheese": 2, "dippers": true },
     { "name": "Dave's #3: 1 Tender & 1 Slider w/ Fries", "site": "Dave's #3: 1 Tender & 1 Slider w/ Fries", "category": "Dave's Meals", "check": "Dave's #3", "pieces": [["Tender", "comboTender"], ["Slider", "comboSlider"]], "side": true, "cheese": 2, "dippers": true },
     { "name": "Dave's #4: 1 Slider with Fries", "site": "Dave's #4: 1 Slider with Fries", "category": "Dave's Meals", "check": "Dave's #4", "pieces": [["Slider", "slider"]], "side": true, "cheese": 1, "dippers": true },
-    { "name": "2 for $22 Bundle", "site": "***NEW*** 2 for $22 Bundle", "category": "Dave's Meals", "pieces": [["First slider", "slider"], ["Second slider", "slider"]], "fixed": [["Fries", "French Fries", 2]], "cheese": 2, "note": "2 sliders, 2 fries and 2 small soft drinks; Dave's doesn't publish its fountain drinks, so the drinks aren't counted." },
+    { "name": "2 for $22 Bundle", "site": "***NEW*** 2 for $22 Bundle", "category": "Dave's Meals", "pieces": [["First slider", "slider"], ["Second slider", "slider"]], "fixed": [["Fries", "French Fries", 2]], "cheese": 2, "drinks": ["Small Soft Drink", 2], "note": "2 sliders, 2 fries and 2 small soft drinks (Coca-Cola until you pick)." },
     { "name": "10 pc. Dave's Bites w/ Fries", "site": "10 pc. Dave's Bites w/ Fries", "category": "Dave's Bites & Top Loaded", "check": "Dave's Bites 10 pc w/Fries", "pieces": [["Bites", "bites"]], "side": true, "dippers": true },
     { "name": "Cauli Dave's #1: 2 Cauli Tenders w/ Fries", "site": "Cauli Daves #1: 2 Cauli Tenders with Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #1", "pieces": [["First tender", "cauliComboTender"], ["Second tender", "cauliComboTender"]], "side": true, "cheese": 2, "dippers": true },
     { "name": "Cauli Dave's #2: 2 Cauli Sliders w/ Fries", "site": "Cauli Dave's #2: 2 Cauli Sliders w/ Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #2", "pieces": [["First slider", "cauliComboSlider"], ["Second slider", "cauliComboSlider"]], "side": true, "cheese": 2, "dippers": true },
@@ -106,6 +115,28 @@
     { "name": "Hot Box Roulette - Tenders", "site": "Hot Box Roulette- Tenders", "category": "Feed a Crowd", "fixedHeat": ["tender", [["Mild", 4], ["Medium", 5], ["Reaper", 1]]], "cheese": 10, "estimated": "10 Single Tenders (4 Mild, 5 Medium, 1 Reaper); the guide has no Hot Box row." },
     { "name": "Cauli Slider Hot Box", "site": "Cauli Slider Hot Box", "category": "Feed a Crowd", "halves": ["cauliSlider", 5], "cheese": 10, "estimated": "10 Single Cauli Sliders; the guide has no Hot Box row." }
   ],
+  "drinks": {
+    "fountain": {
+      "sizes": [["Small Soft Drink", "Small"], ["Regular Soft Drink", "Regular"], ["Large Soft Drink", "Large"]],
+      "flavors": ["Coca-Cola", "Diet Coca-Cola", "Coca-Cola Zero", "Cherry POM Coca-Cola", "Sprite", "Fanta Orange", "Dr. Pepper", "Barq's Root Beer", "Hi-C Poppin' Pink Lemonade", "POWERADE Mountain Berry Blast", "Gold Peak Sweetened Black Tea", "Gold Peak Premium Unsweetened Tea", "Gold Peak Raspberry Tea"],
+      "default": "Coca-Cola",
+      "why": "The site sells the cup; the flavor is poured at the store. Each flavor is a version, from the drinks sheet (cup filled without ice)."
+    },
+    "shakes": [["Chocolate Shake", "Chocolate"], ["Vanilla Shake", "Vanilla"], ["Strawberry Shake", "Strawberry"]],
+    "topLoaded": { "toppings": [["Oreo", "Oreos"], ["M&M", "M&M's"]], "flavors": ["Chocolate", "Vanilla", "Strawberry"], "why": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount)." },
+    "frozen": [
+      ["Frozen Minute Maid Strawberry Lemonade", "Minute Maid Pink Strawberry Lemonade"],
+      ["Frozen Hi-C Flashin' Fruit Punch", "Hi-C Flashin Fruit Punch"],
+      ["Frozen Powerade Mountain Berry Blast", "Powerade Mountain Berry Blast"],
+      ["Rocket Creme Slusher", "Creamy Slusher, Rocket Cream"],
+      ["Strawberries and Creme Slusher", "Creamy Slusher, Strawberry Lemonade", "the sheet has no Strawberries and Creme row; its only strawberry Creamy Slusher (Strawberry Lemonade) is used"]
+    ],
+    "water": "Bottled Water",
+    "unusedRows": {
+      "Creamy Slusher, Hi-C Orange": "Not sold at the sampled store.",
+      "Hi-C Orange Lavaburst": "Not sold at the sampled store."
+    }
+  },
   "bottles": [
     { "name": "20 oz. Coke", "site": "20 oz. Coke", "label": "coca-cola-original", "container": "20oz-bottle" },
     { "name": "20 oz. Diet Coke", "site": "20 oz. Diet Coke", "label": "diet-coke", "container": "20oz-bottle" },
@@ -139,8 +170,7 @@
     "Build Your Own Big Trio: its picks (2 pc Hot Mozz, 4 Mini Sliders, 6 pc Bites, Fried Pickles) have no guide rows",
     "Large Cheese Sauce: no guide row; the site's 1530 is the large sauce cups' number",
     "Sliced Bread, Potato Roll: no numbers anywhere",
-    "Fountain soft drinks (Small, Regular, Large), Bottled Water: Dave's prints no cup sizes or brands",
-    "Shakes, Top-Loaded Shakes and Slushers: not in the guide and no calories on the site",
+    "Fruity Pebbles and Peppermint Oreo Top-Loaded Shakes, and the Extra topping add-ons: the drinks sheet has no Fruity Pebbles or peppermint topping row",
     "Removals (No Bread, No Sauce, No Pickles, No Slaw, No Bun) and to-go extras: not published"
   ]
 }

@@ -5,6 +5,7 @@
 // Sources:
 //   L1 guide   Dave's Hot Chicken Nutrition Information PDF (Revised 3/16/26): full panels in two heat tiers
 //              (Not Hot & Lite Mild; Mild-Reaper) for combos, single sliders and tenders, bites, Hot Mozz, sides, sauces.
+//   L1 drinks  Dave's drinks sheet (Revised 3/12/26) from the same site: shakes, shake toppings, fountain cups, frozen drinks.
 //   L2 site    daveshotchicken.com ordering site (Olo menu 129981, store #1001 Hollywood): products, heat picks per piece,
 //              side swaps and add-ons. Its calories are a cross-check only (config.sourceRule).
 //
@@ -20,17 +21,24 @@ import { packagedDrink } from "./packaged-drinks.mjs";
 const dir = resolve("data/restaurants/staging/daves-hot-chicken");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (k) => JSON.parse(readFileSync(resolve(dir, cfg.evidence[k]), "utf8"));
-const pdfEv = read("pdf"), siteEv = read("site");
-const SITE = cfg.sources.site.url, PDF = cfg.sources.pdf.url;
+const pdfEv = read("pdf"), drinkEv = read("drinks"), siteEv = read("site");
+const SITE = cfg.sources.site.url, PDF = cfg.sources.pdf.url, DRINKS = cfg.sources.drinks.url;
 const clean = (s) => String(s ?? "").replace(/[®™]/g, "").replace(/[’]/g, "'").replace(/\s+/g, " ").trim();
 
 // ---- 0. Evidence lookups.
 const rows = new Map(pdfEv.rows.map(r => [r.name, r]));
-const used = new Set();
+const drinkRows = new Map(drinkEv.rows.map(r => [r.name, r]));
+const used = new Set(), usedDrinks = new Set();
 const fromPdf = (k) => {
   const r = rows.get(k);
   if (!r) throw new Error(`guide has no row "${k}"`);
   used.add(k);
+  return Object.fromEntries(NUTRIENTS.map(x => [x, cellNumber(r.values[x])]));
+};
+const fromDrinks = (k) => {
+  const r = drinkRows.get(k);
+  if (!r) throw new Error(`drinks sheet has no row "${k}"`);
+  usedDrinks.add(k);
   return Object.fromEntries(NUTRIENTS.map(x => [x, cellNumber(r.values[x])]));
 };
 const sub = (a, b) => Object.fromEntries(NUTRIENTS.map(x => [x, known(a[x]) && known(b[x]) ? Math.max(0, round2(a[x] - b[x])) : null]));
@@ -72,15 +80,43 @@ for (const s of cfg.singles) {
   add({ name: s.name, category: s.category, site: s.site, extra: s.extra, variants: [{ label: s.name, ...v }] });
 }
 
-// ---- 1c. Bottled drinks: the maker's label for the 20 oz bottle.
+// ---- 1c. Drinks sheet: fountain cups (flavor versions), shakes, top-loaded shakes, frozen drinks, water.
+const D = cfg.drinks, dv = (row, extra = {}) => ({ n: fromDrinks(row), from: `drinks sheet row "${row}"`, method: "published", row, url: DRINKS, ...extra });
+for (const [name, size] of D.fountain.sizes)
+  add({ name, category: "Drinks", site: name, defaultLabel: D.fountain.default, variants: D.fountain.flavors.map(f => ({ label: f, ...dv(`${f}, ${size}`) })) });
+for (const [name, flavor] of D.shakes)
+  add({ name, category: "Shakes & Frozen Drinks", site: name, variants: ["Small", "Regular", "Large"].map(sz => ({ label: sz, ...dv(`Milkshake, ${flavor} (${sz})`) })) });
+for (const [top, inc] of D.topLoaded.toppings) for (const sz of ["Small", "Regular", "Large"]) {
+  const incRow = `Milkshake Inclusion, ${inc} for ${sz === "Large" ? "Large" : "Small/Reg"} Shakes`;
+  const name = `${sz} ${top} Top Loaded Shake`;
+  add({ name, category: "Shakes & Frozen Drinks", site: name, variants: D.topLoaded.flavors.map(f => {
+    const shakeRow = `Milkshake, ${f} (${sz})`;
+    return { label: f, n: sumPanels([fromDrinks(shakeRow), fromDrinks(incRow)]), from: `calculated: drinks sheet "${shakeRow}" + "${incRow}"`, method: "calculated", url: DRINKS };
+  }) });
+  calculated.push({ name, calories: label.calories(byName.get(name).variants[0].n.calories), how: `${D.topLoaded.why} (${incRow})` });
+}
+for (const [name, row, est] of D.frozen) {
+  const v = dv(row, est ? { estimated: true, note: `Estimated: ${est}.` } : {});
+  add({ name, category: "Shakes & Frozen Drinks", site: name, variants: [{ label: name, ...v }] });
+  if (est) estimated.push({ name, calories: v.n.calories, note: est });
+}
+{ const n = Object.fromEntries(NUTRIENTS.map(k => [k, 0]));
+  add({ name: D.water, category: "Drinks", site: D.water, variants: [{ label: D.water, n, from: "plain bottled water: 0 for every nutrient", method: "published", url: SITE }] }); }
+
+// ---- 1d. Bottled drinks: the maker's label for the 20 oz bottle.
 for (const b of cfg.bottles) {
   const d = packagedDrink(b.label, b.container);
   add({ name: b.name, category: "Drinks", site: b.site, variants: [{ label: b.name, n: d.n, from: d.from, method: d.method, url: d.url }] });
   if (d.method === "calculated") calculated.push({ name: b.name, calories: d.n.calories, how: d.from });
 }
 
-// ---- 1d. Site cross-check for every visible record the site lists, by heat tier.
+// ---- 1e. Site cross-check for every visible record the site lists, by heat tier.
 for (const r of records.filter(r => !r.hidden)) {
+  if (r.defaultLabel) { // a fountain cup: the site prints one range for every flavor
+    const [lo, hi] = siteRange(r.site), cals = r.variants.map(v => label.calories(v.n.calories)), ours = [Math.min(...cals), Math.max(...cals)];
+    if (known(lo)) siteChecks.push({ item: `${r.name} (all flavors)`, site: `${lo}-${hi ?? lo}`, ours: ours.join("-"), result: lo === ours[0] && (hi ?? lo) === ours[1] ? "match" : "conflict" });
+    continue;
+  }
   for (const v of r.heat ? [r.variants[0], r.variants.at(-1)] : r.variants) {
     const siteName = v.site ?? r.site;
     if (!siteName || v.level === "L2") continue;
@@ -106,6 +142,7 @@ for (const b of cfg.bundles) {
   for (const [lbl, name, q] of b.fixed ?? []) slots.push({ label: lbl, kind: "fixed", quantity: q, options: [{ record: byName.get(name), variants: [] }], defaults: [{ record: byName.get(name) }] });
   if (b.side) slots.push({ label: cfg.sides.label, kind: "choice", options: sideOptions.map(r => ({ record: r, variants: [] })), defaults: [{ record: byName.get(cfg.sides.default) }] });
   if (b.cheese) slots.push({ label: "Add Cheese", kind: "addon", quantity: b.cheese, options: [{ record: cheese, variants: [] }] });
+  if (b.drinks) { const [name, q] = b.drinks, r = byName.get(name); slots.push({ label: "Drinks", kind: "group", quantity: q, options: [{ record: r, variants: r.variants.map(v => v.label) }], defaults: [{ record: r, variant: r.defaultLabel }] }); }
   if (b.dippers) slots.push({ label: "Extra Dipper Sauces", kind: "addon", options: dipperOptions.map(r => ({ record: r, variants: [] })) });
   const site = siteItem(b.site);
   if (!site) throw new Error(`site has no product "${b.site}"`);
@@ -117,14 +154,14 @@ for (const b of cfg.bundles) {
 const order = cfg.app.categoryOrder;
 const image = { fallback: "/logo.svg", candidates: [], status: "missing", reason: "Trial import: images are collected separately" };
 const source = (ids, extra, nutrition) => ({ menu: { tags: [], pins: [] }, generated: { provider: cfg.app.brand, menu: { itemIds: ids, role: "standalone_product", scope: SITE, ...extra }, nutrition, image } });
-const nsOf = (v) => ({ method: v.method, url: v.level === "L2" ? SITE : v.url ?? PDF, linkedFrom: v.level === "L2" || v.url ? undefined : cfg.sources.pdf.linkedFrom,
+const nsOf = (v) => ({ method: v.method, url: v.level === "L2" ? SITE : v.url ?? PDF, linkedFrom: v.url === DRINKS ? cfg.sources.drinks.linkedFrom : v.level === "L2" || v.url ? undefined : cfg.sources.pdf.linkedFrom,
   retrievedAt: v.level === "L2" ? siteEv.retrievedAt : cfg.sources.pdf.retrievedAt, provider: v.from, panel: v.row ? `guide row "${v.row}"` : v.from, matchedBy: "config name map" });
 const menuRecords = [], entries = [], resultItems = [];
 const vid = (r, lbl) => `${r.id}-${slug(lbl)}`;
 const hasVersions = (r) => r.variants.length > 1;
 for (const r of records) {
   const position = order.indexOf(r.category);
-  const first = r.heat ? r.variants.find(v => v.label === heatDefault) : r.variants[0];
+  const first = r.heat ? r.variants.find(v => v.label === heatDefault) : r.defaultLabel ? r.variants.find(v => v.label === r.defaultLabel) : r.variants[0];
   const rec = { id: r.id, name: r.name, image: "/logo.svg", category: r.category, categories: [r.category], servingType: "single",
     navigationCategories: [{ label: r.category, order: position, itemOrder: menuRecords.length, sourceUrl: SITE, orderEvidence: "source_sequence" }],
     nutrition: panel(first.n), defaultOrder: menuRecords.length, source: source([r.name], {}, nsOf(first)) };
@@ -209,6 +246,8 @@ const explained = (k) => Object.keys(cfg.unusedRows).some(p => k.startsWith(p));
 const unusedRows = pdfEv.rows.map(r => r.name).filter(k => !used.has(k));
 const unexplained = unusedRows.filter(k => !explained(k));
 if (unexplained.length) builtIn.push(`guide rows neither used nor explained: ${unexplained.join(", ")}`);
+const unusedDrinks = drinkEv.rows.map(r => r.name).filter(k => !usedDrinks.has(k) && !D.unusedRows[k]);
+if (unusedDrinks.length) builtIn.push(`drinks rows neither used nor explained: ${unusedDrinks.join(", ")}`);
 // Every site product is built or listed as left out.
 const built = new Set([...records.flatMap(r => [r.site, ...r.variants.map(v => v.site)]), ...bundles.map(b => b.site), ...Object.keys(cfg.siteAliases)].filter(Boolean).map(clean));
 const unbuilt = [...new Set(siteEv.menu.categories.flatMap(c => c.products.map(p => clean(p.name))))].filter(n => !built.has(n));
@@ -248,7 +287,7 @@ writeFileSync(resolve(dir, "trial/result.json"), JSON.stringify(result, null, 2)
 
 const md = [
   `# Dave's Hot Chicken trial import`, "",
-  `Nutrition from Dave's Hot Chicken Nutrition Information (revised ${cfg.sources.pdf.revised}, ${PDF.split("/").pop()}), linked from the site's Allergen Info page. Menu, heat picks, swaps and add-ons from the daveshotchicken.com ordering site (${siteEv.location.name}, store #${siteEv.location.store_no}), read ${siteEv.retrievedAt.slice(0, 10)}.`, "",
+  `Nutrition from Dave's Hot Chicken Nutrition Information (revised ${cfg.sources.pdf.revised}, ${PDF.split("/").pop()}), linked from the site's Allergen Info page, and its drinks sheet (revised ${cfg.sources.drinks.revised}, ${DRINKS.split("/").pop()}) from the same site. Menu, heat picks, swaps and add-ons from the daveshotchicken.com ordering site (${siteEv.location.name}, store #${siteEv.location.store_no}), read ${siteEv.retrievedAt.slice(0, 10)}.`, "",
   `## Score`, "",
   `- ${visible.length} menu items and ${bundles.length} bundles; ${singles.length - visible.length} hidden combo pieces.`,
   `- Versions: ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none.`, "",

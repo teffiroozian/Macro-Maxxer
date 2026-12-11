@@ -1,6 +1,6 @@
 {
   "restaurant": "daves-hot-chicken",
-  "generatedAt": "2026-12-11T01:03:46.528Z",
+  "generatedAt": "2026-12-11T01:20:20.244Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-11",
     "site": "2026-12-11T00:57:16.548Z"
@@ -9,7 +9,7 @@
     {
       "id": "daves-guide",
       "level": "L1",
-      "what": "Dave's Hot Chicken - Nutrition Information (Revised 3/16/26, by NewWellness, Inc.): full panels for combos #1-#5 and NOT Chicken combos, single sliders and tenders, Dave's Bites, sides, sauces, top-loaded fries and mac, and Hot Mozz, each in two heat tiers (Not Hot & Lite Mild, Mild-Reaper). No drinks or shakes.",
+      "what": "Dave's Hot Chicken - Nutrition Information (Revised 3/16/26, by NewWellness, Inc.): full panels for combos #1-#5 and NOT Chicken combos, single sliders and tenders, Dave's Bites, sides, sauces, top-loaded fries and mac, and Hot Mozz, each in two heat tiers (Not Hot & Lite Mild, Mild-Reaper). Drinks are on a separate sheet.",
       "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/06/DHC-Nutrition-Chart_FOODS.pdf",
       "lastModified": "Mon, 03 Aug 2026 22:51:26 GMT"
     },
@@ -21,14 +21,14 @@
     }
   ],
   "score": {
-    "full": 161,
+    "full": 233,
     "partial": 0,
     "calories-only": 1,
     "none": 0,
-    "items": 40,
+    "items": 58,
     "hiddenPieces": 4,
     "bundles": 16,
-    "versions": 162
+    "versions": 234
   },
   "bundleTotals": [
     {
@@ -116,14 +116,16 @@
     },
     {
       "name": "2 for $22 Bundle",
-      "calories": 2240,
-      "shown": 2240,
+      "calories": 2660,
+      "shown": 2660,
       "site": "none",
       "picks": [
         "Single Slider (Medium)",
         "Single Slider (Medium)",
         "French Fries",
-        "French Fries"
+        "French Fries",
+        "Small Soft Drink (Coca-Cola)",
+        "Small Soft Drink (Coca-Cola)"
       ]
     },
     {
@@ -465,6 +467,30 @@
         "result": "conflict"
       },
       {
+        "item": "Small Soft Drink (all flavors)",
+        "site": "0-290",
+        "ours": "0-220",
+        "result": "conflict"
+      },
+      {
+        "item": "Regular Soft Drink (all flavors)",
+        "site": "0-330",
+        "ours": "0-280",
+        "result": "conflict"
+      },
+      {
+        "item": "Large Soft Drink (all flavors)",
+        "site": "0-330",
+        "ours": "0-420",
+        "result": "conflict"
+      },
+      {
+        "item": "Bottled Water",
+        "site": 0,
+        "ours": 0,
+        "result": "match"
+      },
+      {
         "item": "20 oz. Coke",
         "site": 210,
         "ours": 240,
@@ -527,6 +553,36 @@
         "how": "18 oz of fries: 3 regular orders (170 g each is 510 g, 18 oz). The site prints 1320, 3 x 440."
       },
       {
+        "name": "Small Oreo Top Loaded Shake",
+        "calories": 880,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Small/Reg Shakes)"
+      },
+      {
+        "name": "Regular Oreo Top Loaded Shake",
+        "calories": 1030,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Small/Reg Shakes)"
+      },
+      {
+        "name": "Large Oreo Top Loaded Shake",
+        "calories": 1630,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, Oreos for Large Shakes)"
+      },
+      {
+        "name": "Small M&M Top Loaded Shake",
+        "calories": 880,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Small/Reg Shakes)"
+      },
+      {
+        "name": "Regular M&M Top Loaded Shake",
+        "calories": 1030,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Small/Reg Shakes)"
+      },
+      {
+        "name": "Large M&M Top Loaded Shake",
+        "calories": 1620,
+        "how": "Shake plus Dave's printed topping row for that size (the Small and Regular share one topping amount). (Milkshake Inclusion, M&M's for Large Shakes)"
+      },
+      {
         "name": "20 oz. Diet Coke",
         "calories": 0,
         "how": "The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
@@ -577,27 +633,9 @@
       "Large Cheese Sauce",
       "Sliced Bread",
       "Potato Roll",
-      "Vanilla Shake",
-      "Strawberry Shake",
-      "Chocolate Shake",
       "Small Fruity Pebbles Top Loaded Shake",
       "Regular Fruity Pebbles Top Loaded Shake",
-      "Large Fruity Pebbles Top Loaded Shake",
-      "Small Oreo Top Loaded Shake",
-      "Regular Oreo Top Loaded Shake",
-      "Large Oreo Top Loaded Shake",
-      "Small M&M Top Loaded Shake",
-      "Regular M&M Top Loaded Shake",
-      "Large M&M Top Loaded Shake",
-      "Frozen Minute Maid Strawberry Lemonade",
-      "Frozen Hi-C Flashin' Fruit Punch",
-      "Frozen Powerade Mountain Berry Blast",
-      "Rocket Creme Slusher",
-      "Strawberries and Creme Slusher",
-      "Small Soft Drink",
-      "Regular Soft Drink",
-      "Large Soft Drink",
-      "Bottled Water"
+      "Large Fruity Pebbles Top Loaded Shake"
     ]
   },
   "caloriesOnly": [
@@ -608,6 +646,11 @@
     }
   ],
   "estimated": [
+    {
+      "name": "Strawberries and Creme Slusher",
+      "calories": 330,
+      "note": "the sheet has no Strawberries and Creme row; its only strawberry Creamy Slusher (Strawberry Lemonade) is used"
+    },
     {
       "name": "Hot Box - Sliders",
       "calories": 6800,
@@ -11277,6 +11320,5004 @@
       ]
     },
     {
+      "name": "Small Soft Drink",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "sodium": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            },
+            "sugars": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Small\""
+            }
+          }
+        },
+        {
+          "label": "Diet Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Diet Coca-Cola, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Small\""
+            }
+          }
+        },
+        {
+          "label": "Coca-Cola Zero",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola Zero, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "sodium": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Small\""
+            }
+          }
+        },
+        {
+          "label": "Cherry POM Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Cherry POM Coca-Cola, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 220,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "carbs": {
+              "value": 56,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "sodium": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            },
+            "sugars": {
+              "value": 56,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Small\""
+            }
+          }
+        },
+        {
+          "label": "Sprite",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Sprite, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "carbs": {
+              "value": 49,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            },
+            "sugars": {
+              "value": 49,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Small\""
+            }
+          }
+        },
+        {
+          "label": "Fanta Orange",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Fanta Orange, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "sodium": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            },
+            "sugars": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Small\""
+            }
+          }
+        },
+        {
+          "label": "Dr. Pepper",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Dr. Pepper, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "carbs": {
+              "value": 52,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            },
+            "sugars": {
+              "value": 51,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Small\""
+            }
+          }
+        },
+        {
+          "label": "Barq's Root Beer",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Barq's Root Beer, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 220,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "carbs": {
+              "value": 54,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            },
+            "sugars": {
+              "value": 54,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Small\""
+            }
+          }
+        },
+        {
+          "label": "Hi-C Poppin' Pink Lemonade",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "carbs": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            },
+            "sugars": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Small\""
+            }
+          }
+        },
+        {
+          "label": "POWERADE Mountain Berry Blast",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 120,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "carbs": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "sodium": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            },
+            "sugars": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Small\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Sweetened Black Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "carbs": {
+              "value": 42,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            },
+            "sugars": {
+              "value": 41,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Small\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Premium Unsweetened Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Small\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Raspberry Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Raspberry Tea, Small\"",
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "carbs": {
+              "value": 31,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            },
+            "sugars": {
+              "value": 30,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Small\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Regular Soft Drink",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 270,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "carbs": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            },
+            "sugars": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Diet Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Diet Coca-Cola, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Coca-Cola Zero",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola Zero, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Cherry POM Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Cherry POM Coca-Cola, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "carbs": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            },
+            "sugars": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Sprite",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Sprite, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "carbs": {
+              "value": 61,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "sodium": {
+              "value": 115,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            },
+            "sugars": {
+              "value": 61,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Fanta Orange",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Fanta Orange, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 270,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "carbs": {
+              "value": 66,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            },
+            "sugars": {
+              "value": 66,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Dr. Pepper",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Dr. Pepper, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "carbs": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            },
+            "sugars": {
+              "value": 58,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Barq's Root Beer",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Barq's Root Beer, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 270,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "carbs": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "sodium": {
+              "value": 115,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            },
+            "sugars": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Hi-C Poppin' Pink Lemonade",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "carbs": {
+              "value": 59,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "sodium": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            },
+            "sugars": {
+              "value": 59,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Regular\""
+            }
+          }
+        },
+        {
+          "label": "POWERADE Mountain Berry Blast",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "carbs": {
+              "value": 37,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            },
+            "sugars": {
+              "value": 36,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Sweetened Black Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "carbs": {
+              "value": 52,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            },
+            "sugars": {
+              "value": 52,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Premium Unsweetened Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "sodium": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Regular\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Raspberry Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\"",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "carbs": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "sodium": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            },
+            "sugars": {
+              "value": 38,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Regular\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Large Soft Drink",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "carbs": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "sodium": {
+              "value": 95,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            },
+            "sugars": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola, Large\""
+            }
+          }
+        },
+        {
+          "label": "Diet Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Diet Coca-Cola, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "sodium": {
+              "value": 120,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Diet Coca-Cola, Large\""
+            }
+          }
+        },
+        {
+          "label": "Coca-Cola Zero",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Coca-Cola Zero, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "sodium": {
+              "value": 100,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Coca-Cola Zero, Large\""
+            }
+          }
+        },
+        {
+          "label": "Cherry POM Coca-Cola",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Cherry POM Coca-Cola, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 420,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "carbs": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "sodium": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            },
+            "sugars": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Cherry POM Coca-Cola, Large\""
+            }
+          }
+        },
+        {
+          "label": "Sprite",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Sprite, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 370,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "carbs": {
+              "value": 91,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "sodium": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            },
+            "sugars": {
+              "value": 91,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Sprite, Large\""
+            }
+          }
+        },
+        {
+          "label": "Fanta Orange",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Fanta Orange, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "carbs": {
+              "value": 99,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "sodium": {
+              "value": 95,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            },
+            "sugars": {
+              "value": 99,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Fanta Orange, Large\""
+            }
+          }
+        },
+        {
+          "label": "Dr. Pepper",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Dr. Pepper, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "carbs": {
+              "value": 97,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "sodium": {
+              "value": 150,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            },
+            "sugars": {
+              "value": 97,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Dr. Pepper, Large\""
+            }
+          }
+        },
+        {
+          "label": "Barq's Root Beer",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Barq's Root Beer, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "carbs": {
+              "value": 101,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "sodium": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            },
+            "sugars": {
+              "value": 101,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Barq's Root Beer, Large\""
+            }
+          }
+        },
+        {
+          "label": "Hi-C Poppin' Pink Lemonade",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 370,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "carbs": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "sodium": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            },
+            "sugars": {
+              "value": 88,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Poppin' Pink Lemonade, Large\""
+            }
+          }
+        },
+        {
+          "label": "POWERADE Mountain Berry Blast",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 230,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "carbs": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "sodium": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            },
+            "sugars": {
+              "value": 55,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"POWERADE Mountain Berry Blast, Large\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Sweetened Black Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 310,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "carbs": {
+              "value": 78,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "sodium": {
+              "value": 120,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            },
+            "sugars": {
+              "value": 78,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Sweetened Black Tea, Large\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Premium Unsweetened Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "sodium": {
+              "value": 125,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Premium Unsweetened Tea, Large\""
+            }
+          }
+        },
+        {
+          "label": "Gold Peak Raspberry Tea",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Gold Peak Raspberry Tea, Large\"",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "carbs": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "sodium": {
+              "value": 170,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            },
+            "sugars": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Gold Peak Raspberry Tea, Large\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Small",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Chocolate (Small)\"",
+          "numbers": {
+            "calories": {
+              "value": 610,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "protein": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "carbs": {
+              "value": 46,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "totalFat": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "satFat": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "sodium": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            },
+            "sugars": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Small)\""
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Chocolate (Regular)\"",
+          "numbers": {
+            "calories": {
+              "value": 760,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "protein": {
+              "value": 17,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "carbs": {
+              "value": 61,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "sodium": {
+              "value": 350,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            },
+            "sugars": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Regular)\""
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Chocolate (Large)\"",
+          "numbers": {
+            "calories": {
+              "value": 1140,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "protein": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "carbs": {
+              "value": 91,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "totalFat": {
+              "value": 87,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "satFat": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "sodium": {
+              "value": 520,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            },
+            "sugars": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Chocolate (Large)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Small",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Vanilla (Small)\"",
+          "numbers": {
+            "calories": {
+              "value": 590,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "protein": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "carbs": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "totalFat": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "satFat": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            },
+            "sugars": {
+              "value": 43,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Small)\""
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Vanilla (Regular)\"",
+          "numbers": {
+            "calories": {
+              "value": 740,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "protein": {
+              "value": 17,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "carbs": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "sodium": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            },
+            "sugars": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Regular)\""
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Vanilla (Large)\"",
+          "numbers": {
+            "calories": {
+              "value": 1110,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "protein": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "carbs": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "totalFat": {
+              "value": 87,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "satFat": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "sodium": {
+              "value": 370,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            },
+            "sugars": {
+              "value": 85,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Vanilla (Large)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Strawberry Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Small",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Strawberry (Small)\"",
+          "numbers": {
+            "calories": {
+              "value": 610,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "protein": {
+              "value": 13,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "carbs": {
+              "value": 46,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "totalFat": {
+              "value": 47,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "satFat": {
+              "value": 27,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            },
+            "sugars": {
+              "value": 46,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Small)\""
+            }
+          }
+        },
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Strawberry (Regular)\"",
+          "numbers": {
+            "calories": {
+              "value": 760,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "protein": {
+              "value": 17,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "carbs": {
+              "value": 61,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "sodium": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            },
+            "sugars": {
+              "value": 61,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Regular)\""
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Milkshake, Strawberry (Large)\"",
+          "numbers": {
+            "calories": {
+              "value": 1140,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "protein": {
+              "value": 25,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "carbs": {
+              "value": 91,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "totalFat": {
+              "value": 87,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "satFat": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "sodium": {
+              "value": 370,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            },
+            "sugars": {
+              "value": 91,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Milkshake, Strawberry (Large)\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Small Oreo Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 880,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 87,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 30.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 470,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 66,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 860,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 84,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 30.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 390,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 66,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 880,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 15,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 87,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 58,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 30.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 135,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 390,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 69,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Regular Oreo Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1030,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 102,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 69,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 36.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 540,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1010,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 98,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 69,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 36.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1030,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 19,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 102,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 69,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 36.5,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 84,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, Oreos for Small/Reg Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Large Oreo Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1630,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "carbs": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 107,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "satFat": {
+              "value": 56,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sodium": {
+              "value": 870,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sugars": {
+              "value": 126,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1600,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "carbs": {
+              "value": 159,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 107,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "satFat": {
+              "value": 56,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sodium": {
+              "value": 720,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sugars": {
+              "value": 126,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1630,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "protein": {
+              "value": 29,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "carbs": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 107,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "satFat": {
+              "value": 56,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 250,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sodium": {
+              "value": 720,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            },
+            "sugars": {
+              "value": 132,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, Oreos for Large Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Small M&M Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 880,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 87,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 57,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 140,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 320,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 860,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 84,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 57,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 140,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 240,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 880,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 16,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 87,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 57,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 33,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 140,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 240,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 83,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Small)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Regular M&M Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1030,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 102,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 68,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 170,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 390,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 94,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1010,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 98,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 68,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 170,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 290,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 94,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1030,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "protein": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "carbs": {
+              "value": 102,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "totalFat": {
+              "value": 68,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "satFat": {
+              "value": 39,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "cholesterol": {
+              "value": 170,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sodium": {
+              "value": 290,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            },
+            "sugars": {
+              "value": 98,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Regular)\" + \"Milkshake Inclusion, M&M's for Small/Reg Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Large M&M Top Loaded Shake",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "label": "Chocolate",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1620,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "protein": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "carbs": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 106,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "satFat": {
+              "value": 62,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 260,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sodium": {
+              "value": 590,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sugars": {
+              "value": 151,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Chocolate (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Vanilla",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1590,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "protein": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "carbs": {
+              "value": 159,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 106,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "satFat": {
+              "value": 62,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 260,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sodium": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sugars": {
+              "value": 151,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Vanilla (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            }
+          }
+        },
+        {
+          "label": "Strawberry",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\"",
+          "numbers": {
+            "calories": {
+              "value": 1620,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "protein": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "carbs": {
+              "value": 165,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "totalFat": {
+              "value": 106,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "satFat": {
+              "value": 62,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "cholesterol": {
+              "value": 260,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sodium": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "fiber": {
+              "value": 3,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            },
+            "sugars": {
+              "value": 157,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: drinks sheet \"Milkshake, Strawberry (Large)\" + \"Milkshake Inclusion, M&M's for Large Shakes\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Frozen Minute Maid Strawberry Lemonade",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\"",
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "carbs": {
+              "value": 52,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "sodium": {
+              "value": 60,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            },
+            "sugars": {
+              "value": 51,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Minute Maid Pink Strawberry Lemonade\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Frozen Hi-C Flashin' Fruit Punch",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Hi-C Flashin Fruit Punch\"",
+          "numbers": {
+            "calories": {
+              "value": 270,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "carbs": {
+              "value": 75,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            },
+            "sugars": {
+              "value": 74,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Flashin Fruit Punch\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Frozen Powerade Mountain Berry Blast",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Powerade Mountain Berry Blast\"",
+          "numbers": {
+            "calories": {
+              "value": 290,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "carbs": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "sodium": {
+              "value": 390,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            },
+            "sugars": {
+              "value": 76,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Powerade Mountain Berry Blast\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rocket Creme Slusher",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Creamy Slusher, Rocket Cream\"",
+          "numbers": {
+            "calories": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "carbs": {
+              "value": 67,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "cholesterol": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "sodium": {
+              "value": 250,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            },
+            "sugars": {
+              "value": 66,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Strawberries and Creme Slusher",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\"",
+          "numbers": {
+            "calories": {
+              "value": 330,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "carbs": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "satFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "cholesterol": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "sodium": {
+              "value": 105,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            },
+            "sugars": {
+              "value": 50,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Strawberry Lemonade\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bottled Water",
+      "category": "Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "plain bottled water: 0 for every nutrient",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "plain bottled water: 0 for every nutrient"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "20 oz. Coke",
       "category": "Drinks",
       "variants": [
@@ -11832,10 +16873,10 @@
       "name": "2 for $22 Bundle",
       "category": "Dave's Meals",
       "bundle": true,
-      "note": "2 sliders, 2 fries and 2 small soft drinks; Dave's doesn't publish its fountain drinks, so the drinks aren't counted.",
+      "note": "2 sliders, 2 fries and 2 small soft drinks (Coca-Cola until you pick).",
       "total": {
-        "calories": 2240,
-        "rounded": 2240,
+        "calories": 2660,
+        "rounded": 2660,
         "method": "calculated: sum of default picks"
       },
       "slots": [
@@ -11867,6 +16908,14 @@
           "quantity": 2,
           "options": [
             "Sliced Cheese"
+          ]
+        },
+        {
+          "label": "Drinks",
+          "kind": "group",
+          "quantity": 2,
+          "options": [
+            "Small Soft Drink [13 heat levels]"
           ]
         }
       ]
