@@ -62,3 +62,11 @@ test("Estimated large dips are flagged and the hidden pieces stay off the menu",
   assert.ok(ranch.estimate?.variantIds?.includes(ranch.variants.find((v) => v.label === "Large").id));
   for (const n of ["Lemon Pepper Classic Wing", "No Dip", "Plain Chicken Sandwich"]) assert.equal(byName(n).sourceOnly, true, n);
 });
+
+test("Side of Flavor has full Estimated panels and fountain Dr Pepper / Lemonade have protein 0", () => {
+  const side = byName("Side of Flavor"), lp = side.variants.find((v) => v.label === "Lemon Pepper");
+  assert.equal(lp.nutrition.calories, 240);
+  assert.equal(typeof lp.nutrition.protein, "number");
+  assert.ok(side.estimate?.variantIds?.includes(lp.id));
+  for (const n of ["Dr Pepper", "Minute Maid Lemonade"]) for (const v of byName(n).variants) assert.equal(v.nutrition.protein, 0, `${n} ${v.label}`);
+});
