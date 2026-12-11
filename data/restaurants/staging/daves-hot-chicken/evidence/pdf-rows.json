@@ -1,0 +1,4428 @@
+{
+ "title": "DAVE'S HOT CHICKEN - NUTRITION INFORMATION",
+ "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/06/DHC-Nutrition-Chart_FOODS.pdf",
+ "revised": "3/16/26",
+ "lastModified": "Mon, 03 Aug 2026 22:51:26 GMT",
+ "rows": [
+  {
+   "page": 1,
+   "y": 493,
+   "name": "Dave's #1, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1230",
+     "value": 1230
+    },
+    "fatCalories": {
+     "raw": "530",
+     "value": 530
+    },
+    "totalFat": {
+     "raw": "58",
+     "value": 58
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "115",
+     "value": 115
+    },
+    "sodium": {
+     "raw": "3080",
+     "value": 3080
+    },
+    "carbs": {
+     "raw": "119",
+     "value": 119
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "56",
+     "value": 56
+    }
+   },
+   "serving": "553g"
+  },
+  {
+   "page": 1,
+   "y": 476,
+   "name": "Dave's #1, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1350",
+     "value": 1350
+    },
+    "fatCalories": {
+     "raw": "630",
+     "value": 630
+    },
+    "totalFat": {
+     "raw": "71",
+     "value": 71
+    },
+    "satFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "115",
+     "value": 115
+    },
+    "sodium": {
+     "raw": "3630",
+     "value": 3630
+    },
+    "carbs": {
+     "raw": "115",
+     "value": 115
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "56",
+     "value": 56
+    }
+   },
+   "serving": "570g"
+  },
+  {
+   "page": 1,
+   "y": 459,
+   "name": "Dave's #2, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1500",
+     "value": 1500
+    },
+    "fatCalories": {
+     "raw": "670",
+     "value": 670
+    },
+    "totalFat": {
+     "raw": "75",
+     "value": 75
+    },
+    "satFat": {
+     "raw": "13",
+     "value": 13
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "125",
+     "value": 125
+    },
+    "sodium": {
+     "raw": "3340",
+     "value": 3340
+    },
+    "carbs": {
+     "raw": "143",
+     "value": 143
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "17",
+     "value": 17
+    },
+    "protein": {
+     "raw": "68",
+     "value": 68
+    }
+   },
+   "serving": "660g"
+  },
+  {
+   "page": 1,
+   "y": 442,
+   "name": "Dave's #2, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1620",
+     "value": 1620
+    },
+    "fatCalories": {
+     "raw": "780",
+     "value": 780
+    },
+    "totalFat": {
+     "raw": "87",
+     "value": 87
+    },
+    "satFat": {
+     "raw": "15",
+     "value": 15
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "125",
+     "value": 125
+    },
+    "sodium": {
+     "raw": "3900",
+     "value": 3900
+    },
+    "carbs": {
+     "raw": "145",
+     "value": 145
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "18",
+     "value": 18
+    },
+    "protein": {
+     "raw": "68",
+     "value": 68
+    }
+   },
+   "serving": "677g"
+  },
+  {
+   "page": 1,
+   "y": 425,
+   "name": "Dave's #3, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1370",
+     "value": 1370
+    },
+    "fatCalories": {
+     "raw": "600",
+     "value": 600
+    },
+    "totalFat": {
+     "raw": "67",
+     "value": 67
+    },
+    "satFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "120",
+     "value": 120
+    },
+    "sodium": {
+     "raw": "3400",
+     "value": 3400
+    },
+    "carbs": {
+     "raw": "128",
+     "value": 128
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "62",
+     "value": 62
+    }
+   },
+   "serving": "609g"
+  },
+  {
+   "page": 1,
+   "y": 408,
+   "name": "Dave's #3, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1490",
+     "value": 1490
+    },
+    "fatCalories": {
+     "raw": "710",
+     "value": 710
+    },
+    "totalFat": {
+     "raw": "79",
+     "value": 79
+    },
+    "satFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "120",
+     "value": 120
+    },
+    "sodium": {
+     "raw": "3950",
+     "value": 3950
+    },
+    "carbs": {
+     "raw": "130",
+     "value": 130
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "62",
+     "value": 62
+    }
+   },
+   "serving": "625g"
+  },
+  {
+   "page": 1,
+   "y": 391,
+   "name": "Dave's #4, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1060",
+     "value": 1060
+    },
+    "fatCalories": {
+     "raw": "500",
+     "value": 500
+    },
+    "totalFat": {
+     "raw": "56",
+     "value": 56
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "70",
+     "value": 70
+    },
+    "sodium": {
+     "raw": "2350",
+     "value": 2350
+    },
+    "carbs": {
+     "raw": "103",
+     "value": 103
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "protein": {
+     "raw": "37",
+     "value": 37
+    }
+   },
+   "serving": "437g"
+  },
+  {
+   "page": 1,
+   "y": 374,
+   "name": "Dave's #4, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1110",
+     "value": 1110
+    },
+    "fatCalories": {
+     "raw": "570",
+     "value": 570
+    },
+    "totalFat": {
+     "raw": "63",
+     "value": 63
+    },
+    "satFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "70",
+     "value": 70
+    },
+    "sodium": {
+     "raw": "2620",
+     "value": 2620
+    },
+    "carbs": {
+     "raw": "104",
+     "value": 104
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "12",
+     "value": 12
+    },
+    "protein": {
+     "raw": "37",
+     "value": 37
+    }
+   },
+   "serving": "445g"
+  },
+  {
+   "page": 1,
+   "y": 357,
+   "name": "Dave's #5, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "930",
+     "value": 930
+    },
+    "fatCalories": {
+     "raw": "430",
+     "value": 430
+    },
+    "totalFat": {
+     "raw": "48",
+     "value": 48
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "2410",
+     "value": 2410
+    },
+    "carbs": {
+     "raw": "92",
+     "value": 92
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "31",
+     "value": 31
+    }
+   },
+   "serving": "404g"
+  },
+  {
+   "page": 1,
+   "y": 340,
+   "name": "Dave's #5, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "990",
+     "value": 990
+    },
+    "fatCalories": {
+     "raw": "490",
+     "value": 490
+    },
+    "totalFat": {
+     "raw": "54",
+     "value": 54
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "2680",
+     "value": 2680
+    },
+    "carbs": {
+     "raw": "93",
+     "value": 93
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "31",
+     "value": 31
+    }
+   },
+   "serving": "412g"
+  },
+  {
+   "page": 1,
+   "y": 323,
+   "name": "Dave's Not Chicken #1, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "970",
+     "value": 970
+    },
+    "fatCalories": {
+     "raw": "460",
+     "value": 460
+    },
+    "totalFat": {
+     "raw": "51",
+     "value": 51
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "2140",
+     "value": 2140
+    },
+    "carbs": {
+     "raw": "114",
+     "value": 114
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "11",
+     "value": 11
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    }
+   },
+   "serving": "419g"
+  },
+  {
+   "page": 1,
+   "y": 306,
+   "name": "Dave's Not Chicken #1, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1040",
+     "value": 1040
+    },
+    "fatCalories": {
+     "raw": "520",
+     "value": 520
+    },
+    "totalFat": {
+     "raw": "58",
+     "value": 58
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "2700",
+     "value": 2700
+    },
+    "carbs": {
+     "raw": "117",
+     "value": 117
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "12",
+     "value": 12
+    },
+    "protein": {
+     "raw": "10",
+     "value": 10
+    }
+   },
+   "serving": "431g"
+  },
+  {
+   "page": 1,
+   "y": 289,
+   "name": "Dave's Not Chicken #2, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1230",
+     "value": 1230
+    },
+    "fatCalories": {
+     "raw": "610",
+     "value": 610
+    },
+    "totalFat": {
+     "raw": "68",
+     "value": 68
+    },
+    "satFat": {
+     "raw": "12",
+     "value": 12
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "2410",
+     "value": 2410
+    },
+    "carbs": {
+     "raw": "138",
+     "value": 138
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "20",
+     "value": 20
+    },
+    "protein": {
+     "raw": "22",
+     "value": 22
+    }
+   },
+   "serving": "526g"
+  },
+  {
+   "page": 1,
+   "y": 272,
+   "name": "Dave's Not Chicken #2, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1310",
+     "value": 1310
+    },
+    "fatCalories": {
+     "raw": "670",
+     "value": 670
+    },
+    "totalFat": {
+     "raw": "75",
+     "value": 75
+    },
+    "satFat": {
+     "raw": "13",
+     "value": 13
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "30",
+     "value": 30
+    },
+    "sodium": {
+     "raw": "2970",
+     "value": 2970
+    },
+    "carbs": {
+     "raw": "140",
+     "value": 140
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "21",
+     "value": 21
+    },
+    "protein": {
+     "raw": "23",
+     "value": 23
+    }
+   },
+   "serving": "538g"
+  },
+  {
+   "page": 1,
+   "y": 255,
+   "name": "Dave's Not Chicken #3, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1100",
+     "value": 1100
+    },
+    "fatCalories": {
+     "raw": "540",
+     "value": 540
+    },
+    "totalFat": {
+     "raw": "60",
+     "value": 60
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "2470",
+     "value": 2470
+    },
+    "carbs": {
+     "raw": "127",
+     "value": 127
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "16",
+     "value": 16
+    },
+    "protein": {
+     "raw": "16",
+     "value": 16
+    }
+   },
+   "serving": "493g"
+  },
+  {
+   "page": 1,
+   "y": 238,
+   "name": "Dave's Not Chicken #3, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1180",
+     "value": 1180
+    },
+    "fatCalories": {
+     "raw": "600",
+     "value": 600
+    },
+    "totalFat": {
+     "raw": "67",
+     "value": 67
+    },
+    "satFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "3020",
+     "value": 3020
+    },
+    "carbs": {
+     "raw": "129",
+     "value": 129
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "16",
+     "value": 16
+    },
+    "protein": {
+     "raw": "16",
+     "value": 16
+    }
+   },
+   "serving": "505g"
+  },
+  {
+   "page": 1,
+   "y": 221,
+   "name": "Dave's Not Chicken #4, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "920",
+     "value": 920
+    },
+    "fatCalories": {
+     "raw": "480",
+     "value": 480
+    },
+    "totalFat": {
+     "raw": "53",
+     "value": 53
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "1880",
+     "value": 1880
+    },
+    "carbs": {
+     "raw": "101",
+     "value": 101
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "13",
+     "value": 13
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    }
+   },
+   "serving": "370g"
+  },
+  {
+   "page": 1,
+   "y": 204,
+   "name": "Dave's Not Chicken #4, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "960",
+     "value": 960
+    },
+    "fatCalories": {
+     "raw": "510",
+     "value": 510
+    },
+    "totalFat": {
+     "raw": "56",
+     "value": 56
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "2160",
+     "value": 2160
+    },
+    "carbs": {
+     "raw": "102",
+     "value": 102
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "13",
+     "value": 13
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    }
+   },
+   "serving": "376g"
+  },
+  {
+   "page": 1,
+   "y": 187,
+   "name": "Dave's Not Chicken #5, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "790",
+     "value": 790
+    },
+    "fatCalories": {
+     "raw": "400",
+     "value": 400
+    },
+    "totalFat": {
+     "raw": "45",
+     "value": 45
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "1940",
+     "value": 1940
+    },
+    "carbs": {
+     "raw": "90",
+     "value": 90
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "337g"
+  },
+  {
+   "page": 1,
+   "y": 170,
+   "name": "Dave's Not Chicken #5, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "830",
+     "value": 830
+    },
+    "fatCalories": {
+     "raw": "430",
+     "value": 430
+    },
+    "totalFat": {
+     "raw": "48",
+     "value": 48
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "2220",
+     "value": 2220
+    },
+    "carbs": {
+     "raw": "91",
+     "value": 91
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "343g"
+  },
+  {
+   "page": 2,
+   "y": 504,
+   "name": "Dave's Bites 10 pc, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "650",
+     "value": 650
+    },
+    "fatCalories": {
+     "raw": "310",
+     "value": 310
+    },
+    "totalFat": {
+     "raw": "35",
+     "value": 35
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "100",
+     "value": 100
+    },
+    "sodium": {
+     "raw": "1570",
+     "value": 1570
+    },
+    "carbs": {
+     "raw": "39",
+     "value": 39
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "41",
+     "value": 41
+    }
+   },
+   "serving": "299g"
+  },
+  {
+   "page": 2,
+   "y": 490,
+   "name": "Dave's Bites 10 pc, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "750",
+     "value": 750
+    },
+    "fatCalories": {
+     "raw": "410",
+     "value": 410
+    },
+    "totalFat": {
+     "raw": "45",
+     "value": 45
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "100",
+     "value": 100
+    },
+    "sodium": {
+     "raw": "2000",
+     "value": 2000
+    },
+    "carbs": {
+     "raw": "41",
+     "value": 41
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "41",
+     "value": 41
+    }
+   },
+   "serving": "313g"
+  },
+  {
+   "page": 2,
+   "y": 476,
+   "name": "Dave's Bites 10 pc w/Fries, Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "1090",
+     "value": 1090
+    },
+    "fatCalories": {
+     "raw": "490",
+     "value": 490
+    },
+    "totalFat": {
+     "raw": "55",
+     "value": 55
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "100",
+     "value": 100
+    },
+    "sodium": {
+     "raw": "2770",
+     "value": 2770
+    },
+    "carbs": {
+     "raw": "98",
+     "value": 98
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "47",
+     "value": 47
+    }
+   },
+   "serving": "469g"
+  },
+  {
+   "page": 2,
+   "y": 462,
+   "name": "Dave's Bites 10 pc w/Fries, Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "1190",
+     "value": 1190
+    },
+    "fatCalories": {
+     "raw": "580",
+     "value": 580
+    },
+    "totalFat": {
+     "raw": "65",
+     "value": 65
+    },
+    "satFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "100",
+     "value": 100
+    },
+    "sodium": {
+     "raw": "3200",
+     "value": 3200
+    },
+    "carbs": {
+     "raw": "100",
+     "value": 100
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "48",
+     "value": 48
+    }
+   },
+   "serving": "483g"
+  },
+  {
+   "page": 2,
+   "y": 448,
+   "name": "Dave's Bites Hot Box (40 pc), Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "3450",
+     "value": 3450
+    },
+    "fatCalories": {
+     "raw": "2040",
+     "value": 2040
+    },
+    "totalFat": {
+     "raw": "226",
+     "value": 226
+    },
+    "satFat": {
+     "raw": "39",
+     "value": 39
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "465",
+     "value": 465
+    },
+    "sodium": {
+     "raw": "7630",
+     "value": 7630
+    },
+    "carbs": {
+     "raw": "167",
+     "value": 167
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "18",
+     "value": 18
+    },
+    "protein": {
+     "raw": "165",
+     "value": 165
+    }
+   },
+   "serving": "1385g"
+  },
+  {
+   "page": 2,
+   "y": 434,
+   "name": "Dave's Bites Hot Box (40 pc), Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "3840",
+     "value": 3840
+    },
+    "fatCalories": {
+     "raw": "2400",
+     "value": 2400
+    },
+    "totalFat": {
+     "raw": "267",
+     "value": 267
+    },
+    "satFat": {
+     "raw": "45",
+     "value": 45
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "465",
+     "value": 465
+    },
+    "sodium": {
+     "raw": "9340",
+     "value": 9340
+    },
+    "carbs": {
+     "raw": "174",
+     "value": 174
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "21",
+     "value": 21
+    },
+    "protein": {
+     "raw": "166",
+     "value": 166
+    }
+   },
+   "serving": "1440g"
+  },
+  {
+   "page": 2,
+   "y": 408,
+   "name": "Mac & Cheese",
+   "values": {
+    "calories": {
+     "raw": "290",
+     "value": 290
+    },
+    "fatCalories": {
+     "raw": "140",
+     "value": 140
+    },
+    "totalFat": {
+     "raw": "16",
+     "value": 16
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "40",
+     "value": 40
+    },
+    "sodium": {
+     "raw": "1090",
+     "value": 1090
+    },
+    "carbs": {
+     "raw": "25",
+     "value": 25
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "5",
+     "value": 5
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    }
+   },
+   "serving": "215g"
+  },
+  {
+   "page": 2,
+   "y": 394,
+   "name": "Kale Slaw",
+   "values": {
+    "calories": {
+     "raw": "270",
+     "value": 270
+    },
+    "fatCalories": {
+     "raw": "230",
+     "value": 230
+    },
+    "totalFat": {
+     "raw": "26",
+     "value": 26
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "170",
+     "value": 170
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "2",
+     "value": 2
+    }
+   },
+   "serving": "144g"
+  },
+  {
+   "page": 2,
+   "y": 380,
+   "name": "French Fries",
+   "values": {
+    "calories": {
+     "raw": "440",
+     "value": 440
+    },
+    "fatCalories": {
+     "raw": "180",
+     "value": 180
+    },
+    "totalFat": {
+     "raw": "20",
+     "value": 20
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1200",
+     "value": 1200
+    },
+    "carbs": {
+     "raw": "58",
+     "value": 58
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "6",
+     "value": 6
+    }
+   },
+   "serving": "170g"
+  },
+  {
+   "page": 2,
+   "y": 366,
+   "name": "Cheese Fries",
+   "values": {
+    "calories": {
+     "raw": "450",
+     "value": 450
+    },
+    "fatCalories": {
+     "raw": "180",
+     "value": 180
+    },
+    "totalFat": {
+     "raw": "20",
+     "value": 20
+    },
+    "satFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1340",
+     "value": 1340
+    },
+    "carbs": {
+     "raw": "60",
+     "value": 60
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   },
+   "serving": "190g"
+  },
+  {
+   "page": 2,
+   "y": 352,
+   "name": "Single Slider (no sides), Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "620",
+     "value": 620
+    },
+    "fatCalories": {
+     "raw": "330",
+     "value": 330
+    },
+    "totalFat": {
+     "raw": "37",
+     "value": 37
+    },
+    "satFat": {
+     "raw": "7",
+     "value": 7
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "70",
+     "value": 70
+    },
+    "sodium": {
+     "raw": "1150",
+     "value": 1150
+    },
+    "carbs": {
+     "raw": "41",
+     "value": 41
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "31",
+     "value": 31
+    }
+   },
+   "serving": "249g"
+  },
+  {
+   "page": 2,
+   "y": 338,
+   "name": "Single Slider (no sides), Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "680",
+     "value": 680
+    },
+    "fatCalories": {
+     "raw": "390",
+     "value": 390
+    },
+    "totalFat": {
+     "raw": "43",
+     "value": 43
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "70",
+     "value": 70
+    },
+    "sodium": {
+     "raw": "1420",
+     "value": 1420
+    },
+    "carbs": {
+     "raw": "42",
+     "value": 42
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "31",
+     "value": 31
+    }
+   },
+   "serving": "257g"
+  },
+  {
+   "page": 2,
+   "y": 324,
+   "name": "Single Tender (no sides), Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "490",
+     "value": 490
+    },
+    "fatCalories": {
+     "raw": "260",
+     "value": 260
+    },
+    "totalFat": {
+     "raw": "29",
+     "value": 29
+    },
+    "satFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "1210",
+     "value": 1210
+    },
+    "carbs": {
+     "raw": "30",
+     "value": 30
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "25",
+     "value": 25
+    }
+   },
+   "serving": "216g"
+  },
+  {
+   "page": 2,
+   "y": 310,
+   "name": "Single Tender (no sides), Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "550",
+     "value": 550
+    },
+    "fatCalories": {
+     "raw": "310",
+     "value": 310
+    },
+    "totalFat": {
+     "raw": "35",
+     "value": 35
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "1480",
+     "value": 1480
+    },
+    "carbs": {
+     "raw": "31",
+     "value": 31
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "25",
+     "value": 25
+    }
+   },
+   "serving": "224g"
+  },
+  {
+   "page": 2,
+   "y": 291,
+   "name": "Single Not Chicken Slider (no sides), Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "490",
+     "value": 490
+    },
+    "fatCalories": {
+     "raw": "300",
+     "value": 300
+    },
+    "totalFat": {
+     "raw": "33",
+     "value": 33
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "680",
+     "value": 680
+    },
+    "carbs": {
+     "raw": "38",
+     "value": 38
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "182g"
+  },
+  {
+   "page": 2,
+   "y": 272,
+   "name": "Single Not Chicken Slider (no sides), Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "520",
+     "value": 520
+    },
+    "fatCalories": {
+     "raw": "330",
+     "value": 330
+    },
+    "totalFat": {
+     "raw": "37",
+     "value": 37
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "960",
+     "value": 960
+    },
+    "carbs": {
+     "raw": "40",
+     "value": 40
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "188g"
+  },
+  {
+   "page": 2,
+   "y": 258,
+   "name": "Not Chicken Bites (no sides), Not Hot & Lite Mild Spice",
+   "values": {
+    "calories": {
+     "raw": "490",
+     "value": 490
+    },
+    "fatCalories": {
+     "raw": "240",
+     "value": 240
+    },
+    "totalFat": {
+     "raw": "27",
+     "value": 27
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "310",
+     "value": 310
+    },
+    "carbs": {
+     "raw": "53",
+     "value": 53
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "227g"
+  },
+  {
+   "page": 2,
+   "y": 244,
+   "name": "Not Chicken Bites (no sides), Mild-Reaper Spice",
+   "values": {
+    "calories": {
+     "raw": "590",
+     "value": 590
+    },
+    "fatCalories": {
+     "raw": "330",
+     "value": 330
+    },
+    "totalFat": {
+     "raw": "37",
+     "value": 37
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "5",
+     "value": 5
+    },
+    "sodium": {
+     "raw": "760",
+     "value": 760
+    },
+    "carbs": {
+     "raw": "55",
+     "value": 55
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "8",
+     "value": 8
+    }
+   },
+   "serving": "242g"
+  },
+  {
+   "page": 2,
+   "y": 230,
+   "name": "Cheese Slice",
+   "values": {
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "fatCalories": {
+     "raw": "50",
+     "value": 50
+    },
+    "totalFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "satFat": {
+     "raw": "3.5",
+     "value": 3.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "20",
+     "value": 20
+    },
+    "sodium": {
+     "raw": "340",
+     "value": 340
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "serving": "30g"
+  },
+  {
+   "page": 2,
+   "y": 216,
+   "name": "Cheese Sauce",
+   "values": {
+    "calories": {
+     "raw": "25",
+     "value": 25
+    },
+    "fatCalories": {
+     "raw": "10",
+     "value": 10
+    },
+    "totalFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "380",
+     "value": 380
+    },
+    "carbs": {
+     "raw": "4",
+     "value": 4
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "1",
+     "value": 1
+    }
+   },
+   "serving": "57g"
+  },
+  {
+   "page": 2,
+   "y": 202,
+   "name": "Top-Loaded Fries, Not Hot",
+   "values": {
+    "calories": {
+     "raw": "980",
+     "value": 980
+    },
+    "fatCalories": {
+     "raw": "530",
+     "value": 530
+    },
+    "totalFat": {
+     "raw": "59",
+     "value": 59
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "2510",
+     "value": 2510
+    },
+    "carbs": {
+     "raw": "90",
+     "value": 90
+    },
+    "fiber": {
+     "raw": "4",
+     "value": 4
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "20",
+     "value": 20
+    }
+   },
+   "serving": "389g"
+  },
+  {
+   "page": 2,
+   "y": 188,
+   "name": "Top-Loaded Fries, Med/Hot Spice",
+   "values": {
+    "calories": {
+     "raw": "1000",
+     "value": 1000
+    },
+    "fatCalories": {
+     "raw": "550",
+     "value": 550
+    },
+    "totalFat": {
+     "raw": "61",
+     "value": 61
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "45",
+     "value": 45
+    },
+    "sodium": {
+     "raw": "2610",
+     "value": 2610
+    },
+    "carbs": {
+     "raw": "91",
+     "value": 91
+    },
+    "fiber": {
+     "raw": "4",
+     "value": 4
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "20",
+     "value": 20
+    }
+   },
+   "serving": "389g"
+  },
+  {
+   "page": 2,
+   "y": 174,
+   "name": "Top-Loaded Fries (Small)",
+   "values": {
+    "calories": {
+     "raw": "700",
+     "value": 700
+    },
+    "fatCalories": {
+     "raw": "160",
+     "value": 160
+    },
+    "totalFat": {
+     "raw": "39",
+     "value": 39
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "1860",
+     "value": 1860
+    },
+    "carbs": {
+     "raw": "68",
+     "value": 68
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "19",
+     "value": 19
+    }
+   },
+   "serving": "292g"
+  },
+  {
+   "page": 2,
+   "y": 160,
+   "name": "Top-Loaded Fries (Regular)",
+   "values": {
+    "calories": {
+     "raw": "1390",
+     "value": 1390
+    },
+    "fatCalories": {
+     "raw": "270",
+     "value": 270
+    },
+    "totalFat": {
+     "raw": "74",
+     "value": 74
+    },
+    "satFat": {
+     "raw": "11",
+     "value": 11
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "60",
+     "value": 60
+    },
+    "sodium": {
+     "raw": "3800",
+     "value": 3800
+    },
+    "carbs": {
+     "raw": "144",
+     "value": 144
+    },
+    "fiber": {
+     "raw": "7",
+     "value": 7
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "36",
+     "value": 36
+    }
+   },
+   "serving": "593g"
+  },
+  {
+   "page": 2,
+   "y": 146,
+   "name": "Top-Loaded Fries (Large)",
+   "values": {
+    "calories": {
+     "raw": "1630",
+     "value": 1630
+    },
+    "fatCalories": {
+     "raw": "380",
+     "value": 380
+    },
+    "totalFat": {
+     "raw": "88",
+     "value": 88
+    },
+    "satFat": {
+     "raw": "14",
+     "value": 14
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "95",
+     "value": 95
+    },
+    "sodium": {
+     "raw": "4570",
+     "value": 4570
+    },
+    "carbs": {
+     "raw": "158",
+     "value": 158
+    },
+    "fiber": {
+     "raw": "7",
+     "value": 7
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "51",
+     "value": 51
+    }
+   },
+   "serving": "731g"
+  },
+  {
+   "page": 3,
+   "y": 511,
+   "name": "Ketchup Packet",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "85",
+     "value": 85
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "9g"
+  },
+  {
+   "page": 3,
+   "y": 497,
+   "name": "Mike's Hot Honey Sauce",
+   "values": {
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "36",
+     "value": 36
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "28",
+     "value": 28
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 483,
+   "name": "Spicy BBQ Sauce",
+   "values": {
+    "calories": {
+     "raw": "80",
+     "value": 80
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "220",
+     "value": 220
+    },
+    "carbs": {
+     "raw": "18",
+     "value": 18
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "15",
+     "value": 15
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 469,
+   "name": "Buffalo Sauce",
+   "values": {
+    "calories": {
+     "raw": "30",
+     "value": 30
+    },
+    "fatCalories": {
+     "raw": "25",
+     "value": 25
+    },
+    "totalFat": {
+     "raw": "3",
+     "value": 3
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1260",
+     "value": 1260
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 455,
+   "name": "Dave's Sauce Dipper Cup - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "290",
+     "value": 290
+    },
+    "fatCalories": {
+     "raw": "250",
+     "value": 250
+    },
+    "totalFat": {
+     "raw": "30",
+     "value": 30
+    },
+    "satFat": {
+     "raw": "5",
+     "value": 5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "25",
+     "value": 25
+    },
+    "sodium": {
+     "raw": "230",
+     "value": 230
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 441,
+   "name": "Dave's Sauce Packet - .80 oz",
+   "values": {
+    "calories": {
+     "raw": "150",
+     "value": 150
+    },
+    "fatCalories": {
+     "raw": "130",
+     "value": 130
+    },
+    "totalFat": {
+     "raw": "16",
+     "value": 16
+    },
+    "satFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "125",
+     "value": 125
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "22g"
+  },
+  {
+   "page": 3,
+   "y": 427,
+   "name": "Large Dave's Sauce Cup - 4 oz",
+   "values": {
+    "calories": {
+     "raw": "760",
+     "value": 760
+    },
+    "fatCalories": {
+     "raw": "670",
+     "value": 670
+    },
+    "totalFat": {
+     "raw": "80",
+     "value": 80
+    },
+    "satFat": {
+     "raw": "13",
+     "value": 13
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "65",
+     "value": 65
+    },
+    "sodium": {
+     "raw": "620",
+     "value": 620
+    },
+    "carbs": {
+     "raw": "7",
+     "value": 7
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "113g"
+  },
+  {
+   "page": 3,
+   "y": 414,
+   "name": "Large Side Ranch Cup - 4 oz",
+   "values": {
+    "calories": {
+     "raw": "530",
+     "value": 530
+    },
+    "fatCalories": {
+     "raw": "500",
+     "value": 500
+    },
+    "totalFat": {
+     "raw": "55",
+     "value": 55
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "25",
+     "value": 25
+    },
+    "sodium": {
+     "raw": "680",
+     "value": 680
+    },
+    "carbs": {
+     "raw": "8",
+     "value": 8
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "3",
+     "value": 3
+    }
+   },
+   "serving": "113g"
+  },
+  {
+   "page": 3,
+   "y": 402,
+   "name": "Ranch Dipper Cup - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "200",
+     "value": 200
+    },
+    "fatCalories": {
+     "raw": "190",
+     "value": 190
+    },
+    "totalFat": {
+     "raw": "21",
+     "value": 21
+    },
+    "satFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "260",
+     "value": 260
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "< 1",
+     "value": 0
+    },
+    "protein": {
+     "raw": "< 1",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 388,
+   "name": "Reaper Ranch Dipper Cup - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "210",
+     "value": 210
+    },
+    "fatCalories": {
+     "raw": "200",
+     "value": 200
+    },
+    "totalFat": {
+     "raw": "22",
+     "value": 22
+    },
+    "satFat": {
+     "raw": "4",
+     "value": 4
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "270",
+     "value": 270
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "< 1",
+     "value": 0
+    },
+    "protein": {
+     "raw": "< 1",
+     "value": 0
+    }
+   },
+   "serving": "42g"
+  },
+  {
+   "page": 3,
+   "y": 374,
+   "name": "Side Dave's Sauce Cup - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "270",
+     "value": 270
+    },
+    "fatCalories": {
+     "raw": "230",
+     "value": 230
+    },
+    "totalFat": {
+     "raw": "28",
+     "value": 28
+    },
+    "satFat": {
+     "raw": "4.5",
+     "value": 4.5
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "25",
+     "value": 25
+    },
+    "sodium": {
+     "raw": "220",
+     "value": 220
+    },
+    "carbs": {
+     "raw": "3",
+     "value": 3
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "39g"
+  },
+  {
+   "page": 3,
+   "y": 360,
+   "name": "Side Hot Hot Honey Sauce - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "140",
+     "value": 140
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "34",
+     "value": 34
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "26",
+     "value": 26
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "39g"
+  },
+  {
+   "page": 3,
+   "y": 346,
+   "name": "Side Spicy BBQ Sauce - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "70",
+     "value": 70
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "200",
+     "value": 200
+    },
+    "carbs": {
+     "raw": "17",
+     "value": 17
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "14",
+     "value": 14
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "39g"
+  },
+  {
+   "page": 3,
+   "y": 332,
+   "name": "Side Spicy Buffalo Sauce - 1.5 oz",
+   "values": {
+    "calories": {
+     "raw": "25",
+     "value": 25
+    },
+    "fatCalories": {
+     "raw": "25",
+     "value": 25
+    },
+    "totalFat": {
+     "raw": "2.5",
+     "value": 2.5
+    },
+    "satFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "1180",
+     "value": 1180
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   },
+   "serving": "39g"
+  },
+  {
+   "page": 3,
+   "y": 318,
+   "name": "Top-Loaded Buffalo Mac (Small)",
+   "values": {
+    "calories": {
+     "raw": "900",
+     "value": 900
+    },
+    "fatCalories": {
+     "raw": "510",
+     "value": 510
+    },
+    "totalFat": {
+     "raw": "70",
+     "value": 70
+    },
+    "satFat": {
+     "raw": "13",
+     "value": 13
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "50",
+     "value": 50
+    },
+    "sodium": {
+     "raw": "2260",
+     "value": 2260
+    },
+    "carbs": {
+     "raw": "49",
+     "value": 49
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "20",
+     "value": 20
+    }
+   },
+   "serving": "321g"
+  },
+  {
+   "page": 3,
+   "y": 304,
+   "name": "Top-Loaded Buffalo Mac (Regular)",
+   "values": {
+    "calories": {
+     "raw": "1720",
+     "value": 1720
+    },
+    "fatCalories": {
+     "raw": "940",
+     "value": 940
+    },
+    "totalFat": {
+     "raw": "133",
+     "value": 133
+    },
+    "satFat": {
+     "raw": "24",
+     "value": 24
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "95",
+     "value": 95
+    },
+    "sodium": {
+     "raw": "4010",
+     "value": 4010
+    },
+    "carbs": {
+     "raw": "96",
+     "value": 96
+    },
+    "fiber": {
+     "raw": "5",
+     "value": 5
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "39",
+     "value": 39
+    }
+   },
+   "serving": "614g"
+  },
+  {
+   "page": 3,
+   "y": 290,
+   "name": "Top-Loaded Buffalo Mac (Large)",
+   "values": {
+    "calories": {
+     "raw": "2960",
+     "value": 2960
+    },
+    "fatCalories": {
+     "raw": "1480",
+     "value": 1480
+    },
+    "totalFat": {
+     "raw": "220",
+     "value": 220
+    },
+    "satFat": {
+     "raw": "39",
+     "value": 39
+    },
+    "transFat": {
+     "raw": "1",
+     "value": 1
+    },
+    "cholesterol": {
+     "raw": "155",
+     "value": 155
+    },
+    "sodium": {
+     "raw": "7020",
+     "value": 7020
+    },
+    "carbs": {
+     "raw": "183",
+     "value": 183
+    },
+    "fiber": {
+     "raw": "9",
+     "value": 9
+    },
+    "sugars": {
+     "raw": "6",
+     "value": 6
+    },
+    "protein": {
+     "raw": "66",
+     "value": 66
+    }
+   },
+   "serving": "1068g"
+  },
+  {
+   "page": 3,
+   "y": 276,
+   "name": "10 Saucy Bites w/Buffalo Sauce",
+   "values": {
+    "calories": {
+     "raw": "670",
+     "value": 670
+    },
+    "fatCalories": {
+     "raw": "380",
+     "value": 380
+    },
+    "totalFat": {
+     "raw": "44",
+     "value": 44
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "105",
+     "value": 105
+    },
+    "sodium": {
+     "raw": "3170",
+     "value": 3170
+    },
+    "carbs": {
+     "raw": "27",
+     "value": 27
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "3",
+     "value": 3
+    },
+    "protein": {
+     "raw": "37",
+     "value": 37
+    }
+   },
+   "serving": "343g"
+  },
+  {
+   "page": 3,
+   "y": 262,
+   "name": "10 Saucy Bites w/Mikes Hot Honey",
+   "values": {
+    "calories": {
+     "raw": "920",
+     "value": 920
+    },
+    "fatCalories": {
+     "raw": "350",
+     "value": 350
+    },
+    "totalFat": {
+     "raw": "40",
+     "value": 40
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "105",
+     "value": 105
+    },
+    "sodium": {
+     "raw": "1390",
+     "value": 1390
+    },
+    "carbs": {
+     "raw": "98",
+     "value": 98
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "60",
+     "value": 60
+    },
+    "protein": {
+     "raw": "37",
+     "value": 37
+    }
+   },
+   "serving": "368g"
+  },
+  {
+   "page": 3,
+   "y": 249,
+   "name": "10 Saucy Bites w/Spicy BBQ",
+   "values": {
+    "calories": {
+     "raw": "810",
+     "value": 810
+    },
+    "fatCalories": {
+     "raw": "350",
+     "value": 350
+    },
+    "totalFat": {
+     "raw": "40",
+     "value": 40
+    },
+    "satFat": {
+     "raw": "6",
+     "value": 6
+    },
+    "transFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "cholesterol": {
+     "raw": "105",
+     "value": 105
+    },
+    "sodium": {
+     "raw": "1900",
+     "value": 1900
+    },
+    "carbs": {
+     "raw": "67",
+     "value": 67
+    },
+    "fiber": {
+     "raw": "0",
+     "value": 0
+    },
+    "sugars": {
+     "raw": "39",
+     "value": 39
+    },
+    "protein": {
+     "raw": "37",
+     "value": 37
+    }
+   },
+   "serving": "382g"
+  },
+  {
+   "page": 4,
+   "y": 512,
+   "name": "Dave's Hot Mozz 1 Piece - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "580",
+     "value": 580
+    },
+    "fatCalories": {
+     "raw": "410",
+     "value": 410
+    },
+    "totalFat": {
+     "raw": "47",
+     "value": 47
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "1280",
+     "value": 1280
+    },
+    "carbs": {
+     "raw": "29",
+     "value": 29
+    },
+    "fiber": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 501,
+   "name": "Dave's Hot Mozz 1 Piece - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "570",
+     "value": 570
+    },
+    "fatCalories": {
+     "raw": "410",
+     "value": 410
+    },
+    "totalFat": {
+     "raw": "46",
+     "value": 46
+    },
+    "satFat": {
+     "raw": "9",
+     "value": 9
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "1210",
+     "value": 1210
+    },
+    "carbs": {
+     "raw": "28",
+     "value": 28
+    },
+    "sugars": {
+     "raw": "4",
+     "value": 4
+    },
+    "protein": {
+     "raw": "7",
+     "value": 7
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 490,
+   "name": "Dave's Hot Mozz 1 Piece No Sides - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "430",
+     "value": 430
+    },
+    "fatCalories": {
+     "raw": "340",
+     "value": 340
+    },
+    "totalFat": {
+     "raw": "39",
+     "value": 39
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "660",
+     "value": 660
+    },
+    "carbs": {
+     "raw": "13",
+     "value": 13
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 479,
+   "name": "Dave's Hot Mozz 1 Piece No Sides - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "420",
+     "value": 420
+    },
+    "fatCalories": {
+     "raw": "340",
+     "value": 340
+    },
+    "totalFat": {
+     "raw": "38",
+     "value": 38
+    },
+    "satFat": {
+     "raw": "8",
+     "value": 8
+    },
+    "cholesterol": {
+     "raw": "10",
+     "value": 10
+    },
+    "sodium": {
+     "raw": "590",
+     "value": 590
+    },
+    "carbs": {
+     "raw": "12",
+     "value": 12
+    },
+    "sugars": {
+     "raw": "2",
+     "value": 2
+    },
+    "protein": {
+     "raw": "5",
+     "value": 5
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 468,
+   "name": "Dave's Hot Mozz 3 Piece - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "1430",
+     "value": 1430
+    },
+    "fatCalories": {
+     "raw": "1090",
+     "value": 1090
+    },
+    "totalFat": {
+     "raw": "124",
+     "value": 124
+    },
+    "satFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "2600",
+     "value": 2600
+    },
+    "carbs": {
+     "raw": "55",
+     "value": 55
+    },
+    "fiber": {
+     "raw": "3",
+     "value": 3
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "17",
+     "value": 17
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 457,
+   "name": "Dave's Hot Mozz 3 Piece - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "1410",
+     "value": 1410
+    },
+    "fatCalories": {
+     "raw": "1090",
+     "value": 1090
+    },
+    "totalFat": {
+     "raw": "123",
+     "value": 123
+    },
+    "satFat": {
+     "raw": "25",
+     "value": 25
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "2390",
+     "value": 2390
+    },
+    "carbs": {
+     "raw": "52",
+     "value": 52
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "17",
+     "value": 17
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 446,
+   "name": "Dave's Hot Mozz 3 Piece Meal - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "1900",
+     "value": 1900
+    },
+    "fatCalories": {
+     "raw": "1360",
+     "value": 1360
+    },
+    "totalFat": {
+     "raw": "154",
+     "value": 154
+    },
+    "satFat": {
+     "raw": "31",
+     "value": 31
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "3450",
+     "value": 3450
+    },
+    "carbs": {
+     "raw": "99",
+     "value": 99
+    },
+    "fiber": {
+     "raw": "6",
+     "value": 6
+    },
+    "sugars": {
+     "raw": "8",
+     "value": 8
+    },
+    "protein": {
+     "raw": "18",
+     "value": 18
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 435,
+   "name": "Dave's Hot Mozz 3 Piece Meal - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "1890",
+     "value": 1890
+    },
+    "fatCalories": {
+     "raw": "1360",
+     "value": 1360
+    },
+    "totalFat": {
+     "raw": "154",
+     "value": 154
+    },
+    "satFat": {
+     "raw": "31",
+     "value": 31
+    },
+    "cholesterol": {
+     "raw": "35",
+     "value": 35
+    },
+    "sodium": {
+     "raw": "3240",
+     "value": 3240
+    },
+    "carbs": {
+     "raw": "96",
+     "value": 96
+    },
+    "fiber": {
+     "raw": "5",
+     "value": 5
+    },
+    "sugars": {
+     "raw": "7",
+     "value": 7
+    },
+    "protein": {
+     "raw": "17",
+     "value": 17
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 424,
+   "name": "Dave's Hot Mozz 5 Piece - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "2350",
+     "value": 2350
+    },
+    "fatCalories": {
+     "raw": "1780",
+     "value": 1780
+    },
+    "totalFat": {
+     "raw": "202",
+     "value": 202
+    },
+    "satFat": {
+     "raw": "41",
+     "value": 41
+    },
+    "cholesterol": {
+     "raw": "55",
+     "value": 55
+    },
+    "sodium": {
+     "raw": "4060",
+     "value": 4060
+    },
+    "carbs": {
+     "raw": "93",
+     "value": 93
+    },
+    "fiber": {
+     "raw": "5",
+     "value": 5
+    },
+    "sugars": {
+     "raw": "14",
+     "value": 14
+    },
+    "protein": {
+     "raw": "29",
+     "value": 29
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 413,
+   "name": "Dave's Hot Mozz 5 Piece - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "2330",
+     "value": 2330
+    },
+    "fatCalories": {
+     "raw": "1780",
+     "value": 1780
+    },
+    "totalFat": {
+     "raw": "201",
+     "value": 201
+    },
+    "satFat": {
+     "raw": "41",
+     "value": 41
+    },
+    "cholesterol": {
+     "raw": "55",
+     "value": 55
+    },
+    "sodium": {
+     "raw": "3700",
+     "value": 3700
+    },
+    "carbs": {
+     "raw": "88",
+     "value": 88
+    },
+    "fiber": {
+     "raw": "4",
+     "value": 4
+    },
+    "sugars": {
+     "raw": "12",
+     "value": 12
+    },
+    "protein": {
+     "raw": "29",
+     "value": 29
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 402,
+   "name": "Dave's Hot Mozz 5 Piece Meal - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "2750",
+     "value": 2750
+    },
+    "fatCalories": {
+     "raw": "2040",
+     "value": 2040
+    },
+    "totalFat": {
+     "raw": "231",
+     "value": 231
+    },
+    "satFat": {
+     "raw": "47",
+     "value": 47
+    },
+    "cholesterol": {
+     "raw": "55",
+     "value": 55
+    },
+    "sodium": {
+     "raw": "4770",
+     "value": 4770
+    },
+    "carbs": {
+     "raw": "125",
+     "value": 125
+    },
+    "fiber": {
+     "raw": "8",
+     "value": 8
+    },
+    "sugars": {
+     "raw": "12",
+     "value": 12
+    },
+    "protein": {
+     "raw": "28",
+     "value": 28
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 391,
+   "name": "Dave's Hot Mozz 5 Piece Meal - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "2730",
+     "value": 2730
+    },
+    "fatCalories": {
+     "raw": "2040",
+     "value": 2040
+    },
+    "totalFat": {
+     "raw": "231",
+     "value": 231
+    },
+    "satFat": {
+     "raw": "47",
+     "value": 47
+    },
+    "cholesterol": {
+     "raw": "55",
+     "value": 55
+    },
+    "sodium": {
+     "raw": "4420",
+     "value": 4420
+    },
+    "carbs": {
+     "raw": "120",
+     "value": 120
+    },
+    "fiber": {
+     "raw": "6",
+     "value": 6
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "protein": {
+     "raw": "27",
+     "value": 27
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 380,
+   "name": "Dave's Hot Mozz Hot Box - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "9510",
+     "value": 9510
+    },
+    "fatCalories": {
+     "raw": "7470",
+     "value": 7470
+    },
+    "totalFat": {
+     "raw": "845",
+     "value": 845
+    },
+    "satFat": {
+     "raw": "169",
+     "value": 169
+    },
+    "cholesterol": {
+     "raw": "235",
+     "value": 235
+    },
+    "sodium": {
+     "raw": "13180",
+     "value": 13180
+    },
+    "carbs": {
+     "raw": "321",
+     "value": 321
+    },
+    "fiber": {
+     "raw": "14",
+     "value": 14
+    },
+    "sugars": {
+     "raw": "48",
+     "value": 48
+    },
+    "protein": {
+     "raw": "107",
+     "value": 107
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 369,
+   "name": "Dave's Hot Mozz Hot Box - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "9490",
+     "value": 9490
+    },
+    "fatCalories": {
+     "raw": "7470",
+     "value": 7470
+    },
+    "totalFat": {
+     "raw": "845",
+     "value": 845
+    },
+    "satFat": {
+     "raw": "169",
+     "value": 169
+    },
+    "cholesterol": {
+     "raw": "235",
+     "value": 235
+    },
+    "sodium": {
+     "raw": "12820",
+     "value": 12820
+    },
+    "carbs": {
+     "raw": "316",
+     "value": 316
+    },
+    "fiber": {
+     "raw": "13",
+     "value": 13
+    },
+    "sugars": {
+     "raw": "46",
+     "value": 46
+    },
+    "protein": {
+     "raw": "107",
+     "value": 107
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 358,
+   "name": "Dave's Hot Mozz Slider - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "650",
+     "value": 650
+    },
+    "fatCalories": {
+     "raw": "430",
+     "value": 430
+    },
+    "totalFat": {
+     "raw": "49",
+     "value": 49
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "1190",
+     "value": 1190
+    },
+    "carbs": {
+     "raw": "41",
+     "value": 41
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "11",
+     "value": 11
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 347,
+   "name": "Dave's Hot Mozz Slider - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "650",
+     "value": 650
+    },
+    "fatCalories": {
+     "raw": "430",
+     "value": 430
+    },
+    "totalFat": {
+     "raw": "49",
+     "value": 49
+    },
+    "satFat": {
+     "raw": "10",
+     "value": 10
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "1120",
+     "value": 1120
+    },
+    "carbs": {
+     "raw": "40",
+     "value": 40
+    },
+    "fiber": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "11",
+     "value": 11
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 336,
+   "name": "Dave's Hot Mozz Slider w/ Fries - Mild-Reaper",
+   "values": {
+    "calories": {
+     "raw": "1200",
+     "value": 1200
+    },
+    "fatCalories": {
+     "raw": "710",
+     "value": 710
+    },
+    "totalFat": {
+     "raw": "81",
+     "value": 81
+    },
+    "satFat": {
+     "raw": "16",
+     "value": 16
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "2170",
+     "value": 2170
+    },
+    "carbs": {
+     "raw": "97",
+     "value": 97
+    },
+    "fiber": {
+     "raw": "5",
+     "value": 5
+    },
+    "sugars": {
+     "raw": "10",
+     "value": 10
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 325,
+   "name": "Dave's Hot Mozz Slider w/ Fries - Not Hot & Lite Mild",
+   "values": {
+    "calories": {
+     "raw": "1190",
+     "value": 1190
+    },
+    "fatCalories": {
+     "raw": "710",
+     "value": 710
+    },
+    "totalFat": {
+     "raw": "80",
+     "value": 80
+    },
+    "satFat": {
+     "raw": "16",
+     "value": 16
+    },
+    "cholesterol": {
+     "raw": "15",
+     "value": 15
+    },
+    "sodium": {
+     "raw": "2100",
+     "value": 2100
+    },
+    "carbs": {
+     "raw": "96",
+     "value": 96
+    },
+    "fiber": {
+     "raw": "5",
+     "value": 5
+    },
+    "sugars": {
+     "raw": "9",
+     "value": 9
+    },
+    "protein": {
+     "raw": "14",
+     "value": 14
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 314,
+   "name": "Spice - Extra Hot - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "270",
+     "value": 270
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 303,
+   "name": "Spice - Hot - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "280",
+     "value": 280
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 292,
+   "name": "Spice - Lite Mild - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "130",
+     "value": 130
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 281,
+   "name": "Spice - Medium - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "200",
+     "value": 200
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 270,
+   "name": "Spice - Mild - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "10",
+     "value": 10
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "totalFat": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "260",
+     "value": 260
+    },
+    "carbs": {
+     "raw": "2",
+     "value": 2
+    },
+    "sugars": {
+     "raw": "1",
+     "value": 1
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "y": 259,
+   "name": "Spice - Reaper - Per Hot Mozz Piece",
+   "values": {
+    "calories": {
+     "raw": "0",
+     "value": 0
+    },
+    "fatCalories": {
+     "raw": "0",
+     "value": 0
+    },
+    "sodium": {
+     "raw": "0",
+     "value": 0
+    },
+    "carbs": {
+     "raw": "1",
+     "value": 1
+    },
+    "sugars": {
+     "raw": "0",
+     "value": 0
+    },
+    "protein": {
+     "raw": "0",
+     "value": 0
+    }
+   }
+  }
+ ]
+}

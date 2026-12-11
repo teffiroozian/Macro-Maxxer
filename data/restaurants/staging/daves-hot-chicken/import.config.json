@@ -1,0 +1,146 @@
+{
+  "id": "daves-hot-chicken",
+  "name": "Dave's Hot Chicken",
+  "sources": {
+    "pdf": {
+      "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/06/DHC-Nutrition-Chart_FOODS.pdf",
+      "linkedFrom": "https://store.daveshotchicken.com/nutrition-information/",
+      "retrievedAt": "2026-12-11",
+      "lastModified": "Mon, 03 Aug 2026 22:51:26 GMT",
+      "revised": "3/16/26",
+      "level": "L1",
+      "what": "Dave's Hot Chicken - Nutrition Information (Revised 3/16/26, by NewWellness, Inc.): full panels for combos #1-#5 and NOT Chicken combos, single sliders and tenders, Dave's Bites, sides, sauces, top-loaded fries and mac, and Hot Mozz, each in two heat tiers (Not Hot & Lite Mild, Mild-Reaper). No drinks or shakes."
+    },
+    "site": {
+      "url": "https://daveshotchicken.com/menu/129981",
+      "level": "L2",
+      "what": "daveshotchicken.com ordering site (Olo menu 129981, store #1001 Hollywood, CA, 970 N Western Ave): every product, heat level picks, sides, substitutions and add-ons. Read in a real browser. Its calories are a cross-check only: many products repeat another product's number."
+    }
+  },
+  "evidence": { "pdf": "evidence/pdf-rows.json", "site": "evidence/ordering-menu.json" },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://daveshotchicken.com/",
+      "assetUrl": "https://daveshotchicken.com/_nuxt/icons/icon_512x512.e3ba84.png",
+      "sourceLocator": "daveshotchicken.com apple-touch-icon (512 x 512 PNG, the round Dave's Hot Chicken badge on red); the header logo is a white-only SVG that disappears on the white tile",
+      "retrievedAt": "2026-12-11"
+    },
+    "coverColor": { "hex": "#BD152C", "source": "most common background pixel of daveshotchicken.com's icon_512x512 (the red around the badge), read 2026-12-11" }
+  },
+  "app": {
+    "brand": "Dave's Hot Chicken",
+    "storeLabel": "daveshotchicken.com ordering site, store #1001 Hollywood CA",
+    "nutritionPage": "https://store.daveshotchicken.com/nutrition-information/",
+    "categoryOrder": ["Dave's Meals", "Sliders & Tenders", "Dave's Hot Mozz", "Dave's Bites & Top Loaded", "NOT Chicken (Cauli)", "Feed a Crowd", "Sides", "Dipper Sauces", "Drinks"],
+    "showPartial": true
+  },
+  "sourceRule": "The guide is the nutrition source. It prints every chicken item twice: Not Hot & Lite Mild, and Mild through Reaper (the hotter seasoning adds 40-110 cal). Each of the site's 7 heat levels takes its tier's numbers. The ordering site decides what is sold and how it is built (pieces, heat per piece, side swaps, add-ons); its calories are only a cross-check, since many products just repeat another product's number (every dipper shows 180, both large sauces 1530).",
+  "heat": {
+    "levels": ["No Spice / Not Hot", "Lite Mild", "Mild", "Medium", "Hot", "Extra Hot", "Reaper"],
+    "low": ["No Spice / Not Hot", "Lite Mild"],
+    "default": "Medium",
+    "defaultWhy": "Middle of Dave's 7 levels; no source names a most-ordered level, so it is only the starting pick."
+  },
+  "fries": "French Fries",
+  "units": {
+    "tender": { "name": "Single Tender", "category": "Sliders & Tenders", "site": "Single Tender", "rows": ["Single Tender (no sides), Not Hot & Lite Mild Spice", "Single Tender (no sides), Mild-Reaper Spice"] },
+    "slider": { "name": "Single Slider", "category": "Sliders & Tenders", "site": "Single Slider", "rows": ["Single Slider (no sides), Not Hot & Lite Mild Spice", "Single Slider (no sides), Mild-Reaper Spice"] },
+    "comboTender": { "name": "Combo Tender", "hidden": true, "half": ["Dave's #1, Not Hot & Lite Mild Spice", "Dave's #1, Mild-Reaper Spice"], "why": "Half of Dave's #1 (2 tenders w/ fries) less the fries. A tender in a 2-piece combo comes to about 95 cal less than a Single Tender, so the combo rows are used, not 2 singles." },
+    "comboSlider": { "name": "Combo Slider", "hidden": true, "half": ["Dave's #2, Not Hot & Lite Mild Spice", "Dave's #2, Mild-Reaper Spice"], "why": "Half of Dave's #2 (2 sliders w/ fries) less the fries; about 90 cal under a Single Slider." },
+    "cauliSlider": { "name": "Single Cauli Slider", "category": "NOT Chicken (Cauli)", "site": "Single Cauli Slider", "rows": ["Single Not Chicken Slider (no sides), Not Hot & Lite Mild Spice", "Single Not Chicken Slider (no sides), Mild-Reaper Spice"] },
+    "cauliTender": { "name": "Single Cauli Tender", "category": "NOT Chicken (Cauli)", "site": "Single Cauli Tender", "minusFries": ["Dave's Not Chicken #5, Not Hot & Lite Mild Spice", "Dave's Not Chicken #5, Mild-Reaper Spice"], "why": "The guide has no single cauli tender row; NOT Chicken #5 is 1 cauli tender with fries (the chicken #5 less fries equals the Single Tender row exactly), so it is #5 less the fries." },
+    "cauliComboTender": { "name": "Combo Cauli Tender", "hidden": true, "half": ["Dave's Not Chicken #1, Not Hot & Lite Mild Spice", "Dave's Not Chicken #1, Mild-Reaper Spice"], "why": "Half of NOT Chicken #1 less the fries." },
+    "cauliComboSlider": { "name": "Combo Cauli Slider", "hidden": true, "half": ["Dave's Not Chicken #2, Not Hot & Lite Mild Spice", "Dave's Not Chicken #2, Mild-Reaper Spice"], "why": "Half of NOT Chicken #2 less the fries." },
+    "bites": { "name": "10pc. Dave's Bites", "category": "Dave's Bites & Top Loaded", "site": "10pc. Dave's Bites", "rows": ["Dave's Bites 10 pc, Not Hot & Lite Mild Spice", "Dave's Bites 10 pc, Mild-Reaper Spice"] },
+    "cauliBites": { "name": "10 pc. Cauli Tender Bites", "category": "NOT Chicken (Cauli)", "site": "10 pc. Cauli Tender Bites", "rows": ["Not Chicken Bites (no sides), Not Hot & Lite Mild Spice", "Not Chicken Bites (no sides), Mild-Reaper Spice"] },
+    "bitesBox": { "name": "Hot Box - Dave's Bites", "category": "Feed a Crowd", "site": "Hot Box - Dave's Bites", "rows": ["Dave's Bites Hot Box (40 pc), Not Hot & Lite Mild Spice", "Dave's Bites Hot Box (40 pc), Mild-Reaper Spice"] },
+    "mozz1": { "name": "Dave's Hot Mozz 1 Piece", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz 1 Piece", "rows": ["Dave's Hot Mozz 1 Piece - Not Hot & Lite Mild", "Dave's Hot Mozz 1 Piece - Mild-Reaper"] },
+    "mozz3": { "name": "Dave's Hot Mozz 3 Piece", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz 3 Piece", "rows": ["Dave's Hot Mozz 3 Piece - Not Hot & Lite Mild", "Dave's Hot Mozz 3 Piece - Mild-Reaper"] },
+    "mozz5": { "name": "Dave's Hot Mozz 5 Piece", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz 5 Piece", "rows": ["Dave's Hot Mozz 5 Piece - Not Hot & Lite Mild", "Dave's Hot Mozz 5 Piece - Mild-Reaper"] },
+    "mozz3meal": { "name": "Dave's Hot Mozz 3 Piece Meal", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz 3 Piece Meal", "rows": ["Dave's Hot Mozz 3 Piece Meal - Not Hot & Lite Mild", "Dave's Hot Mozz 3 Piece Meal - Mild-Reaper"] },
+    "mozz5meal": { "name": "Dave's Hot Mozz 5 Piece Meal", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz 5 Piece Meal", "rows": ["Dave's Hot Mozz 5 Piece Meal - Not Hot & Lite Mild", "Dave's Hot Mozz 5 Piece Meal - Mild-Reaper"] },
+    "mozzSlider": { "name": "Dave's Hot Mozz Slider", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz Slider", "rows": ["Dave's Hot Mozz Slider - Not Hot & Lite Mild", "Dave's Hot Mozz Slider - Mild-Reaper"] },
+    "mozzSliderFries": { "name": "Dave's Hot Mozz Slider w/ Fries", "category": "Dave's Hot Mozz", "site": "Dave's Hot Mozz Slider w/ Fries", "rows": ["Dave's Hot Mozz Slider w/ Fries - Not Hot & Lite Mild", "Dave's Hot Mozz Slider w/ Fries - Mild-Reaper"] },
+    "mozzBox": { "name": "Dave's Hot Mozz Hot Box", "category": "Feed a Crowd", "site": "Dave's Hot Mozz Hot Box", "rows": ["Dave's Hot Mozz Hot Box - Not Hot & Lite Mild", "Dave's Hot Mozz Hot Box - Mild-Reaper"] }
+  },
+  "singles": [
+    { "name": "French Fries", "category": "Sides", "site": "Fries", "row": "French Fries" },
+    { "name": "Cheese Fries", "category": "Sides", "site": "Cheese Fries", "row": "Cheese Fries" },
+    { "name": "Mac & Cheese", "category": "Sides", "site": "Mac & Cheese", "row": "Mac & Cheese" },
+    { "name": "Kale Slaw", "category": "Sides", "site": "Kale Slaw", "row": "Kale Slaw" },
+    { "name": "Box of Fries", "category": "Feed a Crowd", "site": "Box of Fries", "times": ["French Fries", 3], "why": "18 oz of fries: 3 regular orders (170 g each is 510 g, 18 oz). The site prints 1320, 3 x 440." },
+    { "name": "Top Loaded Fries", "category": "Dave's Bites & Top Loaded", "versions": [["Small", "Top-Loaded Fries (Small)", "Small Top Loaded Fries"], ["Regular", "Top-Loaded Fries (Regular)", "Regular Top Loaded Fries"], ["Large", "Top-Loaded Fries (Large)", "Large Top Loaded Fries"]], "note": "The guide prints one panel per size, whatever the heat level of the bites on top." },
+    { "name": "Top-Loaded Spicy Buffalo Mac", "category": "Dave's Bites & Top Loaded", "versions": [["Small", "Top-Loaded Buffalo Mac (Small)", "Small Top-Loaded Spicy Buffalo Mac"], ["Regular", "Top-Loaded Buffalo Mac (Regular)", "Regular Top-Loaded Spicy Buffalo Mac"], ["Large", "Top-Loaded Buffalo Mac (Large)", "Large Top-Loaded Spicy Buffalo Mac"]], "note": "One panel per size, whatever the heat level of the bites." },
+    { "name": "Sliced Cheese", "category": "Sides", "site": "Sliced Cheese", "row": "Cheese Slice" },
+    { "name": "Side of Cheese Sauce", "category": "Sides", "site": "Side of Cheese Sauce", "row": "Cheese Sauce" },
+    { "name": "Cup of Pickles", "category": "Sides", "site": "Cup of Pickles", "siteOnly": true, "why": "Not in the guide; the site prints 25 cal for the half pint, so calories only." },
+    { "name": "Dave's Sauce Packet", "category": "Dipper Sauces", "site": "Dave's Sauce Packet", "row": "Dave's Sauce Packet - .80 oz" },
+    { "name": "Ranch Dipper", "category": "Dipper Sauces", "site": "Side of Ranch Dipper", "extra": "Daves Ranch Dipper", "row": "Ranch Dipper Cup - 1.5 oz" },
+    { "name": "Reaper Ranch Dipper", "category": "Dipper Sauces", "site": "Side of Reaper Ranch Dipper", "extra": "Reaper Ranch Dipper", "row": "Reaper Ranch Dipper Cup - 1.5 oz" },
+    { "name": "Dave's Sauce Dipper", "category": "Dipper Sauces", "site": "Side of Daves Sauce Dipper", "extra": "Daves Sauce Dipper", "row": "Dave's Sauce Dipper Cup - 1.5 oz" },
+    { "name": "Mike's Hot Honey Dipper", "category": "Dipper Sauces", "site": "Side of Mike's Hot Honey Dipper", "extra": "Hot Hot Honey Dipper", "row": "Mike's Hot Honey Sauce" },
+    { "name": "Spicy BBQ Dipper", "category": "Dipper Sauces", "site": "Side of Spicy BBQ Dipper", "extra": "Spicy BBQ Dipper", "row": "Spicy BBQ Sauce" },
+    { "name": "Spicy Buffalo Dipper", "category": "Dipper Sauces", "site": "Side of Spicy Buffalo Dipper", "extra": "Spicy Buffalo Dipper", "row": "Buffalo Sauce" },
+    { "name": "Large Ranch Dipper", "category": "Dipper Sauces", "site": "Large Side of Ranch", "extra": "Large Ranch Dipper", "row": "Large Side Ranch Cup - 4 oz" },
+    { "name": "Large Dave's Sauce", "category": "Dipper Sauces", "site": "Large Dave's Sauce", "extra": "Large Daves Sauce Dipper", "row": "Large Dave's Sauce Cup - 4 oz" },
+    { "name": "Ketchup Packet", "category": "Dipper Sauces", "row": "Ketchup Packet" }
+  ],
+  "siteAliases": { "Side of Dave's Sauce Dipper": "Dave's Sauce Dipper (listed again under Sides and Sauces)", "Large Ranch Dipper": "Large Side of Ranch (listed again under Sides and Sauces)" },
+  "sides": { "label": "Side", "default": "French Fries", "options": ["French Fries", "Cheese Fries", "Mac & Cheese", "Kale Slaw"], "why": "The site's swaps: Cheese Fries, Mac & Cheese or Kale Slaw for the fries (Fried Pickles too, which have no nutrition yet)." },
+  "dippers": ["Ranch Dipper", "Reaper Ranch Dipper", "Dave's Sauce Dipper", "Mike's Hot Honey Dipper", "Spicy BBQ Dipper", "Spicy Buffalo Dipper", "Large Ranch Dipper", "Large Dave's Sauce"],
+  "bundles": [
+    { "name": "Dave's #1: 2 Tenders w/ Fries", "site": "Dave's #1: 2 Tenders w/ Fries", "category": "Dave's Meals", "check": "Dave's #1", "pieces": [["First tender", "comboTender"], ["Second tender", "comboTender"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Dave's #2: 2 Sliders w/ Fries", "site": "Dave's #2: 2 Sliders w/ Fries", "category": "Dave's Meals", "check": "Dave's #2", "pieces": [["First slider", "comboSlider"], ["Second slider", "comboSlider"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Dave's #3: 1 Tender & 1 Slider w/ Fries", "site": "Dave's #3: 1 Tender & 1 Slider w/ Fries", "category": "Dave's Meals", "check": "Dave's #3", "pieces": [["Tender", "comboTender"], ["Slider", "comboSlider"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Dave's #4: 1 Slider with Fries", "site": "Dave's #4: 1 Slider with Fries", "category": "Dave's Meals", "check": "Dave's #4", "pieces": [["Slider", "slider"]], "side": true, "cheese": 1, "dippers": true },
+    { "name": "2 for $22 Bundle", "site": "***NEW*** 2 for $22 Bundle", "category": "Dave's Meals", "pieces": [["First slider", "slider"], ["Second slider", "slider"]], "fixed": [["Fries", "French Fries", 2]], "cheese": 2, "note": "2 sliders, 2 fries and 2 small soft drinks; Dave's doesn't publish its fountain drinks, so the drinks aren't counted." },
+    { "name": "10 pc. Dave's Bites w/ Fries", "site": "10 pc. Dave's Bites w/ Fries", "category": "Dave's Bites & Top Loaded", "check": "Dave's Bites 10 pc w/Fries", "pieces": [["Bites", "bites"]], "side": true, "dippers": true },
+    { "name": "Cauli Dave's #1: 2 Cauli Tenders w/ Fries", "site": "Cauli Daves #1: 2 Cauli Tenders with Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #1", "pieces": [["First tender", "cauliComboTender"], ["Second tender", "cauliComboTender"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Cauli Dave's #2: 2 Cauli Sliders w/ Fries", "site": "Cauli Dave's #2: 2 Cauli Sliders w/ Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #2", "pieces": [["First slider", "cauliComboSlider"], ["Second slider", "cauliComboSlider"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Cauli Dave's #3: 1 Cauli Tender & 1 Cauli Slider w/ Fries", "site": "Cauli Dave's #3: 1 Cauli Tender & 1 Cauli Slider w/ Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #3", "pieces": [["Tender", "cauliComboTender"], ["Slider", "cauliComboSlider"]], "side": true, "cheese": 2, "dippers": true },
+    { "name": "Cauli Dave's #4: 1 Cauli Slider w/ Fries", "site": "Cauli Daves #4: 1 Cauli Slider with Fries", "category": "NOT Chicken (Cauli)", "check": "Dave's Not Chicken #4", "pieces": [["Slider", "cauliSlider"]], "side": true, "cheese": 1, "dippers": true },
+    { "name": "10 pc. Cauli Tender Bites w/ Fries", "site": "10 pc. Cauli Tender Bites w/ Fries", "category": "NOT Chicken (Cauli)", "pieces": [["Bites", "cauliBites"]], "side": true, "dippers": true },
+    { "name": "Hot Box - Sliders", "site": "Hot Box - Sliders", "category": "Feed a Crowd", "halves": ["slider", 5], "cheese": 10, "estimated": "10 Single Sliders; the guide has no Hot Box row." },
+    { "name": "Hot Box - Tenders", "site": "Hot Box - Tenders", "category": "Feed a Crowd", "halves": ["tender", 5], "cheese": 10, "estimated": "10 Single Tenders (each with its bread, pickles and Dave's sauce); the guide has no Hot Box row." },
+    { "name": "Hot Box Roulette - Sliders", "site": "Hot Box Roulette- Sliders", "category": "Feed a Crowd", "fixedHeat": ["slider", [["Mild", 4], ["Medium", 5], ["Reaper", 1]]], "cheese": 10, "estimated": "10 Single Sliders (4 Mild, 5 Medium, 1 Reaper); the guide has no Hot Box row." },
+    { "name": "Hot Box Roulette - Tenders", "site": "Hot Box Roulette- Tenders", "category": "Feed a Crowd", "fixedHeat": ["tender", [["Mild", 4], ["Medium", 5], ["Reaper", 1]]], "cheese": 10, "estimated": "10 Single Tenders (4 Mild, 5 Medium, 1 Reaper); the guide has no Hot Box row." },
+    { "name": "Cauli Slider Hot Box", "site": "Cauli Slider Hot Box", "category": "Feed a Crowd", "halves": ["cauliSlider", 5], "cheese": 10, "estimated": "10 Single Cauli Sliders; the guide has no Hot Box row." }
+  ],
+  "bottles": [
+    { "name": "20 oz. Coke", "site": "20 oz. Coke", "label": "coca-cola-original", "container": "20oz-bottle" },
+    { "name": "20 oz. Diet Coke", "site": "20 oz. Diet Coke", "label": "diet-coke", "container": "20oz-bottle" },
+    { "name": "20 oz. Coke Zero", "site": "20 oz. Coke Zero", "label": "coca-cola-zero-sugar", "container": "20oz-bottle" },
+    { "name": "20 oz. Sprite", "site": "20 oz. Sprite", "label": "sprite", "container": "20oz-bottle" },
+    { "name": "20 oz. Dr Pepper", "site": "20 oz. Dr Pepper", "label": "dr-pepper", "container": "20oz-bottle" }
+  ],
+  "unusedRows": {
+    "Dave's #5, ": "Chicken #5 (1 tender with fries) isn't on the ordering site. It checks the tender: #5 less the fries equals the Single Tender row.",
+    "Dave's Not Chicken #5, ": "Used for the Single Cauli Tender (#5 less the fries).",
+    "Dave's #4, ": "Checks Dave's #4: Single Slider plus fries comes within 10 cal of this row.",
+    "Dave's #3, ": "Checks Dave's #3 (combo tender + combo slider + fries).",
+    "Dave's Not Chicken #3, ": "Checks Cauli #3.",
+    "Dave's Not Chicken #4, ": "Checks Cauli #4.",
+    "Dave's Bites 10 pc w/Fries, ": "Checks the Bites w/ Fries bundle.",
+    "Top-Loaded Fries, ": "An older one-size Top-Loaded Fries row; the site sells Small, Regular and Large, which have their own rows.",
+    "Dave's Hot Mozz 1 Piece No Sides - ": "The 1 Piece the site sells comes with a Dave's sauce packet (the 1 Piece row is this row plus the 150 cal packet).",
+    "Spice - ": "Per-piece seasoning for Hot Mozz; the Hot Mozz rows already carry each heat tier.",
+    "10 Saucy Bites w/": "Saucy Bites aren't on the ordering site.",
+    "Side Dave's Sauce Cup - 1.5 oz": "The 39 g side cup that comes with tenders, already inside the tender and combo rows; the site's add-on dipper is the 42 g Dipper Cup row.",
+    "Side Hot Hot Honey Sauce - 1.5 oz": "A 39 g side cup the site doesn't sell on its own; its Hot Honey dipper is the 42 g Mike's Hot Honey row.",
+    "Side Spicy BBQ Sauce - 1.5 oz": "39 g side cup not sold on its own; the dipper is the 42 g Spicy BBQ row.",
+    "Side Spicy Buffalo Sauce - 1.5 oz": "39 g side cup not sold on its own; the dipper is the 42 g Buffalo row."
+  },
+  "leftOut": [
+    "Dave's XL Slider, Mac Loaded Slider (alone and w/ Fries): new items, not in the guide; the site shows the Single Slider's 620-680 for both, which can't be right for two tenders or a mac topping",
+    "Fried Pickles (Regular, Side, and as a fries swap): new, not in the guide and no calories on the site",
+    "Dave's Mini Sliders, NOT Chicken Mini Sliders and both Mini Slider Hot Boxes: not in the guide; the site's 490-550 is the Single Tender's number",
+    "Spicy Buffalo Mac & Cheese: not in the guide; the site repeats plain Mac & Cheese's 290",
+    "Cauliflower Top Loaded Fries and Top-Loaded Spicy Buffalo Cauli Mac (3 sizes each), Cauli Bites Hot Box: no guide rows",
+    "Build Your Own Big Trio: its picks (2 pc Hot Mozz, 4 Mini Sliders, 6 pc Bites, Fried Pickles) have no guide rows",
+    "Large Cheese Sauce: no guide row; the site's 1530 is the large sauce cups' number",
+    "Sliced Bread, Potato Roll: no numbers anywhere",
+    "Fountain soft drinks (Small, Regular, Large), Bottled Water: Dave's prints no cup sizes or brands",
+    "Shakes, Top-Loaded Shakes and Slushers: not in the guide and no calories on the site",
+    "Removals (No Bread, No Sauce, No Pickles, No Slaw, No Bun) and to-go extras: not published"
+  ]
+}

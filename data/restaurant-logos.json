@@ -135,6 +135,15 @@
       "retrievedAt": "2026-12-10",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "daves-hot-chicken": {
+      "path": "/restaurants/daves-hot-chicken/brand/logo.svg",
+      "sourcePath": "/restaurants/daves-hot-chicken/brand/logo-source.png",
+      "sourceUrl": "https://daveshotchicken.com/_nuxt/icons/icon_512x512.e3ba84.png",
+      "sourceLocator": "daveshotchicken.com apple-touch-icon (512 x 512 PNG, the round Dave's Hot Chicken badge on red); the header logo is a white-only SVG that disappears on the white tile",
+      "retrievedAt": "2026-12-11",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

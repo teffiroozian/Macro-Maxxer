@@ -249,11 +249,11 @@ for (const r of records) {
   if (r.hidden) rec.sourceOnly = true;
   if (r.variants.length > 1 || r.fountain) {
     rec.variants = r.variants.map(v => { entries.push({ id: vid(r, v.label), kind: "variant", keys: [`${r.id}/variant:${norm(v.label)}`] });
-      return { id: vid(r, v.label), label: v.label, image: "/logo.svg", categories: [r.category], nutrition: panel(v.n), source: source([`${r.name} ${v.label}`], {}, nsOf(v)) }; });
+      return { id: vid(r, v.label), label: v.label, image: "/logo.svg", categories: [r.category], nutrition: panel(v.n), ...(v.estimated ? { nutritionEstimated: true, estimateNote: `Estimated: ${v.from.replace(/^calculated: /, "")}` } : {}), source: source([`${r.name} ${v.label}`], {}, nsOf(v)) }; });
     rec.defaultVariantId = vid(r, first.label);
   }
-  const est = r.variants.filter(v => v.estimated);
-  if (est.length) rec.estimate = { variantIds: est.map(v => vid(r, v.label)), note: "Scaled from Wingstop's own guide panel; Estimated." };
+  // The app shows "Estimated" from each version's own flag (an item-wide estimate rule is for edits, not versions).
+  if (!(r.variants.length > 1 || r.fountain) && first.estimated) Object.assign(rec, { nutritionEstimated: true, estimateNote: `Estimated: ${first.from.replace(/^calculated: /, "")}` });
   entries.push({ id: r.id, kind: "item", keys: [`src:${slug(r.name)}`, `name:${norm(r.category)}/${norm(r.name)}`] });
   menuRecords.push(rec);
   resultItems.push({ name: r.name, category: r.category, hidden: r.hidden || undefined,
