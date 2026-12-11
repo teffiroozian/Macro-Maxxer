@@ -763006,6 +763006,8 @@
                   "fiber": 4,
                   "sugars": 6
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Veggie Sticks Carrots\" x 2",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763057,6 +763059,8 @@
                   "fiber": 2,
                   "sugars": 1
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Veggie Sticks Celery\" x 2",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763090,14 +763094,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-veggie-sticks-carrots-and-celery",
-            "estimate": {
-              "variantIds": [
-                "wingstop-veggie-sticks-large-carrots-only",
-                "wingstop-veggie-sticks-large-celery-only"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-veggie-sticks-carrots-and-celery"
           },
           {
             "id": "wingstop-ranch",
@@ -763232,6 +763229,8 @@
                   "fiber": 0,
                   "sugars": 10.13
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Ranch Dip\" x 5.06 (to the site's 1620 cal)",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763265,13 +763264,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-ranch-regular",
-            "estimate": {
-              "variantIds": [
-                "wingstop-ranch-large"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-ranch-regular"
           },
           {
             "id": "wingstop-bleu-cheese",
@@ -763406,6 +763399,8 @@
                   "fiber": 0,
                   "sugars": 9.88
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Blue Cheese Dip\" x 4.94 (to the site's 1630 cal)",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763439,13 +763434,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-bleu-cheese-regular",
-            "estimate": {
-              "variantIds": [
-                "wingstop-bleu-cheese-large"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-bleu-cheese-regular"
           },
           {
             "id": "wingstop-honey-mustard",
@@ -763580,6 +763569,8 @@
                   "fiber": 0,
                   "sugars": 90
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Honey Mustard Dip\" x 5 (to the site's 1950 cal)",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763613,13 +763604,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-honey-mustard-regular",
-            "estimate": {
-              "variantIds": [
-                "wingstop-honey-mustard-large"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-honey-mustard-regular"
           },
           {
             "id": "wingstop-cheese-sauce",
@@ -763754,6 +763739,8 @@
                   "fiber": 0,
                   "sugars": 3.83
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide row \"Sides/Cheddar Cheese Sauce Dip\" x 1.92 (to the site's 230 cal)",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -763787,13 +763774,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-cheese-sauce-regular",
-            "estimate": {
-              "variantIds": [
-                "wingstop-cheese-sauce-medium"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-cheese-sauce-regular"
           },
           {
             "id": "wingstop-triple-chocolate-chunk-brownie",
@@ -764004,6 +763985,8 @@
                   "fiber": 0.81,
                   "sugars": 10.56
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Hot Honey Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 320 cal) x 0.81 to the site's 260 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764055,6 +764038,8 @@
                   "fiber": 0,
                   "sugars": 1
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Atomic\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 40 cal) x 1 to the site's 40 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764106,6 +764091,8 @@
                   "fiber": 0,
                   "sugars": 24
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Mango Habanero\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 130 cal) x 0.92 to the site's 120 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764157,6 +764144,8 @@
                   "fiber": 0,
                   "sugars": 0.67
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Cajun\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 30 cal) x 0.67 to the site's 20 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764208,6 +764197,8 @@
                   "fiber": 0,
                   "sugars": 0
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Original Hot\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 20 cal) x 1 to the site's 20 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764259,6 +764250,8 @@
                   "fiber": 0,
                   "sugars": 22
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Spicy Korean Q\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 110 cal) x 1 to the site's 110 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764310,6 +764303,8 @@
                   "fiber": 0,
                   "sugars": 0
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Louisiana Rub\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 180 cal) x 1.28 to the site's 230 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764361,6 +764356,8 @@
                   "fiber": 0,
                   "sugars": 0
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Mild\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 260 cal) x 1 to the site's 260 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764412,6 +764409,8 @@
                   "fiber": 0,
                   "sugars": 26
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Hickory Smoked BBQ\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 120 cal) x 1 to the site's 120 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764463,6 +764462,8 @@
                   "fiber": 0,
                   "sugars": 0
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Lemon Pepper\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 240 cal) x 1 to the site's 240 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764514,6 +764515,8 @@
                   "fiber": 0,
                   "sugars": 0.86
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Garlic Parmesan\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 280 cal) x 0.86 to the site's 240 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764565,6 +764568,8 @@
                   "fiber": 0,
                   "sugars": 20
                 },
+                "nutritionEstimated": true,
+                "estimateNote": "Estimated: guide \"Chicken Sandwich/Hawaiian\" minus \"Chicken Sandwich/Plain\" (the sauce on the sandwich, 100 cal) x 1 to the site's 100 cal",
                 "source": {
                   "menu": {
                     "tags": [],
@@ -764598,24 +764603,7 @@
                 }
               }
             ],
-            "defaultVariantId": "wingstop-side-of-flavor-hot-honey-rub",
-            "estimate": {
-              "variantIds": [
-                "wingstop-side-of-flavor-hot-honey-rub",
-                "wingstop-side-of-flavor-atomic",
-                "wingstop-side-of-flavor-mango-habanero",
-                "wingstop-side-of-flavor-cajun",
-                "wingstop-side-of-flavor-original-hot",
-                "wingstop-side-of-flavor-spicy-korean-q",
-                "wingstop-side-of-flavor-louisiana-rub",
-                "wingstop-side-of-flavor-mild",
-                "wingstop-side-of-flavor-hickory-smoked-bbq",
-                "wingstop-side-of-flavor-lemon-pepper",
-                "wingstop-side-of-flavor-garlic-parmesan",
-                "wingstop-side-of-flavor-hawaiian"
-              ],
-              "note": "Scaled from Wingstop's own guide panel; Estimated."
-            }
+            "defaultVariantId": "wingstop-side-of-flavor-hot-honey-rub"
           },
           {
             "id": "wingstop-coke",

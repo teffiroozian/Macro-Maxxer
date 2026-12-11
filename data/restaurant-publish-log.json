@@ -111,6 +111,18 @@
           "items": 143
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-11T01:04:25.024Z",
+      "restaurants": [
+        {
+          "id": "wingstop",
+          "reviewSha256": "1d5ecc778658b6ba655a4a9d38115c85eedfe08d20fce8eb1c4e2344ebc29e32",
+          "menuSha256": "5d39c4a00da14c5cdbb76286bf2d7abc30df164b66c7cd3e030c850db6fa14ac",
+          "items": 143
+        }
+      ]
     }
   ]
 }

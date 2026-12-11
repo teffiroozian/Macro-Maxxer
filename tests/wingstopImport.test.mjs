@@ -59,7 +59,8 @@ test("a combo is wings + fries + Ranch, with the drink as an add-on", () => {
 
 test("Estimated large dips are flagged and the hidden pieces stay off the menu", () => {
   const ranch = byName("Ranch");
-  assert.ok(ranch.estimate?.variantIds?.includes(ranch.variants.find((v) => v.label === "Large").id));
+  assert.equal(ranch.variants.find((v) => v.label === "Large").nutritionEstimated, true);
+  assert.ok(!ranch.variants.find((v) => v.label === "Regular").nutritionEstimated);
   for (const n of ["Lemon Pepper Classic Wing", "No Dip", "Plain Chicken Sandwich"]) assert.equal(byName(n).sourceOnly, true, n);
 });
 
@@ -67,6 +68,6 @@ test("Side of Flavor has full Estimated panels and fountain Dr Pepper / Lemonade
   const side = byName("Side of Flavor"), lp = side.variants.find((v) => v.label === "Lemon Pepper");
   assert.equal(lp.nutrition.calories, 240);
   assert.equal(typeof lp.nutrition.protein, "number");
-  assert.ok(side.estimate?.variantIds?.includes(lp.id));
+  assert.equal(lp.nutritionEstimated, true);
   for (const n of ["Dr Pepper", "Minute Maid Lemonade"]) for (const v of byName(n).variants) assert.equal(v.nutrition.protein, 0, `${n} ${v.label}`);
 });
