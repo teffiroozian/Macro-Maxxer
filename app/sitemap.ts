@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE_URL },
     { url: `${SITE_URL}/privacy` },
     { url: `${SITE_URL}/terms` },
+    { url: `${SITE_URL}/support` },
     ...restaurantPages,
   ];
 }

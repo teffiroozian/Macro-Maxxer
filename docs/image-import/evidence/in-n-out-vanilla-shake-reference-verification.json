@@ -1,0 +1,69 @@
+{
+  "productId": "in-n-out-vanilla-shake",
+  "variant": "Standard vanilla, 15 fl oz",
+  "checkedOn": "2026-11-30",
+  "candidate": {
+    "path": "/restaurants/in-n-out/imported/35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a.webp",
+    "sha256": "35e60defb794c7901d9a740a91c44c2515347d019cefcc614ce617f070636f6a",
+    "generationEvidence": "docs/image-import/evidence/in-n-out-vanilla-shake-design-a.json",
+    "status": "packaging_correction_needs_review"
+  },
+  "observations": [
+    {
+      "role": "Official product and serving verification",
+      "sourceUrl": "https://www.in-n-out.com/menu/nutrition-info",
+      "sourceDate": null,
+      "checkedOn": "2026-11-30",
+      "supports": "Vanilla Shake identity and standard 15 fl oz serving. Packaging details are absent."
+    },
+    {
+      "role": "Official shake group image lead",
+      "sourceUrl": "https://www.in-n-out.com/menu",
+      "imageUrl": "https://www.in-n-out.com/Frontend-Assembly/Telerik.Sitefinity.Frontend/content/images/menu/drinks/shakes.png?package=INNOUT",
+      "sourceDate": null,
+      "checkedOn": "2026-11-30",
+      "supports": "Shake category only. No exact vanilla association. The generation run received HTML at the stored image URL.",
+      "usedForGeneration": false
+    },
+    {
+      "role": "Newer exact product, visual verification only",
+      "sourceUrl": "https://www.eatthis.com/fast-food-vanilla-milkshake-taste-test/",
+      "imageUrl": "https://www.eatthis.com/wp-content/uploads/sites/4/2024/05/In-N-Out-Vanilla-Shake.jpg?quality=82&strip=all&w=640",
+      "publishedOn": "2024-06-02",
+      "checkedOn": "2026-11-30",
+      "creator": "Caitlin White / Eat This, Not That!",
+      "imageSha256": "58d01bab106dff6c3c4be8ee1885c9a60ca9e2722436264d79cb97903a7b4e83",
+      "supports": "White tapered paper cup with dark green palm print and waves, low lid, white straw with a red stripe. The accompanying first-hand account describes pale yellow vanilla visible after opening.",
+      "rights": "Editorial photo. No commercial generation or republication grant established.",
+      "usedForGeneration": false
+    },
+    {
+      "role": "Newer exact product, visual verification only",
+      "sourceUrl": "https://www.lemon8-app.com/@adairtilghman/7570802383375090207?region=us",
+      "imageLocator": "Third image in carousel, labeled Vanilla Milkshake",
+      "imageUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/tos-useast8-i-3931-tx2/ooA2aPNAIiR9RAA5GDXrAQPlBAcbXTlDlhEFi~tplv-tej9nj120t-share_card_us_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1796731200&x-signature=W0nsqcHZqMPxb%2BSxnNRROfJjaN4%3D",
+      "imageUrlMayExpire": true,
+      "postEditedOn": "2025-11-09",
+      "checkedOn": "2026-11-30",
+      "creator": "Adair (@adairtilghman)",
+      "imageSha256": "e5bcd050b495e98ebae239b1dd77ebd18ed51c402036fb261c0ff51f9f3b0787",
+      "supports": "A second first-hand vanilla order shows dark green palms and waves on a white tapered cup, a low snap lid, and a red-striped white straw. The overlay obscures some print.",
+      "rights": "Public first-hand photo. No commercial generation or republication grant established.",
+      "usedForGeneration": false
+    },
+    {
+      "role": "Historical generation input, packaging only",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:In-N-Out_drink_with_palm_trees.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/In-N-Out_drink_with_palm_trees.JPG",
+      "originalUploadOn": "2006-02-13",
+      "checkedOn": "2026-11-30",
+      "creator": "Johntex",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseRequirements": "Credit the creator, link the source and license, and indicate changes. Evaluate share-alike before distributing any adaptation.",
+      "supports": "Historical generic drink cup shape and red printing. The source does not identify a Vanilla Shake.",
+      "usedForGeneration": true
+    }
+  ],
+  "conclusion": "The staged red palm print and plain straw differ from both more recent exact-product observations. Dark green print, a red-striped white straw and a low lid are better supported for the standard serving. At available angles the fill is mostly hidden. Exact current print placement, lid material and market-wide consistency remain unverified.",
+  "disposition": "Retain the existing candidate for comparison. Flag the packaging mismatch for correction before publication. The newer photos were inspected as evidence only and were not submitted to generation."
+}
