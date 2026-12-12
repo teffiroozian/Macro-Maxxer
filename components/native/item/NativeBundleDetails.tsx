@@ -114,7 +114,7 @@ function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; s
         })}
       </div>
       {selected ? (
-        <div className="flex flex-col gap-2 rounded-2xl bg-[#f8fafc] p-3 dark:bg-app-background">
+        <div className="flex flex-col gap-2 rounded-2xl bg-slate-50 p-3 dark:bg-app-background">
           <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">Group total · {quantity} {selected.item.name}</p>
           <NativeMacroLine macros={scaleMacros(toMacros(selected.nutrition), quantity)} />
         </div>
@@ -151,7 +151,7 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
             </button>
             {hasVersions && !picked ? <p className="pl-[68px] text-xs text-slate-500 dark:text-slate-400">{group.map((o) => o.variantLabel).join(", ")}</p> : null}
             {hasVersions && picked ? (
-              <div className="rounded-2xl bg-[#f8fafc] px-2 pb-1.5 pt-3 dark:bg-app-background">
+              <div className="rounded-2xl bg-slate-50 px-2 pb-1.5 pt-3 dark:bg-app-background">
                 <table className="w-full border-collapse text-[12.5px] tabular-nums">
                   <thead>
                     <tr className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">
@@ -165,7 +165,7 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
                   <tbody>
                     {group.map((option) => {
                       const active = option.id === selectedId;
-                      const cell = `h-11 border-t border-[#eef2f6] px-1.5 text-right ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
+                      const cell = `h-11 border-t border-surface-well px-1.5 text-right ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
                       return (
                         <tr key={option.id} onClick={() => onSelect(option.id)} className="cursor-pointer">
                           <td className={`${cell} rounded-l-[10px] text-left text-slate-700 dark:text-slate-200`}>
@@ -248,7 +248,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   }));
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#eef2f6] dark:bg-app-background">
+    <div className="relative h-full w-full overflow-hidden bg-surface-well dark:bg-app-background">
       <NativeItemTopBar onBack={onBack} title={item.name} image={image} presentation={item.imagePresentation} condensed={topBar.condensed} />
       <div onScroll={topBar.onScroll} className="h-full overflow-y-auto overscroll-contain pb-[calc(200px+var(--safe-area-bottom))]">
         <NativeItemHero image={image} presentation={item.imagePresentation} title={item.name} subtitle={subtitle}
@@ -310,7 +310,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
         <MacroTotalRow result={anyPicked ? islandCoverage : { ...islandCoverage, totals: EMPTY }} muted={!anyPicked} />
         {!complete && anyPicked ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total so far</p> : quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900 dark:bg-surface-hover dark:text-slate-50">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 text-slate-900 dark:bg-surface-hover dark:text-slate-50">
             <button type="button" onClick={() => setQuantity((q) => Math.max(1, q - 1))} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>

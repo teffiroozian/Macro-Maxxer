@@ -111,7 +111,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
-          <div role="radiogroup" aria-label={`${title} size`} className={`flex gap-0.5 rounded-full bg-[#f1f5f9] p-[3px] dark:bg-surface-hover ${list ? "mt-2.5" : "mt-2"}`}>
+          <div role="radiogroup" aria-label={`${title} size`} className={`flex gap-0.5 rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover ${list ? "mt-2.5" : "mt-2"}`}>
             {sizes.map((size) => {
               const on = size.id === defaultVariant?.id;
               return (

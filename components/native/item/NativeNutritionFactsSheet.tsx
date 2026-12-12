@@ -61,13 +61,13 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
               <h2 className="font-heading text-2xl font-extrabold leading-none tracking-[-0.03em] text-slate-900">Nutrition Facts</h2>
               <p className="mt-2 truncate text-[12.5px] text-slate-500">{title}{subtitle ? ` · ${subtitle}` : ""}</p>
             </div>
-            <button ref={closeRef} type="button" onClick={onClose} aria-label="Close" className="relative flex size-8 shrink-0 items-center justify-center rounded-full bg-[#f1f5f9] before:absolute before:-inset-1.5 focus-ring">
+            <button ref={closeRef} type="button" onClick={onClose} aria-label="Close" className="relative flex size-8 shrink-0 items-center justify-center rounded-full bg-slate-100 before:absolute before:-inset-1.5 focus-ring">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2 2 8 8M10 2l-8 8" stroke="#475569" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
           {parts.length > 1 ? (
             <div role="tablist" aria-label="Show nutrition for" className="-mx-5 mt-4 overflow-x-auto px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-              <div className="flex w-max min-w-full gap-0.5 rounded-full bg-[#eef2f6] p-1">
+              <div className="flex w-max min-w-full gap-0.5 rounded-full bg-surface-well p-1">
                 {parts.map((x) => {
                   const on = x === part;
                   const Icon = x.icon;

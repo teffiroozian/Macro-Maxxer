@@ -56,6 +56,8 @@
     --surface-card: #ffffff;
     --surface-subtle: #f8fafc;
     --surface-hover: #f1f5f9;
+    /* Recessed wells and the restaurant page backdrop: one step darker than surface-hover. */
+    --surface-well: #eef2f6;
     --surface-inverse: #0f172a;
     /* 52% (darker than the original 40%) — needed enough separation from
        the page behind large surfaces like ItemRouteModal that the lighter
@@ -212,6 +214,7 @@
     --color-surface-card: var(--surface-card);
     --color-surface-subtle: var(--surface-subtle);
     --color-surface-hover: var(--surface-hover);
+    --color-surface-well: var(--surface-well);
     --color-surface-inverse: var(--surface-inverse);
     --color-overlay-scrim: var(--overlay-scrim);
     --color-hairline: var(--border-hairline);

@@ -26,7 +26,7 @@ const noneKind = (name: string) => (/^(no\b|none$)/i.test(name.trim()) ? (/meat|
 
 function RowArt({ name, image }: { name: string; image?: string }) {
   const none = noneKind(name);
-  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-[#f1f5f9] dark:bg-surface-hover"><NativeNoneArt kind={none} size={36} /></span>;
+  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-slate-100 dark:bg-surface-hover"><NativeNoneArt kind={none} size={36} /></span>;
   return <NativeImageWell src={image} className="size-12 shrink-0 rounded-[14px] p-1" />;
 }
 
@@ -51,7 +51,7 @@ const Chevron = () => (
 export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
   const t = row.target;
   const body = <RowBody row={row} />;
-  const border = first ? "" : "border-t border-[#f1f5f9]";
+  const border = first ? "" : "border-t border-slate-100";
   if (row.control.kind === "radio") {
     const onClick = () => {
       if (t.type === "ingredient") handlers.selectSingleIngredient(t.id, t.idsInTab);
@@ -167,7 +167,7 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
       <div role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title} className={`px-5 ${onIncluded ? "pt-2" : "pt-1"}`}>
         {onIncluded
           ? included.map((entry, index) => {
-            const border = index === 0 ? "" : "border-t border-[#f1f5f9]";
+            const border = index === 0 ? "" : "border-t border-slate-100";
             if (entry.kind === "fixed") {
               return (
                 <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>

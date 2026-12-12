@@ -407,7 +407,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
         {expanded ? (
           <ul aria-label="In your build" className="-mt-1 overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 400px))" }}>
             {rows.map((row) => (
-              <li key={row.path} className="border-t border-[#eef2f6] py-2.5 first:border-t-0">
+              <li key={row.path} className="border-t border-surface-well py-2.5 first:border-t-0">
                 <div className="flex gap-2.5">
                   <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
                   <span className="block min-w-0 flex-1">
@@ -437,10 +437,10 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
             ))}
           </ul>
         ) : null}
-        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
+        <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <div className="flex" aria-live="polite" aria-atomic="true">
           {MACRO_KEYS.map((key, index) => (
-            <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
+            <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-surface-well" : ""}`}>
               <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
               <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
             </div>
@@ -448,7 +448,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
         </div>
         {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] dark:bg-surface-hover">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>

@@ -78,12 +78,12 @@ export default function ChipotleBuildIsland({ build, onAdd, submitLabel = "Add t
           </div>
         )}
 
-        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
+        <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
         <MacroTotalRow result={islandCoverage} />
         {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
-          <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] dark:bg-surface-hover">
+          <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
@@ -106,7 +106,7 @@ function ReviewRow({ item, build }: { item: MenuItem; build: ChipotleBuild }) {
   const fixed = build.isLocked(id) || build.isShell(id);
   const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? Math.round(nutrition[key] as number) : NaN);
   return (
-    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
+    <li className="flex items-center gap-2.5 border-t border-surface-well py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14.5px] font-bold">{item.name}</span>

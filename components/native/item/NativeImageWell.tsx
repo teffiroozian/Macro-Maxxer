@@ -11,7 +11,7 @@ export default function NativeImageWell({ src, presentation, className }: { src?
       alt=""
       imagePresentation={presentation}
       fallbackClassName="object-contain"
-      containerClassName={`overflow-hidden bg-[#f1f5f9] ${className}`}
+      containerClassName={`overflow-hidden bg-slate-100 ${className}`}
     />
   );
 }

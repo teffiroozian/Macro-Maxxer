@@ -20,7 +20,7 @@ export default function NativeComboHero({ itemImage, sideImage, drinkImage, clas
     // eslint-disable-next-line @next/next/no-img-element
     src && isUsableImageSource(src) ? <img src={src} alt="" className="absolute aspect-square object-contain" style={box} /> : null;
   return (
-    <div className={`overflow-hidden bg-[#f1f5f9] dark:bg-surface-hover ${className}`}>
+    <div className={`overflow-hidden bg-slate-100 dark:bg-surface-hover ${className}`}>
       <div className="relative mx-auto aspect-square h-full">
         {layer(sideImage, LAYOUT.side)}
         {layer(drinkImage, LAYOUT.drink)}

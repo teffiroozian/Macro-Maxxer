@@ -11,7 +11,7 @@ export default function NativeFactsCard({ nutrition, onOpen }: { nutrition: Nutr
   return (
     <button type="button" aria-haspopup="dialog" onClick={onOpen} aria-label="Open the full nutrition label" className="flex w-full cursor-pointer flex-col gap-[18px] text-left active:opacity-80 focus-ring">
       {cells.length ? (
-        <span className="mx-5 flex self-stretch border-t border-[#f1f5f9] pt-[14px]">
+        <span className="mx-5 flex self-stretch border-t border-slate-100 pt-[14px]">
           {cells.map((cell, index) => (
             <span key={cell.label} className={`flex flex-1 flex-col items-center gap-[6px] px-2 ${index ? "border-l border-[#e9edf2]" : ""}`}>
               <span className="font-heading text-[15px] font-bold leading-none tabular-nums text-slate-900 dark:text-slate-50">{Math.round(cell.value).toLocaleString("en-US")}{cell.unit}</span>

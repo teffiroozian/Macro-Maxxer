@@ -22,7 +22,7 @@ export default function NativeCustomizePage({ open, title, groups, handlers, onC
     <div role="dialog" aria-modal="true" aria-label="Customize" aria-hidden={!open} inert={!open}
       className={`absolute inset-0 z-40 flex flex-col bg-white transition-transform duration-[400ms] ease-[cubic-bezier(.3,.9,.3,1)] motion-reduce:transition-none dark:bg-surface-card ${open ? "translate-x-0" : "pointer-events-none translate-x-full"}`}>
       <div className="flex shrink-0 items-center gap-3 px-4 pb-3 pt-[calc(var(--safe-area-top)+8px)]">
-        <button type="button" onClick={onClose} aria-label="Back" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#f1f5f9] text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
+        <button type="button" onClick={onClose} aria-label="Back" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
         <span className="min-w-0 flex-1">

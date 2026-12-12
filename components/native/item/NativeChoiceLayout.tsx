@@ -72,7 +72,7 @@ export function NativeDiffToggle({ on, onToggle }: { on: boolean; onToggle: () =
 }
 
 function Art({ entry, className }: { entry: ChoiceEntry; className: string }) {
-  if (entry.none) return <span className={`flex items-center justify-center bg-[#f1f5f9] dark:bg-surface-hover ${className}`}><NativeNoneArt kind={entry.none} /></span>;
+  if (entry.none) return <span className={`flex items-center justify-center bg-slate-100 dark:bg-surface-hover ${className}`}><NativeNoneArt kind={entry.none} /></span>;
   return <NativeImageWell src={entry.image} presentation={entry.presentation} className={className} />;
 }
 
@@ -131,7 +131,7 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
             <button key={entry.id} type="button" role="radio" aria-checked={isSelected} onClick={() => pick(entry.id)}
               className={`flex w-full items-center gap-3 rounded-[18px] bg-white text-left dark:bg-surface-card ${entry.none ? "min-h-[52px] px-[10px] py-2" : "min-h-16 p-[10px]"} ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
               {entry.none
-                ? <span className="flex size-10 flex-none items-center justify-center rounded-xl bg-[#f1f5f9] dark:bg-surface-hover"><NativeNoneArt kind={entry.none} size={32} /></span>
+                ? <span className="flex size-10 flex-none items-center justify-center rounded-xl bg-slate-100 dark:bg-surface-hover"><NativeNoneArt kind={entry.none} size={32} /></span>
                 : <Art entry={entry} className="size-14 flex-none rounded-xl p-1.5" />}
               {entry.none ? (
                 <span className="flex-1 font-heading text-[13px] font-bold text-slate-900 dark:text-slate-50">{entry.label}</span>
