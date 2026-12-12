@@ -47,7 +47,7 @@ test("High Protein Taco card renders clean values without mutating generated nut
     }),
   );
 
-  assert.match(markup, new RegExp(`>${formatMacroDisplayNumber(taco.nutrition.calories)}<`));
+  assert.match(markup, new RegExp(`>${formatMacroDisplayNumber(taco.nutrition.calories, "calories")}<`));
   assert.match(markup, new RegExp(`>${formatMacroDisplayNumber(taco.nutrition.protein)}g<`));
   assert.match(markup, new RegExp(`>${formatMacroDisplayNumber(taco.nutrition.carbs)}g<`));
   assert.match(markup, new RegExp(`>${formatMacroDisplayNumber(taco.nutrition.totalFat)}g<`));

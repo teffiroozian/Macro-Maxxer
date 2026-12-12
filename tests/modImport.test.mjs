@@ -69,7 +69,7 @@ test("signature pizzas: parts add up where MOD's printed total agrees, the print
 
 test("salads use MOD's whole-salad numbers; the Kids Meal defaults to a small The MOD and milk", () => {
   const c = byName("Caesar");
-  assert.deepEqual([c.nutrition.calories, c.nutrition.protein, c.nutrition.carbs, c.nutrition.totalFat], [428, 26, 28, 52]);
+  assert.deepEqual([c.nutrition.calories, c.nutrition.protein, c.nutrition.carbs, c.nutrition.totalFat], [660, 26, 28, 52]);
   const slots = resolveBundleSlots(menu.items.find((i) => i.bundle).bundle, menu.items);
   assert.equal(Math.round(bundleTotal(slots, defaultBundleSelection(slots)).calories), 352);
 });

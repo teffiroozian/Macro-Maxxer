@@ -1,5 +1,6 @@
 import type { ItemVariant, MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
+import { formatCalorieNumber } from "@/lib/calorieRounding";
 
 export type CoreNutritionKey = "calories" | "protein" | "carbs" | "totalFat";
 type OptionalNutritionKey = Exclude<keyof Nutrition, CoreNutritionKey>;
@@ -327,8 +328,7 @@ export function describeNutritionCoverage(result: NutritionCoverageTotals) {
 // "42g+" for a known minimum, "—" when nothing is listed.
 export function formatCoveredMacro(key: CoreNutritionKey, value: number, coverage: MacroCoverage = "complete") {
   if (coverage === "none" || !Number.isFinite(value)) return "—";
-  const rounded = Math.round(value);
-  const text = key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  const text = key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
   return coverage === "partial" ? `${text}+` : text;
 }
 

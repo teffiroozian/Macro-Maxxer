@@ -1,0 +1,35 @@
+# Overriding a restaurant's published nutrition
+
+Agreed with Tef on 2026-12-11. The default rule stays strict: the app shows the restaurant's own current numbers. This is the one exception.
+
+## When an override is allowed
+
+Only when the restaurant's own published data contradicts itself, for example:
+
+- The calories don't match the protein, carbs and fat printed beside them (4P + 4C + 9F is off by more than 20%).
+- A smaller size has more calories than a bigger size of the same item.
+- Two of the restaurant's own current sources disagree, and only one of them is internally consistent.
+
+An override never replaces a number just because it looks high or low, and never uses third-party data.
+
+## What the replacement can be
+
+Only another first-party number from the same restaurant whose calories and macros agree with each other. That can be an older official panel (an Internet Archive copy of the restaurant's own page counts) or another of its own current sources. Sizes that depend on it are rescaled from it.
+
+## Manual review and approval (required)
+
+1. The import flags the conflict and does not change anything on its own.
+2. The review lists the item, the conflicting numbers and their sources, and the proposed replacement with its source.
+3. Tef approves each override. Record who approved it and the date in the restaurant's import config, next to the override.
+4. The overridden values are marked Estimated in the app, with a note saying why.
+5. Drop the override once the restaurant publishes consistent numbers.
+
+## Overrides so far
+
+| Restaurant | Item | Restaurant's number | Override | Approved |
+|---|---|---|---|---|
+| MOD Pizza | Caesar, Regular | 428 cal (its macros add up to 684) | 660 cal, MOD's 2025 panel | Tef, 2026-12-11 |
+| MOD Pizza | Italian Chop, Regular | 375 cal (its macros add up to 496) | 470 cal, MOD's 2025 panel | Tef, 2026-12-11 |
+| MOD Pizza | Garden, Regular | 125 cal (its macros add up to 172) | 170 cal, MOD's 2025 panel | Tef, 2026-12-11 |
+
+The Large sizes of all three salads and the Small Italian Chop are rescaled from these. The engine change is in `data/restaurants/staging/mod/import.config.json` (`salads.list.<salad>."Regular (entrée)".estimated`) on the data branch.

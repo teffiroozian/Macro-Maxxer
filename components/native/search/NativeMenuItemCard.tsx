@@ -5,6 +5,7 @@ import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import { nativeResultPresentation } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
 import type { NativeMenuLayout } from "./NativeLayoutToggle";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const MACROS = [["calories", "Calories", "calories"], ["protein", "Protein", "protein"], ["carbs", "Carbs", "carbs"], ["totalFat", "Fat", "fat"]] as const;
 
@@ -20,7 +21,7 @@ export default function NativeMenuItemCard({ result, layout, note = "", onSelect
   const list = layout === "list";
   const value = (key: typeof MACROS[number][0]) => {
     const number = view.nutrition?.[key];
-    return view.missing.includes(key) || typeof number !== "number" || !Number.isFinite(number) ? null : Math.round(number);
+    return view.missing.includes(key) || typeof number !== "number" || !Number.isFinite(number) ? null : key === "calories" ? roundCalories(number) : Math.round(number);
   };
   const macroName = MACROS.map(([key]) => `${value(key) ?? "unknown"} ${key === "calories" ? "calories" : `grams ${key === "totalFat" ? "fat" : key}`}`).join(", ");
   const noteLine = <span className="shrink-0 whitespace-nowrap text-[13px] font-semibold text-accent-strong">{note}</span>;

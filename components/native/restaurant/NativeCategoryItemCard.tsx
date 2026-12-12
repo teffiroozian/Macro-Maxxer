@@ -8,6 +8,7 @@ import { buildStandardCartItemPayload } from "@/lib/cart/standardItemConfigurati
 import { getProteinPer100Calories, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import NativeMacroRow from "./NativeMacroRow";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export default function NativeCategoryItemCard({ restaurantId, item }: { restaurantId: string; item: MenuItem }) {
   const { openPreview } = useGlobalItemPreview();
@@ -33,7 +34,7 @@ export default function NativeCategoryItemCard({ restaurantId, item }: { restaur
   };
 
   const open = () => void openPreview(restaurantId, item);
-  const label = `${item.name}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
+  const label = `${item.name}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const press = "block w-full text-left transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring";
 
   return (
