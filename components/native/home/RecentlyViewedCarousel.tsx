@@ -8,6 +8,7 @@ import type { SearchIndexEntry } from "@/lib/search/searchIndex";
 import { resolveHistoryEntry, hasCompleteDefaultNutrition } from "./historyPresentation";
 import HistoryItemLink from "./HistoryItemLink";
 import HomeSectionTitle from "./HomeSectionTitle";
+import { roundCalories } from "@/lib/calorieRounding";
 export default function RecentlyViewedCarousel({ entries, index }: {
     entries: HistoryEntry[];
     index: SearchIndexEntry[];
@@ -36,7 +37,7 @@ export default function RecentlyViewedCarousel({ entries, index }: {
         <div className="mt-3 grid grid-cols-2 gap-x-2 gap-y-2.5 rounded-[14px] bg-slate-50 p-2.5 dark:bg-app-background">{macros.map(([key, label]) => <div key={key}>
             <div className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400">
             <span className={`size-[5px] rounded-full ${macroColorTokens[key].segmentClassName}`}/>{label}</div>
-            <p className={`mt-[3px] font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{Math.round(item.nutrition[key] ?? 0).toLocaleString("en-US")}{key === "calories" ? "" : "g"}</p>
+            <p className={`mt-[3px] font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{(key === "calories" ? roundCalories(item.nutrition[key] ?? 0) : Math.round(item.nutrition[key] ?? 0)).toLocaleString("en-US")}{key === "calories" ? "" : "g"}</p>
             </div>)}</div>
         </HistoryItemLink>)}</div>
     </section>;

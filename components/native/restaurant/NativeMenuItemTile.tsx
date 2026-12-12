@@ -3,7 +3,7 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { formatScore, getProteinScore } from "@/lib/native/fullMenu";
 import type { MenuItem } from "@/types/menu";
-import { bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
+import { bundleCalorieRangeText, bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
 import NativeMacroRow from "./NativeMacroRow";
 import { itemLabel } from "./NativeMenuItemRow";
 
@@ -32,7 +32,7 @@ export default function NativeMenuItemTile({ item, rank, onOpen, onAdd }: { item
           <span className="truncate text-sm font-bold text-slate-900 dark:text-slate-50">{item.name}</span>
           {score === undefined ? null : <span className="text-xs text-slate-500 dark:text-slate-400">{formatScore(score)}g protein / 100 cal</span>}
         </span>
-        <span className="mt-3 block border-t border-slate-100 px-1 pb-1 pt-3 dark:border-divider"><NativeMacroRow nutrition={nutrition} variant="grid" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
+        <span className="mt-3 block border-t border-slate-100 px-1 pb-1 pt-3 dark:border-divider"><NativeMacroRow nutrition={nutrition} variant="grid" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}{bundleCalorieRangeText(item) ? ` · ${bundleCalorieRangeText(item)}` : ""}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
       </button>
     </li>
   );

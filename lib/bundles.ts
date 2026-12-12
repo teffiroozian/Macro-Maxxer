@@ -1,6 +1,7 @@
 import type { BundleConfig, BundleSlot, MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import { roundCalories } from "@/lib/calorieRounding";
 
 // Selection per slot: item id -> count. Fixed slots are implied.
 export type BundleSelection = Record<string, Record<string, number>>;
@@ -21,12 +22,8 @@ const NUTRIENT_KEYS = ["calories", "protein", "carbs", "totalFat", "satFat", "tr
 
 const finite = (value: unknown): number | undefined => (typeof value === "number" && Number.isFinite(value) ? value : undefined);
 
-// FDA calorie rounding: under 5 -> 0, up to 50 -> nearest 5, above 50 -> nearest 10.
-export function roundCalories(value: number): number {
-  if (value < 5) return 0;
-  if (value <= 50) return Math.round(value / 5) * 5;
-  return Math.round(value / 10) * 10;
-}
+// FDA calorie rounding lives in lib/calorieRounding (shared with every calorie display).
+export { roundCalories };
 
 // "Chalupa Supreme - Chicken" -> "Chalupa Supreme" when the slot holds versions of that item.
 function slotTitle(slot: BundleSlot, byId: Map<string, MenuItem>): string {
@@ -149,6 +146,35 @@ export function bundlePickPrompt(item: MenuItem): string | null {
   const slot = item.bundle.slots.find((s) => s.kind === "mix" && slotPicked(empty, s.id) === 0) ?? item.bundle.slots.find((s) => s.kind === "choice" || s.kind === "group");
   const word = (slot?.label ?? "item").toLowerCase();
   return `Pick ${n} ${n === 1 ? word.replace(/s$/, "") : /s$/.test(word) ? word : `${word}s`}`;
+}
+
+// A bundle with no defaults has no single total; its card shows the restaurant-style range instead
+// ("0–1,120 cal" for four drinks). Built from the options' exact calories, so it is null when a slot that
+// must be filled has an option without them. Optional add-on slots don't count.
+export function bundleCalorieRange(item: MenuItem): { min: number; max: number } | null {
+  if (!item.bundle) return null;
+  let min = 0;
+  let max = 0;
+  for (const slot of item.bundle.slots) {
+    if (slot.kind === "addon") continue;
+    const values = slot.options.flatMap((option) => {
+      const byVariant = option.exactCaloriesByVariantId ? Object.values(option.exactCaloriesByVariantId) : [];
+      return byVariant.length ? byVariant : [option.exactCalories];
+    });
+    if (!values.length || values.some((value) => typeof value !== "number" || !Number.isFinite(value))) return null;
+    const units = slot.quantity ?? 1;
+    min += units * Math.min(...(values as number[]));
+    max += units * Math.max(...(values as number[]));
+  }
+  return { min: roundCalories(min), max: roundCalories(max) };
+}
+
+// "0–1,120 cal" (or "1,120 cal" when every pick is the same), "" when unknown.
+export function bundleCalorieRangeText(item: MenuItem): string {
+  const range = bundleCalorieRange(item);
+  if (!range) return "";
+  const fmt = (value: number) => value.toLocaleString("en-US");
+  return range.min === range.max ? `${fmt(range.max)} cal` : `${fmt(range.min)}–${fmt(range.max)} cal`;
 }
 
 export const UNKNOWN_NUTRITION = { calories: NaN, protein: NaN, carbs: NaN, totalFat: NaN };

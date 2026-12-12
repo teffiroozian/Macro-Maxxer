@@ -69,7 +69,7 @@ test("native menu cards retain default variant nutrition and expose missing fiel
   assert.deepEqual(presentation.missing,["totalFat"]);
   for(const layout of ["grid","list"]) {
     const html = renderToStaticMarkup(createElement(NativeMenuItemCard.default ?? NativeMenuItemCard,{result,layout,onSelect(){}}));
-    assert.match(html,/123 calories, 4 grams protein, 5 grams carbs, unknown grams fat/);
+    assert.match(html,/120 calories, 4 grams protein, 5 grams carbs, unknown grams fat/);
     assert.ok(html.includes("—"));
     assert.ok(!html.includes("0g"));
   }

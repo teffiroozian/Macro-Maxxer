@@ -6,7 +6,7 @@ import { getCartItemImagePresentation } from "@/lib/cart/cartItemLookup";
 import { formatCartItemName, summarizeItem } from "@/lib/cart/displayLabels";
 import { getCartItemCoreMacros } from "@/lib/cart/itemAccessors";
 import type { CartItem } from "@/types/cart";
-import { formatWhole } from "./cartPresentation";
+import { formatNutrient } from "./cartPresentation";
 
 const REVEAL = 140;
 const OPEN_THRESHOLD = 70;
@@ -99,7 +99,7 @@ export default function NativeCartItemCard({ cartItem, open, onOpenChange, isEdi
               {MACROS.map(([key, label]) => (
                 <div key={key} className="flex flex-col gap-1.5">
                   <span className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400"><span className={`size-[5px] rounded-full ${macroColorTokens[key].segmentClassName.split(" ")[0]}`} />{label}</span>
-                  <span className={`font-heading text-sm font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatWhole(core[key] * qty, key === "calories" ? "" : "g")}</span>
+                  <span className={`font-heading text-sm font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatNutrient(key, core[key] * qty, "g")}</span>
                 </div>
               ))}
             </div>

@@ -64,7 +64,7 @@ export default function EntreeSelectionHero({
             <div className="flex w-full flex-col rounded-3xl bg-slate-50 dark:bg-surface-subtle p-5 text-left">
               <div className="flex items-baseline justify-between gap-2 pb-4">
                 <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">Starts at</span>
-                <span className="text-sm font-semibold text-slate-600 dark:text-slate-300"><span className="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{base.nutrition ? formatMacroDisplayNumber(base.nutrition.calories) : "—"}</span> cal</span>
+                <span className="text-sm font-semibold text-slate-600 dark:text-slate-300"><span className="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{base.nutrition ? formatMacroDisplayNumber(base.nutrition.calories, "calories") : "—"}</span> cal</span>
               </div>
               <div className="grid grid-cols-3 gap-2 border-y border-slate-200 dark:border-divider py-4 text-left">
                 {([['protein', 'Protein'], ['carbs', 'Carbs'], ['totalFat', 'Fat']] as const).map(([key, label]) => (

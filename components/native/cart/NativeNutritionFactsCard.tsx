@@ -1,5 +1,5 @@
 import type { NutritionTotals } from "@/lib/cart/nutrition";
-import { formatWhole } from "./cartPresentation";
+import { formatNutrient, formatWhole } from "./cartPresentation";
 
 type Row = { label: string; value: number | undefined; unit: string; sub?: boolean };
 
@@ -20,7 +20,7 @@ export default function NativeNutritionFactsCard({ totals }: { totals: Nutrition
       <h3 className="mb-[14px] text-[22px] font-bold text-slate-900">Nutrition Facts</h3>
       <p className="text-xs font-medium text-slate-500">Amount per serving</p>
       <div className="mt-1 flex items-baseline justify-between text-xl font-bold text-slate-900">
-        <span>Calories</span><span className="tabular-nums">{formatWhole(totals.calories)}</span>
+        <span>Calories</span><span className="tabular-nums">{formatNutrient("calories", totals.calories)}</span>
       </div>
       <div className="my-3 h-[3px] bg-slate-900/80" />
       {rows.map((row) => (

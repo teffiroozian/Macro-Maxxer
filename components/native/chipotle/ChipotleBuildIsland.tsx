@@ -11,6 +11,7 @@ import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown
 import { CORE_NUTRITION_KEYS, getProteinPer100Calories, scaleCoverageTotals, sumNutritionWithCoverage } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import { nutritionOf, type ChipotleBuild } from "./useChipotleBuild";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const NOUNS: Record<string, string> = { bowl: "bowl", burrito: "burrito", quesadilla: "quesadilla", salad: "salad", "kids-meal": "kid's meal" };
 
@@ -104,7 +105,7 @@ function ReviewRow({ item, build }: { item: MenuItem; build: ChipotleBuild }) {
   const nutrition = nutritionOf(item);
   const control = build.portionControl(item);
   const fixed = build.isLocked(id) || build.isShell(id);
-  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? Math.round(nutrition[key] as number) : NaN);
+  const value = (key: "calories" | "protein" | "carbs" | "totalFat") => (Number.isFinite(nutrition[key]) ? (key === "calories" ? roundCalories(nutrition[key] as number) : Math.round(nutrition[key] as number)) : NaN);
   return (
     <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />

@@ -1,5 +1,6 @@
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import type { Nutrition } from "@/types/nutrition";
+import { formatCalorieNumber } from "@/lib/calorieRounding";
 
 type Variant = "standard" | "dense" | "grid";
 const STATS = [["calories", "Calories"], ["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] as const;
@@ -13,8 +14,7 @@ const styles: Record<Variant, { wrap: string; stat: string; value: string; label
 function format(key: (typeof STATS)[number][0], nutrition: Nutrition) {
   const value = nutrition[key];
   if (typeof value !== "number" || !Number.isFinite(value)) return "—";
-  const rounded = Math.round(value);
-  return key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  return key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
 }
 
 export default function NativeMacroRow({ nutrition, variant = "standard" }: { nutrition: Nutrition; variant?: Variant }) {

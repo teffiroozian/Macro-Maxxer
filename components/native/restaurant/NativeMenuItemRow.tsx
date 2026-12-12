@@ -3,15 +3,18 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { getProteinScore } from "@/lib/native/fullMenu";
 import type { MenuItem } from "@/types/menu";
-import { bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
+import { bundleCalorieRangeText, bundlePickPrompt, UNKNOWN_NUTRITION } from "@/lib/bundles";
 import NativeMacroRow from "./NativeMacroRow";
 import NativeProteinScorePill from "./NativeProteinScorePill";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const press = "transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring";
 
 export function itemLabel(rank: number, item: MenuItem) {
+  const prompt = bundlePickPrompt(item);
+  if (prompt) return `#${rank} ${item.name}, ${bundleCalorieRangeText(item).replace("–", " to ").replace(" cal", " calories") || "calories depend on your picks"}, ${prompt}`;
   const n = getDefaultMenuItemNutrition(item);
-  return `#${rank} ${item.name}, ${Math.round(n.calories ?? 0)} calories, ${Math.round(n.protein ?? 0)} grams protein`;
+  return `#${rank} ${item.name}, ${roundCalories(n.calories ?? 0)} calories, ${Math.round(n.protein ?? 0)} grams protein`;
 }
 
 export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item: MenuItem; rank: number; onOpen: () => void; onAdd: () => void }) {
@@ -31,7 +34,7 @@ export default function NativeMenuItemRow({ item, rank, onOpen, onAdd }: { item:
             {score === undefined ? null : <span className="mt-[3px]"><NativeProteinScorePill score={score} /></span>}
           </span>
         </span>
-        <span className="border-t border-slate-100 pt-3 dark:border-divider"><NativeMacroRow nutrition={nutrition} variant="standard" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
+        <span className="border-t border-slate-100 pt-3 dark:border-divider"><NativeMacroRow nutrition={nutrition} variant="standard" />{prompt ? <span className="mt-2 inline-flex min-h-8 items-center gap-1.5 self-start rounded-full bg-[#e5f2ec] px-3 text-[13px] font-bold text-accent-strong">{prompt}{bundleCalorieRangeText(item) ? ` · ${bundleCalorieRangeText(item)}` : ""}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></span> : null}</span>
       </button>
       <button type="button" onClick={prompt ? onOpen : onAdd} aria-label={`Add ${item.name}`} className="absolute right-[3px] top-[9px] flex size-11 items-center justify-center focus-ring">
         <span className="flex size-[34px] items-center justify-center rounded-full bg-accent-strong">

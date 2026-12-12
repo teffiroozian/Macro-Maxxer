@@ -13,6 +13,7 @@ import type { IngredientItem, MenuItem } from "@/types/menu";
 import ChipotleBuildIsland from "./ChipotleBuildIsland";
 import { nutritionOf, useChipotleBuild, type BuildEntree, type BuildSection, type ChipotleBuild } from "./useChipotleBuild";
 import { ingredientIcon } from "@/lib/foodIcons";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const BAR = 52;
 const TACO_COUNTS: ChipotleTacoCount[] = [1, 3];
@@ -240,7 +241,7 @@ function IngredientRow({ item, build }: { item: MenuItem; build: ChipotleBuild }
   const full = build.isFull(id);
   const control = build.portionControl(item);
   const nutrition = nutritionOf(item);
-  const calories = Math.round(nutrition.calories ?? 0);
+  const calories = roundCalories(nutrition.calories ?? 0);
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   return (
     <div className={`rounded-[22px] ${card} ${ring} ${full ? "opacity-[0.72] saturate-[0.6]" : ""}`}>

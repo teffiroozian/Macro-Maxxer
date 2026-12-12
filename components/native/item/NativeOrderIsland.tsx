@@ -4,6 +4,7 @@ import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import { scaleCoverageTotals, type NutritionCoverageTotals } from "@/lib/nutrition";
 import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros, type Macros } from "./nativeItemModel";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export const MAX_ORDER_QUANTITY = 9;
 
@@ -26,7 +27,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
           <MacroTotalRow result={scaleCoverageTotals(coverage, factor)} />
         </>
       ) : (
-      <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${Math.round(total.calories)} calories`}>
+      <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${roundCalories(total.calories)} calories`}>
         {MACRO_KEYS.map((key, index) => (
           <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
             <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
