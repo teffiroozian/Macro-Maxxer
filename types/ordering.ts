@@ -22,6 +22,8 @@ export type OrderingOption = {
   effect: { kind: "none" } | { kind: "add" | "included"; nutrition: Nutrition; sourceId?: string };
   itemId?: string;
   variantId?: string;
+  // Row picture where the restaurant has no ingredient photo (e.g. a shared food icon).
+  image?: string;
   role?: "side" | "drink" | "included-dessert" | "non-nutrition" | "ingredient";
   groups?: OrderingGroup[];
   // Give each selected copy its own child selections. Requires a finite max.

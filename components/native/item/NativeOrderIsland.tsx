@@ -29,7 +29,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       ) : (
       <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${roundCalories(total.calories)} calories`}>
         {MACRO_KEYS.map((key, index) => (
-          <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-[#eef2f6]" : ""}`}>
+          <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-surface-well" : ""}`}>
             <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
             <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
           </div>
@@ -43,11 +43,11 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       ) : null}
       <div className="flex gap-1.5">
         {portion ? (onRemove ? (
-          <button type="button" onClick={onRemove} aria-label="Remove from order" className="flex h-[52px] w-[52px] items-center justify-center rounded-[26px] bg-[#f1f5f9] text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
+          <button type="button" onClick={onRemove} aria-label="Remove from order" className="flex h-[52px] w-[52px] items-center justify-center rounded-[26px] bg-slate-100 text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
         ) : null) : (
-        <div className="flex h-[52px] items-center rounded-[26px] bg-[#f1f5f9] text-slate-900 dark:bg-surface-hover dark:text-slate-50">
+        <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 text-slate-900 dark:bg-surface-hover dark:text-slate-50">
           <button type="button" onClick={() => (removes ? onRemove!() : onQuantityChange(quantity - 1))} disabled={quantity <= 1 && !removes} aria-label={removes ? "Remove from order" : "Decrease quantity"} className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">
             {removes
               ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" /></svg>

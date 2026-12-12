@@ -22,7 +22,7 @@ function SizeControl({ option, selectedVariantId, onSelectVariant }: { option: M
   const variants = option.variants ?? [];
   if (variants.length < 2 || option.hideVariantSelector || option.disableVariantSelector) return null;
   return (
-    <div role="radiogroup" aria-label={`${option.name} size`} className="flex rounded-xl bg-[#f1f5f9] p-[3px] dark:bg-surface-hover">
+    <div role="radiogroup" aria-label={`${option.name} size`} className="flex rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
       {variants.map((variant) => {
         const selected = variant.id === selectedVariantId;
         return (

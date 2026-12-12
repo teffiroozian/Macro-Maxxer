@@ -71,7 +71,7 @@ export function NativeIngredientsGrid({ tiles, onOpenTab }: { tiles: IngredientT
 
 export function NativeEditButton({ onClick }: { onClick: () => void }) {
   return (
-    <button type="button" onClick={onClick} className="ml-auto flex h-8 items-center gap-1.5 rounded-full bg-[#f1f5f9] px-[13px] text-[13.5px] font-bold text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
+    <button type="button" onClick={onClick} className="ml-auto flex h-8 items-center gap-1.5 rounded-full bg-slate-100 px-[13px] text-[13.5px] font-bold text-slate-900 focus-ring dark:bg-surface-hover dark:text-slate-50">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" /></svg>
       Edit
     </button>
