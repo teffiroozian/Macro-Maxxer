@@ -79,7 +79,7 @@ import {
 import { diffChipotleBuildConfigurations } from "@/lib/restaurantBuilders/chipotle/buildDiff";
 import { SORT_OPTION_VALUES } from "@/lib/menuSections/sortOptions";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
-import { isBuildEntree } from "@/components/native/chipotle/useChipotleBuild";
+import { isBuildEntree } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
 import { slideForward } from "@/lib/native/pageTransition";
 import {
     resolveIngredientRelationshipNutrition,

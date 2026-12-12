@@ -11,7 +11,8 @@ const pathFor=(parent:string,id:string)=>`${parent}/${encodeURIComponent(id)}`;
 // No restaurant names, inferred doubles, or new nutrition panels are introduced.
 function splitModel(active:ActiveOrderingGroup):SplitModel|undefined {
   const branches=active.group.options;
-  if(branches.length!==2||active.group.min!==1||active.group.max!==1)return;
+  // Optional (min 0) groups can be left empty, e.g. a Chipotle bowl with no protein.
+  if(branches.length!==2||active.group.min>1||active.group.max!==1)return;
   const full=branches.find(option=>option.effect.kind==="none"&&option.groups?.length===1&&option.groups[0].min===1&&(option.groups[0].max===1||option.groups[0].max===2));
   const halves=branches.find(option=>option!==full&&option.effect.kind==="none"&&option.groups?.length===1&&option.groups[0].min===2&&option.groups[0].max===2);
   if(!full||!halves)return;
@@ -19,11 +20,18 @@ function splitModel(active:ActiveOrderingGroup):SplitModel|undefined {
   if(!fullGroup.options.length||fullGroup.options.length!==halfGroup.options.length)return;
   const agrees=fullGroup.options.every(option=>{
     const half=halfGroup.options.find(value=>value.id===option.id);
-    if(option.groups?.length||half?.groups?.length||(option.min??0)>0||(half?.min??0)>0||option.role!=="ingredient"||half?.role!=="ingredient"||option.effect.kind!=="add"||half.effect.kind!=="add")return false;
-    const standard=option.effect.nutrition,partial=half.effect.nutrition;
-    return (["calories","protein","carbs","totalFat"] as const).every(key=>Math.abs(standard[key]/2-partial[key])<1e-8);
+    if(half?.groups?.length||(option.min??0)>0||(half?.min??0)>0||option.role!=="ingredient"||half?.role!=="ingredient"||half.effect.kind!=="add")return false;
+    // A full serving is one published panel, or a portion choice (Light/Regular/Extra) whose Regular the half is half of.
+    const standard=standardServing(option),partial=half.effect.nutrition;
+    return Boolean(standard)&&(["calories","protein","carbs","totalFat"] as const).every(key=>Math.abs(standard![key]/2-partial[key])<1e-8);
   });
   if(agrees)return {source:active,full,halves,fullGroup,halfGroup};
+}
+function standardServing(option:OrderingOption){
+  if(!option.groups?.length)return option.effect.kind==="add"?option.effect.nutrition:undefined;
+  if(option.effect.kind!=="none"||option.groups.length!==1||option.groups[0].id!=="serving")return;
+  const regular=getBuilderPortionOptions(option.groups[0]).find(portion=>portion.label==="Regular");
+  return regular?.effect.kind==="add"?regular.effect.nutrition:undefined;
 }
 export function presentOrderingGroups(groups:ActiveOrderingGroup[]):BuilderOrderingGroup[]{
   return groups.map(active=>{
@@ -39,8 +47,10 @@ export function presentOrderingGroups(groups:ActiveOrderingGroup[]):BuilderOrder
         options:fullGroup.options.map(option=>{
           const sourceOption=selected.find(entry=>entry.option.id===option.id);
           const path=pathFor(pathFor(pathFor(active.path,full.id),fullGroup.id),option.id);
+          // A single full serving keeps its own portion choice (serving) live.
+          const own=sourceOption&&!halfSelected.length?sourceOption:undefined;
           return {option,path,sourcePath:sourceOption?.path??path,quantity:sourceOption?
-            (halfSelected.length?sourceOption.quantity/2:sourceOption.quantity===2?2:getSplitSelectionMultiplier("normal",1)):0,parentQuantity:1,children:[],instances:[]};
+            (halfSelected.length?sourceOption.quantity/2:sourceOption.quantity===2?2:getSplitSelectionMultiplier("normal",1)):0,parentQuantity:1,children:own?.children??[],instances:own?.instances??[]};
         })};
     }
     return {...active,options:active.options.map(entry=>({...entry,instances:entry.instances.map(instance=>({...instance,children:presentOrderingGroups(instance.children)})),children:presentOrderingGroups(entry.children)}))};
@@ -54,7 +64,7 @@ export function withDoublePortions(plan:OrderingPlan):OrderingPlan{
   const visit=(groups:OrderingGroup[]):OrderingGroup[]=>groups.map(group=>{
     const branches=group.options;
     // Mains and proteins only: a doubled base (greens, grains) is not a thing people order.
-    const full=branches.length===2&&group.min===1&&group.max===1&&/\b(mains?|proteins?)\b/i.test(`${group.id} ${group.label}`)?branches.find(option=>option.effect.kind==="none"&&option.groups?.length===1&&option.groups[0].min===1&&option.groups[0].max===1):undefined;
+    const full=branches.length===2&&group.min<=1&&group.max===1&&/\b(mains?|proteins?)\b/i.test(`${group.id} ${group.label}`)?branches.find(option=>option.effect.kind==="none"&&option.groups?.length===1&&option.groups[0].min===1&&option.groups[0].max===1):undefined;
     const halves=full&&branches.find(option=>option!==full&&option.groups?.length===1&&option.groups[0].min===2&&option.groups[0].max===2);
     if(full&&halves){
       const fullGroup=full.groups![0];
@@ -87,7 +97,8 @@ export function builderSelectionChanges(groups:BuilderOrderingGroup[],id:string,
   for(const active of groups){
     if(active.options.some(entry=>entry.path===id)){
       if(active.splitSelection)return splitSelectionChanges(active,id,selected);
-      const single=active.group.selectionMode==="single-component"||active.group.min===1&&active.group.max===1;
+      // A one-pick group swaps its pick, like a radio; optional ones can still be cleared.
+      const single=active.group.selectionMode==="single-component"||active.group.max===1;
       return single?Object.fromEntries(active.options.map(entry=>[entry.path,Number(selected&&entry.path===id)])):{[id]:Number(selected)};
     }
     for(const entry of active.options)for(const instance of entry.instances){
@@ -123,10 +134,11 @@ export function getStaticBuilderGroups(plan:OrderingPlan):BuilderOrderingGroup[]
 export function getBuilderPortionOptions(group:OrderingGroup):OrderingOption[]{
   const regular=group.options.find(option=>/^(regular|normal)$/i.test(option.label));
   if(!regular)return group.options.filter(option=>!/^side$/i.test(option.label));
-  const half=group.options.find(option=>/^half$/i.test(option.label))??group.options.find(option=>/^light$/i.test(option.label)&&
-    option.effect.kind!=="none"&&regular.effect.kind!=="none"&&Math.abs(option.effect.nutrition.calories*2-regular.effect.nutrition.calories)<1e-8);
+  const half=group.options.find(option=>/^half$/i.test(option.label));
+  // Where a restaurant offers Light but no Half (Chipotle), it keeps its own word.
+  const light=half?undefined:group.options.find(option=>/^light$/i.test(option.label));
   const extra=group.options.find(option=>/^(extra|double)$/i.test(option.label));
-  return [half&&{...half,label:"Half"},{...regular,label:"Regular"},extra&&{...extra,label:"Extra"}].filter((option):option is OrderingOption=>Boolean(option));
+  return [half&&{...half,label:"Half"},light&&{...light,label:"Light"},{...regular,label:"Regular"},extra&&{...extra,label:"Extra"}].filter((option):option is OrderingOption=>Boolean(option));
 }
 
 export function getBuilderPortionId(group:OrderingGroup,selectedId:string):string{
