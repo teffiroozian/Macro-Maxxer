@@ -1,4 +1,5 @@
 import { withRestaurantImages } from "@/lib/restaurantImages";
+import { dropAddOnVersions } from "./addOnVersions";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import type { RestaurantMenu } from "@/types/menu";
 import type { ImportedCatalogModule } from "./types";
@@ -48,7 +49,7 @@ const menus = new Map<string, RestaurantMenu>();
 const pending = new Map<string, Promise<RestaurantMenu | undefined>>();
 const listeners = new Set<() => void>();
 const ready = (id: string, menu: RestaurantMenu) => {
-  const shown = withRestaurantImages(menu, id);
+  const shown = withRestaurantImages(dropAddOnVersions(menu), id);
   menus.set(id, shown);
   return shown;
 };

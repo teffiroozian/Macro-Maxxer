@@ -32,7 +32,7 @@ test("Domino's opens in the staged preview with dominos.com's section order", as
   const restaurantMenu = createRestaurantMenu("dominos", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-07T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+  assert.deepEqual(groups.map((g) => g.title), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder));
 });
 
 test("65 items in 225 versions (6 drinks, 11 bottles); pizzas come in the 11 crust and size versions store #1100 sells", () => {

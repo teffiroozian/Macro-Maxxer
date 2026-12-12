@@ -38,7 +38,7 @@ test("MOD opens in the staged preview with its own section order; the live place
   const restaurantMenu = createRestaurantMenu("mod", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-08T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), menu.categoryOrder.map((c) => c.toLowerCase()));
+  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder).map((c) => c.toLowerCase()));
   const list = getAllRestaurants().filter((r) => r.id === "mod");
   assert.equal(list.length, 1, "one MOD");
   assert.ok(!list[0].isComingSoon && !/Staged Preview/.test(list[0].name), "the staged MOD, not the coming-soon placeholder");

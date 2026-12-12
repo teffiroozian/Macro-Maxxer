@@ -36,7 +36,7 @@ test("Subway opens in the staged preview with the store's section order; the liv
   const restaurantMenu = createRestaurantMenu("subway", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-07T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), menu.categoryOrder.map((c) => c.toLowerCase()));
+  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder).map((c) => c.toLowerCase()));
   const list = getAllRestaurants();
   const subway = list.filter((r) => r.id === "subway");
   assert.equal(subway.length, 1, "one Subway");

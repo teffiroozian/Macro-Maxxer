@@ -3,6 +3,7 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { RESTAURANT_MAIN_MENU_CATEGORIES, RESTAURANT_CATEGORY_PRESETS, DEFAULT_CATEGORY_PRESETS, type CategoryPresetId } from "@/data/restaurantControlPresets";
 import { countItemsByCategory } from "@/lib/menuSections/sorting";
 import { getRankedChildCategories } from "@/lib/menuSections/filtering";
+import { isDrinkCategory, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 
 export type { CategoryPresetId } from "@/data/restaurantControlPresets";
 export type CategoryPreset = { id: CategoryPresetId; label: string; ids: string[]; tags?: string[] };
@@ -12,11 +13,18 @@ export function getCategoryPresets(items: MenuItem[], restaurantId: string): Cat
   const buckets = getRankedChildCategories(items);
   const present = (ids: readonly string[]) => [...new Set(ids)].filter((id) => available.includes(id));
   const configured = present(RESTAURANT_MAIN_MENU_CATEGORIES[restaurantId] ?? []);
-  const main = configured.length ? configured : present([...buckets["main-entrees"], ...buckets.breakfast]).filter((id) => id !== "shareables");
+  // Without a configured list, the main menu is every entrée section, minus
+  // sections whose names say they are sides, drinks, sweets, meals or kids menus.
+  const entreeIds = present([...buckets["main-entrees"], ...buckets.breakfast]).filter((id) => id !== "shareables");
+  const named = entreeIds.filter(isMainCategory);
+  const main = configured.length ? configured : named.length ? named : entreeIds;
+  // Imported menus mark every item as a single serving, so their sides and
+  // drinks are found by section name too.
+  const byName = (keep: (id: string) => boolean, bucket: string[]) => (bucket.length ? present(bucket) : available.filter(keep));
   const sources = {
     main,
-    sides: present(buckets.sides),
-    drinks: present(buckets.drinks),
+    sides: byName((id) => isSideCategory(id) && !isDrinkCategory(id) && id !== "other", buckets.sides),
+    drinks: byName(isDrinkCategory, buckets.drinks),
     all: [...main, ...available.filter((id) => !main.includes(id))],
   };
   return (RESTAURANT_CATEGORY_PRESETS[restaurantId] ?? DEFAULT_CATEGORY_PRESETS).map((preset) => ({
