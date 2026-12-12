@@ -5,6 +5,7 @@ import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, ty
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
+import { isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
 import { readPreferences } from "@/lib/native/preferences";
 import { getOfficialRankingItems, selectRankingItems } from "@/lib/menuSections/ranking";
@@ -248,10 +249,9 @@ export type PickReason = "score" | "protein" | "breakfast" | "fiber" | "carbs" |
 export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string };
 
 const PICK_LIMIT = 4;
-const NON_ENTREE = /side|dip|drink|beverage|dessert|treat|bakery|kid|snack|sauce|dressing|extra|condiment|fries|shake|coffee|tea\b|lemonade/i;
 // Side-type sections (sides, drinks, treats, sauces, Other) versus mains.
-// Universal: the same words the Featured picks use to tell entrées apart.
-export const isSideSection = (id: string) => id === "other" || NON_ENTREE.test(id);
+// Universal: the same section names the main menu uses (lib/menuSections/sectionRoles.ts).
+export const isSideSection = isSideCategory;
 // Smart default per section: mains follow the menu's sort; side-type
 // sections follow it too, except a protein ranking, which they rank by
 // lowest calories instead (nobody wants the most-protein lemonade).
@@ -275,7 +275,7 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
   };
   const meals = rows.filter((item) => (n(item).protein ?? 0) >= MEAL_PROTEIN);
   // Main entrées only: no drinks, sides, dips, desserts or kids meals.
-  const entrees = rows.filter((item) => !NON_ENTREE.test(getPrimaryMenuCategory(item)) && !KIDS_ITEM.test(item.name ?? ""));
+  const entrees = rows.filter((item) => isMainCategory(getPrimaryMenuCategory(item)) && !KIDS_ITEM.test(item.name ?? ""));
   const picks: FeaturedPick[] = [];
   const unpicked = (items: MenuItem[]) => items.filter((item) => !picks.some((pick) => pick.item.id === item.id));
   // Every restaurant gets the same four slots, in this order: Best Protein

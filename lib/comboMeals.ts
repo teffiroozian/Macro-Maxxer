@@ -89,6 +89,15 @@ function resolveConfiguredItems(itemIds: string[] | undefined, menuItems: MenuIt
   });
 }
 
+// Combo sides and drinks start at Medium, the size a meal normally comes
+// with, whatever the side's own default or the cheapest size is. Without a
+// Medium: the meal's medium choice, then the item's own default, then the first size.
+function comboDefaultVariantId(variants: NonNullable<MenuItem["variants"]>, mealMedium: string | undefined, own: string | undefined) {
+  const byId = (id: string | undefined) => variants.find((variant) => variant.id === id);
+  const medium = variants.find((variant) => /^(medium|regular)\b/i.test(variant.label.trim()));
+  return (byId(mealMedium) ?? medium ?? byId(own) ?? variants[0])?.id;
+}
+
 function resolveChoiceGroupItems(group: ComboMealChoiceGroup | undefined, menuItems: MenuItem[] | undefined) {
   if (!group) return [];
   return group.options.flatMap((option) =>
@@ -101,13 +110,16 @@ function resolveChoiceGroupItems(group: ComboMealChoiceGroup | undefined, menuIt
         ...(option.fixedVariantId ? [option.fixedVariantId] : []),
         ...Object.values(option.variantIdByMealSize ?? {}).filter((id): id is string => Boolean(id)),
       ];
-      if (!configuredVariantIds.length) return comboOrdering ? { ...item, comboOrdering } : item;
+      if (!configuredVariantIds.length) {
+        const defaultVariantId = comboDefaultVariantId(item.variants ?? [], option.variantIdByMealSize?.medium, item.defaultVariantId);
+        return { ...item, ...(defaultVariantId ? { defaultVariantId } : {}), ...(comboOrdering ? { comboOrdering } : {}) };
+      }
       const allowedVariantIds = new Set(configuredVariantIds);
       const variants = item.variants?.filter((variant) => allowedVariantIds.has(variant.id)) ?? [];
       return {
         ...item,
         variants,
-        defaultVariantId: variants[0]?.id,
+        defaultVariantId: comboDefaultVariantId(variants, option.variantIdByMealSize?.medium, item.defaultVariantId),
         ...(comboOrdering ? { comboOrdering } : {}),
       };
     }),
