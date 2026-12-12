@@ -9,13 +9,13 @@ import {
   type CoreNutritionKey,
   type NutritionCoverageTotals,
 } from "@/lib/nutrition";
+import { formatCalorieNumber } from "@/lib/calorieRounding";
 
 const HEAD: Record<CoreNutritionKey, string> = { calories: "Cal", protein: "Protein", carbs: "Carbs", totalFat: "Fat" };
 
 function cell(key: CoreNutritionKey, value: number | undefined) {
   if (value === undefined || !Number.isFinite(value)) return "—";
-  const rounded = Math.round(value);
-  return key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  return key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
 }
 
 export function NutritionBreakdownTable({ result }: { result: NutritionCoverageTotals }) {

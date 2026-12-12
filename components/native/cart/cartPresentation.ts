@@ -1,4 +1,5 @@
 import type { CartItem } from "@/types/cart";
+import { formatCalorieNumber } from "@/lib/calorieRounding";
 
 export type GramSegments = { protein: number; carbs: number; totalFat: number };
 
@@ -25,6 +26,11 @@ export function groupByRestaurant(items: CartItem[]) {
 }
 
 export const itemCountLabel = (n: number) => `${n} ${n === 1 ? "item" : "items"}`;
+
+// Calories round the way a label prints them; grams to the whole number.
+export function formatNutrient(key: string, value: number | undefined, unit = "") {
+  return key === "calories" ? formatCalorieNumber(value) : formatWhole(value, unit);
+}
 
 export function formatWhole(value: number | undefined, unit = "") {
   if (typeof value !== "number" || !Number.isFinite(value)) return "—";

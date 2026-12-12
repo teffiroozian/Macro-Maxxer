@@ -6,6 +6,7 @@ import type { CoreMacros } from "@/types/nutrition";
 import { ExploreGrid } from "@/components/native/restaurant/RestaurantCategories";
 import RestaurantPanel from "@/components/native/restaurant/RestaurantPanel";
 import type { BuildEntree, ReadyMadeGroup } from "./useChipotleBuild";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export type BaseCard<Id extends string = BuildEntree> = { id: Id; label: string; image: string; startsAt: CoreMacros | null; includes: string; startsLabel?: string; note?: string };
 export type ReadyMadeCard<Id extends string = ReadyMadeGroup> = { id: Id; label: string; image: string; count: number; startsAt: CoreMacros | null };
@@ -29,7 +30,7 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
               <button
                 type="button"
                 onClick={() => onBuild(base.id)}
-                aria-label={`${base.label}${base.startsAt ? `, starts at ${Math.round(base.startsAt.calories)} calories` : ""}`}
+                aria-label={`${base.label}${base.startsAt ? `, starts at ${roundCalories(base.startsAt.calories)} calories` : ""}`}
                 className={`flex h-full w-full cursor-pointer flex-col rounded-[22px] px-2.5 pb-3 pt-2.5 text-left focus-ring ${card} ${pressable}`}
               >
                 <RestaurantItemImage src={base.image} alt="" containerClassName="flex h-[92px] w-full items-center justify-center" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
@@ -61,7 +62,7 @@ function StartsAt({ macros, label = "Starts at", note }: { macros: CoreMacros | 
         <>
           <span className="flex items-baseline justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400">
             {label}
-            <span className={`font-heading text-[17px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{Math.round(macros.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
+            <span className={`font-heading text-[17px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{roundCalories(macros.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
           </span>
           <span className="flex justify-between">
             <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.protein.valueClassName}`}>{g(macros.protein)}</span><span className={small}>Protein</span></span>

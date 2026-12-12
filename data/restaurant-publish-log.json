@@ -135,6 +135,18 @@
           "items": 78
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-12T01:52:42.673Z",
+      "restaurants": [
+        {
+          "id": "mod",
+          "reviewSha256": "9935aa17e596fcf9634d2c12ed0c600a9aa9d02c70ae5b59dbbceaf05231e56a",
+          "menuSha256": "b0ea510b2a6b4bc025f1a9cbb6537300aa14131fc6930b11d3e1be6465dfcd4e",
+          "items": 53
+        }
+      ]
     }
   ]
 }

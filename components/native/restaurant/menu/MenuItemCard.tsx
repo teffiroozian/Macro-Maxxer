@@ -9,6 +9,8 @@ import { getDefaultMenuItemNutrition, getProteinPer100Calories, resolveMenuItemV
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
+import { roundCalories } from "@/lib/calorieRounding";
+import { bundleCalorieRangeText, bundlePickPrompt } from "@/lib/bundles";
 
 export type MenuCardProps = {
   item: MenuItem;
@@ -34,6 +36,17 @@ function Title({ text, query }: { text: string; query?: string }) {
 }
 
 const step = "flex h-11 w-9 cursor-pointer items-center justify-center active:opacity-80 focus-ring";
+
+// A bundle with no default picks (Taco Bell's Drinks Party Pack) has no single total: the card shows the
+// restaurant-style range and what to pick, and + opens it to pick.
+function PickNote({ range, prompt, list }: { range: string; prompt: string; list: boolean }) {
+  return (
+    <span aria-hidden="true" className={`block ${list ? "mt-2" : "mt-2 text-center"}`}>
+      {range ? <span className="block font-heading text-sm font-bold leading-[18px] tracking-[-0.02em] tabular-nums text-slate-900 dark:text-slate-50">{range}</span> : null}
+      <span className="mt-0.5 block text-xs font-semibold leading-[15px] text-slate-500 dark:text-slate-400">{prompt}</span>
+    </span>
+  );
+}
 
 function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: string; quantity: number; onAdd: () => void; onRemove: () => void; raised: boolean }) {
   if (!quantity) {
@@ -66,9 +79,13 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
   const score = Number.isFinite(whole.protein) && Number.isFinite(whole.calories) ? getProteinPer100Calories(whole.protein as number, whole.calories as number) : undefined;
   const list = layout === "list";
-  const label = sliceOf
-    ? `${rank ? `Number ${rank}, ` : ""}${title}, per slice ${Math.round(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
-    : `${rank ? `Number ${rank}, ` : ""}${title}, ${Math.round(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
+  const prompt = bundlePickPrompt(item);
+  const range = prompt ? bundleCalorieRangeText(item) : "";
+  const label = prompt
+    ? `${rank ? `Number ${rank}, ` : ""}${title}, ${range ? range.replace("–", " to ").replace(" cal", " calories") : "calories depend on your picks"}, ${prompt}`
+    : sliceOf
+    ? `${rank ? `Number ${rank}, ` : ""}${title}, per slice ${roundCalories(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
+    : `${rank ? `Number ${rank}, ` : ""}${title}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const badge = rank ? <span className={`absolute flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-[13px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)] dark:bg-control ${list ? "-left-1.5 -top-1.5" : "left-[7px] top-[7px]"}`}>{rank}</span> : null;
   const photo = (
     <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "h-[104px] w-full"}`}>
@@ -95,14 +112,14 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {scoreLine}
             {sliceOf ? <span aria-hidden="true" className="mt-2 block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
-            <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-2"} />
+            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-2"} />}
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {scoreLine}
-            <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />
+            {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
             {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
           </span>
         )}
@@ -124,7 +141,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
           </div>
         </>
       ) : null}
-      <span className={`absolute ${list ? "right-2 top-[7px]" : "right-3 top-[66px]"}`}><AddControl title={title} quantity={quantity} onAdd={onAdd} onRemove={onRemove} raised={!list} /></span>
+      <span className={`absolute ${list ? "right-2 top-[7px]" : "right-3 top-[66px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
     </article>
   );
 }

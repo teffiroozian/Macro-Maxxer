@@ -75,7 +75,7 @@ export default function MenuItemResultRow({
   }, [isAddFeedbackVisible]);
 
   const macroSegments = [
-    { key: "calories", text: `${formatMacroDisplayNumber(nutrition.calories)} cal`, className: macroColorTokens.calories.compactValueClassName },
+    { key: "calories", text: `${formatMacroDisplayNumber(nutrition.calories, "calories")} cal`, className: macroColorTokens.calories.compactValueClassName },
     { key: "protein", text: `${formatMacroDisplayNumber(nutrition.protein)}g P`, className: macroColorTokens.protein.compactValueClassName },
     { key: "carbs", text: `${formatMacroDisplayNumber(nutrition.carbs)}g C`, className: macroColorTokens.carbs.compactValueClassName },
     { key: "totalFat", text: `${formatMacroDisplayNumber(nutrition.totalFat)}g F`, className: macroColorTokens.totalFat.compactValueClassName },

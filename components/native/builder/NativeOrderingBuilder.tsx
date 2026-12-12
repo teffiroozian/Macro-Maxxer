@@ -19,6 +19,7 @@ import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import type { OrderingOption, SavedOrdering } from "@/types/ordering";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const BAR = 52;
 const anchor = (id: string) => `order-section-${id.replace(/[^a-z0-9]+/gi, "-")}`;
@@ -303,7 +304,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   const portionId = chosen && serving ? getBuilderPortionId(serving.group, chosen.option.id) : undefined;
   const scoops = !serving && !split && (entry.option.max ?? 1) > 1 ? Math.min(entry.option.max ?? 1, 8) : 0;
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
-  const calories = nutrition ? Math.round(nutrition.calories) : undefined;
+  const calories = nutrition ? roundCalories(nutrition.calories) : undefined;
   return (
     <div className={`rounded-[22px] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
       <button

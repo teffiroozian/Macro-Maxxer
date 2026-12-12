@@ -2,6 +2,7 @@
 import NativeComboHero from "./NativeComboHero";
 import { usableImage } from "./NativeImageWell";
 import { CARD_RING, CARD_RING_SELECTED, Radio, ringTransition } from "./NativeSectionCard";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export default function NativeMealTypePicker({ comboType, onChange, itemImage, sideImage, drinkImage, entreeCalories, comboMinCalories, bowl = false }: {
   comboType: "just-item" | "combo-meal"; onChange: (next: "just-item" | "combo-meal") => void;
@@ -20,7 +21,7 @@ export default function NativeMealTypePicker({ comboType, onChange, itemImage, s
   const cal = (id: "just-item" | "combo-meal") => {
     const value = id === "just-item" ? entreeCalories : comboMinCalories;
     if (value === undefined || !Number.isFinite(value)) return "";
-    return `${Math.round(value).toLocaleString("en-US")}${id === "combo-meal" ? "+" : ""} cal`;
+    return `${roundCalories(value).toLocaleString("en-US")}${id === "combo-meal" ? "+" : ""} cal`;
   };
   return (
     <div role="radiogroup" aria-label="Order type" className="grid grid-cols-2 gap-[10px] px-5">

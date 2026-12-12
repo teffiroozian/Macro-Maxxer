@@ -1,4 +1,4 @@
-import { formatWhole } from "@/components/native/cart/cartPresentation";
+import { formatNutrient } from "@/components/native/cart/cartPresentation";
 import { card, muted } from "@/components/native/saved/savedStyles";
 import type { NutritionTotals } from "@/lib/cart/nutrition";
 import { factRows } from "@/lib/native/orderWorkspace";
@@ -15,7 +15,7 @@ export default function OrderFacts({ totals, count, approximate }: { totals: Nut
       <p className="text-[13px] font-bold">Amount per order</p>
       <p className="flex items-end justify-between gap-3 pb-1.5">
         <span className="text-2xl font-bold leading-8">Calories</span>
-        <span className="font-heading text-[32px] font-bold leading-9 tracking-[-0.02em] tabular-nums">{formatWhole(totals.calories)}{approximate ? "+" : ""}</span>
+        <span className="font-heading text-[32px] font-bold leading-9 tracking-[-0.02em] tabular-nums">{formatNutrient("calories", totals.calories)}{approximate ? "+" : ""}</span>
       </p>
       <div aria-hidden="true" className={`h-[5px] ${rule}`} />
       <table className="w-full border-collapse text-[15px] tabular-nums">

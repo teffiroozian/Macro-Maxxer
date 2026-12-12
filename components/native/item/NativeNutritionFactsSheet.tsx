@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { DAILY_VALUES, percentDV } from "./nativeItemModel";
 import type { Nutrition } from "@/types/nutrition";
 import type { FactsPart } from "./factsParts";
+import { roundCalories } from "@/lib/calorieRounding";
 
 type Row = { label: string; value: number | undefined; unit: string; dv?: number; bold?: boolean; sub?: boolean };
 
@@ -89,7 +90,7 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
             <p className="text-[11.5px] font-bold text-slate-900">{isWhole && part ? "Amount per meal" : "Amount per item"}</p>
             <div className="flex items-end justify-between border-b-[5px] border-slate-900 pb-1">
               <span className="text-[22px] font-extrabold text-slate-900">Calories</span>
-              <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{Math.round(nutrition.calories ?? 0).toLocaleString("en-US")}</span>
+              <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{roundCalories(nutrition.calories ?? 0).toLocaleString("en-US")}</span>
             </div>
             <p className="py-1 text-right text-[11px] font-bold text-slate-500">% Daily Value*</p>
             {rows.map((row) => (

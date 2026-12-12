@@ -17,7 +17,7 @@ const base = { tabs, item: { addonRefs: [] }, addons: undefined, selectedAddons:
   baselineCounts: { white: 1, multi: 0, pickles: 1, lettuce: 1 } };
 
 test("formatting", () => {
-  assert.equal(formatMacro("calories", 1234.4), "1,234");
+  assert.equal(formatMacro("calories", 1234.4), "1,230"); // label rounding
   assert.equal(formatMacro("protein", 45.2), "45g");
   assert.equal(formatDelta("calories", 820), "+820");
   assert.equal(formatDelta("protein", -5), "−5g");
