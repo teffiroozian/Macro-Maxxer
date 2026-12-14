@@ -93,10 +93,8 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
       else if (resettingScroll.current) resettingScroll.current = false;
       else input.current?.blur();
     };
-    const reselect = () => {
-      refocusing = true;
-      focusAfterScroll();
-    };
+    // Tapping the tab again only scrolls to the top; it no longer opens the keyboard (Tef, 2026-12-14).
+    const reselect = () => { input.current?.blur(); };
     window.addEventListener("scroll", dismiss, { passive: true });
     window.addEventListener("native-nav-reselect", reselect);
     return () => { window.clearTimeout(timer); window.clearTimeout(focusTimer); window.removeEventListener("scroll", dismiss); window.removeEventListener("native-nav-reselect", reselect); };

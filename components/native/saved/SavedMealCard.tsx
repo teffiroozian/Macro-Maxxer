@@ -24,18 +24,29 @@ type MealCardProps = {
   onMenu: () => void;
   onAdd: () => void;
   coverHeight?: string;
+  // A past order has no name: the restaurant's logo and name lead, the date and count sit below.
+  variant?: "meal" | "order";
   className?: string;
 };
 
 // The card itself, also used for Home's Previous orders.
-export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onAdd, coverHeight = "190px", className = "" }: MealCardProps) {
+export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onAdd, coverHeight = "190px", variant = "meal", className = "" }: MealCardProps) {
   return (
     <article className={`relative overflow-hidden rounded-[28px] ${card} ${className}`} style={{ ["--cover-h" as string]: coverHeight }}>
       <button type="button" aria-label={`Open ${title}`} onClick={onOpen} className="block w-full cursor-pointer rounded-[28px] text-left active:bg-slate-50 dark:active:bg-surface-hover focus-ring">
         <SavedGroupCover items={items} restaurants={restaurants} className="h-[var(--cover-h)] w-full" />
         <span className="block px-[18px] pb-[18px] pt-4">
-          <span className="block truncate pr-12 font-heading text-lg font-bold leading-6 tracking-[-0.02em]">{title}</span>
-          <SavedPlace items={items} restaurants={restaurants} withCount label={place} className={`mt-1 pr-12 text-sm ${muted}`} />
+          {variant === "order" ? (
+            <>
+              <SavedPlace items={items} restaurants={restaurants} size={24} className="gap-2 pr-12 font-heading text-lg font-bold leading-6 tracking-[-0.02em]" />
+              <span className={`mt-1 block truncate pr-12 text-sm ${muted}`}>{place}</span>
+            </>
+          ) : (
+            <>
+              <span className="block truncate pr-12 font-heading text-lg font-bold leading-6 tracking-[-0.02em]">{title}</span>
+              <SavedPlace items={items} restaurants={restaurants} withCount label={place} className={`mt-1 pr-12 text-sm ${muted}`} />
+            </>
+          )}
           <SavedMacros items={items} size="m" align="left" className="mt-4" />
         </span>
       </button>

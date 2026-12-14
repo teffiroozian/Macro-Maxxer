@@ -3,6 +3,7 @@ import Link from "@/components/native/NativeLink";
 import { useCallback, useEffect, useRef, useState } from "react";
 import SavedDeleteSheet from "@/components/native/saved/SavedDeleteSheet";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
+import CarouselDots, { useCarouselPage } from "./CarouselDots";
 import SavedMealCard from "@/components/native/saved/SavedMealCard";
 import SavedMealMenu from "@/components/native/saved/SavedMealMenu";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
@@ -28,6 +29,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
   const { items, changeItems, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
   const [overlay, setOverlay] = useState<Overlay | null>(null);
+  const dots = useCarouselPage();
   // Opens with "Meal updated" after saving an edit on the Order page.
   const [notice, setNotice] = useState<SavedNotice | null>(() => { const text = peekMealEditFlash(); return text ? { id: Date.now(), text } : null; });
   const noticeId = useRef(0);
@@ -62,7 +64,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
         <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Saved meals</h2>
         <Link href="/saved" className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</Link>
       </div>
-      <div className="native-home-carousel" aria-label="Saved meals">
+      <div className="native-home-carousel" aria-label="Saved meals" onScroll={dots.onScroll}>
         {meals.slice(0, 5).map((m) => (
           <SavedMealCard
             key={m.id} meal={m} restaurants={restaurants} className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
@@ -72,6 +74,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
           />
         ))}
       </div>
+      <CarouselDots count={Math.min(meals.length, 5)} page={dots.page} />
       {overlay?.kind === "menu" && meal ? (
         <SavedMealMenu
           key="menu" meal={meal} restaurants={restaurants} onClose={close}

@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { Bookmark, Pencil } from "lucide-react";
 import { ActionSheet } from "@/components/native/kit/Sheet";
+import CarouselDots, { useCarouselPage } from "./CarouselDots";
 import { MealCard } from "@/components/native/saved/SavedMealCard";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
@@ -31,6 +32,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const noticeId = useRef(0);
   const closeNotice = useCallback(() => setNotice(null), []);
   const closeMenu = useCallback(() => setMenu(null), []);
+  const dots = useCarouselPage();
   const recent = [...orders].sort((a, b) => b.placedAt - a.placedAt).slice(0, 5);
 
   const say = (text: string, undo?: () => void) => {
@@ -73,18 +75,19 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
         <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Recent orders</h2>
         <button type="button" onClick={seeAll} className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</button>
       </div>
-      <div className="native-home-carousel" aria-label="Recent orders">
+      <div className="native-home-carousel" aria-label="Recent orders" onScroll={dots.onScroll}>
         {recent.map((order) => (
           <MealCard
             key={order.id} title={orderPlaceName(order.items, restaurants)} items={order.items} restaurants={restaurants}
             place={`${formatOrderDate(order.placedAt)} · ${countLabel(itemCount(order.items))}`}
-            className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
+            variant="order" className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
             onOpen={() => openOrder(order)}
             onMenu={() => setMenu(order)}
             onAdd={() => add(order)}
           />
         ))}
       </div>
+      <CarouselDots count={recent.length} page={dots.page} />
       {menu ? (
         <ActionSheet
           title={orderPlaceName(menu.items, restaurants)}

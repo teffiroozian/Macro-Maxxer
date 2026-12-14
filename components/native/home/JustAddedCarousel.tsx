@@ -1,8 +1,10 @@
+"use client";
 import Link from "@/components/native/NativeLink";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { brandCoverColor, isLightCover } from "@/lib/native/brandColors";
 import { formatAddedOn, JUST_ADDED } from "@/lib/native/justAdded";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
+import CarouselDots, { useCarouselPage } from "./CarouselDots";
 
 // New restaurants as big brand-color cards: logo in the middle, name and the
 // day it arrived. Brands don't license menu photos for apps, so no photography.
@@ -11,11 +13,12 @@ export default function JustAddedCarousel({ restaurants }: { restaurants: Restau
     const restaurant = restaurants.find((r) => r.id === id && !r.isComingSoon);
     return restaurant ? [{ restaurant, addedOn }] : [];
   }).slice(0, 6);
+  const dots = useCarouselPage();
   if (!cards.length) return null;
   return (
     <section className="mt-8">
       <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Just added</h2>
-      <div className="native-home-carousel" aria-label="Restaurants just added">
+      <div className="native-home-carousel" aria-label="Restaurants just added" onScroll={dots.onScroll}>
         {cards.map(({ restaurant, addedOn }) => {
           const color = brandCoverColor(restaurant.id, restaurant.coverColor);
           const light = isLightCover(color);
@@ -29,6 +32,7 @@ export default function JustAddedCarousel({ restaurants }: { restaurants: Restau
           );
         })}
       </div>
+      <CarouselDots count={cards.length} page={dots.page} />
     </section>
   );
 }

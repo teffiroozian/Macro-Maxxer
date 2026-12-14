@@ -220,7 +220,7 @@ final class StoreShots {
       return `order ${lunch.map(item => item.name).join(" + ")}; ${document.body.innerText.match(/[\d,]+\s*\ncalories/i)?.[0]?.replace(/\s+/g, " ") ?? ""}`;
     },
     async search() {
-      await tab("Restaurants");
+      await tab("Menus");
       await wait(1500);
       const input = await find(el => el.id === "native-search-input", { selector: "input" });
       Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(input, "grilled chicken");

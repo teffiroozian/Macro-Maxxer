@@ -1,5 +1,4 @@
 "use client";
-import { useState } from "react";
 import Link from "@/components/native/NativeLink";
 import { ChevronRight } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
@@ -17,19 +16,18 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
 }) {
     const resolvedHistory = { ...history, visits: history.visits.filter(v => restaurants.some(r => r.id === v.restaurantId && !r.isComingSoon)), entries: history.entries.filter(e => resolveHistoryEntry(e, index)) };
     const recent = recentRestaurants(resolvedHistory, 5);
-    const [page, setPage] = useState(0);
     if (!recent.length)
         return null;
     return (
         <section className="native-home-reveal mt-8">
             <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Continue browsing</h2>
-            <div className="native-home-carousel" style={{ gap: 12 }} aria-label="Recently browsed restaurants" onScroll={e => { const el = e.currentTarget; const card = el.firstElementChild as HTMLElement | null; if (card) setPage(Math.round(el.scrollLeft / (card.offsetWidth + 12))); }}>{recent.map(group => {
+            <div className="native-home-carousel" style={{ gap: 12, scrollSnapType: "none" }} aria-label="Recently browsed restaurants">{recent.map(group => {
                 const restaurant = restaurants.find(r => r.id === group.restaurantId)!;
                 const viewed = group.entries.flatMap(e => resolveHistoryEntry(e, index) ?? []).slice(0, 4);
                 // Fill to four with the restaurant's top picks when fewer were viewed.
                 const tiles = [...viewed, ...topPicks(restaurant.id, index).filter(p => !viewed.some(v => v.href === p.href))].slice(0, 4);
                 return (
-                    <article key={restaurant.id} className="w-[70%] max-w-[320px] shrink-0 snap-start rounded-3xl border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
+                    <article key={restaurant.id} className="w-[70%] max-w-[320px] shrink-0 rounded-3xl border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
                         <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-80 focus-ring">
                             <NativeRestaurantLogo src={restaurant.logo} size={40} />
                             <span className="min-w-0 flex-1">
@@ -49,11 +47,6 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                     </article>
                 );
             })}</div>
-            {recent.length > 1 ? (
-                <div className="mt-2 flex justify-center gap-1.5" aria-hidden="true">{recent.map((group, i) => (
-                    <span key={group.restaurantId} className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${i === page ? "w-4 bg-accent" : "w-1.5 bg-slate-300"}`} />
-                ))}</div>
-            ) : null}
         </section>
     );
 }
