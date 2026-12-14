@@ -11,31 +11,38 @@ import { formatCoveredMacro, type MacroCoverage } from "@/lib/nutrition";
 //   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices, review)
 
 export type MacroKey = "calories" | "protein" | "carbs" | "totalFat";
-export type MacroValues = Partial<Record<MacroKey, number | undefined>>;
-export type MacroCoverages = Partial<Record<MacroKey, MacroCoverage>>;
+// Fiber only appears when a menu is sorted by fiber (Calories, Protein, Fiber).
+export type StackKey = MacroKey | "fiber";
+export type MacroValues = Partial<Record<StackKey, number | undefined>>;
+export type MacroCoverages = Partial<Record<StackKey, MacroCoverage>>;
 
 export const MACRO_KEYS: MacroKey[] = ["calories", "protein", "carbs", "totalFat"];
-export const MACRO_LABELS: Record<MacroKey, string> = { calories: "Calories", protein: "Protein", carbs: "Carbs", totalFat: "Fat" };
+export const MACRO_LABELS: Record<StackKey, string> = { calories: "Calories", protein: "Protein", carbs: "Carbs", totalFat: "Fat", fiber: "Fiber" };
+const COLUMNS = { 3: "grid-cols-3", 4: "grid-cols-4" } as const;
 
 const SIZES = {
   m: { value: "text-base leading-5", label: "text-xs leading-4", gap: "gap-0.5" },
   s: { value: "text-[13px] leading-4", label: "text-[11px] leading-[14px]", gap: "gap-px" },
+  // S on narrow cards (2-column grids): a notch smaller so four values fit.
+  xs: { value: "text-xs leading-[15px]", label: "text-[10px] leading-[13px]", gap: "gap-px" },
 } as const;
 
-function text(key: MacroKey, values: MacroValues, coverage?: MacroCoverages) {
+function text(key: StackKey, values: MacroValues, coverage?: MacroCoverages) {
   const value = values[key];
-  return formatCoveredMacro(key, typeof value === "number" ? value : NaN, typeof value === "number" ? coverage?.[key] ?? "complete" : "none");
+  return formatCoveredMacro(key as MacroKey, typeof value === "number" ? value : NaN, typeof value === "number" ? coverage?.[key] ?? "complete" : "none");
 }
 
-export function macroSummary(values: MacroValues, coverage?: MacroCoverages) {
-  return MACRO_KEYS.map((key) => `${text(key, values, coverage)} ${MACRO_LABELS[key].toLowerCase()}`).join(", ");
+export function macroSummary(values: MacroValues, coverage?: MacroCoverages, keys: readonly StackKey[] = MACRO_KEYS) {
+  return keys.map((key) => `${text(key, values, coverage)} ${MACRO_LABELS[key].toLowerCase()}`).join(", ");
 }
 
 // M and S. "spread" fills the width in four equal columns; "start" packs the
 // columns to the left with even gaps (each still centered over its label).
-export function MacroStack({ values, coverage, size = "m", align = "spread", dividers = false, muted = false, delta, live = false, compact = false, className = "" }: {
+export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", align = "spread", dividers = false, muted = false, delta, live = false, compact = false, className = "" }: {
   values: MacroValues;
   coverage?: MacroCoverages;
+  // Which columns to show; the default is the four macros.
+  keys?: readonly StackKey[];
   size?: "m" | "s";
   align?: "spread" | "start";
   // Thin lines between columns, for totals that sit on their own (islands).
@@ -46,20 +53,20 @@ export function MacroStack({ values, coverage, size = "m", align = "spread", div
   delta?: MacroValues | null;
   // Reads changes aloud (running totals).
   live?: boolean;
-  // Narrow cards (2-column grid tiles): "Cal" instead of "Calories" so the four fit.
+  // Narrow cards (2-column grid tiles): "Cal" and slightly smaller type so the four fit.
   compact?: boolean;
   className?: string;
 }) {
-  const sizes = SIZES[size];
+  const sizes = SIZES[compact && size === "s" ? "xs" : size];
   return (
     <div
-      className={`${align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : "grid grid-cols-4"} ${className}`}
+      className={`${align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
       aria-live={live ? "polite" : undefined}
       aria-atomic={live || undefined}
-      aria-label={live ? macroSummary(values, coverage) : undefined}
+      aria-label={live ? macroSummary(values, coverage, keys) : undefined}
       aria-hidden={live ? undefined : true}
     >
-      {MACRO_KEYS.map((key, index) => {
+      {keys.map((key, index) => {
         const shown = text(key, values, coverage);
         const known = shown !== "—";
         return (
@@ -76,7 +83,7 @@ export function MacroStack({ values, coverage, size = "m", align = "spread", div
   );
 }
 
-function formatDelta(key: MacroKey, value: number | undefined) {
+function formatDelta(key: StackKey, value: number | undefined) {
   if (typeof value !== "number" || !Number.isFinite(value) || Math.round(value) === 0) return "";
   const rounded = Math.round(value);
   return `${rounded > 0 ? "+" : "−"}${Math.abs(rounded)}${key === "calories" ? "" : "g"}`;

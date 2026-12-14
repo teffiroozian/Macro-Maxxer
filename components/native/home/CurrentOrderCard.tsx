@@ -13,17 +13,14 @@ import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import { buildCalorieSegments } from "@/components/nutrition/macroSegments";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroTotal } from "@/components/native/kit/MacroDisplay";
+import Button from "@/components/native/kit/Button";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { createOrder, findMatchingMeal, restoreOrder } from "@/lib/native/orderWorkspace";
 import { countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
-import { formatCoveredMacro } from "@/lib/nutrition";
 import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { orderPhotos, orderPlaceName } from "./orderPresentation";
-
-const MACROS = [["protein", "Protein"], ["carbs", "Carbs"], ["totalFat", "Fat"]] as const;
 
 const SWIPE_OPEN = 96;
 
@@ -67,7 +64,6 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   const place = orderPlaceName(items, restaurants);
   const coverage = buildCartNutritionCoverage(items);
   const { totals } = coverage;
-  const segments = buildCalorieSegments({ protein: totals.protein || 0, carbs: totals.carbs || 0, fat: totals.totalFat || 0 });
   const savedMeal = findMatchingMeal(meals, items);
   const say = (text: string, undo?: () => void) => {
     setNotice({ id: Date.now(), text, undo });
@@ -163,27 +159,13 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
             </button>
           </div>
           <Link href="/cart" aria-label="View order" className="flex flex-col gap-3.5 active:opacity-80 focus-ring">
-            <p className="flex items-baseline gap-2">
-              <span className="font-heading text-[44px] font-bold leading-none tracking-[-0.03em] tabular-nums">{formatCoveredMacro("calories", totals.calories, coverage.coverage.calories)}</span>
-              <span className="text-base text-slate-500 dark:text-slate-400">calories</span>
-            </p>
-            <span className="flex h-2.5 gap-0.5 overflow-hidden rounded-full bg-slate-100 dark:bg-surface-hover" aria-label={segments.map((s) => `${s.roundedPercent}% ${s.label.toLowerCase()}`).join(", ")}>
-              {segments.map((segment) => <span key={segment.label} className={segment.color} style={{ width: `${segment.percent}%` }} />)}
-            </span>
-            <span className="grid grid-cols-3">
-              {MACROS.map(([key, label]) => (
-                <span key={key} className="min-w-0 text-center">
-                  <span className={`block font-heading text-xl font-bold leading-tight tracking-[-0.02em] tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, totals[key], coverage.coverage[key])}</span>
-                  <span className="mt-0.5 block text-[13px] text-slate-500 dark:text-slate-400">{label}</span>
-                </span>
-              ))}
-            </span>
+            <MacroTotal values={totals} coverage={coverage.coverage} />
           </Link>
           <div className="flex gap-2.5">
-            <button type="button" onClick={save} className={`flex h-[46px] flex-1 cursor-pointer items-center justify-center gap-2 rounded-[15px] border border-black/10 bg-white text-[15px] font-bold active:bg-slate-50 focus-ring dark:bg-surface-card dark:active:bg-surface-hover ${savedMeal ? "text-accent-strong" : "text-slate-700 dark:text-slate-200"}`}>
+            <Button kind="secondary" size="m" onClick={save} className={`flex-1 gap-2 ${savedMeal ? "!text-accent-strong" : ""}`}>
               <Bookmark size={17} strokeWidth={2.4} fill={savedMeal ? "currentColor" : "none"} aria-hidden="true" />{savedMeal ? "Saved" : "Save meal"}
-            </button>
-            <button type="button" onClick={finish} className="flex h-[46px] flex-1 cursor-pointer items-center justify-center rounded-[15px] bg-accent-strong text-[15px] font-bold text-white active:opacity-80 focus-ring">Finish order</button>
+            </Button>
+            <Button size="m" onClick={finish} className="flex-1">Finish order</Button>
           </div>
         </article>
       </div>

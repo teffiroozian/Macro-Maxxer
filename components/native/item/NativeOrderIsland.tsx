@@ -1,10 +1,9 @@
 "use client";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import { scaleCoverageTotals, type NutritionCoverageTotals } from "@/lib/nutrition";
-import { formatMacro, MACRO_KEYS, MACRO_LABELS, scaleMacros, type Macros } from "./nativeItemModel";
-import { roundCalories } from "@/lib/calorieRounding";
+import { scaleMacros, type Macros } from "./nativeItemModel";
 
 export const MAX_ORDER_QUANTITY = 9;
 
@@ -27,14 +26,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
           <MacroTotalRow result={scaleCoverageTotals(coverage, factor)} />
         </>
       ) : (
-      <div className="flex" aria-live="polite" aria-atomic="true" aria-label={`${roundCalories(total.calories)} calories`}>
-        {MACRO_KEYS.map((key, index) => (
-          <div key={key} className={`flex flex-1 flex-col items-center gap-1 ${index > 0 ? "border-l border-surface-well" : ""}`}>
-            <span className={`font-heading text-[15px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, total[key])}</span>
-            <span className="text-[9.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
-          </div>
-        ))}
-      </div>
+      <MacroStack values={total} dividers live />
       )}
       {portion || quantity > 1 || estimated ? (
         <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">

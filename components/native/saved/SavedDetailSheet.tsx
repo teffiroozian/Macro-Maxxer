@@ -62,7 +62,7 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
           </div>
           {onMore || more.length ? <button type="button" aria-label="More" aria-haspopup="menu" aria-expanded={menuOpen} onClick={onMore ?? (() => setMenuOpen((open) => !open))} className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring ${card}`}><Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" /></button> : null}
         </div>
-        <SavedMacros items={items} size="lg" className="mt-[18px]" />
+        <SavedMacros items={items} size="m" className="mt-[18px]" />
         {changes && !changes.length ? null : (
           <>
             <h3 className="mt-[22px] font-heading text-[15px] font-bold tracking-[-0.02em]">{listTitle}</h3>

@@ -2,7 +2,7 @@ import { orderItemNames } from "@/components/native/home/orderPresentation";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { formatOrderTime, groupOrders } from "@/lib/native/savedLibrary";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import { SavedInlineMacros } from "./SavedMacros";
+import SavedMacros from "./SavedMacros";
 import SavedPlace from "./SavedPlace";
 import { card, muted, pressable, soft } from "./savedStyles";
 
@@ -30,7 +30,7 @@ export default function SavedHistory({ orders, restaurants, onOpen }: {
                       <time dateTime={new Date(order.placedAt).toISOString()} className={`shrink-0 text-[13px] ${muted}`}>{formatOrderTime(order.placedAt)}</time>
                     </span>
                     <span className={`mt-[5px] block truncate text-sm leading-[18px] ${soft}`}>{orderItemNames(order.items)}</span>
-                    <SavedInlineMacros items={order.items} className="mt-1.5" />
+                    <SavedMacros items={order.items} size="s" align="start" className="mt-2" />
                   </button>
                 </li>
               ))}

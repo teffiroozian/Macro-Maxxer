@@ -1,10 +1,10 @@
 import Image from "next/image";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroStack, macroSummary } from "@/components/native/kit/MacroDisplay";
 import type { ItemImagePresentation } from "@/types/menu";
 import NativeComboHero from "./NativeComboHero";
 import NativeImageWell from "./NativeImageWell";
-import { formatMacro, MACRO_KEYS, MACRO_LABELS, type Macros } from "./nativeItemModel";
+import type { Macros } from "./nativeItemModel";
 
 export default function NativeItemHero({ image, presentation, combo, title, subtitle, restaurantName, restaurantLogo, editing, macros, proteinScore }: {
   image?: string; presentation?: ItemImagePresentation; combo?: { sideImage?: string; drinkImage?: string; bowl?: boolean }; title: string; subtitle?: string;
@@ -26,14 +26,7 @@ export default function NativeItemHero({ image, presentation, combo, title, subt
         <h1 className="font-heading text-[25px] font-bold leading-[1.15] tracking-[-0.025em] text-slate-900 [text-wrap:balance] dark:text-slate-50">{title}</h1>
         {subtitle ? <p className="text-sm text-slate-500 dark:text-slate-400">{subtitle}</p> : null}
         {proteinScore !== undefined ? <span className="mt-0.5" role="img" aria-label={`Protein Score ${proteinScore.toFixed(1)} grams of protein per 100 calories`}><NativeProteinScorePill score={proteinScore} /></span> : null}
-        <div className="flex w-full pt-3" aria-label="Nutrition per item">
-          {MACRO_KEYS.map((key, index) => (
-            <div key={key} className={`flex flex-1 flex-col items-center gap-[6px] px-4 ${index > 0 ? "border-l border-[#e9edf2]" : ""}`}>
-              <span className={`font-heading text-[17px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, macros[key])}</span>
-              <span className="text-[10.5px] font-bold uppercase leading-none tracking-[0.06em] text-slate-500 dark:text-slate-400">{MACRO_LABELS[key]}</span>
-            </div>
-          ))}
-        </div>
+        <div className="w-full pt-3" role="group" aria-label={`Nutrition per item: ${macroSummary(macros)}`}><MacroStack values={macros} dividers /></div>
       </div>
     </div>
   );
