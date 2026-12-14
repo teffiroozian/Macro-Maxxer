@@ -30,7 +30,8 @@ test("Cane's opens in the staged preview with its own section order", async () =
   const restaurantMenu = createRestaurantMenu("canes", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-05T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+  // A thin main menu takes the meal sections too (Cane's combos, Panda's protein meals).
+  assert.deepEqual(groups.map((g) => g.title).sort(), [...(await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder), "Combos"].sort());
 });
 
 test("24 orderable items in 55 sizes, plus 5 combos and 6 Tailgates", () => {

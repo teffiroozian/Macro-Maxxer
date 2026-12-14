@@ -72,21 +72,28 @@ function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; se
   );
 }
 
-function FixedRow({ slot }: { slot: ResolvedBundleSlot }) {
+// What the meal comes with. Every part can be taken out (No Fries, No Toast),
+// like the restaurant's own "Customize" step; never added past what it includes.
+function FixedRow({ slot, count, onStep }: { slot: ResolvedBundleSlot; count: number; onStep: (itemId: string, delta: 1 | -1) => void }) {
   const option = slot.resolved[0];
   if (!option) return null;
   const quantity = slot.quantity ?? 1;
+  const removed = count === 0;
   return (
     <div className="flex flex-col gap-3 px-5">
-      <div className={`flex items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${CARD_RING}`}>
-        <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-[#e5f2ec] px-2 font-heading text-[15px] font-bold text-accent-strong">{quantity}×</span>
-        <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className="size-14 flex-none rounded-xl p-1" />
+      <div className={`flex items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${removed ? CARD_RING : CARD_RING_SELECTED}`}>
+        <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className={`size-12 flex-none rounded-xl p-1 ${removed ? "opacity-40" : ""}`} />
         <span className="flex min-w-0 flex-1 flex-col gap-1">
-          <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
-          <span className="text-xs text-slate-500 dark:text-slate-400">{formatMacro("calories", option.nutrition.calories)} cal each</span>
+          <span className={`truncate font-heading text-[13px] font-bold leading-[1.2] ${removed ? "text-slate-400 line-through" : "text-slate-900 dark:text-slate-50"}`}>{option.item.name}</span>
+          <span className="text-xs text-slate-500 dark:text-slate-400">{removed ? "Removed" : `${formatMacro("calories", option.nutrition.calories)} cal${quantity > 1 ? " each" : ""}`}</span>
+        </span>
+        <span className="flex flex-none items-center gap-0.5">
+          {count > 0 ? <StepButton kind="remove" label={`Remove one ${option.item.name}`} onClick={() => onStep(option.id, -1)} /> : null}
+          {quantity > 1 || count > 0 ? <span aria-live="polite" className="min-w-[22px] text-center font-heading text-sm font-bold tabular-nums">{count}</span> : null}
+          {count < quantity ? <StepButton kind="add" label={`Add back ${option.item.name}`} onClick={() => onStep(option.id, 1)} /> : null}
         </span>
       </div>
-      {quantity > 1 ? <div className="px-1"><NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), quantity)} /></div> : null}
+      {count > 1 ? <div className="px-1"><NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), count)} /></div> : null}
     </div>
   );
 }
@@ -266,7 +273,12 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
         {slots.map((slot, index) => {
           const picked = slotPicked(selection, slot.id);
           if (slot.kind === "fixed") {
-            return <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside="Included"><FixedRow slot={slot} /></NativeSectionCard>;
+            const id = slot.resolved[0]?.id ?? "";
+            return (
+              <NativeSectionCard key={slot.id} step={index + 1} title={slot.label} aside={picked < (slot.quantity ?? 1) ? `${picked} of ${slot.quantity ?? 1}` : "Included"}>
+                <FixedRow slot={slot} count={selection[slot.id]?.[id] ?? 0} onStep={(itemId, delta) => setSelection((s) => stepCount(s, slot, itemId, delta))} />
+              </NativeSectionCard>
+            );
           }
           if (slot.kind === "group") {
             const selectedId = Object.keys(selection[slot.id] ?? {})[0];

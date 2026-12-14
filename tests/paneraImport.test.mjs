@@ -17,7 +17,11 @@ const { getAllRestaurants } = await import("../lib/restaurants.ts");
 const panera = getImportedRestaurant("panera");
 const menu = panera.menu;
 const byName = (n) => menu.items.find((i) => i.name === n);
-const orderable = menu.items.filter((i) => !i.sourceOnly && !i.hidden && !i.bundle);
+// Multi-packs and boxed copies are hidden at load (lib/restaurantImports/menuTrim.ts) but are still imported items.
+const { readFileSync } = await import("node:fs");
+const raw = JSON.parse(readFileSync(new URL("../lib/restaurantImports/published.json", import.meta.url))).restaurants.find((r) => r.entry.id === "panera").menu.items;
+const trimmed = new Set(raw.filter((i) => !i.sourceOnly).map((i) => i.id));
+const orderable = menu.items.filter((i) => (!i.sourceOnly || trimmed.has(i.id)) && !i.hidden && !i.bundle);
 const bundles = menu.items.filter((i) => i.bundle);
 const vidOf = (item, label) => item.variants?.find((v) => v.label === label)?.id;
 const setup = (item, vid) => {
@@ -35,7 +39,7 @@ test("Panera opens in the staged preview with its own section order; the live pl
   const restaurantMenu = createRestaurantMenu("panera", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-09T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), menu.categoryOrder.map((c) => c.toLowerCase()));
+  assert.deepEqual(groups.map((g) => g.title.toLowerCase()), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder).map((c) => c.toLowerCase()));
   const list = getAllRestaurants().filter((r) => r.id === "panera");
   assert.equal(list.length, 1, "one Panera");
   assert.ok(!list[0].isComingSoon && !/Staged Preview/.test(list[0].name), "the staged Panera, not the coming-soon placeholder");
@@ -106,7 +110,7 @@ test("bundles: You Pick Two, Mix & Match, Family Feasts, boxed lunches, You Pick
   const meals = bundles.filter((b) => / \(per person\)$/.test(b.name));
   assert.equal(meals.length, 38);
   assert.equal(total("Soups & Salads Bundle (per person)"), 812.5, "1/4 of a group Broccoli Cheddar 247.5 + 0.14 of a Small Caesar platter 175 + a Chocolate Chipper Cookie 390");
-  assert.ok(menu.items.filter((i) => i.sourceOnly).every((i) => i.category === "Catering" && !orderable.includes(i)), "meal portions stay hidden");
+  assert.ok(menu.items.filter((i) => i.sourceOnly && !trimmed.has(i.id)).every((i) => i.category === "Catering" && !orderable.includes(i)), "meal portions stay hidden");
   for (const b of bundles) {
     const slots = resolveBundleSlots(b.bundle, menu.items);
     assert.ok(slots.every((s) => s.resolved.length === s.options.length), `${b.name}: every option resolves`);

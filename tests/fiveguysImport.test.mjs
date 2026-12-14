@@ -30,7 +30,7 @@ test("Five Guys opens in the staged preview with its own section order", async (
   const restaurantMenu = createRestaurantMenu("fiveguys", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-06T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+  assert.deepEqual(groups.map((g) => g.title), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder));
 });
 
 test("34 items in 38 sizes; fries come Little, Regular and Large", () => {

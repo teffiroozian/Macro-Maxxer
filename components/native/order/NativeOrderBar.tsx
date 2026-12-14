@@ -41,6 +41,7 @@ export default function NativeOrderBar() {
       <div aria-hidden="true" className="h-[104px]" />
       {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
+        data-floating-island=""
         className={`${islandAboveTabs} ${islandCard}`}>
         <button type="button" aria-expanded={expanded} onClick={() => setOpen(!open)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
           {expanded ? null : (

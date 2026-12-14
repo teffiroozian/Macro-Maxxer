@@ -21,6 +21,23 @@ const NATIVE_HREFS: Record<NativeDestination, string> = {
 
 // The last tab root visited: a restaurant page opened from it stays under that tab.
 let openedFrom: NativeDestination | null = null;
+// Where each tab was left (page and scroll), like an iOS tab bar: coming back
+// to a tab returns there, and tapping the tab you are on goes to its top page.
+const leftAt: Partial<Record<NativeDestination, { url: string; y: number }>> = {};
+
+function restoreScroll(url: string, y: number) {
+  const started = Date.now();
+  const tick = () => {
+    if (`${window.location.pathname}${window.location.search}` === url) {
+      window.scrollTo({ top: y, behavior: "instant" });
+      // Once more after the page has drawn its content.
+      window.setTimeout(() => window.scrollTo({ top: y, behavior: "instant" }), 120);
+      return;
+    }
+    if (Date.now() - started < 1500) window.setTimeout(tick, 16);
+  };
+  tick();
+}
 
 function NativeTab({ label, active, onClick, children }: {
   label: string;
@@ -60,11 +77,20 @@ export default function NativeBottomNav() {
   const destination = getActiveNativeDestination(pathname, openedFrom);
   const keyboardOpen = useNativeSearchKeyboard(destination === "search" || pathname === "/restaurants" || pathname === "/saved" || pathname.startsWith("/restaurant/"));
 
-  const navigate = (href: string) => {
+  const navigate = (href: string, tab: NativeDestination) => {
     hapticSelection();
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
+      return;
+    }
+    const here = `${window.location.pathname}${window.location.search}`;
+    if (destination) leftAt[destination] = { url: here, y: window.scrollY };
+    // Tapping the tab you're already in (from a page inside it) goes to its top page.
+    const back = tab !== destination ? leftAt[tab] : undefined;
+    if (tab === destination) delete leftAt[tab];
+    if (back && back.url !== href) {
+      guardNavigation(() => { openedFrom = tab; router.replace(back.url, { scroll: false }); restoreScroll(back.url, back.y); });
       return;
     }
     guardNavigation(() => router.replace(href));
@@ -78,7 +104,7 @@ export default function NativeBottomNav() {
     active: destination,
     badge: cartCount,
     keyboardOpen,
-    onTap: (id) => navigate(NATIVE_HREFS[id]),
+    onTap: (id) => navigate(NATIVE_HREFS[id], id),
   });
 
   return (
@@ -90,16 +116,16 @@ export default function NativeBottomNav() {
       className={`native-bottom-nav ${nativeGlass ? "native-glass-host" : ""} fixed z-[var(--z-nav)] flex h-[62px] gap-2.5 transition-opacity duration-150 ${keyboardOpen ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
       <div className="glass-surface grid min-w-0 flex-1 grid-cols-4 gap-0.5 rounded-[31px] p-[5px]">
-        <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/")}>
+        <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/", "home")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search")}>
+        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search", "search")}>
           <Search size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved")}>
+        <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved", "saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Profile" active={destination === "profile"} onClick={() => navigate("/profile")}>
+        <NativeTab label="Profile" active={destination === "profile"} onClick={() => navigate("/profile", "profile")}>
           <CircleUserRound size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
       </div>
@@ -107,7 +133,7 @@ export default function NativeBottomNav() {
         type="button"
         aria-label={getOrderCountLabel(cartCount)}
         aria-current={destination === "order" ? "page" : undefined}
-        onClick={() => navigate("/cart")}
+        onClick={() => navigate("/cart", "order")}
         className={`glass-surface native-order-tab flex size-[62px] flex-none cursor-pointer items-center justify-center rounded-full transition-colors duration-200 ease-out focus-ring ${
           destination === "order" ? "native-order-active text-white dark:text-slate-950" : "text-slate-700 dark:text-slate-300 active:bg-slate-900/[.06] dark:active:bg-surface-hover"
         }`}

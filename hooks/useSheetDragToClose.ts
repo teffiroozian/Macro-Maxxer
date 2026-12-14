@@ -68,7 +68,8 @@ export function useSheetDragToClose(panelRef: RefObject<HTMLElement | null>, onC
       event.preventDefault();
       offset = Math.max(0, y - startY);
       const dt = event.timeStamp - lastAt;
-      if (dt > 0) velocity = (y - lastY) / dt;
+      // Smoothed, so one jittery frame at release doesn't decide the outcome.
+      if (dt > 0) velocity = velocity * 0.4 + ((y - lastY) / dt) * 0.6;
       lastY = y;
       lastAt = event.timeStamp;
       panel.style.transform = `translateY(${offset}px)`;
@@ -78,11 +79,15 @@ export function useSheetDragToClose(panelRef: RefObject<HTMLElement | null>, onC
       if (!dragging) { tracking = false; return; }
       tracking = dragging = false;
       const height = panel.getBoundingClientRect().height;
-      const close = offset > Math.min(140, height * 0.3) || velocity > 0.6;
+      // Like iOS: the direction the finger was moving when it let go decides.
+      // A quick flick down closes; pulled far down and let go closes; but a
+      // sheet pulled down and then pushed back up stays open.
+      const movingUp = velocity < -0.05;
+      const close = velocity > 0.5 || (!movingUp && offset > Math.min(140, height * 0.3));
       panel.style.transition = `transform ${close ? 220 : 320}ms cubic-bezier(.3,.9,.3,1)`;
       if (close) {
         panel.style.transform = `translateY(${height + 24}px)`;
-        window.setTimeout(() => onCloseRef.current(), 200);
+        window.setTimeout(() => { onCloseRef.current(); panel.style.transition = ""; }, 200);
       } else {
         panel.style.transform = "";
         window.setTimeout(() => { panel.style.transition = ""; }, 340);

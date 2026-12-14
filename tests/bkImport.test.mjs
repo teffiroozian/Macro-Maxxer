@@ -30,7 +30,7 @@ test("BK opens in the staged preview with its own section order", async () => {
   const restaurantMenu = createRestaurantMenu("bk", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-04T12:00:00"));
-  assert.deepEqual(groups.map(g => g.title), menu.categoryOrder);
+  assert.deepEqual(groups.map(g => g.title), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder));
   assert.ok(groups[0].rows.some(r => r.name === "Whopper"), "Whopper is under Burgers");
 });
 

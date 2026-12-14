@@ -12,7 +12,7 @@ export default function OrderActionDock({ saved, onSave, onFinish, editing }: {
   return (
     <>
       <div aria-hidden="true" className="pointer-events-none fixed inset-x-0 bottom-0 z-20 h-[calc(var(--native-nav-bottom)+158px)] bg-linear-to-t from-slate-50 from-75% to-transparent dark:from-app-background" />
-      <div className="fixed inset-x-0 bottom-[calc(var(--native-nav-bottom)+76px)] z-20 mx-auto grid max-w-[484px] grid-cols-[138px_minmax(0,1fr)] gap-2.5 px-[max(18px,var(--safe-area-left),var(--safe-area-right))]">
+      <div data-floating-island="" className="fixed inset-x-0 bottom-[calc(var(--native-nav-bottom)+76px)] z-20 mx-auto grid max-w-[484px] grid-cols-[138px_minmax(0,1fr)] gap-2.5 px-[max(18px,var(--safe-area-left),var(--safe-area-right))]">
         {editing ? (
           <>
             <Button kind="secondary" size="l" onClick={editing.onCancel}>Cancel</Button>

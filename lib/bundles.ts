@@ -116,11 +116,12 @@ export function setChoice(selection: BundleSelection, slotId: string, itemId: st
 }
 
 // mix: exactly `quantity`; addon: no cap unless it sets one (BK's Jr treat: at most 1, the toy when none).
+// fixed: the parts a meal comes with can be taken out (no fries, no toast), never added past what it includes.
 export const isSlotFull = (selection: BundleSelection, slot: BundleSlot) =>
-  (slot.kind === "mix" || (slot.kind === "addon" && slot.quantity !== undefined)) && slotPicked(selection, slot.id) >= (slot.quantity ?? 1);
+  (slot.kind === "mix" || slot.kind === "fixed" || (slot.kind === "addon" && slot.quantity !== undefined)) && slotPicked(selection, slot.id) >= (slot.quantity ?? 1);
 
 export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: string, delta: 1 | -1): BundleSelection {
-  if (slot.kind === "group" || slot.kind === "choice" || slot.kind === "fixed") return selection;
+  if (slot.kind === "group" || slot.kind === "choice") return selection;
   const picks = { ...(selection[slot.id] ?? {}) };
   const current = picks[itemId] ?? 0;
   const next = current + delta;

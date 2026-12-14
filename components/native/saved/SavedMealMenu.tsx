@@ -2,7 +2,7 @@
 import { Copy, Eye, Pencil, Plus, TextCursorInput, Trash2 } from "lucide-react";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import SavedPhoto, { leadItem } from "./SavedPhoto";
+import SavedCover from "./SavedCover";
 import SavedPlace from "./SavedPlace";
 import { ActionSheet } from "@/components/native/kit/Sheet";
 
@@ -21,7 +21,7 @@ export default function SavedMealMenu({ meal, restaurants, onAdd, onView, onRena
     <ActionSheet
       title={meal.name}
       subtitle={<SavedPlace items={meal.items} restaurants={restaurants} withCount />}
-      lead={<SavedPhoto item={leadItem(meal.items)} className="size-[60px] rounded-[18px]" />}
+      lead={<SavedCover items={meal.items} restaurants={restaurants} compact className="size-[60px] shrink-0 rounded-[18px]" />}
       onClose={onClose}
       actions={[
         { label: "Add to order", icon: Plus, onSelect: onAdd },
