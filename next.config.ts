@@ -56,7 +56,10 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_CAPACITOR_BUILD: isNativeTarget ? "1" : "0",
   },
   outputFileTracingIncludes: {
-    '/restaurant/*/opengraph-image': ['./public/fonts/**/*', './public/logo.svg', './public/restaurants/**/*'],
+    // Fonts and the app logo only. Restaurant logos and menu photos are
+    // loaded from the site's own static files when a share image revalidates
+    // (lib/og/assets.ts); carrying all of them passed Vercel's 250 MB limit.
+    '/restaurant/*/opengraph-image': ['./public/fonts/**/*', './public/logo.svg'],
   },
   images: {
     unoptimized: isNativeTarget,
