@@ -57,3 +57,4 @@ data/restaurants/staging/*/normalization/
 
 # Isolated runs of the staged restaurant import workflow.
 data/restaurants/staging/*/imports/
+data/freshness/weekly.log

@@ -1,0 +1,27 @@
+#!/bin/zsh
+# Weekly menu check, run by the LaunchAgent com.macromaxxer.menu-check (Mondays 08:00).
+# Runs npm run freshness:menu in this worktree, logs to data/freshness/weekly.log, shows a macOS notification with
+# the summary and opens the report only when something changed. It never commits, pushes or publishes, and does not
+# touch any dev server. Turn off: launchctl bootout gui/$(id -u)/com.macromaxxer.menu-check
+set -u
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+cd "$ROOT" || exit 1
+export PATH="${MM_NODE_BIN:-$HOME/.nvm/versions/node/v24.21.0/bin}:/usr/bin:/bin:/usr/sbin:/sbin"
+LOG="$ROOT/data/freshness/weekly.log"
+mkdir -p "$ROOT/data/freshness"
+{
+  echo "=== $(date '+%Y-%m-%d %H:%M:%S') weekly menu check"
+  npm run -s freshness:menu
+  echo "exit $?"
+} >> "$LOG" 2>&1
+REPORT="$ROOT/data/freshness/reports/$(date -u +%Y-%m-%d).md"
+if [[ ! -f "$REPORT" ]]; then
+  osascript -e 'display notification "The run wrote no report; see data/freshness/weekly.log" with title "Macro Maxxer menu check"'
+  exit 0
+fi
+SUMMARY=("${(@f)$(node scripts/freshness/summarize.mjs "$REPORT")}")
+TEXT="${SUMMARY[1]//\"/\'}"
+echo "summary: $TEXT" >> "$LOG"
+osascript -e "display notification \"$TEXT\" with title \"Macro Maxxer menu check\""
+[[ "${SUMMARY[2]}" == "changed" ]] && open "$REPORT"
+exit 0
