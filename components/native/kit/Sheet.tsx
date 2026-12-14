@@ -8,7 +8,9 @@ import Button from "./Button";
 // Three sheet types on one shell (audit A2.2). Same corners, grabber, keyboard
 // lift and header layout everywhere:
 //   action   a list of actions; tapping one runs it (the caller closes)
-//   content  something to read or pick; "Done" top right
+//   content  something to read or pick
+// Action and content sheets have no Done button: swipe down (or tap outside)
+// closes them, as in iOS (Tef, 2026-12-14).
 //   form     settings or a confirm; round X top right, slate second + main button
 type Common = {
   title: string;
@@ -19,7 +21,7 @@ type Common = {
   badge?: number;
   onClose: () => void;
   tall?: boolean;
-  // Where focus lands on open; defaults to the close / Done / first action.
+  // Where focus lands on open; defaults to the close button / first action.
   initialFocusRef?: RefObject<HTMLElement | null>;
 };
 
@@ -46,8 +48,7 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions }: Common 
   const first = useRef<HTMLButtonElement>(null);
   return (
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={first}>
-      <Header id={id} title={title} subtitle={subtitle} lead={lead}
-        right={<Button kind="text" onClick={onClose} className="-mr-1 shrink-0 text-base">Done</Button>} />
+      <Header id={id} title={title} subtitle={subtitle} lead={lead} />
       <div className="min-h-0 overflow-y-auto px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">
         <ul className={`overflow-hidden rounded-3xl ${card}`}>
           {actions.map(({ label, icon: Icon, destructive, onSelect }, index) => (
@@ -65,13 +66,12 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions }: Common 
   );
 }
 
-export function ContentSheet({ title, subtitle, lead, badge, onClose, tall, initialFocusRef, doneLabel = "Done", extra, children }: Common & { doneLabel?: string; extra?: ReactNode; children: ReactNode }) {
+export function ContentSheet({ title, subtitle, lead, badge, onClose, tall, initialFocusRef, extra, children }: Common & { extra?: ReactNode; children: ReactNode }) {
   const id = useId();
-  const done = useRef<HTMLButtonElement>(null);
   return (
-    <SavedSheet titleId={id} onClose={onClose} initialFocusRef={initialFocusRef ?? done} tall={tall}>
+    <SavedSheet titleId={id} onClose={onClose} initialFocusRef={initialFocusRef} tall={tall}>
       <Header id={id} title={title} subtitle={subtitle} lead={lead} badge={badge}
-        right={<span className="-mr-1 flex shrink-0 items-center gap-1">{extra}<Button ref={done} kind="text" onClick={onClose} className="text-base">{doneLabel}</Button></span>} />
+        right={extra ? <span className="-mr-1 flex shrink-0 items-center gap-1">{extra}</span> : undefined} />
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">{children}</div>
     </SavedSheet>
   );

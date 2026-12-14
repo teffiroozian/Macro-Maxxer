@@ -26,10 +26,10 @@ export default function SavedHistory({ orders, restaurants, onOpen }: {
                 <li key={order.id}>
                   <button type="button" onClick={() => onOpen(order)} className={`block w-full cursor-pointer rounded-3xl px-3.5 py-3 text-left focus-ring ${card} ${pressable}`}>
                     <span className="flex items-center gap-2">
-                      <SavedPlace items={order.items} restaurants={restaurants} size={22} className="min-w-0 flex-1 text-[15px] font-bold" />
+                      <SavedPlace items={order.items} restaurants={restaurants} size={22} className="min-w-0 flex-1 font-heading text-[15px] font-bold tracking-[-0.02em]" />
                       <time dateTime={new Date(order.placedAt).toISOString()} className={`shrink-0 text-[13px] ${muted}`}>{formatOrderTime(order.placedAt)}</time>
                     </span>
-                    <span className={`mt-[5px] block truncate text-sm leading-[18px] ${soft}`}>{orderItemNames(order.items)}</span>
+                    <span className={`mt-2.5 block truncate text-sm leading-[18px] ${soft}`}>{orderItemNames(order.items)}</span>
                     <SavedMacros items={order.items} size="s" align="start" className="mt-2" />
                   </button>
                 </li>

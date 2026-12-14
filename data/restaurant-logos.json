@@ -1,5 +1,5 @@
 {
-  "_note": "Restaurant identification marks only. Logo usage is tracked separately from product photography permissions and is pending legal review before publication. logo.svg is the unmodified source mark centered on a square white tile; logo-source.svg is the mark as retrieved.",
+  "_note": "Restaurant identification marks only. Logo usage is tracked separately from product photography permissions and is pending legal review before publication. logo.svg is the unmodified source mark centered on a square white tile; logo-source.svg is the mark as retrieved. Since 2026-12-14 logo.svg wraps the restaurant's own App Store app icon where it has one (appIcon); the earlier mark is kept as logo-mark.svg.",
   "logos": {
     "cava": {
       "path": "/restaurants/cava/brand/logo.svg",
@@ -8,7 +8,16 @@
       "sourceLocator": "Inline SVG in the site header home link (fill set to black, inline style removed)",
       "retrievedAt": "2026-12-01",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/cava/brand/app-icon.png",
+        "app": "CAVA | Order Online",
+        "seller": "Cavamezze Grill, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/cava-order-online/id726270499?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/d6/41/1ad64126-15df-ec96-6895-99e95fecc108/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "in-n-out": {
       "path": "/restaurants/in-n-out/brand/logo.svg",
@@ -26,7 +35,16 @@
       "sourceLocator": "Inline SVG sprite symbol #icon-tb-mobile-logo used by the site header home link",
       "retrievedAt": "2026-12-03",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/tacobell/brand/app-icon.png",
+        "app": "Taco Bell Fast Food & Delivery",
+        "seller": "Taco Bell",
+        "appStoreUrl": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/3f/4b/523f4b5d-fa5f-afb1-d93f-0656602f7aec/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "wendys": {
       "path": "/restaurants/wendys/brand/logo.svg",
@@ -35,7 +53,16 @@
       "sourceLocator": "Inline SVG in the site header home link (aria-label \"Wendy’s home\") on order.wendys.com",
       "retrievedAt": "2026-12-03",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/wendys/brand/app-icon.png",
+        "app": "Wendy’s",
+        "seller": "Wendys International, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/wendys/id540518599?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/2b/3a/2c2b3a4f-758b-e25d-b89e-8ab6b07d1f5f/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "bk": {
       "path": "/restaurants/bk/brand/logo.svg",
@@ -44,7 +71,16 @@
       "sourceLocator": "Inline SVG in the site header home link (aria-label \"Burger King Logo. Navigate to Home\"), class and style removed",
       "retrievedAt": "2026-12-06",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/bk/brand/app-icon.png",
+        "app": "BURGER KING® App",
+        "seller": "Burger King Corporation",
+        "appStoreUrl": "https://apps.apple.com/us/app/burger-king-app/id638323895?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/a0/e5/70a0e5de-dd42-ecaf-13a2-3b9028817fba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "canes": {
       "path": "/restaurants/canes/brand/logo.svg",
@@ -53,7 +89,16 @@
       "sourceLocator": "Site header logo image (\"Raising Cane's Logo\") on https://www.raisingcanes.com/home/, 1000 × 1000 PNG with alpha",
       "retrievedAt": "2026-12-06",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/canes/brand/app-icon.png",
+        "app": "Raising Cane's Chicken Fingers",
+        "seller": "RAISING CANES RESTAURANTS, L.L.C.",
+        "appStoreUrl": "https://apps.apple.com/us/app/raising-canes-chicken-fingers/id1530642656?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/72/6f/b8726f3c-fbb9-d240-5655-cceb4aa9137b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "fiveguys": {
       "path": "/restaurants/fiveguys/brand/logo.svg",
@@ -62,7 +107,16 @@
       "sourceLocator": "Square logo linked from the fiveguys.com page head (logo-five-guys-square.svg, 140 × 140 red tile with the white wordmark)",
       "retrievedAt": "2026-12-06",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/fiveguys/brand/app-icon.png",
+        "app": "Five Guys Burgers & Fries",
+        "seller": "Five Guys Franchisor, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/five-guys-burgers-fries/id457494327?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/b9/2d/dab92dda-7a8d-26d7-9966-27cfd2966f05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "dominos": {
       "path": "/restaurants/dominos/brand/logo.svg",
@@ -71,7 +125,16 @@
       "sourceLocator": "Image in the site header home link (\"Domino's logo link, home or home page\") on https://www.dominos.com/; SVG served as image/svg+xml, last modified 9 Sep 2026",
       "retrievedAt": "2026-12-07",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/dominos/brand/app-icon.png",
+        "app": "Domino's Pizza USA",
+        "seller": "Domino's Pizza LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/67/d7/f767d76e-8eae-594c-f123-c7783bfce8e9/LiquidGlassAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "panda-express": {
       "path": "/restaurants/panda-express/brand/logo.svg",
@@ -80,7 +143,16 @@
       "sourceLocator": "Header logo on Panda's ordering site (img.logo, alt \"Panda Express Chinese Kitchen\", data-cy=header-panda-icon), served as image/svg+xml",
       "retrievedAt": "2026-12-07",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/panda-express/brand/app-icon.png",
+        "app": "Panda Express",
+        "seller": "Panda Restaurant Group, Inc.",
+        "appStoreUrl": "https://apps.apple.com/us/app/panda-express/id903990394?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/97/17/dd97179a-7f81-5657-002d-7b6d07cd1df3/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "subway": {
       "path": "/restaurants/subway/brand/logo.svg",
@@ -89,7 +161,16 @@
       "sourceLocator": "Header wordmark on the subway.com home page (img alt 'subway logo', /en-us/media_118b07f773130fd94df02a1e88280b3985d3bad7c.png, 480 × 96 PNG). subway.com refuses plain HTTP clients, so the file was saved through the Claude app's browser pane as logo-source.png.",
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/subway/brand/app-icon.png",
+        "app": "Subway®",
+        "seller": "Doctors Associates Inc",
+        "appStoreUrl": "https://apps.apple.com/us/app/subway/id901941015?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/d7/ab/52d7aba9-9ccd-2eb0-0ea5-f6d16eb2d07b/AppIconRelease-0-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "habit": {
       "path": "/restaurants/habit/brand/logo.svg",
@@ -98,7 +179,16 @@
       "sourceLocator": "Header logo on habitburger.com (img alt 'Habit Burger & Grill', habit-logo-2025.svg, 360 × 188 SVG)",
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/habit/brand/app-icon.png",
+        "app": "The Habit Burger & Grill",
+        "seller": "The Habit Restaurants, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/the-habit-burger-grill/id1398002552?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/63/dc/4e63dcab-1cd5-2219-443b-ed5b2ac9f48e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "mod": {
       "path": "/restaurants/mod/brand/logo.svg",
@@ -107,7 +197,16 @@
       "sourceLocator": "Header logo on modpizza.com (mod_logo_v4.svg, 201 × 36 SVG: red shield and MOD PIZZA wordmark)",
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/mod/brand/app-icon.png",
+        "app": "MOD Pizza",
+        "seller": "MOD Superfast Pizza, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/mod-pizza/id1240718758?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/ee/ae/32eeaeb4-8486-9beb-fbb9-073d63d1be27/AppIcon-0-0-1x_U007emarketing-0-1-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "panera": {
       "path": "/restaurants/panera/brand/logo.svg",
@@ -116,7 +215,16 @@
       "sourceLocator": "Header logo on panerabread.com (panera-bread-logo-no-mother-bread.svg, inline in the site header); saved by hand from the page because the site blocks scripted downloads",
       "retrievedAt": "2026-12-08",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/panera/brand/app-icon.png",
+        "app": "Panera Bread",
+        "seller": "Panera, LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/panera-bread/id692365393?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/ed/76/05ed7656-a446-0ea1-4cb6-23110b9deb0b/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "sweetgreen": {
       "path": "/restaurants/sweetgreen/brand/logo.svg",
@@ -125,7 +233,16 @@
       "sourceLocator": "Header wordmark on sweetgreen.com (inline SVG in a.branding, 'link to sweetgreen homepage'); saved from the page with the site's own .branding color (#00473c, screen.css) set as its fill, since the SVG itself takes currentColor",
       "retrievedAt": "2026-12-09",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/sweetgreen/brand/app-icon.png",
+        "app": "sweetgreen",
+        "seller": "Sweetgreen, Inc.",
+        "appStoreUrl": "https://apps.apple.com/us/app/sweetgreen/id594329490?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/e2/97/c8e29700-ebda-59f8-2322-33908c415bf8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "wingstop": {
       "path": "/restaurants/wingstop/brand/logo.svg",
@@ -134,7 +251,16 @@
       "sourceLocator": "Header logo on wingstop.com (img alt 'Wingstop', wingstop-logo-green.svg, 340 × 118 SVG)",
       "retrievedAt": "2026-12-10",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/wingstop/brand/app-icon.png",
+        "app": "Wingstop",
+        "seller": "Wingstop Restaurants, Inc.",
+        "appStoreUrl": "https://apps.apple.com/us/app/wingstop/id454719277?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/8d/39/268d39fc-40af-7274-df7d-bef0c90deced/AppIcon-prodWingstopOrdering-0-0-1x_U007emarketing-0-11-0-P3-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     },
     "daves-hot-chicken": {
       "path": "/restaurants/daves-hot-chicken/brand/logo.svg",
@@ -143,7 +269,44 @@
       "sourceLocator": "daveshotchicken.com apple-touch-icon (512 x 512 PNG, the round Dave's Hot Chicken badge on red); the header logo is a white-only SVG that disappears on the white tile",
       "retrievedAt": "2026-12-11",
       "usage": "restaurant-identification",
-      "legalReview": "pending"
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/daves-hot-chicken/brand/app-icon.png",
+        "app": "Dave’s Hot Chicken®",
+        "seller": "DAVES HOT CHICKEN FRANCHISE CO., LLC",
+        "appStoreUrl": "https://apps.apple.com/us/app/daves-hot-chicken/id1668228991?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/54/5e/10545ed5-6312-c865-4317-71e038ca6b3b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
+    },
+    "chickfila": {
+      "path": "/restaurants/chickfila/brand/logo.svg",
+      "usage": "restaurant-identification",
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/chickfila/brand/app-icon.png",
+        "app": "Chick-fil-A",
+        "seller": "Chick-fil-A, Inc.",
+        "appStoreUrl": "https://apps.apple.com/us/app/chick-fil-a/id488818252?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/82/16/898216e3-65bb-d0cd-e844-8167ade6c714/app-icon-release-glass-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
+    },
+    "chipotle": {
+      "path": "/restaurants/chipotle/brand/logo.svg",
+      "usage": "restaurant-identification",
+      "legalReview": "pending",
+      "appIcon": {
+        "path": "/restaurants/chipotle/brand/app-icon.png",
+        "app": "Chipotle",
+        "seller": "Chipotle Mexican Grill",
+        "appStoreUrl": "https://apps.apple.com/us/app/chipotle/id327228455?uo=4",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/3f/ba/b63fba61-8844-9f15-5d5d-d8782473012b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+        "retrievedAt": "2026-12-14",
+        "note": "logo.svg shows the restaurant's own App Store icon (Tef, 2026-12-14); the earlier mark is logo-mark.svg"
+      }
     }
   }
 }

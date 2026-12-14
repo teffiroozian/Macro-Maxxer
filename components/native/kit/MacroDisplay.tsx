@@ -44,7 +44,8 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   // Which columns to show; the default is the four macros.
   keys?: readonly StackKey[];
   size?: "m" | "s";
-  align?: "spread" | "start";
+  // "left": packed at the start and each number/label left-aligned (saved meal cards, Tef 2026-12-14).
+  align?: "spread" | "start" | "left";
   // Thin lines between columns, for totals that sit on their own (islands).
   dividers?: boolean;
   // Greyed out while nothing is picked yet.
@@ -60,7 +61,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   const sizes = SIZES[compact && size === "s" ? "xs" : size];
   return (
     <div
-      className={`${align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
+      className={`${align === "start" || align === "left" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
       aria-live={live ? "polite" : undefined}
       aria-atomic={live || undefined}
       aria-label={live ? macroSummary(values, coverage, keys) : undefined}
@@ -70,7 +71,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
         const shown = text(key, values, coverage);
         const known = shown !== "—";
         return (
-          <span key={key} className={`flex min-w-0 flex-col items-center text-center ${sizes.gap} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
+          <span key={key} className={`flex min-w-0 flex-col ${align === "left" ? "items-start text-left" : "items-center text-center"} ${sizes.gap} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
             <span className={`block max-w-full truncate font-heading font-bold tracking-[-0.02em] tabular-nums ${sizes.value} ${muted || !known ? "text-slate-400" : macroColorTokens[key].valueClassName}`}>{shown}</span>
             <span className={`block text-slate-500 dark:text-slate-400 ${sizes.label}`}>{compact && key === "calories" ? "Cal" : MACRO_LABELS[key]}</span>
             {delta !== undefined ? (

@@ -1,29 +1,28 @@
 "use client";
 import Link from "@/components/native/NativeLink";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Copy, Pencil, Trash2, Type } from "lucide-react";
 import SavedDeleteSheet from "@/components/native/saved/SavedDeleteSheet";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
-import SavedDetailSheet from "@/components/native/saved/SavedDetailSheet";
+import SavedMealCard from "@/components/native/saved/SavedMealCard";
+import SavedMealMenu from "@/components/native/saved/SavedMealMenu";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
-import SavedCover from "@/components/native/saved/SavedCover";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { peekMealEditFlash, takeMealEditFlash } from "@/lib/native/mealEdit";
-import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import { restoreOrder } from "@/lib/native/orderWorkspace";
 import { changeMeal, copyItems, duplicateMeal } from "@/lib/native/savedLibrary";
 import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import HomeMacroRow from "./HomeMacroRow";
+import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 
-type Overlay = { kind: "meal" | "rename" | "delete"; id: string };
+type Overlay = { kind: "menu" | "rename" | "delete"; id: string };
 
-// Tapping a meal opens its sheet right here, the same one Saved uses.
+// The same card as the Saved tab: tap opens the restaurant with the meal in the order,
+// + adds it, the 3 dots hold the rest.
 export default function SavedMealsCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
+  const openMeal = useOpenSavedMeal();
   const { meals, updateMeals } = useSavedLibrary();
   const mealEdit = useMealEditActions();
   const { items, changeItems, dismissLastAddedPreview } = useCart();
@@ -64,33 +63,22 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
         <Link href="/saved" className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</Link>
       </div>
       <div className="native-home-carousel" aria-label="Saved meals">
-        {meals.slice(0, 8).map((m) => {
-          const brands = [...new Set(m.items.map((i) => i.restaurantId))].flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
-          return (
-            <button key={m.id} type="button" onClick={() => setOverlay({ kind: "meal", id: m.id })} className="w-[300px] shrink-0 cursor-pointer snap-start overflow-hidden rounded-[28px] border border-black/8 bg-white text-left shadow-elev-2 active:scale-[.99] focus-ring dark:border-hairline dark:bg-surface-card">
-              <SavedCover items={m.items} restaurants={restaurants} className="h-[200px] w-full" />
-              <div className="px-[18px] pb-5 pt-4">
-                <h3 className="font-heading truncate text-lg font-bold leading-6 tracking-[-0.02em]">{m.name}</h3>
-                <p className="mt-1 flex items-center gap-1.5 text-[13px] text-slate-500 dark:text-slate-400">
-                  {brands[0] ? <NativeRestaurantLogo src={brands[0].logo} size={18} /> : null}
-                  <span className="truncate">{brands.length > 1 ? `${brands.length} restaurants` : brands[0]?.name ?? "Restaurant"}</span>
-                </p>
-                <div className="mt-[18px]"><HomeMacroRow totals={buildCartMacroTotals(m.items)} approximate={hasPartialCartNutritionData(m.items)} /></div>
-              </div>
-            </button>
-          );
-        })}
+        {meals.slice(0, 8).map((m) => (
+          <SavedMealCard
+            key={m.id} meal={m} restaurants={restaurants} className="w-[320px] shrink-0 snap-start shadow-elev-2" coverClassName="h-[180px]"
+            onOpen={() => openMeal(m)}
+            onMenu={() => setOverlay({ kind: "menu", id: m.id })}
+            onAdd={() => add(m)}
+          />
+        ))}
       </div>
-      {overlay?.kind === "meal" && meal ? (
-        <SavedDetailSheet
-          key="meal" title={meal.name} items={meal.items} restaurants={restaurants} listTitle="In this meal" onClose={close}
-          primary={{ label: "Add to order", run: () => add(meal) }}
-          actions={[
-            { label: "Edit", icon: Pencil, run: () => { close(); mealEdit.start(meal); } },
-            { label: "Rename", icon: Type, run: () => setOverlay({ kind: "rename", id: meal.id }) },
-            { label: "Duplicate", icon: Copy, run: () => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); } },
-            { label: "Delete", icon: Trash2, danger: true, run: () => setOverlay({ kind: "delete", id: meal.id }) },
-          ]}
+      {overlay?.kind === "menu" && meal ? (
+        <SavedMealMenu
+          key="menu" meal={meal} restaurants={restaurants} onClose={close}
+          onRename={() => setOverlay({ kind: "rename", id: meal.id })}
+          onEdit={() => { close(); mealEdit.start(meal); }}
+          onDuplicate={() => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); }}
+          onDelete={() => setOverlay({ kind: "delete", id: meal.id })}
         />
       ) : null}
       {overlay?.kind === "delete" && meal ? (

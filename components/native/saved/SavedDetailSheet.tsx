@@ -6,7 +6,6 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { countLabel, customizationLine, itemCount, mealMeta } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import Button from "@/components/native/kit/Button";
 import SavedMacros from "./SavedMacros";
 import SavedPhoto from "./SavedPhoto";
 import SavedPlace from "./SavedPlace";
@@ -62,7 +61,6 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
             <p className={`mt-0.5 truncate text-[14.5px] leading-5 ${muted}`}>{subline}</p>
           </div>
           {onMore || more.length ? <button type="button" aria-label="More" aria-haspopup="menu" aria-expanded={menuOpen} onClick={onMore ?? (() => setMenuOpen((open) => !open))} className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring ${card}`}><Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" /></button> : null}
-          <Button kind="text" onClick={onClose} className="-mr-1 shrink-0 text-base">Done</Button>
         </div>
         <SavedMacros items={items} size="m" className="mt-[18px]" />
         {changes && !changes.length ? null : (

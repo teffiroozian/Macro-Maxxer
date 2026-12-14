@@ -9,7 +9,7 @@ import OrderSheet from "./OrderSheet";
 
 export default function OrderMealPicker({ meals, restaurants, onAdd, onClose }: { meals: SavedMeal[]; restaurants: RestaurantIndexEntry[]; onAdd: (meal: SavedMeal) => void; onClose: () => void }) {
   return (
-    <OrderSheet title="Choose a saved meal" closeLabel="Cancel" onClose={onClose}>
+    <OrderSheet title="Choose a saved meal" onClose={onClose}>
       {meals.length ? (
         <ul className="flex flex-col gap-2.5">
           {meals.map((meal) => (
