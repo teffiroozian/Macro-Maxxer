@@ -4,6 +4,7 @@ import { DAILY_VALUES, percentDV } from "./nativeItemModel";
 import type { Nutrition } from "@/types/nutrition";
 import type { FactsPart } from "./factsParts";
 import { roundCalories } from "@/lib/calorieRounding";
+import { useSheetDragToClose } from "@/hooks/useSheetDragToClose";
 
 type Row = { label: string; value: number | undefined; unit: string; dv?: number; bold?: boolean; sub?: boolean };
 
@@ -20,8 +21,9 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
   const nutrition = part?.nutrition ?? total;
   const isWhole = !part || part === parts[0];
   const servingSize = part ? (isWhole ? `${part.count} items` : part.count > 1 ? `${part.count} items` : "1 item") : "1 item";
-  const [drag, setDrag] = useState(0);
-  const startY = useRef<number | null>(null);
+  // Pull down anywhere on the sheet (or from its list once scrolled to the top) to close.
+  const panelRef = useRef<HTMLDivElement>(null);
+  useSheetDragToClose(panelRef, onClose, open);
   const closeRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (!open) return;
@@ -49,13 +51,10 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
     <div className={`absolute inset-0 z-50 ${open ? "" : "pointer-events-none"}`} aria-hidden={!open}>
       <button type="button" tabIndex={-1} aria-label="Close nutrition facts" onClick={onClose}
         className={`absolute inset-0 bg-[rgba(15,23,42,0.42)] transition-opacity duration-300 motion-reduce:transition-none ${open ? "opacity-100" : "opacity-0"}`} />
-      <div role="dialog" aria-modal="true" aria-label="Nutrition Facts"
-        style={{ transform: open ? `translateY(${drag}px)` : "translateY(105%)", transitionDuration: drag ? "0ms" : undefined }}
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Nutrition Facts"
+        style={open ? undefined : { transform: "translateY(105%)" }}
         className="absolute inset-x-0 bottom-0 flex max-h-[88%] flex-col rounded-t-[32px] bg-white shadow-[0_-12px_40px_rgba(15,23,42,0.18)] transition-transform duration-[400ms] ease-[cubic-bezier(.3,.9,.3,1)] motion-reduce:transition-none">
-        <div className="touch-none px-5 pb-3 pt-[10px]"
-          onTouchStart={(e) => { startY.current = e.touches[0].clientY; }}
-          onTouchMove={(e) => { if (startY.current !== null) setDrag(Math.max(0, e.touches[0].clientY - startY.current)); }}
-          onTouchEnd={() => { const shouldClose = drag > 90; startY.current = null; setDrag(0); if (shouldClose) onClose(); }}>
+        <div className="px-5 pb-3 pt-[10px]">
           <div className="mx-auto mb-3 h-[5px] w-9 rounded-full bg-[#d4d9e0]" />
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
