@@ -1,4 +1,5 @@
 "use client";
+import { islandCard, islandOnPage } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useMemo, useState } from "react";
 import NativeItemTopBar, { useItemTopBar } from "./NativeItemTopBar";
@@ -305,7 +306,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
       </div>
 
       {/* White total island, same family as the build-your-own total. */}
-      <div className="absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)] z-30 flex flex-col gap-[10px] rounded-[30px] bg-white px-2 pb-2 pt-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card">
+      <div className={`${islandOnPage} ${islandCard}`}>
         {status ? <p className="px-3 text-center text-[13px] font-bold text-slate-900 dark:text-slate-50">{item.name} · {status}</p> : null}
         {anyPicked ? <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" /> : null}
         <MacroTotalRow result={anyPicked ? islandCoverage : { ...islandCoverage, totals: EMPTY }} muted={!anyPicked} />

@@ -1,4 +1,5 @@
 "use client";
+import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { AlignLeft, ArrowDown, ArrowUp, ArrowUpNarrowWide, Candy, Check, ChevronDown, Drumstick, Info, Droplet, Flame, Hexagon, Leaf, ListChecks, Minus, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { FIBER_COLOR, getDarkRangeColor } from "@/components/nutrition/metricColors";
@@ -12,7 +13,7 @@ import {
   type NutritionFilterKey, type RestaurantMenu, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import type { MenuItem } from "@/types/menu";
-import MenuSheet, { segment, segments } from "./MenuSheet";
+import MenuSheet from "./MenuSheet";
 
 type Section = "rank" | "categories" | "nutrition";
 
@@ -289,9 +290,8 @@ function MainLimit({ label, Icon, text, value, bounds, values, color, presets, m
       <div className="flex h-9 items-center">
         <input type="range" aria-label={label} aria-valuetext={text} min={bounds.min} max={bounds.max} step={step} value={current} onChange={(event) => { const next = Number(event.target.value); onChange(next === rest ? undefined : next); }} className={`nutrition-range native-menu-range ${minimum ? "minimum" : ""}`} style={rangeStyle(color, fill)} />
       </div>
-      <div role="radiogroup" aria-label={`${label} presets`} className={`mt-1 ${segments}`}>
-        {ordered.map((preset) => <button key={preset.label} type="button" role="radio" aria-checked={value === preset.value} onClick={() => onChange(preset.value)} className={`${segment(value === preset.value)} !text-sm`}>{preset.label}</button>)}
-      </div>
+      <Tabs label={`${label} presets`} role="choice" className="mt-1" value={ordered.find((preset) => preset.value === value)?.label} onChange={(picked) => onChange(ordered.find((preset) => preset.label === picked)?.value)}
+        options={ordered.map((preset) => ({ value: preset.label, label: preset.label }))} />
     </section>
   );
 }

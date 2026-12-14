@@ -1,4 +1,5 @@
 "use client";
+import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -40,7 +41,7 @@ export default function NativeOrderBar() {
       <div aria-hidden="true" className="h-[104px]" />
       {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
-        className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2 rounded-[26px] bg-white px-2 pb-2.5 pt-1.5 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
+        className={`${islandAboveTabs} ${islandCard}`}>
         <button type="button" aria-expanded={expanded} onClick={() => setOpen(!open)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
           {expanded ? null : (
             <span aria-hidden="true" className="flex pl-2">

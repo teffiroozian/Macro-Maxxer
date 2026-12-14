@@ -9,6 +9,12 @@ import { MacroStack, type MacroCoverages, type MacroValues } from "./MacroDispla
 // Order bar. Same position above the tab bar, same 30px card, same parts top
 // to bottom: a summary row that opens a review, the macro total (M, dividers),
 // then quantity and the Large main button.
+// The island card and its two spots, shared by every floating bar.
+export const islandCard = "z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2.5 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50";
+// Above the tab bar (builders, Order bar) or at the foot of a full-screen page (item, bundle).
+export const islandAboveTabs = "fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)]";
+export const islandOnPage = "absolute inset-x-[10px] bottom-[calc(var(--safe-area-bottom)+22px)]";
+
 export default function Island({ title, summary, avatars, open = false, onToggle, review, values, coverage, muted, quantity, onQuantity, action, label, offset = 72 }: {
   title: string;
   // Shown after the title while closed ("2 items", "Pick your ingredients").
@@ -39,7 +45,7 @@ export default function Island({ title, summary, avatars, open = false, onToggle
     <>
       <div aria-hidden="true" onClick={() => onToggle?.(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-100" : "pointer-events-none opacity-0"}`} />
       <section aria-label={label ?? title} style={{ bottom: `calc(var(--native-nav-bottom) + ${offset}px)` }}
-        className="fixed inset-x-[10px] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
+        className={`fixed inset-x-[10px] ${islandCard}`}>
         <button type="button" aria-expanded={onToggle ? expanded : undefined} disabled={!onToggle || !review} onClick={() => onToggle?.(!open)}
           className="flex h-11 cursor-pointer items-center gap-2 rounded-[22px] pl-1.5 pr-2 text-left disabled:cursor-default focus-ring">
           {expanded || !avatars ? null : <span aria-hidden="true" className="flex pl-2">{avatars}</span>}

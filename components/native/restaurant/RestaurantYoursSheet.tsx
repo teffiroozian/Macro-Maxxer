@@ -1,4 +1,5 @@
 "use client";
+import Tabs from "@/components/native/kit/Tabs";
 import { useRef, useState } from "react";
 import { Plus, X } from "lucide-react";
 import { formatOrderDate, orderItemNames, orderPhotos } from "@/components/native/home/orderPresentation";
@@ -8,7 +9,6 @@ import SavedSheet from "@/components/native/saved/SavedSheet";
 import { addCircle, card, muted, soft } from "@/components/native/saved/savedStyles";
 import type { PastOrder, SavedMeal } from "@/lib/native/homeCollections";
 import type { CartItem } from "@/types/cart";
-import { segment, segments } from "./menu/MenuSheet";
 import type { YoursTab } from "./RestaurantShortcuts";
 
 // onClose must be stable, see SavedSheet.
@@ -32,9 +32,7 @@ export default function RestaurantYoursSheet({ name, meals, orders, initial, onA
         <button ref={close} type="button" aria-label="Close" onClick={onClose} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full focus-ring"><span className="flex size-10 items-center justify-center rounded-full bg-slate-200/70 dark:bg-surface-hover"><X size={17} strokeWidth={2.4} aria-hidden="true" /></span></button>
       </div>
       <div className="shrink-0 px-5">
-        <div role="radiogroup" aria-label="Show" className={segments}>
-          {([["meals", "Saved meals"], ["orders", "Previous orders"]] as const).map(([value, label]) => <button key={value} type="button" role="radio" aria-checked={tab === value} onClick={() => setTab(value)} className={segment(tab === value)}>{label}</button>)}
-        </div>
+        <Tabs label="Show" role="choice" value={tab} onChange={setTab} options={[{ value: "meals", label: "Saved meals" }, { value: "orders", label: "Previous orders" }]} />
       </div>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(2rem,var(--safe-area-bottom))] pt-3.5">
         {rows.length ? (

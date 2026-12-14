@@ -1,4 +1,5 @@
 "use client";
+import Tabs from "@/components/native/kit/Tabs";
 import { useState } from "react";
 import { getDefaultVariantId } from "@/lib/menuItemCalculations";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
@@ -22,17 +23,8 @@ function SizeControl({ option, selectedVariantId, onSelectVariant }: { option: M
   const variants = option.variants ?? [];
   if (variants.length < 2 || option.hideVariantSelector || option.disableVariantSelector) return null;
   return (
-    <div role="radiogroup" aria-label={`${option.name} size`} className="flex rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
-      {variants.map((variant) => {
-        const selected = variant.id === selectedVariantId;
-        return (
-          <button key={variant.id} type="button" role="radio" aria-checked={selected} onClick={() => onSelectVariant(variant.id)}
-            className={`min-h-8 rounded-[9px] px-[11px] py-1.5 text-[12.5px] font-bold transition-[background-color,color,box-shadow] duration-200 motion-reduce:transition-none ${selected ? "bg-white text-slate-900 shadow-[0_1px_4px_rgba(15,23,42,0.14)] dark:bg-surface-card dark:text-slate-50" : "text-slate-500 dark:text-slate-400"} focus-ring`}>
-            {variant.label}
-          </button>
-        );
-      })}
-    </div>
+    <Tabs label={`${option.name} size`} role="choice" size="s" fit value={selectedVariantId} onChange={onSelectVariant}
+      options={variants.map((variant) => ({ value: variant.id, label: variant.label }))} />
   );
 }
 
