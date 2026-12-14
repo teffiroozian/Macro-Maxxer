@@ -239,7 +239,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
           onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        <NativeOrderBar />
+        <NativeOrderBar restaurantId={id} />
       </>
     );
   }
@@ -331,7 +331,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
       {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
       {/* Searching is about finding an item; the order bar comes back after. */}
-      {searching ? null : <NativeOrderBar />}
+      {searching ? null : <NativeOrderBar restaurantId={id} />}
     </>
   );
 }

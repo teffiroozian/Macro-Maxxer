@@ -3,7 +3,8 @@ import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, Trash2 } from "lucide-react";
+import { ActionSheet } from "@/components/native/kit/Sheet";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { NativeMacroLine } from "@/components/native/item/NativeChoiceLayout";
 import NativeStepper from "@/components/native/item/NativeStepper";
@@ -19,10 +20,13 @@ import { slideForward } from "@/lib/native/pageTransition";
 // The order, always in reach while you browse: item count and live totals above the
 // tab bar. Tap it to review every item (change a count, or take one off with the trash
 // at 1) and go to the full order. It replaces the "Just added" sheet and the Undo toast.
-export default function NativeOrderBar() {
+// restaurantId: on a restaurant page the bar only shows that restaurant's order;
+// another restaurant's order stays out of the way until you add from here (Tef, 2026-12-14).
+export default function NativeOrderBar({ restaurantId }: { restaurantId?: string }) {
   const router = useRouter();
-  const { items, updateQuantity, removeItem } = useCart();
+  const { items, updateQuantity, removeItem, clearCart } = useCart();
   const [open, setOpen] = useState(false);
+  const [confirming, setConfirming] = useState(false);
   const coverage = useMemo(() => buildCartNutritionCoverage(items), [items]);
   const count = items.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -34,6 +38,7 @@ export default function NativeOrderBar() {
   }, [open]);
 
   if (count === 0) return null;
+  if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return null;
   const expanded = open && items.length > 0;
   return (
     <>
@@ -43,21 +48,25 @@ export default function NativeOrderBar() {
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
         data-floating-island=""
         className={`${islandAboveTabs} ${islandCard}`}>
-        <button type="button" aria-expanded={expanded} onClick={() => setOpen(!open)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
-          {expanded ? null : (
+        {expanded ? (
+          <div className="flex h-10 items-center gap-2 pl-1.5 pr-2">
+            <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{count} {count === 1 ? "item" : "items"}</span>
+            <button type="button" onClick={() => setConfirming(true)} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Clear</button>
+            <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center gap-[3px] text-sm font-extrabold text-accent-strong focus-ring">
+              Hide<ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" />
+            </button>
+          </div>
+        ) : (
+          <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
             <span aria-hidden="true" className="flex pl-2">
               {items.slice(0, 4).map((item) => (
                 <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="-ml-2 size-7 overflow-hidden rounded-full border-2 border-white bg-slate-100 shadow-[0_1px_2px_rgb(15_23_42/0.2)]" fallback={<CutleryIcon className="size-3 text-slate-400" />} />
               ))}
             </span>
-          )}
-          <span className={`min-w-0 flex-1 truncate ${expanded ? "pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]" : "text-sm font-bold"}`}>
-            {count} {count === 1 ? "item" : "items"}
-          </span>
-          <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">
-            {expanded ? "Hide" : "Review"}{expanded ? <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" /> : <ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" />}
-          </span>
-        </button>
+            <span className="min-w-0 flex-1 truncate text-sm font-bold">{count} {count === 1 ? "item" : "items"}</span>
+            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">Review<ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" /></span>
+          </button>
+        )}
 
         {expanded ? (
           <ul aria-label="In your order" className="-mt-1 overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
@@ -74,6 +83,10 @@ export default function NativeOrderBar() {
           </button>
         ) : null}
       </section>
+      {confirming ? (
+        <ActionSheet title="Clear your order?" subtitle={`${count} ${count === 1 ? "item" : "items"} will be removed.`} onClose={() => setConfirming(false)}
+          actions={[{ label: "Clear order", icon: Trash2, destructive: true, onSelect: () => { setConfirming(false); setOpen(false); clearCart(); } }]} />
+      ) : null}
     </>
   );
 }

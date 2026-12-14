@@ -251,7 +251,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        <NativeOrderBar />
+        <NativeOrderBar restaurantId={id} />
       </>
     );
   }
@@ -292,7 +292,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
       </main>
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
       {/* The order so far, on the page and the menus; a build has its own card instead. */}
-      {searching ? null : <NativeOrderBar />}
+      {searching ? null : <NativeOrderBar restaurantId={id} />}
     </>
   );
 }

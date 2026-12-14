@@ -3,6 +3,7 @@ import type { PastOrder } from "@/lib/native/homeCollections";
 import { formatOrderTime, groupOrders } from "@/lib/native/savedLibrary";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import SavedMacros from "./SavedMacros";
+import SavedPhotoStrip from "./SavedPhotoStrip";
 import SavedPlace from "./SavedPlace";
 import { card, muted, pressable, soft } from "./savedStyles";
 
@@ -29,8 +30,9 @@ export default function SavedHistory({ orders, restaurants, onOpen }: {
                       <SavedPlace items={order.items} restaurants={restaurants} size={22} className="min-w-0 flex-1 font-heading text-[15px] font-bold tracking-[-0.02em]" />
                       <time dateTime={new Date(order.placedAt).toISOString()} className={`shrink-0 text-[13px] ${muted}`}>{formatOrderTime(order.placedAt)}</time>
                     </span>
-                    <span className={`mt-2.5 block truncate text-sm leading-[18px] ${soft}`}>{orderItemNames(order.items)}</span>
-                    <SavedMacros items={order.items} size="s" align="start" className="mt-2" />
+                    <span className="sr-only">{orderItemNames(order.items)}</span>
+                    <SavedPhotoStrip items={order.items} restaurants={restaurants} className="mt-2.5" />
+                    <SavedMacros items={order.items} size="s" align="start" className="mt-2.5" />
                   </button>
                 </li>
               ))}

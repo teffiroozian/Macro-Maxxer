@@ -1,8 +1,9 @@
 "use client";
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { Candy, ChevronDown, Droplet, Drumstick, Flame, Hexagon, Leaf, Wheat, Zap, type LucideIcon } from "lucide-react";
+import { kitButtonClass } from "@/components/native/kit/Button";
+import { NativeSortRow } from "@/components/native/NativeSectionSort";
 import { formatNutrient } from "@/components/native/cart/cartPresentation";
-import NativeFactsCard from "@/components/native/item/NativeFactsCard";
 import { card, muted, soft } from "@/components/native/saved/savedStyles";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
@@ -24,6 +25,7 @@ const METRICS: Metric[] = [
   { key: "sugars", label: "Sugars", unit: "g" },
   { key: "fiber", label: "Fiber", unit: "g" },
 ];
+const ICONS: Record<Metric["key"], LucideIcon> = { protein: Drumstick, carbs: Wheat, totalFat: Droplet, score: Zap, calories: Flame, sodium: Hexagon, sugars: Candy, fiber: Leaf };
 const CORE = new Set<Metric["key"]>(["calories", "protein", "carbs", "totalFat"]);
 const isCore = (key: Metric["key"]): key is CoreKey => CORE.has(key);
 
@@ -51,30 +53,25 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
   const top = Math.max(...lines.map(value), 0);
   const show = (v: number) => (active.key === "score" ? `${formatScore(v)}g` : formatNutrient(active.key, v, active.unit));
   const coreColor = isCore(active.key) ? macroColorTokens[active.key] : null;
+  const cells = [
+    { label: "Sodium", value: nutrition.sodium, unit: "mg" },
+    { label: "Sugars", value: nutrition.sugars, unit: "g" },
+    { label: "Fiber", value: nutrition.fiber, unit: "g" },
+  ].filter((cell): cell is typeof cell & { value: number } => typeof cell.value === "number" && Number.isFinite(cell.value));
   const noun = (kind?: string) => (kind === "items" ? "items" : "ingredients");
 
   return (
-    <section className="px-[18px] pt-[22px]">
-      <h2 className="flex h-11 items-center text-xl font-bold">Meal analysis</h2>
-      <div className={`rounded-3xl pb-2 pt-4 ${card}`}>
-        <h3 className="px-4 text-lg font-bold">Macro breakdown</h3>
-        <div className="mt-3 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          <div role="group" aria-label="Rank items by" className="flex h-11 w-max min-w-full rounded-2xl bg-slate-200/70 p-1 dark:bg-app-background">
-            {offered.map(({ key, label }) => {
-              const on = key === active.key;
-              return (
-                <button key={key} type="button" aria-pressed={on} onClick={(event) => { setMetric(key); setOpen(null); event.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" }); }}
-                  className={`flex flex-1 shrink-0 cursor-pointer items-center justify-center whitespace-nowrap rounded-xl px-3.5 text-sm transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-white font-bold text-accent-strong shadow-[0_1px_3px_rgba(15,23,42,0.12)] dark:bg-surface-hover" : `font-semibold ${soft}`}`}>
-                  {label}
-                </button>
-              );
-            })}
-          </div>
+    <section className="px-[18px] pt-[22px]" aria-labelledby="order-breakdown-title">
+      {/* Section titles sit outside the cards, like Home's sections (Tef, 2026-12-14). */}
+      <h2 id="order-breakdown-title" className="flex h-11 items-center text-xl font-bold">Macro breakdown</h2>
+      <div className={`rounded-3xl pb-2 pt-2 ${card}`}>
+        <div className="flex items-center justify-between gap-3 px-4">
+          <NativeSortRow title="Macro breakdown" value={active.key} options={offered.map(({ key, label }) => ({ value: key, label, Icon: ICONS[key] }))} onChange={(key) => { setMetric(key); setOpen(null); }} />
         </div>
-        <p className={`px-4 pt-3 text-[13px] leading-[18px] ${muted}`}>
+        <p className={`px-4 pt-1 text-[13px] leading-[18px] ${muted}`}>
           {active.key === "score"
             ? "Grams of protein in every 100 calories. Higher means more protein for the calories."
-            : <><b className="font-bold text-slate-700 dark:text-slate-200">{show(total)}</b> in this order</>}
+            : <><b className="font-bold text-slate-700 dark:text-slate-200">{show(total)}</b> {active.label.toLowerCase()} in this order</>}
         </p>
         <ul className="mt-1.5 flex flex-col">
           {ranked.map((line) => {
@@ -119,9 +116,19 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
           })}
         </ul>
       </div>
-      <div className={`mt-3 rounded-3xl pb-4 pt-4 ${card}`}>
-        <h3 className="mb-3.5 px-5 text-lg font-bold">Nutrition Facts</h3>
-        <NativeFactsCard nutrition={nutrition} onOpen={onFacts} />
+      <h2 className="mt-6 flex h-11 items-center text-xl font-bold">Nutrition Facts</h2>
+      <div className={`rounded-3xl px-4 pb-4 pt-4 ${card}`}>
+        {cells.length ? (
+          <div className="flex">
+            {cells.map((cell, index) => (
+              <span key={cell.label} className={`flex flex-1 flex-col items-center gap-1 px-2 ${index ? "border-l border-surface-well" : ""}`}>
+                <span className="font-heading text-base font-bold leading-5 tabular-nums">{Math.round(cell.value).toLocaleString("en-US")}{cell.unit}</span>
+                <span className={`text-xs leading-4 ${muted}`}>{cell.label}</span>
+              </span>
+            ))}
+          </div>
+        ) : null}
+        <button type="button" aria-haspopup="dialog" onClick={onFacts} className={`${cells.length ? "mt-4" : ""} ${kitButtonClass({ kind: "secondary", block: true })}`}>See the full label</button>
       </div>
     </section>
   );
