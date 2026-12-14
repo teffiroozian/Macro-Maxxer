@@ -12751,7 +12751,7 @@
           "transFat": 0,
           "cholesterol": 80,
           "sodium": 910,
-          "fiber": 11,
+          "fiber": 2,
           "sugars": 1
         },
         "defaultOrder": 29,
@@ -12803,9 +12803,11 @@
               "transFat": 0,
               "cholesterol": 30,
               "sodium": 360,
-              "fiber": 4,
+              "fiber": 0,
               "sugars": 0
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
             "source": {
               "menu": {
                 "tags": [],
@@ -12821,13 +12823,13 @@
                   "scope": "https://www.bk.com/menu"
                 },
                 "nutrition": {
-                  "method": "published",
+                  "method": "nutrition-override",
                   "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
                   "linkedFrom": "https://www.bk.com/menu",
                   "retrievedAt": "2026-12-05T06:54:41.312Z",
                   "provider": "Burger King store app menu (bk.com)",
-                  "panel": "BK entry item_99393",
-                  "matchedBy": "store menu entry id"
+                  "panel": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
+                  "matchedBy": "approved nutrition override"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -12854,9 +12856,11 @@
               "transFat": 0,
               "cholesterol": 80,
               "sodium": 910,
-              "fiber": 11,
+              "fiber": 2,
               "sugars": 1
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
             "source": {
               "menu": {
                 "tags": [],
@@ -12872,13 +12876,13 @@
                   "scope": "https://www.bk.com/menu"
                 },
                 "nutrition": {
-                  "method": "published",
+                  "method": "nutrition-override",
                   "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
                   "linkedFrom": "https://www.bk.com/menu",
                   "retrievedAt": "2026-12-05T06:54:41.312Z",
                   "provider": "Burger King store app menu (bk.com)",
-                  "panel": "BK entry item_99395",
-                  "matchedBy": "store menu entry id"
+                  "panel": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
+                  "matchedBy": "approved nutrition override"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -12905,9 +12909,11 @@
               "transFat": 0,
               "cholesterol": 160,
               "sodium": 1820,
-              "fiber": 21,
+              "fiber": 5,
               "sugars": 2
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
             "source": {
               "menu": {
                 "tags": [],
@@ -12923,13 +12929,13 @@
                   "scope": "https://www.bk.com/menu"
                 },
                 "nutrition": {
-                  "method": "published",
+                  "method": "nutrition-override",
                   "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
                   "linkedFrom": "https://www.bk.com/menu",
                   "retrievedAt": "2026-12-05T06:54:41.312Z",
                   "provider": "Burger King store app menu (bk.com)",
-                  "panel": "BK entry item_99396",
-                  "matchedBy": "store menu entry id"
+                  "panel": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
+                  "matchedBy": "approved nutrition override"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -30096,7 +30102,7 @@
           "transFat": 0,
           "cholesterol": 50,
           "sodium": 550,
-          "fiber": 6,
+          "fiber": 1,
           "sugars": 1
         },
         "defaultOrder": 116,
@@ -30116,13 +30122,13 @@
               "trialKind": "bundle-only version"
             },
             "nutrition": {
-              "method": "published",
+              "method": "nutrition-override",
               "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
               "linkedFrom": "https://www.bk.com/menu",
               "retrievedAt": "2026-12-05T06:54:41.312Z",
               "provider": "Burger King store app menu (bk.com)",
-              "panel": "BK entry item_99394",
-              "matchedBy": "store menu entry id"
+              "panel": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
+              "matchedBy": "approved nutrition override"
             },
             "image": {
               "fallback": "/logo.svg",
@@ -30132,7 +30138,9 @@
             }
           }
         },
-        "sourceOnly": true
+        "sourceOnly": true,
+        "nutritionEstimated": true,
+        "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces."
       },
       {
         "id": "bk-ham-egg-and-cheese-croissan-wich-em-65884",
@@ -31950,7 +31958,7 @@
           "transFat": 0,
           "cholesterol": 30,
           "sodium": 570,
-          "fiber": 7,
+          "fiber": 3,
           "sugars": 8
         },
         "defaultOrder": 125,
@@ -32125,7 +32133,7 @@
           "transFat": 0,
           "cholesterol": 50,
           "sodium": 760,
-          "fiber": 9,
+          "fiber": 4,
           "sugars": 9
         },
         "defaultOrder": 126,
@@ -76928,7 +76936,7 @@
       }
     ]
   },
-  "reviewSha256": "544cee193f0686d1812a241e73a053d02a8a86010bb4321a26397dcc8d7c0b1f",
+  "reviewSha256": "9394f35953b0cbfb877d00864423cc70f5c1f3e61e609c37378bd2d076086dcf",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Burger King store 9866, 10 S.W. 8th Street, Miami, FL (pickup). Menu and nutrition from bk.com for that store",
@@ -76940,6 +76948,34 @@
       "name": "Mello Yello Zero",
       "reasons": [
         "Estimated: bk.com lists 190 cal for the Value size (a zero-sugar soda) and no calories for Small, Medium or Large. The Coca-Cola Company's own label for Mello Yello Zero is 0 calories, 0 g fat, 0 g carbs, 0 g sugars and 0 g protein in every serving, so every fountain size is 0 too. Sodium depends on the cup size and is left blank."
+      ],
+      "level": 1
+    },
+    {
+      "name": "4 Pc. Chicken Nuggets",
+      "reasons": [
+        "Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md."
+      ],
+      "level": 1
+    },
+    {
+      "name": "10 Pc. Chicken Nuggets",
+      "reasons": [
+        "Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md."
+      ],
+      "level": 1
+    },
+    {
+      "name": "20 Pc. Chicken Nuggets",
+      "reasons": [
+        "Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md."
+      ],
+      "level": 1
+    },
+    {
+      "name": "6 Pc. Chicken Nuggets",
+      "reasons": [
+        "Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md."
       ],
       "level": 1
     },

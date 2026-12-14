@@ -1,6 +1,6 @@
 {
   "restaurant": "mod",
-  "generatedAt": "2026-12-08T22:30:02.913Z",
+  "generatedAt": "2026-12-12T01:52:19.240Z",
   "evidenceRetrievedAt": {
     "table": "2026-12-08T22:25:44.715Z",
     "store": "2026-12-08T22:25:44.715Z",
@@ -37,7 +37,7 @@
     "items": 52,
     "bundles": 1,
     "sizes": 125,
-    "ingredientRecords": 624,
+    "ingredientRecords": 629,
     "itemsWithEdits": 19
   },
   "checks": {
@@ -137,14 +137,14 @@
       {
         "name": "Caesar",
         "size": "Regular",
-        "card": 428,
+        "card": 660,
         "parts": 378,
         "removals": "estimated"
       },
       {
         "name": "Caesar",
         "size": "Large (Feeds 2)",
-        "card": 875.45,
+        "card": 1350,
         "parts": 470,
         "removals": "estimated"
       },
@@ -158,37 +158,37 @@
       {
         "name": "Garden",
         "size": "Regular",
-        "card": 125,
+        "card": 170,
         "parts": 95,
         "removals": "estimated"
       },
       {
         "name": "Garden",
         "size": "Large (Feeds 2)",
-        "card": 227.94,
+        "card": 310,
         "parts": 112,
         "removals": "estimated"
       },
       {
         "name": "Italian Chop",
         "size": "Small",
-        "card": 283.24,
+        "card": 355,
         "parts": 245,
-        "removals": "skipped (another size's parts exceed its card)"
+        "removals": "estimated"
       },
       {
         "name": "Italian Chop",
         "size": "Regular",
-        "card": 375,
+        "card": 470,
         "parts": 444,
-        "removals": "skipped (parts exceed the card)"
+        "removals": "estimated"
       },
       {
         "name": "Italian Chop",
         "size": "Large (Feeds 2)",
-        "card": 877.66,
+        "card": 1100,
         "parts": 590,
-        "removals": "skipped (another size's parts exceed its card)"
+        "removals": "estimated"
       },
       {
         "name": "Mediterranean",
@@ -252,6 +252,9 @@
     "appErrors": []
   },
   "tableOnly": [
+    "Salad: Italian Chop 375",
+    "Salad: Garden 125",
+    "Salad: Caesar 428",
     "Desserts: mega cookie 1610",
     "Desserts: sea salt caramel sauce 50",
     "Desserts: cinnamon 20",
@@ -4935,67 +4938,68 @@
           "label": "Regular",
           "completeness": "full",
           "missing": [],
-          "from": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2",
+          "from": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)",
+          "estimated": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
           "numbers": {
             "calories": {
-              "value": 428,
+              "value": 660,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "protein": {
               "value": 26,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "carbs": {
               "value": 28,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "totalFat": {
               "value": 52,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "satFat": {
               "value": 16,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "transFat": {
               "value": 0.5,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "cholesterol": {
               "value": 75,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sodium": {
               "value": 1530,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "fiber": {
               "value": 5,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sugars": {
               "value": 3,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2"
+              "source": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)"
             }
           }
         },
@@ -5003,68 +5007,68 @@
           "label": "Large (Feeds 2)",
           "completeness": "full",
           "missing": [],
-          "from": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
+          "from": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
           "estimated": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
           "numbers": {
             "calories": {
-              "value": 875.45,
+              "value": 1350,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "protein": {
-              "value": 33.72,
+              "value": 52,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "carbs": {
-              "value": 38.91,
+              "value": 60,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "totalFat": {
-              "value": 68.09,
+              "value": 105,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "satFat": {
-              "value": 20.75,
+              "value": 32,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "transFat": {
-              "value": 0.97,
+              "value": 1.5,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "cholesterol": {
-              "value": 97.27,
+              "value": 150,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "sodium": {
-              "value": 2023.26,
+              "value": 3120,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "fiber": {
-              "value": 7.13,
+              "value": 11,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             },
             "sugars": {
-              "value": 3.24,
+              "value": 5,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
+              "source": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega"
             }
           }
         }
@@ -5210,61 +5214,62 @@
           "missing": [
             "transFat"
           ],
-          "from": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1",
+          "from": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)",
+          "estimated": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
           "numbers": {
             "calories": {
-              "value": 125,
+              "value": 170,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "protein": {
               "value": 2,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "carbs": {
               "value": 14,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "totalFat": {
               "value": 12,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "satFat": {
               "value": 1.5,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "cholesterol": {
               "value": 0,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sodium": {
               "value": 210,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "fiber": {
               "value": 3,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sugars": {
               "value": 10,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1"
+              "source": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)"
             }
           }
         },
@@ -5274,62 +5279,62 @@
           "missing": [
             "transFat"
           ],
-          "from": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
+          "from": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
           "estimated": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
           "numbers": {
             "calories": {
-              "value": 227.94,
+              "value": 310,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "protein": {
-              "value": 2.94,
+              "value": 4,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "carbs": {
-              "value": 19.85,
+              "value": 27,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "totalFat": {
-              "value": 16.91,
+              "value": 23,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "satFat": {
-              "value": 2.57,
+              "value": 3.5,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "cholesterol": {
               "value": 0,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "sodium": {
-              "value": 301.47,
+              "value": 410,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "fiber": {
-              "value": 4.41,
+              "value": 6,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             },
             "sugars": {
-              "value": 14.71,
+              "value": 20,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
+              "source": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega"
             }
           }
         }
@@ -5410,62 +5415,62 @@
           "missing": [
             "transFat"
           ],
-          "from": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
+          "from": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
           "estimated": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
           "numbers": {
             "calories": {
-              "value": 283.24,
+              "value": 355,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "protein": {
-              "value": 7.98,
+              "value": 10,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "carbs": {
-              "value": 12.77,
+              "value": 16,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "totalFat": {
-              "value": 19.95,
+              "value": 25,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "satFat": {
-              "value": 5.59,
+              "value": 7,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "cholesterol": {
-              "value": 23.94,
+              "value": 30,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "sodium": {
-              "value": 510.63,
+              "value": 640,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "fiber": {
-              "value": 2.39,
+              "value": 3,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             },
             "sugars": {
-              "value": 7.18,
+              "value": 9,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
+              "source": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini"
             }
           }
         },
@@ -5475,61 +5480,62 @@
           "missing": [
             "transFat"
           ],
-          "from": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0",
+          "from": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)",
+          "estimated": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
           "numbers": {
             "calories": {
-              "value": 375,
+              "value": 470,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "protein": {
               "value": 20,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "carbs": {
               "value": 23,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "totalFat": {
               "value": 36,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "satFat": {
               "value": 11,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "cholesterol": {
               "value": 55,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sodium": {
               "value": 1130,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "fiber": {
               "value": 5,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             },
             "sugars": {
               "value": 12,
               "level": "L1",
               "method": "calculated",
-              "source": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0"
+              "source": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)"
             }
           }
         },
@@ -5537,74 +5543,76 @@
           "label": "Large (Feeds 2)",
           "completeness": "full",
           "missing": [],
-          "from": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
+          "from": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
           "estimated": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
           "numbers": {
             "calories": {
-              "value": 877.66,
+              "value": 1100,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "protein": {
-              "value": 31.12,
+              "value": 39,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "carbs": {
-              "value": 36.7,
+              "value": 46,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "totalFat": {
-              "value": 56.65,
+              "value": 71,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "satFat": {
-              "value": 17.55,
+              "value": 22,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "transFat": {
-              "value": 0.4,
+              "value": 0.5,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "cholesterol": {
-              "value": 87.77,
+              "value": 110,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "sodium": {
-              "value": 1803.19,
+              "value": 2260,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "fiber": {
-              "value": 7.98,
+              "value": 10,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             },
             "sugars": {
-              "value": 18.35,
+              "value": 23,
               "level": "L1",
               "method": "calculated",
-              "source": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
+              "source": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega"
             }
           }
         }
       ],
       "edits": {
         "Cheese": [
+          "Mozzarella",
+          "Parmesan",
           "Asiago",
           "Cheddar",
           "Feta",
@@ -5613,6 +5621,7 @@
           "Ricotta"
         ],
         "Meats": [
+          "Salami",
           "Anchovies",
           "Canadian Bacon",
           "Bacon",
@@ -5624,6 +5633,12 @@
           "Spicy Chicken Sausage"
         ],
         "Veggies & Herbs": [
+          "Balsamic Vinaigrette",
+          "Chickpeas",
+          "Black Olives",
+          "Green Bell Peppers",
+          "Red Onions",
+          "Oregano",
           "Artichokes",
           "Banana Peppers",
           "Basil",
@@ -5645,6 +5660,8 @@
           "Tomatoes - Sliced"
         ],
         "Greens": [
+          "Romaine",
+          "Arugula",
           "Mixed Spring Greens",
           "Spinach"
         ],
