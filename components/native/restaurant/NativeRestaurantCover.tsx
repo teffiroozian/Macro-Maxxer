@@ -2,13 +2,12 @@ import Image from "next/image";
 import { isLightCover } from "@/lib/native/brandColors";
 import { COVER_HEIGHT } from "./useCoverScrolled";
 
-export default function NativeRestaurantCover({ name, logo, cover, color, itemCount, updatedLabel }: {
+export default function NativeRestaurantCover({ name, logo, cover, color, updatedLabel }: {
   name: string;
   logo: string;
   cover?: string;
   // Flat brand color; when set and there is no photo, no scrim is drawn.
   color?: string;
-  itemCount: number;
   updatedLabel?: string;
 }) {
   const dark = Boolean(color && !cover && isLightCover(color));
@@ -28,7 +27,7 @@ export default function NativeRestaurantCover({ name, logo, cover, color, itemCo
         </span>
         <div className="flex min-w-0 flex-col gap-[5px] pb-0.5">
           <h1 className={`font-heading text-2xl font-bold leading-[1.15] tracking-[-0.02em] ${dark ? "text-slate-900" : "text-white"}`}>{name}</h1>
-          <p className={`text-[13px] font-medium ${dark ? "text-slate-900/75" : "text-white/85"}`}>{itemCount} menu items{updatedLabel ? ` · Updated ${updatedLabel}` : ""}</p>
+          {updatedLabel ? <p className={`text-[13px] font-medium ${dark ? "text-slate-900/75" : "text-white/85"}`}>Updated {updatedLabel}</p> : null}
         </div>
       </div>
     </div>

@@ -23,7 +23,6 @@ import {
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
-import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
@@ -255,7 +254,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-surface-well pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {searching ? <div aria-hidden="true" className="h-[calc(var(--safe-area-top)+52px)]" /> : (
           <>
-            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
+            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
             <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
               <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />

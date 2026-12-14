@@ -18,7 +18,8 @@ const { getAllRestaurants } = await import("../lib/restaurants.ts");
 const mod = getImportedRestaurant("mod");
 const menu = mod.menu;
 const byName = (n) => menu.items.find((i) => i.name === n);
-const orderable = menu.items.filter((i) => !i.sourceOnly && !i.hidden && !i.bundle);
+// The three Build Your Own items are made by the app from these parts (tests/modBuildYourOwn.test.mjs).
+const orderable = menu.items.filter((i) => !i.sourceOnly && !i.hidden && !i.bundle && !i.orderingPlan);
 const vidOf = (item, label) => item.variants?.find((v) => v.label === label)?.id;
 const setup = (item, vid) => {
   const ing = resolvePanelIngredients(item, menu.ingredients, {}, menu.items, item.variants, vid, menu.customizationRules);
