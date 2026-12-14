@@ -76,7 +76,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
                   {brands[0] ? <NativeRestaurantLogo src={brands[0].logo} size={18} /> : null}
                   <span className="truncate">{brands.length > 1 ? `${brands.length} restaurants` : brands[0]?.name ?? "Restaurant"}</span>
                 </p>
-                <div className="mt-[18px]"><HomeMacroRow totals={buildCartMacroTotals(m.items)} large approximate={hasPartialCartNutritionData(m.items)} /></div>
+                <div className="mt-[18px]"><HomeMacroRow totals={buildCartMacroTotals(m.items)} approximate={hasPartialCartNutritionData(m.items)} /></div>
               </div>
             </button>
           );

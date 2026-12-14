@@ -6,11 +6,12 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { countLabel, customizationLine, itemCount, mealMeta } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
+import Button from "@/components/native/kit/Button";
 import SavedMacros from "./SavedMacros";
 import SavedPhoto from "./SavedPhoto";
 import SavedPlace from "./SavedPlace";
 import SavedSheet from "./SavedSheet";
-import { card, muted, primaryButton, row } from "./savedStyles";
+import { card, muted, primaryButton, quietButton, row } from "./savedStyles";
 
 export type SavedDetailAction = { label: string; icon: LucideIcon; run: () => void; danger?: boolean };
 
@@ -61,8 +62,9 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
             <p className={`mt-0.5 truncate text-[14.5px] leading-5 ${muted}`}>{subline}</p>
           </div>
           {onMore || more.length ? <button type="button" aria-label="More" aria-haspopup="menu" aria-expanded={menuOpen} onClick={onMore ?? (() => setMenuOpen((open) => !open))} className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring ${card}`}><Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" /></button> : null}
+          <Button kind="text" onClick={onClose} className="-mr-1 shrink-0 text-base">Done</Button>
         </div>
-        <SavedMacros items={items} size="lg" className="mt-[18px]" />
+        <SavedMacros items={items} size="m" className="mt-[18px]" />
         {changes && !changes.length ? null : (
           <>
             <h3 className="mt-[22px] font-heading text-[15px] font-bold tracking-[-0.02em]">{listTitle}</h3>
@@ -86,7 +88,7 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
       <div className="shrink-0 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
         <div className="flex gap-2.5">
           {main ? (
-            <button type="button" onClick={main.run} className={`flex h-[50px] flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl border border-black/10 bg-surface-card text-base font-semibold active:opacity-80 dark:border-hairline focus-ring ${main.danger ? "text-error dark:text-red-400" : ""}`}>
+            <button type="button" onClick={main.run} className={`${quietButton} ${main.danger ? "!text-error dark:!text-red-400" : ""}`}>
               <main.icon size={18} strokeWidth={2.3} aria-hidden="true" />{main.label}
             </button>
           ) : null}

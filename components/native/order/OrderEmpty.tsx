@@ -41,7 +41,7 @@ export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderA
                   <time dateTime={new Date(order.placedAt).toISOString()} className={`shrink-0 text-[13px] ${muted}`}>{formatOrderDate(order.placedAt)}</time>
                 </div>
                 <p className="mt-2 truncate text-sm font-semibold leading-[19px]">{orderItemNames(order.items)}</p>
-                <SavedMacros items={order.items} size="sm" className="mt-3" />
+                <SavedMacros items={order.items} size="s" className="mt-3" />
                 <button type="button" aria-label={`Order again, ${orderItemNames(order.items)}`} onClick={() => onOrderAgain(order)} className={`mt-3.5 h-11 rounded-[14px] text-[15px] ${softButton}`}>Order again</button>
               </article>
             ))}

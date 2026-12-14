@@ -1,12 +1,16 @@
 "use client";
+import { BackButton } from "@/components/native/kit/Surface";
+import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Bean, Check, ChevronDown, ChevronLeft, ChevronUp, Drumstick, LeafyGreen, Lock, Plus, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
+import { Bean, Check, ChevronDown, ChevronUp, Drumstick, LeafyGreen, Lock, Plus, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import { scaleMacros } from "@/components/native/item/nativeItemModel";
 import MacroTotalRow, { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
+import { kitButtonClass } from "@/components/native/kit/Button";
+import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { card, pressable } from "@/components/native/saved/savedStyles";
@@ -193,7 +197,7 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
     <>
       <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
       <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 dark:bg-app-background dark:text-slate-50">
-        <button type="button" onClick={onBack} aria-label="Back to menu" className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
+        <BackButton onClick={onBack} aria-label="Back to menu" />
         <div className="flex min-w-0 flex-1 items-center gap-[9px]">
           <NativeRestaurantLogo src={logo} size={32} />
           <h1 className="min-w-0 truncate text-[15px] font-bold">{title ?? item.name}</h1>
@@ -398,7 +402,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
             <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{entry.option.label}</span>
             {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300">Half</span> : null}
           </span>
-          {nutrition ? <MenuMacros nutrition={nutrition} className="mt-1.5" /> : null}
+          {nutrition ? <MenuMacros nutrition={nutrition} size="s" roomy className="mt-1.5" /> : null}
         </span>
         {locked ? (
           <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
@@ -431,14 +435,8 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
 
 export function Segmented({ label, options, selected, onSelect }: { label: string; options: Array<{ id: string; label: string; disabled?: boolean }>; selected?: string; onSelect: (id: string) => void }) {
   return (
-    <div role="radiogroup" aria-label={label} className="mx-2 mb-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
-      {options.map((option) => {
-        const chosen = option.id === selected;
-        return (
-          <button key={option.id} type="button" role="radio" aria-checked={chosen} disabled={option.disabled} onClick={() => onSelect(option.id)} className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold disabled:cursor-default disabled:opacity-40 focus-ring ${chosen ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card" : "text-slate-600 dark:text-slate-300"}`}>{option.label}</button>
-        );
-      })}
-    </div>
+    <Tabs label={label} role="choice" size="s" className="mx-2 mb-2" value={selected} onChange={onSelect}
+      options={options.map((option) => ({ value: option.id, label: option.label, disabled: option.disabled }))} />
   );
 }
 
@@ -448,7 +446,7 @@ function IncludedRow({ item }: { item: MenuItem }) {
       <RestaurantItemImage src={item.image} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{item.name}</span>
-        {item.nutrition ? <MenuMacros nutrition={item.nutrition} className="mt-1.5" /> : null}
+        {item.nutrition ? <MenuMacros nutrition={item.nutrition} size="s" roomy className="mt-1.5" /> : null}
       </span>
       <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
     </div>
@@ -480,7 +478,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
   return (
     <>
       <div aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-100" : "pointer-events-none opacity-0"}`} />
-      <section aria-label={expanded ? `${title}, review` : title} className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2.5 rounded-[30px] bg-white px-2 pb-2 pt-2 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
+      <section aria-label={expanded ? `${title}, review` : title} className={`${islandAboveTabs} ${islandCard}`}>
         <button type="button" aria-expanded={expanded} disabled={empty} onClick={() => setOpen(!open)} className="flex h-11 cursor-pointer items-center gap-2 rounded-[22px] pl-1.5 pr-2 text-left disabled:cursor-default focus-ring">
           {expanded || empty ? null : (
             <span aria-hidden="true" className="flex pl-2">
@@ -523,16 +521,13 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
                               <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
                             )}
                           </span>
-                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} className="mt-1" /> : null}
+                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" roomy className="mt-1" /> : null}
                         </span>
                       </div>
                       {editing === row.path && row.choices ? (
-                        <div role="radiogroup" aria-label={`${row.label} portion`} className="mt-2 flex gap-0.5 rounded-xl bg-slate-100 p-[3px] dark:bg-surface-hover">
-                          {row.choices.map((choice) => (
-                            <button key={choice.label} type="button" role="radio" aria-checked={choice.on} onClick={() => { onChange(choice.changes); setEditing(null); }}
-                              className={`h-[30px] flex-1 cursor-pointer rounded-[9px] text-[13px] font-bold focus-ring ${choice.on ? "bg-white text-accent-strong shadow-[0_1px_3px_rgb(15_23_42/0.14)] dark:bg-surface-card" : "text-slate-600 dark:text-slate-300"}`}>{choice.label}</button>
-                          ))}
-                        </div>
+                        <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
+                          onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); setEditing(null); } }}
+                          options={row.choices.map((choice) => ({ value: choice.label, label: choice.label }))} />
                       ) : null}
                     </li>
                   ))}
@@ -555,7 +550,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
-          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring ${complete ? "" : "opacity-70"}`}>{submitLabel}</button>
+          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`flex-1 ${kitButtonClass({ size: "l" })} ${complete ? "" : "opacity-70"}`}>{submitLabel}</button>
         </div>
       </section>
     </>

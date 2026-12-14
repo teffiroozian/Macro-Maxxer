@@ -20,7 +20,7 @@ export default function SavedMealCard({ meal, restaurants, onOpen, onMenu, onAdd
         <span className="block px-[18px] pb-[18px] pt-4">
           <span className="block truncate pr-12 font-heading text-lg font-bold leading-6 tracking-[-0.02em]">{meal.name}</span>
           <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-1 pr-12 text-sm ${muted}`} />
-          <SavedMacros items={meal.items} size="md" className="mt-4" />
+          <SavedMacros items={meal.items} size="m" className="mt-4" />
         </span>
       </button>
       <button type="button" aria-label={`More for ${meal.name}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
