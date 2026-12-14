@@ -1,6 +1,6 @@
 import { Plus } from "lucide-react";
 import SavedMacros from "@/components/native/saved/SavedMacros";
-import SavedPhoto, { leadItem } from "@/components/native/saved/SavedPhoto";
+import SavedCover from "@/components/native/saved/SavedCover";
 import SavedPlace from "@/components/native/saved/SavedPlace";
 import { addCircle, card, muted, pressable, soft } from "@/components/native/saved/savedStyles";
 import type { SavedMeal } from "@/lib/native/homeCollections";
@@ -15,7 +15,7 @@ export default function OrderMealPicker({ meals, restaurants, onAdd, onClose }: 
           {meals.map((meal) => (
             <li key={meal.id}>
               <button type="button" aria-label={`Add ${meal.name} to your order`} onClick={() => onAdd(meal)} className={`flex w-full cursor-pointer items-center gap-3 rounded-3xl p-3 text-left focus-ring ${card} ${pressable}`}>
-                <SavedPhoto item={leadItem(meal.items)} className="size-[76px] shrink-0 rounded-[18px]" />
+                <SavedCover items={meal.items} compact className="size-[76px] shrink-0 rounded-[18px]" />
                 <span className="block min-w-0 flex-1">
                   <span className="block truncate text-base font-bold leading-5">{meal.name}</span>
                   <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-px text-sm leading-[18px] ${muted}`} />

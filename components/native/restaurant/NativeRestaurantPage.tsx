@@ -330,7 +330,8 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
 
       {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
-      <NativeOrderBar />
+      {/* Searching is about finding an item; the order bar comes back after. */}
+      {searching ? null : <NativeOrderBar />}
     </>
   );
 }

@@ -3,7 +3,7 @@ import { useRef } from "react";
 import { Copy, Eye, Pencil, Plus, TextCursorInput, Trash2 } from "lucide-react";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import SavedPhoto, { leadItem } from "./SavedPhoto";
+import SavedCover from "./SavedCover";
 import SavedPlace from "./SavedPlace";
 import SavedSheet from "./SavedSheet";
 import { card, muted, row } from "./savedStyles";
@@ -32,7 +32,7 @@ export default function SavedMealMenu({ meal, restaurants, onAdd, onView, onRena
     <SavedSheet titleId="saved-menu-title" onClose={onClose} initialFocusRef={first}>
       <div className="min-h-0 overflow-y-auto px-5 pb-[max(2rem,var(--safe-area-bottom))]">
         <div className="flex items-center gap-3.5 py-4">
-          <SavedPhoto item={leadItem(meal.items)} className="size-[60px] shrink-0 rounded-[18px]" />
+          <SavedCover items={meal.items} compact className="size-[60px] shrink-0 rounded-[18px]" />
           <div className="min-w-0">
             <h2 id="saved-menu-title" className="truncate font-heading text-[17px] font-bold leading-6 tracking-[-0.02em]">{meal.name}</h2>
             <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-0.5 text-sm ${muted}`} />
