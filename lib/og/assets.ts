@@ -10,7 +10,11 @@ export async function loadOgImage(src?: string): Promise<string | undefined> {
   try {
     let bytes: Buffer;
     if (src.startsWith('/') && !src.startsWith('//')) {
-      const root = path.join(process.cwd(), 'public');
+      // Built from a value the build can't see, so file tracing doesn't copy
+      // every menu photo into each restaurant page's function (Vercel's 250 MB
+      // limit). The share image route lists the photos it needs in
+      // next.config's outputFileTracingIncludes instead.
+      const root = [process.cwd(), 'public'].join(path.sep);
       const file = path.resolve(root, src.slice(1));
       if (!file.startsWith(`${root}${path.sep}`)) return undefined;
       bytes = await readFile(file);
