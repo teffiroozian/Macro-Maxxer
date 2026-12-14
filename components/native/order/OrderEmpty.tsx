@@ -32,7 +32,7 @@ export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderA
       </section>
       {orders.length ? (
         <section className="pt-[18px]">
-          <h2 className="flex h-11 items-center text-xl font-bold">Previous orders</h2>
+          <h2 className="flex h-11 items-center text-xl font-bold">Recent orders</h2>
           <div className="native-home-carousel" aria-label="Previous orders">
             {orders.slice(0, 8).map((order) => (
               <article key={order.id} className={`w-72 max-w-full shrink-0 snap-start rounded-3xl px-4 pb-4 pt-3.5 ${card}`}>

@@ -6,6 +6,7 @@ import { useMemo, useRef, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
+import { requestSavedTab } from "@/lib/native/savedTabRequest";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
@@ -82,6 +83,7 @@ export default function NativeBottomNav() {
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
+      if (href === "/saved") window.dispatchEvent(new Event("native-nav-reselect-saved"));
       return;
     }
     const here = `${window.location.pathname}${window.location.search}`;
@@ -89,6 +91,7 @@ export default function NativeBottomNav() {
     // Tapping the tab you're already in (from a page inside it) goes to its top page.
     const back = tab !== destination ? leftAt[tab] : undefined;
     if (tab === destination) delete leftAt[tab];
+    if (tab === destination && tab === "saved") requestSavedTab("meals");
     if (back && back.url !== href) {
       guardNavigation(() => { openedFrom = tab; router.replace(back.url, { scroll: false }); restoreScroll(back.url, back.y); });
       return;

@@ -8,7 +8,7 @@ import type { CartItem } from "@/types/cart";
 import { cartItemPortion, portionLabel } from "@/lib/pizzaPortions";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 
-export type SavedTab = "meals" | "items" | "history";
+export type SavedTab = "meals" | "history";
 export type SavedSort = "newest" | "oldest";
 export const ALL_RESTAURANTS = "all";
 export const MEAL_NAME_LIMIT = 40;

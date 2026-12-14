@@ -1,20 +1,16 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, type TouchEvent } from "react";
 import { flushSync } from "react-dom";
-import { Pencil, Search, Trash2, X } from "lucide-react";
+import { Search, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import { orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
-import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { peekMealEditFlash, takeMealEditFlash } from "@/lib/native/mealEdit";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
-import { formatCartItemName } from "@/lib/cart/displayLabels";
-import type { SavedItem } from "@/lib/native/homeCollections";
 import { findMatchingMeal } from "@/lib/native/orderWorkspace";
 import {
-  ALL_RESTAURANTS, changeMeal, changeSavedItem, copyItems, createMeal, customizationList, duplicateMeal, narrowItems, narrowMeals, narrowOrders, savedRestaurants, type SavedSort, type SavedTab,
+  ALL_RESTAURANTS, changeMeal, copyItems, createMeal, duplicateMeal, narrowMeals, narrowOrders, savedRestaurants, type SavedSort, type SavedTab,
 } from "@/lib/native/savedLibrary";
 import { requestedSavedTab, requestSavedTab } from "@/lib/native/savedTabRequest";
 import { getAllRestaurants } from "@/lib/restaurants";
@@ -23,31 +19,28 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import PastOrderSheet from "./saved/PastOrderSheet";
 import SavedDeleteSheet from "./saved/SavedDeleteSheet";
-import SavedDetailSheet from "./saved/SavedDetailSheet";
 import SavedEmpty from "./saved/SavedEmpty";
 import SavedFilterBar from "./saved/SavedFilterBar";
 import SavedHistory from "./saved/SavedHistory";
-import SavedItemCard from "./saved/SavedItemCard";
 import SavedMealCard from "./saved/SavedMealCard";
 import SavedMealMenu from "./saved/SavedMealMenu";
 import SavedMealNameSheet from "./saved/SavedMealNameSheet";
 import SavedTabs from "./saved/SavedTabs";
 import SavedToast, { type SavedNotice } from "./saved/SavedToast";
 
-type Overlay = { kind: "menu" | "rename" | "delete" | "item" | "order" | "save-order"; id: string };
+type Overlay = { kind: "menu" | "rename" | "delete" | "order" | "save-order"; id: string };
 
-const SAVED_TABS: SavedTab[] = ["meals", "items", "history"];
-const NOUN: Record<SavedTab, string> = { meals: "meals", items: "items", history: "orders" };
+const SAVED_TABS: SavedTab[] = ["meals", "history"];
+const NOUN: Record<SavedTab, string> = { meals: "meals", history: "orders" };
 
 const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isComingSoon);
 
 export default function NativeSavedPage() {
   const router = useRouter();
   const ready = useStorageReady();
-  const { meals, items, orders, updateMeals, updateItems } = useSavedLibrary();
+  const { meals, orders, updateMeals } = useSavedLibrary();
   const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
-  const { editState, openModal, closeEditModal } = useCartItemEditModal();
   const [tab, setTab] = useState<SavedTab>(requestedSavedTab);
   const [chosenRestaurant, setChosenRestaurant] = useState(ALL_RESTAURANTS);
   const sort: SavedSort = "newest";
@@ -61,12 +54,19 @@ export default function NativeSavedPage() {
   const searchButton = useRef<HTMLButtonElement>(null);
   const close = useCallback(() => setOverlay(null), []);
   const closeNotice = useCallback(() => setNotice(null), []);
-  useEffect(() => requestSavedTab("meals"), []);
+  // Saved keeps the tab you left it on; tapping Saved again in the tab bar
+  // goes back to Meals (Tef, 2026-12-14).
+  useEffect(() => requestSavedTab(tab), [tab]);
+  useEffect(() => {
+    const reset = () => { setTab("meals"); setSearching(false); setQuery(""); };
+    window.addEventListener("native-nav-reselect-saved", reset);
+    return () => window.removeEventListener("native-nav-reselect-saved", reset);
+  }, []);
   const mealEdit = useMealEditActions();
   const openMeal = useOpenSavedMeal();
   useEffect(() => { takeMealEditFlash(); }, []);
 
-  const options = useMemo(() => savedRestaurants(restaurants, meals, items, orders), [meals, items, orders]);
+  const options = useMemo(() => savedRestaurants(restaurants, meals, [], orders), [meals, orders]);
   // Removing the last thing from a restaurant also removes its filter.
   const restaurantId = options.some((r) => r.id === chosenRestaurant) ? chosenRestaurant : ALL_RESTAURANTS;
   const text = searching ? query.trim() : "";
@@ -75,10 +75,9 @@ export default function NativeSavedPage() {
     [text, searching, restaurantId],
   );
   const shownMeals = useMemo(() => narrowMeals(meals, view, restaurants), [meals, view]);
-  const shownItems = useMemo(() => narrowItems(items, view, restaurants), [items, view]);
   const shownOrders = useMemo(() => narrowOrders(orders, view, restaurants), [orders, view]);
-  const counts = { meals: shownMeals.length, items: shownItems.length, history: shownOrders.length };
-  const saved = { meals: meals.length, items: items.length, history: orders.length }[tab];
+  const counts = { meals: shownMeals.length, history: shownOrders.length };
+  const saved = { meals: meals.length, history: orders.length }[tab];
 
   const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
   const openSearch = () => {
@@ -134,20 +133,8 @@ export default function NativeSavedPage() {
       });
     });
   };
-  const removeSavedItem = (entry: SavedItem) => {
-    close();
-    updateItems((current) => current.filter((other) => other.id !== entry.id));
-    say(`${formatCartItemName(entry.item)} removed`, () => updateItems((current) => [...current, entry]));
-  };
-  const customize = (entry: SavedItem) => {
-    close();
-    void openModal({ ...entry.item, id: entry.id }, "edit");
-  };
-
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
-  const entry = overlay ? items.find((i) => i.id === overlay.id) : undefined;
   const order = overlay ? orders.find((o) => o.id === overlay.id) : undefined;
-  const editing = editState ? items.find((i) => i.id === editState.cartItemId) : undefined;
   const show = (kind: Overlay["kind"], id: string) => setOverlay({ kind, id });
   // An order already saved as a meal says which one instead of saving twice.
   const saveOrder = (id: string, source: CartItem[]) => {
@@ -211,17 +198,12 @@ export default function NativeSavedPage() {
                 {shownMeals.map((m) => <li key={m.id}><SavedMealCard meal={m} restaurants={restaurants} onOpen={() => openMeal(m)} onMenu={() => show("menu", m.id)} onAdd={() => addToOrder(m.name, m.items)} /></li>)}
               </ul>
             ) : null}
-            {tab === "items" && shownItems.length ? (
-              <ul className="flex flex-col gap-3 px-[18px] pb-1.5">
-                {shownItems.map((i) => <li key={i.id}><SavedItemCard entry={i} restaurants={restaurants} onOpen={() => show("item", i.id)} onAdd={() => addToOrder(formatCartItemName(i.item), [i.item])} /></li>)}
-              </ul>
-            ) : null}
             {tab === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => show("order", o.id)} /> : null}
           </div>
           {!counts[tab] && (saved || text) ? (
             <div role="status" className="px-10 pt-14 text-center">
               <h2 className="text-xl font-bold [overflow-wrap:anywhere]">{text ? `Nothing matches “${text}”` : `No ${NOUN[tab]} from ${restaurants.find((r) => r.id === restaurantId)?.name ?? "here"}`}</h2>
-              <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">{text ? (counts.meals + counts.items + counts.history ? "There are matches in the other tabs." : "Try a meal, item or restaurant name.") : "Pick another restaurant to see the rest."}</p>
+              <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">{text ? (counts.meals + counts.history ? "There are matches in the other tabs." : "Try a meal or restaurant name.") : "Pick another restaurant to see the rest."}</p>
               <button type="button" onClick={text ? clearSearch : () => setChosenRestaurant(ALL_RESTAURANTS)} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{text ? "Clear search" : "Show all restaurants"}</button>
             </div>
           ) : null}
@@ -245,13 +227,6 @@ export default function NativeSavedPage() {
       {overlay?.kind === "delete" && meal ? (
         <SavedDeleteSheet key="delete" name={meal.name} onClose={close} onDelete={() => { close(); updateMeals((current) => current.filter((m) => m.id !== meal.id)); say(`${meal.name} deleted`); }} />
       ) : null}
-      {overlay?.kind === "item" && entry ? (
-        <SavedDetailSheet
-          key="item" title={formatCartItemName(entry.item)} items={[entry.item]} restaurants={restaurants} listTitle={entry.item.selection.type === "build-your-own" ? "What’s in it" : "Your changes"} changes={customizationList(entry.item)} onClose={close}
-          primary={{ label: "Add to order", run: () => addToOrder(formatCartItemName(entry.item), [entry.item]) }}
-          actions={[{ label: "Edit", icon: Pencil, run: () => customize(entry) }, { label: "Remove", icon: Trash2, danger: true, run: () => removeSavedItem(entry) }]}
-        />
-      ) : null}
       {overlay?.kind === "order" && order ? (
         <PastOrderSheet
           key="order" order={order} restaurants={restaurants} onClose={close}
@@ -267,26 +242,6 @@ export default function NativeSavedPage() {
         />
       ) : null}
 
-      {editState && editing ? (
-        <ItemRouteModal
-          restaurantId={editState.restaurant.id}
-          restaurantName={editState.restaurant.name}
-          restaurantPath={`/restaurant/${editState.restaurant.id}`}
-          item={editState.sourceItem}
-          menuItems={editState.restaurant.items}
-          addons={editState.addons}
-          ingredients={editState.restaurant.ingredients}
-          customizationRules={editState.restaurant.customizationRules}
-          builderConfig={editState.restaurant.builderConfig}
-          closeBehavior="local"
-          savedItem={{
-            item: editing.item,
-            onUpdate: (updates) => { updateItems((current) => changeSavedItem(current, editing.id, updates)); say(`${formatCartItemName(editing.item)} updated`); },
-          }}
-          initialMode={editState.mode}
-          onClose={closeEditModal}
-        />
-      ) : null}
     </main>
   );
 }

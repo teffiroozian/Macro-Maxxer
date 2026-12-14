@@ -29,7 +29,8 @@ export default function SavedGroupCover({ items, restaurants, className = "" }: 
   const total = items.reduce((sum, item) => sum + Math.max(1, item.quantity), 0);
   const shownCount = big.reduce((sum, item) => sum + Math.max(1, item.quantity), 0);
   const more = Math.max(0, total - shownCount);
-  const size = big.length === 1 ? "size-[150px]" : big.length === 2 ? "size-[132px]" : more ? "size-[100px]" : "size-[112px]";
+  // One item fills the panel like a menu photo, so it reads as the meal itself.
+  const size = big.length === 1 && !more ? "h-[104%] aspect-square" : big.length === 1 ? "size-[150px]" : big.length === 2 ? "size-[132px]" : more ? "size-[100px]" : "size-[112px]";
   return (
     <div className={`relative overflow-hidden ${className}`} style={{ backgroundColor: color }} aria-hidden="true">
       <div className={`absolute inset-x-0 top-0 flex items-center justify-center ${more ? "bottom-[54px] pt-3" : "bottom-0"}`}>

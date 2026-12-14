@@ -70,10 +70,10 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   return (
     <section className="native-home-reveal mt-8">
       <div className="flex h-11 items-center justify-between px-0.5">
-        <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Previous orders</h2>
+        <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Recent orders</h2>
         <button type="button" onClick={seeAll} className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</button>
       </div>
-      <div className="native-home-carousel" aria-label="Previous orders">
+      <div className="native-home-carousel" aria-label="Recent orders">
         {recent.map((order) => (
           <MealCard
             key={order.id} title={orderPlaceName(order.items, restaurants)} items={order.items} restaurants={restaurants}

@@ -89,7 +89,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     const order = createOrder(items);
     updateOrders((current) => [...current, order]);
     clearCart();
-    say("Logged to History", () => {
+    say("Logged to Orders", () => {
       updateOrders((current) => current.filter((o) => o.id !== order.id));
       changeItems((current) => restoreOrder(current, previous));
     });

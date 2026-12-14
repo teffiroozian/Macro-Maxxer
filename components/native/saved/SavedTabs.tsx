@@ -1,10 +1,10 @@
+import { Bookmark, History } from "lucide-react";
 import Tabs from "@/components/native/kit/Tabs";
 import type { SavedTab } from "@/lib/native/savedLibrary";
 
-const TABS: { value: SavedTab; label: string }[] = [
-  { value: "meals", label: "Meals" },
-  { value: "items", label: "Items" },
-  { value: "history", label: "History" },
+const TABS = [
+  { value: "meals" as const, label: "Meals", icon: Bookmark },
+  { value: "history" as const, label: "Orders", icon: History },
 ];
 
 export default function SavedTabs({ tab, counts, onChange }: {

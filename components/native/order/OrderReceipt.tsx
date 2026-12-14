@@ -14,7 +14,7 @@ export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { or
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-5">
         <div className="flex flex-col items-center text-center">
           <span className="flex size-[72px] items-center justify-center rounded-full bg-accent-soft text-accent-strong"><Check size={34} strokeWidth={2.6} aria-hidden="true" /></span>
-          <h2 id="order-receipt-title" className="mt-3.5 font-heading text-xl font-bold leading-[27px] tracking-[-0.02em]">Added to History</h2>
+          <h2 id="order-receipt-title" className="mt-3.5 font-heading text-xl font-bold leading-[27px] tracking-[-0.02em]">Added to your orders</h2>
           <p className={`mt-1 text-base leading-[22px] ${soft}`}>Today, {formatOrderTime(order.placedAt)}. No food was purchased.</p>
         </div>
         <ul className={`mt-[18px] rounded-3xl px-3.5 py-1 ${card}`}>
@@ -34,7 +34,7 @@ export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { or
       <div className="flex shrink-0 flex-col gap-2.5 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
         <div className="flex gap-2">
           <button type="button" onClick={onUndo} className={quietButton}>Undo</button>
-          <button type="button" onClick={onHistory} className={quietButton}>View in History</button>
+          <button type="button" onClick={onHistory} className={quietButton}>View orders</button>
         </div>
       </div>
     </SavedSheet>
