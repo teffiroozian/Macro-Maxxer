@@ -334,7 +334,7 @@ function GroupSection({ active, restaurantId, onChange, level = 2 }: { active: B
   const total = options.reduce((sum, entry) => sum + entry.quantity, 0);
   const reached = splitSelection ? options.filter((entry) => entry.quantity > 0).length >= 2 : !swap && group.max !== null && total >= group.max;
   // Required groups need no "Required · Choose one" line; split and limits do.
-  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : group.max !== null ? `Up to ${group.max}` : undefined;
+  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 1 && group.min === group.max ? `Pick ${group.min}` : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : group.max !== null ? `Up to ${group.max}` : undefined;
   const headingId = `order-${active.path.replace(/[^a-z0-9]+/gi, "-")}`;
   const select = (entry: BuilderOrderingOption, on: boolean) => {
     // A required radio keeps its pick when tapped again.
@@ -347,7 +347,7 @@ function GroupSection({ active, restaurantId, onChange, level = 2 }: { active: B
       <ul className="flex flex-col gap-2.5">
         {options.map((entry) => (
           <li key={entry.path}>
-            <OptionRow entry={entry} restaurantId={restaurantId} single={single} split={Boolean(splitSelection)} blocked={reached && !entry.quantity} groupMax={group.max} groupTotal={total}
+            <OptionRow entry={entry} restaurantId={restaurantId} single={single} split={Boolean(splitSelection)} blocked={reached && !entry.quantity} groupMax={group.max} groupTotal={total} counted={group.min > 1 && group.min === group.max}
               onToggle={(on) => select(entry, on)} onChange={onChange}
               onDouble={splitSelection?.fullGroup.max === 2 && entry.quantity >= 1 && options.filter((value) => value.quantity > 0).length === 1 ? (double) => onChange(splitDoubleChanges(active, entry.path, double)) : undefined} />
             {entry.quantity > 0 ? entry.instances.flatMap((instance) => instance.children.filter((child) => child.group.id !== "serving")).map((child) => (
@@ -362,8 +362,10 @@ function GroupSection({ active, restaurantId, onChange, level = 2 }: { active: B
   );
 }
 
-function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, groupTotal, onToggle, onChange, onDouble }: {
+function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, groupTotal, counted = false, onToggle, onChange, onDouble }: {
   entry: BuilderOrderingOption; restaurantId: string; single: boolean; split: boolean; blocked: boolean; groupMax: number | null; groupTotal: number;
+  // "Pick N" groups (a plate's 2 entrées): the same pick twice is 2×, not Extra.
+  counted?: boolean;
   onToggle: (on: boolean) => void; onChange: (changes: SavedOrdering["quantities"]) => void;
   // A single main: Regular or Double (two full servings), like Chipotle.
   onDouble?: (double: boolean) => void;
@@ -420,7 +422,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
       {on && scoops ? (
         <Segmented label={`${entry.option.label} amount`} selected={String(entry.quantity)}
           options={Array.from({ length: scoops }, (_, index) => ({
-            id: String(index + 1), label: index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`,
+            id: String(index + 1), label: counted ? `${index + 1}×` : index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`,
             disabled: groupMax !== null && groupTotal - entry.quantity + index + 1 > groupMax,
           }))}
           onSelect={(id) => onChange({ [entry.path]: Number(id) })} />

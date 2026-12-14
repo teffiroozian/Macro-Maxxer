@@ -9,7 +9,8 @@ const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount, setC
 
 const panda = getImportedRestaurant("panda-express");
 const menu = panda.menu;
-const byName = (n) => menu.items.find((i) => i.name === n);
+// The import's own items (Bowl/Plate builders made at load share their names).
+const byName = (n) => menu.items.find((i) => i.name === n && !i.orderingPlan);
 const orderable = menu.items.filter((i) => !i.sourceOnly && !i.bundle);
 const slotsOf = (n) => resolveBundleSlots(byName(n).bundle, menu.items);
 const keyOf = (slot, name) => slot.resolved.find((o) => o.item.name === name).id;

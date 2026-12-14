@@ -16,7 +16,7 @@ export default function SavedMealCard({ meal, restaurants, onOpen, onMenu, onAdd
   return (
     <article className={`relative overflow-hidden rounded-[28px] ${card}`}>
       <button type="button" aria-label={`View ${meal.name}`} onClick={onOpen} className="block w-full cursor-pointer rounded-[28px] text-left active:bg-slate-50 dark:active:bg-surface-hover focus-ring">
-        <SavedCover items={meal.items} className="h-[190px] w-full" />
+        <SavedCover items={meal.items} restaurants={restaurants} className="h-[190px] w-full" />
         <span className="block px-[18px] pb-[18px] pt-4">
           <span className="block truncate pr-12 font-heading text-lg font-bold leading-6 tracking-[-0.02em]">{meal.name}</span>
           <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-1 pr-12 text-sm ${muted}`} />

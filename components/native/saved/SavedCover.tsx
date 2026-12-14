@@ -1,4 +1,6 @@
+import { brandCoverColor } from "@/lib/native/brandColors";
 import type { CartItem } from "@/types/cart";
+import type { RestaurantIndexEntry } from "@/types/restaurant";
 import SavedPhoto, { leadItem } from "./SavedPhoto";
 
 const MAX_TILES = 4;
@@ -14,11 +16,22 @@ export function coverItems(items: CartItem[]) {
   return photographed.length ? photographed : [leadItem(items)].filter(Boolean);
 }
 
+// Each photo sits on its restaurant's cover color, like the restaurant page.
+function Tile({ item, restaurants, className }: { item: CartItem; restaurants?: RestaurantIndexEntry[]; className: string }) {
+  const restaurant = restaurants?.find((entry) => entry.id === item.restaurantId);
+  const color = restaurants ? brandCoverColor(item.restaurantId, restaurant?.coverColor) : undefined;
+  return (
+    <div className={`overflow-hidden ${className}`} style={color ? { backgroundColor: color } : undefined}>
+      <SavedPhoto item={item} className={`h-full w-full ${color ? "!bg-transparent" : ""}`} />
+    </div>
+  );
+}
+
 // Meal cover: 1 photo full, 2 side by side, 3 = one large + two stacked,
 // 4+ = 2x2 grid with the last tile counting what didn't fit.
-export default function SavedCover({ items, className, compact = false }: { items: CartItem[]; className: string; compact?: boolean }) {
+export default function SavedCover({ items, restaurants, className, compact = false }: { items: CartItem[]; restaurants?: RestaurantIndexEntry[]; className: string; compact?: boolean }) {
   const all = coverItems(items);
-  if (all.length <= 1) return <SavedPhoto item={all[0] ?? items[0]} className={className} />;
+  if (all.length <= 1) return <Tile item={all[0] ?? items[0]} restaurants={restaurants} className={className} />;
 
   const shown = all.slice(0, MAX_TILES);
   const extra = all.length > MAX_TILES ? all.length - (MAX_TILES - 1) : 0;
@@ -33,7 +46,7 @@ export default function SavedCover({ items, className, compact = false }: { item
         const last = index === shown.length - 1 && extra > 0;
         return (
           <div key={`${item.id}-${index}`} className={`relative min-h-0 min-w-0 ${tall ? "row-span-2" : ""}`}>
-            <SavedPhoto item={item} className="h-full w-full" />
+            <Tile item={item} restaurants={restaurants} className="h-full w-full" />
             {last ? (
               <span className={`absolute inset-0 flex items-center justify-center bg-slate-900/45 ${compact ? "text-[13px]" : "text-xl"} font-bold text-white`}>+{extra}</span>
             ) : null}
