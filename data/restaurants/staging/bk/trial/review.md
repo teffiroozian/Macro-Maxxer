@@ -114,6 +114,10 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 ## Known gaps
 
 - **Mello Yello Zero** (L1): Estimated: bk.com lists 190 cal for the Value size (a zero-sugar soda) and no calories for Small, Medium or Large. The Coca-Cola Company's own label for Mello Yello Zero is 0 calories, 0 g fat, 0 g carbs, 0 g sugars and 0 g protein in every serving, so every fountain size is 0 too. Sodium depends on the cup size and is left blank.
+- **4 Pc. Chicken Nuggets** (L1): Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md.
+- **10 Pc. Chicken Nuggets** (L1): Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md.
+- **20 Pc. Chicken Nuggets** (L1): Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md.
+- **6 Pc. Chicken Nuggets** (L1): Estimated: BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md.
 - **Ingredient edits: Light portions (317 options)** (L3): BK's own Light value (half of Regular in 317 of 317). The app labels the half portion "Easy"
 - **Extra portions** (L3): BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.
 - **Combo sizes** (L2): BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default.

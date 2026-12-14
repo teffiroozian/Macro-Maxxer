@@ -11648,7 +11648,7 @@
           }
         ],
         "nutrition": {
-          "calories": 428,
+          "calories": 660,
           "protein": 26,
           "carbs": 28,
           "totalFat": 52,
@@ -11679,9 +11679,10 @@
               "url": "https://modpizza.com/nutrition/",
               "linkedFrom": "https://orders.modpizza.com/store/4080",
               "retrievedAt": "2026-12-08T22:25:44.715Z",
-              "provider": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2",
-              "panel": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2",
-              "matchedBy": "store product + config part map"
+              "provider": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "panel": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "matchedBy": "store product + config part map",
+              "estimated": true
             },
             "image": {
               "fallback": "/logo.svg",
@@ -11754,7 +11755,7 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 428,
+              "calories": 660,
               "protein": 26,
               "carbs": 28,
               "totalFat": 52,
@@ -11765,6 +11766,8 @@
               "fiber": 5,
               "sugars": 3
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
             "source": {
               "menu": {
                 "tags": [],
@@ -11784,9 +11787,10 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2",
-                  "panel": "MOD table|Salad|Caesar 428 cal; other nutrients: fresh|Salad|#2",
-                  "matchedBy": "store product + config part map"
+                  "provider": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "panel": "MOD archive|Salad|Caesar|MOD 660 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "matchedBy": "store product + config part map",
+                  "estimated": true
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -11805,16 +11809,16 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 875.45,
-              "protein": 33.72,
-              "carbs": 38.91,
-              "totalFat": 68.09,
-              "satFat": 20.75,
-              "transFat": 0.97,
-              "cholesterol": 97.27,
-              "sodium": 2023.26,
-              "fiber": 7.13,
-              "sugars": 3.24
+              "calories": 1350,
+              "protein": 52,
+              "carbs": 60,
+              "totalFat": 105,
+              "satFat": 32,
+              "transFat": 1.5,
+              "cholesterol": 150,
+              "sodium": 3120,
+              "fiber": 11,
+              "sugars": 5
             },
             "nutritionEstimated": true,
             "estimateNote": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
@@ -11837,8 +11841,8 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
-                  "panel": "calculated: MOD table 428 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
+                  "provider": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
+                  "panel": "calculated: MOD table 660 cal (Regular) x 1350/660 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Caesar|Mega",
                   "matchedBy": "store product + config part map",
                   "estimated": true
                 },
@@ -12293,7 +12297,7 @@
           }
         ],
         "nutrition": {
-          "calories": 125,
+          "calories": 170,
           "protein": 2,
           "carbs": 14,
           "totalFat": 12,
@@ -12323,9 +12327,10 @@
               "url": "https://modpizza.com/nutrition/",
               "linkedFrom": "https://orders.modpizza.com/store/4080",
               "retrievedAt": "2026-12-08T22:25:44.715Z",
-              "provider": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1",
-              "panel": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1",
-              "matchedBy": "store product + config part map"
+              "provider": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "panel": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "matchedBy": "store product + config part map",
+              "estimated": true
             },
             "image": {
               "fallback": "/logo.svg",
@@ -12397,7 +12402,7 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 125,
+              "calories": 170,
               "protein": 2,
               "carbs": 14,
               "totalFat": 12,
@@ -12407,6 +12412,8 @@
               "fiber": 3,
               "sugars": 10
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
             "source": {
               "menu": {
                 "tags": [],
@@ -12426,9 +12433,10 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1",
-                  "panel": "MOD table|Salad|Garden 125 cal; other nutrients: fresh|Salad|#1",
-                  "matchedBy": "store product + config part map"
+                  "provider": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "panel": "MOD archive|Salad|Garden|MOD 170 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "matchedBy": "store product + config part map",
+                  "estimated": true
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -12447,15 +12455,15 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 227.94,
-              "protein": 2.94,
-              "carbs": 19.85,
-              "totalFat": 16.91,
-              "satFat": 2.57,
+              "calories": 310,
+              "protein": 4,
+              "carbs": 27,
+              "totalFat": 23,
+              "satFat": 3.5,
               "cholesterol": 0,
-              "sodium": 301.47,
-              "fiber": 4.41,
-              "sugars": 14.71
+              "sodium": 410,
+              "fiber": 6,
+              "sugars": 20
             },
             "nutritionEstimated": true,
             "estimateNote": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
@@ -12478,8 +12486,8 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
-                  "panel": "calculated: MOD table 125 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
+                  "provider": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
+                  "panel": "calculated: MOD table 170 cal (Regular) x 310/170 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Garden|Mega",
                   "matchedBy": "store product + config part map",
                   "estimated": true
                 },
@@ -12934,7 +12942,7 @@
           }
         ],
         "nutrition": {
-          "calories": 375,
+          "calories": 470,
           "protein": 20,
           "carbs": 23,
           "totalFat": 36,
@@ -12964,9 +12972,10 @@
               "url": "https://modpizza.com/nutrition/",
               "linkedFrom": "https://orders.modpizza.com/store/4080",
               "retrievedAt": "2026-12-08T22:25:44.715Z",
-              "provider": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0",
-              "panel": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0",
-              "matchedBy": "store product + config part map"
+              "provider": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "panel": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)",
+              "matchedBy": "store product + config part map",
+              "estimated": true
             },
             "image": {
               "fallback": "/logo.svg",
@@ -12985,15 +12994,15 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 283.24,
-              "protein": 7.98,
-              "carbs": 12.77,
-              "totalFat": 19.95,
-              "satFat": 5.59,
-              "cholesterol": 23.94,
-              "sodium": 510.63,
-              "fiber": 2.39,
-              "sugars": 7.18
+              "calories": 355,
+              "protein": 10,
+              "carbs": 16,
+              "totalFat": 25,
+              "satFat": 7,
+              "cholesterol": 30,
+              "sodium": 640,
+              "fiber": 3,
+              "sugars": 9
             },
             "nutritionEstimated": true,
             "estimateNote": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
@@ -13016,8 +13025,8 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
-                  "panel": "calculated: MOD table 375 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
+                  "provider": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
+                  "panel": "calculated: MOD table 470 cal (Regular) x 355/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mini",
                   "matchedBy": "store product + config part map",
                   "estimated": true
                 },
@@ -13038,7 +13047,7 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 375,
+              "calories": 470,
               "protein": 20,
               "carbs": 23,
               "totalFat": 36,
@@ -13048,6 +13057,8 @@
               "fiber": 5,
               "sugars": 12
             },
+            "nutritionEstimated": true,
+            "estimateNote": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree.",
             "source": {
               "menu": {
                 "tags": [],
@@ -13067,9 +13078,10 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0",
-                  "panel": "MOD table|Salad|Italian Chop 375 cal; other nutrients: fresh|Salad|#0",
-                  "matchedBy": "store product + config part map"
+                  "provider": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "panel": "MOD archive|Salad|Italian Chop|MOD 470 cal with its own panel (MOD's current table number contradicts its printed macros)",
+                  "matchedBy": "store product + config part map",
+                  "estimated": true
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -13088,16 +13100,16 @@
               "Salads"
             ],
             "nutrition": {
-              "calories": 877.66,
-              "protein": 31.12,
-              "carbs": 36.7,
-              "totalFat": 56.65,
-              "satFat": 17.55,
-              "transFat": 0.4,
-              "cholesterol": 87.77,
-              "sodium": 1803.19,
-              "fiber": 7.98,
-              "sugars": 18.35
+              "calories": 1100,
+              "protein": 39,
+              "carbs": 46,
+              "totalFat": 71,
+              "satFat": 22,
+              "transFat": 0.5,
+              "cholesterol": 110,
+              "sodium": 2260,
+              "fiber": 10,
+              "sugars": 23
             },
             "nutritionEstimated": true,
             "estimateNote": "Estimated: MOD's whole-salad calories for this size, with protein, carbs and fat from its panel for the same salad scaled to them.",
@@ -13120,8 +13132,8 @@
                   "url": "https://modpizza.com/nutrition/",
                   "linkedFrom": "https://orders.modpizza.com/store/4080",
                   "retrievedAt": "2026-12-08T22:25:44.715Z",
-                  "provider": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
-                  "panel": "calculated: MOD table 375 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
+                  "provider": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
+                  "panel": "calculated: MOD table 470 cal (Regular) x 1100/470 (2025 panel, this size vs Regular); other nutrients: archive|Salad|Italian Chop|Mega",
                   "matchedBy": "store product + config part map",
                   "estimated": true
                 },
@@ -13143,6 +13155,8 @@
                 "name": "Cheese",
                 "id": "mod-edits-cheese",
                 "ingredients": [
+                  "mod--cheese-mozzarella-26b9a9c8",
+                  "mod--cheese-parmesan-1b391123",
                   "mod--cheese-asiago-4352bb79",
                   "mod--cheese-cheddar-df33fbad",
                   "mod--cheese-feta-803586e3",
@@ -13156,6 +13170,7 @@
                 "name": "Meats",
                 "id": "mod-edits-meats",
                 "ingredients": [
+                  "mod--meats-salami-67262b01",
                   "mod--meats-anchovies-244bf002",
                   "mod--meats-bacon-5a7535e0",
                   "mod--meats-canadian-bacon-70b1d28f",
@@ -13172,6 +13187,12 @@
                 "name": "Veggies & Herbs",
                 "id": "mod-edits-veggies-and-herbs",
                 "ingredients": [
+                  "mod--veggies-and-herbs-balsamic-vinaigrette-0327cd4b",
+                  "mod--veggies-and-herbs-chickpeas-3e5104a2",
+                  "mod--veggies-and-herbs-black-olives-ccd2ec97",
+                  "mod--veggies-and-herbs-green-bell-peppers-944c462f",
+                  "mod--veggies-and-herbs-red-onions-3cbf55f6",
+                  "mod--veggies-and-herbs-oregano-96c1b831",
                   "mod--veggies-and-herbs-artichokes-2bb20a50",
                   "mod--veggies-and-herbs-banana-peppers-06a101fb",
                   "mod--veggies-and-herbs-basil-715552be",
@@ -13198,6 +13219,8 @@
                 "name": "Greens",
                 "id": "mod-edits-greens",
                 "ingredients": [
+                  "mod--greens-romaine-7d5f4740",
+                  "mod--greens-arugula-da45b4da",
                   "mod--greens-mixed-spring-greens-2f1ad9bb",
                   "mod--greens-spinach-a65820eb"
                 ],
@@ -13224,6 +13247,8 @@
                 "name": "Cheese",
                 "id": "mod-edits-cheese",
                 "ingredients": [
+                  "mod--cheese-mozzarella-95c749cf",
+                  "mod--cheese-parmesan-e4b233db",
                   "mod--cheese-asiago-de666d4d",
                   "mod--cheese-cheddar-22f60c52",
                   "mod--cheese-feta-65329cb5",
@@ -13237,6 +13262,7 @@
                 "name": "Meats",
                 "id": "mod-edits-meats",
                 "ingredients": [
+                  "mod--meats-salami-814e4a9e",
                   "mod--meats-anchovies-662dc7f4",
                   "mod--meats-canadian-bacon-41e75ccf",
                   "mod--meats-bacon-00e024b6",
@@ -13253,6 +13279,12 @@
                 "name": "Veggies & Herbs",
                 "id": "mod-edits-veggies-and-herbs",
                 "ingredients": [
+                  "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+                  "mod--veggies-and-herbs-chickpeas-5483db72",
+                  "mod--veggies-and-herbs-black-olives-599807d7",
+                  "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
+                  "mod--veggies-and-herbs-red-onions-0eca2ab0",
+                  "mod--veggies-and-herbs-oregano-4ac3a6dd",
                   "mod--veggies-and-herbs-artichokes-5608eedb",
                   "mod--veggies-and-herbs-banana-peppers-e16c9875",
                   "mod--veggies-and-herbs-basil-715552be",
@@ -13279,6 +13311,8 @@
                 "name": "Greens",
                 "id": "mod-edits-greens",
                 "ingredients": [
+                  "mod--greens-romaine-40b5ba3b",
+                  "mod--greens-arugula-c3ae4b8f",
                   "mod--greens-mixed-spring-greens-2f1ad9bb",
                   "mod--greens-spinach-a65820eb"
                 ],
@@ -13305,6 +13339,8 @@
                 "name": "Cheese",
                 "id": "mod-edits-cheese",
                 "ingredients": [
+                  "mod--cheese-mozzarella-e87f7d6f",
+                  "mod--cheese-parmesan-8839f31c",
                   "mod--cheese-asiago-168b0fb8",
                   "mod--cheese-cheddar-22f60c52",
                   "mod--cheese-feta-65329cb5",
@@ -13318,6 +13354,7 @@
                 "name": "Meats",
                 "id": "mod-edits-meats",
                 "ingredients": [
+                  "mod--meats-salami-5f0a8b8b",
                   "mod--meats-anchovies-662dc7f4",
                   "mod--meats-bacon-00e024b6",
                   "mod--meats-canadian-bacon-cb6a6bb9",
@@ -13334,6 +13371,12 @@
                 "name": "Veggies & Herbs",
                 "id": "mod-edits-veggies-and-herbs",
                 "ingredients": [
+                  "mod--veggies-and-herbs-balsamic-vinaigrette-ae7b0807",
+                  "mod--veggies-and-herbs-chickpeas-601e325e",
+                  "mod--veggies-and-herbs-black-olives-c210c904",
+                  "mod--veggies-and-herbs-green-bell-peppers-ddb262f2",
+                  "mod--veggies-and-herbs-red-onions-b22dd3a1",
+                  "mod--veggies-and-herbs-oregano-e06b73ae",
                   "mod--veggies-and-herbs-artichokes-4e9510eb",
                   "mod--veggies-and-herbs-banana-peppers-e16c9875",
                   "mod--veggies-and-herbs-basil-715552be",
@@ -13360,6 +13403,8 @@
                 "name": "Greens",
                 "id": "mod-edits-greens",
                 "ingredients": [
+                  "mod--greens-romaine-bac30aba",
+                  "mod--greens-arugula-ccc93dc2",
                   "mod--greens-mixed-spring-greens-2f1ad9bb",
                   "mod--greens-spinach-a65820eb"
                 ],
@@ -13382,9 +13427,45 @@
           }
         },
         "ingredientsByVariantId": {
-          "mod-italian-chop-small": [],
-          "mod-italian-chop-regular": [],
-          "mod-italian-chop-large-feeds-2": []
+          "mod-italian-chop-small": [
+            "mod--cheese-mozzarella-26b9a9c8",
+            "mod--cheese-parmesan-1b391123",
+            "mod--meats-salami-67262b01",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-0327cd4b",
+            "mod--veggies-and-herbs-chickpeas-3e5104a2",
+            "mod--veggies-and-herbs-black-olives-ccd2ec97",
+            "mod--veggies-and-herbs-green-bell-peppers-944c462f",
+            "mod--veggies-and-herbs-red-onions-3cbf55f6",
+            "mod--veggies-and-herbs-oregano-96c1b831",
+            "mod--greens-romaine-7d5f4740",
+            "mod--greens-arugula-da45b4da"
+          ],
+          "mod-italian-chop-regular": [
+            "mod--cheese-mozzarella-95c749cf",
+            "mod--cheese-parmesan-e4b233db",
+            "mod--meats-salami-814e4a9e",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+            "mod--veggies-and-herbs-chickpeas-5483db72",
+            "mod--veggies-and-herbs-black-olives-599807d7",
+            "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
+            "mod--veggies-and-herbs-red-onions-0eca2ab0",
+            "mod--veggies-and-herbs-oregano-4ac3a6dd",
+            "mod--greens-romaine-40b5ba3b",
+            "mod--greens-arugula-c3ae4b8f"
+          ],
+          "mod-italian-chop-large-feeds-2": [
+            "mod--cheese-mozzarella-e87f7d6f",
+            "mod--cheese-parmesan-8839f31c",
+            "mod--meats-salami-5f0a8b8b",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-ae7b0807",
+            "mod--veggies-and-herbs-chickpeas-601e325e",
+            "mod--veggies-and-herbs-black-olives-c210c904",
+            "mod--veggies-and-herbs-green-bell-peppers-ddb262f2",
+            "mod--veggies-and-herbs-red-onions-b22dd3a1",
+            "mod--veggies-and-herbs-oregano-e06b73ae",
+            "mod--greens-romaine-bac30aba",
+            "mod--greens-arugula-ccc93dc2"
+          ]
         },
         "customization": {
           "ingredientCategories": [
@@ -13392,6 +13473,8 @@
               "name": "Cheese",
               "id": "mod-edits-cheese",
               "ingredients": [
+                "mod--cheese-mozzarella-95c749cf",
+                "mod--cheese-parmesan-e4b233db",
                 "mod--cheese-asiago-de666d4d",
                 "mod--cheese-cheddar-22f60c52",
                 "mod--cheese-feta-65329cb5",
@@ -13405,6 +13488,7 @@
               "name": "Meats",
               "id": "mod-edits-meats",
               "ingredients": [
+                "mod--meats-salami-814e4a9e",
                 "mod--meats-anchovies-662dc7f4",
                 "mod--meats-canadian-bacon-41e75ccf",
                 "mod--meats-bacon-00e024b6",
@@ -13421,6 +13505,12 @@
               "name": "Veggies & Herbs",
               "id": "mod-edits-veggies-and-herbs",
               "ingredients": [
+                "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+                "mod--veggies-and-herbs-chickpeas-5483db72",
+                "mod--veggies-and-herbs-black-olives-599807d7",
+                "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
+                "mod--veggies-and-herbs-red-onions-0eca2ab0",
+                "mod--veggies-and-herbs-oregano-4ac3a6dd",
                 "mod--veggies-and-herbs-artichokes-5608eedb",
                 "mod--veggies-and-herbs-banana-peppers-e16c9875",
                 "mod--veggies-and-herbs-basil-715552be",
@@ -13447,6 +13537,8 @@
               "name": "Greens",
               "id": "mod-edits-greens",
               "ingredients": [
+                "mod--greens-romaine-40b5ba3b",
+                "mod--greens-arugula-c3ae4b8f",
                 "mod--greens-mixed-spring-greens-2f1ad9bb",
                 "mod--greens-spinach-a65820eb"
               ],
@@ -13467,52 +13559,57 @@
             }
           ]
         },
-        "informationalIngredients": [
-          {
-            "id": "mod--included-romaine-43fb36a7",
-            "label": "Romaine"
-          },
-          {
-            "id": "mod--included-arugula-cadc72fc",
-            "label": "Arugula"
-          },
-          {
-            "id": "mod--included-balsamic-vinaigrette-9bc35d8c",
-            "label": "Balsamic Vinaigrette"
-          },
-          {
-            "id": "mod--included-mozzarella-b2eddca0",
-            "label": "Mozzarella"
-          },
-          {
-            "id": "mod--included-parmesan-330ac703",
-            "label": "Parmesan"
-          },
-          {
-            "id": "mod--included-salami-22f6bcc1",
-            "label": "Salami"
-          },
-          {
-            "id": "mod--included-chickpeas-d6adc924",
-            "label": "Chickpeas"
-          },
-          {
-            "id": "mod--included-black-olives-35792846",
-            "label": "Black Olives"
-          },
-          {
-            "id": "mod--included-green-bell-peppers-11340993",
-            "label": "Green Bell Peppers"
-          },
-          {
-            "id": "mod--included-red-onions-68cc5817",
-            "label": "Red Onions"
-          },
-          {
-            "id": "mod--included-oregano-e5bc77f4",
-            "label": "Oregano"
-          }
-        ]
+        "ingredients": [
+          "mod--cheese-mozzarella-95c749cf",
+          "mod--cheese-parmesan-e4b233db",
+          "mod--meats-salami-814e4a9e",
+          "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+          "mod--veggies-and-herbs-chickpeas-5483db72",
+          "mod--veggies-and-herbs-black-olives-599807d7",
+          "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
+          "mod--veggies-and-herbs-red-onions-0eca2ab0",
+          "mod--veggies-and-herbs-oregano-4ac3a6dd",
+          "mod--greens-romaine-40b5ba3b",
+          "mod--greens-arugula-c3ae4b8f"
+        ],
+        "estimate": {
+          "whenReducedIds": [
+            "mod--cheese-mozzarella-26b9a9c8",
+            "mod--cheese-parmesan-1b391123",
+            "mod--meats-salami-67262b01",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-0327cd4b",
+            "mod--veggies-and-herbs-chickpeas-3e5104a2",
+            "mod--veggies-and-herbs-black-olives-ccd2ec97",
+            "mod--veggies-and-herbs-green-bell-peppers-944c462f",
+            "mod--veggies-and-herbs-red-onions-3cbf55f6",
+            "mod--veggies-and-herbs-oregano-96c1b831",
+            "mod--greens-romaine-7d5f4740",
+            "mod--greens-arugula-da45b4da",
+            "mod--cheese-mozzarella-95c749cf",
+            "mod--cheese-parmesan-e4b233db",
+            "mod--meats-salami-814e4a9e",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+            "mod--veggies-and-herbs-chickpeas-5483db72",
+            "mod--veggies-and-herbs-black-olives-599807d7",
+            "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
+            "mod--veggies-and-herbs-red-onions-0eca2ab0",
+            "mod--veggies-and-herbs-oregano-4ac3a6dd",
+            "mod--greens-romaine-40b5ba3b",
+            "mod--greens-arugula-c3ae4b8f",
+            "mod--cheese-mozzarella-e87f7d6f",
+            "mod--cheese-parmesan-8839f31c",
+            "mod--meats-salami-5f0a8b8b",
+            "mod--veggies-and-herbs-balsamic-vinaigrette-ae7b0807",
+            "mod--veggies-and-herbs-chickpeas-601e325e",
+            "mod--veggies-and-herbs-black-olives-c210c904",
+            "mod--veggies-and-herbs-green-bell-peppers-ddb262f2",
+            "mod--veggies-and-herbs-red-onions-b22dd3a1",
+            "mod--veggies-and-herbs-oregano-e06b73ae",
+            "mod--greens-romaine-bac30aba",
+            "mod--greens-arugula-ccc93dc2"
+          ],
+          "note": "Estimated: MOD prints this salad's total, and its listed parts don't add up to it."
+        }
       },
       {
         "id": "mod-mediterranean",
@@ -44761,86 +44858,10 @@
         "defaultOrder": 556
       },
       {
-        "id": "mod--included-romaine-a9545b43",
-        "name": "Romaine",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 0,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Small (side salad) Romaine 0 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 557
-      },
-      {
-        "id": "mod--included-arugula-22290922",
-        "name": "Arugula",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 0,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Small (side salad) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 558
-      },
-      {
-        "id": "mod--included-balsamic-vinaigrette-a53802d6",
-        "name": "Balsamic Vinaigrette",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 30,
-          "protein": 0,
-          "carbs": 0.5,
-          "totalFat": 3,
-          "satFat": 0.5,
-          "cholesterol": 0,
-          "sodium": 57.5,
-          "fiber": 0,
-          "sugars": 0.5
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Small (side salad) Balsamic Vinaigrette 30 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 0.5 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 559
-      },
-      {
-        "id": "mod--included-mozzarella-e0e80885",
+        "id": "mod--cheese-mozzarella-26b9a9c8",
         "name": "Mozzarella",
         "categories": [
-          "Included"
+          "Cheese"
         ],
         "nutrition": {
           "calories": 40,
@@ -44854,20 +44875,60 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -40,
+            "protein": -3.11,
+            "carbs": -0.44,
+            "totalFat": -3.11,
+            "satFat": -1.78,
+            "transFat": 0,
+            "cholesterol": -11.11,
+            "sodium": -88.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 20,
+            "protein": 1.56,
+            "carbs": 0.23,
+            "totalFat": 1.56,
+            "satFat": 0.89,
+            "transFat": 0,
+            "cholesterol": 5.56,
+            "sodium": 44.44,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -20,
+            "protein": -1.55,
+            "carbs": -0.22,
+            "totalFat": -1.55,
+            "satFat": -0.89,
+            "transFat": 0,
+            "cholesterol": -5.55,
+            "sodium": -44.45,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Mozzarella 40 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.44 (listed, not editable)"
+            "calories": "store Small (side salad) Mozzarella 40 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.44: 40 cal",
+            "light": "MOD Light 20 cal",
+            "extra": "MOD Extra 60 cal"
           }
         },
-        "defaultOrder": 560
+        "defaultOrder": 557
       },
       {
-        "id": "mod--included-parmesan-d329cbb7",
+        "id": "mod--cheese-parmesan-1b391123",
         "name": "Parmesan",
         "categories": [
-          "Included"
+          "Cheese"
         ],
         "nutrition": {
           "calories": 65,
@@ -44881,20 +44942,60 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -65,
+            "protein": -5,
+            "carbs": -1,
+            "totalFat": -4.5,
+            "satFat": -3,
+            "transFat": 0,
+            "cholesterol": -15,
+            "sodium": -270,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 33,
+            "protein": 2.54,
+            "carbs": 0.51,
+            "totalFat": 2.28,
+            "satFat": 1.52,
+            "transFat": 0,
+            "cholesterol": 7.62,
+            "sodium": 137.08,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -32,
+            "protein": -2.46,
+            "carbs": -0.49,
+            "totalFat": -2.22,
+            "satFat": -1.48,
+            "transFat": 0,
+            "cholesterol": -7.38,
+            "sodium": -132.92,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Parmesan 65 cal; other nutrients: archive|Cheese|parmesan (130 cal) x 0.5 (listed, not editable)"
+            "calories": "store Small (side salad) Parmesan 65 cal; other nutrients: archive|Cheese|parmesan (130 cal) x 0.5: 65 cal",
+            "light": "MOD Light 33 cal",
+            "extra": "MOD Extra 98 cal"
           }
         },
-        "defaultOrder": 561
+        "defaultOrder": 558
       },
       {
-        "id": "mod--included-salami-75d7065a",
+        "id": "mod--meats-salami-67262b01",
         "name": "Salami",
         "categories": [
-          "Included"
+          "Meats"
         ],
         "nutrition": {
           "calories": 50,
@@ -44907,20 +45008,108 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -50,
+            "protein": -2.78,
+            "carbs": -0.56,
+            "totalFat": -4.44,
+            "satFat": -1.67,
+            "cholesterol": -13.89,
+            "sodium": -188.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 25,
+            "protein": 1.39,
+            "carbs": 0.27,
+            "totalFat": 2.23,
+            "satFat": 0.83,
+            "cholesterol": 6.94,
+            "sodium": 94.44,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -25,
+            "protein": -1.39,
+            "carbs": -0.28,
+            "totalFat": -2.22,
+            "satFat": -0.84,
+            "cholesterol": -6.95,
+            "sodium": -94.45,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Salami 50 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 0.56 (listed, not editable)"
+            "calories": "store Small (side salad) Salami 50 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 0.56: 50 cal",
+            "light": "MOD Light 25 cal",
+            "extra": "MOD Extra 75 cal"
           }
         },
-        "defaultOrder": 562
+        "defaultOrder": 559
       },
       {
-        "id": "mod--included-chickpeas-015a4c44",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-0327cd4b",
+        "name": "Balsamic Vinaigrette",
+        "categories": [
+          "Veggies & Herbs"
+        ],
+        "nutrition": {
+          "calories": 30,
+          "protein": 0,
+          "carbs": 0.5,
+          "totalFat": 3,
+          "satFat": 0.5,
+          "cholesterol": 0,
+          "sodium": 57.5,
+          "fiber": 0,
+          "sugars": 0.5
+        },
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -30,
+            "protein": 0,
+            "carbs": -0.5,
+            "totalFat": -3,
+            "satFat": -0.5,
+            "cholesterol": 0,
+            "sodium": -57.5,
+            "fiber": 0,
+            "sugars": -0.5
+          },
+          "2": {
+            "calories": 30,
+            "protein": 0,
+            "carbs": 0.5,
+            "totalFat": 3,
+            "satFat": 0.5,
+            "cholesterol": 0,
+            "sodium": 57.5,
+            "fiber": 0,
+            "sugars": 0.5
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Small (side salad) Balsamic Vinaigrette 30 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 0.5: 30 cal",
+            "extra": "MOD Extra 60 cal"
+          }
+        },
+        "defaultOrder": 560
+      },
+      {
+        "id": "mod--veggies-and-herbs-chickpeas-3e5104a2",
         "name": "Chickpeas",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 20,
@@ -44934,20 +45123,60 @@
           "fiber": 1.2,
           "sugars": 0.8
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -20,
+            "protein": -1.2,
+            "carbs": -3.6,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -48,
+            "fiber": -1.2,
+            "sugars": -0.8
+          },
+          "2": {
+            "calories": 9,
+            "protein": 0.54,
+            "carbs": 1.62,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 21.6,
+            "fiber": 0.54,
+            "sugars": 0.36
+          },
+          "0.5": {
+            "calories": -10,
+            "protein": -0.6,
+            "carbs": -1.8,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -24,
+            "fiber": -0.6,
+            "sugars": -0.4
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Chickpeas 20 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.4 (listed, not editable)"
+            "calories": "store Small (side salad) Chickpeas 20 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.4: 20 cal",
+            "light": "MOD Light 10 cal",
+            "extra": "MOD Extra 29 cal"
           }
         },
-        "defaultOrder": 563
+        "defaultOrder": 561
       },
       {
-        "id": "mod--included-black-olives-98f4b6c9",
+        "id": "mod--veggies-and-herbs-black-olives-ccd2ec97",
         "name": "Black Olives",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 25,
@@ -44959,20 +45188,54 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -25,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": -2.5,
+            "cholesterol": 0,
+            "sodium": -125,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 13,
+            "protein": 0,
+            "carbs": 0.52,
+            "totalFat": 1.3,
+            "cholesterol": 0,
+            "sodium": 65,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -12,
+            "protein": 0,
+            "carbs": -0.48,
+            "totalFat": -1.2,
+            "cholesterol": 0,
+            "sodium": -60,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Black Olives 25 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 0.5 (listed, not editable)"
+            "calories": "store Small (side salad) Black Olives 25 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 0.5: 25 cal",
+            "light": "MOD Light 13 cal",
+            "extra": "MOD Extra 38 cal"
           }
         },
-        "defaultOrder": 564
+        "defaultOrder": 562
       },
       {
-        "id": "mod--included-green-bell-peppers-1c075ab4",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-944c462f",
         "name": "Green Bell Peppers",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 5,
@@ -44984,20 +45247,54 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -5,
+            "protein": 0,
+            "carbs": -2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 3,
+            "protein": 0,
+            "carbs": 1.2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -2,
+            "protein": 0,
+            "carbs": -0.8,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Green Bell Peppers 5 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 1 (listed, not editable)"
+            "calories": "store Small (side salad) Green Bell Peppers 5 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 1: 5 cal",
+            "light": "MOD Light 3 cal",
+            "extra": "MOD Extra 8 cal"
           }
         },
-        "defaultOrder": 565
+        "defaultOrder": 563
       },
       {
-        "id": "mod--included-red-onions-3f07f60b",
+        "id": "mod--veggies-and-herbs-red-onions-3cbf55f6",
         "name": "Red Onions",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 10,
@@ -45009,20 +45306,54 @@
           "fiber": 0,
           "sugars": 1
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -10,
+            "protein": 0,
+            "carbs": -3,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -1
+          },
+          "2": {
+            "calories": 5,
+            "protein": 0,
+            "carbs": 1.5,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0.5
+          },
+          "0.5": {
+            "calories": -5,
+            "protein": 0,
+            "carbs": -1.5,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -0.5
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Red Onions 10 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 1 (listed, not editable)"
+            "calories": "store Small (side salad) Red Onions 10 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 1: 10 cal",
+            "light": "MOD Light 5 cal",
+            "extra": "MOD Extra 15 cal"
           }
         },
-        "defaultOrder": 566
+        "defaultOrder": 564
       },
       {
-        "id": "mod--included-oregano-916d2191",
+        "id": "mod--veggies-and-herbs-oregano-96c1b831",
         "name": "Oregano",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 0,
@@ -45036,44 +45367,32 @@
           "sugars": 0
         },
         "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Small (side salad) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+            "calories": "store Small (side salad) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 567
+        "defaultOrder": 565
       },
       {
-        "id": "mod--included-romaine-43fb36a7",
-        "name": "Romaine",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 0,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Regular (entrée) Romaine 0 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 568
-      },
-      {
-        "id": "mod--included-arugula-cadc72fc",
+        "id": "mod--greens-arugula-da45b4da",
         "name": "Arugula",
         "categories": [
-          "Included"
+          "Greens"
         ],
         "nutrition": {
           "calories": 0,
@@ -45086,45 +45405,31 @@
           "sugars": 0
         },
         "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1 (listed, not editable)"
+            "calories": "store Small (side salad) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 569
+        "defaultOrder": 566
       },
       {
-        "id": "mod--included-balsamic-vinaigrette-9bc35d8c",
-        "name": "Balsamic Vinaigrette",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 60,
-          "protein": 0,
-          "carbs": 1,
-          "totalFat": 6,
-          "satFat": 1,
-          "cholesterol": 0,
-          "sodium": 115,
-          "fiber": 0,
-          "sugars": 1
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Regular (entrée) Balsamic Vinaigrette 60 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 570
-      },
-      {
-        "id": "mod--included-mozzarella-b2eddca0",
+        "id": "mod--cheese-mozzarella-95c749cf",
         "name": "Mozzarella",
         "categories": [
-          "Included"
+          "Cheese"
         ],
         "nutrition": {
           "calories": 80,
@@ -45138,20 +45443,60 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -80,
+            "protein": -6.22,
+            "carbs": -0.89,
+            "totalFat": -6.22,
+            "satFat": -3.56,
+            "transFat": 0,
+            "cholesterol": -22.22,
+            "sodium": -177.78,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 40,
+            "protein": 3.11,
+            "carbs": 0.44,
+            "totalFat": 3.11,
+            "satFat": 1.77,
+            "transFat": 0,
+            "cholesterol": 11.11,
+            "sodium": 88.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -40,
+            "protein": -3.11,
+            "carbs": -0.45,
+            "totalFat": -3.11,
+            "satFat": -1.78,
+            "transFat": 0,
+            "cholesterol": -11.11,
+            "sodium": -88.89,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Mozzarella 80 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.89 (listed, not editable)"
+            "calories": "store Regular (entrée) Mozzarella 80 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.89: 80 cal",
+            "light": "MOD Light 40 cal",
+            "extra": "MOD Extra 120 cal"
           }
         },
-        "defaultOrder": 571
+        "defaultOrder": 567
       },
       {
-        "id": "mod--included-parmesan-330ac703",
+        "id": "mod--cheese-parmesan-e4b233db",
         "name": "Parmesan",
         "categories": [
-          "Included"
+          "Cheese"
         ],
         "nutrition": {
           "calories": 90,
@@ -45165,20 +45510,60 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -90,
+            "protein": -6.92,
+            "carbs": -1.38,
+            "totalFat": -6.23,
+            "satFat": -4.15,
+            "transFat": 0,
+            "cholesterol": -20.77,
+            "sodium": -373.85,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 45,
+            "protein": 3.46,
+            "carbs": 0.7,
+            "totalFat": 3.12,
+            "satFat": 2.08,
+            "transFat": 0,
+            "cholesterol": 10.38,
+            "sodium": 186.92,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -45,
+            "protein": -3.46,
+            "carbs": -0.69,
+            "totalFat": -3.11,
+            "satFat": -2.07,
+            "transFat": 0,
+            "cholesterol": -10.39,
+            "sodium": -186.93,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Parmesan 90 cal; other nutrients: archive|Cheese|parmesan (130 cal) x 0.69 (listed, not editable)"
+            "calories": "store Regular (entrée) Parmesan 90 cal; other nutrients: archive|Cheese|parmesan (130 cal) x 0.69: 90 cal",
+            "light": "MOD Light 45 cal",
+            "extra": "MOD Extra 135 cal"
           }
         },
-        "defaultOrder": 572
+        "defaultOrder": 568
       },
       {
-        "id": "mod--included-salami-22f6bcc1",
+        "id": "mod--meats-salami-814e4a9e",
         "name": "Salami",
         "categories": [
-          "Included"
+          "Meats"
         ],
         "nutrition": {
           "calories": 100,
@@ -45191,20 +45576,108 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -100,
+            "protein": -5.56,
+            "carbs": -1.11,
+            "totalFat": -8.89,
+            "satFat": -3.33,
+            "cholesterol": -27.78,
+            "sodium": -377.78,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 50,
+            "protein": 2.77,
+            "carbs": 0.56,
+            "totalFat": 4.44,
+            "satFat": 1.67,
+            "cholesterol": 13.89,
+            "sodium": 188.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -50,
+            "protein": -2.78,
+            "carbs": -0.55,
+            "totalFat": -4.45,
+            "satFat": -1.66,
+            "cholesterol": -13.89,
+            "sodium": -188.89,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Salami 100 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 1.11 (listed, not editable)"
+            "calories": "store Regular (entrée) Salami 100 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 1.11: 100 cal",
+            "light": "MOD Light 50 cal",
+            "extra": "MOD Extra 150 cal"
           }
         },
-        "defaultOrder": 573
+        "defaultOrder": 569
       },
       {
-        "id": "mod--included-chickpeas-d6adc924",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
+        "name": "Balsamic Vinaigrette",
+        "categories": [
+          "Veggies & Herbs"
+        ],
+        "nutrition": {
+          "calories": 60,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 6,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 115,
+          "fiber": 0,
+          "sugars": 1
+        },
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -60,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": -6,
+            "satFat": -1,
+            "cholesterol": 0,
+            "sodium": -115,
+            "fiber": 0,
+            "sugars": -1
+          },
+          "2": {
+            "calories": 60,
+            "protein": 0,
+            "carbs": 1,
+            "totalFat": 6,
+            "satFat": 1,
+            "cholesterol": 0,
+            "sodium": 115,
+            "fiber": 0,
+            "sugars": 1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Regular (entrée) Balsamic Vinaigrette 60 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 1: 60 cal",
+            "extra": "MOD Extra 120 cal"
+          }
+        },
+        "defaultOrder": 570
+      },
+      {
+        "id": "mod--veggies-and-herbs-chickpeas-5483db72",
         "name": "Chickpeas",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 39,
@@ -45218,20 +45691,60 @@
           "fiber": 2.34,
           "sugars": 1.56
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -39,
+            "protein": -2.34,
+            "carbs": -7.02,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -93.6,
+            "fiber": -2.34,
+            "sugars": -1.56
+          },
+          "2": {
+            "calories": 20,
+            "protein": 1.2,
+            "carbs": 3.6,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 48,
+            "fiber": 1.2,
+            "sugars": 0.8
+          },
+          "0.5": {
+            "calories": -19,
+            "protein": -1.14,
+            "carbs": -3.42,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -45.6,
+            "fiber": -1.14,
+            "sugars": -0.76
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Chickpeas 39 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.78 (listed, not editable)"
+            "calories": "store Regular (entrée) Chickpeas 39 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.78: 39 cal",
+            "light": "MOD Light 20 cal",
+            "extra": "MOD Extra 59 cal"
           }
         },
-        "defaultOrder": 574
+        "defaultOrder": 571
       },
       {
-        "id": "mod--included-black-olives-35792846",
+        "id": "mod--veggies-and-herbs-black-olives-599807d7",
         "name": "Black Olives",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 50,
@@ -45243,20 +45756,54 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -50,
+            "protein": 0,
+            "carbs": -2,
+            "totalFat": -5,
+            "cholesterol": 0,
+            "sodium": -250,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 25,
+            "protein": 0,
+            "carbs": 1,
+            "totalFat": 2.5,
+            "cholesterol": 0,
+            "sodium": 125,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -25,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": -2.5,
+            "cholesterol": 0,
+            "sodium": -125,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Black Olives 50 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 1 (listed, not editable)"
+            "calories": "store Regular (entrée) Black Olives 50 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 1: 50 cal",
+            "light": "MOD Light 25 cal",
+            "extra": "MOD Extra 75 cal"
           }
         },
-        "defaultOrder": 575
+        "defaultOrder": 572
       },
       {
-        "id": "mod--included-green-bell-peppers-11340993",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
         "name": "Green Bell Peppers",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 5,
@@ -45268,20 +45815,43 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -5,
+            "protein": 0,
+            "carbs": -2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 5,
+            "protein": 0,
+            "carbs": 2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Green Bell Peppers 5 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 1 (listed, not editable)"
+            "calories": "store Regular (entrée) Green Bell Peppers 5 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 1: 5 cal",
+            "extra": "MOD Extra 10 cal"
           }
         },
-        "defaultOrder": 576
+        "defaultOrder": 573
       },
       {
-        "id": "mod--included-red-onions-68cc5817",
+        "id": "mod--veggies-and-herbs-red-onions-0eca2ab0",
         "name": "Red Onions",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 20,
@@ -45293,20 +45863,54 @@
           "fiber": 0,
           "sugars": 2
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -20,
+            "protein": 0,
+            "carbs": -6,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -2
+          },
+          "2": {
+            "calories": 10,
+            "protein": 0,
+            "carbs": 3,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 1
+          },
+          "0.5": {
+            "calories": -10,
+            "protein": 0,
+            "carbs": -3,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -1
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Red Onions - Sliced 20 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 2 (listed, not editable)"
+            "calories": "store Regular (entrée) Red Onions - Sliced 20 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 2: 20 cal",
+            "light": "MOD Light 10 cal",
+            "extra": "MOD Extra 30 cal"
           }
         },
-        "defaultOrder": 577
+        "defaultOrder": 574
       },
       {
-        "id": "mod--included-oregano-e5bc77f4",
+        "id": "mod--veggies-and-herbs-oregano-4ac3a6dd",
         "name": "Oregano",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 0,
@@ -45320,44 +45924,32 @@
           "sugars": 0
         },
         "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Regular (entrée) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+            "calories": "store Regular (entrée) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 578
+        "defaultOrder": 575
       },
       {
-        "id": "mod--included-romaine-34a811f3",
-        "name": "Romaine",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 0,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Large (Feeds 2) Romaine 0 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 579
-      },
-      {
-        "id": "mod--included-arugula-fc9e55fc",
+        "id": "mod--greens-arugula-c3ae4b8f",
         "name": "Arugula",
         "categories": [
-          "Included"
+          "Greens"
         ],
         "nutrition": {
           "calories": 0,
@@ -45370,45 +45962,31 @@
           "sugars": 0
         },
         "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1 (listed, not editable)"
+            "calories": "store Regular (entrée) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 580
+        "defaultOrder": 576
       },
       {
-        "id": "mod--included-balsamic-vinaigrette-266b067a",
-        "name": "Balsamic Vinaigrette",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 60,
-          "protein": 0,
-          "carbs": 1,
-          "totalFat": 6,
-          "satFat": 1,
-          "cholesterol": 0,
-          "sodium": 115,
-          "fiber": 0,
-          "sugars": 1
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Large (Feeds 2) Balsamic Vinaigrette 60 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 1 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 581
-      },
-      {
-        "id": "mod--included-mozzarella-d311fbc2",
+        "id": "mod--cheese-mozzarella-e87f7d6f",
         "name": "Mozzarella",
         "categories": [
-          "Included"
+          "Cheese"
         ],
         "nutrition": {
           "calories": 80,
@@ -45422,47 +46000,60 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -80,
+            "protein": -6.22,
+            "carbs": -0.89,
+            "totalFat": -6.22,
+            "satFat": -3.56,
+            "transFat": 0,
+            "cholesterol": -22.22,
+            "sodium": -177.78,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 40,
+            "protein": 3.11,
+            "carbs": 0.44,
+            "totalFat": 3.11,
+            "satFat": 1.77,
+            "transFat": 0,
+            "cholesterol": 11.11,
+            "sodium": 88.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -40,
+            "protein": -3.11,
+            "carbs": -0.45,
+            "totalFat": -3.11,
+            "satFat": -1.78,
+            "transFat": 0,
+            "cholesterol": -11.11,
+            "sodium": -88.89,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Mozzarella 80 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.89 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Mozzarella 80 cal; other nutrients: archive|Cheese|mozzarella (90 cal) x 0.89: 80 cal",
+            "light": "MOD Light 40 cal",
+            "extra": "MOD Extra 120 cal"
           }
         },
-        "defaultOrder": 582
+        "defaultOrder": 577
       },
       {
-        "id": "mod--included-parmesan-b0785ea3",
-        "name": "Parmesan",
-        "categories": [
-          "Included"
-        ],
-        "nutrition": {
-          "calories": 120,
-          "protein": 9.23,
-          "carbs": 1.85,
-          "totalFat": 8.31,
-          "satFat": 5.54,
-          "transFat": 0,
-          "cholesterol": 27.69,
-          "sodium": 498.46,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "maxQuantity": 1,
-        "source": {
-          "trial": {
-            "level": "L1",
-            "calories": "store Large (Feeds 2) Parmesan 120 cal; other nutrients: archive|Cheese|parmesan (130 cal) x 0.92 (listed, not editable)"
-          }
-        },
-        "defaultOrder": 583
-      },
-      {
-        "id": "mod--included-salami-1d332e8f",
+        "id": "mod--meats-salami-5f0a8b8b",
         "name": "Salami",
         "categories": [
-          "Included"
+          "Meats"
         ],
         "nutrition": {
           "calories": 100,
@@ -45475,20 +46066,108 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -100,
+            "protein": -5.56,
+            "carbs": -1.11,
+            "totalFat": -8.89,
+            "satFat": -3.33,
+            "cholesterol": -27.78,
+            "sodium": -377.78,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 50,
+            "protein": 2.77,
+            "carbs": 0.56,
+            "totalFat": 4.44,
+            "satFat": 1.67,
+            "cholesterol": 13.89,
+            "sodium": 188.89,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -50,
+            "protein": -2.78,
+            "carbs": -0.55,
+            "totalFat": -4.45,
+            "satFat": -1.66,
+            "cholesterol": -13.89,
+            "sodium": -188.89,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Salami 100 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 1.11 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Salami 100 cal; other nutrients: archive|Meat|salami (5 slices) (90 cal) x 1.11: 100 cal",
+            "light": "MOD Light 50 cal",
+            "extra": "MOD Extra 150 cal"
           }
         },
-        "defaultOrder": 584
+        "defaultOrder": 578
       },
       {
-        "id": "mod--included-chickpeas-0b8f49fc",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-ae7b0807",
+        "name": "Balsamic Vinaigrette",
+        "categories": [
+          "Veggies & Herbs"
+        ],
+        "nutrition": {
+          "calories": 60,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 6,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 115,
+          "fiber": 0,
+          "sugars": 1
+        },
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -60,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": -6,
+            "satFat": -1,
+            "cholesterol": 0,
+            "sodium": -115,
+            "fiber": 0,
+            "sugars": -1
+          },
+          "2": {
+            "calories": 60,
+            "protein": 0,
+            "carbs": 1,
+            "totalFat": 6,
+            "satFat": 1,
+            "cholesterol": 0,
+            "sodium": 115,
+            "fiber": 0,
+            "sugars": 1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Large (Feeds 2) Balsamic Vinaigrette 60 cal; other nutrients: archive|Salad Dressing|balsamic vinaigrette (60 cal) x 1: 60 cal",
+            "extra": "MOD Extra 120 cal"
+          }
+        },
+        "defaultOrder": 579
+      },
+      {
+        "id": "mod--veggies-and-herbs-chickpeas-601e325e",
         "name": "Chickpeas",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 100,
@@ -45502,20 +46181,60 @@
           "fiber": 6,
           "sugars": 4
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -100,
+            "protein": -6,
+            "carbs": -18,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -240,
+            "fiber": -6,
+            "sugars": -4
+          },
+          "2": {
+            "calories": 50,
+            "protein": 3,
+            "carbs": 9,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 120,
+            "fiber": 3,
+            "sugars": 2
+          },
+          "0.5": {
+            "calories": -50,
+            "protein": -3,
+            "carbs": -9,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": -120,
+            "fiber": -3,
+            "sugars": -2
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Chickpeas 100 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 2 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Chickpeas 100 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 2: 100 cal",
+            "light": "MOD Light 50 cal",
+            "extra": "MOD Extra 150 cal"
           }
         },
-        "defaultOrder": 585
+        "defaultOrder": 580
       },
       {
-        "id": "mod--included-black-olives-d8897480",
+        "id": "mod--veggies-and-herbs-black-olives-c210c904",
         "name": "Black Olives",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 100,
@@ -45527,20 +46246,54 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -100,
+            "protein": 0,
+            "carbs": -4,
+            "totalFat": -10,
+            "cholesterol": 0,
+            "sodium": -500,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 50,
+            "protein": 0,
+            "carbs": 2,
+            "totalFat": 5,
+            "cholesterol": 0,
+            "sodium": 250,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -50,
+            "protein": 0,
+            "carbs": -2,
+            "totalFat": -5,
+            "cholesterol": 0,
+            "sodium": -250,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Black Olives 100 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 2 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Black Olives 100 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 2: 100 cal",
+            "light": "MOD Light 50 cal",
+            "extra": "MOD Extra 150 cal"
           }
         },
-        "defaultOrder": 586
+        "defaultOrder": 581
       },
       {
-        "id": "mod--included-green-bell-peppers-cdbb5f17",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-ddb262f2",
         "name": "Green Bell Peppers",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 10,
@@ -45552,20 +46305,54 @@
           "fiber": 0,
           "sugars": 0
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -10,
+            "protein": 0,
+            "carbs": -4,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "2": {
+            "calories": 5,
+            "protein": 0,
+            "carbs": 2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          },
+          "0.5": {
+            "calories": -5,
+            "protein": 0,
+            "carbs": -2,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Green Bell Peppers 10 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 2 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Green Bell Peppers 10 cal; other nutrients: archive|Veggies & Good Stuff|green bell peppers (5 cal) x 2: 10 cal",
+            "light": "MOD Light 5 cal",
+            "extra": "MOD Extra 15 cal"
           }
         },
-        "defaultOrder": 587
+        "defaultOrder": 582
       },
       {
-        "id": "mod--included-red-onions-d1e13ea1",
+        "id": "mod--veggies-and-herbs-red-onions-b22dd3a1",
         "name": "Red Onions",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 20,
@@ -45577,20 +46364,54 @@
           "fiber": 0,
           "sugars": 2
         },
-        "maxQuantity": 1,
+        "maxQuantity": 2,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": -20,
+            "protein": 0,
+            "carbs": -6,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -2
+          },
+          "2": {
+            "calories": 10,
+            "protein": 0,
+            "carbs": 3,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 1
+          },
+          "0.5": {
+            "calories": -10,
+            "protein": 0,
+            "carbs": -3,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": -1
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Red Onions - Sliced 20 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 2 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Red Onions - Sliced 20 cal; other nutrients: archive|Veggies & Good Stuff|red onion (10 cal) x 2: 20 cal",
+            "light": "MOD Light 10 cal",
+            "extra": "MOD Extra 30 cal"
           }
         },
-        "defaultOrder": 588
+        "defaultOrder": 583
       },
       {
-        "id": "mod--included-oregano-314601c2",
+        "id": "mod--veggies-and-herbs-oregano-e06b73ae",
         "name": "Oregano",
         "categories": [
-          "Included"
+          "Veggies & Herbs"
         ],
         "nutrition": {
           "calories": 0,
@@ -45604,13 +46425,63 @@
           "sugars": 0
         },
         "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": -1,
+            "totalFat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
         "source": {
           "trial": {
             "level": "L1",
-            "calories": "store Large (Feeds 2) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+            "calories": "store Large (Feeds 2) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 589
+        "defaultOrder": 584
+      },
+      {
+        "id": "mod--greens-arugula-ccc93dc2",
+        "name": "Arugula",
+        "categories": [
+          "Greens"
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 0,
+          "totalFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "nutritionDeltaByCount": {
+          "0": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Large (Feeds 2) Arugula 0 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1: 0 cal"
+          }
+        },
+        "defaultOrder": 585
       },
       {
         "id": "mod--greens-romaine-761e2e7e",
@@ -45647,7 +46518,7 @@
             "calories": "store Romaine 0 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1: 0 cal"
           }
         },
-        "defaultOrder": 590
+        "defaultOrder": 586
       },
       {
         "id": "mod--included-mixed-spring-greens-2f795cc6",
@@ -45672,7 +46543,7 @@
             "calories": "store Small (side salad) Mixed Spring Greens 5 cal; other nutrients: archive|Veggies & Good Stuff|mixed spring greens (5 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 591
+        "defaultOrder": 587
       },
       {
         "id": "mod--included-olive-oil-d3f10e79",
@@ -45698,7 +46569,7 @@
             "calories": "store Small (side salad) Olive Oil 60 cal; other nutrients: archive|Sauce|extra virgin olive oil (120 cal) x 0.5 (listed, not editable)"
           }
         },
-        "defaultOrder": 592
+        "defaultOrder": 588
       },
       {
         "id": "mod--included-red-wine-vinegar-65c34b11",
@@ -45723,7 +46594,7 @@
             "calories": "store Small (side salad) Red Wine Vinegar 0 cal; other nutrients: archive|Salad Dressing|red wine vinegar (0 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 593
+        "defaultOrder": 589
       },
       {
         "id": "mod--included-feta-ccc3dcc3",
@@ -45749,7 +46620,59 @@
             "calories": "store Small (side salad) Feta 45 cal; other nutrients: archive|Cheese|feta (70 cal) x 0.64 (listed, not editable)"
           }
         },
-        "defaultOrder": 594
+        "defaultOrder": 590
+      },
+      {
+        "id": "mod--included-black-olives-98f4b6c9",
+        "name": "Black Olives",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 25,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 2.5,
+          "cholesterol": 0,
+          "sodium": 125,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Small (side salad) Black Olives 25 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 0.5 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 591
+      },
+      {
+        "id": "mod--included-chickpeas-015a4c44",
+        "name": "Chickpeas",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 20,
+          "protein": 1.2,
+          "carbs": 3.6,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 48,
+          "fiber": 1.2,
+          "sugars": 0.8
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Small (side salad) Chickpeas 20 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.4 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 592
       },
       {
         "id": "mod--included-cucumbers-diced-88242c41",
@@ -45774,7 +46697,7 @@
             "calories": "store Small (side salad) Cucumbers - Diced 5 cal; other nutrients: archive|Veggies & Good Stuff|cucumbers (10 cal) x 0.5 (listed, not editable)"
           }
         },
-        "defaultOrder": 595
+        "defaultOrder": 593
       },
       {
         "id": "mod--included-red-peppers-roasted-fcc45e06",
@@ -45799,7 +46722,33 @@
             "calories": "store Small (side salad) Red Peppers - Roasted 8 cal; other nutrients: archive|Veggies & Good Stuff|red peppers – roasted (15 cal) x 0.53 (listed, not editable)"
           }
         },
-        "defaultOrder": 596
+        "defaultOrder": 594
+      },
+      {
+        "id": "mod--included-oregano-916d2191",
+        "name": "Oregano",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Small (side salad) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 595
       },
       {
         "id": "mod--included-mixed-spring-greens-9c9d0ef7",
@@ -45824,7 +46773,7 @@
             "calories": "store Regular (entrée) Mixed Spring Greens 5 cal; other nutrients: archive|Veggies & Good Stuff|mixed spring greens (5 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 597
+        "defaultOrder": 596
       },
       {
         "id": "mod--included-olive-oil-54ea72f7",
@@ -45850,7 +46799,7 @@
             "calories": "store Regular (entrée) Olive Oil 120 cal; other nutrients: archive|Sauce|extra virgin olive oil (120 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 598
+        "defaultOrder": 597
       },
       {
         "id": "mod--included-red-wine-vinegar-74893bdc",
@@ -45875,7 +46824,7 @@
             "calories": "store Regular (entrée) Red Wine Vinegar 0 cal; other nutrients: archive|Salad Dressing|red wine vinegar (0 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 599
+        "defaultOrder": 598
       },
       {
         "id": "mod--included-feta-0f7ed762",
@@ -45899,6 +46848,31 @@
           "trial": {
             "level": "L1",
             "calories": "store Regular (entrée) Feta 90 cal; other nutrients: archive|Cheese|feta (70 cal) x 1.29 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 599
+      },
+      {
+        "id": "mod--included-black-olives-35792846",
+        "name": "Black Olives",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 50,
+          "protein": 0,
+          "carbs": 2,
+          "totalFat": 5,
+          "cholesterol": 0,
+          "sodium": 250,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Regular (entrée) Black Olives 50 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 1 (listed, not editable)"
           }
         },
         "defaultOrder": 600
@@ -45929,6 +46903,33 @@
         "defaultOrder": 601
       },
       {
+        "id": "mod--included-chickpeas-d6adc924",
+        "name": "Chickpeas",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 39,
+          "protein": 2.34,
+          "carbs": 7.02,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 93.6,
+          "fiber": 2.34,
+          "sugars": 1.56
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Regular (entrée) Chickpeas 39 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 0.78 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 602
+      },
+      {
         "id": "mod--included-red-peppers-roasted-7164a03a",
         "name": "Red Peppers - Roasted",
         "categories": [
@@ -45951,7 +46952,33 @@
             "calories": "store Regular (entrée) Red Peppers - Roasted 15 cal; other nutrients: archive|Veggies & Good Stuff|red peppers – roasted (15 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 602
+        "defaultOrder": 603
+      },
+      {
+        "id": "mod--included-oregano-e5bc77f4",
+        "name": "Oregano",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Regular (entrée) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 604
       },
       {
         "id": "mod--included-mixed-spring-greens-babf4b89",
@@ -45976,7 +47003,7 @@
             "calories": "store Large (Feeds 2) Mixed Spring Greens 5 cal; other nutrients: archive|Veggies & Good Stuff|mixed spring greens (5 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 603
+        "defaultOrder": 605
       },
       {
         "id": "mod--included-olive-oil-a66ddde0",
@@ -46002,7 +47029,7 @@
             "calories": "store Large (Feeds 2) Olive Oil 120 cal; other nutrients: archive|Sauce|extra virgin olive oil (120 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 604
+        "defaultOrder": 606
       },
       {
         "id": "mod--included-red-wine-vinegar-7510cb9e",
@@ -46027,7 +47054,7 @@
             "calories": "store Large (Feeds 2) Red Wine Vinegar 0 cal; other nutrients: archive|Salad Dressing|red wine vinegar (0 cal) x 1 (listed, not editable)"
           }
         },
-        "defaultOrder": 605
+        "defaultOrder": 607
       },
       {
         "id": "mod--included-feta-0ffd8c0c",
@@ -46053,7 +47080,32 @@
             "calories": "store Large (Feeds 2) Feta 90 cal; other nutrients: archive|Cheese|feta (70 cal) x 1.29 (listed, not editable)"
           }
         },
-        "defaultOrder": 606
+        "defaultOrder": 608
+      },
+      {
+        "id": "mod--included-black-olives-d8897480",
+        "name": "Black Olives",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 100,
+          "protein": 0,
+          "carbs": 4,
+          "totalFat": 10,
+          "cholesterol": 0,
+          "sodium": 500,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Large (Feeds 2) Black Olives 100 cal; other nutrients: archive|Veggies & Good Stuff|black olives (50 cal) x 2 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 609
       },
       {
         "id": "mod--included-cucumbers-diced-1b7d082d",
@@ -46078,7 +47130,34 @@
             "calories": "store Large (Feeds 2) Cucumbers - Diced 20 cal; other nutrients: archive|Veggies & Good Stuff|cucumbers (10 cal) x 2 (listed, not editable)"
           }
         },
-        "defaultOrder": 607
+        "defaultOrder": 610
+      },
+      {
+        "id": "mod--included-chickpeas-0b8f49fc",
+        "name": "Chickpeas",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 100,
+          "protein": 6,
+          "carbs": 18,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 240,
+          "fiber": 6,
+          "sugars": 4
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Large (Feeds 2) Chickpeas 100 cal; other nutrients: archive|Veggies & Good Stuff|chickpeas (50 cal) x 2 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 611
       },
       {
         "id": "mod--included-red-peppers-roasted-5ed36231",
@@ -46103,7 +47182,33 @@
             "calories": "store Large (Feeds 2) Red Peppers - Roasted 30 cal; other nutrients: archive|Veggies & Good Stuff|red peppers – roasted (15 cal) x 2 (listed, not editable)"
           }
         },
-        "defaultOrder": 608
+        "defaultOrder": 612
+      },
+      {
+        "id": "mod--included-oregano-314601c2",
+        "name": "Oregano",
+        "categories": [
+          "Included"
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "store Large (Feeds 2) Oregano 0 cal; other nutrients: archive|Veggies & Good Stuff|oregano (per tsp) (0 cal) x 1 (listed, not editable)"
+          }
+        },
+        "defaultOrder": 613
       },
       {
         "id": "mod--greens-romaine-67f72037",
@@ -46140,7 +47245,7 @@
             "calories": "store Small (side salad) Romaine 3 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1: 3 cal"
           }
         },
-        "defaultOrder": 609
+        "defaultOrder": 614
       },
       {
         "id": "mod--greens-arugula-f0ad9bd4",
@@ -46177,7 +47282,7 @@
             "calories": "store Arugula 3 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1: 3 cal"
           }
         },
-        "defaultOrder": 610
+        "defaultOrder": 615
       },
       {
         "id": "mod--greens-mixed-spring-greens-e68b7d41",
@@ -46214,7 +47319,7 @@
             "calories": "store Mixed Spring Greens 3 cal; other nutrients: archive|Veggies & Good Stuff|mixed spring greens (5 cal) x 0.6: 3 cal"
           }
         },
-        "defaultOrder": 611
+        "defaultOrder": 616
       },
       {
         "id": "mod--greens-spinach-cbf5ba20",
@@ -46251,7 +47356,7 @@
             "calories": "store Spinach 3 cal; other nutrients: archive|Veggies & Good Stuff|spinach (0 cal) x 1: 3 cal"
           }
         },
-        "defaultOrder": 612
+        "defaultOrder": 617
       },
       {
         "id": "mod--dressing-caesar-dressing-f4913371",
@@ -46302,7 +47407,7 @@
             "extra": "MOD Extra 100 cal"
           }
         },
-        "defaultOrder": 613
+        "defaultOrder": 618
       },
       {
         "id": "mod--greens-romaine-3f2147ba",
@@ -46339,7 +47444,7 @@
             "calories": "store Regular (entrée) Romaine 5 cal; other nutrients: archive|Veggies & Good Stuff|romaine (0 cal) x 1: 5 cal"
           }
         },
-        "defaultOrder": 614
+        "defaultOrder": 619
       },
       {
         "id": "mod--greens-arugula-b9eb9c57",
@@ -46376,7 +47481,7 @@
             "calories": "store Arugula 5 cal; other nutrients: archive|Veggies & Good Stuff|arugula (0 cal) x 1: 5 cal"
           }
         },
-        "defaultOrder": 615
+        "defaultOrder": 620
       },
       {
         "id": "mod--greens-spinach-abc91d22",
@@ -46413,7 +47518,7 @@
             "calories": "store Spinach 5 cal; other nutrients: archive|Veggies & Good Stuff|spinach (0 cal) x 1: 5 cal"
           }
         },
-        "defaultOrder": 616
+        "defaultOrder": 621
       },
       {
         "id": "mod--dressing-caesar-dressing-08443791",
@@ -46464,7 +47569,7 @@
             "extra": "MOD Extra 200 cal"
           }
         },
-        "defaultOrder": 617
+        "defaultOrder": 622
       },
       {
         "id": "mod--dressing-caesar-dressing-d48f1e20",
@@ -46515,7 +47620,7 @@
             "extra": "MOD Extra 200 cal"
           }
         },
-        "defaultOrder": 618
+        "defaultOrder": 623
       },
       {
         "id": "mod--dressing-ranch-c55a83e0",
@@ -46566,7 +47671,7 @@
             "extra": "MOD Extra 100 cal"
           }
         },
-        "defaultOrder": 619
+        "defaultOrder": 624
       },
       {
         "id": "mod--dipping-sauce-tomato-sauce-dipping-sauce-9c4124ff",
@@ -46603,7 +47708,7 @@
             "calories": "store dipping sauce 20 cal; other nutrients: archive|More Stuff|dipping sauce - red sauce (per 3 tbsp): 20 cal"
           }
         },
-        "defaultOrder": 620
+        "defaultOrder": 625
       },
       {
         "id": "mod--dipping-sauce-garlic-pesto-dipping-sauce-6a3ae5b5",
@@ -46642,7 +47747,7 @@
             "calories": "store dipping sauce 140 cal; other nutrients: archive|More Stuff|dipping sauce - garlic pesto (per 3 tbsp): 140 cal"
           }
         },
-        "defaultOrder": 621
+        "defaultOrder": 626
       },
       {
         "id": "mod--dipping-sauce-ranch-dipping-sauce-381ab36b",
@@ -46681,7 +47786,7 @@
             "calories": "store dipping sauce 160 cal; other nutrients: archive|More Stuff|dipping sauce - ranch (per 3 tbsp): 160 cal"
           }
         },
-        "defaultOrder": 622
+        "defaultOrder": 627
       },
       {
         "id": "mod--dipping-sauce-sriracha-ranch-dipping-sauce-81e5f276",
@@ -46720,7 +47825,7 @@
             "calories": "store dipping sauce 100 cal; other nutrients: archive|More Stuff|dipping sauce - sri-rancha (per 3 tbsp): 100 cal"
           }
         },
-        "defaultOrder": 623
+        "defaultOrder": 628
       }
     ],
     "addonGroups": {},
@@ -51406,234 +52511,206 @@
         ]
       },
       {
-        "id": "mod--included-romaine-a9545b43",
+        "id": "mod--cheese-mozzarella-26b9a9c8",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:romaine:a9545b43"
+          "ingredient:cheese:mozzarella:26b9a9c8"
         ]
       },
       {
-        "id": "mod--included-arugula-22290922",
+        "id": "mod--cheese-parmesan-1b391123",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:arugula:22290922"
+          "ingredient:cheese:parmesan:1b391123"
         ]
       },
       {
-        "id": "mod--included-balsamic-vinaigrette-a53802d6",
+        "id": "mod--meats-salami-67262b01",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:balsamic-vinaigrette:a53802d6"
+          "ingredient:meats:salami:67262b01"
         ]
       },
       {
-        "id": "mod--included-mozzarella-e0e80885",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-0327cd4b",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:mozzarella:e0e80885"
+          "ingredient:veggies-and-herbs:balsamic-vinaigrette:0327cd4b"
         ]
       },
       {
-        "id": "mod--included-parmesan-d329cbb7",
+        "id": "mod--veggies-and-herbs-chickpeas-3e5104a2",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:parmesan:d329cbb7"
+          "ingredient:veggies-and-herbs:chickpeas:3e5104a2"
         ]
       },
       {
-        "id": "mod--included-salami-75d7065a",
+        "id": "mod--veggies-and-herbs-black-olives-ccd2ec97",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:salami:75d7065a"
+          "ingredient:veggies-and-herbs:black-olives:ccd2ec97"
         ]
       },
       {
-        "id": "mod--included-chickpeas-015a4c44",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-944c462f",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:chickpeas:015a4c44"
+          "ingredient:veggies-and-herbs:green-bell-peppers:944c462f"
         ]
       },
       {
-        "id": "mod--included-black-olives-98f4b6c9",
+        "id": "mod--veggies-and-herbs-red-onions-3cbf55f6",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:black-olives:98f4b6c9"
+          "ingredient:veggies-and-herbs:red-onions:3cbf55f6"
         ]
       },
       {
-        "id": "mod--included-green-bell-peppers-1c075ab4",
+        "id": "mod--veggies-and-herbs-oregano-96c1b831",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:green-bell-peppers:1c075ab4"
+          "ingredient:veggies-and-herbs:oregano:96c1b831"
         ]
       },
       {
-        "id": "mod--included-red-onions-3f07f60b",
+        "id": "mod--greens-arugula-da45b4da",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:red-onions:3f07f60b"
+          "ingredient:greens:arugula:da45b4da"
         ]
       },
       {
-        "id": "mod--included-oregano-916d2191",
+        "id": "mod--cheese-mozzarella-95c749cf",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:oregano:916d2191"
+          "ingredient:cheese:mozzarella:95c749cf"
         ]
       },
       {
-        "id": "mod--included-romaine-43fb36a7",
+        "id": "mod--cheese-parmesan-e4b233db",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:romaine:43fb36a7"
+          "ingredient:cheese:parmesan:e4b233db"
         ]
       },
       {
-        "id": "mod--included-arugula-cadc72fc",
+        "id": "mod--meats-salami-814e4a9e",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:arugula:cadc72fc"
+          "ingredient:meats:salami:814e4a9e"
         ]
       },
       {
-        "id": "mod--included-balsamic-vinaigrette-9bc35d8c",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-09783e03",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:balsamic-vinaigrette:9bc35d8c"
+          "ingredient:veggies-and-herbs:balsamic-vinaigrette:09783e03"
         ]
       },
       {
-        "id": "mod--included-mozzarella-b2eddca0",
+        "id": "mod--veggies-and-herbs-chickpeas-5483db72",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:mozzarella:b2eddca0"
+          "ingredient:veggies-and-herbs:chickpeas:5483db72"
         ]
       },
       {
-        "id": "mod--included-parmesan-330ac703",
+        "id": "mod--veggies-and-herbs-black-olives-599807d7",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:parmesan:330ac703"
+          "ingredient:veggies-and-herbs:black-olives:599807d7"
         ]
       },
       {
-        "id": "mod--included-salami-22f6bcc1",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-673cd24d",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:salami:22f6bcc1"
+          "ingredient:veggies-and-herbs:green-bell-peppers:673cd24d"
         ]
       },
       {
-        "id": "mod--included-chickpeas-d6adc924",
+        "id": "mod--veggies-and-herbs-red-onions-0eca2ab0",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:chickpeas:d6adc924"
+          "ingredient:veggies-and-herbs:red-onions:0eca2ab0"
         ]
       },
       {
-        "id": "mod--included-black-olives-35792846",
+        "id": "mod--veggies-and-herbs-oregano-4ac3a6dd",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:black-olives:35792846"
+          "ingredient:veggies-and-herbs:oregano:4ac3a6dd"
         ]
       },
       {
-        "id": "mod--included-green-bell-peppers-11340993",
+        "id": "mod--greens-arugula-c3ae4b8f",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:green-bell-peppers:11340993"
+          "ingredient:greens:arugula:c3ae4b8f"
         ]
       },
       {
-        "id": "mod--included-red-onions-68cc5817",
+        "id": "mod--cheese-mozzarella-e87f7d6f",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:red-onions:68cc5817"
+          "ingredient:cheese:mozzarella:e87f7d6f"
         ]
       },
       {
-        "id": "mod--included-oregano-e5bc77f4",
+        "id": "mod--meats-salami-5f0a8b8b",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:oregano:e5bc77f4"
+          "ingredient:meats:salami:5f0a8b8b"
         ]
       },
       {
-        "id": "mod--included-romaine-34a811f3",
+        "id": "mod--veggies-and-herbs-balsamic-vinaigrette-ae7b0807",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:romaine:34a811f3"
+          "ingredient:veggies-and-herbs:balsamic-vinaigrette:ae7b0807"
         ]
       },
       {
-        "id": "mod--included-arugula-fc9e55fc",
+        "id": "mod--veggies-and-herbs-chickpeas-601e325e",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:arugula:fc9e55fc"
+          "ingredient:veggies-and-herbs:chickpeas:601e325e"
         ]
       },
       {
-        "id": "mod--included-balsamic-vinaigrette-266b067a",
+        "id": "mod--veggies-and-herbs-black-olives-c210c904",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:balsamic-vinaigrette:266b067a"
+          "ingredient:veggies-and-herbs:black-olives:c210c904"
         ]
       },
       {
-        "id": "mod--included-mozzarella-d311fbc2",
+        "id": "mod--veggies-and-herbs-green-bell-peppers-ddb262f2",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:mozzarella:d311fbc2"
+          "ingredient:veggies-and-herbs:green-bell-peppers:ddb262f2"
         ]
       },
       {
-        "id": "mod--included-parmesan-b0785ea3",
+        "id": "mod--veggies-and-herbs-red-onions-b22dd3a1",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:parmesan:b0785ea3"
+          "ingredient:veggies-and-herbs:red-onions:b22dd3a1"
         ]
       },
       {
-        "id": "mod--included-salami-1d332e8f",
+        "id": "mod--veggies-and-herbs-oregano-e06b73ae",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:salami:1d332e8f"
+          "ingredient:veggies-and-herbs:oregano:e06b73ae"
         ]
       },
       {
-        "id": "mod--included-chickpeas-0b8f49fc",
+        "id": "mod--greens-arugula-ccc93dc2",
         "kind": "ingredient",
         "keys": [
-          "ingredient:included:chickpeas:0b8f49fc"
-        ]
-      },
-      {
-        "id": "mod--included-black-olives-d8897480",
-        "kind": "ingredient",
-        "keys": [
-          "ingredient:included:black-olives:d8897480"
-        ]
-      },
-      {
-        "id": "mod--included-green-bell-peppers-cdbb5f17",
-        "kind": "ingredient",
-        "keys": [
-          "ingredient:included:green-bell-peppers:cdbb5f17"
-        ]
-      },
-      {
-        "id": "mod--included-red-onions-d1e13ea1",
-        "kind": "ingredient",
-        "keys": [
-          "ingredient:included:red-onions:d1e13ea1"
-        ]
-      },
-      {
-        "id": "mod--included-oregano-314601c2",
-        "kind": "ingredient",
-        "keys": [
-          "ingredient:included:oregano:314601c2"
+          "ingredient:greens:arugula:ccc93dc2"
         ]
       },
       {
@@ -51704,6 +52781,20 @@
         ]
       },
       {
+        "id": "mod--included-black-olives-98f4b6c9",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:black-olives:98f4b6c9"
+        ]
+      },
+      {
+        "id": "mod--included-chickpeas-015a4c44",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:chickpeas:015a4c44"
+        ]
+      },
+      {
         "id": "mod--included-cucumbers-diced-88242c41",
         "kind": "ingredient",
         "keys": [
@@ -51715,6 +52806,13 @@
         "kind": "ingredient",
         "keys": [
           "ingredient:included:red-peppers-roasted:fcc45e06"
+        ]
+      },
+      {
+        "id": "mod--included-oregano-916d2191",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:oregano:916d2191"
         ]
       },
       {
@@ -51746,6 +52844,13 @@
         ]
       },
       {
+        "id": "mod--included-black-olives-35792846",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:black-olives:35792846"
+        ]
+      },
+      {
         "id": "mod--included-cucumbers-diced-36d2c805",
         "kind": "ingredient",
         "keys": [
@@ -51753,10 +52858,24 @@
         ]
       },
       {
+        "id": "mod--included-chickpeas-d6adc924",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:chickpeas:d6adc924"
+        ]
+      },
+      {
         "id": "mod--included-red-peppers-roasted-7164a03a",
         "kind": "ingredient",
         "keys": [
           "ingredient:included:red-peppers-roasted:7164a03a"
+        ]
+      },
+      {
+        "id": "mod--included-oregano-e5bc77f4",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:oregano:e5bc77f4"
         ]
       },
       {
@@ -51788,6 +52907,13 @@
         ]
       },
       {
+        "id": "mod--included-black-olives-d8897480",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:black-olives:d8897480"
+        ]
+      },
+      {
         "id": "mod--included-cucumbers-diced-1b7d082d",
         "kind": "ingredient",
         "keys": [
@@ -51795,10 +52921,24 @@
         ]
       },
       {
+        "id": "mod--included-chickpeas-0b8f49fc",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:chickpeas:0b8f49fc"
+        ]
+      },
+      {
         "id": "mod--included-red-peppers-roasted-5ed36231",
         "kind": "ingredient",
         "keys": [
           "ingredient:included:red-peppers-roasted:5ed36231"
+        ]
+      },
+      {
+        "id": "mod--included-oregano-314601c2",
+        "kind": "ingredient",
+        "keys": [
+          "ingredient:included:oregano:314601c2"
         ]
       },
       {
@@ -52396,7 +53536,7 @@
       }
     ]
   },
-  "reviewSha256": "aae4345f78aabb49258713ae4d0554074d64accc81c35e465c6cce57ff0dcd61",
+  "reviewSha256": "9935aa17e596fcf9634d2c12ed0c600a9aa9d02c70ae5b59dbbceaf05231e56a",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "MOD Pizza ordering site, stores 4080 (Hamburg, Lexington KY) and 4168 (Mobile AL)",
@@ -52428,7 +53568,7 @@
     {
       "name": "Salads",
       "reasons": [
-        "MOD's table prints one number per salad with no size; it equals the 2023 page's number for the Regular (entrée) size, and for Mediterranean the 2023 Large. The ordering site's per-size parts don't add up to MOD's numbers (they leave out the greens and some of the build), so the cards use MOD's whole-salad numbers and the parts only drive edits."
+        "MOD's table prints one number per salad with no size; it equals the 2023 page's number for the Regular (entrée) size, and for Mediterranean the 2023 Large. The ordering site's per-size parts don't add up to MOD's numbers (they leave out the greens and some of the build), so the cards use MOD's whole-salad numbers and the parts only drive edits. Exception (Tef, 2026-12-11): for Caesar, Garden and Italian Chop the current table's number (428, 125, 375) contradicts the protein, carbs and fat MOD prints beside it on the 2023 page (they add up to 684, 172, 496) and is below MOD's own Small side salad (Caesar 480, Garden 150), so the Regular is MOD's 2025 panel (660, 170, 470) and Large is scaled from it."
       ],
       "level": 1
     },

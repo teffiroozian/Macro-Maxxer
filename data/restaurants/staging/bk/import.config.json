@@ -246,5 +246,40 @@
       ],
       "checkedAt": "2026-12-10"
     }
-  }
+  },
+  "nutritionOverride": {
+    "4 Pc. Chicken Nuggets": {
+      "values": {
+        "fiber": 0
+      },
+      "note": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
+      "source": "Burger King's 2022 US nutrition guide",
+      "approved": "Tef, 2026-12-13"
+    },
+    "6 Pc. Chicken Nuggets": {
+      "values": {
+        "fiber": 1
+      },
+      "note": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
+      "source": "Burger King's 2022 US nutrition guide",
+      "approved": "Tef, 2026-12-13"
+    },
+    "10 Pc. Chicken Nuggets": {
+      "values": {
+        "fiber": 2
+      },
+      "note": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
+      "source": "Burger King's 2022 US nutrition guide",
+      "approved": "Tef, 2026-12-13"
+    },
+    "20 Pc. Chicken Nuggets": {
+      "values": {
+        "fiber": 5
+      },
+      "note": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces.",
+      "source": "Burger King's 2022 US nutrition guide",
+      "approved": "Tef, 2026-12-13"
+    }
+  },
+  "nutritionOverrideNote": "BK's store menu and Nutrition Explorer list 1 g fiber per nugget (4/6/11/21 g on 4/6/10/20 pc) against 12 g carbs per 4 pc. BK's 2022 guide: 0 (<1)/1/2/5 g. Tef approved 2026-12-13; logged in docs/rules/nutrition-override.md."
 }

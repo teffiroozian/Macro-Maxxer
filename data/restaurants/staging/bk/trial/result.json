@@ -1,6 +1,6 @@
 {
   "restaurant": "bk",
-  "generatedAt": "2026-12-10T01:33:13.012Z",
+  "generatedAt": "2026-12-14T20:09:05.166Z",
   "evidenceRetrievedAt": "2026-12-05T06:54:41.312Z",
   "sampledStore": {
     "id": "9866",
@@ -6740,67 +6740,67 @@
           "entryId": "item_99393",
           "completeness": "full",
           "missing": [],
-          "from": "store menu",
+          "from": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
           "numbers": {
             "calories": {
               "value": 210,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "protein": {
               "value": 11,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "carbs": {
               "value": 12,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "totalFat": {
               "value": 13,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "satFat": {
               "value": 2.5,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "transFat": {
               "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "cholesterol": {
               "value": 30,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sodium": {
               "value": 360,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "fiber": {
-              "value": 4,
+              "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sugars": {
               "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             }
           },
           "edits": {
@@ -6815,67 +6815,67 @@
           "entryId": "item_99395",
           "completeness": "full",
           "missing": [],
-          "from": "store menu",
+          "from": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
           "numbers": {
             "calories": {
               "value": 520,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "protein": {
               "value": 26,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "carbs": {
               "value": 31,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "totalFat": {
               "value": 32,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "satFat": {
               "value": 6,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "transFat": {
               "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "cholesterol": {
               "value": 80,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sodium": {
               "value": 910,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "fiber": {
-              "value": 11,
+              "value": 2,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sugars": {
               "value": 1,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             }
           },
           "edits": {
@@ -6890,67 +6890,67 @@
           "entryId": "item_99396",
           "completeness": "full",
           "missing": [],
-          "from": "store menu",
+          "from": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
           "numbers": {
             "calories": {
               "value": 1030,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "protein": {
               "value": 53,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "carbs": {
               "value": 62,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "totalFat": {
               "value": 64,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "satFat": {
               "value": 12,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "transFat": {
               "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "cholesterol": {
               "value": 160,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sodium": {
               "value": 1820,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "fiber": {
-              "value": 21,
+              "value": 5,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sugars": {
               "value": 2,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             }
           },
           "edits": {
@@ -21173,67 +21173,67 @@
           "entryId": "item_99394",
           "completeness": "full",
           "missing": [],
-          "from": "store menu",
+          "from": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)",
           "numbers": {
             "calories": {
               "value": 310,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "protein": {
               "value": 16,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "carbs": {
               "value": 19,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "totalFat": {
               "value": 19,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "satFat": {
               "value": 3.5,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "transFat": {
               "value": 0,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "cholesterol": {
               "value": 50,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sodium": {
               "value": 550,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "fiber": {
-              "value": 6,
+              "value": 1,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             },
             "sugars": {
               "value": 1,
               "level": "L2",
               "method": "published",
-              "source": "store menu"
+              "source": "store menu; fiber from Burger King's 2022 US nutrition guide (approved Tef, 2026-12-13)"
             }
           }
         }

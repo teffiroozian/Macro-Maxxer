@@ -253,7 +253,7 @@
   "note": "Estimated: MOD prints this pizza's total, and its listed toppings don't add up to it."
  },
  "salads": {
-  "rule": "MOD's table prints one number per salad with no size; it equals the 2023 page's number for the Regular (entrée) size, and for Mediterranean the 2023 Large. The ordering site's per-size parts don't add up to MOD's numbers (they leave out the greens and some of the build), so the cards use MOD's whole-salad numbers and the parts only drive edits.",
+  "rule": "MOD's table prints one number per salad with no size; it equals the 2023 page's number for the Regular (entrée) size, and for Mediterranean the 2023 Large. The ordering site's per-size parts don't add up to MOD's numbers (they leave out the greens and some of the build), so the cards use MOD's whole-salad numbers and the parts only drive edits. Exception (Tef, 2026-12-11): for Caesar, Garden and Italian Chop the current table's number (428, 125, 375) contradicts the protein, carbs and fat MOD prints beside it on the 2023 page (they add up to 684, 172, 496) and is below MOD's own Small side salad (Caesar 480, Garden 150), so the Regular is MOD's 2025 panel (660, 170, 470) and Large is scaled from it.",
   "sizes": {
    "Small (side salad)": "Small",
    "Regular (entrée)": "Regular",
@@ -267,12 +267,13 @@
      "macros": "archive|Salad|Caesar|Mini/Side"
     },
     "Regular (entrée)": {
-     "cal": "table|Salad|Caesar",
-     "macros": "fresh|Salad|#2"
+     "cal": "archive|Salad|Caesar|MOD",
+     "macros": "archive|Salad|Caesar|MOD",
+     "estimated": true
     },
     "Large (Feeds 2)": {
      "scale": [
-      "table|Salad|Caesar",
+      "archive|Salad|Caesar|MOD",
       "archive|Salad|Caesar|MOD",
       "archive|Salad|Caesar|Mega"
      ]
@@ -284,12 +285,13 @@
      "macros": "archive|Salad|Garden|Mini/Side"
     },
     "Regular (entrée)": {
-     "cal": "table|Salad|Garden",
-     "macros": "fresh|Salad|#1"
+     "cal": "archive|Salad|Garden|MOD",
+     "macros": "archive|Salad|Garden|MOD",
+     "estimated": true
     },
     "Large (Feeds 2)": {
      "scale": [
-      "table|Salad|Garden",
+      "archive|Salad|Garden|MOD",
       "archive|Salad|Garden|MOD",
       "archive|Salad|Garden|Mega"
      ]
@@ -298,18 +300,19 @@
    "Italian Chop": {
     "Small (side salad)": {
      "scale": [
-      "table|Salad|Italian Chop",
+      "archive|Salad|Italian Chop|MOD",
       "archive|Salad|Italian Chop|MOD",
       "archive|Salad|Italian Chop|Mini"
      ]
     },
     "Regular (entrée)": {
-     "cal": "table|Salad|Italian Chop",
-     "macros": "fresh|Salad|#0"
+     "cal": "archive|Salad|Italian Chop|MOD",
+     "macros": "archive|Salad|Italian Chop|MOD",
+     "estimated": true
     },
     "Large (Feeds 2)": {
      "scale": [
-      "table|Salad|Italian Chop",
+      "archive|Salad|Italian Chop|MOD",
       "archive|Salad|Italian Chop|MOD",
       "archive|Salad|Italian Chop|Mega"
      ]
@@ -351,7 +354,8 @@
     ]
    ],
    "why": "The MOD Salad starts with greens only (1 to 3 required). It starts with romaine and Caesar dressing; its card is the sum of MOD's per-size parts."
-  }
+  },
+  "regularNote": "Estimated: MOD's current calories for this salad don't match the protein, carbs and fat it prints, so this is MOD's 2025 panel, whose numbers agree."
  },
  "garlicBread": {
   "table": "More Stuff|cheesy garlic bread",

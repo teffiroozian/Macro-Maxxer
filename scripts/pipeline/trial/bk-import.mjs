@@ -44,8 +44,20 @@ function itemNutrition(e) {
   if (rule) {
     makerLabelUsed.add(rule.name);
     const n = { calories: null, ...Object.fromEntries(Object.keys(FIELDS).map(k => [k, null])), ...rule.values };
-    return { n, from: `maker's label (${rule.sources.join(" ; ")}, checked ${rule.checkedAt}); bk.com listed ${fromBk(e.nutrition).calories ?? "no"} cal`, estimated: rule.note };
+    return { n, from: `maker's label (${rule.sources.join(" ; ")}, checked ${rule.checkedAt}); bk.com listed ${fromBk(e.nutrition).calories ?? "no"} cal`, estimated: rule.note, method: "maker-label" };
   }
+  const override = overrideFor(nameOf(e));
+  const result = bkNutrition(e);
+  if (!override) return result;
+  nutritionOverrideUsed.add(override.name);
+  return { n: { ...result.n, ...override.values }, from: `${result.from}; ${Object.keys(override.values).join(", ")} from ${override.source} (approved ${override.approved})`, estimated: override.note, method: "nutrition-override" };
+}
+// Fields where BK's own data contradicts itself, replaced by another first-party BK number after
+// manual review and Tef's approval (config.nutritionOverride; docs/rules/nutrition-override.md).
+const overrides = new Map(Object.entries(cfg.nutritionOverride ?? {}).map(([name, rule]) => [nameKey(name), { name, ...rule }]));
+const overrideFor = (name) => overrides.get(nameKey(name)) ?? null;
+const nutritionOverrideUsed = new Set();
+function bkNutrition(e) {
   const n = fromBk(e.nutrition), x = explorerById.get(e.id)?.nutritionWithModifiers;
   if (!x) return { n, from: "store menu" };
   let from = "store menu";
@@ -114,8 +126,8 @@ for (const sectionLink of mainFirst) {
     const key = e.type === "PICKER" ? e.id : `item:${e.id}`;
     const item = { key, name: nameOf(e), category, section: sName, entry: e, variants: [] };
     for (const l of itemLeaves) {
-      const { n, from, estimated } = itemNutrition(l.e);
-      item.variants.push({ entry: l.e, label: itemLeaves.length > 1 ? labelFor(e, l.path, l.e) : nameOf(l.e), itemName: nameOf(l.e), nutrition: n, from, estimated });
+      const { n, from, estimated, method } = itemNutrition(l.e);
+      item.variants.push({ entry: l.e, label: itemLeaves.length > 1 ? labelFor(e, l.path, l.e) : nameOf(l.e), itemName: nameOf(l.e), nutrition: n, from, estimated, method });
       itemByEntry.set(l.e.id, { item, variant: item.variants.at(-1) });
     }
     // BK's default version: follow the picker's defaults down to a leaf.
@@ -230,7 +242,7 @@ function twinOf(n) {
 }
 function targetOf(e, context) {
   if (nonFood(e) || excluded(e)) return null;
-  const { n, from } = itemNutrition(e);
+  const { n, from, estimated, method } = itemNutrition(e);
   const hit = itemByEntry.get(e.id) ?? byName.get(nameKey(nameOf(e))) ?? twinOf(n);
   // A meal's copy of a drink can lack the calorie field its menu twin has from bk.com/nutrition (a 0-cal drink): the
   // same name with the same published nutrients is the same drink.
@@ -242,7 +254,7 @@ function targetOf(e, context) {
   const key = `hidden:${e.id}`;
   let t = itemByEntry.get(key);
   if (!t) {
-    const item = { key, name: nameOf(e), hidden: true, category: null, entry: e, variants: [{ entry: e, label: nameOf(e), itemName: nameOf(e), nutrition: n, from, edits: null }] };
+    const item = { key, name: nameOf(e), hidden: true, category: null, entry: e, variants: [{ entry: e, label: nameOf(e), itemName: nameOf(e), nutrition: n, from, estimated, method, edits: null }] };
     hiddenItems.push(item); t = { item, variant: item.variants[0] }; itemByEntry.set(key, t);
   }
   return t;
@@ -417,6 +429,7 @@ function customizationFor(itemId, edits) {
   if (extras.length) { tabs.push({ name: "Add-ons", id: `${cfg.id}-edits-add-ons`, ingredients: extras, allowNone: true }); editRules[`${cfg.id}-edits-add-ons`] = { maxQuantity: 30, allowNone: true }; }
   return tabs.length ? { customization: { ingredientCategories: tabs }, defaults } : null;
 }
+const estimatedSource = (ns, v) => ({ ...ns, method: v.method, panel: v.from, matchedBy: v.method === "maker-label" ? "maker's published label" : "approved nutrition override" });
 const optionRef = (item, variants) => ({ itemId: idOf.get(item), ...(item.variants.length > 1 ? { allowedVariantIds: variants.map(v => vidOf(item, v)) } : {}) });
 const resultItems = [];
 for (const item of [...items, ...hiddenItems]) {
@@ -429,6 +442,7 @@ for (const item of [...items, ...hiddenItems]) {
     navigationCategories: [{ label: category, order: position < 0 ? order.length : position, itemOrder: menuItems.length, sourceUrl: SITE, orderEvidence: "source_sequence" }],
     nutrition: panel(first.nutrition), defaultOrder: menuItems.length, source: source([item.key], item.hidden ? { trialKind: "bundle-only version" } : {}, ns) };
   if (item.hidden) record.sourceOnly = true;
+  if (item.variants.length === 1 && first.estimated) Object.assign(record, { nutritionEstimated: true, estimateNote: first.estimated, source: source([item.key], item.hidden ? { trialKind: "bundle-only version" } : {}, estimatedSource(ns, first)) });
   entries.push({ id: itemId, kind: "item", keys: [`src:${item.key}`, `name:${norm(category)}/${norm(item.name)}`] });
   if (item.variants.length > 1) {
     record.variants = item.variants.map(v => {
@@ -436,7 +450,7 @@ for (const item of [...items, ...hiddenItems]) {
       entries.push({ id: vid, kind: "variant", keys: [`${itemId}/variant-source:${v.entry.id}`, `${itemId}/variant:${norm(v.label)}`] });
       return { id: vid, label: v.label, image: "/logo.svg", categories: [category], nutrition: panel(v.nutrition),
         ...(v.estimated ? { nutritionEstimated: true, estimateNote: v.estimated } : {}),
-        source: source([v.entry.id], {}, v.estimated ? { ...ns, method: "maker-label", panel: v.from, matchedBy: "maker's published label" } : { ...ns, panel: `BK entry ${v.entry.id}` }) };
+        source: source([v.entry.id], {}, v.estimated ? estimatedSource(ns, v) : { ...ns, panel: `BK entry ${v.entry.id}` }) };
     });
     record.defaultVariantId = vidOf(item, first);
   }
@@ -495,6 +509,7 @@ const builtIn = [...bundleTotalErrors(menuItems), ...portionErrors(ingredientRec
 // ---- 7. Known gaps for the app.
 for (const x of cfg.excludeItems ?? []) for (const g of x.gaps) gaps.push({ name: x.name, reasons: [g.reason], level: g.level });
 for (const name of makerLabelUsed) gaps.push({ name, reasons: [`Estimated: ${cfg.makerLabel[name].why}`], level: 1 });
+for (const name of nutritionOverrideUsed) gaps.push({ name, reasons: [`Estimated: ${cfg.nutritionOverrideNote}`], level: 1 });
 for (const l of leftOut) gaps.push({ name: l.name, reasons: [l.all ? "no calories on the store menu or bk.com/nutrition: not shown" : `no calories for ${l.labels.join(", ")} on the store menu or bk.com/nutrition: those sizes left out`], level: 1 });
 if (lightSent) gaps.push({ name: `Ingredient edits: Light portions (${lightSent} options)`, reasons: [`BK's own Light value (half of Regular in ${portion.light.published} of ${portion.light.published + portion.light.calculated.length + portion.light.held.length}). The app labels the half portion "Easy"`], level: 3 });
 for (const x of portion.light.calculated) gaps.push({ name: x.split(":")[0], reasons: [`Light calculated as half of Regular: ${x.slice(x.indexOf(":") + 2)}`], level: 3 });

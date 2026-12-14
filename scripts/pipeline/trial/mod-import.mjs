@@ -201,6 +201,10 @@ function saladCard(spec, partsSum) {
   }
   const [src, ...rest] = spec.cal.split("|");
   const cal = src === "store-side" ? sideCal(rest.join("|")) : calOf(spec.cal);
+  if (spec.estimated) { // a whole older panel, kept as printed (Tef, 2026-12-11): see salads.rule
+    const m = panelOf(row(spec.macros));
+    return { n: scaledTo(m, cal), estimated: S.regularNote, from: `MOD ${spec.cal} ${cal} cal with its own panel (MOD's current table number contradicts its printed macros)` };
+  }
   if (spec.macros === "parts") return { n: scaledTo(partsSum, cal), estimated: S.partsNote, from: `MOD ${spec.cal} ${cal} cal; other nutrients: its listed parts scaled to it` };
   const m = panelOf(row(spec.macros));
   return { n: scaledTo(m, cal), estimated: m.calories === cal ? null : S.estimateNote, from: `MOD ${src === "store-side" ? "ordering site side salad" : spec.cal} ${cal} cal; other nutrients: ${spec.macros}${m.calories !== cal ? ` (${m.calories} cal) x ${round2(cal / m.calories)}` : ""}` };
