@@ -1,4 +1,5 @@
 "use client";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp } from "lucide-react";
@@ -66,7 +67,7 @@ export default function NativeOrderBar() {
         <MacroTotalRow result={coverage} />
         {expanded ? (
           <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
-            className="mt-1 h-[50px] cursor-pointer rounded-[25px] bg-accent-strong text-[16px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring">
+            className={`mt-1 ${kitButtonClass({ size: "l" })}`}>
             View order
           </button>
         ) : null}

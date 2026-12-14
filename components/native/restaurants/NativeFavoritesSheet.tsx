@@ -1,15 +1,14 @@
 "use client";
 import Link from "@/components/native/NativeLink";
-import { useEffect, useRef, useState } from "react";
 import { ChevronRight, Minus, Plus } from "lucide-react";
-import Dialog from "@/components/ui/Dialog";
+import Button from "@/components/native/kit/Button";
+import { ContentSheet } from "@/components/native/kit/Sheet";
 import type { NativeRestaurantSummary } from "@/lib/restaurants/useNativeRecentRestaurants";
 import NativeFavoritesReorderList from "./NativeFavoritesReorderList";
 import NativeRestaurantLogo from "./NativeRestaurantLogo";
 
 export type FavoritesSheetMode = "all" | "edit";
 
-const textButton = "flex h-11 min-w-11 cursor-pointer items-center justify-center px-1 text-base text-accent-strong active:opacity-80 focus-ring";
 const listCard = "rounded-[24px] border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline";
 
 export default function NativeFavoritesSheet({ mode, favorites, others, onMode, onToggle, onMove, onClose }: {
@@ -21,32 +20,15 @@ export default function NativeFavoritesSheet({ mode, favorites, others, onMode, 
   onMove: (id: string, targetId: string) => void;
   onClose: () => void;
 }) {
-  const [shown, setShown] = useState(false);
-  const doneRef = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    const raf = requestAnimationFrame(() => setShown(true));
-    const overflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => { cancelAnimationFrame(raf); document.body.style.overflow = overflow; };
-  }, []);
   const editing = mode === "edit";
   return (
-    <Dialog
+    <ContentSheet
+      title={editing ? "Edit favorites" : "Favorites"}
+      tall
       onClose={onClose}
-      titleId="native-favorites-title"
-      initialFocusRef={doneRef}
-      presentation="bottom-sheet"
-      panelClassName={`!flex h-[92%] max-w-2xl flex-col !rounded-t-[28px] !bg-slate-50 !p-0 text-slate-900 dark:!bg-app-background dark:text-slate-50 transition-transform duration-[250ms] ease-out motion-reduce:transition-none ${shown ? "translate-y-0" : "translate-y-full"}`}
+      extra={editing ? null : <Button kind="text" onClick={() => onMode("edit")} className="text-base">Edit</Button>}
     >
-      <div className="flex h-5 shrink-0 items-end justify-center" aria-hidden="true"><span className="h-[5px] w-9 rounded-full bg-slate-300 dark:bg-slate-600" /></div>
-      <div className="flex h-14 shrink-0 items-center justify-between gap-4 px-5">
-        <h2 id="native-favorites-title" className="font-heading text-lg font-bold tracking-[-0.02em]">{editing ? "Edit favorites" : "Favorites"}</h2>
-        <div className="flex gap-2">
-          {editing ? null : <button type="button" onClick={() => onMode("edit")} className={`${textButton} font-semibold`}>Edit</button>}
-          <button ref={doneRef} type="button" onClick={onClose} className={`${textButton} font-bold`}>Done</button>
-        </div>
-      </div>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(2rem,var(--safe-area-bottom))]">
+      <div>
         {editing ? (
           <>
             {favorites.length ? (
@@ -98,6 +80,6 @@ export default function NativeFavoritesSheet({ mode, favorites, others, onMode, 
           </ul>
         )}
       </div>
-    </Dialog>
+    </ContentSheet>
   );
 }

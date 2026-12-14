@@ -10,7 +10,7 @@ import SavedMacros from "./SavedMacros";
 import SavedPhoto from "./SavedPhoto";
 import SavedPlace from "./SavedPlace";
 import SavedSheet from "./SavedSheet";
-import { card, muted, primaryButton, row } from "./savedStyles";
+import { card, muted, primaryButton, quietButton, row } from "./savedStyles";
 
 export type SavedDetailAction = { label: string; icon: LucideIcon; run: () => void; danger?: boolean };
 
@@ -86,7 +86,7 @@ export default function SavedDetailSheet({ title, items, restaurants, when, list
       <div className="shrink-0 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
         <div className="flex gap-2.5">
           {main ? (
-            <button type="button" onClick={main.run} className={`flex h-[50px] flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl border border-black/10 bg-surface-card text-base font-semibold active:opacity-80 dark:border-hairline focus-ring ${main.danger ? "text-error dark:text-red-400" : ""}`}>
+            <button type="button" onClick={main.run} className={`${quietButton} ${main.danger ? "!text-error dark:!text-red-400" : ""}`}>
               <main.icon size={18} strokeWidth={2.3} aria-hidden="true" />{main.label}
             </button>
           ) : null}

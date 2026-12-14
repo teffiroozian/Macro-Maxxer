@@ -7,6 +7,7 @@ import { scaleMacros } from "@/components/native/item/nativeItemModel";
 import MacroTotalRow, { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { card, pressable } from "@/components/native/saved/savedStyles";
@@ -555,7 +556,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
               <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1.5v9M1.5 6h9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
-          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`h-[52px] flex-1 cursor-pointer rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring ${complete ? "" : "opacity-70"}`}>{submitLabel}</button>
+          <button type="button" onClick={submit} disabled={empty} aria-disabled={!complete || undefined} className={`flex-1 ${kitButtonClass({ size: "l" })} ${complete ? "" : "opacity-70"}`}>{submitLabel}</button>
         </div>
       </section>
     </>

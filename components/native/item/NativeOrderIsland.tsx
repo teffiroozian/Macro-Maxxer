@@ -1,4 +1,5 @@
 "use client";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
@@ -51,7 +52,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
           </button>
         </div>
         )}
-        <button type="button" onClick={onSubmit} disabled={disabled} className="h-[52px] flex-1 rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring">{label}</button>
+        <button type="button" onClick={onSubmit} disabled={disabled} className={`flex-1 ${kitButtonClass({ size: "l" })}`}>{label}</button>
       </div>
     </div>
   );

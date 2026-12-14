@@ -14,7 +14,7 @@ import { useMealEditActions } from "@/hooks/useMealEditActions";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { MacroTotal } from "@/components/native/kit/MacroDisplay";
-import Button from "@/components/native/kit/Button";
+import Button, { kitButtonClass } from "@/components/native/kit/Button";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { createOrder, findMatchingMeal, restoreOrder } from "@/lib/native/orderWorkspace";
 import { countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
@@ -52,8 +52,8 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
           <span className="block text-[13px] text-slate-500 dark:text-slate-400">{countLabel(itemCount(items))} · not saved yet</span>
         </Link>
         <div className="flex gap-2.5">
-          <button type="button" onClick={mealEdit.cancel} className="flex h-[46px] flex-1 cursor-pointer items-center justify-center rounded-[15px] border border-black/10 bg-white text-[15px] font-bold text-slate-700 active:bg-slate-50 focus-ring dark:bg-surface-card dark:text-slate-200">Cancel</button>
-          <Link href="/cart" className="flex h-[46px] flex-1 items-center justify-center rounded-[15px] bg-accent-strong text-[15px] font-bold text-white active:opacity-80 focus-ring">Keep editing</Link>
+          <Button kind="secondary" size="m" onClick={mealEdit.cancel} className="flex-1">Cancel</Button>
+          <Link href="/cart" className={`flex-1 ${kitButtonClass()}`}>Keep editing</Link>
         </div>
       </article>
     </section>

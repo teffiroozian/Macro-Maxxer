@@ -1,4 +1,5 @@
 "use client";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { useMemo, useState } from "react";
 import NativeItemTopBar, { useItemTopBar } from "./NativeItemTopBar";
 import restaurantIndex from "@/data/restaurants/index.json";
@@ -320,7 +321,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
             </button>
           </div>
           <button type="button" disabled={!complete} onClick={() => onSubmit({ nutrition: total, picks, quantity })}
-            className="h-[52px] flex-1 rounded-[26px] bg-accent-strong text-[16.5px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] disabled:opacity-50 motion-reduce:active:scale-100 focus-ring">
+            className={`flex-1 ${kitButtonClass({ size: "l" })}`}>
             {complete ? "Add to Order" : status}
           </button>
         </div>
