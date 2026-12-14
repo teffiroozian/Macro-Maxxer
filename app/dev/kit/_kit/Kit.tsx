@@ -4,6 +4,9 @@ import { Copy, Eye, Pencil, Plus, TextCursorInput, Trash2 } from "lucide-react";
 import Button from "@/components/native/kit/Button";
 import { MacroStack, MacroTotal } from "@/components/native/kit/MacroDisplay";
 import { ActionSheet, ContentSheet, FormSheet } from "@/components/native/kit/Sheet";
+import Island from "@/components/native/kit/Island";
+import { BackButton, Card, SectionTitle } from "@/components/native/kit/Surface";
+import Tabs from "@/components/native/kit/Tabs";
 import { card } from "@/components/native/saved/savedStyles";
 
 const MEAL = { calories: 640, protein: 48, carbs: 52, totalFat: 24 };
@@ -28,6 +31,12 @@ export default function Kit() {
   const [sheet, setSheet] = useState<"action" | "content" | "form" | "confirm" | null>(null);
   const [sort, setSort] = useState("protein");
   const close = () => setSheet(null);
+  const [savedTab, setSavedTab] = useState<"meals" | "items" | "history">("meals");
+  const [view, setView] = useState<"menu" | "ingredients">("menu");
+  const [portion, setPortion] = useState<"light" | "regular" | "extra">("regular");
+  const [island, setIsland] = useState(false);
+  const [islandOpen, setIslandOpen] = useState(false);
+  const [quantity, setQuantity] = useState(1);
   return (
     <main className="native-nav-page mx-auto min-h-[var(--app-viewport-height)] max-w-[480px] bg-slate-50 px-4 pb-32 pt-[calc(var(--safe-area-top)+16px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <h1 className="px-1 font-heading text-[28px] font-bold tracking-[-0.03em]">Component kit</h1>
@@ -104,6 +113,40 @@ export default function Kit() {
           <div className="flex justify-between"><Button kind="text">See all</Button><Button disabled>Disabled</Button></div>
         </div>
       </Section>
+
+      <Section id="kit-tabs" title="2.4 Tabs" note="Today's look, one component. Medium switches views; Small picks a choice inside a card.">
+        <Label>Medium · Saved, Search scope, Yours, Menu / Ingredients</Label>
+        <Tabs label="Saved" value={savedTab} onChange={setSavedTab} options={[{ value: "meals", label: "Meals", count: 4 }, { value: "items", label: "Items", count: 12 }, { value: "history", label: "History", count: 9 }]} />
+        <Tabs label="Menu view" value={view} onChange={setView} options={[{ value: "menu", label: "Menu" }, { value: "ingredients", label: "Ingredients" }]} />
+        <Label>Small · portion inside a card</Label>
+        <Card className="p-2">
+          <p className="px-2 pb-2 pt-1 text-[15px] font-bold">Brown Rice</p>
+          <Tabs label="Brown Rice portion" size="s" role="choice" value={portion} onChange={setPortion} options={[{ value: "light", label: "Light" }, { value: "regular", label: "Regular" }, { value: "extra", label: "Extra" }]} />
+        </Card>
+      </Section>
+
+      <Section id="kit-island" title="2.5 Floating island" note="One shell for the item page, builders, bundles and the Order bar: summary row that opens a review, the macro total, quantity and the Large button.">
+        <Button kind="secondary" onClick={() => setIsland(!island)}>{island ? "Hide island" : "Show island"}</Button>
+      </Section>
+
+      <Section id="kit-surfaces" title="2.6 Back, corners, titles" note="One 44 back button (glass on photos, slate elsewhere), two card corners (28 big, 20 list, 14 pictures), two section titles.">
+        <div className="flex items-center gap-4">
+          <BackButton />
+          <span className="flex h-20 flex-1 items-center rounded-[28px] bg-linear-to-br from-red-800 to-amber-700 px-4"><BackButton tone="glass" /></span>
+        </div>
+        <Card size="big" className="p-5"><p className="font-heading text-[17px] font-bold">Big card · 28</p><p className="mt-1 text-sm text-slate-500">Your meal, Order overview, panels.</p></Card>
+        <Card className="flex items-center gap-3 p-2"><span className="size-16 rounded-[14px] bg-slate-100" /><span><p className="font-heading text-[15px] font-bold">List card · 20</p><p className="text-sm text-slate-500">Picture inside · 14</p></span></Card>
+        <div className="mt-2"><SectionTitle action={<Button kind="text">See all</Button>}>Your favorites</SectionTitle></div>
+        <SectionTitle kind="group">Preferences</SectionTitle>
+      </Section>
+
+      {island ? (
+        <Island title="Your bowl" summary="3 items" open={islandOpen} onToggle={setIslandOpen}
+          avatars={[0, 1, 2].map((index) => <span key={index} className="-ml-2 size-7 rounded-full border-2 border-white bg-slate-200 shadow-[0_1px_2px_rgb(15_23_42/0.2)]" />)}
+          review={<ul>{["Chicken", "Brown Rice", "Black Beans"].map((name) => <li key={name} className="border-t border-surface-well py-2.5 text-[14.5px] font-bold first:border-t-0">{name}</li>)}</ul>}
+          values={{ calories: 600, protein: 74, carbs: 40, totalFat: 19 }} quantity={quantity} onQuantity={setQuantity}
+          action={{ label: "Add to order", onClick: () => setIsland(false) }} />
+      ) : null}
 
       {sheet === "action" ? (
         <ActionSheet title="Chicken Bowl" subtitle="Chipotle · 2 items" lead={<span className="block size-[52px] rounded-2xl bg-slate-200" />} onClose={close}
