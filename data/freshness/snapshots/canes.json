@@ -1,0 +1,25 @@
+{
+  "id": "canes",
+  "name": "Raising Cane's",
+  "checkedAt": "2026-12-14T23:34:00.152Z",
+  "status": "blocked",
+  "reason": "HTTP 403: Cloudflare block page",
+  "items": [],
+  "pdfs": [
+    {
+      "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+      "linkedFrom": "https://www.raisingcanes.com/allergens/",
+      "sha256": "fe16c31a45ed75a07fd9a4ac3462a511a1ce4672d58f6d1f7041fd5067c30055",
+      "bytes": 289447,
+      "lastModified": "Mon, 10 Aug 2026 18:34:10 GMT"
+    }
+  ],
+  "linkedFrom": [
+    {
+      "url": "https://www.raisingcanes.com/allergens/",
+      "error": "HTTP 403",
+      "pdfLinks": []
+    }
+  ],
+  "seconds": 1.2
+}

@@ -29,6 +29,7 @@
     "validate:mcdonalds": "node --import tsx scripts/validate/mcdonalds.ts",
     "audit:mcdonalds-customization": "node --import tsx scripts/audit/mcdonalds-customization-coverage.ts",
     "validate:starbucks": "node --import tsx scripts/validate/starbucks.ts",
+    "freshness:menu": "node scripts/freshness/menu-check.mjs",
     "pipeline": "node --import tsx scripts/pipeline/run.ts",
     "pipeline:publish": "node --import tsx scripts/pipeline/publish.ts",
     "discover": "node --import tsx scripts/discovery/run.ts",

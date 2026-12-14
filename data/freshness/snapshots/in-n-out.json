@@ -1,0 +1,56 @@
+{
+  "id": "in-n-out",
+  "name": "In-N-Out Burger",
+  "checkedAt": "2026-12-14T23:33:08.848Z",
+  "status": "ok",
+  "reason": null,
+  "items": [
+    "7-Up",
+    "Barq's Root Beer",
+    "Cheeseburger",
+    "Cherry Coke",
+    "Chocolate Shake",
+    "Coca-Cola",
+    "Coffee",
+    "Decaf Coffee",
+    "Diet Coke",
+    "Double-Double®",
+    "Dr. Pepper",
+    "French Fries",
+    "Hamburger",
+    "Hot Cocoa",
+    "Lite Pink Lemonade",
+    "Milk",
+    "Signature Pink Lemonade",
+    "Strawberry Shake",
+    "Sweet Iced Tea",
+    "Unsweetened Iced Tea",
+    "Vanilla Shake"
+  ],
+  "pdfs": [
+    {
+      "url": "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf",
+      "linkedFrom": "https://www.in-n-out.com/menu/nutrition-info",
+      "sha256": "4dbbc648e524ee501fe7ea7bbfabd4eaf0add91dddc3e4e0b0afab68c24ace02",
+      "bytes": 355044,
+      "lastModified": "Fri, 09 Jan 2026 23:25:53 GMT"
+    },
+    {
+      "url": "https://www.in-n-out.com/docs/default-source/downloads/in-n-out_allergen_info.pdf",
+      "linkedFrom": "https://www.in-n-out.com/menu/nutrition-info",
+      "sha256": "961019951dbd96a3af0bddfc06cdaa6b06f9a1865029f3df915763119a708c2a",
+      "bytes": 92072,
+      "lastModified": "Mon, 07 Sep 2026 15:11:35 GMT"
+    }
+  ],
+  "linkedFrom": [
+    {
+      "url": "https://www.in-n-out.com/menu/nutrition-info",
+      "pdfLinks": [
+        "https://www.in-n-out.com/docs/default-source/downloads/in-n-out_allergen_info.pdf?sfvrsn=1e17f7f7_33",
+        "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf?sfvrsn=332aab37_36"
+      ]
+    }
+  ],
+  "seconds": 3.4
+}
