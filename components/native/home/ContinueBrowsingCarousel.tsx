@@ -29,7 +29,7 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
                 // Fill to four with the restaurant's top picks when fewer were viewed.
                 const tiles = [...viewed, ...topPicks(restaurant.id, index).filter(p => !viewed.some(v => v.href === p.href))].slice(0, 4);
                 return (
-                    <article key={restaurant.id} className="w-[70%] max-w-[320px] shrink-0 snap-start rounded-[26px] border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
+                    <article key={restaurant.id} className="w-[70%] max-w-[320px] shrink-0 snap-start rounded-3xl border border-black/8 bg-white px-4 pb-4 pt-3.5 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
                         <Link href={`/restaurant/${restaurant.id}`} aria-label={`Browse ${restaurant.name}`} className="flex h-11 items-center gap-[11px] active:opacity-80 focus-ring">
                             <NativeRestaurantLogo src={restaurant.logo} size={40} />
                             <span className="min-w-0 flex-1">

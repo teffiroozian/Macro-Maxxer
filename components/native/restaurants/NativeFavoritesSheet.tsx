@@ -9,7 +9,7 @@ import NativeRestaurantLogo from "./NativeRestaurantLogo";
 
 export type FavoritesSheetMode = "all" | "edit";
 
-const listCard = "rounded-[24px] border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline";
+const listCard = "rounded-3xl border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline";
 
 export default function NativeFavoritesSheet({ mode, favorites, others, onMode, onToggle, onMove, onClose }: {
   mode: FavoritesSheetMode;

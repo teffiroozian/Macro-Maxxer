@@ -12,7 +12,7 @@ export type YoursTab = "meals" | "orders";
 export default function RestaurantShortcuts({ meals, orders, onOpen }: { meals: SavedMeal[]; orders: PastOrder[]; onOpen: (tab: YoursTab) => void }) {
   if (!meals.length && !orders.length) return null;
   const shortcut = (tab: YoursTab, Icon: LucideIcon, title: string, text: string, items: CartItem[]) => (
-    <button type="button" aria-haspopup="dialog" onClick={() => onOpen(tab)} className={`block min-w-0 flex-1 cursor-pointer rounded-[22px] px-3.5 pb-[13px] pt-3 text-left focus-ring ${card} ${pressable}`}>
+    <button type="button" aria-haspopup="dialog" onClick={() => onOpen(tab)} className={`block min-w-0 flex-1 cursor-pointer rounded-3xl px-3.5 pb-[13px] pt-3 text-left focus-ring ${card} ${pressable}`}>
       <span className="flex items-center" aria-hidden="true">
         {orderPhotos(items).slice(0, 2).map((item, index) => <span key={item.id} className={`relative rounded-[15px] border-2 border-white dark:border-surface-card ${index ? "-ml-[15px]" : ""}`}><SavedPhoto item={item} className="size-10 rounded-[13px]" /></span>)}
         <Icon size={18} strokeWidth={2.3} className="ml-auto text-accent-strong" />

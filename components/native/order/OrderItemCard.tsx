@@ -18,8 +18,8 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
 }) {
   const name = formatCartItemName(item);
   return (
-    <article aria-label={name} className={`relative rounded-[22px] px-3.5 pb-3 pt-3 transition-transform duration-[120ms] has-[>button:active]:scale-[.98] motion-reduce:transition-none motion-reduce:has-[>button:active]:scale-100 ${card}`}>
-      <button type="button" aria-label={`Edit ${name}`} aria-busy={loading} disabled={loading} onClick={onEdit} className="absolute inset-0 cursor-pointer rounded-[22px] focus-ring" />
+    <article aria-label={name} className={`relative rounded-3xl px-3.5 pb-3 pt-3 transition-transform duration-[120ms] has-[>button:active]:scale-[.98] motion-reduce:transition-none motion-reduce:has-[>button:active]:scale-100 ${card}`}>
+      <button type="button" aria-label={`Edit ${name}`} aria-busy={loading} disabled={loading} onClick={onEdit} className="absolute inset-0 cursor-pointer rounded-3xl focus-ring" />
       <div className="pointer-events-none relative flex items-center gap-3">
         <SavedPhoto item={item} className="size-14 shrink-0 rounded-2xl" />
         <div className="min-w-0 flex-1">

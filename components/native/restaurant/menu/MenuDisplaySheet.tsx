@@ -47,7 +47,7 @@ export default function MenuDisplaySheet({ layout, mode, filters, onLayout, onCh
         })}
       </div>
       <h3 className="pb-2 pt-5 text-base font-bold">Variants</h3>
-      <div className={`rounded-[20px] px-3.5 ${card}`}>
+      <div className={`rounded-3xl px-3.5 ${card}`}>
         {VARIANTS.map(({ key, title, text }) => {
           const on = filters[key] ?? NATIVE_VARIANT_DEFAULTS[key];
           return (

@@ -29,7 +29,7 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
                 type="button"
                 onClick={() => onBuild(base.id)}
                 aria-label={`${base.label}${base.startsAt ? `, starts at ${roundCalories(base.startsAt.calories)} calories` : ""}`}
-                className={`flex h-full w-full cursor-pointer flex-col rounded-[22px] px-2.5 pb-3 pt-2.5 text-left focus-ring ${card} ${pressable}`}
+                className={`flex h-full w-full cursor-pointer flex-col rounded-3xl px-2.5 pb-3 pt-2.5 text-left focus-ring ${card} ${pressable}`}
               >
                 <RestaurantItemImage src={base.image} alt="" containerClassName="flex h-[92px] w-full items-center justify-center" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
                 <span className="mt-1.5 flex min-h-10 flex-1 items-center justify-center text-center font-heading text-[15px] font-bold tracking-[-0.02em]">{base.label}</span>
