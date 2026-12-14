@@ -7,6 +7,7 @@ import { getRestaurantData } from "../lib/restaurants.ts";
 import {
   applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreGoals, featuredPicks, filterChips, groupRows, isNarrowed,
   isSideSection, menuCategories, menuRows, nutritionControls, presetCount, rankText, reconcile, rowKey, rowTitle, searchRows, selectedPreset,
+  browseOrder,
 } from "../lib/native/restaurantMenu.ts";
 
 const load = async (id) => {
@@ -155,7 +156,8 @@ test("featured picks skip bundles and group items", async () => {
   const base = items.find((i) => (getDefaultMenuItemNutrition(i).protein ?? 0) > 20);
   const bundle = { ...base, id: "meal-for-4", name: "Meal for 4", bundle: { slots: [] }, nutrition: { ...base.nutrition, protein: 999, fiber: 999 } };
   const menu = createRestaurantMenu("chickfila", [...items, bundle]);
-  assert.ok(menuRows(menu, defaultView(menu)).rows.some((r) => r.id === "meal-for-4"));
+  // Group-size items are off the main Full menu too; they stay in their own section.
+  assert.ok(!menuRows(menu, defaultView(menu)).rows.some((r) => r.id === "meal-for-4"));
   assert.ok(featuredPicks(menu).every((p) => !p.item.bundle && p.item.id !== "meal-for-4"));
 });
 
@@ -173,4 +175,16 @@ test("outside official breakfast hours, Breakfast moves below the main entrées 
   assert.ok(evening.slice(0, at).every((id) => !isSideSection(id)), "only main entrées above Breakfast");
   assert.ok(evening.slice(at + 1).every((id) => isSideSection(id)), "only sides, drinks and treats below");
   assert.deepEqual([...evening].sort(), [...morning].sort());
+});
+
+test("group-size items are read from the name, in every restaurant", async () => {
+  const { isGroupSizeItem, isCateringCategory } = await import("../lib/menuSections/sectionRoles.ts");
+  for (const name of ["Nuggs Party Pack", "30 Classic Wings", "100 Mix & Match Wings", "30 for $30 Boneless Wings", "15 pc Classic Meal for 2", "25-Finger Tailgate", "30 pc Boneless Crew Pack", "Family Feast", "Chick-fil-A Nuggets 30 ct"]) assert.ok(isGroupSizeItem(name), name);
+  for (const name of ["10 PC. Chicken Nuggets", "20 Boneless Wings", "The Box Combo", "Kids' 4PC Nuggets", "Big Mac"]) assert.ok(!isGroupSizeItem(name), name);
+  for (const id of ["catering", "tailgates", "wing group packs", "family feasts", "feed a crowd", "family charboxes"]) assert.ok(isCateringCategory(id), id);
+});
+
+test("catering and group sections come last in Explore", async () => {
+  const menu = createRestaurantMenu("x-test", [{ id: "a", name: "A", category: "catering", nutrition: { calories: 1 } }, { id: "b", name: "B", category: "bowls", nutrition: { calories: 1 } }, { id: "c", name: "C", category: "drinks", nutrition: { calories: 1 } }]);
+  assert.equal(browseOrder(menu).at(-1), "catering");
 });

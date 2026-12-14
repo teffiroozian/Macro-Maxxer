@@ -37,3 +37,12 @@ test("adding a part adds MOD's own number for it", () => {
   const withPepperoni = evaluateOrdering(plan, { [path]: 1 });
   assert.equal(Math.round(withPepperoni.nutrition.calories - base), 50);
 });
+
+test("Sweetgreen's Create Your Own is a builder; the 0-calorie placeholder is hidden", async () => {
+  const { getImportedRestaurant } = await import("../lib/restaurantImports/catalog.ts");
+  const items = getImportedRestaurant("sweetgreen").menu.items;
+  const builder = items.find((i) => i.id === "sweetgreen-build-your-own");
+  assert.ok(builder?.orderingPlan);
+  assert.deepEqual(builder.orderingPlan.groups.map((g) => g.label), ["Bases", "Toppings", "Premiums", "Dressings", "Bread"]);
+  assert.equal(items.find((i) => i.id === "sweetgreen-create-your-own").sourceOnly, true);
+});

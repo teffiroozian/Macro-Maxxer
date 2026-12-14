@@ -16,7 +16,7 @@ const { getAllRestaurants } = await import("../lib/restaurants.ts");
 const sw = getImportedRestaurant("subway");
 const menu = sw.menu;
 const byName = (n) => menu.items.find((i) => i.name === n);
-const orderable = menu.items.filter((i) => !i.sourceOnly && !i.hidden && !i.bundle);
+const orderable = menu.items.filter((i) => !i.sourceOnly && !i.hidden && !i.bundle && !i.orderingPlan);
 const vidOf = (item, label) => item.variants?.find((v) => v.label === label)?.id;
 const setup = (item, vid) => {
   const ing = resolvePanelIngredients(item, menu.ingredients, {}, menu.items, item.variants, vid, menu.customizationRules);
@@ -46,7 +46,7 @@ test("Subway opens in the staged preview with the store's section order; the liv
 test("144 items in 192 versions; subs come as 6-inch and Footlong, Footlong first picked", () => {
   assert.equal(orderable.length, 144);
   assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 192);
-  const subs = menu.items.filter((i) => i.category === "Sandwiches");
+  const subs = menu.items.filter((i) => i.category === "Sandwiches" && !i.orderingPlan);
   assert.equal(subs.length, 25);
   for (const s of subs) {
     assert.deepEqual(s.variants.map((v) => v.label), ["6-inch", "Footlong"], s.name);
@@ -159,4 +159,17 @@ test("click-through: every Subway item, version and edit gives a real total and 
     }
   }
   assert.deepEqual(problems.slice(0, 30), []);
+});
+
+test("Build Your Own 6-inch and Footlong: bread first, every part at Subway's own number for that size", () => {
+  for (const [id, size] of [["subway-build-your-own-6-inch", "6-inch"], ["subway-build-your-own-footlong", "Footlong"]]) {
+    const item = menu.items.find((i) => i.id === id);
+    assert.ok(item?.orderingPlan, id);
+    const [bread, ...rest] = item.orderingPlan.groups;
+    assert.equal(bread.label, "Bread");
+    assert.deepEqual([bread.min, bread.max], [1, 1]);
+    assert.ok(rest.some((g) => g.label === "Protein" && g.options.length >= 10));
+    const italian = menu.ingredients.find((i) => i.name === "Artisan Italian" && Math.abs(i.nutrition.calories - bread.options[0].effect.nutrition.calories) < 0.01);
+    assert.ok(italian, `${size} bread is Subway's own Artisan Italian`);
+  }
 });

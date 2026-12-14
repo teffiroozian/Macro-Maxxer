@@ -14,3 +14,23 @@ export const isMainCategory = (id: string) => !isSideCategory(id) && !isGroupCat
 export const isDrinkCategory = (id: string) => /drink|beverage|coffee|espresso|tea\b|chai|lemonade|smoothie|refresher|soda|shake|frosty|frozen/i.test(id) && !/dessert|sweet|treat/i.test(id) || /^drinks? &|& drinks?$/i.test(id);
 // The main-menu sections of a restaurant's own section list, in its order.
 export const mainSections = (labels: readonly string[]) => labels.filter((label) => isMainCategory(label.toLowerCase()));
+
+// Sections for a crowd: catering, tailgates, party and group packs. They stay
+// browsable (someone may log their share) but sit last in Explore.
+const CATERING_WORDS = /catering|tailgate|group pack|party|feast|famil|crowd|platter|crew/i;
+export const isCateringCategory = (id: string) => CATERING_WORDS.test(id);
+
+// An item sized for a group, read from its name: party/crew/group packs,
+// catering, "Meal for 2", family meals, dozens, per-person shares, or 25+
+// pieces ("30 Classic Wings", "25-Finger Tailgate", "30 for $30"). These never
+// show as featured picks or in the main Full menu, wherever they are filed.
+const GROUP_ITEM = /party pack|crew pack|group pack|watch party|catering|tailgate|\bfeast\b|platter|\bfamily\b|per person|\bdozen\b|\b(?:meal|feast|bundle|box|pack|deal|combo)s? for (?:\d+|two|four)\b/i;
+const PIECE_COUNT = /(\d+)\s*(?:-\s*)?(?:pc\b|pcs\b|piece|ct\b|count\b|(?:classic |boneless |mix & match |spicy |chicken |crispy )*(?:wings?|tenders?|fingers?|nuggets?|nuggs?|strips?)\b)|^(\d+) for \$/i;
+export const GROUP_PIECES = 25;
+export function isGroupSizeItem(name: string | undefined): boolean {
+  if (!name) return false;
+  if (GROUP_ITEM.test(name)) return true;
+  const count = PIECE_COUNT.exec(name);
+  const n = count ? Number(count[1] ?? count[2]) : 0;
+  return n >= GROUP_PIECES;
+}
