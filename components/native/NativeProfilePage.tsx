@@ -1,48 +1,24 @@
 "use client";
-import { useCallback, useState, type ReactNode } from "react";
-import Link from "@/components/native/NativeLink";
-import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Shield, Store, Zap, type LucideIcon } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Shield, Store, Wrench, Zap } from "lucide-react";
 import OrderSheet from "@/components/native/order/OrderSheet";
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
+import { FeedbackSheet, RequestRestaurantSheet } from "@/components/native/profile/ProfileForms";
+import { Group, Row } from "@/components/native/profile/ProfileRows";
+import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { card, muted } from "@/components/native/saved/savedStyles";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
 import { buildCartMacroTotals } from "@/lib/cart/nutrition";
+import { DEV_UNLOCK_KEY, devPageAlwaysOn } from "@/lib/native/devTools";
 import { DEFAULT_SORT_CHOICES, setPreferences, usePreferences } from "@/lib/native/preferences";
 import { getProteinPer100Calories } from "@/lib/nutrition";
 import { getAllRestaurants } from "@/lib/restaurants";
 
 const restaurants = getAllRestaurants();
-// Same address as the privacy policy and terms.
-const CONTACT = "tef.firoozian@gmail.com";
-const mail = (subject: string) => `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}`;
-
-function Row({ Icon, title, detail, children, href, onClick }: {
-  Icon: LucideIcon; title: string; detail?: string; children?: ReactNode; href?: string; onClick?: () => void;
-}) {
-  const body = (
-    <>
-      <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Icon size={19} strokeWidth={2.1} aria-hidden="true" /></span>
-      <span className="min-w-0 flex-1">
-        <span className="block text-[15.5px] font-semibold leading-5">{title}</span>
-        {detail ? <span className={`mt-px block text-[13px] leading-[17px] ${muted}`}>{detail}</span> : null}
-      </span>
-      {children ?? <ChevronRight size={16} strokeWidth={2.3} className="shrink-0 text-slate-400" aria-hidden="true" />}
-    </>
-  );
-  const cls = "flex min-h-[62px] w-full cursor-pointer items-center gap-3.5 px-4 py-2 text-left active:bg-slate-50 dark:active:bg-surface-hover focus-ring";
-  if (href) return href.startsWith("/") ? <Link href={href} className={cls}>{body}</Link> : <a href={href} className={cls}>{body}</a>;
-  return <button type="button" onClick={onClick} className={cls}>{body}</button>;
-}
-
-function Group({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <section className="px-[18px] pt-[22px]">
-      <h2 className={`px-1.5 pb-2 font-sans text-[13px] font-bold uppercase tracking-[0.06em] ${muted}`}>{title}</h2>
-      <div className={`overflow-hidden rounded-3xl [&>*+*]:border-t [&>*+*]:border-slate-100 dark:[&>*+*]:border-divider ${card}`}>{children}</div>
-    </section>
-  );
-}
+// Tapping the footer line this many times shows the Developer row (for
+// checking TestFlight builds); it stays until the app's data is cleared.
+const UNLOCK_TAPS = 7;
 
 function Toggle({ on, label, onChange }: { on: boolean; label: string; onChange: (on: boolean) => void }) {
   return (
@@ -82,8 +58,24 @@ export default function NativeProfilePage() {
   const ready = useStorageReady();
   const { meals, items, orders } = useSavedLibrary();
   const prefs = usePreferences();
-  const [sheet, setSheet] = useState<"sort" | null>(null);
+  const [sheet, setSheet] = useState<"sort" | "restaurant" | "feedback" | null>(null);
   const close = useCallback(() => setSheet(null), []);
+  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  const closeNotice = useCallback(() => setNotice(null), []);
+  const sent = useCallback((text: string) => { setSheet(null); setNotice({ id: Date.now(), text }); }, []);
+  const [developer, setDeveloper] = useState(devPageAlwaysOn);
+  const taps = useRef(0);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- reads the device once after mount
+    try { if (localStorage.getItem(DEV_UNLOCK_KEY)) setDeveloper(true); } catch {}
+  }, []);
+  const tapFooter = () => {
+    taps.current += 1;
+    if (taps.current < UNLOCK_TAPS || developer) return;
+    try { localStorage.setItem(DEV_UNLOCK_KEY, "1"); } catch {}
+    setDeveloper(true);
+    setNotice({ id: Date.now(), text: "Developer page unlocked" });
+  };
 
   // Stats come from what's saved on this device.
   const firstUse = Math.min(...orders.map((o) => o.placedAt), ...meals.map((m) => m.savedAt), ...items.map((i) => i.savedAt));
@@ -137,11 +129,12 @@ export default function NativeProfilePage() {
       </Group>
 
       <Group title="About">
-        <Row Icon={Store} title="Request a restaurant" href={mail("Restaurant request")} />
-        <Row Icon={MessageCircle} title="Send feedback" href={mail("Macro Maxxer feedback")} />
+        <Row Icon={Store} title="Request a restaurant" onClick={() => setSheet("restaurant")} />
+        <Row Icon={MessageCircle} title="Send feedback" onClick={() => setSheet("feedback")} />
         <Row Icon={Shield} title="Privacy and terms" href="/privacy" />
+        {developer ? <Row Icon={Wrench} title="Developer" detail="Onboarding, sample data, every screen" href="/profile/developer" /> : null}
       </Group>
-      <p className="px-8 pt-[18px] text-center text-[12.5px] text-slate-400">Nutrition from each restaurant’s published data</p>
+      <p onClick={tapFooter} className="select-none px-8 pt-[18px] text-center text-[12.5px] text-slate-400">Nutrition from each restaurant’s published data</p>
 
       {sheet === "sort" ? (
         <OrderSheet title="Default sort" onClose={close}>
@@ -150,6 +143,9 @@ export default function NativeProfilePage() {
           </div>
         </OrderSheet>
       ) : null}
+      {sheet === "restaurant" ? <RequestRestaurantSheet onClose={close} onSent={sent} /> : null}
+      {sheet === "feedback" ? <FeedbackSheet onClose={close} onSent={sent} /> : null}
+      <div aria-live="polite">{notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}</div>
     </main>
   );
 }
