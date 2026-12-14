@@ -108,12 +108,13 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
       <button type="button" onClick={onOpen} aria-label={label} className={`w-full min-w-0 cursor-pointer rounded-[18px] text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`}>
         {photo}
         {list ? (
-          <span className="block min-w-0 flex-1 pt-px">
+          // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
+          <span className="flex min-w-0 flex-1 flex-col pt-px">
             <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {scoreLine}
-            {sliceOf ? <span aria-hidden="true" className="mt-2 block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
-            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-2"} />}
+            {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
+            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">

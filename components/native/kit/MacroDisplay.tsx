@@ -62,7 +62,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   const sizes = SIZES[compact && size === "s" ? "xs" : size];
   return (
     <div
-      className={`${align === "start" || align === "left" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
+      className={`${align === "left" ? `flex ${size === "s" ? "gap-3.5" : "gap-4"}` : align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
       aria-live={live ? "polite" : undefined}
       aria-atomic={live || undefined}
       aria-label={live ? macroSummary(values, coverage, keys) : undefined}

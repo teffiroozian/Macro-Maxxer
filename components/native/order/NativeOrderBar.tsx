@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp, Trash2 } from "lucide-react";
 import { ActionSheet } from "@/components/native/kit/Sheet";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
-import { NativeMacroLine } from "@/components/native/item/NativeChoiceLayout";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import NativeStepper from "@/components/native/item/NativeStepper";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
@@ -100,7 +100,7 @@ function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: numb
       <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14px] font-bold">{name}</span>
-        <span className="mt-1.5 block"><NativeMacroLine macros={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} align="start" /></span>
+        <span className="mt-1.5 block"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>
       </span>
       <NativeStepper name={name} count={item.quantity} max={9} onDecrement={() => onQuantity(item.quantity - 1)} onIncrement={() => onQuantity(item.quantity + 1)} />
     </li>

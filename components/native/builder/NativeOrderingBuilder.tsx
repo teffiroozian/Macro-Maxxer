@@ -404,7 +404,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
             <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{entry.option.label}</span>
             {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300">Half</span> : null}
           </span>
-          {nutrition ? <MenuMacros nutrition={nutrition} size="s" roomy className="mt-1.5" /> : null}
+          {nutrition ? <MenuMacros nutrition={nutrition} size="s" left className="mt-1.5" /> : null}
         </span>
         {locked ? (
           <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
@@ -418,7 +418,6 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         <Segmented label={`${entry.option.label} portion`} options={[{ id: "1", label: "Regular" }, { id: "2", label: "Double" }]} selected={String(entry.quantity)}
           onSelect={(id) => onDouble(id === "2")} />
       ) : null}
-      {split && on && entry.quantity === 0.5 ? <p className="-mt-0.5 px-4 pb-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400">Half portion each when you pick two</p> : null}
       {on && serving && portions.length > 1 ? (
         <Segmented label={`${entry.option.label} portion`} options={portions.map((portion) => ({ id: portion.id, label: portion.label }))} selected={portionId}
           onSelect={(id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)])))} />
@@ -523,7 +522,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
                               <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
                             )}
                           </span>
-                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" roomy className="mt-1" /> : null}
+                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" left className="mt-1" /> : null}
                         </span>
                       </div>
                       {editing === row.path && row.choices ? (
