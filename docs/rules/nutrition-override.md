@@ -31,5 +31,8 @@ Only another first-party number from the same restaurant whose calories and macr
 | MOD Pizza | Caesar, Regular | 428 cal (its macros add up to 684) | 660 cal, MOD's 2025 panel | Tef, 2026-12-11 |
 | MOD Pizza | Italian Chop, Regular | 375 cal (its macros add up to 496) | 470 cal, MOD's 2025 panel | Tef, 2026-12-11 |
 | MOD Pizza | Garden, Regular | 125 cal (its macros add up to 172) | 170 cal, MOD's 2025 panel | Tef, 2026-12-11 |
+| Burger King | Chicken Nuggets 4/6/10/20 pc, fiber | 4/6/11/21 g (1 g per nugget, against 12 g carbs per 4 pc; store menu and nutrition explorer agree) | 0 (<1)/1/2/5 g, BK's 2022 nutrition guide | Tef, 2026-12-13 |
+
+The King Jr. nugget meals drop by the same amounts (fiber 7 → 3 and 9 → 4). The nugget change is applied in `published.json` and the staged preview on feature/ios-app; the BK import config on the data branch still needs the same override, or a re-import brings the 11 g back.
 
 The Large sizes of all three salads and the Small Italian Chop are rescaled from these. The engine change is in `data/restaurants/staging/mod/import.config.json` (`salads.list.<salad>."Regular (entrée)".estimated`) on the data branch.

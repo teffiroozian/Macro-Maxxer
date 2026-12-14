@@ -294766,7 +294766,7 @@
               "transFat": 0,
               "cholesterol": 80,
               "sodium": 910,
-              "fiber": 11,
+              "fiber": 2,
               "sugars": 1
             },
             "defaultOrder": 29,
@@ -294818,7 +294818,7 @@
                   "transFat": 0,
                   "cholesterol": 30,
                   "sodium": 360,
-                  "fiber": 4,
+                  "fiber": 0,
                   "sugars": 0
                 },
                 "source": {
@@ -294851,7 +294851,9 @@
                       "reason": "Trial import: images are collected separately"
                     }
                   }
-                }
+                },
+                "nutritionEstimated": true,
+                "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces."
               },
               {
                 "id": "bk-chicken-nuggets-10-pc",
@@ -294869,7 +294871,7 @@
                   "transFat": 0,
                   "cholesterol": 80,
                   "sodium": 910,
-                  "fiber": 11,
+                  "fiber": 2,
                   "sugars": 1
                 },
                 "source": {
@@ -294902,7 +294904,9 @@
                       "reason": "Trial import: images are collected separately"
                     }
                   }
-                }
+                },
+                "nutritionEstimated": true,
+                "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces."
               },
               {
                 "id": "bk-chicken-nuggets-20-pc",
@@ -294920,7 +294924,7 @@
                   "transFat": 0,
                   "cholesterol": 160,
                   "sodium": 1820,
-                  "fiber": 21,
+                  "fiber": 5,
                   "sugars": 2
                 },
                 "source": {
@@ -294953,7 +294957,9 @@
                       "reason": "Trial import: images are collected separately"
                     }
                   }
-                }
+                },
+                "nutritionEstimated": true,
+                "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces."
               }
             ],
             "defaultVariantId": "bk-chicken-nuggets-10-pc",
@@ -312111,7 +312117,7 @@
               "transFat": 0,
               "cholesterol": 50,
               "sodium": 550,
-              "fiber": 6,
+              "fiber": 1,
               "sugars": 1
             },
             "defaultOrder": 116,
@@ -312147,7 +312153,9 @@
                 }
               }
             },
-            "sourceOnly": true
+            "sourceOnly": true,
+            "nutritionEstimated": true,
+            "estimateNote": "Fiber from Burger King's 2022 nutrition guide. BK's current site lists 1 g of fiber per nugget, which doesn't fit 12 g of carbs per 4 pieces."
           },
           {
             "id": "bk-ham-egg-and-cheese-croissan-wich-em-65884",
@@ -313965,7 +313973,7 @@
               "transFat": 0,
               "cholesterol": 30,
               "sodium": 570,
-              "fiber": 7,
+              "fiber": 3,
               "sugars": 8
             },
             "defaultOrder": 125,
@@ -314140,7 +314148,7 @@
               "transFat": 0,
               "cholesterol": 50,
               "sodium": 760,
-              "fiber": 9,
+              "fiber": 4,
               "sugars": 9
             },
             "defaultOrder": 126,

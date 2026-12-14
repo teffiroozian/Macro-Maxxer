@@ -47,3 +47,11 @@ test("combo sides and drinks start at Medium", () => {
   assert.equal(label(sides.find((s) => s.name === "French Fries")), "Medium");
   assert.equal(label(drinks.find((d) => d.name === "Coca-Cola")), "Medium");
 });
+
+test("nugget fiber is BK's 2022 guide, marked Estimated (BK's site says 1 g per nugget)", () => {
+  const nuggets = menu.items.find((i) => i.id === "bk-chicken-nuggets");
+  assert.deepEqual(nuggets.variants.map((v) => [v.label, v.nutrition.fiber, v.nutritionEstimated]), [["4 Pc.", 0, true], ["10 Pc.", 2, true], ["20 Pc.", 5, true]]);
+  assert.equal(menu.items.find((i) => i.id === "bk-6-pc-chicken-nuggets-em-99394").nutrition.fiber, 1);
+  const pick = featuredPicks(createRestaurantMenu("bk", menu.items)).find((p) => p.reason === "fiber");
+  assert.doesNotMatch(pick?.item.name ?? "", /nugget/i);
+});
