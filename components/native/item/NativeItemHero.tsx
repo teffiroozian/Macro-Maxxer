@@ -13,8 +13,8 @@ export default function NativeItemHero({ image, presentation, combo, title, subt
   return (
     <div className="rounded-b-[28px] bg-white dark:bg-surface-card">
       {combo
-        ? <NativeComboHero itemImage={image} sideImage={combo.sideImage} drinkImage={combo.drinkImage} bowl={combo.bowl} className="h-[330px] bg-[#eef2f6] px-5 pb-[30px] pt-[50px] dark:bg-app-background" />
-        : <NativeImageWell src={image} presentation={presentation} className="h-[330px] bg-[#eef2f6] px-5 pb-[30px] pt-[50px] dark:bg-app-background" />}
+        ? <NativeComboHero itemImage={image} sideImage={combo.sideImage} drinkImage={combo.drinkImage} bowl={combo.bowl} className="h-[330px] bg-surface-well px-5 pb-[30px] pt-[50px] dark:bg-app-background" />
+        : <NativeImageWell src={image} presentation={presentation} className="h-[330px] bg-surface-well px-5 pb-[30px] pt-[50px] dark:bg-app-background" />}
       <div className="relative -mt-7 flex flex-col items-center gap-2 rounded-t-[28px] bg-white px-5 pb-[26px] pt-6 text-center dark:bg-surface-card">
         <div className="flex items-center gap-[7px]">
           {restaurantLogo ? (

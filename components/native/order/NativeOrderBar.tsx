@@ -62,7 +62,7 @@ export default function NativeOrderBar() {
           </ul>
         ) : null}
 
-        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
+        <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <MacroTotalRow result={coverage} />
         {expanded ? (
           <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
@@ -80,7 +80,7 @@ function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: numb
   const n = item.nutritionPerItem;
   const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
   return (
-    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
+    <li className="flex items-center gap-2.5 border-t border-surface-well py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14px] font-bold">{name}</span>

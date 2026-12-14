@@ -5,7 +5,7 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import type { CoreMacros } from "@/types/nutrition";
 import { ExploreGrid } from "@/components/native/restaurant/RestaurantCategories";
 import RestaurantPanel from "@/components/native/restaurant/RestaurantPanel";
-import type { BuildEntree, ReadyMadeGroup } from "./useChipotleBuild";
+import type { BuildEntree, ReadyMadeGroup } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
 import { roundCalories } from "@/lib/calorieRounding";
 
 export type BaseCard<Id extends string = BuildEntree> = { id: Id; label: string; image: string; startsAt: CoreMacros | null; includes: string; startsLabel?: string; note?: string };
