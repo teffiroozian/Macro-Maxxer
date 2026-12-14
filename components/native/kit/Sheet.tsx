@@ -46,7 +46,8 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions }: Common 
   const first = useRef<HTMLButtonElement>(null);
   return (
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={first}>
-      <Header id={id} title={title} subtitle={subtitle} lead={lead} />
+      <Header id={id} title={title} subtitle={subtitle} lead={lead}
+        right={<Button kind="text" onClick={onClose} className="-mr-1 shrink-0 text-base">Done</Button>} />
       <div className="min-h-0 overflow-y-auto px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">
         <ul className={`overflow-hidden rounded-3xl ${card}`}>
           {actions.map(({ label, icon: Icon, destructive, onSelect }, index) => (
