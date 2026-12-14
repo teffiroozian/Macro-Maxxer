@@ -13,12 +13,18 @@ const routesToDisable = [
     source: path.join(root, "app/restaurant/[id]/[itemSlug]"),
     disabled: path.join(root, "app/restaurant/[id]/_capacitor-item-page"),
   },
+  // Website-only endpoints (the in-app forms post to the website's copy).
+  {
+    source: path.join(root, "app/api"),
+    disabled: path.join(root, "app/_capacitor-api"),
+  },
 ];
 const disabledRoutes = [];
 
 try {
   // The native bundle opens items through the existing client-side preview
-  // modal, so its export needs neither hosted item endpoint. Prefixing their
+  // modal, so its export needs neither hosted item endpoint, and a static
+  // export cannot serve the API routes. Prefixing their
   // directories with `_` hides them from Next's file-system route discovery.
   for (const route of routesToDisable) {
     renameSync(route.source, route.disabled);

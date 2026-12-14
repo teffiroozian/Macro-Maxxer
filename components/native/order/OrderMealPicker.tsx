@@ -19,7 +19,7 @@ export default function OrderMealPicker({ meals, restaurants, onAdd, onClose }: 
                 <span className="block min-w-0 flex-1">
                   <span className="block truncate text-base font-bold leading-5">{meal.name}</span>
                   <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-px text-sm leading-[18px] ${muted}`} />
-                  <SavedMacros items={meal.items} size="sm" className="mt-[7px]" />
+                  <SavedMacros items={meal.items} size="s" className="mt-[7px]" />
                 </span>
                 <span className={`size-9 shrink-0 ${addCircle}`}><Plus size={17} strokeWidth={2.8} aria-hidden="true" /></span>
               </button>

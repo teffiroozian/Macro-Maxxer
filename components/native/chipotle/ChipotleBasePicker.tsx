@@ -1,6 +1,6 @@
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { card, pressable } from "@/components/native/saved/savedStyles";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import type { CoreMacros } from "@/types/nutrition";
 import { ExploreGrid } from "@/components/native/restaurant/RestaurantCategories";
@@ -10,8 +10,6 @@ import { roundCalories } from "@/lib/calorieRounding";
 
 export type BaseCard<Id extends string = BuildEntree> = { id: Id; label: string; image: string; startsAt: CoreMacros | null; includes: string; startsLabel?: string; note?: string };
 export type ReadyMadeCard<Id extends string = ReadyMadeGroup> = { id: Id; label: string; image: string; count: number; startsAt: CoreMacros | null };
-
-const g = (value: number) => `${Math.round(value)}g`;
 
 // Each base opens the builder; each ready-made group lists its items.
 // Shared by Chipotle and every imported builder restaurant (CAVA and later).
@@ -51,27 +49,13 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
   );
 }
 
-// Starts-at box: calories, then protein / carbs / fat spread across the width
-// with a small light label under each value.
+// Starts-at box: a small label, then the kit S macro display (A2.1).
 function StartsAt({ macros, label = "Starts at", note }: { macros: CoreMacros | null; label?: string; note?: string }) {
-  const value = "font-heading text-sm font-bold leading-[18px] tracking-[-0.02em] tabular-nums";
-  const small = "mt-px block text-[10.5px] font-medium leading-[13px] text-slate-500 dark:text-slate-400";
   return (
-    <span aria-hidden="true" className="mt-2 flex flex-col gap-2 rounded-[14px] bg-slate-50 px-2.5 py-2.5 dark:bg-surface-hover">
-      {macros ? (
-        <>
-          <span className="flex items-baseline justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400">
-            {label}
-            <span className={`font-heading text-[17px] font-bold tracking-[-0.02em] ${macroColorTokens.calories.valueClassName}`}>{roundCalories(macros.calories)}<span className="ml-0.5 font-sans text-[11px]">cal</span></span>
-          </span>
-          <span className="flex justify-between">
-            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.protein.valueClassName}`}>{g(macros.protein)}</span><span className={small}>Protein</span></span>
-            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.carbs.valueClassName}`}>{g(macros.carbs)}</span><span className={small}>Carbs</span></span>
-            <span className="flex flex-col items-center"><span className={`${value} ${macroColorTokens.totalFat.valueClassName}`}>{g(macros.totalFat)}</span><span className={small}>Fat</span></span>
-          </span>
-        </>
-      ) : <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">Varies by build</span>}
-      {note ? <span className="block text-[10.5px] leading-[14px] text-slate-500 dark:text-slate-400">{note}</span> : null}
+    <span aria-hidden="true" className="mt-2 flex flex-col gap-1.5 rounded-[14px] bg-slate-50 px-1.5 py-2.5 dark:bg-surface-hover">
+      <span className="px-0.5 text-[11px] font-bold text-slate-500 dark:text-slate-400">{macros ? label : "Varies by build"}</span>
+      {macros ? <MacroStack values={macros} size="s" compact /> : null}
+      {note ? <span className="block px-0.5 text-[10.5px] leading-[14px] text-slate-500 dark:text-slate-400">{note}</span> : null}
     </span>
   );
 }

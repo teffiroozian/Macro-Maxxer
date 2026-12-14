@@ -1,11 +1,12 @@
 "use client";
+import Tabs from "@/components/native/kit/Tabs";
 import { LayoutGrid, Rows3 } from "lucide-react";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
 import { card, row } from "@/components/native/saved/savedStyles";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import { NATIVE_VARIANT_DEFAULTS, type VariantKey } from "@/lib/native/restaurantMenu";
-import MenuSheet, { segment, segments } from "./MenuSheet";
+import MenuSheet from "./MenuSheet";
 
 export type MenuLayout = "list" | "grid";
 
@@ -30,12 +31,7 @@ export default function MenuDisplaySheet({ layout, mode, filters, onLayout, onCh
   return (
     <MenuSheet title="Display" action="Done" onReset={() => { onLayout("list"); onChange({ ...filters, ...NATIVE_VARIANT_DEFAULTS, cardDisplayOverride: undefined }); }} onClose={onClose}>
       <h3 className="pb-2 text-base font-bold">Layout</h3>
-      <div role="radiogroup" aria-label="Layout" className={segments}>
-        {(["list", "grid"] as const).map((value) => {
-          const Icon = value === "list" ? Rows3 : LayoutGrid;
-          return <button key={value} type="button" role="radio" aria-checked={layout === value} onClick={() => onLayout(value)} className={segment(layout === value)}><Icon size={17} strokeWidth={2.2} aria-hidden="true" />{value === "list" ? "List" : "Grid"}</button>;
-        })}
-      </div>
+      <Tabs label="Layout" role="choice" value={layout} onChange={onLayout} options={[{ value: "list", label: "List", icon: Rows3 }, { value: "grid", label: "Grid", icon: LayoutGrid }]} />
       <h3 className="pb-2 pt-5 text-base font-bold">Card display</h3>
       <div role="radiogroup" aria-label="Card display" className="grid grid-cols-2 gap-2.5">
         {MODES.map((option) => {

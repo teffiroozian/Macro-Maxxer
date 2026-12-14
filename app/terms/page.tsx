@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NativeDocBar from "@/components/native/NativeDocBar";
 import HomeBackdrop from "@/components/home/HomeBackdrop";
 import HomeSectionContainer from "@/components/home/HomeSectionContainer";
 import SurfaceCard from "@/components/ui/SurfaceCard";
@@ -18,6 +19,7 @@ export default function TermsPage() {
   return (
     <div className="relative isolate min-h-[var(--app-viewport-height)]">
       <HomeBackdrop />
+      <NativeDocBar title="Terms of Use" other={{ href: "/privacy", label: "Privacy" }} />
 
 
 

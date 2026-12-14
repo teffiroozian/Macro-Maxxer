@@ -1,9 +1,9 @@
 "use client";
 import { useRef, useState } from "react";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import type { ItemImagePresentation, ItemVariant, MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
-import { formatDelta, formatMacro, MACRO_KEYS, subMacros, type Macros } from "./nativeItemModel";
+import { subMacros, type Macros } from "./nativeItemModel";
 import { CARD_RING, CARD_RING_SELECTED, CheckBadge, Radio, ringTransition } from "./NativeSectionCard";
 
 // One choice set for every restaurant: item options, sides and drinks all use it.
@@ -20,23 +20,10 @@ export type ChoiceEntry = {
   none?: "side" | "drink";
 };
 
-const MACRO_WORD: Record<string, string> = { calories: "calories", protein: "protein", carbs: "carbs", totalFat: "fat" };
-
-// Compact macro row: number on top, small lowercase label under it.
+// Choice cards and rows on the kit macro display (A2.1): S, with the change
+// against the current pick under each label. Narrow cards show "Cal".
 export function NativeMacroLine({ macros, delta, align = "between" }: { macros: Macros; delta?: Macros | null; align?: "between" | "start" }) {
-  return (
-    <div className={`flex ${align === "start" ? "gap-4" : "justify-between gap-1"}`} aria-hidden="true">
-      {MACRO_KEYS.map((key) => (
-        <div key={key} className="flex min-w-0 flex-col items-center gap-[3px]">
-          <span className={`font-heading text-[11.5px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, macros[key])}</span>
-          <span className="text-[9.5px] leading-none text-slate-500 dark:text-slate-400">{MACRO_WORD[key]}</span>
-          {delta !== undefined ? (
-            <span className={`min-h-[10px] text-[9.5px] font-semibold leading-none tabular-nums opacity-60 ${macroColorTokens[key].valueClassName}`}>{delta ? formatDelta(key, delta[key]) : ""}</span>
-          ) : null}
-        </div>
-      ))}
-    </div>
-  );
+  return <MacroStack values={macros} delta={delta} size="s" align={align === "start" ? "start" : "spread"} compact={align === "between"} />;
 }
 
 // Faint side or drink outline under a "none" symbol, so empty choices aren't blank.

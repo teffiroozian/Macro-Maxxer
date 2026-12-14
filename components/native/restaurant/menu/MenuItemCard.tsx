@@ -1,3 +1,4 @@
+import Tabs from "@/components/native/kit/Tabs";
 import { Minus, Plus, Trash2 } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { addCircle, card } from "@/components/native/saved/savedStyles";
@@ -128,17 +129,8 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
-          <div role="radiogroup" aria-label={`${title} size`} className={`flex gap-0.5 rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover ${list ? "mt-2.5" : "mt-2"}`}>
-            {sizes.map((size) => {
-              const on = size.id === defaultVariant?.id;
-              return (
-                <button key={size.id} type="button" role="radio" aria-checked={on} onClick={() => onSize?.(size.id)}
-                  className={`min-w-0 flex-1 cursor-pointer truncate rounded-full font-bold transition-colors duration-150 focus-ring ${list ? "px-1 py-[7px] text-[13px]" : "px-0.5 py-1.5 text-[12px]"} ${on ? "bg-white text-slate-900 shadow-[0_1px_3px_rgba(15,23,42,0.14)] dark:bg-control dark:text-slate-50" : "text-slate-500 dark:text-slate-400"}`}>
-                  {size.label.replace(/\bCt\b/g, "ct")}
-                </button>
-              );
-            })}
-          </div>
+          <Tabs label={`${title} size`} role="choice" size="s" className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
+            options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
         </>
       ) : null}
       <span className={`absolute ${list ? "right-2 top-[7px]" : "right-3 top-[66px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>

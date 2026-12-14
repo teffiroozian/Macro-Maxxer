@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NativeDocBar from "@/components/native/NativeDocBar";
 import HomeBackdrop from "@/components/home/HomeBackdrop";
 import HomeSectionContainer from "@/components/home/HomeSectionContainer";
 import SurfaceCard from "@/components/ui/SurfaceCard";
@@ -19,6 +20,7 @@ export default function PrivacyPage() {
   return (
     <div className="relative isolate min-h-[var(--app-viewport-height)]">
       <HomeBackdrop />
+      <NativeDocBar title="Privacy Policy" other={{ href: "/terms", label: "Terms" }} />
 
 
 
@@ -30,7 +32,7 @@ export default function PrivacyPage() {
               <h1 className="mt-3 font-heading text-3xl font-bold tracking-tight text-slate-950 dark:text-slate-50 sm:text-4xl">
                 Privacy Policy
               </h1>
-              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">Last updated: December 10, 2026</p>
+              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">Last updated: December 14, 2026</p>
             </div>
 
             <SurfaceCard
@@ -46,14 +48,24 @@ export default function PrivacyPage() {
                   This Privacy Policy explains how Macro Maxxer handles information when you use our restaurant nutrition and macro tools, either on the website at macromaxxer.com or in the Macro Maxxer app for iPhone.
                 </p>
                 <p className={paragraphClassName}>
-                  The short version: Macro Maxxer has no accounts and no sign-in. The meals, orders, and preferences you create stay on your own device. The iPhone app does not collect any data, and the website uses analytics only to understand traffic and performance.
+                  The short version: Macro Maxxer has no accounts and no sign-in. The meals, orders, and preferences you create stay on your own device. The iPhone app collects nothing on its own. It only sends us what you type into its two forms, Request a restaurant and Send feedback, when you tap Send. The website uses analytics only to understand traffic and performance.
                 </p>
               </section>
 
               <section>
-                <h2 className={sectionHeadingClassName}>2. Information you provide</h2>
+                <h2 className={sectionHeadingClassName}>2. Forms you send</h2>
                 <p className={paragraphClassName}>
-                  Macro Maxxer does not require an account and does not offer forms for submitting personal information. We do not collect names, email addresses, phone numbers, payment information, health information, or other personal information from users. If you email us, we receive only what you choose to send in that email.
+                  The iPhone app has two optional forms under Profile. Nothing is sent unless you fill one in and tap Send.
+                </p>
+                <ul className={listClassName}>
+                  <li><strong>Request a restaurant:</strong> the restaurant&rsquo;s name, city and state, and, if you add them, its website or Instagram and roughly how many locations it has. We use this to decide which restaurants to add next.</li>
+                  <li><strong>Send feedback:</strong> the topic you pick (bug, nutrition, idea, or other) and your message. We use this to fix problems, correct nutrition data, and improve the app.</li>
+                </ul>
+                <p className={paragraphClassName}>
+                  How it works: what you typed is sent over an encrypted connection to our website and stored privately with our hosting provider, Vercel, together with the time it arrived. Only the Macro Maxxer team can read it. We do not attach your name, email address, device ID, location, IP address, or anything else that identifies you, and we do not use submissions for advertising or tracking. Because a submission carries no contact details, we cannot reply to it, so please don&rsquo;t include personal information in your message.
+                </p>
+                <p className={paragraphClassName}>
+                  Macro Maxxer does not require an account. We do not collect names, email addresses, phone numbers, payment information, or health information. If you email us, we receive only what you choose to send in that email.
                 </p>
               </section>
 
@@ -75,7 +87,7 @@ export default function PrivacyPage() {
               <section>
                 <h2 className={sectionHeadingClassName}>4. The iPhone app</h2>
                 <p className={paragraphClassName}>
-                  The Macro Maxxer iPhone app does not include analytics, advertising, or tracking tools, and it does not collect data that is linked to you or used to track you. All menu and nutrition data is built into the app.
+                  The Macro Maxxer iPhone app does not include analytics, advertising, or tracking tools, and it does not collect data that is linked to you or used to track you. All menu and nutrition data is built into the app. The only information it sends us is a form you choose to send (section 2).
                 </p>
                 <p className={paragraphClassName}>
                   Some menu item images in the app may load from the restaurant&rsquo;s own image servers. Like any web request, this exposes standard technical information, such as your IP address, to that server. We do not receive or store this information.
@@ -106,14 +118,14 @@ export default function PrivacyPage() {
               <section>
                 <h2 className={sectionHeadingClassName}>6. Selling or sharing personal information</h2>
                 <p className={paragraphClassName}>
-                  Macro Maxxer does not sell or rent personal information, does not show ads, and does not share information with data brokers. Our website analytics providers process information on our behalf according to their own terms and privacy policies.
+                  Macro Maxxer does not sell or rent personal information, does not show ads, and does not share information with data brokers. Our hosting and website analytics providers process information on our behalf according to their own terms and privacy policies.
                 </p>
               </section>
 
               <section>
                 <h2 className={sectionHeadingClassName}>7. Data retention</h2>
                 <p className={paragraphClassName}>
-                  Information stored on your device stays there until you delete it. Website analytics data is kept by the analytics providers according to their settings and retention policies.
+                  Information stored on your device stays there until you delete it. Form submissions are kept only as long as they are useful for the purpose above, and then deleted; to have one deleted sooner, email us what you sent and roughly when. Website analytics data is kept by the analytics providers according to their settings and retention policies.
                 </p>
               </section>
 
