@@ -7,6 +7,8 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import { useCart } from "@/stores/cartStore";
 import { getAllRestaurants } from "@/lib/restaurants";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import OrderSwitchSheet from "@/components/native/order/OrderSwitchSheet";
+import { itemCount } from "@/lib/native/savedLibrary";
 
 export default function CrossRestaurantCartDialog() {
   const { pendingConflict, confirmAddAnyway, confirmReplaceCart, cancelPendingAdd } = useCartAddConfirmation();
@@ -21,6 +23,10 @@ export default function CrossRestaurantCartDialog() {
   const restaurantName = (id: string) => restaurants.find((restaurant) => restaurant.id === id)?.name ?? id;
   const existingRestaurantNames = Array.from(new Set(items.map((item) => item.restaurantId))).map(restaurantName);
   const several = pendingConflict.items.length > 1;
+  if (IS_CAPACITOR_BUILD) {
+    const pick = (list: { restaurantId: string }[]) => Array.from(new Set(list.map((item) => item.restaurantId))).flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
+    return <OrderSwitchSheet current={pick(items)} next={pick(pendingConflict.items)} count={itemCount(items)} onReplace={confirmReplaceCart} onKeepBoth={confirmAddAnyway} onClose={cancelPendingAdd} />;
+  }
   const newRestaurantName = Array.from(new Set(pendingConflict.items.map((item) => item.restaurantId))).map(restaurantName).join(" and ");
 
   return (

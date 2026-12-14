@@ -16,12 +16,12 @@ export default function ContinueBrowsingCarousel({ history, restaurants, index }
     index: SearchIndexEntry[];
 }) {
     const resolvedHistory = { ...history, visits: history.visits.filter(v => restaurants.some(r => r.id === v.restaurantId && !r.isComingSoon)), entries: history.entries.filter(e => resolveHistoryEntry(e, index)) };
-    const recent = recentRestaurants(resolvedHistory);
+    const recent = recentRestaurants(resolvedHistory, 5);
     const [page, setPage] = useState(0);
     if (!recent.length)
         return null;
     return (
-        <section className="native-home-reveal mt-5">
+        <section className="native-home-reveal mt-8">
             <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Continue browsing</h2>
             <div className="native-home-carousel" style={{ gap: 12 }} aria-label="Recently browsed restaurants" onScroll={e => { const el = e.currentTarget; const card = el.firstElementChild as HTMLElement | null; if (card) setPage(Math.round(el.scrollLeft / (card.offsetWidth + 12))); }}>{recent.map(group => {
                 const restaurant = restaurants.find(r => r.id === group.restaurantId)!;

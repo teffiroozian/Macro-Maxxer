@@ -13,7 +13,7 @@ export default function JustAddedCarousel({ restaurants }: { restaurants: Restau
   }).slice(0, 6);
   if (!cards.length) return null;
   return (
-    <section className="mt-5">
+    <section className="mt-8">
       <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Just added</h2>
       <div className="native-home-carousel" aria-label="Restaurants just added">
         {cards.map(({ restaurant, addedOn }) => {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Bookmark, CircleUserRound, Home, Search } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Utensils } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, useRef, type ReactNode } from "react";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
@@ -119,8 +119,8 @@ export default function NativeBottomNav() {
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/", "home")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search", "search")}>
-          <Search size={21} strokeWidth={2} aria-hidden="true" />
+        <NativeTab label="Restaurants" active={destination === "search"} onClick={() => navigate("/search", "search")}>
+          <Utensils size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved", "saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />

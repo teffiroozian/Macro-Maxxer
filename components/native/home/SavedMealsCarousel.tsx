@@ -57,15 +57,15 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
 
   return (
-    <section className="mt-5">
+    <section className="mt-8">
       <div className="flex h-11 items-center justify-between px-0.5">
         <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Saved meals</h2>
         <Link href="/saved" className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</Link>
       </div>
       <div className="native-home-carousel" aria-label="Saved meals">
-        {meals.slice(0, 8).map((m) => (
+        {meals.slice(0, 5).map((m) => (
           <SavedMealCard
-            key={m.id} meal={m} restaurants={restaurants} className="w-[320px] shrink-0 snap-start shadow-elev-2" coverClassName="h-[180px]"
+            key={m.id} meal={m} restaurants={restaurants} className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
             onOpen={() => openMeal(m)}
             onMenu={() => setOverlay({ kind: "menu", id: m.id })}
             onAdd={() => add(m)}

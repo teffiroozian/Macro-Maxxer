@@ -2,36 +2,36 @@
 import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
-import PastOrderSheet from "@/components/native/saved/PastOrderSheet";
+import { Bookmark, Pencil } from "lucide-react";
+import { ActionSheet } from "@/components/native/kit/Sheet";
+import { MealCard } from "@/components/native/saved/SavedMealCard";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
-import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
-import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
+import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { requestSavedTab } from "@/lib/native/savedTabRequest";
 import { findMatchingMeal, restoreOrder } from "@/lib/native/orderWorkspace";
-import { copyItems, createMeal } from "@/lib/native/savedLibrary";
+import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
 import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import HomeMacroRow from "./HomeMacroRow";
-import { formatOrderDate, orderItemNames, orderPhotos, orderPlaceName } from "./orderPresentation";
-
-const SHOWN = 3;
+import { formatOrderDate, orderItemNames, orderPlaceName } from "./orderPresentation";
 
 export default function PreviousOrdersCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
   const router = useRouter();
   const { orders, meals, updateMeals } = useSavedLibrary();
   const { items, changeItems, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
-  const [viewing, setViewing] = useState<PastOrder | null>(null);
+  // Same card as Saved meals (Tef, 2026-12-14): tap opens the restaurant with
+  // the order in the Order bar, + adds it, the 3 dots save or edit it.
+  const [menu, setMenu] = useState<PastOrder | null>(null);
+  const openOrder = useOpenSavedMeal();
   const [naming, setNaming] = useState<PastOrder | null>(null);
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
   const closeNotice = useCallback(() => setNotice(null), []);
-  const closeViewing = useCallback(() => setViewing(null), []);
-  const recent = [...orders].sort((a, b) => b.placedAt - a.placedAt).slice(0, 8);
+  const closeMenu = useCallback(() => setMenu(null), []);
+  const recent = [...orders].sort((a, b) => b.placedAt - a.placedAt).slice(0, 5);
 
   const say = (text: string, undo?: () => void) => {
     noticeId.current += 1;
@@ -41,7 +41,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const addToCart = (order: PastOrder, then: (undo: () => void) => void) => {
     const added = copyItems(order.items);
     const before = items;
-    setViewing(null);
+    setMenu(null);
     requestAddItems(added, ({ replaced }) => {
       dismissLastAddedPreview();
       then(() => changeItems((current) => {
@@ -55,10 +55,10 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const save = (order: PastOrder) => {
     const match = findMatchingMeal(meals, order.items);
     if (match) {
-      setViewing(null);
+      setMenu(null);
       say(`Already saved as ${match.name}`);
     } else {
-      setViewing(null);
+      setMenu(null);
       setNaming(order);
     }
   };
@@ -68,48 +68,32 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const seeAll = () => { requestSavedTab("history"); router.push("/saved"); };
 
   return (
-    <section className="native-home-reveal mt-5">
+    <section className="native-home-reveal mt-8">
       <div className="flex h-11 items-center justify-between px-0.5">
         <h2 className="text-xl font-bold text-slate-900 dark:text-slate-50">Previous orders</h2>
-        {orders.length > SHOWN ? <button type="button" onClick={seeAll} className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</button> : null}
+        <button type="button" onClick={seeAll} className="flex h-11 items-center text-[15px] font-semibold text-accent-strong focus-ring">See all</button>
       </div>
-      <div className="flex flex-col gap-2" aria-label="Previous orders">
-        {recent.slice(0, SHOWN).map((order) => {
-          const ids = [...new Set(order.items.map((item) => item.restaurantId))];
-          const logo = ids.length === 1 ? restaurants.find((r) => r.id === ids[0])?.logo : undefined;
-          const photos = orderPhotos(order.items);
-          return (
-            <button key={order.id} type="button" onClick={() => setViewing(order)} aria-label={`View ${orderPlaceName(order.items, restaurants)} order from ${formatOrderDate(order.placedAt)}`} className="w-full cursor-pointer rounded-3xl border border-black/8 bg-white px-3.5 pb-3.5 pt-3 text-left shadow-elev-2 active:scale-[.99] motion-reduce:active:scale-100 focus-ring dark:border-hairline dark:bg-surface-card">
-              <span className="flex h-10 items-center gap-2.5">
-                {logo ? <NativeRestaurantLogo src={logo} size={38} /> : null}
-                <span className="font-heading min-w-0 flex-1 truncate text-[18px] font-bold leading-6 tracking-[-0.02em]">{orderPlaceName(order.items, restaurants)}</span>
-                <span className="shrink-0 text-[13px] text-slate-500 dark:text-slate-400">{formatOrderDate(order.placedAt)}</span>
-              </span>
-              <span className="mt-2 flex items-center gap-3">
-                <span className="line-clamp-2 min-w-0 flex-1 text-[13.5px] font-medium leading-[18px] text-slate-500 dark:text-slate-400">{orderItemNames(order.items)}</span>
-                {photos.length ? (
-                  <span className="flex shrink-0" aria-hidden="true">
-                    {photos.map((item, index) => (
-                      <span key={item.id} className={`relative ${index ? "-ml-3" : ""}`} style={{ zIndex: photos.length - index }}>
-                        <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} fallbackClassName="object-cover" containerClassName="size-[38px] overflow-hidden rounded-xl border-2 border-white bg-slate-100 shadow-[0_1px_3px_rgba(15,23,42,.12)]" />
-                      </span>
-                    ))}
-                  </span>
-                ) : null}
-              </span>
-              <span className="mt-2.5 block"><HomeMacroRow align="start" totals={buildCartMacroTotals(order.items)} approximate={hasPartialCartNutritionData(order.items)} /></span>
-            </button>
-          );
-        })}
+      <div className="native-home-carousel" aria-label="Previous orders">
+        {recent.map((order) => (
+          <MealCard
+            key={order.id} title={orderPlaceName(order.items, restaurants)} items={order.items} restaurants={restaurants}
+            place={`${formatOrderDate(order.placedAt)} · ${countLabel(itemCount(order.items))}`}
+            className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
+            onOpen={() => openOrder(order)}
+            onMenu={() => setMenu(order)}
+            onAdd={() => add(order)}
+          />
+        ))}
       </div>
-      {viewing ? (
-        <PastOrderSheet
-          order={viewing}
-          restaurants={restaurants}
-          onAdd={() => add(viewing)}
-          onEdit={() => customize(viewing)}
-          onSave={() => save(viewing)}
-          onClose={closeViewing}
+      {menu ? (
+        <ActionSheet
+          title={orderPlaceName(menu.items, restaurants)}
+          subtitle={`${formatOrderDate(menu.placedAt)} · ${countLabel(itemCount(menu.items))}`}
+          onClose={closeMenu}
+          actions={[
+            { label: "Save as meal", icon: Bookmark, onSelect: () => save(menu) },
+            { label: "Edit", icon: Pencil, onSelect: () => customize(menu) },
+          ]}
         />
       ) : null}
       {naming ? (

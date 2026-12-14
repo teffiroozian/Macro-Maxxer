@@ -164,7 +164,7 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
   return (
     <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
       <div className="sticky top-0 z-[var(--z-sticky)] bg-slate-50 pb-2 pt-[calc(var(--safe-area-top)+6px)] dark:bg-app-background">
-        <h1 className={state.isEmptyQuery ? "px-5 py-2.5 font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]" : "sr-only"}>Search</h1>
+        <h1 className={state.isEmptyQuery ? "px-5 py-2.5 font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]" : "sr-only"}>Restaurants</h1>
         <div className="flex items-center px-[18px] pt-1.5">
           <label htmlFor="native-search-input" className={`flex h-[52px] min-w-0 flex-1 cursor-text items-center gap-3 rounded-full bg-surface-card pl-[18px] pr-1.5 transition-shadow duration-150 motion-reduce:transition-none ${focused ? "shadow-[0_0_0_2px_var(--product-accent),var(--elev-2)]" : "shadow-[0_0_0_1px_rgb(0_0_0/0.08),var(--elev-2)] dark:shadow-[0_0_0_1px_var(--border-hairline),var(--elev-2)]"}`}>
             <Search size={20} strokeWidth={2.4} className="shrink-0 text-accent" aria-hidden="true" />

@@ -1,14 +1,12 @@
 "use client";
 import Link from "@/components/native/NativeLink";
 import { useCallback, useRef, useState, type MouseEvent, type PointerEvent } from "react";
-import { useRouter } from "next/navigation";
-import { Bookmark, Check, Ellipsis, Eye, Plus, Trash2 } from "lucide-react";
+import { hapticLight, hapticWarning } from "@/lib/native/haptics";
+import { Bookmark, Trash2 } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import OrderSavePreview from "@/components/native/order/OrderSavePreview";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
-import SavedSheet from "@/components/native/saved/SavedSheet";
-import { card, row } from "@/components/native/saved/savedStyles";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
@@ -23,23 +21,28 @@ import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { orderPhotos, orderPlaceName } from "./orderPresentation";
 
 const SWIPE_OPEN = 96;
+// Past this share of the card's width, letting go clears the order (Mail's full swipe).
+const FULL_SWIPE = 0.55;
+const SPRING = "transform 420ms cubic-bezier(.22,1.2,.36,1)";
 
 // The order in progress: big calories, the macro split, and the two things
-// people do next (Save meal, Finish order). The rest sits behind the 3 dots,
-// and swiping the card left shows Clear, like a row in Mail.
+// people do next (Save meal, Finish order). Swiping the card left shows Clear,
+// like a row in Mail; a long swipe clears it. No 3 dots: tapping opens the
+// order and the buttons cover the rest (Tef, 2026-12-14).
 export default function CurrentOrderCard({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
-  const router = useRouter();
   const { items, clearCart, changeItems } = useCart();
   const { meals, updateMeals, updateOrders } = useSavedLibrary();
   const mealEdit = useMealEditActions();
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const closeNotice = useCallback(() => setNotice(null), []);
-  const [overlay, setOverlay] = useState<"menu" | "clear" | "save" | null>(null);
+  const [overlay, setOverlay] = useState<"clear" | "save" | null>(null);
   const close = useCallback(() => setOverlay(null), []);
-  const [offset, setOffset] = useState(0);
-  const drag = useRef<{ x: number; y: number; start: number; axis?: "x" | "y" } | null>(null);
+  // Open (Clear showing) or shut; the finger itself moves the card through the DOM, no re-render per frame.
+  const [open, setOpen] = useState(false);
+  const cardRef = useRef<HTMLElement>(null);
+  const clearRef = useRef<HTMLButtonElement>(null);
+  const drag = useRef<{ x: number; y: number; start: number; axis?: "x" | "y"; offset: number; lastX: number; lastT: number; v: number; armed: boolean } | null>(null);
   const moved = useRef(false);
-  const [dragging, setDragging] = useState(false);
   const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   if (!items.length && !mealEdit.edit) return toast;
   // Mid-edit of a saved meal, the card leads back to it instead.
@@ -70,7 +73,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   };
   const clear = () => {
     close();
-    setOffset(0);
+    setOpen(false);
     const previous = items;
     clearCart();
     say("Order cleared", () => changeItems((current) => restoreOrder(current, previous)));
@@ -92,8 +95,27 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     });
   };
 
+  const paint = (x: number, animate: boolean) => {
+    const card = cardRef.current;
+    const button = clearRef.current;
+    if (card) {
+      card.style.transition = animate ? SPRING : "none";
+      card.style.transform = `translateX(${x}px)`;
+    }
+    if (button) {
+      const reveal = Math.min(1, Math.max(0, -x / SWIPE_OPEN));
+      button.style.transition = animate ? "width 420ms cubic-bezier(.22,1.2,.36,1), opacity 200ms" : "none";
+      button.style.width = `${Math.max(0, -x) + 24}px`;
+      button.style.opacity = x < 0 ? "1" : "0";
+      const icon = button.firstElementChild as HTMLElement | null;
+      if (icon) { icon.style.transition = button.style.transition; icon.style.transform = `scale(${0.6 + 0.4 * reveal})`; icon.style.opacity = String(reveal); }
+    }
+  };
+  const settle = (to: "open" | "shut") => { setOpen(to === "open"); paint(to === "open" ? -SWIPE_OPEN : 0, true); };
+
   const onPointerDown = (e: PointerEvent) => {
-    drag.current = { x: e.clientX, y: e.clientY, start: offset };
+    const start = open ? -SWIPE_OPEN : 0;
+    drag.current = { x: e.clientX, y: e.clientY, start, offset: start, lastX: e.clientX, lastT: e.timeStamp, v: 0, armed: false };
     moved.current = false;
   };
   const onPointerMove = (e: PointerEvent) => {
@@ -101,47 +123,57 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     if (!d) return;
     const dx = e.clientX - d.x;
     const dy = e.clientY - d.y;
-    if (!d.axis && Math.hypot(dx, dy) > 8) d.axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+    if (!d.axis && Math.hypot(dx, dy) > 6) d.axis = Math.abs(dx) > Math.abs(dy) * 1.2 ? "x" : "y";
     if (d.axis !== "x") return;
     moved.current = true;
-    setDragging(true);
+    const dt = Math.max(1, e.timeStamp - d.lastT);
+    d.v = 0.8 * ((e.clientX - d.lastX) / dt) + 0.2 * d.v;
+    d.lastX = e.clientX;
+    d.lastT = e.timeStamp;
+    const width = cardRef.current?.offsetWidth ?? 340;
     const next = d.start + dx;
-    // Rubber band past the Clear button and to the right of rest.
-    setOffset(next > 0 ? next / 4 : next < -SWIPE_OPEN ? -SWIPE_OPEN + (next + SWIPE_OPEN) / 4 : next);
+    // Free to the left (a long swipe clears), a soft rubber band to the right of rest.
+    d.offset = next > 0 ? Math.sqrt(next) * 4 : Math.max(next, -width);
+    paint(d.offset, false);
+    const armed = -d.offset > width * FULL_SWIPE;
+    if (armed !== d.armed) { d.armed = armed; if (armed) hapticWarning(); else hapticLight(); }
   };
   const onPointerEnd = () => {
     const d = drag.current;
     drag.current = null;
-    setDragging(false);
-    if (d?.axis === "x") setOffset((o) => (o < -SWIPE_OPEN / 2 ? -SWIPE_OPEN : 0));
+    if (d?.axis !== "x") return;
+    const width = cardRef.current?.offsetWidth ?? 340;
+    if (d.armed || (d.v < -1.6 && -d.offset > SWIPE_OPEN)) {
+      paint(-width - 24, true);
+      window.setTimeout(clear, 220);
+      return;
+    }
+    // A flick decides by direction, a slow drag by how far it went.
+    if (d.v < -0.4) settle("open");
+    else if (d.v > 0.4) settle("shut");
+    else settle(d.offset < -SWIPE_OPEN / 2 ? "open" : "shut");
   };
   // A swipe, or a tap while Clear shows, shouldn't also open the order.
   const onClickCapture = (e: MouseEvent) => {
-    if (moved.current || offset !== 0) {
+    if (moved.current || open) {
       e.preventDefault();
       e.stopPropagation();
-      if (!moved.current) setOffset(0);
+      if (!moved.current) settle("shut");
       moved.current = false;
     }
   };
-  const menuActions = [
-    { label: "View order", Icon: Eye, run: () => { close(); router.push("/cart"); } },
-    ...(ids.length === 1 ? [{ label: `Add more from ${place}`, Icon: Plus, run: () => { close(); router.push(`/restaurant/${ids[0]}`); } }] : []),
-    { label: savedMeal ? "Saved to Meals" : "Save meal", Icon: Bookmark, run: save },
-    { label: "Finish order", Icon: Check, run: finish },
-    { label: "Clear order", Icon: Trash2, run: () => setOverlay("clear") },
-  ];
 
   return (
     <section className="native-home-reveal mt-4">
       <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Your meal</h2>
       <div className="relative">
-        <button type="button" onClick={clear} aria-hidden={offset === 0} tabIndex={offset === 0 ? -1 : 0} style={{ width: Math.max(0, -offset) + 24, opacity: offset < 0 ? 1 : 0 }} className="absolute inset-y-0 right-0 flex cursor-pointer flex-col items-center justify-center gap-1 rounded-3xl bg-error pl-6 text-[13px] font-bold text-white focus-ring">
-          <Trash2 size={20} strokeWidth={2.3} aria-hidden="true" />Clear
+        <button ref={clearRef} type="button" onClick={clear} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }} className="absolute inset-y-0 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-3xl bg-error pl-6 text-[13px] font-bold text-white focus-ring">
+          <span className="flex flex-col items-center gap-1"><Trash2 size={20} strokeWidth={2.3} aria-hidden="true" />Clear</span>
         </button>
         <article
+          ref={cardRef}
           onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerEnd} onPointerCancel={onPointerEnd} onClickCapture={onClickCapture}
-          style={{ transform: `translateX(${offset}px)`, transition: dragging ? "none" : "transform 260ms cubic-bezier(.2,.8,.2,1)", touchAction: "pan-y" }}
+          style={{ touchAction: "pan-y" }}
           className="relative flex flex-col gap-3.5 rounded-3xl border border-black/8 bg-white p-4 shadow-elev-2 dark:border-hairline dark:bg-surface-card"
         >
           <div className="flex items-center gap-2">
@@ -154,9 +186,6 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
                 ))}
               </span>
             </Link>
-            <button type="button" aria-label="More meal actions" aria-haspopup="dialog" onClick={() => setOverlay("menu")} className="-mr-1.5 flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-500 active:bg-slate-100 dark:text-slate-400 dark:active:bg-surface-hover focus-ring">
-              <Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" />
-            </button>
           </div>
           <Link href="/cart" aria-label="View order" className="flex flex-col gap-3.5 active:opacity-80 focus-ring">
             <MacroTotal values={totals} coverage={coverage.coverage} />
@@ -169,23 +198,6 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
           </div>
         </article>
       </div>
-      {overlay === "menu" ? (
-        <SavedSheet titleId="home-meal-menu-title" onClose={close}>
-          <div className="min-h-0 overflow-y-auto px-5 pb-[max(2rem,var(--safe-area-bottom))]">
-            <h2 id="home-meal-menu-title" className="py-4 font-heading text-lg font-bold leading-[25px] tracking-[-0.02em]">Your meal</h2>
-            <ul className={`overflow-hidden rounded-3xl ${card}`}>
-              {menuActions.map(({ label, Icon, run }) => (
-                <li key={label} className={row}>
-                  <button type="button" onClick={run} className={`flex h-[50px] w-full cursor-pointer items-center gap-3.5 px-[18px] text-left text-base font-medium active:bg-slate-50 dark:active:bg-surface-hover focus-ring ${label === "Clear order" ? "text-error dark:text-red-400" : ""}`}>
-                    <Icon size={20} strokeWidth={2.2} aria-hidden="true" />
-                    <span className="truncate">{label}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </SavedSheet>
-      ) : null}
       {overlay === "clear" ? <OrderClearSheet count={itemCount(items)} onClear={clear} onClose={close} /> : null}
       {overlay === "save" ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, items)]); say(`${name} saved to Meals`); }} onClose={close} />
