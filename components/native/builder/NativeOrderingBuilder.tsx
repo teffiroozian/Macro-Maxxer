@@ -2,7 +2,7 @@
 import { BackButton } from "@/components/native/kit/Surface";
 import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Bean, Check, ChevronDown, ChevronUp, Drumstick, LeafyGreen, Lock, Plus, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
+import { Bean, Check, ChevronDown, ChevronUp, Drumstick, LeafyGreen, Lock, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import { scaleMacros } from "@/components/native/item/nativeItemModel";
@@ -11,6 +11,7 @@ import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
+import { PickMark } from "@/components/native/kit/Stepper";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { card, pressable } from "@/components/native/saved/savedStyles";
@@ -408,10 +409,8 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         </span>
         {locked ? (
           <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
-        ) : on ? (
-          <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white"><Check size={15} strokeWidth={3.2} /></span>
         ) : (
-          <span aria-hidden="true" className={`flex size-7 shrink-0 items-center justify-center rounded-full ${single ? "border-2 border-slate-300" : "bg-accent-soft text-accent-strong"}`}>{single ? null : <Plus size={16} strokeWidth={3} />}</span>
+          <PickMark on={on} single={single} />
         )}
       </button>
       {onDouble ? (

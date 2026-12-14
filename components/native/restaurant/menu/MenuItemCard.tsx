@@ -1,12 +1,11 @@
 import Tabs from "@/components/native/kit/Tabs";
-import { Minus, Plus, Trash2 } from "lucide-react";
+import Stepper from "@/components/native/kit/Stepper";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
-import { addCircle, card } from "@/components/native/saved/savedStyles";
+import { card } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
-import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import { sizeChoices } from "@/lib/native/linkedSizes";
-import { getDefaultMenuItemNutrition, getProteinPer100Calories, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
@@ -36,8 +35,6 @@ function Title({ text, query }: { text: string; query?: string }) {
   return <>{text.slice(0, at)}<span className="text-accent-strong">{text.slice(at, at + query.length)}</span>{text.slice(at + query.length)}</>;
 }
 
-const step = "flex h-11 w-9 cursor-pointer items-center justify-center active:opacity-80 focus-ring";
-
 // A bundle with no default picks (Taco Bell's Drinks Party Pack) has no single total: the card shows the
 // restaurant-style range and what to pick, and + opens it to pick.
 function PickNote({ range, prompt, list }: { range: string; prompt: string; list: boolean }) {
@@ -49,25 +46,17 @@ function PickNote({ range, prompt, list }: { range: string; prompt: string; list
   );
 }
 
+// S4 stepper in the card's top right corner (Tef, 2026-12-14): a white + on the slate track,
+// growing to trash, count and a solid green + once added.
 function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: string; quantity: number; onAdd: () => void; onRemove: () => void; raised: boolean }) {
-  if (!quantity) {
-    return (
-      <button type="button" aria-label={`Add ${title}`} onClick={onAdd} className="flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
-        <span className={`size-9 ${addCircle}`}><Plus size={17} strokeWidth={2.8} aria-hidden="true" /></span>
-      </button>
-    );
-  }
   return (
-    <span className="flex h-11 items-center">
-      <span className={`flex h-9 items-center overflow-hidden rounded-full text-accent-strong ${raised ? "bg-white shadow-[0_2px_8px_rgba(15,23,42,0.18)] dark:bg-surface-hover" : "bg-accent-soft"}`}>
-        <button type="button" aria-label={quantity === 1 ? `Remove ${title}` : `One fewer ${title}`} onClick={onRemove} className={step}>{quantity === 1 ? <Trash2 size={15} strokeWidth={2.4} aria-hidden="true" /> : <Minus size={15} strokeWidth={3} aria-hidden="true" />}</button>
-        <span aria-live="polite" aria-label={`${quantity} in your order`} className="min-w-3.5 text-center text-[15px] font-bold tabular-nums">{quantity}</span>
-        <button type="button" aria-label={`One more ${title}`} onClick={onAdd} className={step}><Plus size={15} strokeWidth={3} aria-hidden="true" /></button>
-      </span>
+    <span className={`block rounded-full ${raised ? "shadow-[0_2px_8px_rgba(15,23,42,0.18)]" : ""}`}>
+      <Stepper name={title} count={quantity} onIncrement={onAdd} onDecrement={onRemove} addLabel={`Add ${title}`} />
     </span>
   );
 }
 
+// Protein Score is hidden on menu cards (Tef, 2026-12-14); it still sorts and ranks the menu.
 export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize }: MenuCardProps) {
   const sizes = onSize ? sizeChoices(item) : [];
   // Pizzas cut into slices show a slice's numbers, with the whole pizza and its cut under the name.
@@ -78,7 +67,6 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const whole = picked ? resolveMenuItemVariantNutrition(item, defaultVariant, NaN) : getDefaultMenuItemNutrition(item, NaN);
   const shown = sliceOf ? scaleNutrition(whole, 1 / sliceOf) : whole;
   const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
-  const score = Number.isFinite(whole.protein) && Number.isFinite(whole.calories) ? getProteinPer100Calories(whole.protein as number, whole.calories as number) : undefined;
   const list = layout === "list";
   const prompt = bundlePickPrompt(item);
   const range = prompt ? bundleCalorieRangeText(item) : "";
@@ -101,7 +89,6 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
     </span>
   );
   const name = <Title text={title} query={query} />;
-  const scoreLine = score === undefined ? null : <NativeProteinScorePill score={score} short={!list} className="mt-1" />;
 
   return (
     <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "flex h-full flex-col p-[9px] pb-2.5"}`}>
@@ -110,17 +97,15 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         {list ? (
           // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
           <span className="flex min-w-0 flex-1 flex-col pt-px">
-            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[88px]" : "pr-11"}`}>{name}</span>
+            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[100px]" : "pr-11"}`}>{name}</span>
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
-            {scoreLine}
             {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
-            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
+            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} size="s" className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
           </span>
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
-            {scoreLine}
             {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
             {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
           </span>
@@ -134,7 +119,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
             options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
         </>
       ) : null}
-      <span className={`absolute ${list ? "right-2 top-[7px]" : "right-3 top-[66px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
+      <span className={`absolute ${list ? "right-2.5 top-2.5" : "right-3 top-[60px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
     </article>
   );
 }
