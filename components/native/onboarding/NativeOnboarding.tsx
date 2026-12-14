@@ -144,7 +144,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
                     type="button"
                     onClick={() => toggle(r.id)}
                     aria-pressed={on}
-                    className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-[22px] border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
+                    className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-3xl border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
                   >
                     <NativeRestaurantLogo src={r.logo} size={46} />
                     <span className="line-clamp-2 text-center text-[13px] font-semibold leading-4">{r.name}</span>
@@ -195,7 +195,7 @@ function SortStep({ onDone }: { onDone: () => void }) {
                 role="radio"
                 aria-checked={on}
                 onClick={() => setSort(value)}
-                className={`flex w-full cursor-pointer items-center gap-[13px] rounded-[22px] p-4 text-left focus-ring ${on ? "border-2 border-accent-strong bg-[#f3faf6] dark:border-accent dark:bg-surface-card" : "border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline"}`}
+                className={`flex w-full cursor-pointer items-center gap-[13px] rounded-3xl p-4 text-left focus-ring ${on ? "border-2 border-accent-strong bg-[#f3faf6] dark:border-accent dark:bg-surface-card" : "border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline"}`}
               >
                 <span className={`flex size-10 shrink-0 items-center justify-center rounded-full ${on ? "bg-[#e7f3ed] text-accent-strong dark:bg-slate-800 dark:text-accent" : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"}`}>
                   <Icon size={19} strokeWidth={2.1} aria-hidden="true" />

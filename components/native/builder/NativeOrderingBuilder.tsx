@@ -387,7 +387,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   const calories = nutrition ? roundCalories(nutrition.calories) : undefined;
   return (
-    <div className={`rounded-[22px] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+    <div className={`rounded-3xl ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
       <button
         type="button"
         role={single ? "radio" : undefined}
@@ -396,7 +396,7 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         aria-disabled={locked || unavailable || undefined}
         aria-label={`${entry.option.label}${calories !== undefined ? `, ${calories} calories` : ""}${locked ? ", included" : ""}${unavailable ? ", limit reached" : ""}`}
         onClick={() => { if (!locked && !unavailable) onToggle(!on); }}
-        className={`flex w-full items-center gap-3 rounded-[22px] py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
+        className={`flex w-full items-center gap-3 rounded-3xl py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
       >
         <RestaurantItemImage src={image?.path} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
         <span className="block min-w-0 flex-1">
@@ -444,7 +444,7 @@ export function Segmented({ label, options, selected, onSelect }: { label: strin
 
 function IncludedRow({ item }: { item: MenuItem }) {
   return (
-    <div className={`flex items-center gap-3 rounded-[22px] py-2 pl-2 pr-3 ${card}`}>
+    <div className={`flex items-center gap-3 rounded-3xl py-2 pl-2 pr-3 ${card}`}>
       <RestaurantItemImage src={item.image} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{item.name}</span>
@@ -561,7 +561,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
 
 function ChoiceCard({ on, onSelect, label, children }: { on: boolean; onSelect: () => void; label: string; children: ReactNode }) {
   return (
-    <button type="button" role="radio" aria-checked={on} onClick={onSelect} className={`relative flex h-[104px] w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-[20px] bg-white focus-ring dark:bg-surface-card ${pressable} ${on ? "border border-transparent shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : card}`}>
+    <button type="button" role="radio" aria-checked={on} onClick={onSelect} className={`relative flex h-[104px] w-full cursor-pointer flex-col items-center justify-center gap-2 rounded-3xl bg-white focus-ring dark:bg-surface-card ${pressable} ${on ? "border border-transparent shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : card}`}>
       {on ? <span className="absolute right-2 top-2 flex size-[22px] items-center justify-center rounded-full bg-accent-strong text-white"><Check size={13} strokeWidth={3.4} aria-hidden="true" /></span> : null}
       {children}
       <span className="font-heading text-sm font-bold tracking-[-0.02em]">{label}</span>

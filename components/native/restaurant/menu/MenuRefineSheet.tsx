@@ -98,8 +98,8 @@ export function SearchFiltersSheet({ items, filters, matching, onFilters, onClos
 // options below a divider, so the header never blends into its content.
 function Fold({ title, Icon, summary, open, onToggle, children }: { title: string; Icon: LucideIcon; summary: string; open: boolean; onToggle: () => void; last?: boolean; children: ReactNode }) {
   return (
-    <section aria-label={title} className="mb-2.5 rounded-[22px] bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
-      <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-[22px] px-3.5 text-left focus-ring">
+    <section aria-label={title} className="mb-2.5 rounded-3xl bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
+      <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-3xl px-3.5 text-left focus-ring">
         <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent-strong" aria-hidden="true"><Icon size={18} strokeWidth={2.3} /></span>
         <span className="flex-1 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
         <span className="max-w-[45%] truncate text-[15px] font-semibold text-accent-strong">{summary}</span>

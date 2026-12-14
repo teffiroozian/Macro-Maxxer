@@ -79,7 +79,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
           const logo = ids.length === 1 ? restaurants.find((r) => r.id === ids[0])?.logo : undefined;
           const photos = orderPhotos(order.items);
           return (
-            <button key={order.id} type="button" onClick={() => setViewing(order)} aria-label={`View ${orderPlaceName(order.items, restaurants)} order from ${formatOrderDate(order.placedAt)}`} className="w-full cursor-pointer rounded-[22px] border border-black/8 bg-white px-3.5 pb-3.5 pt-3 text-left shadow-elev-2 active:scale-[.99] motion-reduce:active:scale-100 focus-ring dark:border-hairline dark:bg-surface-card">
+            <button key={order.id} type="button" onClick={() => setViewing(order)} aria-label={`View ${orderPlaceName(order.items, restaurants)} order from ${formatOrderDate(order.placedAt)}`} className="w-full cursor-pointer rounded-3xl border border-black/8 bg-white px-3.5 pb-3.5 pt-3 text-left shadow-elev-2 active:scale-[.99] motion-reduce:active:scale-100 focus-ring dark:border-hairline dark:bg-surface-card">
               <span className="flex h-10 items-center gap-2.5">
                 {logo ? <NativeRestaurantLogo src={logo} size={38} /> : null}
                 <span className="font-heading min-w-0 flex-1 truncate text-[18px] font-bold leading-6 tracking-[-0.02em]">{orderPlaceName(order.items, restaurants)}</span>

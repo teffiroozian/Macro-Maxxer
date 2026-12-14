@@ -16,9 +16,10 @@ export const BackButton = forwardRef<HTMLButtonElement, ButtonHTMLAttributes<HTM
   },
 );
 
-// Two card corners: 28 for big cards and panels, 20 for list cards and rows.
+// Two card corners: 28 for big cards and panels, 24 (rounded-3xl) for every
+// other card, tile and row. Pills keep half their height.
 // Pictures inside a card use 14.
-export const cardCorners = { big: "rounded-[28px]", list: "rounded-[20px]", image: "rounded-[14px]" } as const;
+export const cardCorners = { big: "rounded-[28px]", list: "rounded-3xl", image: "rounded-[14px]" } as const;
 export const cardSurface = "border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline";
 
 export function Card({ size = "list", className = "", ...props }: HTMLAttributes<HTMLDivElement> & { size?: "big" | "list" }) {

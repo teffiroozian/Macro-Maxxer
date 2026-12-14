@@ -80,7 +80,7 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
           const isSelected = entry.id === selectedId;
           return (
             <button key={entry.id} type="button" role="radio" aria-checked={isSelected} onClick={() => onSelect(entry.id)}
-              className={`relative flex min-w-0 flex-col gap-[10px] rounded-[22px] bg-white px-2 pb-3 pt-2 text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+              className={`relative flex min-w-0 flex-col gap-[10px] rounded-3xl bg-white px-2 pb-3 pt-2 text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
               <Art entry={entry} className="h-[84px] rounded-[15px] p-3" />
               <CheckBadge selected={isSelected} size={22} className="right-2 top-2" />
               <span className="line-clamp-2 px-1 font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{entry.label}</span>
