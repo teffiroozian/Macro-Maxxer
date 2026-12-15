@@ -327,7 +327,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
                   const title = rowTitle(row, variantsShown);
                   const match = inCart(row);
                   return (
-                    <li key={rowKey(row)} className="min-w-0">
+                    <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                       <MenuItemCard
                         item={row} title={title} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
                         onOpen={() => openItem(row)} onAdd={() => addOne(row)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}

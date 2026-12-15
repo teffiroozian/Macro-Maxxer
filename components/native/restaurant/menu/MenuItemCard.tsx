@@ -116,7 +116,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const name = <Title text={title} query={query} />;
 
   return (
-    <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "flex h-full flex-col p-[9px] pb-2.5"}`}>
+    <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "flex h-full w-full flex-col p-[9px] pb-2.5"}`}>
       <button type="button" onClick={onOpen} aria-label={label} className={`w-full min-w-0 cursor-pointer rounded-[18px] text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`}>
         {photo}
         {list ? (

@@ -225,7 +225,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
               const sized = variant ? { ...row, defaultVariantId: variant.id, variants: [variant] } : row;
               const match = inCart(sized);
               return (
-                <li key={rowKey(row)} className="min-w-0">
+                <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                   <MenuItemCard
                     item={full ?? row} title={title} sizeId={sizeId} onSize={full ? (id) => pickSize(group, row, id) : undefined} rank={!isDefaultOrderSort(group.sort) ? index + 1 : undefined} mode={anchored ? resolveCardDisplayMode(isDefaultOrderSort(group.sort) ? undefined : getRankState(group.sort).metric, view.filters.cardDisplayOverride) : mode} layout={layout} quantity={match?.quantity ?? 0}
                     onOpen={() => onOpen(sized)} onAdd={() => onAdd(sized, title)} onRemove={() => { if (match) onRemove(match); }}
