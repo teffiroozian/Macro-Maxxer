@@ -7,6 +7,7 @@ import type { ContentSearchResult } from "@/lib/search/searchAllContent";
 import type { SearchIndexEntry } from "@/lib/search/searchIndex";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import type { SearchResult } from "@/types/search";
+import { setPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import NativeMenuItemCard from "./search/NativeMenuItemCard";
 import NativeNoResults from "./search/NativeNoResults";
 import NativeRestaurantRow from "./search/NativeRestaurantRow";
@@ -72,7 +73,7 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
 
   const servingCards = (list: ServingRestaurant[]) => (
     <ul className="flex flex-col gap-2.5">
-      {list.map((entry) => <NativeServingRow key={entry.restaurant.id} serving={entry} query={shownQuery} onSelect={(selected) => onSelect({ kind: "restaurant", restaurant: selected })} />)}
+      {list.map((entry) => <NativeServingRow key={entry.restaurant.id} serving={entry} query={shownQuery} onSelect={(selected) => { setPendingMenuSearch(selected.id, shownQuery); onSelect({ kind: "restaurant", restaurant: selected }); }} />)}
     </ul>
   );
   const heading = (title: string, detail?: string) => (

@@ -4,6 +4,7 @@ import { brandCoverColor } from "@/lib/native/brandColors";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
@@ -139,8 +140,10 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   }), [groupItems, config]);
 
 
-  const [searching, setSearching] = useState(false);
-  const [query, setQuery] = useState("");
+  // Opened from a search result: the menu starts on that search.
+  const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
+  const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
+  useEffect(() => clearPendingMenuSearch(), []);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const listTop = useRef<HTMLDivElement>(null);

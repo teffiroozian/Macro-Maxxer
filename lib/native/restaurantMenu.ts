@@ -4,6 +4,7 @@ import { findRestaurantImage } from "@/lib/restaurantImages";
 import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, type CategoryPreset } from "@/lib/menuSections/categoryPresets";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
+import { matchesOrderedTerms } from "@/lib/search/matchText";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
 import { isCateringCategory, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
@@ -125,7 +126,14 @@ export function searchRows(menu: RestaurantMenu, query: string): MenuItem[] {
   if (!terms.length) return [];
   const rows = run(selectRankingItems(run(menu.official, {}), SORT_OPTION_VALUES.DEFAULT_ORDER, { ...NATIVE_VARIANT_DEFAULTS }, menu.sizePreference), {}, terms);
   const first = query.trim().toLowerCase();
-  const place = (item: MenuItem) => { const at = item.name.toLowerCase().indexOf(first); return at < 0 ? Infinity : at; };
+  // Names holding the typed text come first, then names holding every term in order ("egg b" finds
+  // "Egg & Cheese Biscuit"), the way the all-restaurants search counts matches; looser matches follow.
+  const place = (item: MenuItem) => {
+    const name = item.name.toLowerCase();
+    const at = name.indexOf(first);
+    if (at >= 0) return at;
+    return matchesOrderedTerms(name, terms) ? 1000 + name.indexOf(terms[0]) : Infinity;
+  };
   return rows.map((item, index) => ({ item, index, at: place(item) })).sort((a, b) => (a.at === b.at ? a.index - b.index : a.at - b.at)).map((entry) => entry.item);
 }
 

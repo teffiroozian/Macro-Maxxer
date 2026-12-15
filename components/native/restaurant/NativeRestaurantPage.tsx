@@ -6,6 +6,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import { flushSync } from "react-dom";
 import { X } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
@@ -103,8 +104,10 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const setViewState = (next: RestaurantMenuView) => setViews((current) => ({ ...current, [showing]: next }));
   const [layout, setLayout] = useState<MenuLayout>("list");
   const [sheet, setSheet] = useState<"refine" | null>(null);
-  const [searching, setSearching] = useState(false);
-  const [query, setQuery] = useState("");
+  // Opened from a search result: the menu starts on that search.
+  const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
+  const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
+  useEffect(() => clearPendingMenuSearch(), []);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const menuTop = useRef<HTMLDivElement>(null);
