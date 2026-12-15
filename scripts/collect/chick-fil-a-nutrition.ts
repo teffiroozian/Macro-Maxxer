@@ -1,9 +1,13 @@
 import { mkdir, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
+// --out <dir> writes the capture somewhere else (the config import engine uses
+// data/restaurants/staging/chick-fil-a/evidence); default is the August raw/ folder.
+const OUT_ARG = process.argv.indexOf("--out");
+const OUT_DIR = OUT_ARG >= 0 ? process.argv[OUT_ARG + 1] : "data/restaurants/chick-fil-a/raw";
 const SOURCE_URL = "https://www.chick-fil-a.com/nutrition-allergens";
-const OUTPUT_PATH = resolve("data/restaurants/chick-fil-a/raw/nutrition.csv");
-const SOURCE_METADATA_PATH = resolve("data/restaurants/chick-fil-a/raw/source.json");
+const OUTPUT_PATH = resolve(OUT_DIR, "nutrition.csv");
+const SOURCE_METADATA_PATH = resolve(OUT_DIR, "source.json");
 const INTERACTIVITY_STATE_ID =
   "wp-script-module-data-@wordpress/interactivity";
 

@@ -79,7 +79,7 @@ test("structured combo export uses catalog ids for the parent, entree, side, and
   const cartItem = {
     id: "combo-export-test",
     restaurantId: "chickfila",
-    itemId: "cfa-group-100100",
+    itemId: "cfa-group-100109",
     name: "Stale combo display name",
     image: "",
     quantity: 1,
@@ -89,13 +89,13 @@ test("structured combo export uses catalog ids for the parent, entree, side, and
     customizations: [
       { action: "add", kind: "combo", comboRole: "meal" },
       { action: "add", kind: "combo", comboRole: "side", itemId: "cfa-item-1000225" },
-      { action: "add", kind: "combo", comboRole: "drink", itemId: "cfa-item-1009674" },
+      { action: "add", kind: "combo", comboRole: "drink", itemId: "cfa-item-1002071" },
       { action: "add", kind: "ingredient", ingredientLabel: "Honey Roasted BBQ Sauce" },
     ],
   };
 
   const [summary] = buildCartItemExportSummary(cartItem);
-  assert.equal(summary.label, "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal");
+  assert.equal(summary.label, "Chick-fil-A® Chicken Biscuit Meal");
   assert.equal(formatCartItemName(cartItem), summary.label);
   assert.equal(summary.components[0].role, "Entrée");
   assert.notEqual(summary.components[0].label, cartItem.name);
