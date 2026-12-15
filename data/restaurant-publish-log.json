@@ -183,6 +183,18 @@
           "items": 158
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T18:12:35.412Z",
+      "restaurants": [
+        {
+          "id": "bk",
+          "reviewSha256": "bedc18dde267c95ccc08990342245e38ab37f7a620692ee7a6a5d9a27009777a",
+          "menuSha256": "c5876a2b12b50aff4bc605c3b64122247912db1e9a272e2be9d3283b0d4ef361",
+          "items": 137
+        }
+      ]
     }
   ]
 }
