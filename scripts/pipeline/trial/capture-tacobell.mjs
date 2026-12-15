@@ -91,7 +91,7 @@ save("nutrition-browser-rows.json", { url: NIX_MENU, linkedFrom: `${ORIGIN}/nutr
 const opt = (o) => o && o.name ? [o.name, o.code, o.calories, o.accurateCalorie, o.foodType,
   (o.variantOptions ?? []).map(v => [v.modifierType, v.code, v.calories, v.accurateCalorie, v.groupDefaultItem ? 1 : 0]),
   o.isHasDefaultItem ? 1 : 0, o.defaultProtein ? 1 : 0] : [null, null, null, null, null, [], 0, 0];
-const variantOpt = (v) => [v.name, v.code, v.calories, v.accurateCalorie, v.nutritionInfo?.url ?? null, v.drinkSize ?? null];
+const variantOpt = (v) => [v.name, v.code, v.calories, v.accurateCalorie, v.nutritionInfo?.url ?? null, v.drinkSize ?? null, v.groupDefaultItem ? 1 : 0];
 const options = (co) => Object.fromEntries(Object.entries(co ?? {}).map(([k, v]) => [k, k === "variantOptions" ? (v ?? []).map(variantOpt)
   : Array.isArray(v) ? v.map(opt) : v && typeof v === "object" ? { name: v.name, code: v.code, calories: v.calories, acc: v.accurateCalorie } : v]));
 const groupDefault = (g) => g.defaultVariantProduct ?? g.defaultBaseProduct ?? null;
@@ -137,7 +137,7 @@ for (const href of cats.keys()) {
   const sizeLabels = [];
   for (const v of p.customizationOptions?.variantOptions ?? []) if (v.drinkSize && v.nutritionInfo?.url) {
     const l = await label(v.nutritionInfo.url).catch(() => null);
-    if (l) sizeLabels.push({ size: v.drinkSize, code: v.code, name: v.name, calories: v.calories, label: l });
+    if (l) sizeLabels.push({ size: v.drinkSize, code: v.code, name: v.name, calories: v.calories, isDefault: Boolean(v.groupDefaultItem), label: l });
   }
   itemPages.push({ url: href, name: p.name, code: p.code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
     retrievedAt: at, nutritionLabel: ownLabel, ...(sizeLabels.length ? { sizeLabels } : {}), parts });
@@ -168,7 +168,7 @@ for (const [code, { name, parent }] of partCodes) {
 }
 save("item-options.json", { source: ORIGIN, store: STORE, capturedAt: now(),
   method: "public item pages: each page's own embedded data (__NEXT_DATA__ product.customizationOptions and productGroups), plain fetch",
-  note: "Option arrays: [name, code, calories, accurateCalorie, foodType, modifiers[[type, code, calories, accurateCalorie, groupDefault]], isHasDefaultItem, defaultProtein]. variantOptions: [name, code, calories, accurateCalorie, nutritionixLabel, drinkSize]. pg: [title, groupID, defaultQty, min, max, drinkSwap, sauceSwap, defaultBase, defaultVariant, swaps[[code,name,calories,accurate,foodType]]]",
+  note: "Option arrays: [name, code, calories, accurateCalorie, foodType, modifiers[[type, code, calories, accurateCalorie, groupDefault]], isHasDefaultItem, defaultProtein]. variantOptions: [name, code, calories, accurateCalorie, nutritionixLabel, drinkSize, isPageDefault]. pg: [title, groupID, defaultQty, min, max, drinkSwap, sauceSwap, defaultBase, defaultVariant, swaps[[code,name,calories,accurate,foodType]]]",
   products: itemOptions });
 save("combo-groups.json", { source: ORIGIN, store: STORE, capturedAt: now(),
   method: "item page __NEXT_DATA__ product.productGroups with each swap option and its sizes (plain fetch)",

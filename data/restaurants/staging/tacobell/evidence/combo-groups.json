@@ -1,7 +1,7 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "capturedAt": "2026-12-15T17:10:17.132Z",
+ "capturedAt": "2026-12-15T17:18:23.727Z",
  "method": "item page __NEXT_DATA__ product.productGroups with each swap option and its sizes (plain fetch)",
  "note": "swaps: [code, name, calories, accurateCalorie, sizes[[name, code, calories, accurate, drinkSize, isComboDefault]]]",
  "pages": {

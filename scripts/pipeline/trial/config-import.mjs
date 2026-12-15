@@ -8,7 +8,8 @@ const id = process.argv[2];
 const dir = resolve("data/restaurants/staging", id);
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (p) => JSON.parse(readFileSync(resolve(dir, p), "utf8"));
-const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
   .replace(/[®™]/g, "").replace(/\(v\)/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 const tokens = (s) => norm(s).split(" ").filter(t => t && !["and", "the", "with"].includes(t))
@@ -117,7 +118,14 @@ for (const c of catalog.values()) {
       : `calorie_mismatch: menu says ${c.calories}, panel says ${[...new Set(candidates.map(p => p.nutrition.calories))].join("/")}`);
     item.candidates = candidates.map(p => p.raw); continue;
   }
-  const chosen = distinct[0];
+  let chosen = distinct[0];
+  // Drinks: the card shows whichever cup is on offer at that hour (Happier Hour cards show another size), so the
+  // default cup is the one the item page marks as its default, when the table has that size at that page's calories.
+  const pageDefault = (sizesByUrl.get(c.url) ?? []).find(v => v[5] && v[6]);
+  if (pageDefault && Number(pageDefault[2]) !== chosen.nutrition.calories) {
+    const alt = candidates.filter(p => core(p) && p.base === chosen.base && p.variant === chosen.variant && p.nutrition.calories === Number(pageDefault[2]));
+    if (alt.length && alt.every(p => same(p, alt[0]))) { chosen = alt[0]; how += `; default cup from the item page (${pageDefault[5]})`; }
+  }
   item.level1 = { panel: chosen.raw, matchedBy: how, label: [chosen.variant, chosen.size].filter(Boolean).join(", ") || null, nutrition: chosen.nutrition };
   // L2 = the other published variants and sizes of the same product
   const family = byBase.get(norm(chosen.base)) ?? [];
@@ -160,6 +168,20 @@ function resolvePart(part, known) {
   if (distinct.length === 1) return { nutrition: distinct[0].nutrition, from: "table: " + distinct[0].raw };
   const page = labelByName.get(tokens(part.name));
   if (page && fda.calories(page.nutritionLabel.unrounded.calories) === want) return { nutrition: fromLabel(page.nutritionLabel.unrounded), from: "item-page label: " + page.name };
+  // A part Taco Bell only publishes together with its side (the table's Birria Dipping Quesadilla row includes its
+  // Red Sauce): the pair's table row minus the side's own label, calories from the part's page. Reviewed in config.
+  const d = cfg.derivedParts?.[part.name];
+  if (d && d.calories === want) {
+    const pair = (byFull.get(norm(d.panel)) ?? []).find(core);
+    const side = labelByName.get(tokens(d.minus))?.nutritionLabel?.unrounded;
+    if (pair && side) {
+      const k = { calories: "calories", totalFat: "fat", satFat: "fat", transFat: "fat", carbs: "gram", protein: "gram", fiber: "gram", sugars: "gram", sodium: "sodium", cholesterol: "cholesterol" };
+      const n = Object.fromEntries(Object.entries(k).map(([f, r]) => [f, Number.isFinite(pair.nutrition[f]) ? fda[r](Math.max(0, pair.nutrition[f] - (side[f] ?? 0))) : null]));
+      return { nutrition: { ...n, calories: want }, from: `derived: table ${pair.raw} minus ${d.minus} label` };
+    }
+  }
+  // Exactly 0 calories, unrounded (Savory Beef Broth 0.0000): nothing in it carries energy, so every macro is 0.
+  if (want === 0 && Number(part.accurateCalories) === 0) return { nutrition: { ...zero }, from: "item page: exactly 0 calories" };
   return null;
 }
 
@@ -176,10 +198,10 @@ for (const item of items) {
 
   // Rule 0: a drink whose cup sizes each carry a Nutritionix label on the page (new drinks the table doesn't list yet).
   // The size with the card's calories is the item; the other sizes are its Level 2 sizes.
-  const sized = (page.sizeLabels ?? []).map(s => ({ s, oz: cfg.bundles?.drinkSizes?.[s.size], n: fromLabel(s.label.unrounded) }))
+  const sized = (page.sizeLabels ?? []).map(s => ({ s, oz: /\((\d+)\s*(?:fl\s*)?oz\)/i.exec(s.label.labelName ?? "")?.[1] ?? cfg.bundles?.drinkSizes?.[s.size], n: fromLabel(s.label.unrounded) }))
     .filter(x => x.oz && String(x.n.calories) === String(x.s.calories));
   if (sized.length) {
-    const main = sized.find(x => x.n.calories === item.calories) ?? sized[0];
+    const main = sized.find(x => x.s.isDefault) ?? sized.find(x => x.n.calories === item.calories) ?? sized[0];
     const entry = (x) => ({ label: `${x.oz} oz`, panel: x.s.label.url, nutrition: x.n });
     item.level1 = { panel: main.s.label.url, matchedBy: "item-page size labels", label: `${main.oz} oz`, nutrition: main.n };
     item.family = []; item.sizeLevel2 = sized.filter(x => x !== main).map(entry);
@@ -663,6 +685,15 @@ if (cfg.app) {
   const baseCode = (c) => String(c ?? "").replace(/Main$/, "");
   const variantsOf = (item) => [{ label: item.level1.label ?? "Regular", n: item.level1.nutrition }, ...item.level2.map(v => ({ label: v.label, n: v.nutrition }))];
   const slotMisses = [];
+  // A bundle part that isn't a menu item in that form (the Birria Dipping Quesadilla without its Red Sauce, the
+  // Savory Beef Broth that comes with it) but whose nutrition resolves: a hidden record the bundle slot points at.
+  const hiddenParts = new Map();
+  function hiddenPart(name, calories, found) {
+    if (!found?.nutrition || completeness(found.nutrition) !== "full") return null;
+    const id = `${cfg.id}-${slug(name)}-part-${calories}`;
+    if (!hiddenParts.has(id)) hiddenParts.set(id, { name, calories, found });
+    return id;
+  }
   // One swap option -> { itemId, variantId?, calories }. The option's own calories must match exactly.
   function optionRef(swap, context) {
     const [code, name, cal, , sizes] = swap;
@@ -673,15 +704,20 @@ if (cfg.app) {
     const exact = Number.isFinite(exactRaw) && Math.abs(exactRaw - want) <= 5 ? Math.round(exactRaw * 100) / 100 : undefined;
     const url = codeToUrl.get(baseCode(code));
     const item = (url && items.find(i => i.url === url && idOf.has(i))) || byItemName.get(tokens(name));
+    const r = () => resolvePart({ name, calories: String(want), accurateCalories: swap[3], quantity: 1 }, resolvedByName());
     if (item) {
       const hit = variantsOf(item).find(v => v.n.calories === want);
       if (hit) return { itemId: idOf.get(item), ...(item.level2.length ? { variantId: variantIdOf(item, hit.label) } : {}), calories: want, exact, name };
+      const part = r() && hiddenPart(name, want, r());
+      if (part) return { itemId: part, calories: want, exact, name };
       slotMisses.push({ context, option: `${sized?.[0] ?? name} (${want} cal)`, why: `no ${item.name} size has ${want} cal` });
       return null;
     }
-    const r = resolvePart({ name, calories: String(want), quantity: 1 }, resolvedByName());
-    const viaTable = r && ref({ name, from: r.from });
+    const found = r();
+    const viaTable = found && ref({ name, from: found.from });
     if (viaTable) return { ...viaTable, calories: want, exact, name };
+    const part = found && hiddenPart(name, want, found);
+    if (part) return { itemId: part, calories: want, exact, name };
     slotMisses.push({ context, option: `${sized?.[0] ?? name} (${want} cal)`, why: "not on the app menu" });
     return null;
   }
@@ -1059,6 +1095,12 @@ if (cfg.app) {
     const linkedIds = new Set(menuItems.filter(m => m.comboConfig || m.comboConfigByVariantId).map(m => m.id));
     for (const m of menuItems) if (!linkedIds.has(m.id) && cfg.mainCategories.includes(m.category) && !m.sourceOnly)
       comboLinks.skipped.push(`${m.name}: no combo on the menu is built on it`);
+  }
+  for (const [itemId, { name, found }] of hiddenParts) {
+    menuItems.push({ id: itemId, name, image: "/logo.svg", category: "Bundles", categories: ["Bundles"], servingType: "single",
+      sourceOnly: true, nutrition: panel(found.nutrition), defaultOrder: menuItems.length,
+      source: source([], { trialKind: "bundle part" }, { method: /^derived/.test(found.from) ? "calculated" : "published", panel: found.from, matchedBy: "bundle part" }) });
+    entries.push({ id: itemId, kind: "item", keys: [`name:bundle-part/${norm(name)}/${found.nutrition.calories}`] });
   }
   // Sides that aren't menu items of their own: hidden records the add-on groups point at.
   for (const [itemId, { addOn }] of extraAddons) {

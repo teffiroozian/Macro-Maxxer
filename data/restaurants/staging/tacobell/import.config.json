@@ -74,7 +74,15 @@
   },
   "skipUrlSections": {},
   "skipUrls": {
-    "/food/deals-and-combos/birria-dipping-quesadilla-red": "Same Birria Dipping Quesadilla (23930, 500 cal) as /birria-dipping-quesadilla-1, served with Red Sauce instead of the Savory Beef Broth. Kept one card; Red Sauce is on the menu on its own (Dec 15 2026)."
+    "/food/deals-and-combos/birria-dipping-quesadilla-1": "Same Birria Dipping Quesadilla (23930) as /birria-dipping-quesadilla-red, served with Savory Beef Broth (0 cal) instead of Red Sauce. Kept the Red Sauce card: it is the one Taco Bell's nutrition table lists (520 cal, full panel) (Dec 15 2026)."
+  },
+  "derivedParts": {
+    "Birria Dipping Quesadilla": {
+      "calories": 500,
+      "panel": "Birria Dipping Quesadilla",
+      "minus": "Red Sauce",
+      "why": "Inside the Discovery Luxe Box the quesadilla comes with broth, not Red Sauce. Taco Bell publishes the quesadilla alone only as calories (page 500.67); its table row (520) is the quesadilla plus Red Sauce (500.67 + 16.99 = 517.66, the Red Sauce card's own total). Macros = table row minus Red Sauce's label (Dec 15 2026)."
+    }
   },
   "bundles": {
     "category": "Bundles",

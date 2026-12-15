@@ -1,7 +1,7 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "capturedAt": "2026-12-15T17:10:24.195Z",
+ "capturedAt": "2026-12-15T17:18:26.105Z",
  "method": "version item pages /food/specialties/<code> (Next.js page data), product.customizationOptions.proteinOptions (default protein only)",
  "note": "protein: [name, code, calories, accurateCalorie, modifiers[[type, code, calories, accurateCalorie]], defaultProtein]. Chicken (2270) and Steak (2280) carry the same modifier values on every version page captured.",
  "products": {
