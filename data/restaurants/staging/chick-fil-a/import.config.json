@@ -1,0 +1,71 @@
+{
+  "id": "chickfila",
+  "name": "Chick-fil-A",
+  "evidence": {
+    "dir": "data/restaurants/staging/chick-fil-a/evidence",
+    "previous": {
+      "dir": "data/restaurants/chick-fil-a/raw",
+      "generated": "data/restaurants/chick-fil-a/generated/restaurant.json"
+    },
+    "capture": "node scripts/pipeline/trial/capture-chick-fil-a.mjs --out data/restaurants/staging/chick-fil-a/evidence"
+  },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.chick-fil-a.com/",
+      "sourceLocator": "Chick-fil-A logo, already in the app as public/restaurants/chickfila/brand/",
+      "retrievedAt": "2026-08-24"
+    },
+    "coverColor": {
+      "hex": "#DD0031",
+      "source": "Chick-fil-A red, already used for Chick-fil-A in the app (lib/native/brandColors.ts)"
+    }
+  },
+  "app": {
+    "brand": "Chick-fil-A",
+    "nutritionPage": "https://www.chick-fil-a.com/nutrition-allergens",
+    "appFile": "data/restaurants/chick-fil-a/generated/restaurant.json",
+    "note": "The app reads Chick-fil-A from data/restaurants/chick-fil-a/generated/restaurant.json through lib/restaurantBuilders/chickfila/generatedRuntimeAdapter.ts; cart lookup, the home page picks and the restaurant list import that file directly. A re-import updates that one file (plus raw/ evidence) in the app, so every Chick-fil-A path stays on the same data. Not published via publish:restaurants."
+  },
+  "sourceRule": "Everything comes from Chick-fil-A: the ordering menu (order.api.my.chick-fil-a.com, location 04094, pickup) for what is on the menu, sizes, meals and customizations; the ordering nutrition feed for the same location as the first panel source; the chick-fil-a.com nutrition & allergens table as the fallback.",
+  "ids": "Item ids are cfa-item-<retailModifiedItemId>, groups cfa-group-<itemGroupId>, ingredients cfa-modifier-<id> and add-ons cfa-addon-<id> (Chick-fil-A's own ids), so saved meals keep working across re-imports.",
+  "reader": "Chick-fil-A moved onto the config engine by reading its captures with the reader that produced the app's data (scripts/importers/chick-fil-a.ts, buildChickFilAFromCaptures(evidenceDir)). The August verified match decisions (raw/match-analysis.json) stay the reference: every record they cover must keep its decision, and new records are matched by the same rules and listed for review. --accept-matches saves the reviewed decisions as the capture's own match-analysis.json.",
+  "customizations": "Ingredients, add-ons, sauces and dressings with their per-item nutrition contexts come from the ordering menu's modifier groups and the ordering nutrition feed, re-read on every capture. Full recipes for display (informational ingredients) are backfilled from the older hand-built menu (scripts/importers/chick-fil-a-recipes.ts).",
+  "reviewed": {
+    "shareables": {
+      "note": "Tef's Oct 6 2026 menu redesign (commit 056eed5) moved the tray counts into the Family Style Meals (shareables) section by hand in the generated file. Kept here so a re-import keeps them there.",
+      "items": [
+        "cfa-item-1008141",
+        "cfa-item-1006616",
+        "cfa-item-1007846",
+        "cfa-item-1009275"
+      ],
+      "variantServingType": {
+        "cfa-item-1006616": "shareable",
+        "cfa-item-1007846": "shareable"
+      }
+    },
+    "nutritionOverrides": [
+      {
+        "ids": [
+          "cfa-modifier-1007280",
+          "cfa-item-1000083",
+          "cfa-group-100185"
+        ],
+        "orderingTag": "BISCUIT_ALACARTE",
+        "table": "Buttery Biscuit 350 cal / 53 g carbs / 16 g sugar",
+        "approved": "Tef, 2026-12-15",
+        "note": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
+      },
+      {
+        "ids": [
+          "cfa-modifier-1007279",
+          "cfa-item-1004563"
+        ],
+        "orderingTag": "ENGLISH_MUFFIN_ALACARTE",
+        "table": "English Muffin 200 cal / 43 g carbs / 13 g sugar",
+        "approved": "Tef, 2026-12-15",
+        "note": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
+      }
+    ]
+  }
+}
