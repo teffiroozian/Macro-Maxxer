@@ -195,6 +195,10 @@ const RULES: Rule[] = [
   ["herbs", /seasoning/],
   ["bun", /^bread$|focaccia/],
   ["bowl", /^no bases?$/],
+  // McDonald's breakfast parts.
+  ["french-toast", /hotcakes?|griddle cakes?|mcgriddles? cakes?/],
+  ["bowl", /oatmeal/],
+  ["creamer", /^light cream$/],
 ];
 
 export function normalizeFoodName(name: string): string {

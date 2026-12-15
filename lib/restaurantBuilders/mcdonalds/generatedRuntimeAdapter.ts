@@ -58,7 +58,7 @@ function hasCategory(item: MenuItem, value: string): boolean {
   return item.categories.some((category) => category.toLocaleLowerCase("en-US") === normalized);
 }
 
-const MARKETING_PREFIX_PATTERN = /^(?:(?:limited time only|now crispier|new)\s+)+/i;
+const MARKETING_PREFIX_PATTERN = /^(?:(?:limited time(?: only)?|now crispier|new)\s+)+/i;
 const LEADING_VARIANT_VALUE_PATTERN = /^(?:\d+\s*(?:piece|pc)|extra small|small|medium|large|kids)\s+/i;
 
 export function normalizeMcDonaldsPresentationName(item: MenuItem): string {
