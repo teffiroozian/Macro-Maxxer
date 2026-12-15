@@ -32,7 +32,7 @@ test("tag memberships generate full, partial and unchecked states without broade
   assert.equal(only.categoryTags, undefined);
   assert.equal(only.categoryExclusions, undefined);
   assert.equal(getMenuCategoryFacets({ ...context, filters: only }).states.get("protein drinks"), "all");
-  assert.equal(getMenuResultCounts({ ...context, filters: selectCategoryPreset(filters, matcha) }).matching, 20);
+  assert.equal(getMenuResultCounts({ ...context, filters: selectCategoryPreset(filters, matcha) }).matching, 22);
 });
 
 test("coffee uses source drink family before temperature and retains one primary category", () => {
@@ -56,7 +56,7 @@ test("coffee facets, result counts and size preferences agree across the new cat
     const input = { ...context, menuSizePreference: size };
     const facets = getMenuCategoryFacets(input);
     const counts = categories.map((category) => facets.counts.get(category));
-    assert.deepEqual(counts, size === "all-sizes" ? [14, 50, 136] : [7, 15, 54]);
+    assert.deepEqual(counts, size === "all-sizes" ? [16, 50, 188] : [8, 15, 69]); // Dec 14 menu: +Half-Caff Pike Place, +15 holiday espresso drinks
     for (const category of categories) {
       const result = getMenuResultCounts({ ...input, filters: { categories: [category] } });
       assert.equal(result.matching, facets.counts.get(category));

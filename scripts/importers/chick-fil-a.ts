@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
@@ -18,15 +19,13 @@ import { writeAtomically } from "../lib/write-atomically";
 import { VERIFIED_NUTRITION_MAPPINGS } from "./chick-fil-a-nutrition-mappings";
 import { backfillRecipeIngredients } from "./chick-fil-a-recipes";
 
-const MENU_PATH = resolve("data/restaurants/chick-fil-a/raw/menu.json");
-const NUTRITION_PATH = resolve("data/restaurants/chick-fil-a/raw/nutrition.csv");
-const ORDERING_NUTRITION_PATH = resolve(
-  "data/restaurants/chick-fil-a/raw/ordering-nutrition.json",
-);
-const ORDERING_NUTRITION_SOURCE_PATH = resolve(
-  "data/restaurants/chick-fil-a/raw/ordering-nutrition-source.json",
-);
-const ANALYSIS_PATH = resolve("data/restaurants/chick-fil-a/raw/match-analysis.json");
+// The reader takes any capture folder in the raw/ shape (menu.json, nutrition.csv,
+// ordering-nutrition.json, ordering-nutrition-source.json). raw/ is the August capture the
+// app was built from; the config import engine (scripts/pipeline/trial/chick-fil-a-import.ts)
+// passes a fresh capture folder.
+const RAW_DIR = "data/restaurants/chick-fil-a/raw";
+const ANALYSIS_FILE = "match-analysis.json";
+const GROUP_IDS_FILE = "group-ids.json";
 const OUTPUT_PATH = resolve("data/restaurants/chick-fil-a/generated/restaurant.json");
 const UNRESOLVED_PATH = resolve("data/restaurants/chick-fil-a/generated/unresolved.json");
 
@@ -46,6 +45,7 @@ interface RawMenuEntry {
   dotComVisible?: RawValue;
   isSellable?: RawValue;
   disabled?: RawValue;
+  isEdible?: RawValue;
   status?: RawValue;
   modifierType?: RawValue;
   modifierTypeGrouping?: RawValue;
@@ -939,6 +939,223 @@ function validateAgainstAnalysis(
   }
 }
 
+// ---- Stable item-group ids across Chick-fil-A menu versions.
+// group-ids.json maps Chick-fil-A's itemGroupId in that capture to the id the app uses.
+// A capture without one (August) uses Chick-fil-A's own numbers.
+type GroupIdMap = Record<string, string>;
+
+function readGroupIdMap(path: string): GroupIdMap {
+  return existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as { groups: GroupIdMap }).groups : {};
+}
+
+function groupProfiles(menu: RawMenu) {
+  const names = new Map<string, Set<string>>();
+  const containers = new Map<string, Set<string>>();
+  const add = (map: Map<string, Set<string>>, id: string, value: string) => {
+    if (!map.has(id)) map.set(id, new Set());
+    map.get(id)!.add(value);
+  };
+  const idOf = (entry: RawMenuEntry) => (entry.itemGroupId === undefined ? undefined : String(entry.itemGroupId));
+  for (const category of menu.categories) for (const entry of category.items ?? []) {
+    const id = idOf(entry);
+    if (!id) continue;
+    if (stringValue(entry.name)) add(names, id, normalizeName(stringValue(entry.name)!));
+    add(containers, id, `category:${stringValue(category.name) ?? ""}`);
+  }
+  for (const group of menu.itemGroups) for (const entry of group.items ?? []) {
+    const id = idOf(entry);
+    if (id && stringValue(entry.name)) add(names, id, normalizeName(stringValue(entry.name)!));
+  }
+  // A group's place: the categories that list it and the names of the groups it sits in.
+  for (const group of menu.itemGroups) for (const entry of group.items ?? []) {
+    const id = idOf(entry);
+    if (id) add(containers, id, `in:${[...(names.get(String(group.itemGroupId)) ?? [])].sort().join("|")}`);
+  }
+  return menu.itemGroups.map((group) => {
+    const id = String(group.itemGroupId);
+    const memberIds = (group.items ?? []).map((e) => stringValue(e.retailModifiedItemId) ?? `group:${normalizeName(stringValue(e.name) ?? "")}`).sort();
+    return {
+      id,
+      memberIds,
+      members: memberIds.join("|"),
+      names: [...(names.get(id) ?? [])].sort().join("|"),
+      place: [...(containers.get(id) ?? [])].sort().join("|"),
+      firstPlace: [...(containers.get(id) ?? [])][0] ?? "",
+    };
+  });
+}
+
+export async function stableGroupIds(menu: RawMenu, previousDir: string): Promise<GroupIdMap> {
+  const previous = JSON.parse(await readFile(resolve(previousDir, "menu.json"), "utf8")) as RawMenu;
+  const previousMap = readGroupIdMap(resolve(previousDir, GROUP_IDS_FILE));
+  const before = groupProfiles(previous).map((p) => ({ ...p, stable: previousMap[p.id] ?? p.id }));
+  const usedBefore = new Set(before.map((p) => p.stable));
+  const now = groupProfiles(menu);
+  const map: GroupIdMap = {};
+  const taken = new Set<string>();
+  type Profile = (typeof now)[number];
+  // Match in rounds from strict to loose; a pair is taken only when it is the one candidate both ways.
+  const rounds: Array<(p: Profile) => string> = [
+    (p) => `${p.names}#${p.members}#${p.place}`,
+    (p) => `${p.names}#${p.members}`,
+    (p) => `${p.names}#${p.place}`,
+    (p) => `${p.members}#${p.place}`,
+    (p) => p.members,
+    (p) => p.names,
+  ];
+  // Groups that repeat with the same key (one drink list per meal) are paired in menu order.
+  for (const key of rounds) {
+    const byKey = <T extends Profile>(xs: T[]) => {
+      const out = new Map<string, T[]>();
+      for (const x of xs) {
+        const k = key(x);
+        if (!k.replace(/[#|]/g, "")) continue;
+        if (!out.has(k)) out.set(k, []);
+        out.get(k)!.push(x);
+      }
+      return out;
+    };
+    const open = byKey(now.filter((p) => !map[p.id]));
+    const left = byKey(before.filter((b) => !taken.has(b.stable)));
+    for (const [k, ps] of open) {
+      const bs = left.get(k) ?? [];
+      if (bs.length !== ps.length) continue;
+      ps.forEach((p, i) => {
+        map[p.id] = bs[i].stable;
+        taken.add(bs[i].stable);
+      });
+    }
+  }
+  // Fuzzy last round for what is left: a renamed list ("Iced Coffee" -> "Iced Coffees") or one
+  // that moved section, with mostly the same members (a seasonal flavor swapped). Best member
+  // overlap plus place overlap wins, only when that best is a single group.
+  const overlap = (x: string[], y: string[]) => x.filter((v) => y.includes(v)).length / (new Set([...x, ...y]).size || 1);
+  const related = (x: string, y: string) => Boolean(x && y) && (x.startsWith(y) || y.startsWith(x));
+  // Best pairs first across all that is left, so a meal's drink list can't take the id of the
+  // section list it resembles less.
+  const pairs = now
+    .filter((p) => !map[p.id])
+    .flatMap((p) => before
+      .filter((b) => !taken.has(b.stable) && related(b.names, p.names))
+      .map((b) => ({ p, b, members: overlap(p.memberIds, b.memberIds), place: overlap(p.place.split("|"), b.place.split("|")) }))
+      .filter((x) => x.members >= 0.5)
+      // Chick-fil-A now lists one group in two sections where it had a group per section: the
+      // section it is listed in first decides which of the old ids it keeps.
+      .map((x) => ({ ...x, score: x.members + x.place + (x.b.firstPlace === x.p.firstPlace ? 0.5 : 0) })))
+    .sort((x, y) => y.score - x.score);
+  for (const pair of pairs) {
+    if (map[pair.p.id] || taken.has(pair.b.stable)) continue;
+    const rivals = pairs.filter((x) => x !== pair && x.score === pair.score && !map[x.p.id] && !taken.has(x.b.stable) && (x.p === pair.p || x.b === pair.b));
+    if (rivals.length) continue;
+    map[pair.p.id] = pair.b.stable;
+    taken.add(pair.b.stable);
+  }
+  // New groups keep Chick-fil-A's number unless it belonged to another group before.
+  for (const p of now) {
+    if (map[p.id]) continue;
+    let id = p.id;
+    for (let n = 2; usedBefore.has(id) || taken.has(id); n += 1) id = `${p.id}r${n}`;
+    map[p.id] = id;
+    taken.add(id);
+  }
+  return map;
+}
+
+function applyGroupIds(menu: RawMenu, map: GroupIdMap): void {
+  const fix = (entry: { itemGroupId?: unknown }) => {
+    if (entry.itemGroupId === undefined) return;
+    const stable = map[String(entry.itemGroupId)];
+    if (stable !== undefined && stable !== String(entry.itemGroupId)) entry.itemGroupId = /^\d+$/.test(stable) ? Number(stable) : stable;
+  };
+  for (const category of menu.categories) for (const entry of category.items ?? []) fix(entry);
+  for (const group of menu.itemGroups) {
+    fix(group);
+    for (const entry of group.items ?? []) fix(entry);
+  }
+}
+
+// Re-import mode: the verified August decisions stay the reference. A record that both
+// captures have must be matched exactly as before (same status family, same nutrition rows);
+// a change is drift and is reported for manual review. Records new since the baseline get the
+// matcher's own decision, written in the analysis format so it can be saved as the new
+// verified match-analysis.json once reviewed.
+function analysisStatusFor(match: MatchResult): AnalysisRecord["status"] {
+  if (match.status === "multiple_identical_official_matches" || match.status === "variant_container") return "ambiguous";
+  if (match.status === "variant_rule_match" && match.rule === "verified_variant_source_identity") return "ambiguous";
+  return match.status;
+}
+
+function recordTypeFor(record: LogicalRecord): string {
+  const itemTypes = sourceValues(record, "itemType");
+  if (itemTypes.some((t) => t.startsWith("BEVERAGES"))) return "beverages";
+  if (itemTypes.includes("INGREDIENTS")) return "ingredients";
+  if (itemTypes.some((t) => t.startsWith("SIDES"))) return "sides";
+  if (itemTypes.some((t) => ["SAUCES", "DRESSINGS", "CONDIMENTS"].includes(t))) return "sauces_modifiers";
+  if ([...record.categories].some((c) => /sauce|dressing/i.test(c))) return "sauces_modifiers";
+  return "main_menu";
+}
+
+function reviewAgainstBaseline(
+  records: LogicalRecord[],
+  matches: Map<string, MatchResult>,
+  baseline: MatchAnalysis,
+  nutritionRowCount: number,
+) {
+  const baselineById = new Map(baseline.records.map((record) => [record.menuRecordId, record]));
+  const currentIds = new Set(records.map((record) => record.menuRecordId));
+  const added: Array<{ menuRecordId: string; names: string[]; recordType: string; status: MatchStatus; rule: string | null; nutritionRows: string[] }> = [];
+  const drift: Array<{ menuRecordId: string; names: string[]; before: string; now: string }> = [];
+  const analysisRecords: AnalysisRecord[] = [];
+  for (const record of records) {
+    const match = matches.get(record.menuRecordId);
+    if (!match) throw new Error(`No match result for ${record.menuRecordId}.`);
+    const rowIds = match.rows.map((row) => row.source_id).sort();
+    const previous = baselineById.get(record.menuRecordId);
+    const status = analysisStatusFor(match);
+    const computed: AnalysisRecord & Record<string, unknown> = {
+      menuRecordId: record.menuRecordId,
+      recordType: previous?.recordType ?? recordTypeFor(record),
+      itemClass: record.itemClass,
+      names: namesFor(record),
+      status,
+      rule: match.rule,
+      reason: match.reason,
+      nutritionMatches: rowIds.map((source_id) => ({ source_id })),
+    };
+    if (!previous) {
+      added.push({ menuRecordId: record.menuRecordId, names: namesFor(record), recordType: computed.recordType, status: match.status, rule: match.rule, nutritionRows: rowIds });
+      analysisRecords.push(computed);
+      continue;
+    }
+    const previousIds = previous.nutritionMatches.map((row) => String(row.source_id)).sort();
+    const sameIds = status === "ambiguous" && match.rule === "verified_variant_source_identity"
+      ? rowIds.length === 1 && previousIds.includes(rowIds[0])
+      : JSON.stringify(previousIds) === JSON.stringify(rowIds);
+    if (previous.status !== status || !sameIds) {
+      drift.push({ menuRecordId: record.menuRecordId, names: namesFor(record), before: `${previous.status} [${previousIds.join(", ")}]`, now: `${match.status} [${rowIds.join(", ")}]` });
+      analysisRecords.push(computed);
+    } else {
+      analysisRecords.push(previous);
+    }
+  }
+  const removed = baseline.records
+    .filter((record) => !currentIds.has(record.menuRecordId))
+    .map((record) => ({ menuRecordId: record.menuRecordId, names: (record as AnalysisRecord & { names?: string[] }).names ?? [], recordType: record.recordType }));
+  const statuses = ["exact_match", "normalized_match", "variant_rule_match", "ambiguous", "no_match"] as const;
+  const classification = Object.fromEntries(statuses.map((status) => [status, { count: analysisRecords.filter((r) => r.status === status).length }]));
+  return {
+    added,
+    removed,
+    drift,
+    analysis: {
+      ...baseline,
+      generated: new Date().toISOString(),
+      totals: { ...baseline.totals, nutritionRows: nutritionRowCount, relevantLogicalMenuRecords: analysisRecords.length, classification: { ...baseline.totals.classification, ...classification, total: analysisRecords.length } },
+      records: analysisRecords,
+    } as MatchAnalysis,
+  };
+}
+
 function primaryOccurrence(record: LogicalRecord): Occurrence {
   const occurrence = record.occurrences[0];
   if (!occurrence) throw new Error(`${record.menuRecordId} has no occurrence.`);
@@ -1587,7 +1804,18 @@ function buildSourceTrace(
   };
 }
 
-async function main(): Promise<void> {
+export async function buildChickFilAFromCaptures(
+  evidenceDir: string = RAW_DIR,
+  options: { baselineAnalysisPath?: string; previousEvidenceDir?: string } = {},
+) {
+  const evidence = (file: string) => resolve(evidenceDir, file);
+  // A capture that carries its own verified match-analysis.json is checked strictly against it.
+  // A fresh capture has none yet: the August decisions are the baseline, every record they
+  // cover must keep its decision, and records new since then come back in matchReview.
+  const strict = existsSync(evidence(ANALYSIS_FILE));
+  const analysisPath = strict
+    ? evidence(ANALYSIS_FILE)
+    : resolve(options.baselineAnalysisPath ?? resolve(RAW_DIR, ANALYSIS_FILE));
   const [
     menuText,
     nutritionText,
@@ -1595,20 +1823,27 @@ async function main(): Promise<void> {
     orderingNutritionSourceText,
     analysisText,
   ] = await Promise.all([
-    readFile(MENU_PATH, "utf8"),
-    readFile(NUTRITION_PATH, "utf8"),
-    readFile(ORDERING_NUTRITION_PATH, "utf8"),
-    readFile(ORDERING_NUTRITION_SOURCE_PATH, "utf8"),
-    readFile(ANALYSIS_PATH, "utf8"),
+    readFile(evidence("menu.json"), "utf8"),
+    readFile(evidence("nutrition.csv"), "utf8"),
+    readFile(evidence("ordering-nutrition.json"), "utf8"),
+    readFile(evidence("ordering-nutrition-source.json"), "utf8"),
+    readFile(analysisPath, "utf8"),
   ]);
   const menu = JSON.parse(menuText) as RawMenu;
+  // Chick-fil-A renumbers item groups between menu versions and reuses old numbers for other
+  // items (Dec 2026: 100357 went from Nuggets to Iced Coffees). Group ids must stay stable for
+  // saved meals and home-page picks, so every group is put back on the id it had last time.
+  const groupIds = strict
+    ? readGroupIdMap(evidence(GROUP_IDS_FILE))
+    : await stableGroupIds(menu, options.previousEvidenceDir ?? RAW_DIR);
+  applyGroupIds(menu, groupIds);
   const orderingNutrition = JSON.parse(
     orderingNutritionText,
   ) as OrderingNutritionResponse;
   const orderingNutritionSource = JSON.parse(
     orderingNutritionSourceText,
   ) as OrderingNutritionSourceMetadata;
-  const analysis = JSON.parse(analysisText) as MatchAnalysis;
+  let analysis = JSON.parse(analysisText) as MatchAnalysis;
   if (!Array.isArray(menu.categories) || !Array.isArray(menu.itemGroups)) {
     throw new Error("menu.json does not contain categories and itemGroups arrays.");
   }
@@ -1773,7 +2008,13 @@ async function main(): Promise<void> {
       ),
     ]),
   );
-  validateAgainstAnalysis(records, matches, nutritionRows, analysis);
+  const matchReview = strict
+    ? (validateAgainstAnalysis(records, matches, nutritionRows, analysis), null)
+    : reviewAgainstBaseline(records, matches, analysis, nutritionRows.length);
+  if (matchReview) {
+    // Later lookups (recordType in unresolved.json) read the analysis by record id.
+    analysis = { ...analysis, records: matchReview.analysis.records };
+  }
 
   const orderingByRetailId = new Map<string, OrderingNutritionItem[]>();
   const orderingCompositeIds = new Set<string>();
@@ -3325,6 +3566,8 @@ async function main(): Promise<void> {
       sourceItemGroupId: stringValue(group.itemGroupId),
       options: group.items.map((entry, optionIndex) => ({
         optionIndex,
+        disabled: typeof entry.disabled === "boolean" ? entry.disabled : null,
+        isEdible: typeof entry.isEdible === "boolean" ? entry.isEdible : null,
         name: stringValue(entry.name) ?? null,
         tag: stringValue(entry.tag) ?? null,
         itemClass: stringValue(entry.itemClass) ?? null,
@@ -3756,34 +3999,38 @@ async function main(): Promise<void> {
     records: [...unresolvedRecords, ...syntheticUnresolvedRecords],
   };
 
+  const summary = {
+    output: "data/restaurants/chick-fil-a/generated/restaurant.json",
+    unresolvedOutput: "data/restaurants/chick-fil-a/generated/unresolved.json",
+    logicalRecords: records.length + syntheticMealContainerCount,
+    menuItems: menuItems.length,
+    ingredients: ingredients.length,
+    nutritionRows: nutritionRows.length,
+    orderingNutritionRows: orderingNutrition.items.length,
+    matches: classification,
+    orderingSystemMatches: orderingNutritionAttached,
+    contextualOrderingSystemMatches: contextualNutritionResolved,
+    nutritionAttached: nutritionResolved,
+    unresolved: unresolvedRecords.length + syntheticUnresolvedRecords.length,
+  };
+  return { restaurantOutput, unresolvedOutput, summary, matchReview, groupIds };
+}
+
+// Legacy entry point (npm run import:chick-fil-a): reads raw/ without the reviewed choices in
+// data/restaurants/staging/chick-fil-a/import.config.json. Use scripts/pipeline/trial/chick-fil-a-import.ts
+// --evidence data/restaurants/chick-fil-a/raw for the app's dataset.
+async function main(): Promise<void> {
+  const { restaurantOutput, unresolvedOutput, summary } = await buildChickFilAFromCaptures();
   await Promise.all([
     writeAtomically(OUTPUT_PATH, `${JSON.stringify(restaurantOutput, null, 2)}\n`),
     writeAtomically(UNRESOLVED_PATH, `${JSON.stringify(unresolvedOutput, null, 2)}\n`),
   ]);
-
-  console.log(
-    JSON.stringify(
-      {
-        output: "data/restaurants/chick-fil-a/generated/restaurant.json",
-        unresolvedOutput: "data/restaurants/chick-fil-a/generated/unresolved.json",
-        logicalRecords: records.length + syntheticMealContainerCount,
-        menuItems: menuItems.length,
-        ingredients: ingredients.length,
-        nutritionRows: nutritionRows.length,
-        orderingNutritionRows: orderingNutrition.items.length,
-        matches: classification,
-        orderingSystemMatches: orderingNutritionAttached,
-        contextualOrderingSystemMatches: contextualNutritionResolved,
-        nutritionAttached: nutritionResolved,
-        unresolved: unresolvedRecords.length + syntheticUnresolvedRecords.length,
-      },
-      null,
-      2,
-    ),
-  );
+  console.log(JSON.stringify(summary, null, 2));
 }
 
-main().catch((error: unknown) => {
-  console.error(error instanceof Error ? error.message : error);
-  process.exitCode = 1;
-});
+if (process.argv[1] && resolve(process.argv[1]) === resolve("scripts/importers/chick-fil-a.ts")) {
+  main().catch((error: unknown) => {
+    console.error(error instanceof Error ? error.message : error);
+    process.exitCode = 1;
+  });
+}

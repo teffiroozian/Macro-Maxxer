@@ -99,6 +99,132 @@
           "items": 130
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-11T00:54:26.335Z",
+      "restaurants": [
+        {
+          "id": "wingstop",
+          "reviewSha256": "1d5ecc778658b6ba655a4a9d38115c85eedfe08d20fce8eb1c4e2344ebc29e32",
+          "menuSha256": "c94cba0d131611cc5214fb5de5b6a2d7610f7fbe117a248fab2d1c4eb5a8408f",
+          "items": 143
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-11T01:04:25.024Z",
+      "restaurants": [
+        {
+          "id": "wingstop",
+          "reviewSha256": "1d5ecc778658b6ba655a4a9d38115c85eedfe08d20fce8eb1c4e2344ebc29e32",
+          "menuSha256": "5d39c4a00da14c5cdbb76286bf2d7abc30df164b66c7cd3e030c850db6fa14ac",
+          "items": 143
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-11T01:23:27.077Z",
+      "restaurants": [
+        {
+          "id": "daves-hot-chicken",
+          "reviewSha256": "e7fffd4797efc8817ae42170bf964384e5f54f9e08a46461ece4ba4b13a92b13",
+          "menuSha256": "51796c77b80a08d05c88055e74b68e02e11708a94f7072d651d8a1eb1edd2ef2",
+          "items": 78
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-12T01:52:42.673Z",
+      "restaurants": [
+        {
+          "id": "mod",
+          "reviewSha256": "9935aa17e596fcf9634d2c12ed0c600a9aa9d02c70ae5b59dbbceaf05231e56a",
+          "menuSha256": "b0ea510b2a6b4bc025f1a9cbb6537300aa14131fc6930b11d3e1be6465dfcd4e",
+          "items": 53
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T01:37:16.323Z",
+      "restaurants": [
+        {
+          "id": "starbucks",
+          "reviewSha256": "c20412a178fe9b3026838b0d27048c143b5becce3be976538888388d9d24fbe4",
+          "menuSha256": "6f3befda629e3028b65f5a9b73872590d13394c18fbdf07846b839b54a30edf6",
+          "items": 291
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T02:51:20.567Z",
+      "restaurants": [
+        {
+          "id": "mcdonalds",
+          "reviewSha256": "65e8da42276c056e6f926d46e503dd7c3974bf2af34a985b65b27f221e4658c1",
+          "menuSha256": "1889bde2ae1b1f3328acb43ac572d1a4a674824c953f1a74043d9e65e8126ac9",
+          "items": 179
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T17:39:04.907Z",
+      "restaurants": [
+        {
+          "id": "tacobell",
+          "reviewSha256": "d5a848ceb3d722a609cb1a1b4ca205fd67618111c8403d944b4fb7c5d7e6cff2",
+          "menuSha256": "d75d12399a5dca157077080e8b80fce2ca2c78e329e390472289686334f18ef0",
+          "items": 158
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T18:12:35.412Z",
+      "restaurants": [
+        {
+          "id": "bk",
+          "reviewSha256": "bedc18dde267c95ccc08990342245e38ab37f7a620692ee7a6a5d9a27009777a",
+          "menuSha256": "c5876a2b12b50aff4bc605c3b64122247912db1e9a272e2be9d3283b0d4ef361",
+          "items": 137
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T19:11:34.171Z",
+      "restaurants": [
+        {
+          "id": "sweetgreen",
+          "reviewSha256": "3812de96fb31bd95838bdefddc5aba935e98e99372f4b9217721708ea45bfaa3",
+          "menuSha256": "9ad6ca79262d8284aa1c821b07b22fb0e4f65db135fde7d7ab219f9a4fc60a29",
+          "items": 103
+        },
+        {
+          "id": "wendys",
+          "reviewSha256": "8bdd88145657531d28d00d55d731da704b805b1264351006f16020a18a2d7360",
+          "menuSha256": "3b01a6ee388dec3363c1ea2cb4e75f92d41d976dc8cf82e9c23b78426f18da55",
+          "items": 143
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T22:09:14.822Z",
+      "restaurants": [
+        {
+          "id": "cava",
+          "reviewSha256": "1c18225902803c2ec02cb7e5a8ad2fd934e8ceee8bd4e6e70633ba29d6991596",
+          "menuSha256": "3e87d5bcd7e22b6aa7e1c3afd82d9227918ecead7d0bc134d3ad4db093f45c85",
+          "items": 49
+        }
+      ]
     }
   ]
 }

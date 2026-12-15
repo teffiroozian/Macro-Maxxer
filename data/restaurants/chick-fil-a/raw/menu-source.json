@@ -4,7 +4,7 @@
   "source": "https://order.api.my.chick-fil-a.com/menu/v1/3.2/04094?type=pickup",
   "locationId": "04094",
   "orderType": "pickup",
-  "retrieved": "2026-08-24",
+  "retrieved": "2026-12-14",
   "categoryCount": 11,
-  "itemGroupCount": 474
+  "itemGroupCount": 420
 }

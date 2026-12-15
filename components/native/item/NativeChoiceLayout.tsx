@@ -1,9 +1,9 @@
 "use client";
 import { useRef, useState } from "react";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import type { ItemImagePresentation, ItemVariant, MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
-import { formatDelta, formatMacro, MACRO_KEYS, subMacros, type Macros } from "./nativeItemModel";
+import { subMacros, type Macros } from "./nativeItemModel";
 import { CARD_RING, CARD_RING_SELECTED, CheckBadge, Radio, ringTransition } from "./NativeSectionCard";
 
 // One choice set for every restaurant: item options, sides and drinks all use it.
@@ -20,23 +20,10 @@ export type ChoiceEntry = {
   none?: "side" | "drink";
 };
 
-const MACRO_WORD: Record<string, string> = { calories: "calories", protein: "protein", carbs: "carbs", totalFat: "fat" };
-
-// Compact macro row: number on top, small lowercase label under it.
+// Choice cards and rows on the kit macro display (A2.1): S, with the change
+// against the current pick under each label. Narrow cards show "Cal".
 export function NativeMacroLine({ macros, delta, align = "between" }: { macros: Macros; delta?: Macros | null; align?: "between" | "start" }) {
-  return (
-    <div className={`flex ${align === "start" ? "gap-4" : "justify-between gap-1"}`} aria-hidden="true">
-      {MACRO_KEYS.map((key) => (
-        <div key={key} className="flex min-w-0 flex-col items-center gap-[3px]">
-          <span className={`font-heading text-[11.5px] font-bold leading-none tabular-nums ${macroColorTokens[key].valueClassName}`}>{formatMacro(key, macros[key])}</span>
-          <span className="text-[9.5px] leading-none text-slate-500 dark:text-slate-400">{MACRO_WORD[key]}</span>
-          {delta !== undefined ? (
-            <span className={`min-h-[10px] text-[9.5px] font-semibold leading-none tabular-nums opacity-60 ${macroColorTokens[key].valueClassName}`}>{delta ? formatDelta(key, delta[key]) : ""}</span>
-          ) : null}
-        </div>
-      ))}
-    </div>
-  );
+  return <MacroStack values={macros} delta={delta} size="s" align={align === "start" ? "start" : "spread"} compact={align === "between"} />;
 }
 
 // Faint side or drink outline under a "none" symbol, so empty choices aren't blank.
@@ -72,7 +59,7 @@ export function NativeDiffToggle({ on, onToggle }: { on: boolean; onToggle: () =
 }
 
 function Art({ entry, className }: { entry: ChoiceEntry; className: string }) {
-  if (entry.none) return <span className={`flex items-center justify-center bg-[#f1f5f9] dark:bg-surface-hover ${className}`}><NativeNoneArt kind={entry.none} /></span>;
+  if (entry.none) return <span className={`flex items-center justify-center bg-slate-100 dark:bg-surface-hover ${className}`}><NativeNoneArt kind={entry.none} /></span>;
   return <NativeImageWell src={entry.image} presentation={entry.presentation} className={className} />;
 }
 
@@ -93,7 +80,7 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
           const isSelected = entry.id === selectedId;
           return (
             <button key={entry.id} type="button" role="radio" aria-checked={isSelected} onClick={() => onSelect(entry.id)}
-              className={`relative flex min-w-0 flex-col gap-[10px] rounded-[22px] bg-white px-2 pb-3 pt-2 text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+              className={`relative flex min-w-0 flex-col gap-[10px] rounded-3xl bg-white px-2 pb-3 pt-2 text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
               <Art entry={entry} className="h-[84px] rounded-[15px] p-3" />
               <CheckBadge selected={isSelected} size={22} className="right-2 top-2" />
               <span className="line-clamp-2 px-1 font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{entry.label}</span>
@@ -131,7 +118,7 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
             <button key={entry.id} type="button" role="radio" aria-checked={isSelected} onClick={() => pick(entry.id)}
               className={`flex w-full items-center gap-3 rounded-[18px] bg-white text-left dark:bg-surface-card ${entry.none ? "min-h-[52px] px-[10px] py-2" : "min-h-16 p-[10px]"} ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
               {entry.none
-                ? <span className="flex size-10 flex-none items-center justify-center rounded-xl bg-[#f1f5f9] dark:bg-surface-hover"><NativeNoneArt kind={entry.none} size={32} /></span>
+                ? <span className="flex size-10 flex-none items-center justify-center rounded-xl bg-slate-100 dark:bg-surface-hover"><NativeNoneArt kind={entry.none} size={32} /></span>
                 : <Art entry={entry} className="size-14 flex-none rounded-xl p-1.5" />}
               {entry.none ? (
                 <span className="flex-1 font-heading text-[13px] font-bold text-slate-900 dark:text-slate-50">{entry.label}</span>

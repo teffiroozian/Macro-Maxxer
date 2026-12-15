@@ -2,7 +2,7 @@ import { orderItemNames } from "@/components/native/home/orderPresentation";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { formatOrderTime, groupOrders } from "@/lib/native/savedLibrary";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import { SavedInlineMacros } from "./SavedMacros";
+import SavedMacros from "./SavedMacros";
 import SavedPlace from "./SavedPlace";
 import { card, muted, pressable, soft } from "./savedStyles";
 
@@ -24,13 +24,13 @@ export default function SavedHistory({ orders, restaurants, onOpen }: {
             <ul className="flex min-w-0 flex-1 flex-col gap-2.5">
               {day.orders.map((order) => (
                 <li key={order.id}>
-                  <button type="button" onClick={() => onOpen(order)} className={`block w-full cursor-pointer rounded-[22px] px-3.5 py-3 text-left focus-ring ${card} ${pressable}`}>
+                  <button type="button" onClick={() => onOpen(order)} className={`block w-full cursor-pointer rounded-3xl px-3.5 py-3 text-left focus-ring ${card} ${pressable}`}>
                     <span className="flex items-center gap-2">
                       <SavedPlace items={order.items} restaurants={restaurants} size={22} className="min-w-0 flex-1 text-[15px] font-bold" />
                       <time dateTime={new Date(order.placedAt).toISOString()} className={`shrink-0 text-[13px] ${muted}`}>{formatOrderTime(order.placedAt)}</time>
                     </span>
                     <span className={`mt-[5px] block truncate text-sm leading-[18px] ${soft}`}>{orderItemNames(order.items)}</span>
-                    <SavedInlineMacros items={order.items} className="mt-1.5" />
+                    <SavedMacros items={order.items} size="s" align="start" className="mt-2" />
                   </button>
                 </li>
               ))}

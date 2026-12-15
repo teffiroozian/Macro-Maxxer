@@ -1,6 +1,7 @@
 "use client";
+import { BackButton } from "@/components/native/kit/Surface";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Check, ChevronLeft, LayoutList } from "lucide-react";
+import { Check, LayoutList } from "lucide-react";
 import ChipotleReadyMadeMenu from "@/components/native/chipotle/ChipotleReadyMadeMenu";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
@@ -113,7 +114,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
     <>
       <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
       <header className="fixed inset-x-0 top-[var(--safe-area-top)] z-[var(--z-sticky)] flex h-[52px] items-center gap-2 bg-slate-50 pl-[max(14px,var(--safe-area-left))] pr-[max(14px,var(--safe-area-right))] text-slate-900 dark:bg-app-background dark:text-slate-50">
-        <button type="button" onClick={onBack} aria-label={`Back to ${restaurantName}`} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full active:bg-slate-200/70 focus-ring"><ChevronLeft size={24} strokeWidth={2.4} className="-ml-0.5" aria-hidden="true" /></button>
+        <BackButton onClick={onBack} aria-label={`Back to ${restaurantName}`} />
         <div className="flex min-w-0 flex-1 items-center gap-[9px]">
           {restaurantLogo ? <NativeRestaurantLogo src={restaurantLogo} size={32} /> : null}
           {/* The name swaps with a quick slide as the active category changes. */}

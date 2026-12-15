@@ -42,7 +42,7 @@ function formatMacroValue(macroKey: MacroKey, value: number | string) {
   const unit = macroDisplayConfig[macroKey].unit ?? "";
 
   if (typeof value === "number") {
-    return `${formatMacroDisplayNumber(value)}${unit}`;
+    return `${formatMacroDisplayNumber(value, macroKey)}${unit}`;
   }
 
   const trimmedValue = value.trim();

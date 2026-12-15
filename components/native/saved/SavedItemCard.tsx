@@ -23,7 +23,7 @@ export default function SavedItemCard({ entry, restaurants, onOpen, onAdd }: {
           <SavedPlace items={[entry.item]} restaurants={restaurants} className={`pr-10 text-[13px] font-semibold ${soft}`} />
           <span className="mt-[5px] block truncate pr-9 text-base font-bold leading-5">{name}</span>
           <span className={`mt-0.5 block truncate text-sm leading-[18px] ${muted}`}>{customizationLine(entry.item)}</span>
-          <SavedMacros items={[entry.item]} size="sm" className="mt-2.5" />
+          <SavedMacros items={[entry.item]} size="s" className="mt-2.5" />
         </span>
       </button>
       <button type="button" aria-label={`Add ${name} to order`} onClick={onAdd} className="absolute right-1.5 top-1.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">

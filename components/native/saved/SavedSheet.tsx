@@ -20,6 +20,14 @@ function useKeyboardInset() {
   return inset;
 }
 
+// When one sheet hands over to the next (meal sheet -> Rename / Delete), the
+// next one appears in place instead of sliding up again (audit A3.2).
+// The new sheet renders before the old one unmounts, so "another sheet is
+// open right now" means a handover.
+let openSheets = 0;
+let lastClosed = 0;
+const HANDOVER_MS = 150;
+
 // onClose must be stable: Dialog moves focus again whenever it changes.
 export default function SavedSheet({ titleId, onClose, initialFocusRef, tall = false, children }: {
   titleId: string;
@@ -28,13 +36,14 @@ export default function SavedSheet({ titleId, onClose, initialFocusRef, tall = f
   tall?: boolean;
   children: ReactNode;
 }) {
-  const [shown, setShown] = useState(false);
+  const [shown, setShown] = useState(() => openSheets > 0 || Date.now() - lastClosed < HANDOVER_MS);
   const keyboard = useKeyboardInset();
   useEffect(() => {
+    openSheets += 1;
     const raf = requestAnimationFrame(() => setShown(true));
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-    return () => { cancelAnimationFrame(raf); document.body.style.overflow = overflow; };
+    return () => { cancelAnimationFrame(raf); document.body.style.overflow = overflow; openSheets -= 1; lastClosed = Date.now(); };
   }, []);
   return (
     <Dialog

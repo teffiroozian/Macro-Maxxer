@@ -20,6 +20,7 @@
 		9582B6872FE993A70072D4E8 /* MacroRefreshControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9582B6862FE993A50072D4E8 /* MacroRefreshControl.swift */; };
 		9582B6852FE993A70072D4E8 /* NativeTabBarPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9582B6842FE993A50072D4E8 /* NativeTabBarPlugin.swift */; };
 		5D0A11C12FF0000100A1B2C3 /* StoreShots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0A11C02FF0000100A1B2C3 /* StoreShots.swift */; };
+		7A11C0DE2FF0000100ABCD01 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7A11C0DE2FF0000100ABCD02 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -38,6 +39,7 @@
 		9582B6842FE993A50072D4E8 /* NativeTabBarPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeTabBarPlugin.swift; sourceTree = "<group>"; };
 		5D0A11C02FF0000100A1B2C3 /* StoreShots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreShots.swift; sourceTree = "<group>"; };
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
+		7A11C0DE2FF0000100ABCD02 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,6 +85,7 @@
 				504EC30E1FED79650016851F /* Assets.xcassets */,
 				504EC3101FED79650016851F /* LaunchScreen.storyboard */,
 				504EC3131FED79650016851F /* Info.plist */,
+				7A11C0DE2FF0000100ABCD02 /* PrivacyInfo.xcprivacy */,
 				2FAD9762203C412B000D30F8 /* config.xml */,
 				50B271D01FEDC1A000F3C39B /* public */,
 			);
@@ -161,6 +164,7 @@
 				50379B232058CBB4000EE86E /* capacitor.config.json in Resources */,
 				504EC30D1FED79650016851F /* Main.storyboard in Resources */,
 				2FAD9763203C412B000D30F8 /* config.xml in Resources */,
+				7A11C0DE2FF0000100ABCD01 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

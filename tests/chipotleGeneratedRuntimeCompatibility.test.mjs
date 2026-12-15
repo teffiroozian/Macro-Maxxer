@@ -75,28 +75,12 @@ test("generated protein parent resolves its declared Normal variant by default",
   });
 });
 
-test("Side of Pollo Asado presents the entree-standard Pollo Asado nutrition", () => {
-  const generatedSide = generatedChipotle.items.find(
-    (candidate) => candidate.id === "chipotle-cmg-1141",
-  );
-  const side = item("chipotle-cmg-1141");
-  const pollo = ingredient("chipotle-protein-pollo-asado");
-
-  assert.ok(generatedSide);
-  assert.equal(generatedSide.nutrition.calories, 220);
-  assert.deepEqual(side.nutrition, resolveEffectiveIngredientNutrition(pollo));
-  assert.deepEqual(
-    {
-      calories: side.nutrition.calories,
-      protein: side.nutrition.protein,
-      carbs: side.nutrition.carbs,
-      totalFat: side.nutrition.totalFat,
-    },
-    { calories: 180, protein: 29, carbs: 3, totalFat: 7 },
-  );
-  assert.equal(side.id, generatedSide.id);
-  assert.deepEqual(side.source.generated.menu.itemIds, ["CMG-1141"]);
-  assert.match(side.image, /cmg-1141-side-of-pollo-asado/);
+test("Side of Pollo Asado and Pollo Asado left the menu (Dec 2026)", () => {
+  // The side used to present the entree-standard Pollo Asado panel through
+  // RUNTIME_ITEM_NUTRITION_SOURCE_BY_ID; both records are gone from Chipotle.
+  assert.equal(generatedChipotle.items.some((candidate) => candidate.id === "chipotle-cmg-1141"), false);
+  assert.equal(items.some((candidate) => candidate.id === "chipotle-cmg-1141"), false);
+  assert.equal(ingredients.some((candidate) => candidate.id === "chipotle-protein-pollo-asado"), false);
 });
 
 test("Queso Blanco renders last without reordering the other Bowl toppings", () => {
@@ -125,7 +109,6 @@ test("Queso Blanco renders last without reordering the other Bowl toppings", () 
     .map((candidate) => candidate.name);
 
   assert.deepEqual(toppingNames, [
-    "Cilantro Lime Sauce",
     "Guacamole",
     "Fresh Tomato Salsa",
     "Roasted Chili-Corn Salsa",
@@ -154,25 +137,27 @@ test("Queso Blanco renders last without reordering the other Bowl toppings", () 
 });
 
 test("selected Half and Extra variants resolve their own official nutrition", () => {
-  const pollo = ingredient("chipotle-protein-pollo-asado");
-  const halfId = "chipotle-protein-pollo-asado-half";
-  const extraId = "chipotle-protein-pollo-asado-extra";
+  // Smoked Brisket: Chipotle's live Half/Extra records have zeroed macros,
+  // but their live calories (180/720) confirm 0.5x/2x of the 360-cal Normal.
+  const pollo = ingredient("chipotle-protein-smoked-brisket");
+  const halfId = "chipotle-protein-smoked-brisket-half";
+  const extraId = "chipotle-protein-smoked-brisket-extra";
 
-  assert.equal(resolveEffectiveIngredientNutrition(pollo, halfId)?.calories, 90);
-  assert.equal(resolveEffectiveIngredientNutrition(pollo, extraId)?.calories, 200);
+  assert.equal(resolveEffectiveIngredientNutrition(pollo, halfId)?.calories, 180);
+  assert.equal(resolveEffectiveIngredientNutrition(pollo, extraId)?.calories, 720);
   assert.equal(
     calculateChipotleBuildNutrition(
       buildConfiguration(pollo.id, halfId),
       ingredients,
     ).calories,
-    90,
+    180,
   );
   assert.equal(
     calculateChipotleBuildNutrition(
       buildConfiguration(pollo.id, extraId),
       ingredients,
     ).calories,
-    200,
+    720,
   );
 });
 
@@ -258,23 +243,23 @@ test("22 and 32 fl oz menu containers retain exact flavor variants", () => {
 });
 
 test("generated provenance is preserved behind the runtime source boundary", () => {
-  const pollo = ingredient("chipotle-protein-pollo-asado");
+  const pollo = ingredient("chipotle-protein-smoked-brisket");
   assert.deepEqual(pollo.source.menu, { tags: [], pins: [] });
   assert.equal(pollo.source.generated.provider, "Chipotle");
   assert.equal(pollo.source.generated.restaurantId, 469);
   assert.deepEqual(pollo.source.generated.menu.itemIds, [
-    "CMG-11",
-    "CMG-113",
-    "CMG-311",
-    "CMG-412",
+    "CMG-10",
+    "CMG-112",
+    "CMG-310",
+    "CMG-410",
   ]);
   assert.equal(pollo.source.generated.nutrition.method, "live_full_nutrition");
 
   const half = pollo.variants.find(
-    (variant) => variant.id === "chipotle-protein-pollo-asado-half",
+    (variant) => variant.id === "chipotle-protein-smoked-brisket-half",
   );
   assert.equal(half.source.generated.nutrition.method, "approved_portion_scaling");
-  assert.match(half.source.generated.nutrition.note, /CMG-5609/);
+  assert.match(half.source.generated.nutrition.note, /CMG-5608/);
 });
 
 test("top-level navigation cards show each group's own label and image, never Bowl's", () => {
@@ -317,7 +302,7 @@ test("top-level navigation cards show each group's own label and image, never Bo
 });
 
 test("preset-meal editorial artwork flag matches only wide Protein Meals photography", () => {
-  const joshHartBurrito = item("chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c");
+  const joshHartBurrito = item("chipotle-meal-d5523d1d-c25a-4992-874a-b33906b653e2"); // Smoked Brisket Burrito
   const proteinCup = item("chipotle-cmg-1125");
   const bowl = item("chipotle-bowl");
 
@@ -335,6 +320,28 @@ test("preset-meal editorial artwork flag matches only wide Protein Meals photogr
     false,
   );
 });
+
+// What the builder itself totals: an adult quesadilla's cheese is tripled by
+// the quesadilla-context ingredient cards, which the raw catalog does not do.
+function builderTotal(configuration) {
+  if (configuration.selectedEntree !== "quesadilla") {
+    return calculateChipotleBuildNutrition(configuration, ingredients);
+  }
+  const builderConfig = CHIPOTLE_GENERATED_RUNTIME_MENU.builderConfig;
+  const quesadillaIngredients = buildChipotleIngredientMenuItems({
+    restaurantId: "chipotle",
+    ingredients,
+    selectedEntree: "quesadilla",
+    selectedTacoCount: 3,
+    selectedKidsMeal: "build-your-own",
+    selectedIncludedIngredientIds: builderConfig.entreeOptions.quesadilla.includedIngredientIds ?? [],
+    tacoShellIngredientIds: builderConfig.chipotle.tacoShellIngredientIds,
+    getIngredientPortionMultiplier: () => 1,
+    getSelectedIngredientPortionMultiplier: () => 1,
+    builderConfig,
+  });
+  return calculateChipotleBuildNutrition(configuration, quesadillaIngredients);
+}
 
 function assertPresetComposition({ name, entree, kidsMeal, expectedEntries }) {
   const preset = items.find((candidate) => candidate.name === name);
@@ -369,37 +376,29 @@ function assertPresetComposition({ name, entree, kidsMeal, expectedEntries }) {
 }
 
 test("generated presets expose complete source compositions and hydrate exact builder state", () => {
-  const josh = assertPresetComposition({
-    name: "Josh Hart's High Protein Burrito",
+  const brisketBurrito = assertPresetComposition({
+    name: "Smoked Brisket Burrito",
     entree: "burrito",
     expectedEntries: [
-      "chipotle-protein-chicken:extra",
+      "chipotle-protein-smoked-brisket",
       "chipotle-cmg-4026-burrito-base",
-      "chipotle-cmg-5051",
+      "chipotle-cmg-5001",
       "chipotle-cmg-5201",
       "chipotle-cmg-5202",
+      "chipotle-cmg-5252",
       "chipotle-cmg-5251",
-      "chipotle-cmg-5252",
-      "chipotle-cmg-5001",
     ],
   });
-  assert.equal(josh.proteinPortionMode, "double");
+  assert.equal(brisketBurrito.proteinPortionMode, "normal");
 
-  const salish = assertPresetComposition({
-    name: "The Salish Matter Meal",
-    entree: "kids-meal",
-    kidsMeal: "quesadilla",
-    expectedEntries: [
-      "chipotle-protein-guacamole-kids-quesadilla",
-      "chipotle-cmg-5401",
-      "chipotle-cmg-5252",
-      "chipotle-cmg-5001",
-      "chipotle-cmg-5051",
-      "chipotle-cmg-1401",
-      "chipotle-cmg-5553",
-    ],
-  });
-  assert.equal(salish.selectedKidsMeal, "quesadilla");
+  // An adult quesadilla preset carries its tortilla + cheese base, which the
+  // builder triples for cheese (1 tortilla + 3 cheese = 650 cal).
+  const quesadilla = items.find((candidate) => candidate.name === "Smoked Brisket Fajita Quesadilla");
+  assert.ok(quesadilla);
+  const quesadillaConfiguration = buildHighProteinBuildConfiguration(quesadilla, ingredients);
+  assert.equal(quesadillaConfiguration.selectedEntree, "quesadilla");
+  assert.equal(builderTotal(quesadillaConfiguration).calories, quesadilla.nutrition.calories);
+  assert.equal(quesadilla.nutrition.calories, 1135);
 
   const doubleBowl = assertPresetComposition({
     name: "Double High Protein Bowl",
@@ -419,14 +418,13 @@ test("generated presets expose complete source compositions and hydrate exact bu
   assert.equal(doubleBowl.selectedIngredientItems["chipotle-cmg-5351"].quantity, 2);
 
   assertPresetComposition({
-    name: "Mikal Bridges High Protein Bowl",
+    name: "Fan Favorite Chicken Bowl",
     entree: "bowl",
     expectedEntries: [
-      "chipotle-protein-chicken:extra",
+      "chipotle-protein-chicken",
       "chipotle-cmg-5001",
-      "chipotle-cmg-5203",
-      "chipotle-cmg-5202",
-      "chipotle-cmg-5351",
+      "chipotle-cmg-5051",
+      "chipotle-cmg-5201",
     ],
   });
 });
@@ -456,7 +454,7 @@ test("every supported generated Chipotle preset resolves, groups, and round-trip
       `${preset.name} untouched cart state must equal its preset baseline`,
     );
 
-    const total = calculateChipotleBuildNutrition(roundTripped, ingredients);
+    const total = builderTotal(roundTripped);
     for (const field of ["calories", "protein", "carbs", "totalFat"]) {
       assert.ok(
         Math.abs(total[field] - preset.nutrition[field]) < 0.001,
@@ -465,23 +463,14 @@ test("every supported generated Chipotle preset resolves, groups, and round-trip
     }
   }
 
-  const josh = item("chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c");
-  const joshCategories = new Set(
-    josh.ingredients.map((entry) =>
+  const brisket = item("chipotle-meal-d5523d1d-c25a-4992-874a-b33906b653e2"); // Smoked Brisket Burrito
+  const brisketCategories = new Set(
+    brisket.ingredients.map((entry) =>
       ingredient(entry.split(":", 1)[0]).categories[0],
     ),
   );
   assert.deepEqual(
-    [...joshCategories].sort(),
-    ["Beans", "Included Ingredients", "Proteins", "Rice", "Toppings"].sort(),
+    [...brisketCategories].sort(),
+    ["Included Ingredients", "Proteins", "Rice", "Toppings"].sort(),
   );
-
-  const salish = item("chipotle-meal-02774ed8-f878-4dc2-b6cd-5e86977b4907");
-  const salishCategories = new Set(
-    salish.ingredients.map((entry) =>
-      ingredient(entry.split(":", 1)[0]).categories[0],
-    ),
-  );
-  assert.equal(salishCategories.has("Side"), true);
-  assert.equal(salishCategories.has("Included Ingredients"), true);
 });

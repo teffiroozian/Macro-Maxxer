@@ -9,7 +9,8 @@ const { resolveBundleSlots, defaultBundleSelection, bundleTotal, stepCount, setC
 
 const panda = getImportedRestaurant("panda-express");
 const menu = panda.menu;
-const byName = (n) => menu.items.find((i) => i.name === n);
+// The import's own items (Bowl/Plate builders made at load share their names).
+const byName = (n) => menu.items.find((i) => i.name === n && !i.orderingPlan);
 const orderable = menu.items.filter((i) => !i.sourceOnly && !i.bundle);
 const slotsOf = (n) => resolveBundleSlots(byName(n).bundle, menu.items);
 const keyOf = (slot, name) => slot.resolved.find((o) => o.item.name === name).id;
@@ -22,7 +23,8 @@ test("Panda Express opens in the staged preview with its own section order, logo
   const restaurantMenu = createRestaurantMenu("panda-express", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-07T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+  // A thin main menu takes the meal sections too (Cane's combos, Panda's protein meals).
+  assert.deepEqual(groups.map((g) => g.title).sort(), [...(await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder), "Balanced Protein Meals"].sort());
 });
 
 test("bases and entrées are Panda's published portions; full panels except the two calories-only new entrées", () => {

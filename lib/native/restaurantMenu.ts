@@ -5,6 +5,7 @@ import { getCategoryPresets, getSelectedCategoryPreset, selectCategoryPreset, ty
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
+import { isCateringCategory, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
 import { readPreferences } from "@/lib/native/preferences";
 import { getOfficialRankingItems, selectRankingItems } from "@/lib/menuSections/ranking";
@@ -77,7 +78,10 @@ export const defaultView = (menu: RestaurantMenu): RestaurantMenuView => ({
 // The chosen part of the menu, one row per listed item or size, before any
 // nutrition limit.
 export function poolRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">): MenuItem[] {
-  return selectRankingItems(run(menu.official, scopeOf(view.filters)), view.sort, view.filters, menu.sizePreference);
+  const rows = selectRankingItems(run(menu.official, scopeOf(view.filters)), view.sort, view.filters, menu.sizePreference);
+  // The main menu is food for one: party packs, catering and "Meal for 2"
+  // stay in their own sections (Explore), never in the main Full menu.
+  return view.filters.categoryPreset === "main" ? rows.filter((item) => !isGroupSizeItem(item.name)) : rows;
 }
 
 export function menuRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">): { rows: MenuItem[]; pool: number } {
@@ -248,10 +252,9 @@ export type PickReason = "score" | "protein" | "breakfast" | "fiber" | "carbs" |
 export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string };
 
 const PICK_LIMIT = 4;
-const NON_ENTREE = /side|dip|drink|beverage|dessert|treat|bakery|kid|snack|sauce|dressing|extra|condiment|fries|shake|coffee|tea\b|lemonade/i;
 // Side-type sections (sides, drinks, treats, sauces, Other) versus mains.
-// Universal: the same words the Featured picks use to tell entrées apart.
-export const isSideSection = (id: string) => id === "other" || NON_ENTREE.test(id);
+// Universal: the same section names the main menu uses (lib/menuSections/sectionRoles.ts).
+export const isSideSection = isSideCategory;
 // Smart default per section: mains follow the menu's sort; side-type
 // sections follow it too, except a protein ranking, which they rank by
 // lowest calories instead (nobody wants the most-protein lemonade).
@@ -266,8 +269,14 @@ const MEAL_PROTEIN = 15;
 // A label is only used for the item it is true of. When that item is already
 // featured, the next strength is tried instead of naming a runner-up.
 export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
-  // Main menu items only: bundles and group items (e.g. "Meal for 4") never feature.
-  const rows = menuRows(menu, defaultView(menu)).rows.filter((item) => !item.bundle);
+  // Main menu items only, never group-size ones (already off the main menu).
+  // A bundle features only when it is the main menu itself (Wingstop sells
+  // wings by the piece as bundles); combos and meals elsewhere never do.
+  const shown = menuRows(menu, defaultView(menu)).rows.filter((item) => !item.bundle || menu.main.ids.includes(getPrimaryMenuCategory(item)));
+  // Build-your-own items are blank templates: where a restaurant also has
+  // ready-made items (Panda, Sweetgreen, MOD), those are the picks.
+  const ready = shown.filter((item) => !item.orderingPlan);
+  const rows = ready.length ? ready : shown;
   const n = getDefaultMenuItemNutrition;
   const best = (items: MenuItem[], value: (item: MenuItem) => number | undefined, lowest = false) => {
     const measured = items.flatMap((item) => { const v = value(item); return v === undefined || !Number.isFinite(v) ? [] : [{ item, v }]; });
@@ -275,7 +284,7 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
   };
   const meals = rows.filter((item) => (n(item).protein ?? 0) >= MEAL_PROTEIN);
   // Main entrées only: no drinks, sides, dips, desserts or kids meals.
-  const entrees = rows.filter((item) => !NON_ENTREE.test(getPrimaryMenuCategory(item)) && !KIDS_ITEM.test(item.name ?? ""));
+  const entrees = rows.filter((item) => isMainCategory(getPrimaryMenuCategory(item)) && !KIDS_ITEM.test(item.name ?? ""));
   const picks: FeaturedPick[] = [];
   const unpicked = (items: MenuItem[]) => items.filter((item) => !picks.some((pick) => pick.item.id === item.id));
   // Every restaurant gets the same four slots, in this order: Best Protein
@@ -316,10 +325,12 @@ const EXPLORE_FALLBACK: RegExp[] = [/bowl/i, /pita|wrap|sandwich|burrito|taco/i,
 const exploreRank = (id: string) => { if (id === "other") return 99; const i = EXPLORE_FALLBACK.findIndex((re) => re.test(id)); return i === -1 ? 3.5 : i; };
 // The order categories are browsed in: Explore the menu and the Refine
 // sheet's category list use the same one.
+// Catering, tailgates and party packs always come last, in every restaurant.
 export function browseOrder(menu: Pick<RestaurantMenu, "allIds" | "restaurantId">): string[] {
-  return hasDeclaredMenuOrder(menu.restaurantId)
+  const order = hasDeclaredMenuOrder(menu.restaurantId)
     ? applyRestaurantMenuSectionOrder(menu.allIds, menu.restaurantId, "menu")
     : [...menu.allIds].sort((a, b) => exploreRank(a) - exploreRank(b));
+  return [...order.filter((id) => !isCateringCategory(id)), ...order.filter(isCateringCategory)];
 }
 // The automatic thumbnail: the item that best stands for its category, not
 // just the first one. Plain single items beat meals, kids meals, counts,

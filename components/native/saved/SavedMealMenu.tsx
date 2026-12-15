@@ -1,12 +1,10 @@
 "use client";
-import { useRef } from "react";
 import { Copy, Eye, Pencil, Plus, TextCursorInput, Trash2 } from "lucide-react";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
-import SavedPhoto, { leadItem } from "./SavedPhoto";
+import SavedCover from "./SavedCover";
 import SavedPlace from "./SavedPlace";
-import SavedSheet from "./SavedSheet";
-import { card, muted, row } from "./savedStyles";
+import { ActionSheet } from "@/components/native/kit/Sheet";
 
 export default function SavedMealMenu({ meal, restaurants, onAdd, onView, onRename, onEdit, onDuplicate, onDelete, onClose }: {
   meal: SavedMeal;
@@ -19,36 +17,20 @@ export default function SavedMealMenu({ meal, restaurants, onAdd, onView, onRena
   onDelete: () => void;
   onClose: () => void;
 }) {
-  const first = useRef<HTMLButtonElement>(null);
-  const actions = [
-    { label: "Add to order", Icon: Plus, run: onAdd },
-    { label: "View meal", Icon: Eye, run: onView },
-    { label: "Rename", Icon: TextCursorInput, run: onRename },
-    { label: "Edit items", Icon: Pencil, run: onEdit },
-    { label: "Duplicate", Icon: Copy, run: onDuplicate },
-    { label: "Delete", Icon: Trash2, run: onDelete },
-  ];
   return (
-    <SavedSheet titleId="saved-menu-title" onClose={onClose} initialFocusRef={first}>
-      <div className="min-h-0 overflow-y-auto px-5 pb-[max(2rem,var(--safe-area-bottom))]">
-        <div className="flex items-center gap-3.5 py-4">
-          <SavedPhoto item={leadItem(meal.items)} className="size-[60px] shrink-0 rounded-[18px]" />
-          <div className="min-w-0">
-            <h2 id="saved-menu-title" className="truncate font-heading text-[17px] font-bold leading-6 tracking-[-0.02em]">{meal.name}</h2>
-            <SavedPlace items={meal.items} restaurants={restaurants} withCount className={`mt-0.5 text-sm ${muted}`} />
-          </div>
-        </div>
-        <ul className={`overflow-hidden rounded-3xl ${card}`}>
-          {actions.map(({ label, Icon, run }, index) => (
-            <li key={label} className={row}>
-              <button ref={index === 0 ? first : undefined} type="button" onClick={run} className={`flex h-[50px] w-full cursor-pointer items-center gap-3.5 px-[18px] text-left text-base font-medium active:bg-slate-50 dark:active:bg-surface-hover focus-ring ${label === "Delete" ? "text-error dark:text-red-400" : ""}`}>
-                <Icon size={20} strokeWidth={2.2} aria-hidden="true" />
-                {label}
-              </button>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </SavedSheet>
+    <ActionSheet
+      title={meal.name}
+      subtitle={<SavedPlace items={meal.items} restaurants={restaurants} withCount />}
+      lead={<SavedCover items={meal.items} restaurants={restaurants} compact className="size-[60px] shrink-0 rounded-[18px]" />}
+      onClose={onClose}
+      actions={[
+        { label: "Add to order", icon: Plus, onSelect: onAdd },
+        { label: "View meal", icon: Eye, onSelect: onView },
+        { label: "Rename", icon: TextCursorInput, onSelect: onRename },
+        { label: "Edit items", icon: Pencil, onSelect: onEdit },
+        { label: "Duplicate", icon: Copy, onSelect: onDuplicate },
+        { label: "Delete", icon: Trash2, destructive: true, onSelect: onDelete },
+      ]}
+    />
   );
 }

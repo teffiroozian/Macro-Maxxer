@@ -4,6 +4,7 @@ import type { MenuItem, ResolvedAddonGroups } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { halfPortionLabel } from "@/lib/portionLabels";
 import { ingredientIcon } from "@/lib/foodIcons";
+import { formatCalorieNumber, roundCalories } from "@/lib/calorieRounding";
 
 export type Macros = { calories: number; protein: number; carbs: number; totalFat: number };
 export type MacroKey = keyof Macros;
@@ -28,17 +29,16 @@ export const subMacros = (a: Macros, b: Macros): Macros => ({
 const MINUS = "−";
 export const formatMacro = (key: MacroKey, value: number) => {
   if (!Number.isFinite(value)) return "—";
-  const rounded = Math.round(value);
-  return key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  return key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
 };
 // "+820" / "−5g"; blank when the rounded value is 0.
 export const formatDelta = (key: MacroKey, value: number) => {
-  const rounded = Math.round(value);
+  const rounded = key === "calories" ? roundCalories(value) : Math.round(value);
   if (!rounded) return "";
   const body = Math.abs(rounded).toLocaleString("en-US") + (key === "calories" ? "" : "g");
   return `${rounded > 0 ? "+" : MINUS}${body}`;
 };
-export const formatPlainCalories = (value: number) => Math.round(value).toLocaleString("en-US");
+export const formatPlainCalories = (value: number) => formatCalorieNumber(value);
 
 // Calorie share of protein/carbs/fat (4/4/9 kcal per gram), as whole percents summing to 100.
 export function calorieShares(m: Macros) {

@@ -79,7 +79,7 @@ import {
 import { diffChipotleBuildConfigurations } from "@/lib/restaurantBuilders/chipotle/buildDiff";
 import { SORT_OPTION_VALUES } from "@/lib/menuSections/sortOptions";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
-import { isBuildEntree } from "@/components/native/chipotle/useChipotleBuild";
+import { isBuildEntree } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
 import { slideForward } from "@/lib/native/pageTransition";
 import {
     resolveIngredientRelationshipNutrition,
@@ -117,6 +117,7 @@ import { getRestaurantImagePresentation } from "@/lib/restaurantPresentation";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import SegmentedControl from "@/components/ui/SegmentedControl";
 import AppIconButton from "@/components/ui/AppIconButton";
+import { useSheetLayer } from "@/hooks/useSheetLayer";
 import { areRequiredIngredientSelectionsComplete, incrementIngredientCountWithinCategoryLimit } from "@/lib/menuItemCard/ingredientCountCustomization";
 
 const emptyAddon: MenuItem = {
@@ -1730,6 +1731,12 @@ export default function ItemRouteModal({
             router.replace(nativeBuilderUrl, { scroll: false });
         }
     }, [nativeBuilderUrl, closeBehavior, onClose, router]);
+    // An item opened in place (no route change) gets its own history entry,
+    // so the iPhone's swipe back, or the browser's Back, closes the item
+    // instead of moving the page underneath it. Closing it any other way
+    // steps back over that entry. Not when it is about to hand over to the builder.
+    const onLocalClose = useCallback(() => onClose?.(), [onClose]);
+    useSheetLayer({ open: closeBehavior === "local" && !nativeBuilderUrl, onClose: onLocalClose });
 
     const handleDecrementQuantity = () => {
         setQuantity((prev) => Math.max(1, prev - 1));

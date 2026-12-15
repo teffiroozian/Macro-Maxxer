@@ -21,6 +21,7 @@ import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { muted } from "@/components/native/saved/savedStyles";
 import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
+import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
 import { trackCartView } from "@/lib/analytics";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
@@ -46,6 +47,8 @@ export default function NativeCartPage() {
   const { meals, orders, updateMeals, updateOrders } = useSavedLibrary();
   const { requestAddItems } = useCartAddConfirmation();
   const { editState, loadingEditItemId, openModal, closeEditModal } = useCartItemEditModal();
+  const mealEdit = useMealEditActions();
+  const editing = ready ? mealEdit.edit : null;
   const [overlay, setOverlay] = useState<Overlay | null>(null);
   const [finished, setFinished] = useState<{ order: PastOrder; items: CartItem[] } | null>(null);
   const [notice, setNotice] = useState<SavedNotice | null>(null);
@@ -128,8 +131,8 @@ export default function NativeCartPage() {
       <main className="native-nav-page native-status-scrim min-h-[var(--app-viewport-height)] bg-slate-50 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+6px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <header className="flex items-center gap-2.5 px-5 pt-1.5">
           <div className="min-w-0 flex-1">
-            <h1 className="font-heading text-[28px] font-bold leading-9 tracking-[-0.02em]">Your Order</h1>
-            <p aria-live="polite" className={`mt-0.5 min-h-5 text-[15px] leading-5 ${muted}`}>{!ready ? "" : filled ? `${countLabel(count)}${groups.length > 1 ? ` from ${groups.length} restaurants` : ""}` : "No items yet"}</p>
+            <h1 className="font-heading text-[28px] font-bold leading-9 tracking-[-0.02em]">{editing ? "Edit meal" : "Your Order"}</h1>
+            <p aria-live="polite" className={`mt-0.5 min-h-5 text-[15px] leading-5 ${muted}`}>{!ready ? "" : editing ? `${editing.name}${filled ? ` · ${countLabel(count)}` : ""}` : filled ? `${countLabel(count)}${groups.length > 1 ? ` from ${groups.length} restaurants` : ""}` : "No items yet"}</p>
           </div>
           {filled ? (
             <button type="button" aria-label="More order actions" aria-haspopup="dialog" onClick={() => setOverlay("menu")} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-black/8 bg-surface-card shadow-elev-2 active:bg-slate-100 dark:border-hairline dark:active:bg-surface-hover focus-ring">
@@ -152,14 +155,15 @@ export default function NativeCartPage() {
               />
             ))}
             <OrderAnalysis items={items} nutrition={nutrition} scorable={canScoreProtein(buildCartNutritionCoverage(items))} onFacts={() => setOverlay("facts")} />
-            <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to History and clears your order. Macro Maxxer doesn’t place or pay for food.</p>
+            {editing ? <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Add items from any menu, change or remove them here, then save.{editing.stash.length ? " Your order comes back after." : ""}</p> : <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to History and clears your order. Macro Maxxer doesn’t place or pay for food.</p>}
           </div>
         ) : null}
-        {ready && !filled ? <OrderEmpty orders={orders} restaurants={restaurants} onChooseMeal={() => setOverlay("meals")} onOrderAgain={(order) => add(countLabel(itemCount(order.items)), order.items)} /> : null}
+        {editing && !filled ? <p className={`px-8 pt-16 text-center text-base leading-6 ${muted}`}>This meal is empty. Add an item from any menu, or cancel to keep it as it was.</p> : null}
+        {ready && !filled && !editing ? <OrderEmpty orders={orders} restaurants={restaurants} onChooseMeal={() => setOverlay("meals")} onOrderAgain={(order) => add(countLabel(itemCount(order.items)), order.items)} /> : null}
       </main>
 
-      {filled ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} /> : null}
-      <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled} onClose={closeNotice} /> : null}</div>
+      {filled || editing ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} editing={editing ? { canSave: filled, onCancel: mealEdit.cancel, onSave: mealEdit.save } : undefined} /> : null}
+      <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled || Boolean(editing)} onClose={closeNotice} /> : null}</div>
 
       {overlay === "menu" && filled ? <OrderMenu onExport={() => setOverlay("export")} onAddMeal={() => setOverlay("meals")} onClear={() => setOverlay("clear")} onClose={close} /> : null}
       {overlay === "clear" && filled ? <OrderClearSheet count={count} onClear={clear} onClose={close} /> : null}

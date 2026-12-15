@@ -1,4 +1,5 @@
 "use client";
+import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { AlignLeft, ArrowDown, ArrowUp, ArrowUpNarrowWide, Candy, Check, ChevronDown, Drumstick, Info, Droplet, Flame, Hexagon, Leaf, ListChecks, Minus, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { FIBER_COLOR, getDarkRangeColor } from "@/components/nutrition/metricColors";
@@ -12,7 +13,7 @@ import {
   type NutritionFilterKey, type RestaurantMenu, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import type { MenuItem } from "@/types/menu";
-import MenuSheet, { segment, segments } from "./MenuSheet";
+import MenuSheet from "./MenuSheet";
 
 type Section = "rank" | "categories" | "nutrition";
 
@@ -97,8 +98,8 @@ export function SearchFiltersSheet({ items, filters, matching, onFilters, onClos
 // options below a divider, so the header never blends into its content.
 function Fold({ title, Icon, summary, open, onToggle, children }: { title: string; Icon: LucideIcon; summary: string; open: boolean; onToggle: () => void; last?: boolean; children: ReactNode }) {
   return (
-    <section aria-label={title} className="mb-2.5 rounded-[22px] bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
-      <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-[22px] px-3.5 text-left focus-ring">
+    <section aria-label={title} className="mb-2.5 rounded-3xl bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
+      <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-3xl px-3.5 text-left focus-ring">
         <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent-strong" aria-hidden="true"><Icon size={18} strokeWidth={2.3} /></span>
         <span className="flex-1 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
         <span className="max-w-[45%] truncate text-[15px] font-semibold text-accent-strong">{summary}</span>
@@ -289,9 +290,8 @@ function MainLimit({ label, Icon, text, value, bounds, values, color, presets, m
       <div className="flex h-9 items-center">
         <input type="range" aria-label={label} aria-valuetext={text} min={bounds.min} max={bounds.max} step={step} value={current} onChange={(event) => { const next = Number(event.target.value); onChange(next === rest ? undefined : next); }} className={`nutrition-range native-menu-range ${minimum ? "minimum" : ""}`} style={rangeStyle(color, fill)} />
       </div>
-      <div role="radiogroup" aria-label={`${label} presets`} className={`mt-1 ${segments}`}>
-        {ordered.map((preset) => <button key={preset.label} type="button" role="radio" aria-checked={value === preset.value} onClick={() => onChange(preset.value)} className={`${segment(value === preset.value)} !text-sm`}>{preset.label}</button>)}
-      </div>
+      <Tabs label={`${label} presets`} role="choice" className="mt-1" value={ordered.find((preset) => preset.value === value)?.label} onChange={(picked) => onChange(ordered.find((preset) => preset.label === picked)?.value)}
+        options={ordered.map((preset) => ({ value: preset.label, label: preset.label }))} />
     </section>
   );
 }

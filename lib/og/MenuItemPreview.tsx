@@ -33,7 +33,7 @@ export default function MenuItemPreview({ name, nutrition, photo, brand }: {
       <span style={{ fontWeight: 700, color: tokenColor(tier.value) }}>{formatProteinScoreDisplay(score)}g protein</span><span style={{ color: tokenColor(tier.supporting) }}>/ 100 cal</span>
     </div> : null}
     <div style={{ display: 'flex', gap: 24, borderTop: '1px solid #0000000f', paddingTop: 12, marginTop: tier ? 0 : 12 }}>
-      {macroOrder.map(key => <div key={key} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}><span style={{ fontSize: 22, fontWeight: 700, color: tokenColor(macroColorTokens[key].valueClassName) }}>{Number.isFinite(nutrition[key]) ? `${formatMacroDisplayNumber(nutrition[key])}${macroDisplayConfig[key].unit ?? ''}` : '—'}</span><span style={{ fontSize: 10, fontWeight: 700, letterSpacing: '0.5px', color: '#64748b' }}>{macroDisplayConfig[key].label.toUpperCase()}</span></div>)}
+      {macroOrder.map(key => <div key={key} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}><span style={{ fontSize: 22, fontWeight: 700, color: tokenColor(macroColorTokens[key].valueClassName) }}>{Number.isFinite(nutrition[key]) ? `${formatMacroDisplayNumber(nutrition[key], key)}${macroDisplayConfig[key].unit ?? ''}` : '—'}</span><span style={{ fontSize: 10, fontWeight: 700, letterSpacing: '0.5px', color: '#64748b' }}>{macroDisplayConfig[key].label.toUpperCase()}</span></div>)}
     </div>
   </div>;
 }

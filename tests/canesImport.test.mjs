@@ -30,7 +30,8 @@ test("Cane's opens in the staged preview with its own section order", async () =
   const restaurantMenu = createRestaurantMenu("canes", menu.items);
   const view = defaultView(restaurantMenu);
   const groups = groupRows(restaurantMenu, menuRows(restaurantMenu, view).rows, view.sort, true, new Date("2026-12-05T12:00:00"));
-  assert.deepEqual(groups.map((g) => g.title), menu.categoryOrder);
+  // A thin main menu takes the meal sections too (Cane's combos, Panda's protein meals).
+  assert.deepEqual(groups.map((g) => g.title).sort(), [...(await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder), "Combos"].sort());
 });
 
 test("24 orderable items in 55 sizes, plus 5 combos and 6 Tailgates", () => {
@@ -124,4 +125,27 @@ test("click-through: every Cane's item, size and edit gives a real total and a c
     }
   }
   assert.deepEqual(problems, []);
+});
+
+test("every combo offers Extra Cane's Sauce (starts at 0, +190 cal each), like Cane's ordering site", () => {
+  const combos = bundles.filter((b) => b.bundle.slots.some((s) => s.kind === "fixed" && s.options.some((o) => o.itemId === "canes-cane-s-sauce")));
+  assert.ok(combos.length >= 4);
+  for (const b of combos) {
+    const slots = resolveBundleSlots(b.bundle, menu.items);
+    const extra = slots.find((s) => s.label === "Extra Cane's Sauce");
+    assert.equal(extra?.kind, "addon", b.name);
+    const start = defaultBundleSelection(slots);
+    const more = stepCount(start, extra, "canes-cane-s-sauce", 1);
+    assert.equal(Math.round(bundleTotal(slots, more).calories - bundleTotal(slots, start).calories), 190, b.name);
+  }
+});
+
+test("fixed combo parts can be taken out (no fries), never added past what the combo includes", () => {
+  const box = byName("The Box Combo");
+  const slots = resolveBundleSlots(box.bundle, menu.items);
+  const fries = slots.find((s) => s.label === "Fries");
+  const start = defaultBundleSelection(slots);
+  const none = stepCount(start, fries, fries.options[0].itemId, -1);
+  assert.ok(bundleTotal(slots, none).calories < bundleTotal(slots, start).calories);
+  assert.deepEqual(stepCount(start, fries, fries.options[0].itemId, 1), start);
 });

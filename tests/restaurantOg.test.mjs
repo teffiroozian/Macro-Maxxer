@@ -50,3 +50,21 @@ test('headline format is identical for fixed menus and builders', () => {
     assert.equal(ogHeadline({ name: 'Example Grill', hasBuildYourOwn }), 'Find high-protein Example Grill meals');
   }
 });
+
+test("on Vercel a photo that isn't in the function is loaded from the site's own static files", async () => {
+  const logo = await import("node:fs/promises").then((fs) => fs.readFile("public/logo.svg"));
+  const seen = [];
+  const realFetch = globalThis.fetch;
+  const env = { ...process.env };
+  globalThis.fetch = async (url) => { seen.push(String(url)); return new Response(logo, { status: 200 }); };
+  try {
+    process.env.VERCEL_ENV = "production";
+    process.env.VERCEL_PROJECT_PRODUCTION_URL = "macromaxxer.com";
+    assert.match(await loadOgImage("/restaurants/x/imported/not-here.webp"), /^data:image\/png;base64,/);
+    assert.deepEqual(seen, ["https://macromaxxer.com/restaurants/x/imported/not-here.webp"]);
+    assert.equal(await loadOgImage("/../package.json"), undefined);
+  } finally {
+    globalThis.fetch = realFetch;
+    process.env = env;
+  }
+});

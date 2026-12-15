@@ -1,4 +1,5 @@
 import type { Nutrition } from "@/types/nutrition";
+import { roundCalories } from "@/lib/calorieRounding";
 
 const calories=new Intl.NumberFormat("en-US",{useGrouping:false,maximumFractionDigits:0});
 const density=new Intl.NumberFormat("en-US",{useGrouping:false,maximumFractionDigits:1});
@@ -9,7 +10,7 @@ export const NUTRITION_DISPLAY_KEYS=["calories","protein","carbs","totalFat","sa
 // sorting, ordering evaluation, persisted snapshots, or cart payloads.
 export function formatNutritionValue(key:keyof Nutrition,value:unknown):string {
   if(typeof value!=="number"||!Number.isFinite(value))return "—";
-  const formatted=(key==="calories"?calories:grams).format(value);
+  const formatted=(key==="calories"?calories:grams).format(key==="calories"?roundCalories(value):value);
   return Number(formatted)===0?"0":formatted;
 }
 export const formatCalories=(value:unknown)=>formatNutritionValue("calories",value);

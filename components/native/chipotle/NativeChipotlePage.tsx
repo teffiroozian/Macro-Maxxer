@@ -27,18 +27,22 @@ import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/
 import type { ChipotleBuildConfiguration, ChipotleBuilderConfig } from "@/lib/restaurantBuilders/chipotle";
 import { fromUniversalChipotleBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/cartAdapter";
 import { buildHighProteinBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/highProtein";
-import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 import type { CoreMacros } from "@/types/nutrition";
 import type { RestaurantData } from "@/types/restaurant";
 import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./ChipotleBasePicker";
-import ChipotleBuilder from "./ChipotleBuilder";
 import NativeOrderBar from "@/components/native/order/NativeOrderBar";
-import { BUILD_ENTREES, isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ReadyMadeGroup } from "./useChipotleBuild";
+import NativeOrderingBuilder, { type BuilderVariants } from "@/components/native/builder/NativeOrderingBuilder";
+import {
+  BUILD_ENTREES, buildChipotlePlan, chipotleCartItem, chipotleConfiguration, chipotlePlanContexts, chipotlePlanId, chipotleQuantities,
+  isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ChipotleBuildContext, type ReadyMadeGroup,
+} from "@/lib/restaurantBuilders/chipotle/orderingPlans";
+import type { ChipotleKidsMealId, ChipotleTacoCount } from "@/lib/restaurantBuilders/chipotle";
 import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
+const NOUNS: Record<BuildEntree, string> = { bowl: "bowl", burrito: "burrito", quesadilla: "quesadilla", salad: "salad", tacos: "tacos", "kids-meal": "kid's meal" };
 const BUILD_TITLES: Record<BuildEntree, string> = {
   bowl: "Bowl", burrito: "Burrito", quesadilla: "Quesadilla", salad: "Salad", tacos: "Tacos", "kids-meal": "Kid's Meal",
 };
@@ -221,22 +225,20 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
 
   if (entree) {
     return (
-      <>
-        <ChipotleBuilder
-          key={`${entree}|${presetParam ?? ""}|${editParam ?? ""}|${startFrom ? "ready" : "empty"}`}
-          restaurantId={id} entree={entree} ingredients={ingredients} config={config} logo={logo}
-          title={presetInfo?.name ?? BUILD_TITLES[entree]} onBack={back}
-          initial={startFrom} preset={presetInfo}
-          submitLabel={editing ? "Update" : undefined} quantity={editing?.quantity}
-          onAdd={editing
-            ? (built) => {
-                const { id: _id, restaurantId: _restaurant, ...changes } = built;
-                updateItem(editing.id, changes);
-                back();
-              }
-            : presetItem ? (built) => requestAddItems([built], () => { confirmAdded(); back(); }) : addBuild}
-        />
-      </>
+      <ChipotleBuild
+        key={`${entree}|${presetParam ?? ""}|${editParam ?? ""}|${startFrom ? "ready" : "empty"}`}
+        restaurantId={id} entree={entree} ingredients={ingredients} config={config} logo={logo}
+        title={presetInfo?.name ?? BUILD_TITLES[entree]} onBack={back}
+        initial={startFrom} preset={presetInfo}
+        submitLabel={editing ? "Update" : undefined} quantity={editing?.quantity}
+        onAdd={editing
+          ? (built) => {
+              const { id: _id, restaurantId: _restaurant, ...changes } = built;
+              updateItem(editing.id, changes);
+              back();
+            }
+          : presetItem ? (built) => requestAddItems([built], () => { confirmAdded(); back(); }) : addBuild}
+      />
     );
   }
 
@@ -261,7 +263,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         name={name} logo={logo} compact={compact} pinned={false} favorite={favorites.includes(id)} searching={searching} query={query}
         onFavorite={() => toggleFavorite(id)} onSearch={openSearch} onQuery={search} onClear={clearSearch} onCancel={closeSearch}
       />
-      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-[#eef2f6] pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
+      <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-surface-well pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         {searching ? (
           <section aria-label={`Search ${name}`} className="px-[18px] pt-[calc(var(--safe-area-top)+52px)]" onTouchMove={() => input.current?.blur()}>
             {text ? (
@@ -278,7 +280,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           </section>
         ) : (
           <>
-            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} itemCount={getCanonicalMenuItemCount(items)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
+            <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
             <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
               <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
@@ -318,5 +320,60 @@ function ItemList({ rows, highlight, inCart, onOpen, onAdd, onRemove }: {
         );
       })}
     </ul>
+  );
+}
+
+// A Chipotle base on the shared builder: one ordering plan per taco count or
+// kid's meal type, switched by the cards at the top; picks carry across.
+function ChipotleBuild({ restaurantId, entree, ingredients, config, logo, title, onBack, onAdd, initial, preset, submitLabel, quantity }: {
+  restaurantId: string;
+  entree: BuildEntree;
+  ingredients: RestaurantData["ingredients"];
+  config?: ChipotleBuilderConfig;
+  logo: string;
+  title: string;
+  onBack: () => void;
+  onAdd: (item: CartItem, added: () => void) => void;
+  initial?: ChipotleBuildConfiguration;
+  preset?: { itemId: string; name: string; image?: string };
+  submitLabel?: string;
+  quantity?: number;
+}) {
+  const plans = useMemo(() => new Map(chipotlePlanContexts(entree).map((context) => {
+    const built = buildChipotlePlan(context, ingredients ?? [], config);
+    return [built.plan.id, built] as const;
+  })), [entree, ingredients, config]);
+  const [count, setCount] = useState<ChipotleTacoCount>(initial?.selectedTacoCount ?? 3);
+  const [kidsMeal, setKidsMeal] = useState<ChipotleKidsMealId>(initial?.selectedKidsMeal ?? "build-your-own");
+  const context: ChipotleBuildContext = { entree, kidsMeal, count };
+  const current = plans.get(chipotlePlanId(context))!;
+  const [initialQuantities] = useState(() => (initial ? chipotleQuantities(current, initial) : undefined));
+  const item = useMemo(() => ({ id: current.plan.id, name: title, image: "", nutrition: current.plan.baseNutrition, orderingPlan: current.plan }) as MenuItem, [current, title]);
+  const tacoImage = config?.entreeOptions?.tacos?.image;
+  const variants: BuilderVariants | undefined = entree === "tacos"
+    ? {
+        navLabel: "Tacos", title: "How many tacos?", hint: "Fillings split across them", selected: String(count), nestGroupId: "shell",
+        options: [1, 3].map((value) => ({ id: String(value), label: `${value} ${value === 1 ? "taco" : "tacos"}`, image: tacoImage, repeat: value })),
+        onSelect: (value) => setCount(Number(value) as ChipotleTacoCount),
+      }
+    : entree === "kids-meal"
+      ? {
+          navLabel: "Meal", title: "Kid's meal", hint: "Comes with a side and drink", selected: kidsMeal, nestGroupId: kidsMeal === "quesadilla" ? "included" : "shell",
+          options: (config?.chipotle?.kidsMealOptions ?? []).map((option) => ({ id: option.id, label: option.label, image: option.image })),
+          onSelect: (value) => setKidsMeal(value as ChipotleKidsMealId),
+        }
+      : undefined;
+  return (
+    <NativeOrderingBuilder
+      restaurantId={restaurantId} item={item} logo={logo} title={title} onBack={onBack} onAdd={onAdd}
+      islandTitle={entree === "tacos" ? `${count} ${count === 1 ? "taco" : "tacos"}` : `Your ${NOUNS[entree]}`}
+      variants={variants} initialQuantities={initialQuantities}
+      adaptQuantities={(quantities, fromPlanId) => {
+        const from = plans.get(fromPlanId);
+        return from ? chipotleQuantities(current, chipotleConfiguration(from, quantities)) : {};
+      }}
+      buildCartItem={(quantities, amount) => chipotleCartItem({ chipotlePlan: current, quantities, quantity: amount, config, preset })}
+      submitLabel={submitLabel} initialQuantity={quantity}
+    />
   );
 }

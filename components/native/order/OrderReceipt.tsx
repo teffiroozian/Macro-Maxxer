@@ -31,7 +31,7 @@ export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { or
             </li>
           ))}
         </ul>
-        <SavedMacros items={order.items} size="lg" className="mt-4 px-1" />
+        <SavedMacros items={order.items} size="m" className="mt-4 px-1" />
       </div>
       <div className="flex shrink-0 flex-col gap-2.5 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
         <button ref={done} type="button" onClick={onClose} className={primaryButton}>Done</button>

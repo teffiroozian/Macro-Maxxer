@@ -28,10 +28,10 @@ for (const id of ["mcdonalds", "chickfila", "starbucks"]) {
     const allGrouped = getMenuResultCounts({ ...input, filters: { showServingSizeVariants: false, showRecipeVariants: false } });
     assert.equal(allGrouped.total, restaurant.menuItemCount);
     if (id === "mcdonalds") {
-      assert.equal(restaurant.menuItemCount, 133);
-      assert.equal(count.total, 46);
+      assert.equal(restaurant.menuItemCount, 138); // Dec 15 2026 re-import: +11 new, -6 gone
+      assert.equal(count.total, 44); // 46 before Spicy McNuggets 6 and 10 piece left the menu
       const score = getMenuResultCounts({ ...input, filters: {}, rankingSort: "highest-protein-score" });
-      assert.equal(score.total, 134); // one legitimate regional milk distinction
+      assert.equal(score.total, 139); // menu count + one legitimate regional milk distinction
     }
   });
 }

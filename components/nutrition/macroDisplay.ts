@@ -1,5 +1,6 @@
 import type { CoreMacros } from "@/types/nutrition";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export type MacroKey = keyof CoreMacros;
 export type NutritionMetricKey = MacroKey | "fiber";
@@ -68,8 +69,10 @@ export const gramMacroOrder: Array<Exclude<MacroKey, "calories">> = ["protein", 
  * Macro Maxxer presents calories and gram macros as whole numbers across its
  * summary surfaces.
  */
-export function formatMacroDisplayNumber(value: number) {
-  return Number.isFinite(value) ? String(Math.round(value)) : "—";
+export function formatMacroDisplayNumber(value: number, key?: string) {
+  if (!Number.isFinite(value)) return "—";
+  // Calories as a label prints them (nearest 10 above 50).
+  return String(key === "calories" ? roundCalories(value) : Math.round(value));
 }
 
 /** Protein density is the one summary metric that keeps a decimal place. */

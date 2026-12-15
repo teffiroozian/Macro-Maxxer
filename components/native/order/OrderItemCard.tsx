@@ -18,8 +18,8 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
 }) {
   const name = formatCartItemName(item);
   return (
-    <article aria-label={name} className={`relative rounded-[22px] px-3.5 pb-3 pt-3 transition-transform duration-[120ms] has-[>button:active]:scale-[.98] motion-reduce:transition-none motion-reduce:has-[>button:active]:scale-100 ${card}`}>
-      <button type="button" aria-label={`Edit ${name}`} aria-busy={loading} disabled={loading} onClick={onEdit} className="absolute inset-0 cursor-pointer rounded-[22px] focus-ring" />
+    <article aria-label={name} className={`relative rounded-3xl px-3.5 pb-3 pt-3 transition-transform duration-[120ms] has-[>button:active]:scale-[.98] motion-reduce:transition-none motion-reduce:has-[>button:active]:scale-100 ${card}`}>
+      <button type="button" aria-label={`Edit ${name}`} aria-busy={loading} disabled={loading} onClick={onEdit} className="absolute inset-0 cursor-pointer rounded-3xl focus-ring" />
       <div className="pointer-events-none relative flex items-center gap-3">
         <SavedPhoto item={item} className="size-14 shrink-0 rounded-2xl" />
         <div className="min-w-0 flex-1">
@@ -31,7 +31,7 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
           : <ChevronRight size={16} strokeWidth={2.3} className="shrink-0 text-slate-400" aria-hidden="true" />}
       </div>
       <div className="pointer-events-none relative mt-2.5 flex items-center justify-between gap-3 border-t border-slate-100 pt-2.5 dark:border-divider">
-        <SavedMacros items={[item]} size="sm" align="start" />
+        <SavedMacros items={[item]} size="s" align="start" />
         <div className="pointer-events-auto flex shrink-0 items-center rounded-full bg-slate-100 dark:bg-surface-hover">
           <button type="button" aria-label={item.quantity <= 1 ? `Remove ${name}` : `One fewer ${name}`} onClick={() => (item.quantity <= 1 ? onRemove() : onQuantity(item.quantity - 1))} className={step}>
             {item.quantity <= 1 ? <Trash2 size={14} strokeWidth={2.4} aria-hidden="true" /> : <Minus size={14} strokeWidth={3} aria-hidden="true" />}

@@ -1,4 +1,5 @@
 "use client";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import Image from "next/image";
 import { Beef, Check, Flame, Search, X, Zap, type LucideIcon } from "lucide-react";
@@ -20,7 +21,7 @@ const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIco
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN_SCORE, title: "Best Protein Score", detail: "Most protein for the calories", Icon: Zap },
 ];
 
-const primary = "flex h-14 w-full cursor-pointer items-center justify-center rounded-full bg-accent-strong text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(47,122,91,0.25)] active:opacity-90 focus-ring dark:bg-accent-strong dark:text-white";
+const primary = kitButtonClass({ size: "l", block: true });
 const quiet = "flex h-11 cursor-pointer items-center px-3 text-[15px] font-semibold text-slate-500 active:opacity-80 focus-ring dark:text-slate-400";
 const heading = "font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]";
 
@@ -143,7 +144,7 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
                     type="button"
                     onClick={() => toggle(r.id)}
                     aria-pressed={on}
-                    className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-[22px] border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
+                    className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-3xl border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
                   >
                     <NativeRestaurantLogo src={r.logo} size={46} />
                     <span className="line-clamp-2 text-center text-[13px] font-semibold leading-4">{r.name}</span>
@@ -194,7 +195,7 @@ function SortStep({ onDone }: { onDone: () => void }) {
                 role="radio"
                 aria-checked={on}
                 onClick={() => setSort(value)}
-                className={`flex w-full cursor-pointer items-center gap-[13px] rounded-[22px] p-4 text-left focus-ring ${on ? "border-2 border-accent-strong bg-[#f3faf6] dark:border-accent dark:bg-surface-card" : "border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline"}`}
+                className={`flex w-full cursor-pointer items-center gap-[13px] rounded-3xl p-4 text-left focus-ring ${on ? "border-2 border-accent-strong bg-[#f3faf6] dark:border-accent dark:bg-surface-card" : "border border-black/8 bg-surface-card shadow-elev-2 dark:border-hairline"}`}
               >
                 <span className={`flex size-10 shrink-0 items-center justify-center rounded-full ${on ? "bg-[#e7f3ed] text-accent-strong dark:bg-slate-800 dark:text-accent" : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"}`}>
                   <Icon size={19} strokeWidth={2.1} aria-hidden="true" />

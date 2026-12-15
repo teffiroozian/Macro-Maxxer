@@ -226,7 +226,7 @@ const ExportOrderCard = forwardRef<HTMLElement, ExportOrderCardProps>(function E
             <div className={`flex items-center justify-between gap-6 px-[44px] ${size.cardTop}`}>
               <div className="flex items-baseline gap-3">
                 <span className={`font-heading font-bold leading-none tracking-[-0.06em] ${size.calories}`}>
-                  {formatMacroDisplayNumber(nutrition.calories)}{plus("calories")}
+                  {formatMacroDisplayNumber(nutrition.calories, "calories")}{plus("calories")}
                 </span>
                 <span className="text-[21px] font-semibold text-slate-500">calories</span>
               </div>

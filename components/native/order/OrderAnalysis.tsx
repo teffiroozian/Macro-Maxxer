@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import { formatWhole } from "@/components/native/cart/cartPresentation";
+import { formatNutrient } from "@/components/native/cart/cartPresentation";
 import NativeFactsCard from "@/components/native/item/NativeFactsCard";
 import { card, muted, soft } from "@/components/native/saved/savedStyles";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
@@ -49,7 +49,7 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
   const ranked = [...lines].sort((a, b) => value(b) - value(a));
   const total = lines.reduce((sum, line) => sum + value(line), 0);
   const top = Math.max(...lines.map(value), 0);
-  const show = (v: number) => (active.key === "score" ? `${formatScore(v)}g` : formatWhole(v, active.unit));
+  const show = (v: number) => (active.key === "score" ? `${formatScore(v)}g` : formatNutrient(active.key, v, active.unit));
   const coreColor = isCore(active.key) ? macroColorTokens[active.key] : null;
   const noun = (kind?: string) => (kind === "items" ? "items" : "ingredients");
 
@@ -109,7 +109,7 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
                       <li key={part.id} className="flex items-center gap-2.5">
                         <RestaurantItemImage src={part.image} alt="" imagePresentation={part.imagePresentation} fallbackClassName="object-contain" containerClassName="size-8 shrink-0 overflow-hidden rounded-[10px] bg-slate-100 dark:bg-image-placeholder" />
                         <span className={`min-w-0 flex-1 truncate text-sm ${soft}`}>{part.name}</span>
-                        <span className="shrink-0 text-sm font-semibold tabular-nums">{formatWhole(part[active.key as CoreKey], active.unit)}</span>
+                        <span className="shrink-0 text-sm font-semibold tabular-nums">{formatNutrient(active.key, part[active.key as CoreKey], active.unit)}</span>
                       </li>
                     ))}
                   </ul>

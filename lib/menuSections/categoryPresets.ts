@@ -3,6 +3,9 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { RESTAURANT_MAIN_MENU_CATEGORIES, RESTAURANT_CATEGORY_PRESETS, DEFAULT_CATEGORY_PRESETS, type CategoryPresetId } from "@/data/restaurantControlPresets";
 import { countItemsByCategory } from "@/lib/menuSections/sorting";
 import { getRankedChildCategories } from "@/lib/menuSections/filtering";
+import { isCateringCategory, isDrinkCategory, isGroupCategory, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
+
+const THIN_MAIN = 4;
 
 export type { CategoryPresetId } from "@/data/restaurantControlPresets";
 export type CategoryPreset = { id: CategoryPresetId; label: string; ids: string[]; tags?: string[] };
@@ -12,11 +15,25 @@ export function getCategoryPresets(items: MenuItem[], restaurantId: string): Cat
   const buckets = getRankedChildCategories(items);
   const present = (ids: readonly string[]) => [...new Set(ids)].filter((id) => available.includes(id));
   const configured = present(RESTAURANT_MAIN_MENU_CATEGORIES[restaurantId] ?? []);
-  const main = configured.length ? configured : present([...buckets["main-entrees"], ...buckets.breakfast]).filter((id) => id !== "shareables");
+  // Without a configured list, the main menu is every entrée section, minus
+  // sections whose names say they are sides, drinks, sweets, meals or kids menus.
+  const entreeIds = present([...buckets["main-entrees"], ...buckets.breakfast]).filter((id) => id !== "shareables");
+  const named = entreeIds.filter(isMainCategory);
+  // Ready-made items only: build-your-own templates don't make a menu full.
+  const counts = countItemsByCategory(items.filter((item) => !item.sourceOnly && !item.orderingPlan));
+  const size = (ids: string[]) => ids.reduce((sum, id) => sum + (counts[id] ?? 0), 0);
+  // A main menu of a few items means the restaurant sells mostly meals
+  // (Cane's: a finger and a sandwich, the rest are combos), so its combo and
+  // meal sections join it. Kids menus and catering never do.
+  const meals = available.filter((id) => isGroupCategory(id) && !/kid|cub meal|happy meal/i.test(id) && !isCateringCategory(id));
+  const main = configured.length ? configured : named.length ? (size(named) < THIN_MAIN ? [...named, ...meals] : named) : entreeIds;
+  // Imported menus mark every item as a single serving, so their sides and
+  // drinks are found by section name too.
+  const byName = (keep: (id: string) => boolean, bucket: string[]) => (bucket.length ? present(bucket) : available.filter(keep));
   const sources = {
     main,
-    sides: present(buckets.sides),
-    drinks: present(buckets.drinks),
+    sides: byName((id) => isSideCategory(id) && !isDrinkCategory(id) && id !== "other", buckets.sides),
+    drinks: byName(isDrinkCategory, buckets.drinks),
     all: [...main, ...available.filter((id) => !main.includes(id))],
   };
   return (RESTAURANT_CATEGORY_PRESETS[restaurantId] ?? DEFAULT_CATEGORY_PRESETS).map((preset) => ({

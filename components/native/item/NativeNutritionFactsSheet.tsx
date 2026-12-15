@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { DAILY_VALUES, percentDV } from "./nativeItemModel";
 import type { Nutrition } from "@/types/nutrition";
 import type { FactsPart } from "./factsParts";
+import { roundCalories } from "@/lib/calorieRounding";
+import { useSheetDragToClose } from "@/hooks/useSheetDragToClose";
 
 type Row = { label: string; value: number | undefined; unit: string; dv?: number; bold?: boolean; sub?: boolean };
 
@@ -19,8 +21,9 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
   const nutrition = part?.nutrition ?? total;
   const isWhole = !part || part === parts[0];
   const servingSize = part ? (isWhole ? `${part.count} items` : part.count > 1 ? `${part.count} items` : "1 item") : "1 item";
-  const [drag, setDrag] = useState(0);
-  const startY = useRef<number | null>(null);
+  // Pull down anywhere on the sheet (or from its list once scrolled to the top) to close.
+  const panelRef = useRef<HTMLDivElement>(null);
+  useSheetDragToClose(panelRef, onClose, open);
   const closeRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (!open) return;
@@ -48,26 +51,23 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
     <div className={`absolute inset-0 z-50 ${open ? "" : "pointer-events-none"}`} aria-hidden={!open}>
       <button type="button" tabIndex={-1} aria-label="Close nutrition facts" onClick={onClose}
         className={`absolute inset-0 bg-[rgba(15,23,42,0.42)] transition-opacity duration-300 motion-reduce:transition-none ${open ? "opacity-100" : "opacity-0"}`} />
-      <div role="dialog" aria-modal="true" aria-label="Nutrition Facts"
-        style={{ transform: open ? `translateY(${drag}px)` : "translateY(105%)", transitionDuration: drag ? "0ms" : undefined }}
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="Nutrition Facts"
+        style={open ? undefined : { transform: "translateY(105%)" }}
         className="absolute inset-x-0 bottom-0 flex max-h-[88%] flex-col rounded-t-[32px] bg-white shadow-[0_-12px_40px_rgba(15,23,42,0.18)] transition-transform duration-[400ms] ease-[cubic-bezier(.3,.9,.3,1)] motion-reduce:transition-none">
-        <div className="touch-none px-5 pb-3 pt-[10px]"
-          onTouchStart={(e) => { startY.current = e.touches[0].clientY; }}
-          onTouchMove={(e) => { if (startY.current !== null) setDrag(Math.max(0, e.touches[0].clientY - startY.current)); }}
-          onTouchEnd={() => { const shouldClose = drag > 90; startY.current = null; setDrag(0); if (shouldClose) onClose(); }}>
+        <div className="px-5 pb-3 pt-[10px]">
           <div className="mx-auto mb-3 h-[5px] w-9 rounded-full bg-[#d4d9e0]" />
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <h2 className="font-heading text-2xl font-extrabold leading-none tracking-[-0.03em] text-slate-900">Nutrition Facts</h2>
               <p className="mt-2 truncate text-[12.5px] text-slate-500">{title}{subtitle ? ` · ${subtitle}` : ""}</p>
             </div>
-            <button ref={closeRef} type="button" onClick={onClose} aria-label="Close" className="relative flex size-8 shrink-0 items-center justify-center rounded-full bg-[#f1f5f9] before:absolute before:-inset-1.5 focus-ring">
+            <button ref={closeRef} type="button" onClick={onClose} aria-label="Close" className="relative flex size-8 shrink-0 items-center justify-center rounded-full bg-slate-100 before:absolute before:-inset-1.5 focus-ring">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2 2 8 8M10 2l-8 8" stroke="#475569" strokeWidth="3" strokeLinecap="round" /></svg>
             </button>
           </div>
           {parts.length > 1 ? (
             <div role="tablist" aria-label="Show nutrition for" className="-mx-5 mt-4 overflow-x-auto px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-              <div className="flex w-max min-w-full gap-0.5 rounded-full bg-[#eef2f6] p-1">
+              <div className="flex w-max min-w-full gap-0.5 rounded-full bg-surface-well p-1">
                 {parts.map((x) => {
                   const on = x === part;
                   const Icon = x.icon;
@@ -89,7 +89,7 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
             <p className="text-[11.5px] font-bold text-slate-900">{isWhole && part ? "Amount per meal" : "Amount per item"}</p>
             <div className="flex items-end justify-between border-b-[5px] border-slate-900 pb-1">
               <span className="text-[22px] font-extrabold text-slate-900">Calories</span>
-              <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{Math.round(nutrition.calories ?? 0).toLocaleString("en-US")}</span>
+              <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{roundCalories(nutrition.calories ?? 0).toLocaleString("en-US")}</span>
             </div>
             <p className="py-1 text-right text-[11px] font-bold text-slate-500">% Daily Value*</p>
             {rows.map((row) => (

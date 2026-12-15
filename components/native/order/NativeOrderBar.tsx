@@ -1,4 +1,6 @@
 "use client";
+import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp } from "lucide-react";
@@ -39,7 +41,8 @@ export default function NativeOrderBar() {
       <div aria-hidden="true" className="h-[104px]" />
       {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
-        className="fixed inset-x-[10px] bottom-[calc(var(--native-nav-bottom)+72px)] z-30 mx-auto flex max-w-[464px] flex-col gap-2 rounded-[26px] bg-white px-2 pb-2.5 pt-1.5 text-slate-900 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.35),0_0_0_1px_#eef2f6] dark:bg-surface-card dark:text-slate-50">
+        data-floating-island=""
+        className={`${islandAboveTabs} ${islandCard}`}>
         <button type="button" aria-expanded={expanded} onClick={() => setOpen(!open)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
           {expanded ? null : (
             <span aria-hidden="true" className="flex pl-2">
@@ -62,11 +65,11 @@ export default function NativeOrderBar() {
           </ul>
         ) : null}
 
-        <div className="mx-2 h-px bg-[#eef2f6] dark:bg-app-background" />
+        <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <MacroTotalRow result={coverage} />
         {expanded ? (
           <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
-            className="mt-1 h-[50px] cursor-pointer rounded-[25px] bg-accent-strong text-[16px] font-bold text-white shadow-elev-brand transition-transform duration-120 active:scale-[.99] motion-reduce:active:scale-100 focus-ring">
+            className={`mt-1 ${kitButtonClass({ size: "l" })}`}>
             View order
           </button>
         ) : null}
@@ -80,7 +83,7 @@ function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: numb
   const n = item.nutritionPerItem;
   const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
   return (
-    <li className="flex items-center gap-2.5 border-t border-[#eef2f6] py-2.5 first:border-t-0">
+    <li className="flex items-center gap-2.5 border-t border-surface-well py-2.5 first:border-t-0">
       <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
       <span className="block min-w-0 flex-1">
         <span className="block truncate text-[14px] font-bold">{name}</span>

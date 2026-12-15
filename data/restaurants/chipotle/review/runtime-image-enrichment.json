@@ -5,20 +5,20 @@
   "purpose": "Runtime-ready official-image enrichment keyed by generated Chipotle record id. This file does not modify raw data, generated menu data, or runtime wiring.",
   "inputs": {
     "generatedMenu": {
-      "path": "data/generated/chipotle/restaurant.json",
-      "sha256": "9dda8078ecc4948cacbab44c2c9879c019c5515479a6c14724e59ab5fb0d2c65"
+      "path": "data/restaurants/chipotle/generated/restaurant.json",
+      "sha256": "b25074937f1c01e13ab2ee3ecf6b99693233aacc00b8777982aa1ecf7bbc036d"
     },
     "menuMetadata": {
-      "path": "data/raw/chipotle/menu-metadata.json",
-      "sha256": "cd5d4de9fa3736bb8086279501e3fd136017c354ed3d99867cfc1cbf673d19a7",
+      "path": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sha256": "2336e5901d5190b1b2fe155cb1af27cb2f9592f568834e4f4c399df8ce8eea32",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "retrieved": "2026-08-31T23:40:20.673Z"
+      "retrieved": "2026-12-15T03:03:46.124Z"
     },
     "onlineMeals": {
-      "path": "data/raw/chipotle/online-meals.json",
-      "sha256": "6eacb81a8ff2ce5af983c0e1816cda645c9d5999e7f84090e526095d06f5dbec",
+      "path": "data/restaurants/chipotle/raw/online-meals.json",
+      "sha256": "61cd80f06cb9d92826563d743f6463024902476b052889fad8a176b19d1f0741",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "retrieved": "2026-08-31T17:34:54.060Z"
+      "retrieved": "2026-12-15T03:03:47.778Z"
     }
   },
   "policy": {
@@ -40,22 +40,23 @@
     ]
   },
   "coverage": {
-    "generatedTopLevelRecords": 149,
-    "mappedTopLevelRecords": 146,
+    "generatedTopLevelRecords": 146,
+    "mappedTopLevelRecords": 143,
     "unmappedTopLevelRecords": 3,
-    "generatedItems": 77,
-    "mappedItems": 74,
+    "generatedItems": 74,
+    "mappedItems": 71,
     "generatedIngredients": 72,
     "mappedIngredients": 72,
     "generatedVariantsInheritingParentImage": 88,
     "byMethod": {
       "menu_metadata_group_thumbnail": 8,
-      "menu_metadata_item_thumbnail": 127,
+      "menu_metadata_item_thumbnail": 124,
       "online_meal_web_primary": 11
     },
     "byHost": {
-      "miinternal-cdn.chipotle.com": 11,
-      "www.chipotle.com": 135
+      "chipotlestrg-cdn.chipotle.com": 2,
+      "miinternal-cdn.chipotle.com": 9,
+      "www.chipotle.com": 132
     }
   },
   "records": {
@@ -64,7 +65,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/burrito/web-desktop/burrito.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "a062f745-2dac-4d39-9437-27f4d047502c",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -75,7 +76,7 @@
         "CMG-6",
         "CMG-4",
         "CMG-5",
-        "CMG-11"
+        "CMG-10"
       ],
       "alternateOfficialImages": []
     },
@@ -84,7 +85,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/burrito-bowl/web-desktop/order.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "3faaa10d-8a04-48a7-9fe4-732c82346a54",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -95,7 +96,7 @@
         "CMG-106",
         "CMG-104",
         "CMG-105",
-        "CMG-113"
+        "CMG-112"
       ],
       "alternateOfficialImages": []
     },
@@ -104,7 +105,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/salad/web-desktop/order.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "65c7280d-8e14-46d1-b9f8-78280e9fdf93",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -115,7 +116,7 @@
         "CMG-303",
         "CMG-301",
         "CMG-304",
-        "CMG-311"
+        "CMG-310"
       ],
       "alternateOfficialImages": []
     },
@@ -124,7 +125,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/quesadilla/web-desktop/quesadilla.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "8cd47f3e-41a6-406e-ac8e-ec9e0b011a2d",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -135,7 +136,7 @@
         "CMG-401",
         "CMG-407",
         "CMG-402",
-        "CMG-412"
+        "CMG-410"
       ],
       "alternateOfficialImages": []
     },
@@ -144,18 +145,18 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/tacos/soft-taco/web-desktop/order1.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "149b50b0-9028-4b95-8505-48732f372eef",
       "sourceField": "groups[].thumbnailImageUrl",
       "generatedSourceIds": [
-        "CMG-1202",
-        "CMG-1204",
-        "CMG-1201",
-        "CMG-1203",
-        "CMG-1206",
         "CMG-1205",
-        "CMG-1212"
+        "CMG-1206",
+        "CMG-1203",
+        "CMG-1201",
+        "CMG-1204",
+        "CMG-1202",
+        "CMG-1211"
       ],
       "alternateOfficialImages": []
     },
@@ -164,7 +165,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/tacos/soft-taco/web-desktop/three-tacos.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "3c005b71-58a4-44b4-addc-8588ed9bbdb7",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -175,7 +176,7 @@
         "CMG-206",
         "CMG-204",
         "CMG-205",
-        "CMG-211"
+        "CMG-210"
       ],
       "alternateOfficialImages": []
     },
@@ -184,18 +185,18 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/kids-meal/web-mobile/order.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "8820f3bb-1eae-4bd6-8150-1a44849bf6b0",
       "sourceField": "groups[].thumbnailImageUrl",
       "generatedSourceIds": [
-        "CMG-3007",
         "CMG-3002",
         "CMG-3003",
         "CMG-3004",
         "CMG-3005",
         "CMG-3006",
-        "CMG-3013",
+        "CMG-3007",
+        "CMG-3012",
         "CMG-3011"
       ],
       "alternateOfficialImages": []
@@ -205,7 +206,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/kids-meal/kids-quesadilla/web-desktop/order.png",
       "method": "menu_metadata_group_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "091948ee-eac4-40b6-8378-7e83b9fd9c8c",
       "sourceField": "groups[].thumbnailImageUrl",
@@ -216,120 +217,8 @@
         "CMG-3104",
         "CMG-3105",
         "CMG-3106",
-        "CMG-3111",
+        "CMG-3110",
         "CMG-3107"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1007": {
-      "name": "Chips & Tomatillo-Red Chili Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1007-chips-tomatillo-red-chili-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1007",
-      "sourceField": "items.CMG-1007.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1007"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1006": {
-      "name": "Chips & Tomatillo-Green Chili Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1006-chips-and-tomatillo-green-chili-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1006",
-      "sourceField": "items.CMG-1006.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1006"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1008": {
-      "name": "Chips & Roasted Chili-Corn Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1008-chips-roasted-chili-corn-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1008",
-      "sourceField": "items.CMG-1008.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1008"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5370": {
-      "name": "Chili Lime Chips & Tomatillo-Green Chili Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5370-chili-lime-chips-tomatillo-green-chili-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5370",
-      "sourceField": "items.CMG-5370.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5370"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5371": {
-      "name": "Chili Lime Chips & Tomatillo-Red Chili Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5371-chili-lime-chips-tomatillo-red-chili-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5371",
-      "sourceField": "items.CMG-5371.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5371"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5372": {
-      "name": "Chili Lime Chips & Roasted Chili-Corn Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5372-chili-lime-chips-roasted-chili-corn-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5372",
-      "sourceField": "items.CMG-5372.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5372"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5369": {
-      "name": "Chili Lime Chips & Fresh Tomato Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5369-chili-lime-chips-fresh-tomato-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5369",
-      "sourceField": "items.CMG-5369.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5369"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1005": {
-      "name": "Chips & Fresh Tomato Salsa",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1005-chips-and-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1005",
-      "sourceField": "items.CMG-1005.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1005"
       ],
       "alternateOfficialImages": []
     },
@@ -338,7 +227,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1002-chips/web-desktop/chips.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1002",
       "sourceField": "items.CMG-1002.thumbnailUrl",
@@ -352,7 +241,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/CMG-1016-Side-Large-Chips/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1016",
       "sourceField": "items.CMG-1016.thumbnailUrl",
@@ -361,26 +250,12 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-5363": {
-      "name": "Large Chili Lime Chips",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5363-large-chili-lime-chips/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5363",
-      "sourceField": "items.CMG-5363.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5363"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-5362": {
       "name": "Chili Lime Chips",
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5362-chili-lime-chips/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5362",
       "sourceField": "items.CMG-5362.thumbnailUrl",
@@ -389,12 +264,138 @@
       ],
       "alternateOfficialImages": []
     },
+    "chipotle-cmg-5363": {
+      "name": "Large Chili Lime Chips",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5363-large-chili-lime-chips/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5363",
+      "sourceField": "items.CMG-5363.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5363"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-1006": {
+      "name": "Chips & Tomatillo-Green Chili Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1006-chips-and-tomatillo-green-chili-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-1006",
+      "sourceField": "items.CMG-1006.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-1006"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-1007": {
+      "name": "Chips & Tomatillo-Red Chili Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1007-chips-tomatillo-red-chili-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-1007",
+      "sourceField": "items.CMG-1007.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-1007"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-1008": {
+      "name": "Chips & Roasted Chili-Corn Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1008-chips-roasted-chili-corn-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-1008",
+      "sourceField": "items.CMG-1008.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-1008"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-1005": {
+      "name": "Chips & Fresh Tomato Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1005-chips-and-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-1005",
+      "sourceField": "items.CMG-1005.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-1005"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-5370": {
+      "name": "Chili Lime Chips & Tomatillo-Green Chili Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5370-chili-lime-chips-tomatillo-green-chili-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5370",
+      "sourceField": "items.CMG-5370.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5370"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-5371": {
+      "name": "Chili Lime Chips & Tomatillo-Red Chili Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5371-chili-lime-chips-tomatillo-red-chili-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5371",
+      "sourceField": "items.CMG-5371.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5371"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-5372": {
+      "name": "Chili Lime Chips & Roasted Chili-Corn Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5372-chili-lime-chips-roasted-chili-corn-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5372",
+      "sourceField": "items.CMG-5372.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5372"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-5369": {
+      "name": "Chili Lime Chips & Fresh Tomato Salsa",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5369-chili-lime-chips-fresh-tomato-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5369",
+      "sourceField": "items.CMG-5369.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5369"
+      ],
+      "alternateOfficialImages": []
+    },
     "chipotle-cmg-4025": {
       "name": "Tortilla on the Side",
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5501-flour-tortilla-burrito-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-4025",
       "sourceField": "items.CMG-4025.thumbnailUrl",
@@ -408,7 +409,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1031-large-side-of-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1031",
       "sourceField": "items.CMG-1031.thumbnailUrl",
@@ -423,7 +424,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1029-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1030",
       "sourceField": "items.CMG-1030.thumbnailUrl",
@@ -437,7 +438,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1025",
       "sourceField": "items.CMG-1025.thumbnailUrl",
@@ -452,7 +453,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1009-guacamole/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1009",
       "sourceField": "items.CMG-1009.thumbnailUrl",
@@ -466,7 +467,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5203-tomatillo-green-chili-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5400",
       "sourceField": "items.CMG-5400.thumbnailUrl",
@@ -481,7 +482,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5201-fresh-tomato-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1047",
       "sourceField": "items.CMG-1047.thumbnailUrl",
@@ -496,7 +497,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5202-roasted-chili-corn-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1048",
       "sourceField": "items.CMG-1048.thumbnailUrl",
@@ -506,55 +507,12 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-5416": {
-      "name": "Large Side of Cilantro Lime Sauce",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5412-cilantro-lime-sauce/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5416",
-      "sourceField": "items.CMG-5416.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5416",
-        "CMG-5415"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5413": {
-      "name": "Side of Cilantro Lime Sauce",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5413-side-of-cilantro-lime-sauce/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5413",
-      "sourceField": "items.CMG-5413.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5413"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1141": {
-      "name": "Side of Pollo Asado",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1141-side-of-pollo-asado/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1141",
-      "sourceField": "items.CMG-1141.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1141"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-1032": {
       "name": "Chips & Queso Blanco",
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1032-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1032",
       "sourceField": "items.CMG-1032.thumbnailUrl",
@@ -568,7 +526,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1033-large-chips-large-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1033",
       "sourceField": "items.CMG-1033.thumbnailUrl",
@@ -582,7 +540,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5365-chili-lime-chips-queso/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5365",
       "sourceField": "items.CMG-5365.thumbnailUrl",
@@ -596,7 +554,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1015-large-chips---large-guacamole/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1015",
       "sourceField": "items.CMG-1015.thumbnailUrl",
@@ -610,7 +568,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5364-chili-lime-chips-guacamole/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5364",
       "sourceField": "items.CMG-5364.thumbnailUrl",
@@ -624,7 +582,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1003-chips-and-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1003",
       "sourceField": "items.CMG-1003.thumbnailUrl",
@@ -638,7 +596,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1125-side-of-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1125",
       "sourceField": "items.CMG-1125.thumbnailUrl",
@@ -652,7 +610,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1126-side-of-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1126",
       "sourceField": "items.CMG-1126.thumbnailUrl",
@@ -666,7 +624,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5366-large-chili-lime-chips-guacamole/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5366",
       "sourceField": "items.CMG-5366.thumbnailUrl",
@@ -680,7 +638,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5367-large-chili-lime-chips-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5367",
       "sourceField": "items.CMG-5367.thumbnailUrl",
@@ -694,7 +652,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5204-tomatillo-red-chili-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1050",
       "sourceField": "items.CMG-1050.thumbnailUrl",
@@ -709,7 +667,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/CMG-1019-Small-Drink/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2001",
       "sourceField": "items.CMG-2001.thumbnailUrl",
@@ -723,7 +681,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/CMG-1019-Small-Drink/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2002",
       "sourceField": "items.CMG-2002.thumbnailUrl",
@@ -732,54 +690,12 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-2878": {
-      "name": "Open Water Still",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2878-order-water-still/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-2878",
-      "sourceField": "items.CMG-2878.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-2878"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-2849": {
-      "name": "Coke Zero",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2849-coke-zero/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-2849",
-      "sourceField": "items.CMG-2849.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-2849"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-2101": {
-      "name": "Apple Juice",
-      "recordType": "item",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2101-nantuckets-nectar-pressed-apple-juice/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-2101",
-      "sourceField": "items.CMG-2101.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-2101"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-2838": {
       "name": "Tractor Organic Lemonade",
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2838-tractor-organic-lemonade/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2838",
       "sourceField": "items.CMG-2838.thumbnailUrl",
@@ -788,12 +704,54 @@
       ],
       "alternateOfficialImages": []
     },
+    "chipotle-cmg-2101": {
+      "name": "Apple Juice",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2101-nantuckets-nectar-pressed-apple-juice/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-2101",
+      "sourceField": "items.CMG-2101.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-2101"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-2849": {
+      "name": "Coke Zero",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2849-coke-zero/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-2849",
+      "sourceField": "items.CMG-2849.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-2849"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-2878": {
+      "name": "Open Water Still",
+      "recordType": "item",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2878-order-water-still/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-2878",
+      "sourceField": "items.CMG-2878.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-2878"
+      ],
+      "alternateOfficialImages": []
+    },
     "chipotle-cmg-2013": {
       "name": "32 fl oz Tractor Organic Mandarin Agua Fresca",
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-mandarin-agua-fresca/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2013",
       "sourceField": "items.CMG-2013.thumbnailUrl",
@@ -807,7 +765,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-berry-agua-fresca/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2018",
       "sourceField": "items.CMG-2018.thumbnailUrl",
@@ -821,7 +779,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-berry-agua-fresca/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2017",
       "sourceField": "items.CMG-2017.thumbnailUrl",
@@ -835,7 +793,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-mandarin-agua-fresca/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2012",
       "sourceField": "items.CMG-2012.thumbnailUrl",
@@ -849,7 +807,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-organic-lemonade/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2010",
       "sourceField": "items.CMG-2010.thumbnailUrl",
@@ -863,7 +821,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-organic-lemonade/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2011",
       "sourceField": "items.CMG-2011.thumbnailUrl",
@@ -877,7 +835,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-watermelon-limeade/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2020",
       "sourceField": "items.CMG-2020.thumbnailUrl",
@@ -891,7 +849,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-ftn-watermelon-limeade/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2019",
       "sourceField": "items.CMG-2019.thumbnailUrl",
@@ -905,7 +863,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2810-mexican-coca-cola/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2810",
       "sourceField": "items.CMG-2810.thumbnailUrl",
@@ -919,7 +877,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2839-mexican-sprite/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2839",
       "sourceField": "items.CMG-2839.thumbnailUrl",
@@ -933,7 +891,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2022-jarritos-guava/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2022",
       "sourceField": "items.CMG-2022.thumbnailUrl",
@@ -947,7 +905,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2021-jarritos-mango/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2021",
       "sourceField": "items.CMG-2021.thumbnailUrl",
@@ -961,7 +919,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2805-san-pellegrino-sparkling-water/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2805",
       "sourceField": "items.CMG-2805.thumbnailUrl",
@@ -975,7 +933,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2883-poppi-orange/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2883",
       "sourceField": "items.CMG-2883.thumbnailUrl",
@@ -989,7 +947,7 @@
       "recordType": "item",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2884-poppi-strawberry-lemon/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2884",
       "sourceField": "items.CMG-2884.thumbnailUrl",
@@ -998,122 +956,107 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c": {
-      "name": "Josh Hart's High Protein Burrito",
+    "chipotle-meal-d9579e15-3a89-450d-8fd1-f30bd5d95970": {
+      "name": "Smoked Brisket Burrito Bowl",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/653abfb2-3b20-4b17-8638-d6a20b2c340c/50325e21-d8d5-4fd9-a167-638c8bf129c0.jpg",
+      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d9579e15-3a89-450d-8fd1-f30bd5d95970/23f8475f-e388-459e-a626-7d1908b450cb.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "653abfb2-3b20-4b17-8638-d6a20b2c340c",
+      "sourceRecordId": "d9579e15-3a89-450d-8fd1-f30bd5d95970",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "653abfb2-3b20-4b17-8638-d6a20b2c340c",
-        "ec59f2f3-0c3f-4082-82af-ca58727f3e9f"
+        "d9579e15-3a89-450d-8fd1-f30bd5d95970"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/653abfb2-3b20-4b17-8638-d6a20b2c340c/a4c72a53-3b4a-4081-848f-3bd4a4bc1de0.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/653abfb2-3b20-4b17-8638-d6a20b2c340c/a5a17074-0187-4190-9a06-67ab6c683d96.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/ec59f2f3-0c3f-4082-82af-ca58727f3e9f/8b07d54a-363d-475c-b4d2-e515a20a72df.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/ec59f2f3-0c3f-4082-82af-ca58727f3e9f/46e5e7ba-6002-49dc-816e-253ea265e33f.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/ec59f2f3-0c3f-4082-82af-ca58727f3e9f/56cdb1e0-b6e0-4020-88f6-cd2ddb1693e5.jpg"
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d9579e15-3a89-450d-8fd1-f30bd5d95970/214d0829-64df-4185-91a6-576c87b800ef.jpg",
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d9579e15-3a89-450d-8fd1-f30bd5d95970/de674a9f-72a7-4f50-92ae-a09e371b4cf3.jpg"
       ]
     },
-    "chipotle-meal-3916248a-68fd-4c0f-87e9-38d794e50d7e": {
-      "name": "Bardi Bowl with Chili Lime Chips",
+    "chipotle-meal-d5523d1d-c25a-4992-874a-b33906b653e2": {
+      "name": "Smoked Brisket Burrito",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/3916248a-68fd-4c0f-87e9-38d794e50d7e/79cd3ae5-9808-460d-910e-f2199e2bd314.jpg",
+      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d5523d1d-c25a-4992-874a-b33906b653e2/a4992a71-dd5e-4327-aef5-305d97b89be4.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "3916248a-68fd-4c0f-87e9-38d794e50d7e",
+      "sourceRecordId": "d5523d1d-c25a-4992-874a-b33906b653e2",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "3916248a-68fd-4c0f-87e9-38d794e50d7e"
+        "d5523d1d-c25a-4992-874a-b33906b653e2"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/3916248a-68fd-4c0f-87e9-38d794e50d7e/efec751f-97cf-4b2f-8de5-502c54ffd15b.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/3916248a-68fd-4c0f-87e9-38d794e50d7e/fe39d3e8-e943-4951-9f4a-0580624df5e3.jpg"
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d5523d1d-c25a-4992-874a-b33906b653e2/16867582-bfbc-4be2-8b37-2127bcf3c194.jpg",
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/d5523d1d-c25a-4992-874a-b33906b653e2/9658caf8-78d1-4674-a1ae-51abc9709689.jpg"
       ]
     },
-    "chipotle-meal-2b15ccfe-9059-4e25-9c84-67b5f46c18c9": {
-      "name": "Mikal Bridges High Protein Bowl",
+    "chipotle-meal-048f1fa2-43fa-4650-93a7-fb6d2be19fdd": {
+      "name": "Smoked Brisket Fajita Quesadilla",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/2b15ccfe-9059-4e25-9c84-67b5f46c18c9/194a8944-e374-4e5c-bad1-9edb871de002.jpg",
+      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/048f1fa2-43fa-4650-93a7-fb6d2be19fdd/ce4ea03e-7749-4d2b-a9cc-84b5cbaeddb5.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "2b15ccfe-9059-4e25-9c84-67b5f46c18c9",
+      "sourceRecordId": "048f1fa2-43fa-4650-93a7-fb6d2be19fdd",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "2b15ccfe-9059-4e25-9c84-67b5f46c18c9",
-        "f3038bca-5c62-4900-b33a-717650d03467"
+        "048f1fa2-43fa-4650-93a7-fb6d2be19fdd"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/2b15ccfe-9059-4e25-9c84-67b5f46c18c9/9e54cec7-4745-43c6-8985-02dce5d57745.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/2b15ccfe-9059-4e25-9c84-67b5f46c18c9/401312eb-d2a8-4f1b-a325-04e3bba480f1.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f3038bca-5c62-4900-b33a-717650d03467/9e725972-6afe-460d-bd0a-d10ce67c1c72.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f3038bca-5c62-4900-b33a-717650d03467/40de9988-85e8-4947-824f-02792175825c.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f3038bca-5c62-4900-b33a-717650d03467/d67a7ba7-e2fc-45ad-adf7-399e0582f32c.jpg"
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/048f1fa2-43fa-4650-93a7-fb6d2be19fdd/b86c86c0-86a6-4f05-9fbf-c57d6b02d469.jpg",
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/048f1fa2-43fa-4650-93a7-fb6d2be19fdd/6f3a5cd7-7319-4345-a56e-6159cd45adfd.jpg",
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/048f1fa2-43fa-4650-93a7-fb6d2be19fdd/726041ee-7c63-4748-bd6f-c8d459e3c454.jpg"
       ]
     },
-    "chipotle-meal-02774ed8-f878-4dc2-b6cd-5e86977b4907": {
-      "name": "The Salish Matter Meal",
+    "chipotle-meal-c4202368-5696-4809-b4b9-79f18c3a83de": {
+      "name": "Fan Favorite Chicken Bowl",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/02774ed8-f878-4dc2-b6cd-5e86977b4907/7363a28f-6159-4c96-abd1-a8a6035dec62.jpg",
+      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/c4202368-5696-4809-b4b9-79f18c3a83de/3091ef32-3929-484a-84ff-03911e980476.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "02774ed8-f878-4dc2-b6cd-5e86977b4907",
+      "sourceRecordId": "c4202368-5696-4809-b4b9-79f18c3a83de",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "02774ed8-f878-4dc2-b6cd-5e86977b4907"
+        "c4202368-5696-4809-b4b9-79f18c3a83de"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/02774ed8-f878-4dc2-b6cd-5e86977b4907/7561c832-7c93-4bc2-b0bb-96a659697271.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/02774ed8-f878-4dc2-b6cd-5e86977b4907/7e63177c-9ef7-46e6-af42-4d8b1d850e9c.jpg"
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/c4202368-5696-4809-b4b9-79f18c3a83de/0b0352af-4f6f-42ed-83f1-3e96465b19a8.jpg",
+        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/c4202368-5696-4809-b4b9-79f18c3a83de/a2ab8dce-11f2-4e35-b216-46b06d707b63.jpg"
       ]
     },
-    "chipotle-meal-f4929790-1d6c-4297-a5bd-acdc7f8b67c6": {
-      "name": "Tara Davis-Woodhall High Protein Bowl",
+    "chipotle-meal-497c2d8b-403a-4d57-87af-35ebf13a95f7": {
+      "name": "Fan Favorite Steak Salad",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f4929790-1d6c-4297-a5bd-acdc7f8b67c6/b03fd625-75e9-419b-b2fb-4de31e89b68a.jpg",
+      "image": "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/497c2d8b-403a-4d57-87af-35ebf13a95f7/3694e9d5-8023-43f2-a275-32ee639ac6cc.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "f4929790-1d6c-4297-a5bd-acdc7f8b67c6",
+      "sourceRecordId": "497c2d8b-403a-4d57-87af-35ebf13a95f7",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "f4929790-1d6c-4297-a5bd-acdc7f8b67c6",
-        "8aebe083-fb22-4113-973c-cb22ca4f2c19"
+        "497c2d8b-403a-4d57-87af-35ebf13a95f7"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f4929790-1d6c-4297-a5bd-acdc7f8b67c6/62aa27d9-829c-497a-ad2c-41abeb9bab84.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/f4929790-1d6c-4297-a5bd-acdc7f8b67c6/8013d575-3e55-4513-b792-aaa054b87ff2.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/8aebe083-fb22-4113-973c-cb22ca4f2c19/736e937a-f922-4767-b100-a39f7424316d.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/8aebe083-fb22-4113-973c-cb22ca4f2c19/578d874a-4d06-4ded-9b72-d6177023968e.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/8aebe083-fb22-4113-973c-cb22ca4f2c19/d43371ea-b7f5-4296-ab53-ebe4e0904104.jpg"
+        "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/497c2d8b-403a-4d57-87af-35ebf13a95f7/bec1b8d2-3923-49da-829b-cc89f2348f8f.jpg",
+        "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/497c2d8b-403a-4d57-87af-35ebf13a95f7/634fbb03-9d0c-4734-a344-e14dae81c256.jpg"
       ]
     },
-    "chipotle-meal-e1d03f68-0189-499b-8c55-403b7058acdd": {
-      "name": "Hunter Woodhall's High Protein Bowl",
+    "chipotle-meal-d14b1ade-2137-4580-8bc5-8992145c07d0": {
+      "name": "Fan Favorite Veggie Burrito",
       "recordType": "item",
-      "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/e1d03f68-0189-499b-8c55-403b7058acdd/637dbe58-62a6-4d1d-8103-a646fe445e19.jpg",
+      "image": "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/d14b1ade-2137-4580-8bc5-8992145c07d0/fbc9dd71-f006-45a0-a6f6-2ee989060a67.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
-      "sourceRecordId": "e1d03f68-0189-499b-8c55-403b7058acdd",
+      "sourceRecordId": "d14b1ade-2137-4580-8bc5-8992145c07d0",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
       "generatedSourceIds": [
-        "e1d03f68-0189-499b-8c55-403b7058acdd",
-        "57a2be3f-63ee-49c0-9de2-3162ad80c22c"
+        "d14b1ade-2137-4580-8bc5-8992145c07d0"
       ],
       "alternateOfficialImages": [
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/e1d03f68-0189-499b-8c55-403b7058acdd/2d13e82c-b330-4226-871b-a5f8473ed4b9.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/e1d03f68-0189-499b-8c55-403b7058acdd/dcd36210-3b42-401b-a0c0-426b7366c825.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/57a2be3f-63ee-49c0-9de2-3162ad80c22c/139867c1-8392-492b-88dd-85488b917d41.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/57a2be3f-63ee-49c0-9de2-3162ad80c22c/bed63287-7224-49a0-9de1-f99aa2cf9f75.jpg",
-        "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/57a2be3f-63ee-49c0-9de2-3162ad80c22c/45034dd9-d65f-44f5-b7f7-8f795e671666.jpg"
+        "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/d14b1ade-2137-4580-8bc5-8992145c07d0/998b9885-e4d7-4864-9236-0ab1b6787271.jpg",
+        "https://chipotlestrg-cdn.chipotle.com/assets/menuinnovation/pcms/d14b1ade-2137-4580-8bc5-8992145c07d0/d13943fb-aa9a-426b-a681-076cb71ea485.jpg"
       ]
     },
     "chipotle-meal-56ab2f6e-747d-46f9-9cf6-9ebc2855d86d": {
@@ -1121,7 +1064,7 @@
       "recordType": "item",
       "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/56ab2f6e-747d-46f9-9cf6-9ebc2855d86d/9632ff52-852c-407c-a976-ea36915d16ac.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
       "sourceRecordId": "56ab2f6e-747d-46f9-9cf6-9ebc2855d86d",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
@@ -1138,7 +1081,7 @@
       "recordType": "item",
       "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/6ba21999-f6b8-4a83-803a-bf68ef319c5e/de55cda5-b30a-46c3-ab4f-9573f36b2052.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
       "sourceRecordId": "6ba21999-f6b8-4a83-803a-bf68ef319c5e",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
@@ -1155,7 +1098,7 @@
       "recordType": "item",
       "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/2991ff70-3dfb-47af-84e0-cbe547e5395f/da217cc8-49a0-49d1-8449-5f61ee28a66f.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
       "sourceRecordId": "2991ff70-3dfb-47af-84e0-cbe547e5395f",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
@@ -1172,7 +1115,7 @@
       "recordType": "item",
       "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/be88e387-62ed-4271-877c-7216b6485387/9fc6a0b1-a5d0-4422-80d2-5481198886fe.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
       "sourceRecordId": "be88e387-62ed-4271-877c-7216b6485387",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
@@ -1189,7 +1132,7 @@
       "recordType": "item",
       "image": "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/1a3697bb-88c5-4f2e-a061-85ac3cfa0a28/ed224dc0-57ca-4789-a2b8-f721539d800d.jpg",
       "method": "online_meal_web_primary",
-      "sourceFile": "data/raw/chipotle/online-meals.json",
+      "sourceFile": "data/restaurants/chipotle/raw/online-meals.json",
       "sourceEndpoint": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemeals?channelId=web",
       "sourceRecordId": "1a3697bb-88c5-4f2e-a061-85ac3cfa0a28",
       "sourceField": "primaryImages[imageCategory=WEB].imageUrl",
@@ -1201,26 +1144,12 @@
         "https://miinternal-cdn.chipotle.com/assets/menuinnovation/pcms/1a3697bb-88c5-4f2e-a061-85ac3cfa0a28/2cd3817c-b5f9-4363-a14c-cc0e0dd508a1.jpg"
       ]
     },
-    "chipotle-cmg-4026": {
-      "name": "Double Wrap with Tortilla",
-      "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5501-flour-tortilla-burrito-size/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-4026",
-      "sourceField": "items.CMG-4026.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-4026"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-5051": {
       "name": "Black Beans",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5051--black-beans/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5051",
       "sourceField": "items.CMG-5051.thumbnailUrl",
@@ -1234,7 +1163,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5052-pinto-beans/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5052",
       "sourceField": "items.CMG-5052.thumbnailUrl",
@@ -1248,7 +1177,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5203-tomatillo-green-chili-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5203",
       "sourceField": "items.CMG-5203.thumbnailUrl",
@@ -1262,7 +1191,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5204-tomatillo-red-chili-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5204",
       "sourceField": "items.CMG-5204.thumbnailUrl",
@@ -1276,7 +1205,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5251-sour-cream/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5251",
       "sourceField": "items.CMG-5251.thumbnailUrl",
@@ -1290,7 +1219,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5252-monterey-jack-cheese/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5252",
       "sourceField": "items.CMG-5252.thumbnailUrl",
@@ -1304,7 +1233,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1031-large-side-of-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1029",
       "sourceField": "items.CMG-1029.thumbnailUrl",
@@ -1318,7 +1247,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5201-fresh-tomato-salsa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5201",
       "sourceField": "items.CMG-5201.thumbnailUrl",
@@ -1327,12 +1256,40 @@
       ],
       "alternateOfficialImages": []
     },
+    "chipotle-cmg-5202": {
+      "name": "Roasted Chili-Corn Salsa",
+      "recordType": "ingredient",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5202-roasted-chili-corn-salsa/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5202",
+      "sourceField": "items.CMG-5202.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5202"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-cmg-1001": {
+      "name": "Guacamole",
+      "recordType": "ingredient",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-1001",
+      "sourceField": "items.CMG-1001.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-1001"
+      ],
+      "alternateOfficialImages": []
+    },
     "chipotle-cmg-5351": {
       "name": "Romaine Lettuce",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5351-romaine-lettuce/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5351",
       "sourceField": "items.CMG-5351.thumbnailUrl",
@@ -1346,7 +1303,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5101-fajita-veggies/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5101",
       "sourceField": "items.CMG-5101.thumbnailUrl",
@@ -1355,54 +1312,12 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-5202": {
-      "name": "Roasted Chili-Corn Salsa",
-      "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5202-roasted-chili-corn-salsa/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5202",
-      "sourceField": "items.CMG-5202.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5202"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-5412": {
-      "name": "Cilantro Lime Sauce",
-      "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5412-cilantro-lime-sauce/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5412",
-      "sourceField": "items.CMG-5412.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5412"
-      ],
-      "alternateOfficialImages": []
-    },
-    "chipotle-cmg-1001": {
-      "name": "Guacamole",
-      "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1001",
-      "sourceField": "items.CMG-1001.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-1001"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-5301": {
       "name": "Guacamole",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5301",
       "sourceField": "items.CMG-5301.thumbnailUrl",
@@ -1416,7 +1331,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5353--chipotle-honey-vinaigrette/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5353",
       "sourceField": "items.CMG-5353.thumbnailUrl",
@@ -1430,7 +1345,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5001-white-rice/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5001",
       "sourceField": "items.CMG-5001.thumbnailUrl",
@@ -1444,7 +1359,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5353--chipotle-honey-vinaigrette/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5354",
       "sourceField": "items.CMG-5354.thumbnailUrl",
@@ -1458,7 +1373,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5002-brown-rice/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5002",
       "sourceField": "items.CMG-5002.thumbnailUrl",
@@ -1467,17 +1382,17 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-5414": {
-      "name": "Cilantro Lime Sauce",
+    "chipotle-cmg-4026": {
+      "name": "Double Wrap with Tortilla",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5412-cilantro-lime-sauce/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5501-flour-tortilla-burrito-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5414",
-      "sourceField": "items.CMG-5414.thumbnailUrl",
+      "sourceRecordId": "CMG-4026",
+      "sourceField": "items.CMG-4026.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-5414"
+        "CMG-4026"
       ],
       "alternateOfficialImages": []
     },
@@ -1486,7 +1401,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1031-large-side-of-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1034",
       "sourceField": "items.CMG-1034.thumbnailUrl",
@@ -1500,7 +1415,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1207",
       "sourceField": "items.CMG-1207.thumbnailUrl",
@@ -1514,7 +1429,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1031-large-side-of-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-4134",
       "sourceField": "items.CMG-4134.thumbnailUrl",
@@ -1528,7 +1443,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1402-kids-fruit/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1402",
       "sourceField": "items.CMG-1402.thumbnailUrl",
@@ -1542,7 +1457,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1002-chips/web-desktop/chips.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1401",
       "sourceField": "items.CMG-1401.thumbnailUrl",
@@ -1551,26 +1466,12 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-cmg-5553": {
-      "name": "Organic Chocolate Milk",
-      "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5553-organic-chocolate-milk/web-desktop/order.png",
-      "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
-      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-5553",
-      "sourceField": "items.CMG-5553.thumbnailUrl",
-      "generatedSourceIds": [
-        "CMG-5553"
-      ],
-      "alternateOfficialImages": []
-    },
     "chipotle-cmg-5552": {
       "name": "Organic Apple Juice",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5552-kids-organic-apple-juice/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5552",
       "sourceField": "items.CMG-5552.thumbnailUrl",
@@ -1584,7 +1485,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/CMG-1019-Small-Drink/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5551",
       "sourceField": "items.CMG-5551.thumbnailUrl",
@@ -1593,12 +1494,26 @@
       ],
       "alternateOfficialImages": []
     },
+    "chipotle-cmg-5553": {
+      "name": "Organic Chocolate Milk",
+      "recordType": "ingredient",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5553-organic-chocolate-milk/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-5553",
+      "sourceField": "items.CMG-5553.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-5553"
+      ],
+      "alternateOfficialImages": []
+    },
     "chipotle-cmg-5554": {
       "name": "Organic Milk",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5554-organic-milk/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5554",
       "sourceField": "items.CMG-5554.thumbnailUrl",
@@ -1612,7 +1527,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5401-flour-tortilla-taco-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5501",
       "sourceField": "items.CMG-5501.thumbnailUrl",
@@ -1626,7 +1541,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5401-flour-tortilla-taco-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5501",
       "sourceField": "items.CMG-5501.thumbnailUrl",
@@ -1640,7 +1555,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5503-crispy-corn-tortilla/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5503",
       "sourceField": "items.CMG-5503.thumbnailUrl",
@@ -1654,7 +1569,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5503-crispy-corn-tortilla/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5503",
       "sourceField": "items.CMG-5503.thumbnailUrl",
@@ -1668,7 +1583,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5503-crispy-corn-tortilla/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5403",
       "sourceField": "items.CMG-5403.thumbnailUrl",
@@ -1682,7 +1597,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5401-flour-tortilla-taco-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5404",
       "sourceField": "items.CMG-5404.thumbnailUrl",
@@ -1696,7 +1611,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5401-flour-tortilla-taco-size/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5401",
       "sourceField": "items.CMG-5401.thumbnailUrl",
@@ -1705,12 +1620,53 @@
       ],
       "alternateOfficialImages": []
     },
+    "chipotle-cmg-4026-burrito-base": {
+      "name": "Tortilla",
+      "recordType": "ingredient",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5501-flour-tortilla-burrito-size/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-4026",
+      "sourceField": "items.CMG-4026.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-4026"
+      ],
+      "alternateOfficialImages": []
+    },
+    "chipotle-salad-supergreens-base": {
+      "name": "Supergreens Salad Mix",
+      "recordType": "ingredient",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
+      "method": "menu_metadata_item_thumbnail",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
+      "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
+      "sourceRecordId": "CMG-302",
+      "sourceField": "items.CMG-302.thumbnailUrl",
+      "generatedSourceIds": [
+        "CMG-302",
+        "CMG-305",
+        "CMG-306",
+        "CMG-303",
+        "CMG-301",
+        "CMG-304",
+        "CMG-310"
+      ],
+      "alternateOfficialImages": [
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
+        "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png"
+      ]
+    },
     "chipotle-protein-steak": {
       "name": "Steak",
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-2",
       "sourceField": "items.CMG-2.thumbnailUrl",
@@ -1727,7 +1683,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1202",
       "sourceField": "items.CMG-1202.thumbnailUrl",
@@ -1741,7 +1697,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-202",
       "sourceField": "items.CMG-202.thumbnailUrl",
@@ -1755,7 +1711,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3003",
       "sourceField": "items.CMG-3003.thumbnailUrl",
@@ -1769,7 +1725,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6602-steak/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3103",
       "sourceField": "items.CMG-3103.thumbnailUrl",
@@ -1783,7 +1739,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1",
       "sourceField": "items.CMG-1.thumbnailUrl",
@@ -1800,7 +1756,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1201",
       "sourceField": "items.CMG-1201.thumbnailUrl",
@@ -1814,7 +1770,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-201",
       "sourceField": "items.CMG-201.thumbnailUrl",
@@ -1828,7 +1784,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3002",
       "sourceField": "items.CMG-3002.thumbnailUrl",
@@ -1842,7 +1798,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6601-chicken/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3102",
       "sourceField": "items.CMG-3102.thumbnailUrl",
@@ -1856,7 +1812,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3",
       "sourceField": "items.CMG-3.thumbnailUrl",
@@ -1873,7 +1829,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1203",
       "sourceField": "items.CMG-1203.thumbnailUrl",
@@ -1887,7 +1843,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-203",
       "sourceField": "items.CMG-203.thumbnailUrl",
@@ -1901,7 +1857,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3004",
       "sourceField": "items.CMG-3004.thumbnailUrl",
@@ -1915,7 +1871,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6603-carnitas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3104",
       "sourceField": "items.CMG-3104.thumbnailUrl",
@@ -1929,7 +1885,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-6",
       "sourceField": "items.CMG-6.thumbnailUrl",
@@ -1945,7 +1901,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1206",
       "sourceField": "items.CMG-1206.thumbnailUrl",
@@ -1959,7 +1915,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-206",
       "sourceField": "items.CMG-206.thumbnailUrl",
@@ -1973,7 +1929,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-4",
       "sourceField": "items.CMG-4.thumbnailUrl",
@@ -1990,7 +1946,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1204",
       "sourceField": "items.CMG-1204.thumbnailUrl",
@@ -2004,7 +1960,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-204",
       "sourceField": "items.CMG-204.thumbnailUrl",
@@ -2018,7 +1974,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3005",
       "sourceField": "items.CMG-3005.thumbnailUrl",
@@ -2032,7 +1988,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6604-barbacoa/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3105",
       "sourceField": "items.CMG-3105.thumbnailUrl",
@@ -2046,7 +2002,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-5",
       "sourceField": "items.CMG-5.thumbnailUrl",
@@ -2063,7 +2019,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-1205",
       "sourceField": "items.CMG-1205.thumbnailUrl",
@@ -2077,7 +2033,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-205",
       "sourceField": "items.CMG-205.thumbnailUrl",
@@ -2091,7 +2047,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3006",
       "sourceField": "items.CMG-3006.thumbnailUrl",
@@ -2105,7 +2061,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-6605-sofritas/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3106",
       "sourceField": "items.CMG-3106.thumbnailUrl",
@@ -2114,76 +2070,76 @@
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-protein-pollo-asado": {
-      "name": "Pollo Asado",
+    "chipotle-protein-smoked-brisket": {
+      "name": "Smoked Brisket",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5163-pollo-asado/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-11",
-      "sourceField": "items.CMG-11.thumbnailUrl",
+      "sourceRecordId": "CMG-10",
+      "sourceField": "items.CMG-10.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-11",
-        "CMG-113",
-        "CMG-311",
-        "CMG-412"
+        "CMG-10",
+        "CMG-112",
+        "CMG-310",
+        "CMG-410"
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-protein-pollo-asado-taco": {
-      "name": "Pollo Asado",
+    "chipotle-protein-smoked-brisket-taco": {
+      "name": "Smoked Brisket",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5163-pollo-asado/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-1212",
-      "sourceField": "items.CMG-1212.thumbnailUrl",
+      "sourceRecordId": "CMG-1211",
+      "sourceField": "items.CMG-1211.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-1212"
+        "CMG-1211"
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-protein-pollo-asado-tacos-3": {
-      "name": "Pollo Asado",
+    "chipotle-protein-smoked-brisket-tacos-3": {
+      "name": "Smoked Brisket",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5163-pollo-asado/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-211",
-      "sourceField": "items.CMG-211.thumbnailUrl",
+      "sourceRecordId": "CMG-210",
+      "sourceField": "items.CMG-210.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-211"
+        "CMG-210"
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-protein-pollo-asado-kids-byo": {
-      "name": "Pollo Asado",
+    "chipotle-protein-smoked-brisket-kids-byo": {
+      "name": "Smoked Brisket",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5163-pollo-asado/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-3013",
-      "sourceField": "items.CMG-3013.thumbnailUrl",
+      "sourceRecordId": "CMG-3012",
+      "sourceField": "items.CMG-3012.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-3013"
+        "CMG-3012"
       ],
       "alternateOfficialImages": []
     },
-    "chipotle-protein-pollo-asado-kids-quesadilla": {
-      "name": "Pollo Asado",
+    "chipotle-protein-smoked-brisket-kids-quesadilla": {
+      "name": "Smoked Brisket",
       "recordType": "ingredient",
-      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-5163-pollo-asado/web-desktop/order.png",
+      "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-112-brisket/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
-      "sourceRecordId": "CMG-3111",
-      "sourceField": "items.CMG-3111.thumbnailUrl",
+      "sourceRecordId": "CMG-3110",
+      "sourceField": "items.CMG-3110.thumbnailUrl",
       "generatedSourceIds": [
-        "CMG-3111"
+        "CMG-3110"
       ],
       "alternateOfficialImages": []
     },
@@ -2192,7 +2148,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3007",
       "sourceField": "items.CMG-3007.thumbnailUrl",
@@ -2206,7 +2162,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1025-large-side-of-guac/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3107",
       "sourceField": "items.CMG-3107.thumbnailUrl",
@@ -2220,7 +2176,7 @@
       "recordType": "ingredient",
       "image": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1031-large-side-of-queso-blanco/web-desktop/order.png",
       "method": "menu_metadata_item_thumbnail",
-      "sourceFile": "data/raw/chipotle/menu-metadata.json",
+      "sourceFile": "data/restaurants/chipotle/raw/menu-metadata.json",
       "sourceEndpoint": "https://services.chipotle.com/menu-metadata/v1/menu-metadata?channel=web&region=US",
       "sourceRecordId": "CMG-3011",
       "sourceField": "items.CMG-3011.thumbnailUrl",

@@ -357,7 +357,7 @@ export default function ProteinScoreDetails({
                             <span className={`mt-0.5 block text-xs font-semibold ${hasScore && itemTier ? tierColors[itemTier].text : "text-slate-400 dark:text-slate-400"}`}>
                               {hasScore && itemTier
                                 ? `${formatProteinScoreDisplay(itemScore)}g / 100 cal · ${PROTEIN_SCORE_TIER_SCALE[itemTier].label}`
-                                : `N/A · ${formatMacroDisplayNumber(item.protein)}g protein · ${formatMacroDisplayNumber(item.calories)} cal`}
+                                : `N/A · ${formatMacroDisplayNumber(item.protein)}g protein · ${formatMacroDisplayNumber(item.calories, "calories")} cal`}
                             </span>
                           </span>
                           {hasScore ? <ChevronRight className="h-4 w-4 shrink-0 text-slate-400 dark:text-slate-400" aria-hidden="true" /> : null}

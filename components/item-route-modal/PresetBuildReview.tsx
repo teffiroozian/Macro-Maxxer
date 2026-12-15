@@ -18,6 +18,7 @@ import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import SurfaceCard from "@/components/ui/SurfaceCard";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
+import { roundCalories } from "@/lib/calorieRounding";
 
 type SelectedEntry = [string, { item: MenuItem; quantity: number }];
 type IngredientDiffStatus = "added" | "modified";
@@ -40,7 +41,7 @@ export function IngredientMacroSummary({ nutrition }: { nutrition?: Nutrition })
     return (
         <p className="mt-1 truncate text-[11px] font-semibold tracking-tight text-slate-400">
             <span className={macroColorTokens.calories.valueClassName}>
-                {Math.round(nutrition.calories)} Cal
+                {roundCalories(nutrition.calories)} Cal
             </span>
             <span className="mx-1 text-slate-300">·</span>
             <span className={macroColorTokens.protein.valueClassName}>

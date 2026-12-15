@@ -3,18 +3,18 @@
   "sourceType": "official-universal-menurules-api",
   "source": "https://services.chipotle.com/menuinnovation/v1/universalmenus/menurules?country=US",
   "country": "US",
-  "retrieved": "2026-08-31T17:34:53.457Z",
+  "retrieved": "2026-12-15T03:03:47.028Z",
   "collectorScript": "scripts/collect/chipotle-menu-rules.ts",
   "recordCountsByCategory": {
-    "entrees": 102,
-    "sides": 50,
-    "drinks": 84,
+    "entrees": 121,
+    "sides": 52,
+    "drinks": 87,
     "nonFoodItems": 3
   },
-  "totalRecords": 239,
+  "totalRecords": 263,
   "sampleItemRuleFieldCheck": {
-    "sampleItemId": "CMG-6",
-    "sampleItemName": "Veggie Burrito",
+    "sampleItemId": "CMG-15",
+    "sampleItemName": "Chipotle Honey Chicken Burrito",
     "expectedFields": [
       "maxContents",
       "maxCustomizations",

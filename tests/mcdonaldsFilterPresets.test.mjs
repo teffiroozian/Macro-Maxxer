@@ -43,7 +43,8 @@ test("generated fries images are the source of truth for all runtime sizes", asy
 });
 
 test("20/40-piece nugget variants are data-owned shareables and excluded from Main entrées", async () => {
-  const ids = ["mcd-item-200573", "mcd-item-200577", "mcd-item-203836", "mcd-item-203838"];
+  // Spicy McNuggets (203836/203838) left the menu in the Dec 15 2026 re-import.
+  const ids = ["mcd-item-200573", "mcd-item-200577"];
   const generated = JSON.parse(await readFile(new URL("../data/restaurants/mcdonalds/generated/restaurant.json", import.meta.url), "utf8"));
   for (const id of ids) {
     const sourceVariant = generated.items.flatMap((item) => item.variants ?? []).find((variant) => variant.id === id);
@@ -57,8 +58,8 @@ test("20/40-piece nugget variants are data-owned shareables and excluded from Ma
   const shareables = filterMenuItems({ ...common, filters: selectCategoryPreset({}, presets.shareables) });
   assert.deepEqual(shareables.map((item) => item.defaultVariantId).sort(), [...ids].sort());
   const main = filterMenuItems({ ...common, filters: selectCategoryPreset({}, presets.main) });
-  assert.equal(main.length, 46);
-  assert.equal(shareables.length, 4);
+  assert.equal(main.length, 44); // 46 before Spicy McNuggets 6 and 10 piece left the menu
+  assert.equal(shareables.length, 2);
   assert.ok(main.every((item) => !ids.includes(item.defaultVariantId)));
   const all = filterMenuItems({ ...common, filters: selectCategoryPreset({}, presets.all) });
   assert.ok(ids.every((id) => all.some((item) => item.defaultVariantId === id)));

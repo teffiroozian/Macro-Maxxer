@@ -9,13 +9,13 @@ import {
   type CoreNutritionKey,
   type NutritionCoverageTotals,
 } from "@/lib/nutrition";
+import { formatCalorieNumber } from "@/lib/calorieRounding";
 
 const HEAD: Record<CoreNutritionKey, string> = { calories: "Cal", protein: "Protein", carbs: "Carbs", totalFat: "Fat" };
 
 function cell(key: CoreNutritionKey, value: number | undefined) {
   if (value === undefined || !Number.isFinite(value)) return "—";
-  const rounded = Math.round(value);
-  return key === "calories" ? rounded.toLocaleString("en-US") : `${rounded}g`;
+  return key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
 }
 
 export function NutritionBreakdownTable({ result }: { result: NutritionCoverageTotals }) {
@@ -30,7 +30,7 @@ export function NutritionBreakdownTable({ result }: { result: NutritionCoverageT
         </thead>
         <tbody>
           {result.rows.map((row) => (
-            <tr key={row.key} className="border-t border-[#eef2f6]">
+            <tr key={row.key} className="border-t border-surface-well">
               <th scope="row" className="truncate py-1.5 pr-2 text-left font-semibold text-slate-700 dark:text-slate-200">{row.quantity > 1 ? `${row.quantity}× ` : ""}{row.label}</th>
               {CORE_NUTRITION_KEYS.map((key) => (
                 <td key={key} className={`py-1.5 text-right font-semibold ${row.values[key] === undefined ? "text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{cell(key, row.values[key])}</td>
@@ -69,7 +69,7 @@ export default function NutritionBreakdown({ result, tableFirst = false, classNa
         aria-expanded={open}
         aria-controls={id}
         onClick={() => setOpen(!open)}
-        className="flex min-h-12 w-full cursor-pointer items-center gap-2.5 rounded-2xl bg-[#f8fafc] px-3.5 py-2.5 text-left focus-ring dark:bg-app-background"
+        className="flex min-h-12 w-full cursor-pointer items-center gap-2.5 rounded-2xl bg-slate-50 px-3.5 py-2.5 text-left focus-ring dark:bg-app-background"
       >
         <Info size={16} strokeWidth={2.4} className="shrink-0 text-slate-400" aria-hidden="true" />
         <span className="min-w-0 flex-1 text-[13px] font-semibold leading-snug text-slate-600 dark:text-slate-300">{summary}</span>

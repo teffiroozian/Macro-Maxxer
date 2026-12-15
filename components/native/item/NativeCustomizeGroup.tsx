@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import type { MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
 import NativeStepper from "./NativeStepper";
@@ -26,7 +26,7 @@ const noneKind = (name: string) => (/^(no\b|none$)/i.test(name.trim()) ? (/meat|
 
 function RowArt({ name, image }: { name: string; image?: string }) {
   const none = noneKind(name);
-  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-[#f1f5f9] dark:bg-surface-hover"><NativeNoneArt kind={none} size={36} /></span>;
+  if (none) return <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-slate-100 dark:bg-surface-hover"><NativeNoneArt kind={none} size={36} /></span>;
   return <NativeImageWell src={image} className="size-12 shrink-0 rounded-[14px] p-1" />;
 }
 
@@ -51,7 +51,7 @@ const Chevron = () => (
 export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
   const t = row.target;
   const body = <RowBody row={row} />;
-  const border = first ? "" : "border-t border-[#f1f5f9]";
+  const border = first ? "" : "border-t border-slate-100";
   if (row.control.kind === "radio") {
     const onClick = () => {
       if (t.type === "ingredient") handlers.selectSingleIngredient(t.id, t.idsInTab);
@@ -120,6 +120,8 @@ type IncludedEntry =
   | { kind: "row"; key: string; name: string; group: string; row: CustomizeRow; link?: string }
   | { kind: "fixed"; key: string; name: string; group: string; part: FixedPart };
 
+const SWIPE_TAB = 64;
+
 // One group at a time behind plain text tabs. "Included" always comes first:
 // everything on the item, in the order it's stacked. Parts with one pick (bun,
 // protein) link to their tab; parts nobody can change are listed without a control.
@@ -143,10 +145,23 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
   const [activeId, setActiveId] = useState(() => tabs.find((t) => t.id === initialTabId)?.id ?? tabs[0]?.id);
   const [sort, setSort] = useState<ChoiceSort>("lowest-calories");
   const active = tabs.find((t) => t.id === activeId) ?? tabs[0];
+  // Swipe left or right across the list to move to the next or previous tab.
+  const swipe = useRef<{ x: number; y: number; horizontal?: boolean } | null>(null);
+  const swiped = useRef(false);
+  const [dx, setDx] = useState(0);
   if (!active) return null;
   const onIncluded = active.id === "__included";
   const isRadio = !onIncluded && active.rows[0]?.control.kind === "radio";
   const openTab = (id: string) => { setActiveId(id); document.getElementById(`customize-tab-${id}`)?.scrollIntoView({ block: "nearest", inline: "nearest" }); };
+  const index = tabs.indexOf(active);
+  const endSwipe = () => {
+    const s = swipe.current;
+    swipe.current = null;
+    swiped.current = Boolean(s?.horizontal);
+    const next = dx <= -SWIPE_TAB ? tabs[index + 1] : dx >= SWIPE_TAB ? tabs[index - 1] : undefined;
+    setDx(0);
+    if (next) openTab(next.id);
+  };
   return (
     <div className="flex flex-col">
       <div role="tablist" aria-label="Customize groups" className="flex gap-5 overflow-x-auto border-b border-slate-200 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:border-divider">
@@ -164,10 +179,32 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
       </div>
       {/* Included keeps the stacking order, so only the choice tabs sort. */}
       {!onIncluded ? <NativeSortControl title={active.title} sort={sort} onChange={setSort} className="px-5 pt-3" /> : null}
-      <div role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title} className={`px-5 ${onIncluded ? "pt-2" : "pt-1"}`}>
+      <div role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title}
+        className={`min-h-[45vh] px-5 ${onIncluded ? "pt-2" : "pt-1"} ${dx ? "" : "transition-transform duration-200 ease-out"}`}
+        style={{ touchAction: "pan-y", transform: dx ? `translateX(${dx * 0.35}px)` : undefined }}
+        onPointerDown={(event) => {
+          // The screen's left edge belongs to the iPhone's swipe back.
+          if (event.pointerType === "touch" && event.clientX < 28) return;
+          swipe.current = { x: event.clientX, y: event.clientY };
+        }}
+        onPointerMove={(event) => {
+          const s = swipe.current; if (!s) return;
+          const x = event.clientX - s.x; const y = event.clientY - s.y;
+          if (s.horizontal === undefined && (Math.abs(x) > 10 || Math.abs(y) > 10)) {
+            s.horizontal = Math.abs(x) > Math.abs(y) * 1.5;
+            if (!s.horizontal) { swipe.current = null; return; }
+            event.currentTarget.setPointerCapture(event.pointerId);
+          }
+          // No tab past the first or last: the list only gives a little.
+          const edge = (x > 0 && index === 0) || (x < 0 && index === tabs.length - 1);
+          if (s.horizontal) setDx(edge ? x / 4 : x);
+        }}
+        onPointerUp={endSwipe} onPointerCancel={() => { swipe.current = null; setDx(0); }}
+        // A swipe must not also tap the row under the finger.
+        onClickCapture={(event) => { if (swiped.current) { event.stopPropagation(); event.preventDefault(); swiped.current = false; } }}>
         {onIncluded
           ? included.map((entry, index) => {
-            const border = index === 0 ? "" : "border-t border-[#f1f5f9]";
+            const border = index === 0 ? "" : "border-t border-slate-100";
             if (entry.kind === "fixed") {
               return (
                 <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>

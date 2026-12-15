@@ -2,6 +2,7 @@
 import NativeComboHero from "./NativeComboHero";
 import { usableImage } from "./NativeImageWell";
 import { CARD_RING, CARD_RING_SELECTED, Radio, ringTransition } from "./NativeSectionCard";
+import { roundCalories } from "@/lib/calorieRounding";
 
 export default function NativeMealTypePicker({ comboType, onChange, itemImage, sideImage, drinkImage, entreeCalories, comboMinCalories, bowl = false }: {
   comboType: "just-item" | "combo-meal"; onChange: (next: "just-item" | "combo-meal") => void;
@@ -20,7 +21,7 @@ export default function NativeMealTypePicker({ comboType, onChange, itemImage, s
   const cal = (id: "just-item" | "combo-meal") => {
     const value = id === "just-item" ? entreeCalories : comboMinCalories;
     if (value === undefined || !Number.isFinite(value)) return "";
-    return `${Math.round(value).toLocaleString("en-US")}${id === "combo-meal" ? "+" : ""} cal`;
+    return `${roundCalories(value).toLocaleString("en-US")}${id === "combo-meal" ? "+" : ""} cal`;
   };
   return (
     <div role="radiogroup" aria-label="Order type" className="grid grid-cols-2 gap-[10px] px-5">
@@ -28,9 +29,9 @@ export default function NativeMealTypePicker({ comboType, onChange, itemImage, s
         const selected = option.id === comboType;
         return (
           <button key={option.id} type="button" role="radio" aria-checked={selected} onClick={() => onChange(option.id)}
-            className={`relative flex flex-col gap-3 rounded-[22px] bg-white px-2 pb-[14px] pt-2 dark:bg-surface-card ${ringTransition} ${selected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
+            className={`relative flex flex-col gap-3 rounded-3xl bg-white px-2 pb-[14px] pt-2 dark:bg-surface-card ${ringTransition} ${selected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
             {option.id === "just-item" ? (
-              <span className="relative flex h-[136px] items-center justify-center overflow-hidden rounded-2xl bg-[#f1f5f9] dark:bg-surface-hover">
+              <span className="relative flex h-[136px] items-center justify-center overflow-hidden rounded-2xl bg-slate-100 dark:bg-surface-hover">
                 {img(itemImage, bowl ? "relative h-[150px] w-[150px]" : "relative h-[118px] w-[118px]", {})}
               </span>
             ) : (

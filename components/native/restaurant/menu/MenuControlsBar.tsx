@@ -1,3 +1,4 @@
+import Tabs from "@/components/native/kit/Tabs";
 import { ArrowUpNarrowWide, LayoutGrid, Rows3, SlidersHorizontal } from "lucide-react";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import { METRIC_LABELS } from "@/lib/native/restaurantMenu";
@@ -40,13 +41,5 @@ export default function MenuControlsBar({ count, total, noun = "items", sort, ac
 
 // Menu / Ingredients switch for restaurants with Build Your Own.
 export function MenuModeToggle({ mode, onChange }: { mode: "menu" | "ingredients"; onChange: (mode: "menu" | "ingredients") => void }) {
-  const tab = (value: "menu" | "ingredients", label: string) => (
-    <button type="button" role="tab" aria-selected={mode === value} onClick={() => onChange(value)}
-      className={`h-[34px] cursor-pointer rounded-full px-3.5 text-[13.5px] font-bold focus-ring ${mode === value ? "bg-accent-strong text-white dark:bg-accent-strong dark:text-white" : "text-slate-600 dark:text-slate-300"}`}>{label}</button>
-  );
-  return (
-    <div role="tablist" aria-label="Show" className="flex shrink-0 rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">
-      {tab("menu", "Menu")}{tab("ingredients", "Ingredients")}
-    </div>
-  );
+  return <Tabs label="Show" size="s" fit className="shrink-0" value={mode} onChange={onChange} options={[{ value: "menu", label: "Menu" }, { value: "ingredients", label: "Ingredients" }]} />;
 }
