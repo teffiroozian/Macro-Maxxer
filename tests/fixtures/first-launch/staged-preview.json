@@ -413480,8 +413480,8 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings",
-            "name": "Honey BBQ Wings",
+            "id": "dominos-mild-buffalo-wings",
+            "name": "Mild Buffalo Wings",
             "image": "/logo.svg",
             "category": "Chicken",
             "categories": [
@@ -413498,6 +413498,242 @@
               }
             ],
             "nutrition": {
+              "calories": 520,
+              "protein": 30,
+              "carbs": 20,
+              "totalFat": 40,
+              "satFat": 10,
+              "transFat": 0,
+              "cholesterol": 220,
+              "sodium": 2840,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 26,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "S_MILDWING"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                  "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                  "retrievedAt": "2026-12-07T19:40:33.099Z",
+                  "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                  "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-mild-buffalo-wings-8-piece",
+                "label": "8-Piece",
+                "image": "/logo.svg",
+                "categories": [
+                  "Chicken"
+                ],
+                "nutrition": {
+                  "calories": 520,
+                  "protein": 30,
+                  "carbs": 20,
+                  "totalFat": 40,
+                  "satFat": 10,
+                  "transFat": 0,
+                  "cholesterol": 220,
+                  "sodium": 2840,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "W08PMLDW"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                      "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                      "retrievedAt": "2026-12-07T19:40:33.099Z",
+                      "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                      "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-mild-buffalo-wings-16-piece",
+                "label": "16-Piece",
+                "image": "/logo.svg",
+                "categories": [
+                  "Chicken"
+                ],
+                "nutrition": {
+                  "calories": 1040,
+                  "protein": 60,
+                  "carbs": 40,
+                  "totalFat": 80,
+                  "satFat": 20,
+                  "transFat": 0,
+                  "cholesterol": 440,
+                  "sodium": 5680,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "W16PMLDW"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                      "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                      "retrievedAt": "2026-12-07T19:40:33.099Z",
+                      "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4",
+                      "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-mild-buffalo-wings-32-piece",
+                "label": "32-Piece",
+                "image": "/logo.svg",
+                "categories": [
+                  "Chicken"
+                ],
+                "nutrition": {
+                  "calories": 2080,
+                  "protein": 120,
+                  "carbs": 80,
+                  "totalFat": 160,
+                  "satFat": 40,
+                  "transFat": 0,
+                  "cholesterol": 880,
+                  "sodium": 11360,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "W32PMLDW"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                      "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                      "retrievedAt": "2026-12-07T19:40:33.099Z",
+                      "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8",
+                      "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-mild-buffalo-wings-8-piece",
+            "customization": {
+              "ingredientCategories": [
+                {
+                  "name": "Dipping Cups",
+                  "id": "dominos-edits-dipping-cups",
+                  "ingredients": [
+                    "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+                    "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+                    "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+                    "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+                    "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
+                    "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on"
+                  ],
+                  "allowNone": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "dominos-honey-bbq-wings",
+            "name": "Honey BBQ Wings",
+            "image": "/logo.svg",
+            "category": "Chicken",
+            "categories": [
+              "Chicken"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Chicken",
+                "order": 4,
+                "itemOrder": 27,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
               "calories": 620,
               "protein": 30,
               "carbs": 44,
@@ -413509,7 +413745,7 @@
               "fiber": 0,
               "sugars": 26
             },
-            "defaultOrder": 26,
+            "defaultOrder": 27,
             "source": {
               "menu": {
                 "tags": [],
@@ -413728,7 +413964,7 @@
               {
                 "label": "Chicken",
                 "order": 4,
-                "itemOrder": 27,
+                "itemOrder": 28,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -413745,7 +413981,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 27,
+            "defaultOrder": 28,
             "source": {
               "menu": {
                 "tags": [],
@@ -413964,7 +414200,7 @@
               {
                 "label": "Chicken",
                 "order": 4,
-                "itemOrder": 28,
+                "itemOrder": 29,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -413981,7 +414217,7 @@
               "fiber": 0,
               "sugars": 20
             },
-            "defaultOrder": 28,
+            "defaultOrder": 29,
             "source": {
               "menu": {
                 "tags": [],
@@ -414200,7 +414436,7 @@
               {
                 "label": "Chicken",
                 "order": 4,
-                "itemOrder": 29,
+                "itemOrder": 30,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414217,7 +414453,7 @@
               "fiber": 0,
               "sugars": 2
             },
-            "defaultOrder": 29,
+            "defaultOrder": 30,
             "source": {
               "menu": {
                 "tags": [],
@@ -414436,7 +414672,7 @@
               {
                 "label": "Chicken",
                 "order": 4,
-                "itemOrder": 30,
+                "itemOrder": 31,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414453,7 +414689,7 @@
               "fiber": 0,
               "sugars": 2.67
             },
-            "defaultOrder": 30,
+            "defaultOrder": 31,
             "source": {
               "menu": {
                 "tags": [],
@@ -414672,7 +414908,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 31,
+                "itemOrder": 32,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414689,7 +414925,7 @@
               "fiber": 3,
               "sugars": 90
             },
-            "defaultOrder": 31,
+            "defaultOrder": 32,
             "source": {
               "menu": {
                 "tags": [],
@@ -414735,7 +414971,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 32,
+                "itemOrder": 33,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414752,7 +414988,7 @@
               "fiber": 0,
               "sugars": 75
             },
-            "defaultOrder": 32,
+            "defaultOrder": 33,
             "source": {
               "menu": {
                 "tags": [],
@@ -414798,7 +415034,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 33,
+                "itemOrder": 34,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414815,7 +415051,7 @@
               "fiber": 2,
               "sugars": 85
             },
-            "defaultOrder": 33,
+            "defaultOrder": 34,
             "source": {
               "menu": {
                 "tags": [],
@@ -414861,7 +415097,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 34,
+                "itemOrder": 35,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414878,7 +415114,7 @@
               "fiber": 1,
               "sugars": 80
             },
-            "defaultOrder": 34,
+            "defaultOrder": 35,
             "source": {
               "menu": {
                 "tags": [],
@@ -414924,7 +415160,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 35,
+                "itemOrder": 36,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -414941,7 +415177,7 @@
               "fiber": 4,
               "sugars": 68
             },
-            "defaultOrder": 35,
+            "defaultOrder": 36,
             "source": {
               "menu": {
                 "tags": [],
@@ -415107,7 +415343,7 @@
               {
                 "label": "Desserts",
                 "order": 5,
-                "itemOrder": 36,
+                "itemOrder": 37,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415124,7 +415360,7 @@
               "fiber": 9,
               "sugars": 162
             },
-            "defaultOrder": 36,
+            "defaultOrder": 37,
             "source": {
               "menu": {
                 "tags": [],
@@ -415170,7 +415406,7 @@
               {
                 "label": "Oven-Baked Pastas",
                 "order": 6,
-                "itemOrder": 37,
+                "itemOrder": 38,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415187,7 +415423,7 @@
               "fiber": 2,
               "sugars": 6
             },
-            "defaultOrder": 37,
+            "defaultOrder": 38,
             "source": {
               "menu": {
                 "tags": [],
@@ -415233,7 +415469,7 @@
               {
                 "label": "Oven-Baked Pastas",
                 "order": 6,
-                "itemOrder": 38,
+                "itemOrder": 39,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415250,7 +415486,7 @@
               "fiber": 2,
               "sugars": 6
             },
-            "defaultOrder": 38,
+            "defaultOrder": 39,
             "source": {
               "menu": {
                 "tags": [],
@@ -415296,7 +415532,7 @@
               {
                 "label": "Oven-Baked Pastas",
                 "order": 6,
-                "itemOrder": 39,
+                "itemOrder": 40,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415313,7 +415549,7 @@
               "fiber": 2,
               "sugars": 5
             },
-            "defaultOrder": 39,
+            "defaultOrder": 40,
             "source": {
               "menu": {
                 "tags": [],
@@ -415359,7 +415595,7 @@
               {
                 "label": "Oven-Baked Sandwiches",
                 "order": 7,
-                "itemOrder": 40,
+                "itemOrder": 41,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415376,7 +415612,7 @@
               "fiber": 0,
               "sugars": 6
             },
-            "defaultOrder": 40,
+            "defaultOrder": 41,
             "source": {
               "menu": {
                 "tags": [],
@@ -415422,7 +415658,7 @@
               {
                 "label": "Oven-Baked Sandwiches",
                 "order": 7,
-                "itemOrder": 41,
+                "itemOrder": 42,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415439,7 +415675,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 41,
+            "defaultOrder": 42,
             "source": {
               "menu": {
                 "tags": [],
@@ -415485,7 +415721,7 @@
               {
                 "label": "Oven-Baked Sandwiches",
                 "order": 7,
-                "itemOrder": 42,
+                "itemOrder": 43,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415502,7 +415738,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 42,
+            "defaultOrder": 43,
             "source": {
               "menu": {
                 "tags": [],
@@ -415548,7 +415784,7 @@
               {
                 "label": "Oven-Baked Sandwiches",
                 "order": 7,
-                "itemOrder": 43,
+                "itemOrder": 44,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415565,7 +415801,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 43,
+            "defaultOrder": 44,
             "source": {
               "menu": {
                 "tags": [],
@@ -415611,7 +415847,7 @@
               {
                 "label": "Oven-Baked Sandwiches",
                 "order": 7,
-                "itemOrder": 44,
+                "itemOrder": 45,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415628,7 +415864,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 44,
+            "defaultOrder": 45,
             "source": {
               "menu": {
                 "tags": [],
@@ -415674,7 +415910,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 45,
+                "itemOrder": 46,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415691,7 +415927,7 @@
               "fiber": 1,
               "sugars": 3
             },
-            "defaultOrder": 45,
+            "defaultOrder": 46,
             "source": {
               "menu": {
                 "tags": [],
@@ -415754,7 +415990,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 46,
+                "itemOrder": 47,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415771,7 +416007,7 @@
               "fiber": 2,
               "sugars": 3
             },
-            "defaultOrder": 46,
+            "defaultOrder": 47,
             "source": {
               "menu": {
                 "tags": [],
@@ -415834,7 +416070,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 47,
+                "itemOrder": 48,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415851,7 +416087,7 @@
               "fiber": 0,
               "sugars": 1
             },
-            "defaultOrder": 47,
+            "defaultOrder": 48,
             "source": {
               "menu": {
                 "tags": [],
@@ -415897,7 +416133,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 48,
+                "itemOrder": 49,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415914,7 +416150,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 48,
+            "defaultOrder": 49,
             "source": {
               "menu": {
                 "tags": [],
@@ -415960,7 +416196,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 49,
+                "itemOrder": 50,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -415977,7 +416213,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 49,
+            "defaultOrder": 50,
             "source": {
               "menu": {
                 "tags": [],
@@ -416023,7 +416259,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 50,
+                "itemOrder": 51,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416040,7 +416276,7 @@
               "fiber": 0,
               "sugars": 1
             },
-            "defaultOrder": 50,
+            "defaultOrder": 51,
             "source": {
               "menu": {
                 "tags": [],
@@ -416086,7 +416322,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 51,
+                "itemOrder": 52,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416103,7 +416339,7 @@
               "fiber": 0,
               "sugars": 1
             },
-            "defaultOrder": 51,
+            "defaultOrder": 52,
             "source": {
               "menu": {
                 "tags": [],
@@ -416149,7 +416385,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 52,
+                "itemOrder": 53,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416166,7 +416402,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 52,
+            "defaultOrder": 53,
             "source": {
               "menu": {
                 "tags": [],
@@ -416212,7 +416448,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 53,
+                "itemOrder": 54,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416229,7 +416465,7 @@
               "fiber": 0,
               "sugars": 13
             },
-            "defaultOrder": 53,
+            "defaultOrder": 54,
             "source": {
               "menu": {
                 "tags": [],
@@ -416275,7 +416511,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 54,
+                "itemOrder": 55,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416292,7 +416528,7 @@
               "fiber": 1,
               "sugars": 15
             },
-            "defaultOrder": 54,
+            "defaultOrder": 55,
             "source": {
               "menu": {
                 "tags": [],
@@ -416338,7 +416574,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 55,
+                "itemOrder": 56,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416355,7 +416591,7 @@
               "fiber": 0,
               "sugars": 52
             },
-            "defaultOrder": 55,
+            "defaultOrder": 56,
             "source": {
               "menu": {
                 "tags": [],
@@ -416401,7 +416637,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 56,
+                "itemOrder": 57,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416418,7 +416654,7 @@
               "fiber": 0,
               "sugars": 1
             },
-            "defaultOrder": 56,
+            "defaultOrder": 57,
             "source": {
               "menu": {
                 "tags": [],
@@ -416464,7 +416700,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 57,
+                "itemOrder": 58,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416481,7 +416717,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 57,
+            "defaultOrder": 58,
             "source": {
               "menu": {
                 "tags": [],
@@ -416527,7 +416763,7 @@
               {
                 "label": "Extras",
                 "order": 10,
-                "itemOrder": 58,
+                "itemOrder": 59,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416544,7 +416780,7 @@
               "fiber": 0,
               "sugars": 4
             },
-            "defaultOrder": 58,
+            "defaultOrder": 59,
             "source": {
               "menu": {
                 "tags": [],
@@ -416590,7 +416826,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 59,
+                "itemOrder": 60,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416607,7 +416843,7 @@
               "fiber": 0,
               "sugars": 65
             },
-            "defaultOrder": 59,
+            "defaultOrder": 60,
             "source": {
               "menu": {
                 "tags": [],
@@ -416758,7 +416994,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 60,
+                "itemOrder": 61,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416775,7 +417011,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 60,
+            "defaultOrder": 61,
             "source": {
               "menu": {
                 "tags": [],
@@ -416914,6 +417150,69 @@
             "defaultVariantId": "dominos-diet-coke-20-oz-bottle"
           },
           {
+            "id": "dominos-coca-cola-zero-sugar",
+            "name": "Coca-Cola Zero Sugar",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 62,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 65,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 62,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_ZERO"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/zero/zero-sugar",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-07",
+                  "provider": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
             "id": "dominos-fanta-orange",
             "name": "Fanta® Orange",
             "image": "/logo.svg",
@@ -416926,7 +417225,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 61,
+                "itemOrder": 63,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -416939,7 +417238,7 @@
               "sodium": 80,
               "sugars": 73
             },
-            "defaultOrder": 61,
+            "defaultOrder": 63,
             "source": {
               "menu": {
                 "tags": [],
@@ -417082,7 +417381,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 62,
+                "itemOrder": 64,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -417095,7 +417394,7 @@
               "sodium": 110,
               "sugars": 63
             },
-            "defaultOrder": 62,
+            "defaultOrder": 64,
             "source": {
               "menu": {
                 "tags": [],
@@ -417226,6 +417525,174 @@
             "defaultVariantId": "dominos-sprite-20-oz-bottle"
           },
           {
+            "id": "dominos-mr-pibb",
+            "name": "Mr. Pibb",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 65,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 250,
+              "protein": 0,
+              "carbs": 67,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 60,
+              "fiber": 0,
+              "sugars": 67
+            },
+            "defaultOrder": 65,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_MRPIBB"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-mr-pibb-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 250,
+                  "protein": 0,
+                  "carbs": 67,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 60,
+                  "fiber": 0,
+                  "sugars": 67
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "20BPIBB"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-15",
+                      "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-mr-pibb-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 850,
+                  "protein": 0,
+                  "carbs": 225,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 200,
+                  "fiber": 0,
+                  "sugars": 225
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "2LTBPIBB"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-15",
+                      "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-mr-pibb-20-oz-bottle"
+          },
+          {
             "id": "dominos-dasani-bottle-water",
             "name": "Dasani® Bottle Water",
             "image": "/logo.svg",
@@ -417238,7 +417705,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 63,
+                "itemOrder": 66,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -417255,7 +417722,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 63,
+            "defaultOrder": 66,
             "source": {
               "menu": {
                 "tags": [],
@@ -417301,7 +417768,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 64,
+                "itemOrder": 67,
                 "sourceUrl": "https://www.dominos.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -417318,7 +417785,7 @@
               "fiber": 0,
               "sugars": 73
             },
-            "defaultOrder": 64,
+            "defaultOrder": 67,
             "source": {
               "menu": {
                 "tags": [],
@@ -417455,6 +417922,237 @@
               }
             ],
             "defaultVariantId": "dominos-minute-maid-fruit-punch-20-oz-bottle"
+          },
+          {
+            "id": "dominos-lemonade-bottle",
+            "name": "Lemonade Bottle",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 68,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 250,
+              "protein": 0,
+              "carbs": 73,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 90,
+              "fiber": 0,
+              "sugars": 68
+            },
+            "defaultOrder": 68,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_LEMND"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "dominos-lemonade-bottle-20-oz-bottle",
+                "label": "20 oz bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 250,
+                  "protein": 0,
+                  "carbs": 73,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 90,
+                  "fiber": 0,
+                  "sugars": 68
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "D20BLEMO"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-15",
+                      "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                      "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "dominos-lemonade-bottle-2-liter-bottle",
+                "label": "2-liter bottle",
+                "image": "/logo.svg",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 850,
+                  "protein": 0,
+                  "carbs": 245,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 300,
+                  "fiber": 0,
+                  "sugars": 228
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "Domino's",
+                    "menu": {
+                      "itemIds": [
+                        "D2LBLEMO"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://www.dominos.com/menu"
+                    },
+                    "nutrition": {
+                      "method": "calculated",
+                      "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+                      "linkedFrom": "packaged-drinks reference (maker's label)",
+                      "retrievedAt": "2026-12-15",
+                      "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                      "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                      "matchedBy": "store menu product code + config row map"
+                    },
+                    "image": {
+                      "fallback": "/logo.svg",
+                      "candidates": [],
+                      "status": "missing",
+                      "reason": "Trial import: images are collected separately"
+                    }
+                  }
+                }
+              }
+            ],
+            "defaultVariantId": "dominos-lemonade-bottle-20-oz-bottle"
+          },
+          {
+            "id": "dominos-pink-lemonade",
+            "name": "Pink Lemonade",
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Drinks",
+                "order": 9,
+                "itemOrder": 69,
+                "sourceUrl": "https://www.dominos.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 850,
+              "protein": 0,
+              "carbs": 245,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 300,
+              "fiber": 0,
+              "sugars": 228
+            },
+            "defaultOrder": 69,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "F_PLEMON"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/pink-lemonade",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                  "panel": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
           }
         ],
         "ingredients": [
@@ -479873,7 +480571,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
             "name": "Slice Sauce Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -479914,7 +480612,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
             "name": "Hot Buffalo Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -479955,7 +480653,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
             "name": "Sweet Mango Habanero Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -479996,7 +480694,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
             "name": "Honey BBQ Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480037,7 +480735,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-ranch-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
             "name": "Ranch Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480078,7 +480776,7 @@
             }
           },
           {
-            "id": "dominos-honey-bbq-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "id": "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
             "name": "Blue Cheese Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480119,7 +480817,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
             "name": "Slice Sauce Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480160,7 +480858,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
             "name": "Hot Buffalo Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480201,7 +480899,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
             "name": "Sweet Mango Habanero Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480242,7 +480940,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
             "name": "Honey BBQ Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480283,7 +480981,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-ranch-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-ranch-dipping-cup-add-on",
             "name": "Ranch Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480324,7 +481022,7 @@
             }
           },
           {
-            "id": "dominos-plain-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "id": "dominos-honey-bbq-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
             "name": "Blue Cheese Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480365,7 +481063,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
             "name": "Slice Sauce Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480406,7 +481104,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
             "name": "Hot Buffalo Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480447,7 +481145,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
             "name": "Sweet Mango Habanero Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480488,7 +481186,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
             "name": "Honey BBQ Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480529,7 +481227,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-ranch-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-ranch-dipping-cup-add-on",
             "name": "Ranch Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480570,7 +481268,7 @@
             }
           },
           {
-            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "id": "dominos-plain-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
             "name": "Blue Cheese Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480611,7 +481309,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
             "name": "Slice Sauce Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480652,7 +481350,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
             "name": "Hot Buffalo Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480693,7 +481391,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
             "name": "Sweet Mango Habanero Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480734,7 +481432,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
             "name": "Honey BBQ Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480775,7 +481473,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-ranch-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-ranch-dipping-cup-add-on",
             "name": "Ranch Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480816,7 +481514,7 @@
             }
           },
           {
-            "id": "dominos-garlic-parmesan-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "id": "dominos-sweet-mango-habanero-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
             "name": "Blue Cheese Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480857,7 +481555,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
             "name": "Slice Sauce Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480898,7 +481596,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
             "name": "Hot Buffalo Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480939,7 +481637,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
             "name": "Sweet Mango Habanero Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -480980,7 +481678,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
             "name": "Honey BBQ Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -481021,7 +481719,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-ranch-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-ranch-dipping-cup-add-on",
             "name": "Ranch Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -481062,7 +481760,7 @@
             }
           },
           {
-            "id": "dominos-boneless-chicken--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "id": "dominos-garlic-parmesan-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
             "name": "Blue Cheese Dipping Cup",
             "categories": [
               "Dipping Cups"
@@ -481103,6 +481801,252 @@
             }
           },
           {
+            "id": "dominos-boneless-chicken--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "name": "Slice Sauce Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 170,
+              "protein": 1,
+              "carbs": 2,
+              "totalFat": 18,
+              "satFat": 3.5,
+              "transFat": 0,
+              "cholesterol": 15,
+              "sodium": 370,
+              "fiber": 0,
+              "sugars": 1
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1518,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 170,
+                "protein": 1,
+                "carbs": 2,
+                "totalFat": 18,
+                "satFat": 3.5,
+                "transFat": 0,
+                "cholesterol": 15,
+                "sodium": 370,
+                "fiber": 0,
+                "sugars": 1
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Slice Sauce (1 cup): 170 cal"
+              }
+            }
+          },
+          {
+            "id": "dominos-boneless-chicken--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "name": "Hot Buffalo Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 15,
+              "protein": 0,
+              "carbs": 1,
+              "totalFat": 1,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 860,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1519,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 15,
+                "protein": 0,
+                "carbs": 1,
+                "totalFat": 1,
+                "satFat": 0,
+                "transFat": 0,
+                "cholesterol": 0,
+                "sodium": 860,
+                "fiber": 0,
+                "sugars": 0
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Hot Buffalo (1 cup): 15 cal"
+              }
+            }
+          },
+          {
+            "id": "dominos-boneless-chicken--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "name": "Sweet Mango Habanero Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 70,
+              "protein": 0,
+              "carbs": 17,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 65,
+              "fiber": 0,
+              "sugars": 13
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1520,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 70,
+                "protein": 0,
+                "carbs": 17,
+                "totalFat": 0,
+                "satFat": 0,
+                "transFat": 0,
+                "cholesterol": 0,
+                "sodium": 65,
+                "fiber": 0,
+                "sugars": 13
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Sweet Mango Habanero (1 cup): 70 cal"
+              }
+            }
+          },
+          {
+            "id": "dominos-boneless-chicken--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "name": "Honey BBQ Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 70,
+              "protein": 0,
+              "carbs": 17,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 310,
+              "fiber": 1,
+              "sugars": 15
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1521,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 70,
+                "protein": 0,
+                "carbs": 17,
+                "totalFat": 0,
+                "satFat": 0,
+                "transFat": 0,
+                "cholesterol": 0,
+                "sodium": 310,
+                "fiber": 1,
+                "sugars": 15
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Honey BBQ (1 cup): 70 cal"
+              }
+            }
+          },
+          {
+            "id": "dominos-boneless-chicken--dipping-cups-ranch-dipping-cup-add-on",
+            "name": "Ranch Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 160,
+              "protein": 0,
+              "carbs": 1,
+              "totalFat": 17,
+              "satFat": 3,
+              "transFat": 0,
+              "cholesterol": 5,
+              "sodium": 300,
+              "fiber": 0,
+              "sugars": 1
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1522,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 160,
+                "protein": 0,
+                "carbs": 1,
+                "totalFat": 17,
+                "satFat": 3,
+                "transFat": 0,
+                "cholesterol": 5,
+                "sodium": 300,
+                "fiber": 0,
+                "sugars": 1
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Ranch (1 cup): 160 cal"
+              }
+            }
+          },
+          {
+            "id": "dominos-boneless-chicken--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "name": "Blue Cheese Dipping Cup",
+            "categories": [
+              "Dipping Cups"
+            ],
+            "nutrition": {
+              "calories": 200,
+              "protein": 1,
+              "carbs": 2,
+              "totalFat": 21,
+              "satFat": 4,
+              "transFat": 0,
+              "cholesterol": 20,
+              "sodium": 270,
+              "fiber": 0,
+              "sugars": 1
+            },
+            "maxQuantity": 1,
+            "defaultOrder": 1523,
+            "nutritionDeltaByCount": {
+              "1": {
+                "calories": 200,
+                "protein": 1,
+                "carbs": 2,
+                "totalFat": 21,
+                "satFat": 4,
+                "transFat": 0,
+                "cholesterol": 20,
+                "sodium": 270,
+                "fiber": 0,
+                "sugars": 1
+              }
+            },
+            "source": {
+              "trial": {
+                "level": "L1",
+                "calories": "PDF DIPPING CUPS Blue Cheese (1 cup): 200 cal"
+              }
+            }
+          },
+          {
             "id": "dominos-cinnamon-bread-bites--included-sweet-icing-dipping-cup",
             "name": "Sweet Icing Dipping Cup",
             "categories": [
@@ -481121,7 +482065,7 @@
               "sugars": 52
             },
             "maxQuantity": 1,
-            "defaultOrder": 1518,
+            "defaultOrder": 1524,
             "nutritionDeltaByCount": {
               "0": {
                 "calories": -220,
@@ -481162,7 +482106,7 @@
               "sugars": 1
             },
             "maxQuantity": 1,
-            "defaultOrder": 1519,
+            "defaultOrder": 1525,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 220,
@@ -481203,7 +482147,7 @@
               "sugars": 0
             },
             "maxQuantity": 1,
-            "defaultOrder": 1520,
+            "defaultOrder": 1526,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 230,
@@ -481244,7 +482188,7 @@
               "sugars": 4
             },
             "maxQuantity": 1,
-            "defaultOrder": 1521,
+            "defaultOrder": 1527,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 130,
@@ -481285,7 +482229,7 @@
               "sugars": 1
             },
             "maxQuantity": 1,
-            "defaultOrder": 1522,
+            "defaultOrder": 1528,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 220,
@@ -481326,7 +482270,7 @@
               "sugars": 0
             },
             "maxQuantity": 1,
-            "defaultOrder": 1523,
+            "defaultOrder": 1529,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 230,
@@ -481367,7 +482311,7 @@
               "sugars": 4
             },
             "maxQuantity": 1,
-            "defaultOrder": 1524,
+            "defaultOrder": 1530,
             "nutritionDeltaByCount": {
               "1": {
                 "calories": 130,
@@ -493363,6 +494307,80 @@
             ]
           },
           {
+            "id": "dominos-mild-buffalo-wings",
+            "kind": "item",
+            "keys": [
+              "src:S_MILDWING",
+              "name:chicken/mild buffalo wings"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings-8-piece",
+            "kind": "variant",
+            "keys": [
+              "dominos-mild-buffalo-wings/variant-source:W08PMLDW",
+              "dominos-mild-buffalo-wings/variant:8 piece"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings-16-piece",
+            "kind": "variant",
+            "keys": [
+              "dominos-mild-buffalo-wings/variant-source:W16PMLDW",
+              "dominos-mild-buffalo-wings/variant:16 piece"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings-32-piece",
+            "kind": "variant",
+            "keys": [
+              "dominos-mild-buffalo-wings/variant-source:W32PMLDW",
+              "dominos-mild-buffalo-wings/variant:32 piece"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:SIDSLICE:add-on"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:HOTCUP:add-on"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:SMHAB:add-on"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:BBQC:add-on"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:SIDRAN:add-on"
+            ]
+          },
+          {
+            "id": "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+            "kind": "ingredient",
+            "keys": [
+              "dominos-mild-buffalo-wings/ingredient:dipping-cups:Bd:add-on"
+            ]
+          },
+          {
             "id": "dominos-honey-bbq-wings",
             "kind": "item",
             "keys": [
@@ -494070,6 +495088,14 @@
             ]
           },
           {
+            "id": "dominos-coca-cola-zero-sugar",
+            "kind": "item",
+            "keys": [
+              "src:F_ZERO",
+              "name:drinks/coca cola zero sugar"
+            ]
+          },
+          {
             "id": "dominos-fanta-orange",
             "kind": "item",
             "keys": [
@@ -494118,6 +495144,30 @@
             ]
           },
           {
+            "id": "dominos-mr-pibb",
+            "kind": "item",
+            "keys": [
+              "src:F_MRPIBB",
+              "name:drinks/mr pibb"
+            ]
+          },
+          {
+            "id": "dominos-mr-pibb-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-mr-pibb/variant-source:20BPIBB",
+              "dominos-mr-pibb/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-mr-pibb-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-mr-pibb/variant-source:2LTBPIBB",
+              "dominos-mr-pibb/variant:2 liter bottle"
+            ]
+          },
+          {
             "id": "dominos-dasani-bottle-water",
             "kind": "item",
             "keys": [
@@ -494148,10 +495198,42 @@
               "dominos-minute-maid-fruit-punch/variant-source:D2LBFPN",
               "dominos-minute-maid-fruit-punch/variant:2 liter bottle"
             ]
+          },
+          {
+            "id": "dominos-lemonade-bottle",
+            "kind": "item",
+            "keys": [
+              "src:F_LEMND",
+              "name:drinks/lemonade bottle"
+            ]
+          },
+          {
+            "id": "dominos-lemonade-bottle-20-oz-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-lemonade-bottle/variant-source:D20BLEMO",
+              "dominos-lemonade-bottle/variant:20 oz bottle"
+            ]
+          },
+          {
+            "id": "dominos-lemonade-bottle-2-liter-bottle",
+            "kind": "variant",
+            "keys": [
+              "dominos-lemonade-bottle/variant-source:D2LBLEMO",
+              "dominos-lemonade-bottle/variant:2 liter bottle"
+            ]
+          },
+          {
+            "id": "dominos-pink-lemonade",
+            "kind": "item",
+            "keys": [
+              "src:F_PLEMON",
+              "name:drinks/pink lemonade"
+            ]
           }
         ]
       },
-      "reviewSha256": "8ab4cdb093d331095f8190e00c7e7272cb55ce9e7c24172461e373104dcd5335",
+      "reviewSha256": "b346d92bf3bffe22d3ab91a9618547034be35c2866753b95fe00bda466002e0b",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",
@@ -518639,8 +519721,8 @@
             }
           },
           {
-            "id": "subway-caramel-apple-cookie",
-            "name": "Caramel Apple Cookie",
+            "id": "subway-miss-vickie-s-spicy-dill-pickle",
+            "name": "Miss Vickie’s Spicy Dill Pickle",
             "image": "/logo.svg",
             "category": "Snacks, Sides & Desserts",
             "categories": [
@@ -518657,6 +519739,67 @@
               }
             ],
             "nutrition": {
+              "calories": 200,
+              "protein": 2,
+              "carbs": 23,
+              "totalFat": 11,
+              "satFat": 1.5,
+              "sodium": 220,
+              "fiber": 2,
+              "sugars": 2
+            },
+            "defaultOrder": 39,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Subway",
+                "menu": {
+                  "itemIds": [
+                    "11703"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.subway.com/en-us/restaurant/1135-0/menu"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+                  "linkedFrom": "subway.com ordering site, store 1135-0",
+                  "retrievedAt": "2026-12-08T01:28:53.919Z",
+                  "provider": "store 3456-0: Subway's printed panel (Side)",
+                  "panel": "store 3456-0: Subway's printed panel (Side)",
+                  "matchedBy": "store product id"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "subway-caramel-apple-cookie",
+            "name": "Caramel Apple Cookie",
+            "image": "/logo.svg",
+            "category": "Snacks, Sides & Desserts",
+            "categories": [
+              "Snacks, Sides & Desserts"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Snacks, Sides & Desserts",
+                "order": 1,
+                "itemOrder": 40,
+                "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
               "calories": 206.38,
               "protein": 2,
               "carbs": 37.9,
@@ -518668,7 +519811,7 @@
               "fiber": 0.44,
               "sugars": 25
             },
-            "defaultOrder": 39,
+            "defaultOrder": 40,
             "source": {
               "menu": {
                 "tags": [],
@@ -518714,7 +519857,7 @@
               {
                 "label": "Snacks, Sides & Desserts",
                 "order": 1,
-                "itemOrder": 40,
+                "itemOrder": 41,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -518731,7 +519874,7 @@
               "fiber": 1.08,
               "sugars": 17.91
             },
-            "defaultOrder": 40,
+            "defaultOrder": 41,
             "source": {
               "menu": {
                 "tags": [],
@@ -518777,7 +519920,7 @@
               {
                 "label": "Snacks, Sides & Desserts",
                 "order": 1,
-                "itemOrder": 41,
+                "itemOrder": 42,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -518794,7 +519937,7 @@
               "fiber": 1,
               "sugars": 17
             },
-            "defaultOrder": 41,
+            "defaultOrder": 42,
             "source": {
               "menu": {
                 "tags": [],
@@ -518840,7 +519983,7 @@
               {
                 "label": "Snacks, Sides & Desserts",
                 "order": 1,
-                "itemOrder": 42,
+                "itemOrder": 43,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -518857,7 +520000,7 @@
               "fiber": 1,
               "sugars": 16
             },
-            "defaultOrder": 42,
+            "defaultOrder": 43,
             "source": {
               "menu": {
                 "tags": [],
@@ -518903,7 +520046,7 @@
               {
                 "label": "Snacks, Sides & Desserts",
                 "order": 1,
-                "itemOrder": 43,
+                "itemOrder": 44,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -518920,7 +520063,7 @@
               "fiber": 0.37,
               "sugars": 15.95
             },
-            "defaultOrder": 43,
+            "defaultOrder": 44,
             "source": {
               "menu": {
                 "tags": [],
@@ -518966,7 +520109,7 @@
               {
                 "label": "Snacks, Sides & Desserts",
                 "order": 1,
-                "itemOrder": 44,
+                "itemOrder": 45,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -518983,7 +520126,7 @@
               "fiber": 1,
               "sugars": 20
             },
-            "defaultOrder": 44,
+            "defaultOrder": 45,
             "source": {
               "menu": {
                 "tags": [],
@@ -519029,7 +520172,7 @@
               {
                 "label": "Soups",
                 "order": 2,
-                "itemOrder": 45,
+                "itemOrder": 46,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519045,7 +520188,7 @@
               "fiber": 1,
               "sugars": 7
             },
-            "defaultOrder": 45,
+            "defaultOrder": 46,
             "source": {
               "menu": {
                 "tags": [],
@@ -519091,7 +520234,7 @@
               {
                 "label": "Soups",
                 "order": 2,
-                "itemOrder": 46,
+                "itemOrder": 47,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519107,7 +520250,7 @@
               "fiber": 1,
               "sugars": 1
             },
-            "defaultOrder": 46,
+            "defaultOrder": 47,
             "source": {
               "menu": {
                 "tags": [],
@@ -519153,7 +520296,7 @@
               {
                 "label": "Soups",
                 "order": 2,
-                "itemOrder": 47,
+                "itemOrder": 48,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519168,7 +520311,7 @@
               "fiber": 1,
               "sugars": 4
             },
-            "defaultOrder": 47,
+            "defaultOrder": 48,
             "source": {
               "menu": {
                 "tags": [],
@@ -519214,7 +520357,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 48,
+                "itemOrder": 49,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519231,7 +520374,7 @@
               "fiber": 0,
               "sugars": 103.5
             },
-            "defaultOrder": 48,
+            "defaultOrder": 49,
             "source": {
               "menu": {
                 "tags": [],
@@ -519484,7 +520627,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 49,
+                "itemOrder": 50,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519501,7 +520644,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 49,
+            "defaultOrder": 50,
             "source": {
               "menu": {
                 "tags": [],
@@ -519754,7 +520897,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 50,
+                "itemOrder": 51,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -519771,7 +520914,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 50,
+            "defaultOrder": 51,
             "source": {
               "menu": {
                 "tags": [],
@@ -520024,7 +521167,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 51,
+                "itemOrder": 52,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -520040,7 +521183,7 @@
               "fiber": 0,
               "sugars": 97.5
             },
-            "defaultOrder": 51,
+            "defaultOrder": 52,
             "source": {
               "menu": {
                 "tags": [],
@@ -520290,7 +521433,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 52,
+                "itemOrder": 53,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -520306,7 +521449,7 @@
               "fiber": 0,
               "sugars": 109.5
             },
-            "defaultOrder": 52,
+            "defaultOrder": 53,
             "source": {
               "menu": {
                 "tags": [],
@@ -520556,7 +521699,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 53,
+                "itemOrder": 54,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -520573,7 +521716,7 @@
               "fiber": 0,
               "sugars": 96
             },
-            "defaultOrder": 53,
+            "defaultOrder": 54,
             "source": {
               "menu": {
                 "tags": [],
@@ -520775,7 +521918,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 54,
+                "itemOrder": 55,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -520792,7 +521935,7 @@
               "fiber": 0,
               "sugars": 99
             },
-            "defaultOrder": 54,
+            "defaultOrder": 55,
             "source": {
               "menu": {
                 "tags": [],
@@ -520994,7 +522137,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 55,
+                "itemOrder": 56,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521011,7 +522154,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 55,
+            "defaultOrder": 56,
             "source": {
               "menu": {
                 "tags": [],
@@ -521057,7 +522200,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 56,
+                "itemOrder": 57,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521074,7 +522217,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 56,
+            "defaultOrder": 57,
             "source": {
               "menu": {
                 "tags": [],
@@ -521120,7 +522263,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 57,
+                "itemOrder": 58,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521137,7 +522280,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 57,
+            "defaultOrder": 58,
             "source": {
               "menu": {
                 "tags": [],
@@ -521183,7 +522326,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 58,
+                "itemOrder": 59,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521200,7 +522343,7 @@
               "fiber": 0,
               "sugars": 38
             },
-            "defaultOrder": 58,
+            "defaultOrder": 59,
             "source": {
               "menu": {
                 "tags": [],
@@ -521246,7 +522389,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 59,
+                "itemOrder": 60,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521263,7 +522406,7 @@
               "fiber": 0,
               "sugars": 70
             },
-            "defaultOrder": 59,
+            "defaultOrder": 60,
             "source": {
               "menu": {
                 "tags": [],
@@ -521309,7 +522452,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 60,
+                "itemOrder": 61,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521326,7 +522469,7 @@
               "fiber": 0,
               "sugars": 35
             },
-            "defaultOrder": 60,
+            "defaultOrder": 61,
             "source": {
               "menu": {
                 "tags": [],
@@ -521372,7 +522515,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 61,
+                "itemOrder": 62,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521389,7 +522532,7 @@
               "fiber": 0,
               "sugars": 35
             },
-            "defaultOrder": 61,
+            "defaultOrder": 62,
             "source": {
               "menu": {
                 "tags": [],
@@ -521435,7 +522578,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 62,
+                "itemOrder": 63,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521452,7 +522595,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 62,
+            "defaultOrder": 63,
             "source": {
               "menu": {
                 "tags": [],
@@ -521498,7 +522641,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 63,
+                "itemOrder": 64,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521515,7 +522658,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 63,
+            "defaultOrder": 64,
             "source": {
               "menu": {
                 "tags": [],
@@ -521561,7 +522704,7 @@
               {
                 "label": "Drinks",
                 "order": 3,
-                "itemOrder": 64,
+                "itemOrder": 65,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521578,7 +522721,7 @@
               "fiber": 0,
               "sugars": 8
             },
-            "defaultOrder": 64,
+            "defaultOrder": 65,
             "source": {
               "menu": {
                 "tags": [],
@@ -521624,7 +522767,7 @@
               {
                 "label": "Protein Pockets",
                 "order": 4,
-                "itemOrder": 65,
+                "itemOrder": 66,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521640,7 +522783,7 @@
               "fiber": 2,
               "sugars": 2
             },
-            "defaultOrder": 65,
+            "defaultOrder": 66,
             "source": {
               "menu": {
                 "tags": [],
@@ -521741,7 +522884,7 @@
               {
                 "label": "Protein Pockets",
                 "order": 4,
-                "itemOrder": 66,
+                "itemOrder": 67,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521757,7 +522900,7 @@
               "fiber": 2,
               "sugars": 2
             },
-            "defaultOrder": 66,
+            "defaultOrder": 67,
             "source": {
               "menu": {
                 "tags": [],
@@ -521858,7 +523001,7 @@
               {
                 "label": "Protein Pockets",
                 "order": 4,
-                "itemOrder": 67,
+                "itemOrder": 68,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521874,7 +523017,7 @@
               "fiber": 2,
               "sugars": 2
             },
-            "defaultOrder": 67,
+            "defaultOrder": 68,
             "source": {
               "menu": {
                 "tags": [],
@@ -521979,7 +523122,7 @@
               {
                 "label": "Protein Pockets",
                 "order": 4,
-                "itemOrder": 68,
+                "itemOrder": 69,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -521995,7 +523138,7 @@
               "fiber": 2,
               "sugars": 4
             },
-            "defaultOrder": 68,
+            "defaultOrder": 69,
             "source": {
               "menu": {
                 "tags": [],
@@ -522098,7 +523241,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 69,
+                "itemOrder": 70,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -522115,7 +523258,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 69,
+            "defaultOrder": 70,
             "source": {
               "menu": {
                 "tags": [],
@@ -522582,7 +523725,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 70,
+                "itemOrder": 71,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -522599,7 +523742,7 @@
               "fiber": 4,
               "sugars": 8
             },
-            "defaultOrder": 70,
+            "defaultOrder": 71,
             "source": {
               "menu": {
                 "tags": [],
@@ -523069,7 +524212,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 71,
+                "itemOrder": 72,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -523086,7 +524229,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 71,
+            "defaultOrder": 72,
             "source": {
               "menu": {
                 "tags": [],
@@ -523529,7 +524672,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 72,
+                "itemOrder": 73,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -523546,7 +524689,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 72,
+            "defaultOrder": 73,
             "source": {
               "menu": {
                 "tags": [],
@@ -524016,7 +525159,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 73,
+                "itemOrder": 74,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524033,7 +525176,7 @@
               "fiber": 2,
               "sugars": 4
             },
-            "defaultOrder": 73,
+            "defaultOrder": 74,
             "source": {
               "menu": {
                 "tags": [],
@@ -524180,7 +525323,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 74,
+                "itemOrder": 75,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524196,7 +525339,7 @@
               "fiber": 2,
               "sugars": 5
             },
-            "defaultOrder": 74,
+            "defaultOrder": 75,
             "source": {
               "menu": {
                 "tags": [],
@@ -524343,7 +525486,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 75,
+                "itemOrder": 76,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524359,7 +525502,7 @@
               "fiber": 2,
               "sugars": 3
             },
-            "defaultOrder": 75,
+            "defaultOrder": 76,
             "source": {
               "menu": {
                 "tags": [],
@@ -524497,7 +525640,7 @@
               {
                 "label": "Breakfast",
                 "order": 5,
-                "itemOrder": 76,
+                "itemOrder": 77,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524513,7 +525656,7 @@
               "fiber": 2,
               "sugars": 5
             },
-            "defaultOrder": 76,
+            "defaultOrder": 77,
             "source": {
               "menu": {
                 "tags": [],
@@ -524660,7 +525803,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 77,
+                "itemOrder": 78,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524677,7 +525820,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 77,
+            "defaultOrder": 78,
             "source": {
               "menu": {
                 "tags": [],
@@ -524815,7 +525958,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 78,
+                "itemOrder": 79,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524832,7 +525975,7 @@
               "fiber": 4,
               "sugars": 7
             },
-            "defaultOrder": 78,
+            "defaultOrder": 79,
             "source": {
               "menu": {
                 "tags": [],
@@ -524971,7 +526114,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 79,
+                "itemOrder": 80,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -524988,7 +526131,7 @@
               "fiber": 4,
               "sugars": 11
             },
-            "defaultOrder": 79,
+            "defaultOrder": 80,
             "source": {
               "menu": {
                 "tags": [],
@@ -525127,7 +526270,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 80,
+                "itemOrder": 81,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525143,7 +526286,7 @@
               "fiber": 3,
               "sugars": 40
             },
-            "defaultOrder": 80,
+            "defaultOrder": 81,
             "source": {
               "menu": {
                 "tags": [],
@@ -525281,7 +526424,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 81,
+                "itemOrder": 82,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525298,7 +526441,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 81,
+            "defaultOrder": 82,
             "source": {
               "menu": {
                 "tags": [],
@@ -525436,7 +526579,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 82,
+                "itemOrder": 83,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525453,7 +526596,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 82,
+            "defaultOrder": 83,
             "source": {
               "menu": {
                 "tags": [],
@@ -525594,7 +526737,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 83,
+                "itemOrder": 84,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525611,7 +526754,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 83,
+            "defaultOrder": 84,
             "source": {
               "menu": {
                 "tags": [],
@@ -525751,7 +526894,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 84,
+                "itemOrder": 85,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525768,7 +526911,7 @@
               "fiber": 3,
               "sugars": 8
             },
-            "defaultOrder": 84,
+            "defaultOrder": 85,
             "source": {
               "menu": {
                 "tags": [],
@@ -525913,7 +527056,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 85,
+                "itemOrder": 86,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -525930,7 +527073,7 @@
               "fiber": 8,
               "sugars": 14
             },
-            "defaultOrder": 85,
+            "defaultOrder": 86,
             "source": {
               "menu": {
                 "tags": [],
@@ -526069,7 +527212,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 86,
+                "itemOrder": 87,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526086,7 +527229,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 86,
+            "defaultOrder": 87,
             "source": {
               "menu": {
                 "tags": [],
@@ -526224,7 +527367,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 87,
+                "itemOrder": 88,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526241,7 +527384,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 87,
+            "defaultOrder": 88,
             "source": {
               "menu": {
                 "tags": [],
@@ -526381,7 +527524,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 88,
+                "itemOrder": 89,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526397,7 +527540,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 88,
+            "defaultOrder": 89,
             "source": {
               "menu": {
                 "tags": [],
@@ -526533,7 +527676,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 89,
+                "itemOrder": 90,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526550,7 +527693,7 @@
               "fiber": 4,
               "sugars": 8
             },
-            "defaultOrder": 89,
+            "defaultOrder": 90,
             "source": {
               "menu": {
                 "tags": [],
@@ -526688,7 +527831,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 90,
+                "itemOrder": 91,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526705,7 +527848,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 90,
+            "defaultOrder": 91,
             "source": {
               "menu": {
                 "tags": [],
@@ -526843,7 +527986,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 91,
+                "itemOrder": 92,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -526860,7 +528003,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 91,
+            "defaultOrder": 92,
             "source": {
               "menu": {
                 "tags": [],
@@ -526998,7 +528141,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 92,
+                "itemOrder": 93,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527015,7 +528158,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 92,
+            "defaultOrder": 93,
             "source": {
               "menu": {
                 "tags": [],
@@ -527153,7 +528296,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 93,
+                "itemOrder": 94,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527170,7 +528313,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 93,
+            "defaultOrder": 94,
             "source": {
               "menu": {
                 "tags": [],
@@ -527307,7 +528450,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 94,
+                "itemOrder": 95,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527324,7 +528467,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 94,
+            "defaultOrder": 95,
             "source": {
               "menu": {
                 "tags": [],
@@ -527465,7 +528608,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 95,
+                "itemOrder": 96,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527482,7 +528625,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 95,
+            "defaultOrder": 96,
             "source": {
               "menu": {
                 "tags": [],
@@ -527623,7 +528766,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 96,
+                "itemOrder": 97,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527640,7 +528783,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 96,
+            "defaultOrder": 97,
             "source": {
               "menu": {
                 "tags": [],
@@ -527780,7 +528923,7 @@
               {
                 "label": "Protein Bowls",
                 "order": 6,
-                "itemOrder": 97,
+                "itemOrder": 98,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527797,7 +528940,7 @@
               "fiber": 4,
               "sugars": 8
             },
-            "defaultOrder": 97,
+            "defaultOrder": 98,
             "source": {
               "menu": {
                 "tags": [],
@@ -527935,7 +529078,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 98,
+                "itemOrder": 99,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -527952,7 +529095,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 98,
+            "defaultOrder": 99,
             "source": {
               "menu": {
                 "tags": [],
@@ -528094,7 +529237,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 99,
+                "itemOrder": 100,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528111,7 +529254,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 99,
+            "defaultOrder": 100,
             "source": {
               "menu": {
                 "tags": [],
@@ -528256,7 +529399,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 100,
+                "itemOrder": 101,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528272,7 +529415,7 @@
               "fiber": 4,
               "sugars": 7
             },
-            "defaultOrder": 100,
+            "defaultOrder": 101,
             "source": {
               "menu": {
                 "tags": [],
@@ -528416,7 +529559,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 101,
+                "itemOrder": 102,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528432,7 +529575,7 @@
               "fiber": 3,
               "sugars": 31
             },
-            "defaultOrder": 101,
+            "defaultOrder": 102,
             "source": {
               "menu": {
                 "tags": [],
@@ -528575,7 +529718,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 102,
+                "itemOrder": 103,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528591,7 +529734,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 102,
+            "defaultOrder": 103,
             "source": {
               "menu": {
                 "tags": [],
@@ -528734,7 +529877,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 103,
+                "itemOrder": 104,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528751,7 +529894,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 103,
+            "defaultOrder": 104,
             "source": {
               "menu": {
                 "tags": [],
@@ -528898,7 +530041,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 104,
+                "itemOrder": 105,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -528915,7 +530058,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 104,
+            "defaultOrder": 105,
             "source": {
               "menu": {
                 "tags": [],
@@ -529061,7 +530204,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 105,
+                "itemOrder": 106,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529077,7 +530220,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 105,
+            "defaultOrder": 106,
             "source": {
               "menu": {
                 "tags": [],
@@ -529220,7 +530363,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 106,
+                "itemOrder": 107,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529236,7 +530379,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 106,
+            "defaultOrder": 107,
             "source": {
               "menu": {
                 "tags": [],
@@ -529381,7 +530524,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 107,
+                "itemOrder": 108,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529397,7 +530540,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 107,
+            "defaultOrder": 108,
             "source": {
               "menu": {
                 "tags": [],
@@ -529538,7 +530681,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 108,
+                "itemOrder": 109,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529555,7 +530698,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 108,
+            "defaultOrder": 109,
             "source": {
               "menu": {
                 "tags": [],
@@ -529699,7 +530842,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 109,
+                "itemOrder": 110,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529716,7 +530859,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 109,
+            "defaultOrder": 110,
             "source": {
               "menu": {
                 "tags": [],
@@ -529859,7 +531002,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 110,
+                "itemOrder": 111,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -529875,7 +531018,7 @@
               "fiber": 3,
               "sugars": 6
             },
-            "defaultOrder": 110,
+            "defaultOrder": 111,
             "source": {
               "menu": {
                 "tags": [],
@@ -530018,7 +531161,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 111,
+                "itemOrder": 112,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530034,7 +531177,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 111,
+            "defaultOrder": 112,
             "source": {
               "menu": {
                 "tags": [],
@@ -530177,7 +531320,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 112,
+                "itemOrder": 113,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530194,7 +531337,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 112,
+            "defaultOrder": 113,
             "source": {
               "menu": {
                 "tags": [],
@@ -530336,7 +531479,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 113,
+                "itemOrder": 114,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530352,7 +531495,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 113,
+            "defaultOrder": 114,
             "source": {
               "menu": {
                 "tags": [],
@@ -530488,7 +531631,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 114,
+                "itemOrder": 115,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530505,7 +531648,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 114,
+            "defaultOrder": 115,
             "source": {
               "menu": {
                 "tags": [],
@@ -530652,7 +531795,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 115,
+                "itemOrder": 116,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530669,7 +531812,7 @@
               "fiber": 3,
               "sugars": 7
             },
-            "defaultOrder": 115,
+            "defaultOrder": 116,
             "source": {
               "menu": {
                 "tags": [],
@@ -530816,7 +531959,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 116,
+                "itemOrder": 117,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530833,7 +531976,7 @@
               "fiber": 3,
               "sugars": 5
             },
-            "defaultOrder": 116,
+            "defaultOrder": 117,
             "source": {
               "menu": {
                 "tags": [],
@@ -530978,7 +532121,7 @@
               {
                 "label": "Wraps",
                 "order": 7,
-                "itemOrder": 117,
+                "itemOrder": 118,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -530995,7 +532138,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 117,
+            "defaultOrder": 118,
             "source": {
               "menu": {
                 "tags": [],
@@ -531138,7 +532281,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 118,
+                "itemOrder": 119,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531154,7 +532297,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 118,
+            "defaultOrder": 119,
             "source": {
               "menu": {
                 "tags": [],
@@ -531292,7 +532435,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 119,
+                "itemOrder": 120,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531309,7 +532452,7 @@
               "fiber": 5,
               "sugars": 7
             },
-            "defaultOrder": 119,
+            "defaultOrder": 120,
             "source": {
               "menu": {
                 "tags": [],
@@ -531449,7 +532592,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 120,
+                "itemOrder": 121,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531465,7 +532608,7 @@
               "fiber": 4,
               "sugars": 11
             },
-            "defaultOrder": 120,
+            "defaultOrder": 121,
             "source": {
               "menu": {
                 "tags": [],
@@ -531604,7 +532747,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 121,
+                "itemOrder": 122,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531620,7 +532763,7 @@
               "fiber": 4,
               "sugars": 30
             },
-            "defaultOrder": 121,
+            "defaultOrder": 122,
             "source": {
               "menu": {
                 "tags": [],
@@ -531758,7 +532901,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 122,
+                "itemOrder": 123,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531774,7 +532917,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 122,
+            "defaultOrder": 123,
             "source": {
               "menu": {
                 "tags": [],
@@ -531912,7 +533055,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 123,
+                "itemOrder": 124,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -531928,7 +533071,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 123,
+            "defaultOrder": 124,
             "source": {
               "menu": {
                 "tags": [],
@@ -532069,7 +533212,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 124,
+                "itemOrder": 125,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532086,7 +533229,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 124,
+            "defaultOrder": 125,
             "source": {
               "menu": {
                 "tags": [],
@@ -532226,7 +533369,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 125,
+                "itemOrder": 126,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532243,7 +533386,7 @@
               "fiber": 4,
               "sugars": 7
             },
-            "defaultOrder": 125,
+            "defaultOrder": 126,
             "source": {
               "menu": {
                 "tags": [],
@@ -532388,7 +533531,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 126,
+                "itemOrder": 127,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532404,7 +533547,7 @@
               "fiber": 7,
               "sugars": 10
             },
-            "defaultOrder": 126,
+            "defaultOrder": 127,
             "source": {
               "menu": {
                 "tags": [],
@@ -532543,7 +533686,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 127,
+                "itemOrder": 128,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532559,7 +533702,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 127,
+            "defaultOrder": 128,
             "source": {
               "menu": {
                 "tags": [],
@@ -532697,7 +533840,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 128,
+                "itemOrder": 129,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532713,7 +533856,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 128,
+            "defaultOrder": 129,
             "source": {
               "menu": {
                 "tags": [],
@@ -532853,7 +533996,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 129,
+                "itemOrder": 130,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -532869,7 +534012,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 129,
+            "defaultOrder": 130,
             "source": {
               "menu": {
                 "tags": [],
@@ -533005,7 +534148,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 130,
+                "itemOrder": 131,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533022,7 +534165,7 @@
               "fiber": 5,
               "sugars": 8
             },
-            "defaultOrder": 130,
+            "defaultOrder": 131,
             "source": {
               "menu": {
                 "tags": [],
@@ -533160,7 +534303,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 131,
+                "itemOrder": 132,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533177,7 +534320,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 131,
+            "defaultOrder": 132,
             "source": {
               "menu": {
                 "tags": [],
@@ -533315,7 +534458,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 132,
+                "itemOrder": 133,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533331,7 +534474,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 132,
+            "defaultOrder": 133,
             "source": {
               "menu": {
                 "tags": [],
@@ -533469,7 +534612,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 133,
+                "itemOrder": 134,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533485,7 +534628,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 133,
+            "defaultOrder": 134,
             "source": {
               "menu": {
                 "tags": [],
@@ -533623,7 +534766,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 134,
+                "itemOrder": 135,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533640,7 +534783,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 134,
+            "defaultOrder": 135,
             "source": {
               "menu": {
                 "tags": [],
@@ -533777,7 +534920,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 135,
+                "itemOrder": 136,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533793,7 +534936,7 @@
               "fiber": 4,
               "sugars": 5
             },
-            "defaultOrder": 135,
+            "defaultOrder": 136,
             "source": {
               "menu": {
                 "tags": [],
@@ -533921,7 +535064,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 136,
+                "itemOrder": 137,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -533937,7 +535080,7 @@
               "fiber": 4,
               "sugars": 7
             },
-            "defaultOrder": 136,
+            "defaultOrder": 137,
             "source": {
               "menu": {
                 "tags": [],
@@ -534078,7 +535221,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 137,
+                "itemOrder": 138,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534094,7 +535237,7 @@
               "fiber": 4,
               "sugars": 7
             },
-            "defaultOrder": 137,
+            "defaultOrder": 138,
             "source": {
               "menu": {
                 "tags": [],
@@ -534236,7 +535379,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 138,
+                "itemOrder": 139,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534252,7 +535395,7 @@
               "fiber": 4,
               "sugars": 6
             },
-            "defaultOrder": 138,
+            "defaultOrder": 139,
             "source": {
               "menu": {
                 "tags": [],
@@ -534392,7 +535535,7 @@
               {
                 "label": "Salads",
                 "order": 8,
-                "itemOrder": 139,
+                "itemOrder": 140,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534409,7 +535552,7 @@
               "fiber": 5,
               "sugars": 7
             },
-            "defaultOrder": 139,
+            "defaultOrder": 140,
             "source": {
               "menu": {
                 "tags": [],
@@ -534547,7 +535690,7 @@
               {
                 "label": "Personal Pizza",
                 "order": 9,
-                "itemOrder": 140,
+                "itemOrder": 141,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534564,7 +535707,7 @@
               "fiber": 4,
               "sugars": 8
             },
-            "defaultOrder": 140,
+            "defaultOrder": 141,
             "source": {
               "menu": {
                 "tags": [],
@@ -534647,7 +535790,7 @@
               {
                 "label": "Fresh Fit for Kids",
                 "order": 10,
-                "itemOrder": 141,
+                "itemOrder": 142,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534663,7 +535806,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 141,
+            "defaultOrder": 142,
             "source": {
               "menu": {
                 "tags": [],
@@ -534798,7 +535941,7 @@
               {
                 "label": "Fresh Fit for Kids",
                 "order": 10,
-                "itemOrder": 142,
+                "itemOrder": 143,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534813,7 +535956,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 142,
+            "defaultOrder": 143,
             "source": {
               "menu": {
                 "tags": [],
@@ -534948,7 +536091,7 @@
               {
                 "label": "Fresh Fit for Kids",
                 "order": 10,
-                "itemOrder": 143,
+                "itemOrder": 144,
                 "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -534962,7 +536105,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 143,
+            "defaultOrder": 144,
             "source": {
               "menu": {
                 "tags": [],
@@ -565943,6 +567086,14 @@
             ]
           },
           {
+            "id": "subway-miss-vickie-s-spicy-dill-pickle",
+            "kind": "item",
+            "keys": [
+              "src:11703",
+              "name:snacks sides and desserts/miss vickie s spicy dill pickle"
+            ]
+          },
+          {
             "id": "subway-caramel-apple-cookie",
             "kind": "item",
             "keys": [
@@ -568624,7 +569775,7 @@
           }
         ]
       },
-      "reviewSha256": "8bd610db8e6b5d84c75ace6dde1ec1c8873d2ca633d0d8219e46e493207e8e6d",
+      "reviewSha256": "0e45708a1a1af2aae75bfb03ac458d5baa4e3220fe5aef46dae7a915b4264872",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Subway 1135-0, 1315 S University Ave, Ann Arbor, MI",
@@ -815621,8 +816772,8 @@
             }
           },
           {
-            "id": "daves-hot-chicken-rocket-creme-slusher",
-            "name": "Rocket Creme Slusher",
+            "id": "daves-hot-chicken-frozen-hi-c-orange-lavaburst",
+            "name": "Frozen Hi-C Orange LavaBurst",
             "image": "/logo.svg",
             "category": "Shakes & Frozen Drinks",
             "categories": [
@@ -815639,6 +816790,69 @@
               }
             ],
             "nutrition": {
+              "calories": 280,
+              "protein": 0,
+              "carbs": 74,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 70,
+              "fiber": 0,
+              "sugars": 74
+            },
+            "defaultOrder": 54,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Dave's Hot Chicken",
+                "menu": {
+                  "itemIds": [
+                    "Frozen Hi-C Orange LavaBurst"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://daveshotchicken.com/menu/129981"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+                  "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=drinks",
+                  "retrievedAt": "2026-12-11",
+                  "provider": "drinks sheet row \"Hi-C Orange Lavaburst\"",
+                  "panel": "guide row \"Hi-C Orange Lavaburst\"",
+                  "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "daves-hot-chicken-rocket-creme-slusher",
+            "name": "Rocket Creme Slusher",
+            "image": "/logo.svg",
+            "category": "Shakes & Frozen Drinks",
+            "categories": [
+              "Shakes & Frozen Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Shakes & Frozen Drinks",
+                "order": 8,
+                "itemOrder": 55,
+                "sourceUrl": "https://daveshotchicken.com/menu/129981",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
               "calories": 380,
               "protein": 4,
               "carbs": 67,
@@ -815650,7 +816864,7 @@
               "fiber": 0,
               "sugars": 66
             },
-            "defaultOrder": 54,
+            "defaultOrder": 55,
             "source": {
               "menu": {
                 "tags": [],
@@ -815684,6 +816898,69 @@
             }
           },
           {
+            "id": "daves-hot-chicken-orange-creme-slusher",
+            "name": "Orange Creme Slusher",
+            "image": "/logo.svg",
+            "category": "Shakes & Frozen Drinks",
+            "categories": [
+              "Shakes & Frozen Drinks"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Shakes & Frozen Drinks",
+                "order": 8,
+                "itemOrder": 56,
+                "sourceUrl": "https://daveshotchicken.com/menu/129981",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 380,
+              "protein": 4,
+              "carbs": 65,
+              "totalFat": 15,
+              "satFat": 8,
+              "transFat": 0,
+              "cholesterol": 40,
+              "sodium": 110,
+              "fiber": 0,
+              "sugars": 65
+            },
+            "defaultOrder": 56,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Dave's Hot Chicken",
+                "menu": {
+                  "itemIds": [
+                    "Orange Creme Slusher"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://daveshotchicken.com/menu/129981"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+                  "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=drinks",
+                  "retrievedAt": "2026-12-11",
+                  "provider": "drinks sheet row \"Creamy Slusher, Hi-C Orange\"",
+                  "panel": "guide row \"Creamy Slusher, Hi-C Orange\"",
+                  "matchedBy": "config name map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
             "id": "daves-hot-chicken-strawberries-and-creme-slusher",
             "name": "Strawberries and Creme Slusher",
             "image": "/logo.svg",
@@ -815696,7 +816973,7 @@
               {
                 "label": "Shakes & Frozen Drinks",
                 "order": 8,
-                "itemOrder": 55,
+                "itemOrder": 57,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -815713,7 +816990,7 @@
               "fiber": 0,
               "sugars": 50
             },
-            "defaultOrder": 55,
+            "defaultOrder": 57,
             "source": {
               "menu": {
                 "tags": [],
@@ -815761,7 +817038,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 56,
+                "itemOrder": 58,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -815778,7 +817055,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 56,
+            "defaultOrder": 58,
             "source": {
               "menu": {
                 "tags": [],
@@ -815823,7 +817100,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 57,
+                "itemOrder": 59,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -815840,7 +817117,7 @@
               "fiber": 0,
               "sugars": 65
             },
-            "defaultOrder": 57,
+            "defaultOrder": 59,
             "source": {
               "menu": {
                 "tags": [],
@@ -815885,7 +817162,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 58,
+                "itemOrder": 60,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -815902,7 +817179,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 58,
+            "defaultOrder": 60,
             "source": {
               "menu": {
                 "tags": [],
@@ -815947,7 +817224,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 59,
+                "itemOrder": 61,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -815964,7 +817241,7 @@
               "fiber": 0,
               "sugars": 0
             },
-            "defaultOrder": 59,
+            "defaultOrder": 61,
             "source": {
               "menu": {
                 "tags": [],
@@ -816009,7 +817286,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 60,
+                "itemOrder": 62,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816022,7 +817299,7 @@
               "sodium": 110,
               "sugars": 63
             },
-            "defaultOrder": 60,
+            "defaultOrder": 62,
             "source": {
               "menu": {
                 "tags": [],
@@ -816067,7 +817344,7 @@
               {
                 "label": "Drinks",
                 "order": 9,
-                "itemOrder": 61,
+                "itemOrder": 63,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816080,7 +817357,7 @@
               "sodium": 90,
               "sugars": 65
             },
-            "defaultOrder": 61,
+            "defaultOrder": 63,
             "source": {
               "menu": {
                 "tags": [],
@@ -816126,7 +817403,7 @@
               {
                 "label": "Dave's Meals",
                 "order": 0,
-                "itemOrder": 62,
+                "itemOrder": 64,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816143,7 +817420,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 62,
+            "defaultOrder": 64,
             "bundle": {
               "slots": [
                 {
@@ -816302,7 +817579,7 @@
               {
                 "label": "Dave's Meals",
                 "order": 0,
-                "itemOrder": 63,
+                "itemOrder": 65,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816319,7 +817596,7 @@
               "fiber": 3,
               "sugars": 18
             },
-            "defaultOrder": 63,
+            "defaultOrder": 65,
             "bundle": {
               "slots": [
                 {
@@ -816478,7 +817755,7 @@
               {
                 "label": "Dave's Meals",
                 "order": 0,
-                "itemOrder": 64,
+                "itemOrder": 66,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816495,7 +817772,7 @@
               "fiber": 3,
               "sugars": 13.5
             },
-            "defaultOrder": 64,
+            "defaultOrder": 66,
             "bundle": {
               "slots": [
                 {
@@ -816654,7 +817931,7 @@
               {
                 "label": "Dave's Meals",
                 "order": 0,
-                "itemOrder": 65,
+                "itemOrder": 67,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816671,7 +817948,7 @@
               "fiber": 3,
               "sugars": 8
             },
-            "defaultOrder": 65,
+            "defaultOrder": 67,
             "bundle": {
               "slots": [
                 {
@@ -816808,7 +818085,7 @@
               {
                 "label": "Dave's Meals",
                 "order": 0,
-                "itemOrder": 66,
+                "itemOrder": 68,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816825,7 +818102,7 @@
               "fiber": 6,
               "sugars": 122
             },
-            "defaultOrder": 66,
+            "defaultOrder": 68,
             "bundle": {
               "slots": [
                 {
@@ -816972,7 +818249,7 @@
               {
                 "label": "Dave's Bites & Top Loaded",
                 "order": 3,
-                "itemOrder": 67,
+                "itemOrder": 69,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -816989,7 +818266,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 67,
+            "defaultOrder": 69,
             "bundle": {
               "slots": [
                 {
@@ -817115,7 +818392,7 @@
               {
                 "label": "NOT Chicken (Cauli)",
                 "order": 4,
-                "itemOrder": 68,
+                "itemOrder": 70,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817132,7 +818409,7 @@
               "fiber": 3,
               "sugars": 12
             },
-            "defaultOrder": 68,
+            "defaultOrder": 70,
             "bundle": {
               "slots": [
                 {
@@ -817291,7 +818568,7 @@
               {
                 "label": "NOT Chicken (Cauli)",
                 "order": 4,
-                "itemOrder": 69,
+                "itemOrder": 71,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817308,7 +818585,7 @@
               "fiber": 3,
               "sugars": 21
             },
-            "defaultOrder": 69,
+            "defaultOrder": 71,
             "bundle": {
               "slots": [
                 {
@@ -817467,7 +818744,7 @@
               {
                 "label": "NOT Chicken (Cauli)",
                 "order": 4,
-                "itemOrder": 70,
+                "itemOrder": 72,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817484,7 +818761,7 @@
               "fiber": 3,
               "sugars": 16.5
             },
-            "defaultOrder": 70,
+            "defaultOrder": 72,
             "bundle": {
               "slots": [
                 {
@@ -817643,7 +818920,7 @@
               {
                 "label": "NOT Chicken (Cauli)",
                 "order": 4,
-                "itemOrder": 71,
+                "itemOrder": 73,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817660,7 +818937,7 @@
               "fiber": 3,
               "sugars": 9
             },
-            "defaultOrder": 71,
+            "defaultOrder": 73,
             "bundle": {
               "slots": [
                 {
@@ -817797,7 +819074,7 @@
               {
                 "label": "NOT Chicken (Cauli)",
                 "order": 4,
-                "itemOrder": 72,
+                "itemOrder": 74,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817814,7 +819091,7 @@
               "fiber": 3,
               "sugars": 4
             },
-            "defaultOrder": 72,
+            "defaultOrder": 74,
             "bundle": {
               "slots": [
                 {
@@ -817940,7 +819217,7 @@
               {
                 "label": "Feed a Crowd",
                 "order": 5,
-                "itemOrder": 73,
+                "itemOrder": 75,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -817957,7 +819234,7 @@
               "fiber": 0,
               "sugars": 80
             },
-            "defaultOrder": 73,
+            "defaultOrder": 75,
             "bundle": {
               "slots": [
                 {
@@ -818067,7 +819344,7 @@
               {
                 "label": "Feed a Crowd",
                 "order": 5,
-                "itemOrder": 74,
+                "itemOrder": 76,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -818084,7 +819361,7 @@
               "fiber": 0,
               "sugars": 30
             },
-            "defaultOrder": 74,
+            "defaultOrder": 76,
             "bundle": {
               "slots": [
                 {
@@ -818194,7 +819471,7 @@
               {
                 "label": "Feed a Crowd",
                 "order": 5,
-                "itemOrder": 75,
+                "itemOrder": 77,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -818211,7 +819488,7 @@
               "fiber": 0,
               "sugars": 80
             },
-            "defaultOrder": 75,
+            "defaultOrder": 77,
             "bundle": {
               "slots": [
                 {
@@ -818311,7 +819588,7 @@
               {
                 "label": "Feed a Crowd",
                 "order": 5,
-                "itemOrder": 76,
+                "itemOrder": 78,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -818328,7 +819605,7 @@
               "fiber": 0,
               "sugars": 30
             },
-            "defaultOrder": 76,
+            "defaultOrder": 78,
             "bundle": {
               "slots": [
                 {
@@ -818428,7 +819705,7 @@
               {
                 "label": "Feed a Crowd",
                 "order": 5,
-                "itemOrder": 77,
+                "itemOrder": 79,
                 "sourceUrl": "https://daveshotchicken.com/menu/129981",
                 "orderEvidence": "source_sequence"
               }
@@ -818445,7 +819722,7 @@
               "fiber": 0,
               "sugars": 90
             },
-            "defaultOrder": 77,
+            "defaultOrder": 79,
             "bundle": {
               "slots": [
                 {
@@ -820432,11 +821709,27 @@
             ]
           },
           {
+            "id": "daves-hot-chicken-frozen-hi-c-orange-lavaburst",
+            "kind": "item",
+            "keys": [
+              "src:frozen-hi-c-orange-lavaburst",
+              "name:shakes and frozen drinks/frozen hi c orange lavaburst"
+            ]
+          },
+          {
             "id": "daves-hot-chicken-rocket-creme-slusher",
             "kind": "item",
             "keys": [
               "src:rocket-creme-slusher",
               "name:shakes and frozen drinks/rocket creme slusher"
+            ]
+          },
+          {
+            "id": "daves-hot-chicken-orange-creme-slusher",
+            "kind": "item",
+            "keys": [
+              "src:orange-creme-slusher",
+              "name:shakes and frozen drinks/orange creme slusher"
             ]
           },
           {
@@ -820625,7 +821918,7 @@
           }
         ]
       },
-      "reviewSha256": "e7fffd4797efc8817ae42170bf964384e5f54f9e08a46461ece4ba4b13a92b13",
+      "reviewSha256": "c958fef45ea31779114a8f24997399abd6b2eccfe6b38a1a8449b52e1ea7726c",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "daveshotchicken.com ordering site, store #1001 Hollywood CA",

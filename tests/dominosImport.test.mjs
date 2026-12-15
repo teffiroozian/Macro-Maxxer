@@ -35,12 +35,13 @@ test("Domino's opens in the staged preview with dominos.com's section order", as
   assert.deepEqual(groups.map((g) => g.title), (await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder));
 });
 
-test("65 items in 225 versions (6 drinks, 11 bottles); pizzas come in the 11 crust and size versions store #1100 sells", () => {
-  assert.equal(orderable.length, 65);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 225);
+test("70 items in 234 versions (10 drinks, 17 bottles); pizzas come in the 11 crust and size versions store #1100 sells", () => {
+  assert.equal(orderable.length, 70);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 234);
   for (const n of ["Pizza", "Cheese Pizza", "The People's Pizza - Deluxe", "Wisconsin 6-Cheese"]) assert.equal(byName(n).variants.length, 11, n);
   assert.equal(byName("Pizza").variants.find((v) => v.id === byName("Pizza").defaultVariantId).label, LARGE_HT);
   assert.deepEqual(byName("Hot Buffalo Wings").variants.map((v) => v.label), ["8-Piece", "16-Piece", "32-Piece"]);
+  assert.deepEqual(byName("Mild Buffalo Wings").variants.map((v) => v.nutrition.calories), [520, 1040, 2080]);
 });
 
 test("whole pizzas are the guide's parts times the serving: Large Hand Tossed cheese 2280, with pepperoni 2360", () => {
@@ -87,7 +88,7 @@ test("sides scale the guide's serving to what Domino's sells", () => {
 
 test("drinks come from the makers' labels (shared packaged-drinks reference), whole bottle as sold", () => {
   const drinks = menu.items.filter((i) => i.category === "Drinks");
-  assert.deepEqual(drinks.map((i) => i.name), ["Coke®", "Diet Coke®", "Fanta® Orange", "Sprite®", "Dasani® Bottle Water", "Minute Maid® Fruit Punch"]);
+  assert.deepEqual(drinks.map((i) => i.name), ["Coke®", "Diet Coke®", "Coca-Cola Zero Sugar", "Fanta® Orange", "Sprite®", "Mr. Pibb", "Dasani® Bottle Water", "Minute Maid® Fruit Punch", "Lemonade Bottle", "Pink Lemonade"]);
   const cal = (name, label) => {
     const it = drinks.find((i) => i.name === name);
     const v = it.variants ? it.variants.find((x) => x.label === label) : it;
@@ -98,6 +99,10 @@ test("drinks come from the makers' labels (shared packaged-drinks reference), wh
   assert.equal(cal("Fanta® Orange", "20 oz bottle"), 270);
   assert.equal(cal("Sprite®", "20 oz bottle"), 230);
   assert.equal(cal("Minute Maid® Fruit Punch", "20 oz bottle"), 280, "2.5 servings of 110 cal (275), label-rounded");
+  assert.equal(cal("Mr. Pibb", "20 oz bottle"), 250, "12 fl oz label (150 cal) scaled to 20 fl oz");
+  assert.equal(cal("Lemonade Bottle", "20 oz bottle"), 250, "2.5 servings of 100 cal");
+  assert.equal(cal("Pink Lemonade"), 850, "sold as a 2-liter only");
+  assert.equal(cal("Coca-Cola Zero Sugar"), 0);
   assert.equal(cal("Diet Coke®", "2-liter bottle"), 0);
   assert.equal(cal("Dasani® Bottle Water", "20 oz bottle"), 0);
   const coke = drinks.find((i) => i.name === "Coke®");
