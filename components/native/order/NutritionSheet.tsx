@@ -10,15 +10,15 @@ import type { CartItem } from "@/types/cart";
 import OrderBreakdown from "./OrderBreakdown";
 import OrderFacts from "./OrderFacts";
 
-export type NutritionTab = "facts" | "breakdown";
+type NutritionTab = "facts" | "breakdown";
 const WHOLE = "whole";
 
 // One sheet for an order's or a saved meal's nutrition (Round 17 N2, Tef 2026-12-15): Nutrition Facts
 // first, the full label for everything or for one item picked from the chips; Macro breakdown second.
 // One item has nothing to break down or pick, so it is just that label.
-export default function NutritionSheet({ items, start = "facts", onClose }: { items: CartItem[]; start?: NutritionTab; onClose: () => void }) {
+export default function NutritionSheet({ items, onClose }: { items: CartItem[]; onClose: () => void }) {
   const several = items.length > 1;
-  const [tab, setTab] = useState<NutritionTab>(several ? start : "facts");
+  const [tab, setTab] = useState<NutritionTab>("facts");
   const [scope, setScope] = useState(WHOLE);
   const picked = items.find((item) => item.id === scope);
   const shown = picked ? [picked] : items;

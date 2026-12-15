@@ -30,7 +30,7 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { groupByRestaurant } from "./cartPresentation";
 
-type Overlay = "facts" | "breakdown" | "clear" | "save" | "export" | "receipt" | "save-finished" | "export-finished";
+type Overlay = "facts" | "clear" | "save" | "export" | "receipt" | "save-finished" | "export-finished";
 
 const restaurants = getAllRestaurants();
 
@@ -139,7 +139,7 @@ export default function NativeCartPage() {
         </header>
         {filled ? (
           <div className="pb-[76px]">
-            <OrderOverview items={items} totals={totals} approximate={hasPartialNutritionData} onBreakdown={items.length > 1 ? () => setOverlay("breakdown") : undefined} />
+            <OrderOverview items={items} totals={totals} approximate={hasPartialNutritionData} />
             {groups.map(([restaurantId, groupItems]) => (
               <OrderGroup
                 key={restaurantId}
@@ -162,7 +162,7 @@ export default function NativeCartPage() {
       {filled || editing ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} editing={editing ? { canSave: filled, onCancel: mealEdit.cancel, onSave: mealEdit.save } : undefined} /> : null}
       <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled || Boolean(editing)} onClose={closeNotice} /> : null}</div>
 
-      {(overlay === "breakdown" || overlay === "facts") && filled ? <NutritionSheet items={items} start={overlay} onClose={close} /> : null}
+      {overlay === "facts" && filled ? <NutritionSheet items={items} onClose={close} /> : null}
       {overlay === "clear" && filled ? <OrderClearSheet count={count} onClear={clear} onClose={close} /> : null}
       {overlay === "save" && filled ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={saveAs} onClose={close} />
