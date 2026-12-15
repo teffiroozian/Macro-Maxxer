@@ -1178,3 +1178,9 @@ html[data-nav="back"]::view-transition-new(root) { animation-name: native-pop-in
 @media (prefers-reduced-motion: no-preference) {
     .welcome-ring-spin { animation: welcome-ring-turn linear infinite; will-change: transform; }
 }
+
+/* Saved meal / recent order +: the check that replaces it pops in. */
+@keyframes native-add-done { 0% { transform: scale(0.6); } 60% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: no-preference) {
+    .native-add-done { animation: native-add-done 280ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+}

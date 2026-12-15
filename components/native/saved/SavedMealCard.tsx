@@ -1,4 +1,7 @@
-import { Ellipsis, Plus } from "lucide-react";
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { Check, Ellipsis, Plus } from "lucide-react";
+import { useCart } from "@/stores/cartStore";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
@@ -53,9 +56,35 @@ export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onA
       <button type="button" aria-label={`More for ${title}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
         <span className="flex size-9 items-center justify-center rounded-full bg-white/90 text-slate-900"><Ellipsis size={19} strokeWidth={2.4} aria-hidden="true" /></span>
       </button>
-      <button type="button" aria-label={`Add ${title} to order`} onClick={onAdd} style={{ top: "calc(var(--cover-h) + 14px)" }} className="absolute right-3 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
-        <span className={`size-11 ${addCircle}`}><Plus size={20} strokeWidth={2.8} aria-hidden="true" /></span>
-      </button>
+      <AddButton title={title} onAdd={onAdd} />
     </article>
+  );
+}
+
+// The + of a saved meal or recent order. Once the order has grown it turns into a dark check for a
+// moment, so the add is seen (Tef, 2026-12-15). Nothing changes if the add did not go through.
+function AddButton({ title, onAdd }: { title: string; onAdd: () => void }) {
+  const { items } = useCart();
+  const total = items.reduce((sum, item) => sum + item.quantity, 0);
+  const live = useRef(total);
+  const timers = useRef<number[]>([]);
+  const [done, setDone] = useState(false);
+  useEffect(() => { live.current = total; }, [total]);
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
+  const add = () => {
+    const before = live.current;
+    onAdd();
+    timers.current.push(window.setTimeout(() => {
+      if (live.current <= before) return;
+      setDone(true);
+      timers.current.push(window.setTimeout(() => setDone(false), 1600));
+    }, 60));
+  };
+  return (
+    <button type="button" aria-label={done ? `${title} added to order` : `Add ${title} to order`} onClick={add} style={{ top: "calc(var(--cover-h) + 14px)" }} className="absolute right-3 flex size-11 cursor-pointer items-center justify-center rounded-full transition-transform duration-150 active:scale-90 focus-ring motion-reduce:transition-none">
+      <span key={done ? "done" : "add"} className={`size-11 ${done ? "native-add-done flex items-center justify-center rounded-full bg-slate-900 text-white dark:bg-slate-50 dark:text-slate-900" : addCircle}`}>
+        {done ? <Check size={20} strokeWidth={3} aria-hidden="true" /> : <Plus size={20} strokeWidth={2.8} aria-hidden="true" />}
+      </span>
+    </button>
   );
 }
