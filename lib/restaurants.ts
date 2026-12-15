@@ -58,8 +58,13 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
 export function getAllRestaurants(): RestaurantIndexEntry[] {
   const imported = getImportedRestaurantEntries();
   const live = (id: string) => restaurantIndex.some(entry => entry.id === id && !entry.isComingSoon);
+  // A built-in restaurant that has moved onto the import engine (Starbucks)
+  // takes its published entry (date, attribution) over the built-in one.
+  const importedById = new Map(imported.map(entry => [entry.id, entry]));
   return [
-    ...restaurantIndex.filter(entry => !entry.isComingSoon || !imported.some(other => other.id === entry.id)),
+    ...restaurantIndex
+      .filter(entry => !entry.isComingSoon || !importedById.has(entry.id))
+      .map(entry => (!entry.isComingSoon && importedById.has(entry.id) ? { ...entry, ...importedById.get(entry.id) } : entry)),
     ...imported.filter(entry => !live(entry.id)),
   ];
 }
@@ -99,8 +104,11 @@ export async function getRestaurantData(id: string): Promise<RestaurantData | nu
   // old file is kept in place as a fallback/reference until runtime QA on
   // the generated data is complete — remove this branch once it's promoted
   // and chickfila.json is retired.
-  const loadMenu = runtimeMenuLoaders[restaurant.id] as (() => Promise<RestaurantMenu>) | undefined;
-  const importedMenu = loadMenu ? undefined : await loadImportedMenu(id);
+  // A published import wins over a built-in loader, so a restaurant can move
+  // onto the import engine (Starbucks) without the old adapter being deleted
+  // first; the built-in loader is the fallback until it is published.
+  const importedMenu = await loadImportedMenu(id);
+  const loadMenu = importedMenu ? undefined : runtimeMenuLoaders[restaurant.id] as (() => Promise<RestaurantMenu>) | undefined;
   if (!loadMenu && !importedMenu) return null;
   const menu = importedMenu
     ? withRestaurantExperience(importedMenu)

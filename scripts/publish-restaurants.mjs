@@ -104,7 +104,24 @@ function checkRestaurant(restaurant) {
       if (typeof image === "string" && image.startsWith("/")) imagePaths.add(image);
     }
   }
-  for (const ingredient of menu.ingredients ?? []) badNumber(`ingredient ${ingredient.name}`, ingredient.nutrition);
+  // A part offered only in pick-one swap tabs (allowNone false, e.g. Starbucks
+  // milk) holds its difference from the default pick, so it may be negative.
+  const rules = menu.customizationRules?.ingredientCategories ?? {};
+  const swapOnly = new Set();
+  const portion = new Set();
+  for (const item of items) {
+    for (const custom of [item.customization, ...Object.values(item.customizationByVariantId ?? {})].filter(Boolean)) {
+      for (const tab of custom.ingredientCategories ?? []) {
+        for (const id of tab.ingredients ?? []) ((tab.allowNone === false || rules[tab.id]?.allowNone === false) ? swapOnly : portion).add(id);
+      }
+    }
+  }
+  for (const ingredient of menu.ingredients ?? []) {
+    const nutrition = swapOnly.has(ingredient.id) && !portion.has(ingredient.id)
+      ? Object.fromEntries(Object.entries(ingredient.nutrition ?? {}).map(([key, value]) => [key, typeof value === "number" ? Math.abs(value) : value]))
+      : ingredient.nutrition;
+    badNumber(`ingredient ${ingredient.name}`, nutrition);
+  }
   const release = releaseEntry(entry);
   for (const image of [release.logo, release.cover, ...imagePaths]) {
     if (typeof image === "string" && image.startsWith("/") && !existsSync(path.join(root, "public", image.split("?")[0]))) {
@@ -118,8 +135,10 @@ function checkRestaurant(restaurant) {
   if (!restaurant.registry) errors.push("no ID registry (saved meals could break on the next update)");
   if (hidden) notes.push(`${hidden} item(s) have no calories and stay hidden in the app`);
   if (restaurant.knownGaps?.length) notes.push(`${restaurant.knownGaps.length} known gap(s) carried from the import review`);
+  // A built-in restaurant can move onto the import engine: the published menu
+  // wins over its built-in loader (lib/restaurants.ts).
   const live = index.find((other) => other.id === entry.id && !other.isComingSoon);
-  if (live) errors.push(`"${entry.id}" is already a built-in restaurant in ${INDEX}; publishing would be ignored`);
+  if (live) notes.push(`replaces the built-in ${entry.id} menu (its old loader stays as the fallback)`);
   return { errors, notes, items: items.length };
 }
 
