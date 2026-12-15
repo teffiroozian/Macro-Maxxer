@@ -3,8 +3,8 @@ import Tabs from "@/components/native/kit/Tabs";
 import type { SavedTab } from "@/lib/native/savedLibrary";
 
 const TABS = [
-  { value: "meals" as const, label: "Meals", icon: Bookmark },
-  { value: "history" as const, label: "Orders", icon: History },
+  { value: "meals" as const, label: "Saved", icon: Bookmark },
+  { value: "history" as const, label: "Recents", icon: History },
 ];
 
 export default function SavedTabs({ tab, counts, onChange }: {

@@ -1,4 +1,5 @@
-import { ChevronRight, LoaderCircle, Minus, Plus, Trash2 } from "lucide-react";
+import { ChevronRight, LoaderCircle } from "lucide-react";
+import Stepper from "@/components/native/kit/Stepper";
 import SavedMacros from "@/components/native/saved/SavedMacros";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import { card, muted } from "@/components/native/saved/savedStyles";
@@ -6,7 +7,6 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { customizationLine } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
 
-const step = "flex size-[34px] cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring";
 
 // The whole card opens the item to edit; only the quantity stepper is its own control.
 export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuantity }: {
@@ -32,13 +32,9 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
       </div>
       <div className="pointer-events-none relative mt-2.5 flex items-center justify-between gap-3 border-t border-slate-100 pt-2.5 dark:border-divider">
         <SavedMacros items={[item]} size="s" align="start" />
-        <div className="pointer-events-auto flex shrink-0 items-center rounded-full bg-slate-100 dark:bg-surface-hover">
-          <button type="button" aria-label={item.quantity <= 1 ? `Remove ${name}` : `One fewer ${name}`} onClick={() => (item.quantity <= 1 ? onRemove() : onQuantity(item.quantity - 1))} className={step}>
-            {item.quantity <= 1 ? <Trash2 size={14} strokeWidth={2.4} aria-hidden="true" /> : <Minus size={14} strokeWidth={3} aria-hidden="true" />}
-          </button>
-          <span aria-live="polite" aria-label={`${name}, quantity ${item.quantity}`} className="min-w-4 text-center text-[15px] font-bold tabular-nums">{item.quantity}</span>
-          <button type="button" aria-label={`One more ${name}`} onClick={() => onQuantity(item.quantity + 1)} className={step}><Plus size={14} strokeWidth={3} aria-hidden="true" /></button>
-        </div>
+        <span className="pointer-events-auto">
+          <Stepper name={name} count={item.quantity} onDecrement={() => (item.quantity <= 1 ? onRemove() : onQuantity(item.quantity - 1))} onIncrement={() => onQuantity(item.quantity + 1)} />
+        </span>
       </div>
     </article>
   );

@@ -103,7 +103,7 @@ export default function NativeCartPage() {
   const saveAs = (name: string) => {
     close();
     updateMeals((current) => [...current, createMeal(name, items)]);
-    say(`${name} saved to Meals`);
+    say(`${name} saved`);
   };
   const finish = () => {
     const order = createOrder(items);
@@ -155,7 +155,7 @@ export default function NativeCartPage() {
               />
             ))}
             <OrderAnalysis items={items} nutrition={nutrition} scorable={canScoreProtein(buildCartNutritionCoverage(items))} onFacts={() => setOverlay("facts")} />
-            {editing ? <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Add items from any menu, change or remove them here, then save.{editing.stash.length ? " Your order comes back after." : ""}</p> : <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to Saved › Orders and clears your order. Macro Maxxer doesn’t place or pay for food.</p>}
+            {editing ? <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Add items from any menu, change or remove them here, then save.{editing.stash.length ? " Your order comes back after." : ""}</p> : <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to Saved › Recents and clears your order. Macro Maxxer doesn’t place or pay for food.</p>}
           </div>
         ) : null}
         {editing && !filled ? <p className={`px-8 pt-16 text-center text-base leading-6 ${muted}`}>This meal is empty. Add an item from any menu, or cancel to keep it as it was.</p> : null}

@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState, type TouchEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { Search, X } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -15,6 +15,7 @@ import {
 import { requestedSavedTab, requestSavedTab } from "@/lib/native/savedTabRequest";
 import { getAllRestaurants } from "@/lib/restaurants";
 import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
+import { useSwipePager } from "@/hooks/useSwipePager";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import PastOrderSheet from "./saved/PastOrderSheet";
@@ -31,7 +32,7 @@ import SavedToast, { type SavedNotice } from "./saved/SavedToast";
 type Overlay = { kind: "menu" | "rename" | "delete" | "order" | "save-order"; id: string };
 
 const SAVED_TABS: SavedTab[] = ["meals", "history"];
-const NOUN: Record<SavedTab, string> = { meals: "meals", history: "orders" };
+const NOUN: Record<SavedTab, string> = { meals: "saved meals", history: "recent orders" };
 
 const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isComingSoon);
 
@@ -42,6 +43,8 @@ export default function NativeSavedPage() {
   const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
   const [tab, setTab] = useState<SavedTab>(requestedSavedTab);
+  // The tab a slide is heading to: the tab control switches as the slide starts.
+  const [heading, setHeading] = useState<SavedTab | null>(null);
   const [chosenRestaurant, setChosenRestaurant] = useState(ALL_RESTAURANTS);
   const sort: SavedSort = "newest";
   const [searching, setSearching] = useState(false);
@@ -55,7 +58,7 @@ export default function NativeSavedPage() {
   const close = useCallback(() => setOverlay(null), []);
   const closeNotice = useCallback(() => setNotice(null), []);
   // Saved keeps the tab you left it on; tapping Saved again in the tab bar
-  // goes back to Meals (Tef, 2026-12-14).
+  // goes back to the Saved tab (Tef, 2026-12-14).
   useEffect(() => requestSavedTab(tab), [tab]);
   useEffect(() => {
     const reset = () => { setTab("meals"); setSearching(false); setQuery(""); };
@@ -77,7 +80,6 @@ export default function NativeSavedPage() {
   const shownMeals = useMemo(() => narrowMeals(meals, view, restaurants), [meals, view]);
   const shownOrders = useMemo(() => narrowOrders(orders, view, restaurants), [orders, view]);
   const counts = { meals: shownMeals.length, history: shownOrders.length };
-  const saved = { meals: meals.length, history: orders.length }[tab];
 
   const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
   const openSearch = () => {
@@ -93,24 +95,13 @@ export default function NativeSavedPage() {
   };
   const search = (value: string) => { setQuery(value); toTop(); };
   const clearSearch = () => { search(""); input.current?.focus({ preventScroll: true }); };
-  const changeTab = (next: SavedTab) => { setTab(next); toTop(); };
-  // Swipe left or right on the list to move between Meals, Items and History.
-  const swipe = useRef<{ x: number; y: number } | null>(null);
-  const swipeStart = (event: TouchEvent) => {
-    const target = event.target as HTMLElement;
-    swipe.current = event.touches.length === 1 && !target.closest("[data-no-tab-swipe], input") ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
-  };
-  const swipeEnd = (event: TouchEvent) => {
-    const start = swipe.current;
-    swipe.current = null;
-    if (!start || overlay) return;
-    const dx = event.changedTouches[0].clientX - start.x;
-    const dy = event.changedTouches[0].clientY - start.y;
-    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-    const at = SAVED_TABS.indexOf(tab);
-    const next = SAVED_TABS[at + (dx < 0 ? 1 : -1)];
-    if (next) changeTab(next);
-  };
+  // Saved and Recents sit side by side and follow the finger (hooks/useSwipePager).
+  const { frame: pagerFrame, track: pagerTrack, pane: pagerPane, go: goToTab, onTouchStart: swipeStart, onTouchMove: swipeMove, onTouchEnd: swipeEnd } = useSwipePager({
+    index: SAVED_TABS.indexOf(tab), count: SAVED_TABS.length, disabled: Boolean(overlay), mounted: ready,
+    onHeading: (at) => setHeading(SAVED_TABS[at]),
+    onIndex: (at) => { flushSync(() => { setTab(SAVED_TABS[at]); setHeading(null); }); toTop(); },
+  });
+  const changeTab = (next: SavedTab) => goToTab(SAVED_TABS.indexOf(next));
 
   const say = (message: string, undo?: () => void) => {
     noticeId.current += 1;
@@ -185,28 +176,38 @@ export default function NativeSavedPage() {
             </button>
           </div>
         )}
-        <div className="clear-both px-[18px] pt-1.5"><SavedTabs tab={tab} counts={text ? counts : undefined} onChange={changeTab} /></div>
+        <div className="clear-both px-[18px] pt-1.5"><SavedTabs tab={heading ?? tab} counts={text ? counts : undefined} onChange={changeTab} /></div>
       </header>
 
       {ready ? (
-        <div id="saved-panel" role="tabpanel" aria-labelledby={`saved-tab-${tab}`} onTouchMove={() => input.current?.blur()} onTouchStart={swipeStart} onTouchEnd={swipeEnd} className="min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-130px)]">
-          {!saved && !text ? <SavedEmpty tab={tab} restaurants={restaurants} /> : null}
-          {saved && !searching ? <SavedFilterBar restaurants={options} restaurantId={restaurantId} onRestaurant={(id) => { setChosenRestaurant(id); toTop(); }} /> : null}
-          <div className={searching ? "pt-2.5" : ""}>
-            {tab === "meals" && shownMeals.length ? (
-              <ul className="flex flex-col gap-4 px-[18px] pb-1.5">
-                {shownMeals.map((m) => <li key={m.id}><SavedMealCard meal={m} restaurants={restaurants} onOpen={() => openMeal(m)} onMenu={() => show("menu", m.id)} onAdd={() => addToOrder(m.name, m.items)} /></li>)}
-              </ul>
-            ) : null}
-            {tab === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => show("order", o.id)} /> : null}
+        <div ref={pagerFrame} onTouchMove={(event) => { input.current?.blur(); swipeMove(event); }} onTouchStart={swipeStart} onTouchEnd={swipeEnd} onTouchCancel={swipeEnd}
+          className="min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-130px)] touch-pan-y overflow-x-clip">
+          <div ref={pagerTrack} className="flex items-start will-change-transform" style={{ width: `${SAVED_TABS.length * 100}%` }}>
+            {SAVED_TABS.map((pane, at) => {
+              const total = { meals: meals.length, history: orders.length }[pane];
+              return (
+                <div key={pane} ref={pagerPane(at)} id={pane === tab ? "saved-panel" : undefined} role="tabpanel" aria-labelledby={`saved-tab-${pane}`} style={{ width: `${100 / SAVED_TABS.length}%` }} className="shrink-0">
+                  {!total && !text ? <SavedEmpty tab={pane} restaurants={restaurants} /> : null}
+                  {total && !searching ? <SavedFilterBar restaurants={options} restaurantId={restaurantId} onRestaurant={(id) => { setChosenRestaurant(id); toTop(); }} /> : null}
+                  <div className={searching ? "pt-2.5" : ""}>
+                    {pane === "meals" && shownMeals.length ? (
+                      <ul className="flex flex-col gap-4 px-[18px] pb-1.5">
+                        {shownMeals.map((m) => <li key={m.id}><SavedMealCard meal={m} restaurants={restaurants} onOpen={() => openMeal(m)} onMenu={() => show("menu", m.id)} onAdd={() => addToOrder(m.name, m.items)} /></li>)}
+                      </ul>
+                    ) : null}
+                    {pane === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => show("order", o.id)} /> : null}
+                  </div>
+                  {!counts[pane] && (total || text) ? (
+                    <div role="status" className="px-10 pt-14 text-center">
+                      <h2 className="text-xl font-bold [overflow-wrap:anywhere]">{text ? `Nothing matches “${text}”` : `No ${NOUN[pane]} from ${restaurants.find((r) => r.id === restaurantId)?.name ?? "here"}`}</h2>
+                      <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">{text ? (counts.meals + counts.history ? "There are matches in the other tab." : "Try a meal or restaurant name.") : "Pick another restaurant to see the rest."}</p>
+                      <button type="button" onClick={text ? clearSearch : () => setChosenRestaurant(ALL_RESTAURANTS)} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{text ? "Clear search" : "Show all restaurants"}</button>
+                    </div>
+                  ) : null}
+                </div>
+              );
+            })}
           </div>
-          {!counts[tab] && (saved || text) ? (
-            <div role="status" className="px-10 pt-14 text-center">
-              <h2 className="text-xl font-bold [overflow-wrap:anywhere]">{text ? `Nothing matches “${text}”` : `No ${NOUN[tab]} from ${restaurants.find((r) => r.id === restaurantId)?.name ?? "here"}`}</h2>
-              <p className="mt-1.5 text-base text-slate-600 dark:text-slate-300">{text ? (counts.meals + counts.history ? "There are matches in the other tabs." : "Try a meal or restaurant name.") : "Pick another restaurant to see the rest."}</p>
-              <button type="button" onClick={text ? clearSearch : () => setChosenRestaurant(ALL_RESTAURANTS)} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{text ? "Clear search" : "Show all restaurants"}</button>
-            </div>
-          ) : null}
         </div>
       ) : null}
 
@@ -238,7 +239,7 @@ export default function NativeSavedPage() {
       {overlay?.kind === "save-order" && order ? (
         <SavedMealNameSheet
           key="save-order" title="Save as a meal" detail={orderItemNames(order.items)} submitLabel="Save meal" onClose={close}
-          onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, order.items)]); say(`${name} saved to Meals`); }}
+          onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, order.items)]); say(`${name} saved`); }}
         />
       ) : null}
 

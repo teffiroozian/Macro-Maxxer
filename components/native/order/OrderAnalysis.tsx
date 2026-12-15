@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { Candy, ChevronDown, Droplet, Drumstick, Flame, Hexagon, Leaf, Wheat, Zap, type LucideIcon } from "lucide-react";
-import { kitButtonClass } from "@/components/native/kit/Button";
+import NativeFactsCard from "@/components/native/item/NativeFactsCard";
 import { NativeSortRow } from "@/components/native/NativeSectionSort";
 import { formatNutrient } from "@/components/native/cart/cartPresentation";
 import { card, muted, soft } from "@/components/native/saved/savedStyles";
@@ -53,21 +53,20 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
   const top = Math.max(...lines.map(value), 0);
   const show = (v: number) => (active.key === "score" ? `${formatScore(v)}g` : formatNutrient(active.key, v, active.unit));
   const coreColor = isCore(active.key) ? macroColorTokens[active.key] : null;
-  const cells = [
-    { label: "Sodium", value: nutrition.sodium, unit: "mg" },
-    { label: "Sugars", value: nutrition.sugars, unit: "g" },
-    { label: "Fiber", value: nutrition.fiber, unit: "g" },
-  ].filter((cell): cell is typeof cell & { value: number } => typeof cell.value === "number" && Number.isFinite(cell.value));
+  const several = lines.length > 1;
   const noun = (kind?: string) => (kind === "items" ? "items" : "ingredients");
 
   return (
     <section className="px-[18px] pt-[22px]" aria-labelledby="order-breakdown-title">
       {/* Section titles sit outside the cards, like Home's sections (Tef, 2026-12-14). */}
-      <h2 id="order-breakdown-title" className="flex h-11 items-center text-xl font-bold">Macro breakdown</h2>
+      {/* One item has nothing to break down, so the ranking only shows from two items up. */}
+      {several ? <>
+      <div className="flex h-11 items-center justify-between gap-3">
+        <h2 id="order-breakdown-title" className="text-xl font-bold">Macro breakdown</h2>
+        {/* The sort sits beside the title, not in the card (Tef, 2026-12-14). */}
+        <NativeSortRow menuAlign="right" title="Macro breakdown" value={active.key} options={offered.map(({ key, label }) => ({ value: key, label, Icon: ICONS[key] }))} onChange={(key) => { setMetric(key); setOpen(null); }} />
+      </div>
       <div className={`rounded-3xl pb-2 pt-2 ${card}`}>
-        <div className="flex items-center justify-between gap-3 px-4">
-          <NativeSortRow title="Macro breakdown" value={active.key} options={offered.map(({ key, label }) => ({ value: key, label, Icon: ICONS[key] }))} onChange={(key) => { setMetric(key); setOpen(null); }} />
-        </div>
         <p className={`px-4 pt-1 text-[13px] leading-[18px] ${muted}`}>
           {active.key === "score"
             ? "Grams of protein in every 100 calories. Higher means more protein for the calories."
@@ -116,20 +115,10 @@ export default function OrderAnalysis({ items, nutrition, scorable, onFacts }: {
           })}
         </ul>
       </div>
-      <h2 className="mt-6 flex h-11 items-center text-xl font-bold">Nutrition Facts</h2>
-      <div className={`rounded-3xl px-4 pb-4 pt-4 ${card}`}>
-        {cells.length ? (
-          <div className="flex">
-            {cells.map((cell, index) => (
-              <span key={cell.label} className={`flex flex-1 flex-col items-center gap-1 px-2 ${index ? "border-l border-surface-well" : ""}`}>
-                <span className="font-heading text-base font-bold leading-5 tabular-nums">{Math.round(cell.value).toLocaleString("en-US")}{cell.unit}</span>
-                <span className={`text-xs leading-4 ${muted}`}>{cell.label}</span>
-              </span>
-            ))}
-          </div>
-        ) : null}
-        <button type="button" aria-haspopup="dialog" onClick={onFacts} className={`${cells.length ? "mt-4" : ""} ${kitButtonClass({ kind: "secondary", block: true })}`}>See the full label</button>
-      </div>
+      </> : null}
+      <h2 id={several ? undefined : "order-breakdown-title"} className={`flex h-11 items-center text-xl font-bold ${several ? "mt-6" : ""}`}>Nutrition Facts</h2>
+      {/* The item page's card: tap anywhere for the full label (Tef, 2026-12-14). */}
+      <div className={`rounded-3xl pb-3.5 pt-[18px] ${card}`}><NativeFactsCard nutrition={nutrition} onOpen={onFacts} lineless /></div>
     </section>
   );
 }

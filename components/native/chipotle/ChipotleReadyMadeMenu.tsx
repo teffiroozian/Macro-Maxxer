@@ -1,4 +1,5 @@
 "use client";
+import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Droplet, Drumstick, Flame, Leaf, Wheat, X, Zap } from "lucide-react";
 import { NativeSectionSort, type SortChoice } from "@/components/native/NativeSectionSort";
@@ -125,7 +126,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
     return () => cancelAnimationFrame(frame);
   }, []);
   const changeLayout = (next: MenuLayout) => {
-    setLayout(next);
+    keepScrollPlace(() => setLayout(next));
     try { localStorage.setItem(LAYOUT_KEY, next === "grid" ? "grid" : "rows"); } catch { /* storage unavailable */ }
   };
 

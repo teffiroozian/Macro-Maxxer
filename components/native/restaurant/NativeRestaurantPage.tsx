@@ -1,4 +1,5 @@
 "use client";
+import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
@@ -115,7 +116,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     return () => cancelAnimationFrame(frame);
   }, []);
   const changeLayout = (next: MenuLayout) => {
-    setLayout(next);
+    keepScrollPlace(() => setLayout(next));
     try { localStorage.setItem(LAYOUT_KEY, next === "grid" ? "grid" : "rows"); } catch { /* storage unavailable */ }
   };
 

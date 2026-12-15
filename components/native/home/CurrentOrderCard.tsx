@@ -89,7 +89,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     const order = createOrder(items);
     updateOrders((current) => [...current, order]);
     clearCart();
-    say("Logged to Orders", () => {
+    say("Logged to Recents", () => {
       updateOrders((current) => current.filter((o) => o.id !== order.id));
       changeItems((current) => restoreOrder(current, previous));
     });
@@ -200,7 +200,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
       </div>
       {overlay === "clear" ? <OrderClearSheet count={itemCount(items)} onClear={clear} onClose={close} /> : null}
       {overlay === "save" ? (
-        <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, items)]); say(`${name} saved to Meals`); }} onClose={close} />
+        <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, items)]); say(`${name} saved`); }} onClose={close} />
       ) : null}
       {toast}
     </section>

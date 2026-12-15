@@ -1,5 +1,6 @@
 "use client";
 
+import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
@@ -137,7 +138,7 @@ export default function NativeSearchPage({ restaurants }: { restaurants: NativeR
     input.current?.blur();
   };
   const changeLayout = (value: NativeMenuLayout) => {
-    setLayout(value);
+    keepScrollPlace(() => setLayout(value));
     try { window.localStorage.setItem(NATIVE_LAYOUT_KEY, value); } catch { /* Storage is optional. */ }
   };
   const rerun = (query: string) => {

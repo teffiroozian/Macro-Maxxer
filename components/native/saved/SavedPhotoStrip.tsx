@@ -7,7 +7,7 @@ import { coverItems } from "./SavedCover";
 
 const MAX = 4;
 
-// A row of small photos for an order (Saved › Orders, design T1, Tef 2026-12-14).
+// A row of small photos for an order (Saved › Recents, design T1, Tef 2026-12-14).
 // Past four, the last tile counts the rest.
 export default function SavedPhotoStrip({ items, restaurants, className = "" }: { items: CartItem[]; restaurants: RestaurantIndexEntry[]; className?: string }) {
   const photos = coverItems(items);

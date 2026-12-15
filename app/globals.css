@@ -1113,6 +1113,8 @@ html.capacitor-native.dark .native-order-active:active { background-color: var(-
     transform-origin: 24px 0;
     animation: native-menu-pop 180ms cubic-bezier(0.2, 0.9, 0.3, 1.1);
 }
+/* Opened from a button at the right edge. */
+.native-menu-pop-right { transform-origin: calc(100% - 24px) 0; }
 @media (prefers-reduced-motion: reduce) {
     .native-menu-pop { animation-duration: 1ms; }
 }

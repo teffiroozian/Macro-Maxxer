@@ -38,6 +38,7 @@ export default function NativeMenuItemCard({ result, layout, note = "", onSelect
   return (
     <button
       type="button"
+      data-menu-card=""
       onClick={() => onSelect(result)}
       aria-label={[view.name, result.restaurant.name, view.nutrition ? `${caption ? "per slice " : ""}${macroName}` : view.note, caption, note].filter(Boolean).join(", ")}
       className={`w-full min-w-0 cursor-pointer rounded-3xl text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${card} ${list ? "flex gap-3.5 p-3" : "flex h-full flex-col p-[9px] pb-2.5"}`}

@@ -106,7 +106,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
           initialName={orderPlaceName(naming.items, restaurants)}
           submitLabel="Save"
           onClose={() => setNaming(null)}
-          onSubmit={(name) => { setNaming(null); updateMeals((current) => [...current, createMeal(name, naming.items)]); say(`${name} saved to Meals`); }}
+          onSubmit={(name) => { setNaming(null); updateMeals((current) => [...current, createMeal(name, naming.items)]); say(`${name} saved`); }}
         />
       ) : null}
       {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
