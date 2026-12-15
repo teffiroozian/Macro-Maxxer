@@ -1225,3 +1225,9 @@ html.native-landing main { animation: native-land 560ms cubic-bezier(0.2, 0.85, 
     .onboarding-in-right, .onboarding-in-left, .onboarding-out-left, .onboarding-out-right { animation-duration: 1ms; }
     html.native-landing main { animation: none; }
 }
+
+/* A swapped-in header (Order bar open/closed) fades in instead of jumping. */
+@keyframes native-fade-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+    .native-fade-in { animation: native-fade-in 220ms ease-out; }
+}

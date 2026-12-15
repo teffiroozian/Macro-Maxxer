@@ -66,12 +66,12 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     <>
       {/* Keeps the last menu cards clear of the bar. */}
       <div aria-hidden="true" className={edit ? "h-[164px]" : "h-[104px]"} />
-      {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
+      <div aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-100" : "pointer-events-none opacity-0"}`} />
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
         data-floating-island=""
         className={`${islandAboveTabs} ${islandCard}`}>
         {expanded ? (
-          <div className="flex h-10 items-center gap-2 pl-1.5 pr-2">
+          <div className="native-fade-in flex h-10 items-center gap-2 pl-1.5 pr-2">
             <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
             {edit ? null : <button type="button" onClick={() => setConfirming(true)} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Clear</button>}
             <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center gap-[3px] text-sm font-extrabold text-accent-strong focus-ring">
@@ -79,7 +79,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
             </button>
           </div>
         ) : (
-          <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
+          <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="native-fade-in flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-1.5 pr-2 text-left focus-ring">
             <span aria-hidden="true" className="flex pl-2">
               {items.slice(0, 4).map((item) => (
                 <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="-ml-2 size-7 overflow-hidden rounded-full border-2 border-white bg-slate-100 shadow-[0_1px_2px_rgb(15_23_42/0.2)]" fallback={<CutleryIcon className="size-3 text-slate-400" />} />
@@ -90,11 +90,12 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
           </button>
         )}
 
-        {expanded ? (
-          <ul aria-label="In your order" className="-mt-1 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
+        {/* Opens and closes by sliding (Tef, 2026-12-15): the list's row grows from zero height. */}
+        <div inert={!expanded} className={`-mt-1 grid transition-[grid-template-rows,opacity,margin] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[1fr] opacity-100" : "-mb-2.5 grid-rows-[0fr] opacity-0"}`}>
+          <ul aria-label="In your order" className="min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
             {items.map((item) => <Row key={item.id} item={item} onQuantity={(q) => (q <= 0 ? removeItem(item.id) : updateQuantity(item.id, q))} />)}
           </ul>
-        ) : null}
+        </div>
 
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <MacroTotalRow result={coverage} />
@@ -103,12 +104,16 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
             <button type="button" onClick={() => { setOpen(false); cancel(); }} className={`flex-1 ${kitButtonClass({ kind: "secondary" })}`}>Cancel</button>
             <button type="button" disabled={count === 0} onClick={() => { setOpen(false); saveMeal(); }} className={`flex-1 disabled:opacity-40 ${kitButtonClass()}`}>Save meal</button>
           </div>
-        ) : expanded ? (
-          <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
-            className={`mt-1 ${kitButtonClass({ size: "l" })}`}>
-            View order
-          </button>
-        ) : null}
+        ) : (
+          <div inert={!expanded} className={`grid transition-[grid-template-rows,opacity,margin] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[1fr] opacity-100" : "-mt-2.5 grid-rows-[0fr] opacity-0"}`}>
+            <div className="min-h-0 overflow-hidden">
+              <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
+                className={`mt-1 w-full ${kitButtonClass({ size: "l" })}`}>
+                View order
+              </button>
+            </div>
+          </div>
+        )}
       </section>
       {toast}
       {confirming ? (

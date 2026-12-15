@@ -39,9 +39,9 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
   const entries: Entry[] = tab === "meals"
     ? meals.map((meal) => ({ id: meal.id, title: meal.name, items: meal.items }))
     : orders.map((order) => ({ id: order.id, title: formatOrderDate(order.placedAt), items: order.items }));
-  // The newest one starts open; one open at a time.
+  // All start closed (Tef, 2026-12-15); one open at a time.
   const [open, setOpen] = useState<string | null | undefined>(undefined);
-  const openId = open === undefined ? entries[0]?.id : open;
+  const openId = open ?? null;
 
   return (
     <>
@@ -73,24 +73,28 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
                       <span className="block truncate text-base font-bold leading-5">{entry.title}</span>
                       <span className={`mt-0.5 block text-[13px] leading-[18px] ${muted}`}>{countLabel(count)} · {calories.toLocaleString("en-US")} cal</span>
                     </span>
-                    <ChevronDown size={18} strokeWidth={2.4} aria-hidden="true" className={`shrink-0 text-slate-400 transition-transform motion-reduce:transition-none ${expanded ? "rotate-180" : ""}`} />
+                    <ChevronDown size={18} strokeWidth={2.4} aria-hidden="true" className={`shrink-0 text-slate-400 transition-transform duration-300 motion-reduce:transition-none ${expanded ? "rotate-180" : ""}`} />
                   </button>
-                  {expanded ? (
-                    <>
+                  {/* Open and closed both stay in place and slide between each other (Tef, 2026-12-15). */}
+                  <div inert={!expanded} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+                    <div className="min-h-0 overflow-hidden">
                       <ul className="mt-1">
                         {entry.items.map((item, index) => <MealItemRow key={item.id} item={item} first={!index} count={inOrder(item)} onAdd={() => onAddOne(item)} onRemove={() => onRemoveOne(item)} />)}
                       </ul>
                       <button type="button" onClick={addAll} className={`mt-2 ${kitButtonClass({ block: true })}`}>Add all {countLabel(count)}</button>
-                    </>
-                  ) : (
-                    <div className="mt-2.5 flex items-center gap-3">
-                      <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1.5 overflow-hidden">
-                        {entry.items.slice(0, 4).map((item) => <SavedPhoto key={item.id} item={item} className="size-11 shrink-0 rounded-[13px]" />)}
-                      </span>
-                      {/* Green like the open card's button (Tef, 2026-12-14). */}
-                      <button type="button" aria-label={`Add all of ${entry.title}`} onClick={addAll} className={`shrink-0 ${kitButtonClass()} !h-10 !px-4 !text-sm`}>Add all</button>
                     </div>
-                  )}
+                  </div>
+                  <div inert={expanded} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[0fr] opacity-0" : "grid-rows-[1fr] opacity-100"}`}>
+                    <div className="min-h-0 overflow-hidden">
+                      <div className="mt-2.5 flex items-center gap-3">
+                        <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1.5 overflow-hidden">
+                          {entry.items.slice(0, 4).map((item) => <SavedPhoto key={item.id} item={item} className="size-11 shrink-0 rounded-[13px]" />)}
+                        </span>
+                        {/* Green like the open card's button (Tef, 2026-12-14). */}
+                        <button type="button" aria-label={`Add all of ${entry.title}`} onClick={addAll} className={`shrink-0 ${kitButtonClass()} !h-10 !px-4 !text-sm`}>Add all</button>
+                      </div>
+                    </div>
+                  </div>
                 </li>
               );
             })}
