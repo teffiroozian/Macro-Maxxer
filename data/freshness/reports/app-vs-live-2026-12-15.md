@@ -1,12 +1,11 @@
 # App vs live menus 2026-12-15
 
-The app's items (origin/feature/ios-app at 4975c70e: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
+The app's items (origin/feature/ios-app at 0d96c218: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
 
 ## App behind the live menu
 
 Not counting differences already reviewed (app-known-diffs.json).
 
-- **CAVA**: missing from the app: Maine Root Diet Soda (Fountain), Maine Root Soda (Bottled), Spindrift Grapefruit, Spindrift Raspberry Lime, Sweet Tea
 - **Taco Bell**: no longer live: Nacho Fries, Shredded Beef Nacho Fries, Supreme Nacho Fries
 
 ## Waiting on nutrition
@@ -20,7 +19,6 @@ On the live menu, left out of the app on purpose.
 
 | Restaurant | App source date | App items | Live items | New | Gone | Possible renames |
 |---|---|---|---|---|---|---|
-| CAVA | 2026-11-25 | 44 | 93 | 10 | 7 | 25 |
 | In-N-Out Burger | 2026-11-25 | 21 | 21 | 0 | 0 | 0 |
 | Panda Express | 2026-11-26 | 80 | blocked | — | — | — |
 | Raising Cane's | 2026-12-05 | 37 | 56 | 30 | 11 | 6 |
@@ -37,109 +35,10 @@ On the live menu, left out of the app on purpose.
 | McDonald's | 2026-12-15 | 178 | 160 | 2 | 22 | 23 |
 | Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
 | Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
+| CAVA | 2026-12-15 | 49 | 93 | 5 | 7 | 27 |
 | Taco Bell | 2026-12-15 | 156 | 152 | 0 | 4 | 0 |
 | Sweetgreen | 2026-12-15 | 57 | 53 | 0 | 4 | 0 |
 | Wendy's | 2026-12-15 | 136 | 145 | 2 | 0 | 0 |
-
-## CAVA (cava)
-
-App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T21:39:45.971Z.
-
-New (live, not in app):
-  - Baby Spinach
-  - Black Tea Unsweetened
-  - Classic Lemonade (CA)
-  - Kids Chicken
-  - Maine Root Diet Soda (Fountain)
-  - Maine Root Soda (Bottled)
-  - Spindrift Grapefruit
-  - Spindrift Raspberry Lime
-  - Sweet Tea
-  - Whisked! Apricot Honey (DMV)
-
-In the app as an option or version of another item:
-  - Arugula
-  - Avocado
-  - Balsamic Date Vinaigrette
-  - Black Lentils
-  - Braised Lamb
-  - Brown Rice
-  - Crumbled Feta
-  - Falafel
-  - Fiery Broccoli
-  - Fire-Roasted Corn
-  - Garlic Dressing
-  - Glazed Salmon
-  - Greek Goddess
-  - Greek Vinaigrette
-  - Grilled Chicken
-  - Grilled Steak
-  - Harissa Honey Chicken
-  - Hot Harissa Vinaigrette
-  - Kalamata Olives
-  - Kids Black Lentils
-  - Kids Braised Lamb
-  - Kids Brown Rice
-  - Kids Falafel
-  - Kids Grilled Steak
-  - Kids Harissa Honey Chicken
-  - Kids Roasted Vegetables
-  - Kids Saffron Basmati Rice
-  - Kids Spicy Lamb Meatballs
-  - Lemon Herb Tahini
-  - Persian Cucumber
-  - Pickled Onions
-  - Pita Crisps
-  - Power Greens
-  - Roasted Vegetables
-  - Romaine
-  - Saffron Basmati Rice
-  - Salt-Brined Pickles
-  - Shredded Romaine
-  - Skhug
-  - Spicy Lamb Meatballs
-  - Sumac Cabbage Slaw
-  - Super Greens
-  - Tomato + Cucumber
-  - Tomato + Onion
-  - Whole Pita
-  - Yogurt Dill
-
-Gone (in app, not live):
-  - Grains Bowl
-  - Greens + Grains Bowl
-  - Kids Meal
-  - Open Water Sparkling
-  - Open Water Still
-  - Salad Bowl
-  - Unsweet Tea
-
-Possible renames (app → live):
-  - Kids Milk → 1% Milk
-  - Spindrift Half Tea & Half Lemon → Spindrift Half Tea + Half Lemon
-  - Greek Goddess Salmon → Greek Goddess Salmon Bowl
-  - Pomegranate Glazed Salmon → Pomegranate Glazed Salmon Bowl
-  - Side Red Pepper Hummus → Red Pepper Hummus
-  - Salmon + Yogurt Dill → Salmon + Yogurt Dill Bowl
-  - Spicy Lamb + Avocado → Spicy Lamb + Avocado Bowl
-  - Chicken + Rice → Chicken + Rice Bowl
-  - Side Crazy Feta® → Crazy Feta ®
-  - Falafel Crunch → Falafel Crunch Bowl
-  - Greek Salad → Greek Salad Bowl
-  - Harissa Avocado → Harissa Avocado Bowl
-  - Kids Apple Juice → Honest Apple Juice
-  - Classic Pita Chips → Kids Pita Chips
-  - Side Roasted Eggplant → Roasted Eggplant
-  - Side Pita → Side Quarter Pita
-  - Steak + Feta → Steak + Feta Pita
-  - Steak + Harissa → Steak + Harissa Bowl
-  - Salted Chocolate Oat Cookie → Whisked! Salted Dark Chocolate Oat Cookie
-  - Greyston Blondie → Greyston Chocolate Chip Blondie
-  - Side Harissa → Harissa
-  - Side Hummus → Hummus
-  - Fountain Soda → Maine Root Soda (Fountain)
-  - Pita → Pita Chips
-  - Side Tzatziki → Tzatziki
 
 ## In-N-Out Burger (in-n-out)
 
@@ -1174,6 +1073,103 @@ Gone (in app, not live):
 
 Possible renames (app → live):
   - none
+
+## CAVA (cava)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:17:47.995Z.
+
+New (live, not in app):
+  - Baby Spinach
+  - Black Tea Unsweetened
+  - Classic Lemonade (CA)
+  - Kids Chicken
+  - Whisked! Apricot Honey (DMV)
+
+In the app as an option or version of another item:
+  - Arugula
+  - Avocado
+  - Balsamic Date Vinaigrette
+  - Black Lentils
+  - Braised Lamb
+  - Brown Rice
+  - Crumbled Feta
+  - Falafel
+  - Fiery Broccoli
+  - Fire-Roasted Corn
+  - Garlic Dressing
+  - Glazed Salmon
+  - Greek Goddess
+  - Greek Vinaigrette
+  - Grilled Chicken
+  - Grilled Steak
+  - Harissa Honey Chicken
+  - Hot Harissa Vinaigrette
+  - Kalamata Olives
+  - Kids Black Lentils
+  - Kids Braised Lamb
+  - Kids Brown Rice
+  - Kids Falafel
+  - Kids Grilled Steak
+  - Kids Harissa Honey Chicken
+  - Kids Roasted Vegetables
+  - Kids Saffron Basmati Rice
+  - Kids Spicy Lamb Meatballs
+  - Lemon Herb Tahini
+  - Persian Cucumber
+  - Pickled Onions
+  - Pita Crisps
+  - Power Greens
+  - Roasted Vegetables
+  - Romaine
+  - Saffron Basmati Rice
+  - Salt-Brined Pickles
+  - Shredded Romaine
+  - Skhug
+  - Spicy Lamb Meatballs
+  - Sumac Cabbage Slaw
+  - Super Greens
+  - Tomato + Cucumber
+  - Tomato + Onion
+  - Whole Pita
+  - Yogurt Dill
+
+Gone (in app, not live):
+  - Grains Bowl
+  - Greens + Grains Bowl
+  - Kids Meal
+  - Open Water Sparkling
+  - Open Water Still
+  - Salad Bowl
+  - Unsweet Tea
+
+Possible renames (app → live):
+  - Kids Milk → 1% Milk
+  - Spindrift Half Tea & Half Lemon → Spindrift Half Tea + Half Lemon
+  - Greek Goddess Salmon → Greek Goddess Salmon Bowl
+  - Pomegranate Glazed Salmon → Pomegranate Glazed Salmon Bowl
+  - Side Red Pepper Hummus → Red Pepper Hummus
+  - Salmon + Yogurt Dill → Salmon + Yogurt Dill Bowl
+  - Spicy Lamb + Avocado → Spicy Lamb + Avocado Bowl
+  - Chicken + Rice → Chicken + Rice Bowl
+  - Side Crazy Feta® → Crazy Feta ®
+  - Falafel Crunch → Falafel Crunch Bowl
+  - Greek Salad → Greek Salad Bowl
+  - Harissa Avocado → Harissa Avocado Bowl
+  - Kids Apple Juice → Honest Apple Juice
+  - Classic Pita Chips → Kids Pita Chips
+  - Side Roasted Eggplant → Roasted Eggplant
+  - Side Pita → Side Quarter Pita
+  - Steak + Feta → Steak + Feta Pita
+  - Steak + Harissa → Steak + Harissa Bowl
+  - Salted Chocolate Oat Cookie → Whisked! Salted Dark Chocolate Oat Cookie
+  - Diet Fountain Soda → Maine Root Diet Soda (Fountain)
+  - Greyston Blondie → Greyston Chocolate Chip Blondie
+  - Side Harissa → Harissa
+  - Side Hummus → Hummus
+  - Bottled Soda → Maine Root Soda (Bottled)
+  - Fountain Soda → Maine Root Soda (Fountain)
+  - Pita → Pita Chips
+  - Side Tzatziki → Tzatziki
 
 ## Taco Bell (tacobell)
 
