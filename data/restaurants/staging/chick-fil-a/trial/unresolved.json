@@ -1,0 +1,1743 @@
+{
+  "restaurant": "Chick-fil-A",
+  "sources": {
+    "menu": "data/restaurants/chick-fil-a/raw/menu.json",
+    "nutrition": "data/restaurants/chick-fil-a/raw/nutrition.csv",
+    "orderingNutrition": "data/restaurants/chick-fil-a/raw/ordering-nutrition.json",
+    "verifiedMatchingAnalysis": "data/restaurants/chick-fil-a/raw/match-analysis.json"
+  },
+  "generatedFrom": {
+    "menuRequestDate": "2026-12-14T20:32:37Z",
+    "menuPublishDate": "2026-12-14T20:33:10Z",
+    "menuHashCode": "365404050"
+  },
+  "policy": {
+    "order": [
+      "unique exact name",
+      "unique conservative normalized name",
+      "source-ID-keyed verified mapping",
+      "multiple exact/normalized candidates with identical serving size and nutrition",
+      "non-sellable variant container with nutrition attached only to distinct child variants",
+      "ordering-system retailModifiedItemId plus tag identity, including explicit DEFAULT modifiers",
+      "unresolved"
+    ],
+    "fuzzyMatching": false,
+    "duplicateNutritionNames": "Duplicate-name targets attach shared nutrition only when every candidate has the same serving size and identical nutrition; all candidate source IDs remain in provenance.",
+    "missingNutrition": "The restaurant artifact omits nutrition when neither official source resolves safely, and never copies historical production nutrition."
+  },
+  "summary": {
+    "logicalRecords": 486,
+    "nutritionRows": 368,
+    "orderingNutritionRows": 1308,
+    "exact_match": 291,
+    "normalized_match": 12,
+    "variant_rule_match": 14,
+    "multiple_identical_official_matches": 8,
+    "variant_container": 0,
+    "ambiguous": 0,
+    "no_match": 152,
+    "ordering_source_match": 101,
+    "contextual_ordering_source_match": 5,
+    "nutritionAttached": 427,
+    "unresolved": 59,
+    "unresolvedReasons": {
+      "no_nutrition_match": 55,
+      "entree_only_nutrition_for_meal_container": 4
+    }
+  },
+  "schemaLimitations": [
+    "Unresolved non-contextual leaf records still omit nutrition even though the production MenuItem and IngredientItem types require it.",
+    "The production schema cannot represent arbitrary nested source choice groups, contextual min/max rules, modifier pricing, or all source IDs directly.",
+    "The full source graph is retained in restaurant.json.sourceRelationships; the generated artifact must not replace production data while unresolved nutrition remains."
+  ],
+  "records": [
+    {
+      "menuRecordId": "itemGroupId:100092",
+      "standardizedRecordId": "cfa-group-100092",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Chicken Biscuit Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004738",
+      "itemGroupId": "100092",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004738|tag:CFA_BISCUIT_MEAL",
+          "name": "Chick-fil-A® Chicken Biscuit Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100093",
+      "standardizedRecordId": "cfa-group-100093",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Spicy Chicken Biscuit Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004745",
+      "itemGroupId": "100093",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004745|tag:SPICY_BISCUIT_MEAL",
+          "name": "Spicy Chicken Biscuit Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100098",
+      "standardizedRecordId": "cfa-group-100098",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A Chick-n-Minis® Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100098",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100102",
+      "standardizedRecordId": "cfa-group-100102",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Egg White Grill Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1005332",
+      "itemGroupId": "100102",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1005332|tag:EGG_WHITE_CHKN_MEAL",
+          "name": "Egg White Grill Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100118",
+      "standardizedRecordId": "cfa-group-100118",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Hash Brown Scramble Burrito Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100118",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100131",
+      "standardizedRecordId": "cfa-group-100131",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Hash Brown Scramble Bowl Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100131",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100134",
+      "standardizedRecordId": "cfa-group-100134",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chicken, Egg & Cheese Biscuit Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004741",
+      "itemGroupId": "100134",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100135",
+      "standardizedRecordId": "cfa-group-100135",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Bacon, Egg, & Cheese Biscuit Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004739",
+      "itemGroupId": "100135",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004739|tag:BISCUIT_BEC_MEAL",
+          "name": "Bacon, Egg, & Cheese Biscuit Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100136",
+      "standardizedRecordId": "cfa-group-100136",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Sausage, Egg, & Cheese Biscuit Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004742",
+      "itemGroupId": "100136",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004742|tag:BISCUIT_SEC_MEAL",
+          "name": "Sausage, Egg, & Cheese Biscuit Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100137",
+      "standardizedRecordId": "cfa-group-100137",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chicken, Egg, & Cheese Muffin Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004762",
+      "itemGroupId": "100137",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100138",
+      "standardizedRecordId": "cfa-group-100138",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Bacon, Egg, & Cheese Muffin Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004761",
+      "itemGroupId": "100138",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004761|tag:MUFFIN_BEC_MEAL",
+          "name": "Bacon, Egg, & Cheese Muffin Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100139",
+      "standardizedRecordId": "cfa-group-100139",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Sausage, Egg, & Cheese Muffin Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": "1004763",
+      "itemGroupId": "100139",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1004763|tag:MUFFIN_SEC_MEAL",
+          "name": "Sausage, Egg, & Cheese Muffin Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100151",
+      "standardizedRecordId": "cfa-group-100151",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Breakfast Proteins"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100151",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100232",
+      "standardizedRecordId": "cfa-group-100232",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Sandwich Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": "1005727",
+      "itemGroupId": "100232",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1005727|tag:CFA_SANDWICH_MEAL",
+          "name": "Chick-fil-A® Sandwich Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100242",
+      "standardizedRecordId": "cfa-group-100242",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Deluxe Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100242",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100244",
+      "standardizedRecordId": "cfa-group-100244",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Spicy Chicken Sandwich Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": "1005706",
+      "itemGroupId": "100244",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1005706|tag:SPICY_MEAL",
+          "name": "Chick-fil-A® Spicy Chicken Sandwich Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100253",
+      "standardizedRecordId": "cfa-group-100253",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Spicy Chicken Sandwich Deluxe Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100253",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100258",
+      "standardizedRecordId": "cfa-group-100258",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Grilled Chicken Sandwich Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": "1005717",
+      "itemGroupId": "100258",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1005717|tag:GRILLED_SANDWICH_MEAL",
+          "name": "Grilled Chicken Sandwich Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100268",
+      "standardizedRecordId": "cfa-group-100268",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Grilled Chicken Club Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100268",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100275",
+      "standardizedRecordId": "cfa-group-100275",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A<sup>®</sup> Nuggets Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100275",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100279",
+      "standardizedRecordId": "cfa-group-100279",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Grilled Nuggets Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100279",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100284",
+      "standardizedRecordId": "cfa-group-100284",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-n-Strips® Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100284",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100287",
+      "standardizedRecordId": "cfa-group-100287",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Cool Wrap Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": "1005723",
+      "itemGroupId": "100287",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1005723|tag:COOL_WRAP_MEAL",
+          "name": "Chick-fil-A Cool Wrap® Meal",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100290",
+      "standardizedRecordId": "cfa-group-100290",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Southwest Veggie Wrap Meal"
+      ],
+      "categories": [
+        "Meals"
+      ],
+      "retailModifiedItemId": "1007367",
+      "itemGroupId": "100290",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100332",
+      "standardizedRecordId": "cfa-group-100332",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "5 Ct Nuggets Kid's Meal"
+      ],
+      "categories": [
+        "Kid's Meals"
+      ],
+      "retailModifiedItemId": "1007118",
+      "itemGroupId": "100332",
+      "status": "unresolved",
+      "matchStatus": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": "entree_only_nutrition_for_meal_container",
+      "details": "The matching row is explicitly scoped to entrée-only nutrition and cannot be attached to a meal container.",
+      "candidateNutritionRows": [
+        {
+          "sourceId": "10546",
+          "name": "5 Ct Nuggets Kid's Meal",
+          "categories": [
+            "Kid's Meals (nutrition per entrée only)"
+          ],
+          "servingSize": 71,
+          "nutrition": {
+            "calories": 160,
+            "protein": 17,
+            "carbs": 7,
+            "totalFat": 7,
+            "satFat": 1.5,
+            "transFat": 0,
+            "cholesterol": 50,
+            "sodium": 760,
+            "fiber": 0,
+            "sugars": 1
+          }
+        }
+      ],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1007118|tag:KD_MEAL_NUG_5CT",
+          "name": "5 Ct Nuggets Kid's Meal",
+          "servingSize": "per Entree",
+          "nutrition": {
+            "calories": 160,
+            "protein": 17,
+            "carbs": 7,
+            "totalFat": 7,
+            "satFat": 1.5,
+            "transFat": 0,
+            "cholesterol": 50,
+            "sodium": 760,
+            "fiber": 0,
+            "sugars": 1
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100333",
+      "standardizedRecordId": "cfa-group-100333",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "2 Ct Chick-n-Strips® Kid's Meal"
+      ],
+      "categories": [
+        "Kid's Meals"
+      ],
+      "retailModifiedItemId": "1000351",
+      "itemGroupId": "100333",
+      "status": "unresolved",
+      "matchStatus": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": "entree_only_nutrition_for_meal_container",
+      "details": "The matching row is explicitly scoped to entrée-only nutrition and cannot be attached to a meal container.",
+      "candidateNutritionRows": [
+        {
+          "sourceId": "10556",
+          "name": "2 Ct Chick-n-Strips® Kid's Meal",
+          "categories": [
+            "Kid's Meals (nutrition per entrée only)"
+          ],
+          "servingSize": 91,
+          "nutrition": {
+            "calories": 200,
+            "protein": 19,
+            "carbs": 11,
+            "totalFat": 9,
+            "satFat": 2,
+            "transFat": 0,
+            "cholesterol": 50,
+            "sodium": 580,
+            "fiber": 0,
+            "sugars": 1
+          }
+        }
+      ],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1000351|tag:KD_MEAL_STRIPS_2",
+          "name": "2 Ct Chick-n-Strips® Kid's Meal",
+          "servingSize": "per Entree",
+          "nutrition": {
+            "calories": 200,
+            "protein": 19,
+            "carbs": 11,
+            "totalFat": 9,
+            "satFat": 2,
+            "transFat": 0,
+            "cholesterol": 50,
+            "sodium": 580,
+            "fiber": 0,
+            "sugars": 1
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100334",
+      "standardizedRecordId": "cfa-group-100334",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "5 Ct Grilled Nuggets Kid's Meal"
+      ],
+      "categories": [
+        "Kid's Meals"
+      ],
+      "retailModifiedItemId": "1007120",
+      "itemGroupId": "100334",
+      "status": "unresolved",
+      "matchStatus": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": "entree_only_nutrition_for_meal_container",
+      "details": "The matching row is explicitly scoped to entrée-only nutrition and cannot be attached to a meal container.",
+      "candidateNutritionRows": [
+        {
+          "sourceId": "10558",
+          "name": "5 Ct Grilled Nuggets Kid's Meal",
+          "categories": [
+            "Kid's Meals (nutrition per entrée only)"
+          ],
+          "servingSize": 59,
+          "nutrition": {
+            "calories": 80,
+            "protein": 16,
+            "carbs": 1,
+            "totalFat": 2,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 55,
+            "sodium": 270,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1007120|tag:KD_MEAL_GRILLED_NUGGETS_5",
+          "name": "5 Ct Grilled Nuggets Kid's Meal",
+          "servingSize": "per Entree",
+          "nutrition": {
+            "calories": 80,
+            "protein": 16,
+            "carbs": 1,
+            "totalFat": 2,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 55,
+            "sodium": 270,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100336",
+      "standardizedRecordId": "cfa-group-100336",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Mac & Cheese Kid’s Meal"
+      ],
+      "categories": [
+        "Kid's Meals"
+      ],
+      "retailModifiedItemId": "1010183",
+      "itemGroupId": "100336",
+      "status": "unresolved",
+      "matchStatus": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": "entree_only_nutrition_for_meal_container",
+      "details": "The matching row is explicitly scoped to entrée-only nutrition and cannot be attached to a meal container.",
+      "candidateNutritionRows": [
+        {
+          "sourceId": "47598",
+          "name": "Mac & Cheese Kid’s Meal",
+          "categories": [
+            "Kid's Meals (nutrition per entrée only)"
+          ],
+          "servingSize": 227,
+          "nutrition": {
+            "calories": 450,
+            "protein": 20,
+            "carbs": 28,
+            "totalFat": 29,
+            "satFat": 16,
+            "transFat": 0,
+            "cholesterol": 70,
+            "sodium": 1190,
+            "fiber": 3,
+            "sugars": 3
+          }
+        }
+      ],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1010183|tag:KD_MEAL_MACCHEESE",
+          "name": "Mac & Cheese Kid’s Meal",
+          "servingSize": "per Entree",
+          "nutrition": {
+            "calories": 450,
+            "protein": 20,
+            "carbs": 28,
+            "totalFat": 29,
+            "satFat": 16,
+            "transFat": 0,
+            "cholesterol": 70,
+            "sodium": 1190,
+            "fiber": 3,
+            "sugars": 3
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100350",
+      "standardizedRecordId": "cfa-group-100350",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Filets"
+      ],
+      "categories": [
+        "Entrées"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100350",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100361",
+      "standardizedRecordId": "cfa-group-100361",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Pineapple Dragonfruit Sunjoy®"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100361",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100362",
+      "standardizedRecordId": "cfa-group-100362",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Pineapple Dragonfruit Teas"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100362",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100367",
+      "standardizedRecordId": "cfa-group-100367",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "1/2 Sweet Tea 1/2 Unsweet Tea"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100367",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100374",
+      "standardizedRecordId": "cfa-group-100374",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Diet Coke<sup>®</sup>"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100374",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100375",
+      "standardizedRecordId": "cfa-group-100375",
+      "recordType": "sides",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Coke<sup>®</sup> Zero Sugar"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100375",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100377",
+      "standardizedRecordId": "cfa-group-100377",
+      "recordType": "sides",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Coca-Cola<sup>®</sup> Cherry"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100377",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100378",
+      "standardizedRecordId": "cfa-group-100378",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Sprite<sup>®</sup>"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100378",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100380",
+      "standardizedRecordId": "cfa-group-100380",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Diet Dr Pepper<sup>®</sup>"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100380",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100381",
+      "standardizedRecordId": "cfa-group-100381",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Barq's<sup>®</sup> Root Beer"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100381",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100383",
+      "standardizedRecordId": "cfa-group-100383",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Hi-C<sup>®</sup> Fruit Punch"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100383",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100389",
+      "standardizedRecordId": "cfa-group-100389",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "POWERADE<sup>®</sup>"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100389",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100392",
+      "standardizedRecordId": "cfa-group-100392",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Ice Products"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100392",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100396",
+      "standardizedRecordId": "cfa-group-100396",
+      "recordType": "beverages",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Floats"
+      ],
+      "categories": [
+        "Treats"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100396",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100450",
+      "standardizedRecordId": "cfa-group-100450",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Nuggets Family Style Meal"
+      ],
+      "categories": [
+        "Family Style Meals"
+      ],
+      "retailModifiedItemId": "1009444",
+      "itemGroupId": "100450",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100451",
+      "standardizedRecordId": "cfa-group-100451",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A Chick-n-Strips® Family Style Meal"
+      ],
+      "categories": [
+        "Family Style Meals"
+      ],
+      "retailModifiedItemId": "1009446",
+      "itemGroupId": "100451",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100452",
+      "standardizedRecordId": "cfa-group-100452",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Grilled Nuggets Family Style Meal"
+      ],
+      "categories": [
+        "Family Style Meals"
+      ],
+      "retailModifiedItemId": "1009445",
+      "itemGroupId": "100452",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000025",
+      "standardizedRecordId": "cfa-modifier-1000025",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "names": [
+        "Extra Ice"
+      ],
+      "categories": [
+        "Ingredients"
+      ],
+      "retailModifiedItemId": "1000025",
+      "itemGroupId": null,
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering nutrition feed has no row matching this record's retailModifiedItemId and menu tag.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000037",
+      "standardizedRecordId": "cfa-modifier-1000037",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "names": [
+        "Lite Ice"
+      ],
+      "categories": [
+        "Ingredients"
+      ],
+      "retailModifiedItemId": "1000037",
+      "itemGroupId": null,
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering nutrition feed has no row matching this record's retailModifiedItemId and menu tag.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000057",
+      "standardizedRecordId": "cfa-modifier-1000057",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "names": [
+        "No Ice"
+      ],
+      "categories": [
+        "Ingredients"
+      ],
+      "retailModifiedItemId": "1000057",
+      "itemGroupId": null,
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering nutrition feed has no row matching this record's retailModifiedItemId and menu tag.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000158",
+      "standardizedRecordId": "cfa-item-1000158",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "names": [
+        "Prize (4 & up) - While supplies last"
+      ],
+      "categories": [
+        "Uncategorized"
+      ],
+      "retailModifiedItemId": "1000158",
+      "itemGroupId": null,
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering menu explicitly hides nutrition for this record.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1000158|tag:SURPRISE_4UP",
+          "name": "Prize (4 & up) - While supplies last",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1002292",
+      "standardizedRecordId": "cfa-item-1002292",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "names": [
+        "No Toy"
+      ],
+      "categories": [
+        "Uncategorized"
+      ],
+      "retailModifiedItemId": "1002292",
+      "itemGroupId": null,
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering menu explicitly hides nutrition for this record.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": [
+        {
+          "sourceId": "retailModifiedItemId:1002292|tag:NO_TOY",
+          "name": "No Toy",
+          "servingSize": null,
+          "nutrition": {
+            "calories": 0,
+            "protein": 0,
+            "carbs": 0,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "fiber": 0,
+            "sugars": 0
+          }
+        }
+      ]
+    },
+    {
+      "menuRecordId": "itemGroupId:100095",
+      "standardizedRecordId": "cfa-mealgroup-100095",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A Chick-n-Minis® 4 Ct Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100095",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100106",
+      "standardizedRecordId": "cfa-mealgroup-100106",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Hash Brown Scramble Burrito w/ Nuggets Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100106",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100119",
+      "standardizedRecordId": "cfa-mealgroup-100119",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Hash Brown Scramble Bowl w/ Nuggets Meal"
+      ],
+      "categories": [
+        "Breakfast"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100119",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100235",
+      "standardizedRecordId": "cfa-mealgroup-100235",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A® Deluxe w/ American Meal"
+      ],
+      "categories": [
+        "Sandwiches"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100235",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100246",
+      "standardizedRecordId": "cfa-mealgroup-100246",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Spicy Deluxe w/ Pepper Jack Meal"
+      ],
+      "categories": [
+        "Sandwiches"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100246",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100261",
+      "standardizedRecordId": "cfa-mealgroup-100261",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Club w/ Colby Jack Meal"
+      ],
+      "categories": [
+        "Sandwiches"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100261",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100270",
+      "standardizedRecordId": "cfa-mealgroup-100270",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A<sup>®</sup> Nuggets 8 Ct Meal"
+      ],
+      "categories": [
+        "Chicken"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100270",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100276",
+      "standardizedRecordId": "cfa-mealgroup-100276",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Grilled Nuggets 8 Ct Meal"
+      ],
+      "categories": [
+        "Chicken"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100276",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    },
+    {
+      "menuRecordId": "itemGroupId:100280",
+      "standardizedRecordId": "cfa-mealgroup-100280",
+      "recordType": "main_menu",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chick-fil-A Chick-n-Strips® 3 Ct Meal"
+      ],
+      "categories": [
+        "Chicken"
+      ],
+      "retailModifiedItemId": null,
+      "itemGroupId": "100280",
+      "status": "unresolved",
+      "matchStatus": "no_match",
+      "rule": null,
+      "reason": "no_nutrition_match",
+      "details": "The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
+      "candidateNutritionRows": [],
+      "candidateRowsHaveIdenticalNutrition": false,
+      "orderingCandidateNutritionRows": []
+    }
+  ]
+}
