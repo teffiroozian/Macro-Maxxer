@@ -25,11 +25,17 @@ import {
   CHIPOTLE_TACO_TORTILLA_NUTRITION_BY_CONTEXT,
 } from "./chipotle-nutrition-mappings";
 
-const CALCULATOR_MENU_PATH = resolve("data/restaurants/chipotle/raw/calculator-menu.json");
-const MENU_METADATA_PATH = resolve("data/restaurants/chipotle/raw/menu-metadata.json");
-const MENU_METADATA_NUTRITION_PATH = resolve("data/restaurants/chipotle/raw/menu-metadata-nutrition.json");
-const NUTRITION_PATH = resolve("data/restaurants/chipotle/raw/nutrition.json");
-const ONLINE_MEALS_PATH = resolve("data/restaurants/chipotle/raw/online-meals.json");
+// The September capture the app shipped with. The config import engine
+// (scripts/pipeline/trial/chipotle-import.ts) passes another capture folder
+// in the same shape to re-import from a newer capture.
+const DEFAULT_EVIDENCE_DIR = "data/restaurants/chipotle/raw";
+const EVIDENCE_FILES = {
+  calculatorMenu: "calculator-menu.json",
+  menuMetadata: "menu-metadata.json",
+  menuMetadataNutrition: "menu-metadata-nutrition.json",
+  nutrition: "nutrition.json",
+  onlineMeals: "online-meals.json",
+} as const;
 const OUTPUT_PATH = resolve("data/restaurants/chipotle/generated/restaurant.json");
 const UNRESOLVED_PATH = resolve("data/restaurants/chipotle/generated/unresolved.json");
 
@@ -546,13 +552,14 @@ function categoryForIngredientName(name: string): string {
 // Main
 // --------------------------------------------------------------------------
 
-export async function buildChipotleFromCaptures() {
+export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EVIDENCE_DIR) {
+  const sourcePath = (key: keyof typeof EVIDENCE_FILES) => `${evidenceDir.replace(/\/$/, "")}/${EVIDENCE_FILES[key]}`;
   const [calculatorMenu, menuMetadata, liveNutritionFile, nutritionFile, onlineMeals] = await Promise.all([
-    readJson<RawCalculatorMenu>(CALCULATOR_MENU_PATH),
-    readJson<RawMenuMetadata>(MENU_METADATA_PATH),
-    readJson<RawMenuMetadataNutrition>(MENU_METADATA_NUTRITION_PATH),
-    readJson<RawNutritionFile>(NUTRITION_PATH),
-    readJson<RawOnlineMeal[]>(ONLINE_MEALS_PATH),
+    readJson<RawCalculatorMenu>(resolve(sourcePath("calculatorMenu"))),
+    readJson<RawMenuMetadata>(resolve(sourcePath("menuMetadata"))),
+    readJson<RawMenuMetadataNutrition>(resolve(sourcePath("menuMetadataNutrition"))),
+    readJson<RawNutritionFile>(resolve(sourcePath("nutrition"))),
+    readJson<RawOnlineMeal[]>(resolve(sourcePath("onlineMeals"))),
   ]);
 
   const pdfIndex = buildPdfIndex(nutritionFile);
@@ -2396,11 +2403,11 @@ export async function buildChipotleFromCaptures() {
       restaurant: "Chipotle",
       restaurantId,
       sources: {
-        calculatorMenu: "data/restaurants/chipotle/raw/calculator-menu.json",
-        menuMetadata: "data/restaurants/chipotle/raw/menu-metadata.json",
-        menuMetadataNutrition: "data/restaurants/chipotle/raw/menu-metadata-nutrition.json",
-        nutrition: "data/restaurants/chipotle/raw/nutrition.json",
-        onlineMeals: "data/restaurants/chipotle/raw/online-meals.json",
+        calculatorMenu: sourcePath("calculatorMenu"),
+        menuMetadata: sourcePath("menuMetadata"),
+        menuMetadataNutrition: sourcePath("menuMetadataNutrition"),
+        nutrition: sourcePath("nutrition"),
+        onlineMeals: sourcePath("onlineMeals"),
       },
       note:
         "menu-rules.json was deliberately not read by this importer: source-analysis.md §4 confirms calculator-menu.json already carries identical build-rule fields (maxContents, contentGroups, defaultContent, etc.) for every id in its own restaurant-scoped universe, and menu-rules.json/menu-metadata.json are template/national-catalog sources that must never expand restaurant-469 availability beyond calculator-menu.json (import-decisions.md §1).",
