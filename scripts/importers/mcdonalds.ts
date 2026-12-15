@@ -284,12 +284,18 @@ function reviewedVariants(sizes: Array<[number, string]>, catalogById: Map<numbe
   });
 }
 
-export async function buildMcDonaldsFromCaptures() {
+// The four capture files; defaults are the September capture the app shipped
+// with. The config-driven re-import (scripts/pipeline/trial/mcdonalds-import.ts)
+// passes a newer capture in the same shape.
+export type McDonaldsCaptureSources = { menu: string; itemDetails: string; itemListCatalog: string; metadata: string };
+const DEFAULT_SOURCES: McDonaldsCaptureSources = { menu: MENU_SOURCE, itemDetails: DETAILS_SOURCE, itemListCatalog: CATALOG_SOURCE, metadata: METADATA_SOURCE };
+
+export async function buildMcDonaldsFromCaptures(sources: McDonaldsCaptureSources = DEFAULT_SOURCES) {
   const [menu, details, catalog, metadata] = await Promise.all([
-    readFile(resolve(MENU_SOURCE), "utf8").then((value) => JSON.parse(value) as RawMenu),
-    readFile(resolve(DETAILS_SOURCE), "utf8").then((value) => JSON.parse(value) as RawDetails),
-    readFile(resolve(CATALOG_SOURCE), "utf8").then((value) => JSON.parse(value) as RawCatalog),
-    readFile(resolve(METADATA_SOURCE), "utf8").then((value) => JSON.parse(value) as RawMetadata),
+    readFile(resolve(sources.menu), "utf8").then((value) => JSON.parse(value) as RawMenu),
+    readFile(resolve(sources.itemDetails), "utf8").then((value) => JSON.parse(value) as RawDetails),
+    readFile(resolve(sources.itemListCatalog), "utf8").then((value) => JSON.parse(value) as RawCatalog),
+    readFile(resolve(sources.metadata), "utf8").then((value) => JSON.parse(value) as RawMetadata),
   ]);
 
   const catalogById = new Map<number, JsonObject>();
@@ -496,7 +502,7 @@ export async function buildMcDonaldsFromCaptures() {
     items,
     importMetadata: {
       restaurant: "McDonald's",
-      sources: { menu: MENU_SOURCE, itemDetails: DETAILS_SOURCE, itemListCatalog: CATALOG_SOURCE, metadata: METADATA_SOURCE },
+      sources: { ...sources },
       generatedFrom: menu.capturedAt,
       sourceRecordCount: menu.items.length,
       generatedItemCount: items.length,
