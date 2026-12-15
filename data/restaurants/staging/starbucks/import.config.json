@@ -1,0 +1,12 @@
+{
+ "id": "starbucks",
+ "name": "Starbucks",
+ "evidence": {
+  "menu": "evidence/menu.json",
+  "menuUrl": "https://www.starbucks.com/apiproxy/v1/ordering/menu",
+  "productUrl": "https://www.starbucks.com/apiproxy/v1/ordering/{productNumber}/{form}",
+  "delayMs": 4000,
+  "previous": "data/restaurants/starbucks/raw/menu.json"
+ },
+ "sourceRule": "Everything comes from starbucks.com's own US ordering data (the JSON starbucks.com/menu reads): the menu tree, and per product its sizes, per-size nutrition panel, default recipe and customization options. Starbucks US publishes no nutrition PDF. Customization numbers Starbucks US does not publish come from the existing customization work (scripts/analyze/starbucks-customizations.py): Starbucks Canada's official Add-Ons tables, or subtraction between current US panels, all marked Estimated."
+}
