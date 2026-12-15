@@ -147,6 +147,18 @@
           "items": 53
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T01:37:16.323Z",
+      "restaurants": [
+        {
+          "id": "starbucks",
+          "reviewSha256": "c20412a178fe9b3026838b0d27048c143b5becce3be976538888388d9d24fbe4",
+          "menuSha256": "6f3befda629e3028b65f5a9b73872590d13394c18fbdf07846b839b54a30edf6",
+          "items": 291
+        }
+      ]
     }
   ]
 }
