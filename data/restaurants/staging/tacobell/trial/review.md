@@ -1,21 +1,21 @@
 # Taco Bell — trial import review
 
-Store 036165. Menu and nutrition table captured 2026-11-26. 39 item pages captured 2026-12-02. Nothing is published.
+Store 036165. Menu and nutrition table captured 2026-12-15. 170 item pages captured 2026-12-15. Nothing is published.
 
 | | Count |
 |---|---:|
-| Products on the store menu | 155 |
-| Level 1 ready (fixed item, 4 macros, calories match the menu) | 139 |
-| Level 2 ready (items with extra variants or sizes) | 33 items, 54 choices |
-| Level 3 ready (ingredient edits) | 0 of 78 customizable items |
+| Products on the store menu | 157 |
+| Level 1 ready (fixed item, 4 macros, calories match the menu) | 140 |
+| Level 2 ready (items with extra variants or sizes) | 30 items, 49 choices |
+| Level 3 ready (ingredient edits) | 0 of 81 customizable items |
 | Bundles (party packs and kits) | 14, 14 fully resolved |
 | Level 1, incomplete (published with blanks) | 2 |
 | Held | 0 |
-| Skipped by config | 0 |
+| Skipped by config | 1 |
 
 ## Completeness
 
-99% of published items have full macros (152 full, 0 partial, 2 calories only). 0 items have no official calories and stay out.
+99% of published items have full macros (153 full, 0 partial, 2 calories only). 0 items have no official calories and stay out.
 
 ## Deeper search list
 
@@ -29,10 +29,10 @@ Best sellers first, then the main menu, then the rest.
 | Category | Verified | Listed |
 |---|---:|---:|
 | Tacos | 10 | 10 |
-| Burritos | 9 | 9 |
-| Quesadillas | 5 | 5 |
+| Burritos | 10 | 10 |
+| Quesadillas | 6 | 6 |
 | Nachos | 3 | 3 |
-| Specialties | 17 | 17 |
+| Specialties | 18 | 18 |
 | Bowls | 2 | 2 |
 
 ## Level 1 — ready
@@ -49,7 +49,7 @@ Best sellers first, then the main menu, then the rest.
 - **Hot Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Hot Sauce Packet (V); exact name)_
 - **Fire Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Fire Sauce Packet (V); exact name)_
 - **Diablo Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Diablo Sauce Packet (V); exact name)_
-- **Fritos® Flamin' Hot®** — 80 cal, 1P / 8C / 5F _(panel: https://www.nutritionix.com/label/popup/item/10197/438506; item-page label)_
+- **Fritos® Flamin' Hot®** — 80 cal, 1P / 8C / 5F _(panel: Fritos Flamin' Hot Nutritionix label 10197/438506 (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
 - **Breakfast Salsa** — 0 cal, 0P / 1C / 0F _(panel: Breakfast Salsa Packet (V); exact name)_
 
 ### Tacos
@@ -70,10 +70,11 @@ Best sellers first, then the main menu, then the rest.
 - **Cheesy Gordita Crunch** — 480 cal, 20P / 44C / 26F _(panel: Cheesy Gordita Crunch; exact name)_
 - **Chalupa Supreme** — 350 cal, 12P / 32C / 20F _(panel: Chalupa Supreme® - Beef; base name)_
 - **Crunchwrap Supreme®** — 530 cal, 15P / 74C / 20F _(panel: Crunchwrap Supreme®; exact name)_
-- **Quesarito** — 570 cal, 20P / 67C / 24F _(panel: https://www.nutritionix.com/label/popup/item/10197/166964; item-page label)_
-- **Flamin' Hot® Mini Taco Salad** — 430 cal, 11P / 46C / 22F _(panel: Flamin' Hot Mini Taco Salad; exact name)_
-- **Steak & Jalapeño Nacho Fries** — 470 cal, 12P / 40C / 29F _(panel: Steak and Jalapeño Fries; exact name)_
-- **Naked Chicken Chalupa** — 430 cal, 19P / 28C / 27F _(panel: Naked Chicken Chalupa; exact name)_
+- **Ghost Pepper Quesarito** — 640 cal, 20P / 69C / 32F _(panel: Ghost Pepper Quesarito; exact name)_
+- **Quesarito** — 570 cal, 20P / 67C / 24F _(panel: Quesarito; exact name)_
+- **Shredded Beef Nacho Fries** — 480 cal, 13P / 42C / 30F _(panel: Shredded Beef Nacho Fries; exact name)_
+- **Supreme Nacho Fries** — 550 cal, 13P / 45C / 35F _(panel: Supreme Nacho Fries; exact name)_
+- **Flamin' Hot® Mini Taco Salad** — 430 cal, 11P / 46C / 22F _(panel: Flamin' Hot Mini Taco Salad (Taco Bell nutrition table) (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
 - **Beefy Potato Loaded Griller** — 480 cal, 12P / 56C / 23F _(panel: Beefy Potato Loaded Griller; exact name)_
 - **Mini Taco Salad** — 280 cal, 9P / 27C / 15F _(panel: Mini Taco Salad; exact name)_
 - **Avocado Ranch Chicken Stacker** — 350 cal, 16P / 40C / 15F _(panel: Avocado Ranch Chicken Stacker; exact name)_
@@ -89,7 +90,8 @@ Best sellers first, then the main menu, then the rest.
 
 - **Cheesy Bean and Rice Burrito** — 400 cal, 9P / 56C / 16F _(panel: Cheesy Bean & Rice Burrito (V); exact name)_
 - **Beefy 5-Layer Burrito** — 490 cal, 17P / 65C / 18F _(panel: Beefy 5-Layer Burrito; exact name)_
-- **Flamin' Hot® Grilled Cheese Burrito** — 720 cal, 26P / 70C / 37F _(panel: Flamin' Hot Grilled Cheese Burrito; exact name)_
+- **Chicken Enchilada Burrito** — 370 cal, 18P / 50C / 11F _(panel: Chicken Enchilada Burrito; exact name)_
+- **Flamin' Hot® Grilled Cheese Burrito** — 720 cal, 26P / 70C / 37F _(panel: Flamin' Hot Grilled Cheese Burrito (Taco Bell nutrition table) (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
 - **Cheesy Double Beef Burrito** — 560 cal, 20P / 64C / 25F _(panel: Cheesy Double Beef Burrito; exact name)_
 - **Cantina Chicken Burrito** — 530 cal, 24P / 44C / 28F _(panel: table: Cantina Chicken Burrito; item-page parts, item alone)_
 - **Grilled Cheese Burrito** — 690 cal, 25P / 68C / 36F _(panel: Grilled Cheese Burrito; exact name)_
@@ -100,6 +102,7 @@ Best sellers first, then the main menu, then the rest.
 ### Quesadillas
 
 - **Chicken Quesadilla** — 490 cal, 26P / 44C / 23F _(panel: Quesadilla - Chicken; same words)_
+- **Birria Dipping Quesadilla** — 520 cal, 26P / 50C / 24F _(panel: Birria Dipping Quesadilla; exact name)_
 - **3 Cheese Chicken Flatbread Melt** — 320 cal, 20P / 30C / 14F _(panel: 3-Cheese Chicken Flatbread Melt; exact name)_
 - **Cantina Chicken Rolled Quesadilla** — 570 cal, 33P / 46C / 28F _(panel: table: Cantina Chicken Rolled Quesadilla; item-page parts, item alone)_
 - **Steak Quesadilla** — 500 cal, 26P / 44C / 24F _(panel: Quesadilla - Steak; same words)_
@@ -119,7 +122,7 @@ Best sellers first, then the main menu, then the rest.
 
 ### Combos & Boxes
 
-- **Discovery Luxe Box™** — 1430 cal, 51P / 137C / 76F _(panel: sum of parts; item-page parts)_
+- **Discovery Luxe Box™** — 1070 cal, 40P / 103C / 57F _(panel: sum of parts; item-page parts)_
 - **Cantina Chicken Rolled Quesadilla Combo** — 735 cal, 40P / 59C / 37F _(panel: sum of parts; item-page parts)_
 - **Cantina Chicken Crispy Taco Combo** — 760 cal, 33P / 62C / 43F _(panel: sum of parts; item-page parts)_
 - **Cantina Chicken Burrito Combo** — 910 cal, 34P / 81C / 50F _(panel: sum of parts; item-page parts)_
@@ -139,38 +142,34 @@ Best sellers first, then the main menu, then the rest.
 
 ### Drinks
 
-- **Strawberry Dream Refresca** — 320 cal, 0P / 82C / 1F _(panel: Strawberry Dream Refresca; exact name)_
-- **Pineapple Dragonfruit Dream Refresca** — 330 cal, 1P / 83C / 1F _(panel: Pineapple Dragonfruit Dream Refresca; exact name)_
-- **Pineapple Dragonfruit Dream Refresca Freeze** — 210 cal, 1P / 52C / 1F _(panel: Pineapple Dragonfruit Dream Refresca Freeze (16 oz); exact name)_
+- **Strawberry Horchata Refresca** — 240 cal, 3P / 54C / 2.5F _(panel: Strawberry Horchata Refresca (20 oz); exact name)_
+- **Vanilla Spiced Horchata Refresca** — 210 cal, 3P / 47C / 2.5F _(panel: Vanilla Spiced Horchata Refresca (20 oz); exact name)_
+- **Vanilla Spiced Horchata Freeze** — 250 cal, 1P / 63C / 0.5F _(panel: https://www.nutritionix.com/label/popup/item/10197/1178637; item-page size labels)_
 - **Pineapple Citrus Energy** — 50 cal, 0P / 13C / 0F _(panel: Pineapple Citrus Energy; exact name)_
 - **Strawberry Tropics Energy** — 50 cal, 0P / 13C / 0F _(panel: Strawberry Tropics Energy; exact name)_
-- **Pineapple Freeze** — 160 cal, 0P / 41C / 0F _(panel: Pineapple Freeze™ (16 oz); exact name)_
-- **MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze** — 190 cal, 0P / 48C / 1F _(panel: Mtn Dew® Baja Blast™ Dirty Soda Freeze (16 oz); exact name)_
+- **MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze** — 230 cal, 0P / 59C / 1F _(panel: Mtn Dew® Baja Blast™ Dirty Soda Freeze (20 oz); exact name)_
 - **MOUNTAIN DEW® BAJA BLAST® dirty soda** — 460 cal, 0P / 120C / 1F _(panel: Mtn Dew® Baja Blast™ Dirty Soda (30 oz); exact name)_
-- **Dirty Soda with BAJA BLAST® Zero Sugar** — 50 cal, 0P / 9C / 1F _(panel: Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (16 oz); exact name)_
-- **MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda** — 270 cal, 0P / 68C / 1F _(panel: Mtn Dew® Baja Midnight Dirty Soda (16 oz); exact name)_
-- **PEPSI® dirty soda** — 250 cal, 0P / 64C / 1F _(panel: Pepsi® Dirty Soda (16 oz); exact name)_
-- **TROPICANA® Original dirty lemonade** — 110 cal, 0P / 25C / 1F _(panel: Tropicana® Dirty Lemonade (16 oz); exact name)_
-- **Mountain Dew Baja Midnight™** — 280 cal, 0P / 74C / 0F _(panel: Midnight Mtn Dew® Baja Blast™ (20 fl oz); exact name)_
+- **MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda** — 470 cal, 0P / 120C / 1F _(panel: Mtn Dew® Baja Midnight Dirty Soda (30 oz); exact name)_
+- **PEPSI® dirty soda** — 430 cal, 0P / 113C / 1F _(panel: Pepsi® Dirty Soda (30 oz); exact name)_
+- **TROPICANA® Original dirty lemonade** — 170 cal, 0P / 40C / 1F _(panel: Tropicana® Dirty Lemonade (30 oz); exact name)_
+- **Mountain Dew Baja Midnight™** — 420 cal, 0P / 111C / 0F _(panel: Midnight Mtn Dew® Baja Blast™ (30 fl oz); exact name)_
 - **Strawberry Passionfruit Agua Refresca** — 170 cal, 0P / 43C / 0F _(panel: Strawberry Passionfruit Agua Refresca; exact name)_
 - **Mango Peach Agua Refresca** — 170 cal, 0P / 43C / 0F _(panel: Mango Peach Agua Refresca; exact name)_
 - **Dragonfruit Berry Agua Refresca** — 180 cal, 0P / 45C / 0F _(panel: Dragonfruit Berry Agua Refresca; exact name)_
-- **Wild Strawberry Freeze** — 150 cal, 0P / 41C / 0F _(panel: Wild Strawberry Freeze™ (16 oz); exact name)_
-- **MTN DEW® Baja Blast® Freeze** — 150 cal, 0P / 41C / 0F _(panel: Mtn Dew® Baja Blast Freeze™ (16 oz); exact name)_
-- **Pepsi®** — 250 cal, 0P / 69C / 0F _(panel: Pepsi® (20 fl oz); exact name)_
+- **Wild Strawberry Freeze** — 190 cal, 0P / 51C / 0F _(panel: Wild Strawberry Freeze™ (20 oz); exact name)_
+- **MTN DEW® Baja Blast® Freeze** — 190 cal, 0P / 51C / 0F _(panel: Mtn Dew® Baja Blast Freeze™ (20 oz); exact name)_
+- **Pepsi®** — 380 cal, 0P / 103C / 0F _(panel: Pepsi® (30 fl oz); exact name)_
 - **Diet Pepsi®** — 0 cal, 0P / 0C / 0F _(panel: Diet Pepsi® (16 fl oz); exact name)_
 - **Pepsi® Zero Sugar** — 0 cal, 0P / 0C / 0F _(panel: Pepsi® Zero Sugar (16 fl oz); exact name)_
-- **MTN DEW®** — 280 cal, 0P / 73C / 0F _(panel: Mtn Dew® (20 fl oz); exact name)_
+- **MTN DEW®** — 420 cal, 0P / 110C / 0F _(panel: Mtn Dew® (30 fl oz); exact name)_
 - **MTN DEW® Zero** — 0 cal, 0P / 0C / 0F _(panel: item page: 0 calories; zero-calorie drink)_
-- **MTN DEW® Baja Blast®** — 280 cal, 0P / 74C / 0F _(panel: Mtn Dew® Baja Blast™ (20 fl oz); exact name)_
-- **MTN DEW® Baja Blast™ Zero Sugar** — 10 cal, 0P / 0C / 0F _(panel: Mtn Dew® Baja Blast Zero Sugar (20 fl oz); exact name)_
-- **Dr Pepper®** — 240 cal, 0P / 65C / 0F _(panel: Dr Pepper® (20 fl oz); exact name)_
-- **Mug® Root Beer** — 240 cal, 0P / 64C / 0F _(panel: Mug® Root Beer (20 fl oz); exact name)_
-- **Starry®** — 240 cal, 0P / 65C / 0F _(panel: Starry® (20 fl oz); exact name)_
-- **G2 Gatorade® Fruit Punch** — 50 cal, 0P / 13C / 0F _(panel: G2 - Fruit Punch (20 fl oz); exact name)_
-- **Tropicana® Original Lemonade** — 80 cal, 0P / 21C / 0F _(panel: Tropicana Original Lemonade (20 oz); exact name)_
-- **Brisk® Mango Fiesta** — 110 cal, 0P / 30C / 0F _(panel: Brisk® Mango Iced Tea (20 fl oz); exact name)_
-- **Lipton® Unsweetened Iced Tea** — 0 cal, 0P / 0C / 0F _(panel: Lipton Unsweetened Iced Tea (16 fl oz); exact name)_
+- **MTN DEW® Baja Blast®** — 410 cal, 0P / 111C / 0F _(panel: Mtn Dew® Baja Blast™ (30 fl oz); exact name; cup size from the item page (LARGE 410 cal))_
+- **MTN DEW® Baja Blast™ Zero Sugar** — 15 cal, 0P / 0C / 0F _(panel: Mtn Dew® Baja Blast Zero Sugar (30 fl oz); exact name)_
+- **Mug® Root Beer** — 360 cal, 0P / 96C / 0F _(panel: Mug® Root Beer (30 fl oz); exact name)_
+- **Starry®** — 370 cal, 0P / 97C / 0F _(panel: Starry® (30 fl oz); exact name)_
+- **G2 Gatorade® Fruit Punch** — 80 cal, 0P / 19C / 0F _(panel: G2 - Fruit Punch (30 fl oz); exact name)_
+- **Tropicana® Original Lemonade** — 120 cal, 0P / 31C / 0F _(panel: Tropicana Original Lemonade (30oz); exact name)_
+- **Brisk® Mango Fiesta** — 170 cal, 0P / 45C / 0F _(panel: Brisk® Mango Iced Tea (30 fl oz); exact name)_
 - **Aquafina® Bottled Water** — 0 cal, 0P / 0C / 0F _(panel: Water; exact name)_
 - **Tropicana® Orange Juice** — 140 cal, 2P / 33C / 0F _(panel: Orange Juice; exact name)_
 - **Milk** — 80 cal, 7P / 10C / 2F _(panel: Lowfat Milk - Federal (Regional); exact name)_
@@ -186,6 +185,8 @@ Best sellers first, then the main menu, then the rest.
 
 ### Sauces
 
+- **Ghost Pepper Sauce** — 220 cal, 0P / 4C / 22F _(panel: https://www.nutritionix.com/label/popup/item/10197/1190478; item-page label)_
+- **Onion and Cilantro Blend** — 5 cal, 0P / 1C / 0F _(panel: https://www.nutritionix.com/label/popup/item/10197/1112654; item-page label)_
 - **Reduced-Fat Sour Cream** — 35 cal, 1P / 4C / 2F _(panel: https://www.nutritionix.com/label/popup/item/10197/244189; item-page label)_
 - **Creamy Jalapeño Sauce** — 180 cal, 1P / 6C / 17F _(panel: https://www.nutritionix.com/label/popup/item/10197/244195; item-page label)_
 - **Guacamole** — 70 cal, 1P / 3C / 6F _(panel: https://www.nutritionix.com/label/popup/item/10197/244190; item-page label)_
@@ -214,8 +215,8 @@ Best sellers first, then the main menu, then the rest.
 
 ## Level 1 — resolved from item pages
 
-- **Quesarito** — 570 cal, 20P / 67C / 24F _(item-page label)_
-- **Discovery Luxe Box™** — 1430 cal, 51P / 137C / 76F _(item-page parts: 1 x Flamin' Hot® Grilled Cheese Burrito + 1 x Chalupa Supreme - Chicken + 1 x Crunchy Taco + 1 x Chips and Nacho Cheese Sauce; plus a Medium Fountain Drink as a Level 2 choice)_
+- **Discovery Luxe Box™** — 1070 cal, 40P / 103C / 57F _(item-page parts: 1 x Birria Dipping Quesadilla + 1 x Savory Beef Broth + 1 x Chalupa Supreme + 1 x Chips and Nacho Cheese Sauce; plus a Medium Fountain Drink as a Level 2 choice)_
+- **Vanilla Spiced Horchata Freeze** — 250 cal, 1P / 63C / 0.5F _(item-page size labels)_
 - **Cantina Chicken Rolled Quesadilla** — 570 cal, 33P / 46C / 28F _(item-page parts, item alone; optional add-ons: Reduced Fat Sour Cream +35 cal, Avocado Verde Salsa Sauce Packet +50 cal)_
 - **Cantina Chicken Burrito** — 530 cal, 24P / 44C / 28F _(item-page parts, item alone; optional add-ons: Avocado Verde Salsa Sauce Packet +50 cal)_
 - **Cantina Chicken Soft Taco** — 210 cal, 12P / 19C / 10F _(item-page parts, item alone; optional add-ons: Avocado Verde Salsa Sauce Packet +50 cal)_
@@ -235,7 +236,8 @@ Best sellers first, then the main menu, then the rest.
 - **Supreme Luxe Box™** — 1150 cal, 41P / 135C / 50F _(item-page parts: 1 x Chalupa Supreme - Chicken + 1 x Beefy 5-Layer Burrito + 1 x Crunchy Taco + 1 x Cinnamon Twists; plus a Medium Fountain Drink as a Level 2 choice)_
 - **Classic Luxe Box™** — 820 cal, 26P / 105C / 33F _(item-page parts: 1 x Beefy 5-Layer Burrito + 1 x Crunchy Taco + 1 x Cinnamon Twists; plus a Medium Fountain Drink as a Level 2 choice)_
 - **Chips and Guacamole** — 230 cal, 3P / 22C / 15F _(item-page label)_
-- **Fritos® Flamin' Hot®** — 80 cal, 1P / 8C / 5F _(item-page label)_
+- **Ghost Pepper Sauce** — 220 cal, 0P / 4C / 22F _(item-page label)_
+- **Onion and Cilantro Blend** — 5 cal, 0P / 1C / 0F _(item-page label)_
 - **Reduced-Fat Sour Cream** — 35 cal, 1P / 4C / 2F _(item-page label)_
 - **Creamy Jalapeño Sauce** — 180 cal, 1P / 6C / 17F _(item-page label)_
 - **Guacamole** — 70 cal, 1P / 3C / 6F _(item-page label)_
@@ -255,32 +257,29 @@ Best sellers first, then the main menu, then the rest.
 - **Soft Taco**: Chicken (160 cal)
 - **Chalupa Supreme**: Chicken (330 cal); Steak (340 cal)
 - **Nachos BellGrande®**: Chicken (710 cal); Steak (720 cal)
-- **Pineapple Dragonfruit Dream Refresca Freeze**: 20 oz (250 cal)
-- **Pineapple Freeze**: 20 oz (190 cal)
+- **Vanilla Spiced Horchata Freeze**: 16 oz (210 cal)
 - **Soft Taco Supreme®**: Chicken (180 cal)
 - **Grilled Cheese Burrito**: Chicken (670 cal); Steak (680 cal)
 - **Burrito Supreme®**: Chicken (370 cal); Steak (380 cal)
 - **Cinnabon Delights® 2 Pack**: 12 Pk - Serves 4 (1010 cal)
-- **MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze**: 20 oz (230 cal)
+- **MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze**: 16 oz (190 cal)
 - **MOUNTAIN DEW® BAJA BLAST® dirty soda**: 16 oz (270 cal); 20 oz (320 cal)
-- **Dirty Soda with BAJA BLAST® Zero Sugar**: 20 oz (60 cal); 30 oz (60 cal)
-- **MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda**: 20 oz (330 cal); 30 oz (470 cal)
-- **PEPSI® dirty soda**: 20 oz (300 cal); 30 oz (430 cal)
-- **TROPICANA® Original dirty lemonade**: 20 oz (130 cal); 30 oz (170 cal)
-- **Mountain Dew Baja Midnight™**: 16 fl oz (220 cal); 30 fl oz (420 cal)
-- **Wild Strawberry Freeze**: 20 oz (190 cal)
-- **MTN DEW® Baja Blast® Freeze**: 20 oz (190 cal); 32 oz (310 cal)
-- **Pepsi®**: 16 fl oz (200 cal); 30 fl oz (380 cal)
+- **MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda**: 16 oz (270 cal); 20 oz (330 cal)
+- **PEPSI® dirty soda**: 16 oz (250 cal); 20 oz (300 cal)
+- **TROPICANA® Original dirty lemonade**: 16 oz (110 cal); 20 oz (130 cal)
+- **Mountain Dew Baja Midnight™**: 16 fl oz (220 cal); 20 fl oz (280 cal)
+- **Wild Strawberry Freeze**: 16 oz (150 cal)
+- **MTN DEW® Baja Blast® Freeze**: 16 oz (150 cal); 32 oz (310 cal)
+- **Pepsi®**: 16 fl oz (200 cal); 20 fl oz (250 cal)
 - **Pepsi® Zero Sugar**: 30 fl oz (0 cal)
-- **MTN DEW®**: 16 fl oz (220 cal); 30 fl oz (420 cal)
-- **MTN DEW® Baja Blast®**: 16 fl oz (220 cal); 30 fl oz (410 cal)
-- **MTN DEW® Baja Blast™ Zero Sugar**: 16 fl oz (5 cal); 30 fl oz (15 cal)
-- **Dr Pepper®**: 16 fl oz (190 cal); 30 fl oz (360 cal)
-- **Mug® Root Beer**: 16 fl oz (190 cal); 30 fl oz (360 cal)
-- **Starry®**: 16 fl oz (200 cal); 30 fl oz (370 cal)
-- **G2 Gatorade® Fruit Punch**: Fruit Punch, 16 fl oz (45 cal); Fruit Punch, 30 fl oz (80 cal)
-- **Tropicana® Original Lemonade**: 16 oz (70 cal); 30oz (120 cal)
-- **Brisk® Mango Fiesta**: 16 fl oz (90 cal); 30 fl oz (170 cal)
+- **MTN DEW®**: 16 fl oz (220 cal); 20 fl oz (280 cal)
+- **MTN DEW® Baja Blast®**: 16 fl oz (220 cal); 20 fl oz (280 cal)
+- **MTN DEW® Baja Blast™ Zero Sugar**: 16 fl oz (5 cal); 20 fl oz (10 cal)
+- **Mug® Root Beer**: 16 fl oz (190 cal); 20 fl oz (240 cal)
+- **Starry®**: 16 fl oz (200 cal); 20 fl oz (240 cal)
+- **G2 Gatorade® Fruit Punch**: Fruit Punch, 16 fl oz (45 cal); Fruit Punch, 20 fl oz (50 cal)
+- **Tropicana® Original Lemonade**: 16 oz (70 cal); 20 oz (80 cal)
+- **Brisk® Mango Fiesta**: 16 fl oz (90 cal); 20 fl oz (110 cal)
 - **Milk**: CA (Regional) (100 cal)
 - **Breakfast California Crunchwrap**: Sausage (700 cal)
 - **Breakfast Crunchwrap Bacon**: Steak (650 cal)
@@ -294,7 +293,7 @@ Shown as one "Bundles" category, after the regular menu categories, before Other
 
 Default contents: 680 cal, 0P / 176C / 1F
 
-- 1 x pick from 5 (large): MOUNTAIN DEW® BAJA BLAST® dirty soda, Dirty Soda with BAJA BLAST® Zero Sugar, PEPSI® dirty soda, MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda, TROPICANA® Original dirty lemonade. Default: MOUNTAIN DEW® BAJA BLAST® dirty soda
+- 1 x pick from 4 (large): MOUNTAIN DEW® BAJA BLAST® dirty soda, PEPSI® dirty soda, MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda, TROPICANA® Original dirty lemonade. Default: MOUNTAIN DEW® BAJA BLAST® dirty soda
 - 1 x pick from 2 (medium): Pineapple Citrus Energy, Strawberry Tropics Energy. Default: Pineapple Citrus Energy
 - 1 x pick from 3 (medium): Strawberry Passionfruit Agua Refresca, Dragonfruit Berry Agua Refresca, Mango Peach Agua Refresca. Default: Strawberry Passionfruit Agua Refresca
 
@@ -302,7 +301,7 @@ Default contents: 680 cal, 0P / 176C / 1F
 
 No default contents. The total starts at zero until the user picks.
 
-- 4 x pick from 15 (medium): Pepsi®, Diet Pepsi®, Pepsi® Zero Sugar, MTN DEW®, MTN DEW® Baja Blast®, MTN DEW® Baja Blast™ Zero Sugar, G2 Gatorade® Fruit Punch, Brisk® Mango Fiesta, Lipton® Unsweetened Iced Tea, Mug® Root Beer, Dr Pepper®, Starry®, MTN DEW® Zero, Tropicana® Original Lemonade, Mountain Dew Baja Midnight™
+- 4 x pick from 13 (medium): Pepsi®, Diet Pepsi®, Pepsi® Zero Sugar, MTN DEW®, MTN DEW® Baja Blast®, MTN DEW® Baja Blast™ Zero Sugar, G2 Gatorade® Fruit Punch, Brisk® Mango Fiesta, Mug® Root Beer, Starry®, MTN DEW® Zero, Tropicana® Original Lemonade, Mountain Dew Baja Midnight™
 
 ### Doritos® Locos Taco Party Pack
 
@@ -390,9 +389,12 @@ Default contents: 2280 cal, 96P / 186C / 126F
 
 ## Ingredient edits (customize options)
 
-80 items offer edits: 1826 options across 38 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1820 of 1826 options have full macros. Check: 259 options also appear in the calculator's recipe for the same item. 227 agree with Taco Bell's calories within 5. In 32 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
+79 items offer edits: 1974 options across 41 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1894 of 1974 options have full macros. Check: 268 options also appear in the calculator's recipe for the same item. 233 agree with Taco Bell's calories within 5. In 35 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
 
 - Chalupa Supreme: Cheese
+- Chicken Enchilada Burrito: Cheese
+- Shredded Beef Nacho Fries: Cheese
+- Shredded Beef Nacho Fries: Cheese
 - Avocado Ranch Chicken Stacker: Cheese
 - Avocado Ranch Chicken Stacker: Cheese
 - Cheesy Roll Up: Cheese
@@ -404,8 +406,8 @@ Default contents: 2280 cal, 96P / 186C / 126F
 - Cantina Chicken Soft Taco: Chicken
 - Cantina Chicken Crispy Taco: Cheese
 - Cantina Chicken Crispy Taco: Chicken
-- Cantina Chicken Bowl: Chicken
 - Cantina Chicken Bowl: Beans
+- Cantina Chicken Bowl: Chicken
 - Black Bean Chalupa Supreme: Cheese
 - Black Bean Chalupa Supreme: Beans
 - Black Bean Chalupa Supreme: Cheese
@@ -425,27 +427,30 @@ Default contents: 2280 cal, 96P / 186C / 126F
 - Breakfast Quesadilla Bacon: Cheese
 - Breakfast Quesadilla Steak: Cheese
 
-Still calories only: Sweetener - Yellow, Sweetener - Pink, Sugar.
+Still calories only: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles.
 
 ## Sources
 
 | Source | Kind | Trust rank | Retrieved |
 |---|---|---:|---|
-| menu | menu card | 5 | 2026-11-26 |
-| table | menu-wide static (nutrition table linked from the restaurant) | 4 | 2026-11-26 |
-| itemPage | live item data (item page and its embedded label) | 2 | 2026-12-02 |
-| calculator | restaurant's nutrition calculator (Nutritionix embed on tacobell.com/nutrition/calculator): per-ingredient nutrition and recipes | 3 | 2026-12-03 |
-| itemOptions | live item data (customize options and combo groups) | 2 | 2026-12-03 |
+| menu | menu card | 5 | 2026-12-15 |
+| table | menu-wide static (nutrition table linked from the restaurant) | 4 | 2026-12-15 |
+| itemPage | live item data (item page and its embedded label) | 2 | 2026-12-15 |
+| calculator | restaurant's nutrition calculator (Nutritionix embed on tacobell.com/nutrition/calculator): per-ingredient nutrition and recipes | 3 | 2026-12-15 |
+| itemOptions | live item data (customize options and combo groups) | 2 | 2026-12-15 |
 
 ## Conflicts
 
 
 
 - **MTN DEW® Baja Blast® (30 fl oz)** calories: itemPage 410 vs table 420; kept itemPage
+- **Flamin' Hot® Mini Taco Salad** calories: table 430 vs menu 0; kept table (flagged)
+- **Flamin' Hot® Grilled Cheese Burrito** calories: table 720 vs menu 0; kept table (flagged)
+- **Fritos® Flamin' Hot®** calories: table 80 vs menu 0; kept table (flagged)
 
 ## Not available
 
-- **Macros for ingredient edits: Sweetener - Yellow, Sweetener - Pink, Sugar** (6) — searched item page customize data, ordering API (same data; product endpoints need a login), nutrition table, Nutrition Calculator on tacobell.com; found calories only. L3, recheck every 3 months; next: coffee add-ons: Taco Bell lists 0 cal and the calculator has no entry.
+- **Macros for ingredient edits: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles** (80) — searched item page customize data, ordering API (same data; product endpoints need a login), nutrition table, Nutrition Calculator on tacobell.com; found calories only. L3, recheck every 3 months; next: coffee add-ons: Taco Bell lists 0 cal and the calculator has no entry.
 
 ## Held items
 

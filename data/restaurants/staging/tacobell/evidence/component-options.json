@@ -1,7 +1,7 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "capturedAt": "2026-12-05T05:57:39.441Z",
+ "capturedAt": "2026-12-15T17:18:43.441Z",
  "method": "public item pages /food/<section>/<code>: the page's own embedded data (__NEXT_DATA__ product.customizationOptions). Passive capture of what the page loads; no login, no ordering API.",
  "note": "Products inside served-with wrapper pages (Cantina items, Nacho Fries, Chips and Nacho Supreme Dip). Same option shape as item-options.json; parent is the menu card's page.",
  "products": {
@@ -13,7 +13,7 @@
    "cal": "35",
    "acc": "36.5383",
    "nix": null,
-   "at": "2026-12-05T05:57:37.643Z",
+   "at": "2026-12-15T17:18:41.933Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -105,7 +105,7 @@
    "cal": "70",
    "acc": "71.2457",
    "nix": null,
-   "at": "2026-12-05T05:57:38.740Z",
+   "at": "2026-12-15T17:18:42.739Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -197,7 +197,7 @@
    "cal": "60",
    "acc": "57.0395",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/244192",
-   "at": "2026-12-05T05:57:27.002Z",
+   "at": "2026-12-15T17:18:36.262Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -289,9 +289,107 @@
    "cal": "200",
    "acc": "197.5706",
    "nix": null,
-   "at": "2026-12-05T05:57:28.502Z",
+   "at": "2026-12-15T17:18:37.120Z",
    "g": {
     "addonOptions": [],
+    "includeOptions": [],
+    "proteinOptions": [],
+    "sauceOptions": [],
+    "shellOptions": [],
+    "supremeAdd": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "supremeRemove": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "upgradeOptions": []
+   }
+  },
+  "2801": {
+   "n": "Red Sauce",
+   "url": "/food/deals-and-combos/2801",
+   "parent": "/food/deals-and-combos/birria-dipping-quesadilla-red",
+   "ft": "Sellable_food",
+   "cal": "15",
+   "acc": "16.9870",
+   "nix": null,
+   "at": "2026-12-15T17:18:28.923Z",
+   "g": {
+    "addonOptions": [],
+    "frescoProduct": {
+     "name": "Fresco",
+     "code": "2002Main",
+     "calories": "0",
+     "acc": "0.0"
+    },
     "includeOptions": [],
     "proteinOptions": [],
     "sauceOptions": [],
@@ -381,7 +479,7 @@
    "cal": "220",
    "acc": "217.1811",
    "nix": null,
-   "at": "2026-12-05T05:57:32.209Z",
+   "at": "2026-12-15T17:18:38.743Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -473,7 +571,7 @@
    "cal": "200",
    "acc": "200.6774",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/384495",
-   "at": "2026-12-05T05:57:30.275Z",
+   "at": "2026-12-15T17:18:37.906Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -565,7 +663,7 @@
    "cal": "180",
    "acc": "177.3801",
    "nix": null,
-   "at": "2026-12-05T05:57:33.917Z",
+   "at": "2026-12-15T17:18:39.559Z",
    "g": {
     "addonOptions": [],
     "frescoProduct": {
@@ -655,6 +753,381 @@
     "upgradeOptions": []
    }
   },
+  "5302": {
+   "n": "Savory Beef Broth",
+   "url": "/food/deals-and-combos/5302",
+   "parent": "/food/deals-and-combos/birria-dipping-quesadilla-1",
+   "ft": "Sellable_food",
+   "cal": "0",
+   "acc": "0",
+   "nix": "",
+   "at": "2026-12-15T17:18:33.035Z",
+   "g": {
+    "addonOptions": [],
+    "includeOptions": [],
+    "proteinOptions": [],
+    "sauceOptions": [],
+    "shellOptions": [],
+    "supremeAdd": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "supremeRemove": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "upgradeOptions": []
+   }
+  },
+  "23930": {
+   "n": "Birria Dipping Quesadilla",
+   "url": "/food/deals-and-combos/23930",
+   "parent": "/food/deals-and-combos/birria-dipping-quesadilla-1",
+   "ft": "Sellable_food",
+   "cal": "500",
+   "acc": "500.6691",
+   "nix": null,
+   "at": "2026-12-15T17:18:28.118Z",
+   "g": {
+    "addonOptions": [],
+    "includeOptions": [
+     [
+      "Three-Cheese Blend",
+      "2230",
+      "180",
+      "178.5821",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2230",
+        "180",
+        "178.5821",
+        0
+       ],
+       [
+        "MINUS",
+        "2231",
+        "0",
+        "0.0000",
+        0
+       ],
+       [
+        "EASY",
+        "2235",
+        "90",
+        "89.291",
+        0
+       ],
+       [
+        "EXTRA",
+        "2233",
+        "360",
+        "357.1641",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Creamy Jalapeño Sauce",
+      "2240",
+      "60",
+      "59.1265",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2240",
+        "60",
+        "59.1265",
+        0
+       ],
+       [
+        "MINUS",
+        "2241",
+        "0",
+        "0.0000",
+        0
+       ],
+       [
+        "EASY",
+        "2245",
+        "30",
+        "29.5633",
+        0
+       ],
+       [
+        "EXTRA",
+        "2243",
+        "120",
+        "118.253",
+        0
+       ]
+      ],
+      0,
+      0
+     ]
+    ],
+    "proteinOptions": [
+     [
+      "Shredded Beef",
+      "2196",
+      "50",
+      "52.8564",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2196",
+        "50",
+        "52.8564",
+        0
+       ],
+       [
+        "MINUS",
+        "2197",
+        "0",
+        "0.0000",
+        0
+       ],
+       [
+        "EASY",
+        "2198",
+        "25",
+        "26.4282",
+        0
+       ],
+       [
+        "EXTRA",
+        "2199",
+        "110",
+        "105.7129",
+        0
+       ]
+      ],
+      0,
+      1
+     ],
+     [
+      "Black Beans",
+      "22042",
+      "50",
+      "50.8781",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "22042",
+        "50",
+        "50.8781",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Chicken",
+      "23374",
+      "45",
+      "44.4996",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "23374",
+        "45",
+        "44.4996",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Steak",
+      "23376",
+      "60",
+      "55.228",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "23376",
+        "60",
+        "55.228",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Slow-Roasted Chicken",
+      "3128",
+      "60",
+      "57.99",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "3128",
+        "60",
+        "57.99",
+        0
+       ]
+      ],
+      0,
+      0
+     ]
+    ],
+    "sauceOptions": [],
+    "shellOptions": [],
+    "supremeAdd": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "supremeRemove": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      [],
+      0,
+      0
+     ]
+    ],
+    "upgradeOptions": []
+   }
+  },
   "25507": {
    "n": "Chips",
    "url": "/food/deals-and-combos/25507",
@@ -663,7 +1136,7 @@
    "cal": "160",
    "acc": "162.5074",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423326",
-   "at": "2026-12-05T05:57:23.743Z",
+   "at": "2026-12-15T17:18:33.845Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -755,7 +1228,7 @@
    "cal": "190",
    "acc": "194.1651",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/872518",
-   "at": "2026-12-05T05:57:24.874Z",
+   "at": "2026-12-15T17:18:34.635Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [
@@ -1173,7 +1646,7 @@
    "cal": "290",
    "acc": "289.2336",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/394624",
-   "at": "2026-12-05T05:57:25.909Z",
+   "at": "2026-12-15T17:18:35.427Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -1265,7 +1738,7 @@
    "cal": "440",
    "acc": "437.9825",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/422544",
-   "at": "2026-12-05T05:57:35.147Z",
+   "at": "2026-12-15T17:18:40.346Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -1357,7 +1830,7 @@
    "cal": "210",
    "acc": "206.9537",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423323",
-   "at": "2026-12-05T05:57:18.261Z",
+   "at": "2026-12-15T17:18:29.746Z",
    "g": {
     "addonOptions": [
      [
@@ -2130,6 +2603,31 @@
       0
      ],
      [
+      "Chipotle Sauce",
+      "2320",
+      "25",
+      "26.757",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2320",
+        "25",
+        "26.757",
+        0
+       ],
+       [
+        "EASY",
+        "2325",
+        "15",
+        "13.3785",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
       "Mexican Pizza Sauce",
       "2370",
       "10",
@@ -2171,8 +2669,8 @@
        [
         "EASY",
         "2518",
-        "0",
-        "0.0000",
+        "15",
+        "13.1714",
         0
        ]
       ],
@@ -2342,7 +2840,7 @@
    "cal": "270",
    "acc": "268.8667",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423320",
-   "at": "2026-12-05T05:57:19.904Z",
+   "at": "2026-12-15T17:18:30.554Z",
    "g": {
     "addonOptions": [
      [
@@ -3048,6 +3546,31 @@
       0
      ],
      [
+      "Chipotle Sauce",
+      "2320",
+      "25",
+      "26.757",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2320",
+        "25",
+        "26.757",
+        0
+       ],
+       [
+        "EASY",
+        "2325",
+        "15",
+        "13.3785",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
       "Mexican Pizza Sauce",
       "2370",
       "10",
@@ -3114,8 +3637,8 @@
        [
         "EASY",
         "2518",
-        "0",
-        "0.0000",
+        "15",
+        "13.1714",
         0
        ]
       ],
@@ -3310,7 +3833,7 @@
    "cal": "530",
    "acc": "525.3326",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423325",
-   "at": "2026-12-05T05:57:21.220Z",
+   "at": "2026-12-15T17:18:31.364Z",
    "g": {
     "addonOptions": [
      [
@@ -3758,6 +4281,45 @@
       0
      ],
      [
+      "Chipotle Sauce",
+      "2320",
+      "70",
+      "66.8923",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2320",
+        "70",
+        "66.8923",
+        0
+       ],
+       [
+        "MINUS",
+        "2321",
+        "0",
+        "0.0000",
+        0
+       ],
+       [
+        "EASY",
+        "2325",
+        "35",
+        "33.4461",
+        0
+       ],
+       [
+        "EXTRA",
+        "2323",
+        "130",
+        "133.7845",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
       "Avocado Ranch Sauce",
       "2380",
       "70",
@@ -4124,8 +4686,8 @@
        [
         "EASY",
         "2518",
-        "0",
-        "0.0000",
+        "30",
+        "32.9283",
         0
        ]
       ],
@@ -4320,109 +4882,9 @@
    "cal": "580",
    "acc": "578.4892",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423324",
-   "at": "2026-12-05T05:57:22.447Z",
+   "at": "2026-12-15T17:18:32.183Z",
    "g": {
     "addonOptions": [
-     [
-      "Chicken",
-      "2270",
-      "90",
-      "88.9993",
-      "Ingredient",
-      [
-       [
-        "ADD",
-        "2270",
-        "90",
-        "88.9993",
-        0
-       ],
-       [
-        "EASY",
-        "2275",
-        "45",
-        "44.4996",
-        0
-       ]
-      ],
-      0,
-      0
-     ],
-     [
-      "Steak",
-      "2280",
-      "110",
-      "110.4562",
-      "Ingredient",
-      [
-       [
-        "ADD",
-        "2280",
-        "110",
-        "110.4562",
-        0
-       ],
-       [
-        "EASY",
-        "2285",
-        "60",
-        "55.2281",
-        0
-       ]
-      ],
-      0,
-      0
-     ],
-     [
-      "Fritos® Flamin' Hot®",
-      "3838",
-      "80",
-      "80.9983",
-      "Ingredient",
-      [
-       [
-        "ADD",
-        "3838",
-        "80",
-        "80.9983",
-        0
-       ],
-       [
-        "EASY",
-        "3842",
-        "40",
-        "40.4991",
-        0
-       ]
-      ],
-      0,
-      0
-     ],
-     [
-      "Fiesta Strips",
-      "8046",
-      "80",
-      "75.4803",
-      "Ingredient",
-      [
-       [
-        "ADD",
-        "8046",
-        "80",
-        "75.4803",
-        0
-       ],
-       [
-        "EASY",
-        "8048",
-        "35",
-        "37.7401",
-        0
-       ]
-      ],
-      0,
-      0
-     ],
      [
       "Onions",
       "2025",
@@ -4592,6 +5054,106 @@
         "2265",
         "45",
         "47.8812",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Chicken",
+      "2270",
+      "90",
+      "88.9993",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2270",
+        "90",
+        "88.9993",
+        0
+       ],
+       [
+        "EASY",
+        "2275",
+        "45",
+        "44.4996",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Steak",
+      "2280",
+      "110",
+      "110.4562",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2280",
+        "110",
+        "110.4562",
+        0
+       ],
+       [
+        "EASY",
+        "2285",
+        "60",
+        "55.2281",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Fritos® Flamin' Hot®",
+      "3838",
+      "80",
+      "80.9983",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "3838",
+        "80",
+        "80.9983",
+        0
+       ],
+       [
+        "EASY",
+        "3842",
+        "40",
+        "40.4991",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
+      "Fiesta Strips",
+      "8046",
+      "80",
+      "75.4803",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "8046",
+        "80",
+        "75.4803",
+        0
+       ],
+       [
+        "EASY",
+        "8048",
+        "35",
+        "37.7401",
         0
        ]
       ],
@@ -5149,6 +5711,31 @@
       0
      ],
      [
+      "Chipotle Sauce",
+      "2320",
+      "70",
+      "66.8923",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2320",
+        "70",
+        "66.8923",
+        0
+       ],
+       [
+        "EASY",
+        "2325",
+        "35",
+        "33.4461",
+        0
+       ]
+      ],
+      0,
+      0
+     ],
+     [
       "Mexican Pizza Sauce",
       "2370",
       "10",
@@ -5190,8 +5777,8 @@
        [
         "EASY",
         "2518",
-        "0",
-        "0.0000",
+        "30",
+        "32.9283",
         0
        ]
       ],
@@ -5386,7 +5973,7 @@
    "cal": "570",
    "acc": "566.0335",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/752915",
-   "at": "2026-12-05T05:57:36.436Z",
+   "at": "2026-12-15T17:18:41.151Z",
    "g": {
     "addonOptions": [
      [
@@ -5829,6 +6416,45 @@
       ],
       0,
       0
+     ],
+     [
+      "Chipotle Sauce",
+      "2320",
+      "70",
+      "66.8923",
+      "Ingredient",
+      [
+       [
+        "ADD",
+        "2320",
+        "70",
+        "66.8923",
+        0
+       ],
+       [
+        "MINUS",
+        "2321",
+        "0",
+        "0.0000",
+        0
+       ],
+       [
+        "EASY",
+        "2325",
+        "35",
+        "33.4461",
+        0
+       ],
+       [
+        "EXTRA",
+        "2323",
+        "130",
+        "133.7845",
+        0
+       ]
+      ],
+      0,
+      0
      ]
     ],
     "proteinOptions": [
@@ -6144,8 +6770,8 @@
        [
         "EASY",
         "2518",
-        "0",
-        "0.0000",
+        "30",
+        "32.9283",
         0
        ]
       ],

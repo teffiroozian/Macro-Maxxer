@@ -1,7 +1,7 @@
 {
   "restaurant": "bk",
-  "generatedAt": "2026-12-14T20:09:05.166Z",
-  "evidenceRetrievedAt": "2026-12-05T06:54:41.312Z",
+  "generatedAt": "2026-12-15T17:49:12.236Z",
+  "evidenceRetrievedAt": "2026-12-15T17:44:09.810Z",
   "sampledStore": {
     "id": "9866",
     "number": "9866",
@@ -38,30 +38,30 @@
     }
   ],
   "score": {
-    "full": 230,
+    "full": 248,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 112,
-    "variants": 230,
+    "items": 119,
+    "variants": 248,
     "hiddenBundleVersions": 7,
     "bundles": 11,
-    "combos": 46,
-    "ingredientRecords": 726,
-    "itemsWithEdits": 57
+    "combos": 47,
+    "ingredientRecords": 750,
+    "itemsWithEdits": 59
   },
   "checks": {
     "pdfVsSite": {
-      "compared": 69,
-      "match": 37,
+      "compared": 70,
+      "match": 38,
       "close": 19,
       "conflict": 13,
-      "pdfOnly": 24,
+      "pdfOnly": 23,
       "notCompared": 55
     },
     "comboVsBk": {
-      "agree": 192,
-      "total": 192,
+      "agree": 195,
+      "total": 195,
       "differ": []
     },
     "bundleVsBk": {
@@ -70,12 +70,12 @@
       "differ": []
     },
     "light": {
-      "published": 317,
+      "published": 329,
       "calculated": [],
       "held": []
     },
     "extra": {
-      "published": 545,
+      "published": 561,
       "held": []
     },
     "includedOver": [],
@@ -112,6 +112,7 @@
         "Small Black Iced Coffee: 0 cal",
         "Medium Black Iced Coffee: 0 cal",
         "Large Black Iced Coffee: 0 cal",
+        "Extra Large Black Iced Coffee: 0 cal",
         "Salt Packet: 0 cal",
         "Pepper Packet: 0 cal",
         "Small Diet Dr Pepper®: 0 cal",
@@ -1022,6 +1023,24 @@
         "Large Diet Barq's Root Beer: 0 cal",
         "Large Brewed Coffee: 0 cal",
         "Large Decaf Coffee: 0 cal",
+        "Small Diet Dr Pepper®: 0 cal",
+        "Pure Life® Purified Water: 0 cal",
+        "Medium Diet Coke: 0 cal",
+        "Medium Coca-Cola Zero: 0 cal",
+        "Medium Diet Dr Pepper®: 0 cal",
+        "Pure Life® Purified Water: 0 cal",
+        "Medium Unsweetened Iced Tea: 0 cal",
+        "Medium Diet Barq's Root Beer: 0 cal",
+        "Medium Brewed Coffee: 0 cal",
+        "Medium Decaf Coffee: 0 cal",
+        "Large Diet Coke: 0 cal",
+        "Large Coca-Cola Zero: 0 cal",
+        "Large Diet Dr Pepper®: 0 cal",
+        "Pure Life® Purified Water: 0 cal",
+        "Large Unsweetened Iced Tea: 0 cal",
+        "Large Diet Barq's Root Beer: 0 cal",
+        "Large Brewed Coffee: 0 cal",
+        "Large Decaf Coffee: 0 cal",
         "Small Black Iced Coffee: 0 cal",
         "Small Diet Dr Pepper®: 0 cal",
         "Pure Life® Purified Water: 0 cal",
@@ -1496,6 +1515,16 @@
         "gap": 0,
         "pdfProtein": 23,
         "siteProtein": 23,
+        "kept": "ordering site"
+      },
+      {
+        "pdf": "Chicken Jr.",
+        "site": "Chicken Jr.",
+        "pdfCalories": 440,
+        "siteCalories": 440,
+        "gap": 0,
+        "pdfProtein": 13,
+        "siteProtein": 13,
         "kept": "ordering site"
       },
       {
@@ -2192,11 +2221,6 @@
         "why": "not on bk.com's menu today"
       },
       {
-        "name": "Chicken Jr.",
-        "calories": 440,
-        "why": "listed on bk.com as \"Chicken Jr.\" but not sold for pickup at the sampled store"
-      },
-      {
         "name": "Spicy Chicken Jr.",
         "calories": 380,
         "why": "not on bk.com's menu today"
@@ -2359,11 +2383,27 @@
       "recheck": "with a second store"
     },
     {
+      "what": "Not sold at the sampled store but sold at another sampled store (included)",
+      "searched": [
+        "store 17871 (New York, NY)",
+        "store 19162 (Chicago, IL)",
+        "store 11299 (Los Angeles, CA)",
+        "store 6386 (Dallas, TX)"
+      ],
+      "found": "Chicken Jr. (19162), Select Your Combo Size (19162), Just the Sandwich - Entreé only (19162), Small - Side and Drink Included (19162), Chicken Jr. Meal Small (19162), Medium - Side and Drink Included (19162), Chicken Jr. Meal Medium (19162), Large - Side and Drink Included (19162), Chicken Jr. Meal Large (19162), Crispy Tacos (19162, 11299), Select Your Taco Quantity (19162, 11299), 2 Tacos (19162, 11299), 2 Pc. Taco (19162, 11299), HI-C Fruit Punch (17871, 19162, 11299, 6386), Select Your Drink Size (11299), Value (17871, 19162, 11299, 6386), Value Hi-C® Fruit Punch (17871, 19162, 11299, 6386), Small (11299), Small Hi-C® Fruit Punch (17871, 19162, 11299, 6386), Medium (11299), Medium Hi-C® Fruit Punch (17871, 19162, 11299, 6386), Large (11299), Large Hi-C® Fruit Punch (17871, 19162, 11299, 6386), Fanta® Blue Raspberry Freezee King (11299), Small Fanta® Blue Raspberry Freezee King (11299), Medium Fanta® Blue Raspberry Freezee King (11299), Large Fanta® Blue Raspberry Freezee King (11299), Extra Large (19162, 11299, 6386), Extra Large Vanilla Iced Coffee (19162, 11299, 6386), Extra Large Mocha Iced Coffee (19162, 11299, 6386), Extra Large Plain Iced Coffee (19162, 11299, 6386), Extra Large Black Iced Coffee (19162, 11299, 6386), Butter Blend (17871, 6386), American Cheese (19162, 11299), No Cheese (17871, 19162, 11299, 6386), Regular Cheese (17871, 19162, 11299, 6386), Swiss Cheese (19162), No Swiss Cheese (17871, 19162, 11299, 6386), Regular Swiss Cheese (17871, 19162, 11299, 6386), Bacon (19162), No Bacon (17871, 19162, 11299, 6386), Regular Bacon (17871, 19162, 11299, 6386), Jalapeños (19162, 11299), No Sliced Jalapenos (17871, 19162, 11299, 6386), Regular Sliced Jalapenos (17871, 19162, 11299, 6386), Extra Sliced Jalapenos (17871, 19162, 11299, 6386), Onion Rings (19162), No Onion Rings (17871, 19162, 11299, 6386), Regular Onion Rings (17871, 19162, 11299, 6386), Extra Onion Rings (17871, 19162, 11299, 6386), Tomato (19162), No Tomato (17871, 19162, 11299, 6386), Light Tomato (17871, 19162, 11299, 6386), Regular Tomato (17871, 19162, 11299, 6386), Extra Tomato (17871, 19162, 11299, 6386), Onion (19162), No Onion (17871, 19162, 11299, 6386), Light Onion (17871, 19162, 11299, 6386), Regular Onion (17871, 19162, 11299, 6386), Extra Onion (17871, 19162, 11299, 6386), Pickle (19162), No Pickle (17871, 19162, 11299, 6386), Light Pickle (17871, 19162, 11299, 6386), Regular Pickle (17871, 19162, 11299, 6386), Extra Pickle (17871, 19162, 11299, 6386), Lettuce (19162, 11299), No Lettuce (17871, 19162, 11299, 6386), Light Lettuce (17871, 19162, 11299, 6386), Regular Lettuce (17871, 19162, 11299, 6386), Extra Lettuce (17871, 19162, 11299, 6386), Ketchup (19162), No Ketchup (17871, 19162, 11299, 6386), Light Ketchup (17871, 19162, 11299, 6386), Regular Ketchup (17871, 19162, 11299, 6386), Extra Ketchup (17871, 19162, 11299, 6386), Mayo (19162), No Mayo (17871, 19162, 11299, 6386), Light Mayo (17871, 19162, 11299, 6386), Regular Mayo (17871, 19162, 11299, 6386), Extra Mayo (17871, 19162, 11299, 6386), Mustard (19162), No Mustard (17871, 19162, 11299, 6386), Light Mustard (17871, 19162, 11299, 6386), Regular Mustard (17871, 19162, 11299, 6386), Extra Mustard (17871, 19162, 11299, 6386), BBQ Sauce (19162), No BBQ Sauce (17871, 19162, 11299, 6386), Light BBQ Sauce (17871, 19162, 11299, 6386), Regular BBQ Sauce (17871, 19162, 11299, 6386), Extra BBQ Sauce (17871, 19162, 11299, 6386), Cut In Half (19162), No Cut In Half (17871, 19162, 11299, 6386), Regular Cut In Half (17871, 19162, 11299, 6386), Plain (19162), No Plain (17871, 19162, 11299, 6386), Regular Plain (17871, 19162, 11299, 6386), Low Carb (19162), No Low Carb (17871, 19162, 11299, 6386), Regular Low Carb (17871, 19162, 11299, 6386), Extra Cheese (17871, 19162, 11299, 6386), Taco Sauce (19162, 11299), No Taco Sauce (19162, 11299), Light Taco Sauce (19162, 11299), Regular Taco Sauce (19162, 11299), Extra Taco Sauce (19162, 11299), Ice (19162, 11299, 6386), Creamer (19162, 11299, 6386), No Creamer (17871, 19162, 11299, 6386), Regular Creamer (17871, 19162, 11299, 6386), Pure Sugar Packet (19162, 11299, 6386), No Pure Sugar Packet (17871, 19162, 11299, 6386), Regular Pure Sugar Packet (17871, 19162, 11299, 6386), Sugar Substitute (19162, 11299, 6386), No Sugar Substitute (17871, 19162, 11299, 6386), Regular Sugar Substitute (17871, 19162, 11299, 6386), Light Hash Browns (17871, 19162, 11299, 6386), Extra Hash Browns (17871, 19162, 11299, 6386), Light Creamy Spicy Sauce (17871, 19162, 11299, 6386), Extra Creamy Spicy Sauce (17871, 19162, 11299, 6386), 4 Pc. Chicken Fries (17871, 19162, 11299, 6386), 4 Pc. Mozzarella Fries (17871, 19162, 11299, 6386), Main Item (19162), Value Have-sies™ (19162)",
+      "level": "L2",
+      "recheck": "next capture"
+    },
+    {
       "what": "Delivery-only and unavailable entries",
       "searched": [
-        "store menu availability flags"
+        "store menu availability flags",
+        "store 17871",
+        "store 19162",
+        "store 11299",
+        "store 6386"
       ],
-      "found": "54 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Chicken Jr., Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Charlie Brown Loaded Potato Tots, Jalapeño Cheddar Bites, Crispy Tacos, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, HI-C Fruit Punch, FS Fanta Orange, Fanta Strawberry, Fanta® Blue Raspberry Freezee King, Snoopy Cookies & Creme Pie, Chocolate Chip Cookies, Honey Packet, Butter Blend, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match",
+      "found": "43 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, FS Fanta Orange, Fanta Strawberry, Snoopy Cookies & Creme Pie, Honey Packet, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match",
       "level": "L2",
       "recheck": "next capture"
     },
@@ -2429,11 +2469,12 @@
     "Royal Crispy Chicken: Light Pickle",
     "Spicy Royal Crispy Chicken: Light Pickle",
     "Bacon and Swiss Royal Crispy Chicken: Light Pickle",
+    "Chicken Jr.: Pickle (no Regular portion with calories)",
     "Royal Crispy Wrap: Pickle (no Regular portion with calories)",
     "Spicy Royal Crispy Wrap: Pickle (no Regular portion with calories)",
     "Honey Mustard Royal Crispy Wrap: Pickle (no Regular portion with calories)"
   ],
-  "iceIgnored": 95,
+  "iceIgnored": 103,
   "bundleTotals": [
     {
       "name": "Duo",
@@ -6214,6 +6255,99 @@
       ]
     },
     {
+      "name": "Chicken Jr.",
+      "category": "Chicken & Fish",
+      "hidden": false,
+      "combo": "Chicken Jr. Meal",
+      "variants": [
+        {
+          "entryId": "item_281",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 440,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 13,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 39,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 27,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 40,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 700,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "American Cheese (add-on): Regular",
+              "Swiss Cheese (add-on): Regular",
+              "Bacon (add-on): Regular",
+              "Jalapeños (add-on): Regular/Extra",
+              "Onion Rings (add-on): Regular/Extra",
+              "Tomato (add-on): Light/Regular/Extra",
+              "Onion (add-on): Light/Regular/Extra",
+              "Lettuce: Light/Regular/Extra",
+              "Ketchup (add-on): Light/Regular/Extra",
+              "Mayo: Light/Regular/Extra",
+              "Mustard (add-on): Light/Regular/Extra",
+              "BBQ Sauce (add-on): Light/Regular/Extra"
+            ],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "Royal Crispy Wrap",
       "category": "Chicken & Fish",
       "hidden": false,
@@ -8196,6 +8330,243 @@
           "edits": {
             "ingredients": [
               "Marinara Sauce: Regular"
+            ],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jalapeño Cheddar Bites",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "4 Piece",
+          "entryId": "item_46962",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 230,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 6,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 27,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 4.5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 700,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "8 Piece",
+          "entryId": "item_46963",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 460,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 13,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 54,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 1410,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Crispy Tacos",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "entryId": "item_867",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 420,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 11,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 48,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 12,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 660,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "American Cheese: Regular/Extra",
+              "Jalapeños (add-on): Regular/Extra",
+              "Lettuce: Light/Regular/Extra",
+              "Taco Sauce: Light/Regular/Extra"
             ],
             "selections": []
           }
@@ -12474,6 +12845,305 @@
       ]
     },
     {
+      "name": "HI-C Fruit Punch",
+      "category": "Drinks & Coffee",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Value",
+          "entryId": "item_54539",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 41,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 35,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 40,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Small",
+          "entryId": "item_54540",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 45,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 52,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Medium",
+          "entryId": "item_43157",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 310,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 79,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 78,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Large",
+          "entryId": "item_43158",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 370,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 94,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 80,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 92,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "HI-C Pink Lemonade",
       "category": "Drinks & Coffee",
       "hidden": false,
@@ -15454,6 +16124,232 @@
       ]
     },
     {
+      "name": "Fanta® Blue Raspberry Freezee King",
+      "category": "Drinks & Coffee",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "Small",
+          "entryId": "item_588",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 100,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 26,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 45,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 26,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Medium",
+          "entryId": "item_587",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 130,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 60,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 34,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "Large",
+          "entryId": "item_586",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 43,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 75,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 43,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "Brewed Coffee",
       "category": "Drinks & Coffee",
       "hidden": false,
@@ -16157,6 +17053,82 @@
           }
         },
         {
+          "label": "Vanilla, Extra Large",
+          "entryId": "item_99388",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 390,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 3,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 51,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 55,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 51,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "Creamer (add-on): Regular",
+              "Pure Sugar Packet (add-on): Regular"
+            ],
+            "selections": []
+          }
+        },
+        {
           "label": "Mocha, Small",
           "entryId": "item_577",
           "completeness": "full",
@@ -16371,6 +17343,82 @@
             },
             "sugars": {
               "value": 31,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "Creamer (add-on): Regular",
+              "Pure Sugar Packet (add-on): Regular"
+            ],
+            "selections": []
+          }
+        },
+        {
+          "label": "Mocha, Extra Large",
+          "entryId": "item_99389",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 400,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 52,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 12,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 55,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 115,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 47,
               "level": "L2",
               "method": "published",
               "source": "store menu"
@@ -16613,6 +17661,82 @@
           }
         },
         {
+          "label": "Plain, Extra Large",
+          "entryId": "item_99390",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 390,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 3,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 18,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 11,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0.5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 70,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 53,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "Creamer (add-on): Regular",
+              "Pure Sugar Packet (add-on): Regular"
+            ],
+            "selections": []
+          }
+        },
+        {
           "label": "Black, Small",
           "entryId": "item_42099",
           "completeness": "full",
@@ -16767,6 +17891,82 @@
         {
           "label": "Black, Large",
           "entryId": "item_42113",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu + Nutrition Explorer",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu + Nutrition Explorer"
+            }
+          },
+          "edits": {
+            "ingredients": [
+              "Creamer (add-on): Regular",
+              "Pure Sugar Packet (add-on): Regular"
+            ],
+            "selections": []
+          }
+        },
+        {
+          "label": "Black, Extra Large",
+          "entryId": "item_99391",
           "completeness": "full",
           "missing": [],
           "from": "store menu + Nutrition Explorer",
@@ -17546,6 +18746,159 @@
             },
             "sugars": {
               "value": 22,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Chip Cookies",
+      "category": "Sweets",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "1 Cookie",
+          "entryId": "item_81972",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 110,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 14,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "2 Pc.",
+          "entryId": "item_220",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 320,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 46,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 8,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 220,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 28,
               "level": "L2",
               "method": "published",
               "source": "store menu"
@@ -19060,6 +20413,85 @@
       ]
     },
     {
+      "name": "Butter Blend",
+      "category": "Sauces & Condiments",
+      "hidden": false,
+      "variants": [
+        {
+          "entryId": "item_75958",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 50,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 6,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 1,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 45,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "Fully Loaded Croissan'wich",
       "category": "Breakfast",
       "hidden": false,
@@ -20387,8 +21819,8 @@
             "ingredients": [
               "Shredded Cheddar Cheese: Regular/Extra",
               "Egg: Regular/Extra",
-              "Hashbrown: Regular",
-              "Creamy Spicy Sauce: Regular",
+              "Hashbrown: Light/Regular/Extra",
+              "Creamy Spicy Sauce: Light/Regular/Extra",
               "Picante Sauce (add-on): Regular"
             ],
             "selections": []
@@ -20472,7 +21904,7 @@
             "ingredients": [
               "American Cheese: Regular/Extra",
               "Egg: Regular/Extra",
-              "Hashbrown: Regular",
+              "Hashbrown: Light/Regular/Extra",
               "Picante Sauce (add-on): Regular"
             ],
             "selections": []
@@ -21419,13 +22851,15 @@
             "Minute Maid Lemonade",
             "Barq's",
             "Diet Barq's",
+            "HI-C Fruit Punch",
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
             "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
-            "Fanta® Strawberry Freezee King"
+            "Fanta® Strawberry Freezee King",
+            "Fanta® Blue Raspberry Freezee King"
           ],
           "default": "Whopper Jr."
         },
@@ -21446,13 +22880,15 @@
             "Minute Maid Lemonade",
             "Barq's",
             "Diet Barq's",
+            "HI-C Fruit Punch",
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
             "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
-            "Fanta® Strawberry Freezee King"
+            "Fanta® Strawberry Freezee King",
+            "Fanta® Blue Raspberry Freezee King"
           ],
           "default": "Coca-Cola"
         }
@@ -21488,13 +22924,15 @@
             "Minute Maid Lemonade",
             "Barq's",
             "Diet Barq's",
+            "HI-C Fruit Punch",
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
             "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
-            "Fanta® Strawberry Freezee King"
+            "Fanta® Strawberry Freezee King",
+            "Fanta® Blue Raspberry Freezee King"
           ],
           "default": "Whopper Jr."
         },
@@ -21515,13 +22953,15 @@
             "Minute Maid Lemonade",
             "Barq's",
             "Diet Barq's",
+            "HI-C Fruit Punch",
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
             "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
-            "Fanta® Strawberry Freezee King"
+            "Fanta® Strawberry Freezee King",
+            "Fanta® Blue Raspberry Freezee King"
           ],
           "default": "French Fries"
         },
@@ -21542,13 +22982,15 @@
             "Minute Maid Lemonade",
             "Barq's",
             "Diet Barq's",
+            "HI-C Fruit Punch",
             "HI-C Pink Lemonade",
             "Fanta Orange",
             "Mello Yello",
             "Mello Yello Zero",
             "Powerade Zero",
             "Coke® Freezee King",
-            "Fanta® Strawberry Freezee King"
+            "Fanta® Strawberry Freezee King",
+            "Fanta® Blue Raspberry Freezee King"
           ],
           "default": "Coca-Cola"
         }
@@ -21605,6 +23047,7 @@
             "Sprite Zero (Small/Medium/Large)",
             "Coke® Freezee King (Small/Medium/Large)",
             "Fanta® Strawberry Freezee King (Small/Medium)",
+            "Fanta® Blue Raspberry Freezee King (Small/Medium/Large)",
             "Pure Life® Purified Water",
             "Sweetened Iced Tea (Small/Medium/Large)",
             "Unsweetened Iced Tea (Small/Medium/Large)",
@@ -21613,6 +23056,7 @@
             "Minute Maid Lemonade (Small/Medium/Large)",
             "Barq's (Small/Medium/Large)",
             "Diet Barq's (Small/Medium/Large)",
+            "HI-C Fruit Punch (Small/Medium/Large)",
             "HI-C Pink Lemonade (Small/Medium/Large)",
             "Hi-C® Orange (Small/Medium/Large)",
             "Fanta Orange (Small/Medium/Large)",
@@ -21685,6 +23129,7 @@
             "Diet Dr Pepper® (Small/Medium/Large)",
             "Coke® Freezee King (Small/Medium/Large)",
             "Fanta® Strawberry Freezee King (Small/Medium)",
+            "Fanta® Blue Raspberry Freezee King (Small/Medium/Large)",
             "Pure Life® Purified Water",
             "Signature Mango Peach Lemonade (Small/Medium/Large)",
             "Signature Strawberry Lemonade (Small/Medium/Large)",
@@ -21693,6 +23138,7 @@
             "Unsweetened Iced Tea (Small/Medium/Large)",
             "Barq's (Small/Medium/Large)",
             "Diet Barq's (Small/Medium/Large)",
+            "HI-C Fruit Punch (Small/Medium/Large)",
             "HI-C Pink Lemonade (Small/Medium/Large)",
             "Hi-C® Orange (Small/Medium/Large)",
             "Fanta Orange (Small/Medium/Large)",
@@ -21735,7 +23181,8 @@
           "options": [
             "French Fries",
             "Mott's® Applesauce",
-            "Onion Rings"
+            "Onion Rings",
+            "Have-sies™"
           ],
           "default": "French Fries"
         },
@@ -21763,7 +23210,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21794,7 +23242,8 @@
           "options": [
             "French Fries",
             "Mott's® Applesauce",
-            "Onion Rings"
+            "Onion Rings",
+            "Have-sies™"
           ],
           "default": "French Fries"
         },
@@ -21822,7 +23271,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21853,7 +23303,8 @@
           "options": [
             "French Fries",
             "Mott's® Applesauce",
-            "Onion Rings"
+            "Onion Rings",
+            "Have-sies™"
           ],
           "default": "French Fries"
         },
@@ -21881,7 +23332,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21912,7 +23364,8 @@
           "options": [
             "French Fries",
             "Mott's® Applesauce",
-            "Onion Rings"
+            "Onion Rings",
+            "Have-sies™"
           ],
           "default": "French Fries"
         },
@@ -21940,7 +23393,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -22002,6 +23456,7 @@
             "Mello Yello (Small/Medium/Large)",
             "Signature Strawberry Lemonade (Small/Medium/Large)",
             "HI-C Pink Lemonade (Small/Medium/Large)",
+            "HI-C Fruit Punch (Small/Medium/Large)",
             "Unsweetened Iced Tea (Small/Medium/Large)",
             "Sweetened Iced Tea (Small/Medium/Large)",
             "Pure Life® Purified Water",

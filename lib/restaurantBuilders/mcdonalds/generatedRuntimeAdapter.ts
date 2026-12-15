@@ -58,7 +58,7 @@ function hasCategory(item: MenuItem, value: string): boolean {
   return item.categories.some((category) => category.toLocaleLowerCase("en-US") === normalized);
 }
 
-const MARKETING_PREFIX_PATTERN = /^(?:(?:limited time only|now crispier|new)\s+)+/i;
+const MARKETING_PREFIX_PATTERN = /^(?:(?:limited time(?: only)?|now crispier|new)\s+)+/i;
 const LEADING_VARIANT_VALUE_PATTERN = /^(?:\d+\s*(?:piece|pc)|extra small|small|medium|large|kids)\s+/i;
 
 export function normalizeMcDonaldsPresentationName(item: MenuItem): string {
@@ -671,10 +671,30 @@ function adaptItem(item: MenuItem, remaining: ReturnType<typeof buildMcDonaldsRe
   };
 }
 
+// Meal side/drink choices come from a captured ordering page; a choice whose
+// item has since left the menu (a seasonal drink) is dropped, never pointed at.
+function withoutMissingMealChoices(items: MenuItem[]): MenuItem[] {
+  const ids = new Set(items.map((item) => item.id));
+  const prune = <T extends { options: Array<{ itemId: string }> }>(group: T | undefined) => {
+    if (!group || group.options.every((option) => ids.has(option.itemId))) return group;
+    return { ...group, options: group.options.filter((option) => ids.has(option.itemId)) };
+  };
+  const pruneConfig = <C extends NonNullable<MenuItem["comboConfig"]>>(config: C): C => {
+    const sideGroup = prune(config.sideGroup), drinkGroup = prune(config.drinkGroup);
+    return sideGroup === config.sideGroup && drinkGroup === config.drinkGroup ? config : { ...config, sideGroup, drinkGroup };
+  };
+  return items.map((item) => {
+    const comboConfig = item.comboConfig && pruneConfig(item.comboConfig);
+    const byVariant = item.comboConfigByVariantId && Object.fromEntries(Object.entries(item.comboConfigByVariantId).map(([id, config]) => [id, pruneConfig(config)]));
+    const changed = comboConfig !== item.comboConfig || (byVariant && Object.entries(byVariant).some(([id, config]) => config !== item.comboConfigByVariantId![id]));
+    return changed ? { ...item, ...(comboConfig ? { comboConfig } : {}), ...(byVariant ? { comboConfigByVariantId: byVariant } : {}) } : item;
+  });
+}
+
 export function adaptMcDonaldsMenuForRuntime(menu: RestaurantMenu, remaining = REMAINING_SAFE_CUSTOMIZATION): RestaurantMenu {
   return {
   ...menu,
-  items: [...applyFamilyAwareSweetsOrder(menu.items.map((item) => adaptItem(item, remaining))), HAPPY_MEAL_TOY],
+  items: withoutMissingMealChoices([...applyFamilyAwareSweetsOrder(menu.items.map((item) => adaptItem(item, remaining))), HAPPY_MEAL_TOY]),
   ingredients: applyMcDonaldsIngredientCatalogPresentation([
     ...(menu.ingredients ?? []),
     ...MCDONALDS_CUSTOMIZATION_INGREDIENTS,

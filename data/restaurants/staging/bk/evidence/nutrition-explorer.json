@@ -1,7 +1,7 @@
 {
  "url": "https://www.bk.com/nutrition-explorer",
  "dataUrl": "https://kjfd81ul.apicdn.sanity.io/v2026-04-24/graphql/prod_bk_us/default",
- "retrievedAt": "2026-12-05T06:54:53.669Z",
+ "retrievedAt": "2026-12-15T17:44:24.755Z",
  "note": "bk.com/nutrition. Per item: nutrition (without its default modifiers) and nutritionWithModifiers (as served). Images dropped.",
  "sections": [
   {
@@ -85451,7 +85451,7 @@
      "_id": "item_220",
      "_type": "item",
      "name": {
-      "locale": "2 Chocolate Chip Cookies"
+      "locale": "2 Pc. Chocolate Chip Cookies"
      },
      "options": null,
      "nutrition": {

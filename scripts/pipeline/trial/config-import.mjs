@@ -8,7 +8,8 @@ const id = process.argv[2];
 const dir = resolve("data/restaurants/staging", id);
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (p) => JSON.parse(readFileSync(resolve(dir, p), "utf8"));
-const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
   .replace(/[®™]/g, "").replace(/\(v\)/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 const tokens = (s) => norm(s).split(" ").filter(t => t && !["and", "the", "with"].includes(t))
@@ -73,6 +74,10 @@ for (const p of uniq) {
   push(byTokens, tokens([p.base, p.variant].filter(Boolean).join(" ")), p);
 }
 
+// Cup sizes each item page lists: [name, code, calories, accurateCalorie, nutritionixLabel, drinkSize].
+const sizesByUrl = new Map(Object.values(cfg.evidence.itemOptions ? read(cfg.evidence.itemOptions).products : {}).map(p => [p.url, p.g?.variantOptions ?? []]));
+const isConflict = (a, b) => Math.abs(a - b) > 50 || Math.abs(a - b) > 0.1 * Math.max(Math.abs(a), Math.abs(b));
+
 // ---- 3. Match + 4. sort into levels
 const combo = new RegExp(cfg.comboPattern, "i");
 const items = [];
@@ -80,6 +85,8 @@ for (const c of catalog.values()) {
   const item = { ...c, level1: null, level2: [], level3: null, held: [] };
   items.push(item);
   if (cfg.skipUrlSections[c.section]) { item.skipped = cfg.skipUrlSections[c.section]; continue; }
+  // One product listed on two cards (the same item served with a different side): keep one card.
+  if (cfg.skipUrls?.[c.url]) { item.skipped = cfg.skipUrls[c.url]; continue; }
   // A plain ingredient sold on its own (jalapeños) belongs to Level 3 ingredient edits, not the menu.
   if (cfg.ingredientItems?.includes(c.name)) { item.level3 = "ingredient"; item.held = ["plain ingredient: Level 3"]; item.ingredient = true; continue; }
   if (!c.category) item.held.push("unmapped_category:" + c.section);
@@ -92,7 +99,17 @@ for (const c of catalog.values()) {
   let how = byFull.has(key) ? "exact name" : byBase.has(key) ? "base name" : candidates.length ? "same words" : null;
   if (!candidates.length) { item.held.push("no_nutrition_panel_matched"); continue; }
   const agree = candidates.filter(p => core(p) && p.nutrition.calories === c.calories);
-  const distinct = agree.filter((p, i) => !agree.slice(0, i).some(q => same(p, q)));
+  let distinct = agree.filter((p, i) => !agree.slice(0, i).some(q => same(p, q)));
+  // A drink card can show a cup size's live calories (Large 410) while the table rounds that size differently
+  // (30 fl oz, 420). When the item page lists a size with exactly the card's calories, take the table row for
+  // that cup size if the two agree within the conflict rule. The live page's calories win later (4c3).
+  if (!distinct.length) {
+    const size = (sizesByUrl.get(c.url) ?? []).find(v => v[5] && Number(v[2]) === c.calories);
+    const oz = size && cfg.bundles?.drinkSizes?.[size[5]];
+    const rows = oz ? candidates.filter(p => core(p) && new RegExp(`^${oz}\\s*(fl\\s*)?oz`, "i").test(p.size ?? "") && !isConflict(p.nutrition.calories, c.calories)) : [];
+    const one = rows.filter((p, i) => !rows.slice(0, i).some(q => same(p, q)));
+    if (one.length === 1) { distinct = one; how += `; cup size from the item page (${size[5]} ${size[2]} cal)`; }
+  }
   // Tie-break: several sizes match, and every one is zero calories. Any of them is right.
   const zeroTie = distinct.length > 1 && distinct.every(p => p.nutrition.calories === 0);
   if (zeroTie) item.note = "zero-calorie tie across sizes";
@@ -101,13 +118,30 @@ for (const c of catalog.values()) {
       : `calorie_mismatch: menu says ${c.calories}, panel says ${[...new Set(candidates.map(p => p.nutrition.calories))].join("/")}`);
     item.candidates = candidates.map(p => p.raw); continue;
   }
-  const chosen = distinct[0];
+  let chosen = distinct[0];
+  // Drinks: the card shows whichever cup is on offer at that hour (Happier Hour cards show another size), so the
+  // default cup is the one the item page marks as its default, when the table has that size at that page's calories.
+  const pageDefault = (sizesByUrl.get(c.url) ?? []).find(v => v[5] && v[6]);
+  if (pageDefault && Number(pageDefault[2]) !== chosen.nutrition.calories) {
+    const alt = candidates.filter(p => core(p) && p.base === chosen.base && p.variant === chosen.variant && p.nutrition.calories === Number(pageDefault[2]));
+    if (alt.length && alt.every(p => same(p, alt[0]))) { chosen = alt[0]; how += `; default cup from the item page (${pageDefault[5]})`; }
+  }
   item.level1 = { panel: chosen.raw, matchedBy: how, label: [chosen.variant, chosen.size].filter(Boolean).join(", ") || null, nutrition: chosen.nutrition };
   // L2 = the other published variants and sizes of the same product
   const family = byBase.get(norm(chosen.base)) ?? [];
   item.family = family.filter(p => p !== chosen && core(p) && !same(p, chosen) && (p.variant || p.size));
   item.chosen = chosen;
   if (c.customizable) item.level3 = "held: no ingredient-level nutrition in the evidence";
+}
+
+// ---- 4a. Carried over: an item still on the menu whose live card, page and table all lost its nutrition (Taco Bell
+// shows "0 Cal" and dropped its table row and label). The last official panel stays, listed in config with the
+// date and why; it needs Tef's OK and drops out by itself once Taco Bell publishes numbers again.
+for (const item of items) {
+  const keep = cfg.carriedOver?.[item.name];
+  if (!keep || item.level1 || item.skipped || (known(item.calories) && item.calories > 0)) continue;
+  item.level1 = { panel: `${keep.panel} (carried over from ${keep.capturedAt})`, matchedBy: "carried over: live data shows 0 Cal", nutrition: { ...Object.fromEntries(NUTRIENTS.map(k => [k, null])), ...keep.nutrition } };
+  item.held = [];
 }
 
 // ---- 4b. Backup source: the item's own page. Only used for items that failed above.
@@ -144,6 +178,20 @@ function resolvePart(part, known) {
   if (distinct.length === 1) return { nutrition: distinct[0].nutrition, from: "table: " + distinct[0].raw };
   const page = labelByName.get(tokens(part.name));
   if (page && fda.calories(page.nutritionLabel.unrounded.calories) === want) return { nutrition: fromLabel(page.nutritionLabel.unrounded), from: "item-page label: " + page.name };
+  // A part Taco Bell only publishes together with its side (the table's Birria Dipping Quesadilla row includes its
+  // Red Sauce): the pair's table row minus the side's own label, calories from the part's page. Reviewed in config.
+  const d = cfg.derivedParts?.[part.name];
+  if (d && d.calories === want) {
+    const pair = (byFull.get(norm(d.panel)) ?? []).find(core);
+    const side = labelByName.get(tokens(d.minus))?.nutritionLabel?.unrounded;
+    if (pair && side) {
+      const k = { calories: "calories", totalFat: "fat", satFat: "fat", transFat: "fat", carbs: "gram", protein: "gram", fiber: "gram", sugars: "gram", sodium: "sodium", cholesterol: "cholesterol" };
+      const n = Object.fromEntries(Object.entries(k).map(([f, r]) => [f, Number.isFinite(pair.nutrition[f]) ? fda[r](Math.max(0, pair.nutrition[f] - (side[f] ?? 0))) : null]));
+      return { nutrition: { ...n, calories: want }, from: `derived: table ${pair.raw} minus ${d.minus} label` };
+    }
+  }
+  // Exactly 0 calories, unrounded (Savory Beef Broth 0.0000): nothing in it carries energy, so every macro is 0.
+  if (want === 0 && Number(part.accurateCalories) === 0) return { nutrition: { ...zero }, from: "item page: exactly 0 calories" };
   return null;
 }
 
@@ -157,6 +205,18 @@ for (const item of items) {
   const page = pages.get(item.url);
   if (!page) continue;
   item.itemPage = { retrievedAt: page.retrievedAt, calories: page.calories, productType: page.productType };
+
+  // Rule 0: a drink whose cup sizes each carry a Nutritionix label on the page (new drinks the table doesn't list yet).
+  // The size with the card's calories is the item; the other sizes are its Level 2 sizes.
+  const sized = (page.sizeLabels ?? []).map(s => ({ s, oz: /\((\d+)\s*(?:fl\s*)?oz\)/i.exec(s.label.labelName ?? "")?.[1] ?? cfg.bundles?.drinkSizes?.[s.size], n: fromLabel(s.label.unrounded) }))
+    .filter(x => x.oz && String(x.n.calories) === String(x.s.calories));
+  if (sized.length) {
+    const main = sized.find(x => x.s.isDefault) ?? sized.find(x => x.n.calories === item.calories) ?? sized[0];
+    const entry = (x) => ({ label: `${x.oz} oz`, panel: x.s.label.url, nutrition: x.n });
+    item.level1 = { panel: main.s.label.url, matchedBy: "item-page size labels", label: `${main.oz} oz`, nutrition: main.n };
+    item.family = []; item.sizeLevel2 = sized.filter(x => x !== main).map(entry);
+    item.held = []; continue;
+  }
 
   // Rule 1: the page carries its own nutrition label. Use it.
   if (page.nutritionLabel) {
@@ -218,6 +278,8 @@ for (const item of items) {
   }
 
   // Rule 3: a zero-calorie drink. Zero calories means the macros are zero too.
+  // A parent drink page with cup sizes shows 0 for itself; only trust 0 when the menu card says 0 too.
+  if (page.calories === "0" && known(item.calories) && item.calories > 0) continue;
   if (page.calories === "0" && item.category === "Drinks") {
     item.level1 = { panel: "item page: 0 calories", matchedBy: "zero-calorie drink", nutrition: { ...zero } };
     item.held = []; continue;
@@ -303,6 +365,10 @@ const customize = { items: 0, options: 0, edits: 0, ingredients: new Set(), with
 // nutrition for every ingredient per 100 g and each item's default recipe in grams. An edit's macros are the
 // ingredient's profile scaled to Taco Bell's own unrounded calories for that edit, so calories never move.
 const calc = cfg.evidence.calculator ? read(cfg.evidence.calculator) : null;
+// An ingredient Taco Bell still sells as an add-in but dropped from the calculator (with its item's table row):
+// its last calculator profile, listed in config with the date and why. Ignored once the calculator lists it again.
+for (const [id, m] of Object.entries(cfg.carriedOverIngredients ?? {}))
+  if (calc && !calc.mods[id] && !Object.values(calc.mods).some(x => x.n === m.n)) calc.mods[id] = { n: m.n, v: m.v, q: m.q, u: m.u, w: m.w };
 const calcNorm = (s) => norm(String(s ?? "").replace(/&reg;|&trade;|&amp;/g, ""));
 const calcIngredient = new Map(Object.entries(calc?.mods ?? {}).map(([id, m]) => [calcNorm(m.n), id]));
 const calcItem = new Map(Object.entries(calc?.items ?? {}).map(([id, i]) => [calcNorm(i.n), id]));
@@ -404,7 +470,8 @@ const claimed = new Set(items.filter(i => i.chosen).map(i => i.chosen));
 for (const item of items) {
   item.level2 = (item.family ?? []).filter(p => ![...claimed].some(q => q === p || (same(p, q) && tokens([p.base, p.variant].filter(Boolean).join(" ")) === tokens([q.base, q.variant].filter(Boolean).join(" ")))))
     .map(p => ({ label: [p.variant, p.size].filter(Boolean).join(", "), panel: p.raw, nutrition: p.nutrition }));
-  delete item.family; delete item.chosen;
+  if (item.sizeLevel2) item.level2 = item.sizeLevel2;
+  delete item.family; delete item.chosen; delete item.sizeLevel2;
 }
 
 // ---- 4c3. Drink sizes: the item page lists each size's calories. Live item data beats the table, so when
@@ -632,6 +699,15 @@ if (cfg.app) {
   const baseCode = (c) => String(c ?? "").replace(/Main$/, "");
   const variantsOf = (item) => [{ label: item.level1.label ?? "Regular", n: item.level1.nutrition }, ...item.level2.map(v => ({ label: v.label, n: v.nutrition }))];
   const slotMisses = [];
+  // A bundle part that isn't a menu item in that form (the Birria Dipping Quesadilla without its Red Sauce, the
+  // Savory Beef Broth that comes with it) but whose nutrition resolves: a hidden record the bundle slot points at.
+  const hiddenParts = new Map();
+  function hiddenPart(name, calories, found) {
+    if (!found?.nutrition || completeness(found.nutrition) !== "full") return null;
+    const id = `${cfg.id}-${slug(name)}-part-${calories}`;
+    if (!hiddenParts.has(id)) hiddenParts.set(id, { name, calories, found });
+    return id;
+  }
   // One swap option -> { itemId, variantId?, calories }. The option's own calories must match exactly.
   function optionRef(swap, context) {
     const [code, name, cal, , sizes] = swap;
@@ -642,15 +718,20 @@ if (cfg.app) {
     const exact = Number.isFinite(exactRaw) && Math.abs(exactRaw - want) <= 5 ? Math.round(exactRaw * 100) / 100 : undefined;
     const url = codeToUrl.get(baseCode(code));
     const item = (url && items.find(i => i.url === url && idOf.has(i))) || byItemName.get(tokens(name));
+    const r = () => resolvePart({ name, calories: String(want), accurateCalories: swap[3], quantity: 1 }, resolvedByName());
     if (item) {
       const hit = variantsOf(item).find(v => v.n.calories === want);
       if (hit) return { itemId: idOf.get(item), ...(item.level2.length ? { variantId: variantIdOf(item, hit.label) } : {}), calories: want, exact, name };
+      const part = r() && hiddenPart(name, want, r());
+      if (part) return { itemId: part, calories: want, exact, name };
       slotMisses.push({ context, option: `${sized?.[0] ?? name} (${want} cal)`, why: `no ${item.name} size has ${want} cal` });
       return null;
     }
-    const r = resolvePart({ name, calories: String(want), quantity: 1 }, resolvedByName());
-    const viaTable = r && ref({ name, from: r.from });
+    const found = r();
+    const viaTable = found && ref({ name, from: found.from });
     if (viaTable) return { ...viaTable, calories: want, exact, name };
+    const part = found && hiddenPart(name, want, found);
+    if (part) return { itemId: part, calories: want, exact, name };
     slotMisses.push({ context, option: `${sized?.[0] ?? name} (${want} cal)`, why: "not on the app menu" });
     return null;
   }
@@ -751,7 +832,9 @@ if (cfg.app) {
     const nutrition = { method: item.kind === "bundle" || item.level1.parts ? "calculated" : "published",
       url: fromPage ? "https://www.tacobell.com" + item.url : nut.url, linkedFrom: nut.linkedFrom,
       retrievedAt: fromPage ? item.itemPage?.retrievedAt ?? nut.retrievedAt : nut.retrievedAt,
-      panel: item.kind === "bundle" ? "sum of default contents" : item.level1.panel, matchedBy: item.kind === "bundle" ? "bundle slots" : item.level1.matchedBy };
+      panel: item.kind === "bundle" ? "sum of default contents" : item.level1.panel, matchedBy: item.kind === "bundle" ? "bundle slots" : item.level1.matchedBy,
+      // Carried over from an earlier capture (live data shows 0 Cal): shown with the Estimated note.
+      ...(/^carried over/.test(item.level1?.matchedBy ?? "") ? { estimated: true, note: cfg.carriedOver[item.name].why } : {}) };
     const category = item.category, position = order.indexOf(category);
     const record = { id: itemId, name: item.name, image: "/logo.svg", category, categories: [category], servingType: "single",
       ...(item.kind === "bundle" ? { portionScope: "shareable" } : {}),
@@ -1028,6 +1111,12 @@ if (cfg.app) {
     const linkedIds = new Set(menuItems.filter(m => m.comboConfig || m.comboConfigByVariantId).map(m => m.id));
     for (const m of menuItems) if (!linkedIds.has(m.id) && cfg.mainCategories.includes(m.category) && !m.sourceOnly)
       comboLinks.skipped.push(`${m.name}: no combo on the menu is built on it`);
+  }
+  for (const [itemId, { name, found }] of hiddenParts) {
+    menuItems.push({ id: itemId, name, image: "/logo.svg", category: "Bundles", categories: ["Bundles"], servingType: "single",
+      sourceOnly: true, nutrition: panel(found.nutrition), defaultOrder: menuItems.length,
+      source: source([], { trialKind: "bundle part" }, { method: /^derived/.test(found.from) ? "calculated" : "published", panel: found.from, matchedBy: "bundle part", ...(/^derived/.test(found.from) ? { estimated: true, note: cfg.derivedParts?.[name]?.why } : {}) }) });
+    entries.push({ id: itemId, kind: "item", keys: [`name:bundle-part/${norm(name)}/${found.nutrition.calories}`] });
   }
   // Sides that aren't menu items of their own: hidden records the add-on groups point at.
   for (const [itemId, { addOn }] of extraAddons) {

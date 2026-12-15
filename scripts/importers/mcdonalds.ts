@@ -178,7 +178,7 @@ function servingTypeFor(menuItem: RawMenuItem): ServingType {
   const text = `${menuItem.category} ${menuItem.categories.join(" ")} ${menuItem.name} ${menuItem.productUrl}`.toLowerCase();
   if (menuItem.productUrl.includes("/meal/") || /\bmeal\b/.test(text)) return text.includes("happy meal") ? "kids" : "combo";
   if (/sauce|condiment|packet|honey\b/.test(text)) return "addon";
-  if (/drink|mccafé|coffee|latte|cappuccino|mocha|tea|smoothie|shake|juice|lemonade|coke|sprite|fanta|dr pepper|refresher|energizer/.test(text)) return "drink";
+  if (/drink|mccafé|coffee|latte|cappuccino|mocha|tea|smoothie|shakes?\b|juice|lemonade|coke|sprite|fanta|dr pepper|refresher|energizer/.test(text)) return "drink";
   if (/sweets|treats|dessert|mcflurry|sundae|cone|pie/.test(text)) return "dessert";
   if (/fries|sides/.test(text)) return "side";
   if (/breakfast|biscuit|mcgriddle|mcmuffin|hotcake|burrito|bagel/.test(text)) return "breakfast";
@@ -284,12 +284,24 @@ function reviewedVariants(sizes: Array<[number, string]>, catalogById: Map<numbe
   });
 }
 
-export async function buildMcDonaldsFromCaptures() {
+// The four capture files; defaults are the September capture the app shipped
+// with. The config-driven re-import (scripts/pipeline/trial/mcdonalds-import.ts)
+// passes a newer capture in the same shape.
+export type McDonaldsCaptureSources = { menu: string; itemDetails: string; itemListCatalog: string; metadata: string };
+// Reviewed restaurant facts a re-import adds (data/restaurants/staging/mcdonalds/import.config.json):
+// sizeFamilies groups sizes McDonald's calculator lists without a size relation; dropPromoted removes
+// catalog-only families that have left the menu (seasonal drinks).
+export type McDonaldsReviewedFacts = { sizeFamilies?: Record<string, Array<[number, string]>>; dropPromoted?: number[] };
+const DEFAULT_SOURCES: McDonaldsCaptureSources = { menu: MENU_SOURCE, itemDetails: DETAILS_SOURCE, itemListCatalog: CATALOG_SOURCE, metadata: METADATA_SOURCE };
+
+export async function buildMcDonaldsFromCaptures(sources: McDonaldsCaptureSources = DEFAULT_SOURCES, facts: McDonaldsReviewedFacts = {}) {
+  const reviewedSizeFamilies: Record<number, Array<[number, string]>> = { ...REVIEWED_SIZE_FAMILIES, ...facts.sizeFamilies };
+  const dropPromoted = new Set(facts.dropPromoted ?? []);
   const [menu, details, catalog, metadata] = await Promise.all([
-    readFile(resolve(MENU_SOURCE), "utf8").then((value) => JSON.parse(value) as RawMenu),
-    readFile(resolve(DETAILS_SOURCE), "utf8").then((value) => JSON.parse(value) as RawDetails),
-    readFile(resolve(CATALOG_SOURCE), "utf8").then((value) => JSON.parse(value) as RawCatalog),
-    readFile(resolve(METADATA_SOURCE), "utf8").then((value) => JSON.parse(value) as RawMetadata),
+    readFile(resolve(sources.menu), "utf8").then((value) => JSON.parse(value) as RawMenu),
+    readFile(resolve(sources.itemDetails), "utf8").then((value) => JSON.parse(value) as RawDetails),
+    readFile(resolve(sources.itemListCatalog), "utf8").then((value) => JSON.parse(value) as RawCatalog),
+    readFile(resolve(sources.metadata), "utf8").then((value) => JSON.parse(value) as RawMetadata),
   ]);
 
   const catalogById = new Map<number, JsonObject>();
@@ -373,7 +385,7 @@ export async function buildMcDonaldsFromCaptures() {
     const categories = categoriesForRecord(entry.itemId, familyCategories.get(entry.itemId) ?? entry.categories);
     const components = nutritionResult.componentIds;
     const ownsSizeFamily = (sizeFamilyParentByMenuId.get(entry.itemId) ?? entry.itemId) === entry.itemId;
-    const reviewedSizes = REVIEWED_SIZE_FAMILIES[entry.itemId];
+    const reviewedSizes = reviewedSizeFamilies[entry.itemId];
     const variants = reviewedSizes
       ? reviewedVariants(reviewedSizes, catalogById, entry.imageUrl, categories, itemId(entry.itemId))
       : (ownsSizeFamily ? relatedSizeItems(sourceItem) : [])
@@ -454,7 +466,7 @@ export async function buildMcDonaldsFromCaptures() {
     });
   }
 
-  for (const family of PROMOTED_FAMILIES) {
+  for (const family of PROMOTED_FAMILIES.filter((candidate) => !dropPromoted.has(candidate.parentId))) {
     if (items.some((item) => item.id === itemId(family.parentId))) continue;
     const sourceItem = catalogById.get(family.parentId);
     const nutrition = sourceItem && nutritionFor(sourceItem);
@@ -496,7 +508,7 @@ export async function buildMcDonaldsFromCaptures() {
     items,
     importMetadata: {
       restaurant: "McDonald's",
-      sources: { menu: MENU_SOURCE, itemDetails: DETAILS_SOURCE, itemListCatalog: CATALOG_SOURCE, metadata: METADATA_SOURCE },
+      sources: { ...sources },
       generatedFrom: menu.capturedAt,
       sourceRecordCount: menu.items.length,
       generatedItemCount: items.length,
