@@ -32,7 +32,7 @@ test("Matcha combines its primary category and cross-category tag without select
   assert.ok(selected.some((item) => item.name === "Iced Protein Matcha"));
   assert.ok(selected.some((item) => item.category === "Frappuccino"));
   assert.ok(selected.every((item) => item.category === "Matcha" || item.tags.includes("matcha")));
-  assert.equal(selected.length, 20);
+  assert.equal(selected.length, 22); // Dec 14 menu: +Snowcap Marshmallow Matcha (hot, iced), Iced Sugar Cookie Cream Matcha, -Iced Orange Cream Matcha
   const counts = getMenuResultCounts({ ...context, filters });
   assert.equal(counts.matching, selected.length);
   assert.equal(counts.total, selected.length);
