@@ -44,7 +44,8 @@
    ["Lunch", { "0": "Food", "1": "Lunch" }],
    ["Snacks", { "0": "Food", "1": "Snacks" }]
   ],
-  "byProduct": { "2122257/single": "Snacks" },
+  "byProduct": { "2122257/single": "Snacks", "41446/iced": "Refreshers" },
+  "byProductWhy": "Avocado Spread is listed under every food family it goes with; it is one spread. Sugar Cookie Pink Drink (Dec 2026) is only in The Latest > Trending; it is a Pink Drink, which sits in Refreshers.",
   "servingByProduct": { "2122257/single": "addon" }
  },
  "leaveOut": {
