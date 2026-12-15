@@ -195,6 +195,24 @@
           "items": 137
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T19:11:34.171Z",
+      "restaurants": [
+        {
+          "id": "sweetgreen",
+          "reviewSha256": "3812de96fb31bd95838bdefddc5aba935e98e99372f4b9217721708ea45bfaa3",
+          "menuSha256": "9ad6ca79262d8284aa1c821b07b22fb0e4f65db135fde7d7ab219f9a4fc60a29",
+          "items": 103
+        },
+        {
+          "id": "wendys",
+          "reviewSha256": "8bdd88145657531d28d00d55d731da704b805b1264351006f16020a18a2d7360",
+          "menuSha256": "3b01a6ee388dec3363c1ea2cb4e75f92d41d976dc8cf82e9c23b78426f18da55",
+          "items": 143
+        }
+      ]
     }
   ]
 }
