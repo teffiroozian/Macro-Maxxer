@@ -7,6 +7,7 @@ import { kitButtonClass } from "@/components/native/kit/Button";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import { ContentSheet } from "@/components/native/kit/Sheet";
 import NutritionSheet from "@/components/native/order/NutritionSheet";
+import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import MealItemRow from "@/components/native/saved/MealItemRow";
 import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import { buildCartNutritionTotals } from "@/lib/cart/nutrition";
@@ -16,7 +17,8 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 
 export type MealSheetAction = { label: string; icon: LucideIcon; run: () => void };
-export type MealSheetTarget = { title: string; subtitle?: string; items: CartItem[]; actions?: MealSheetAction[] };
+// logo: the restaurant's, shown left of the title.
+export type MealSheetTarget = { title: string; subtitle?: string; logo?: string; items: CartItem[]; actions?: MealSheetAction[] };
 
 // Tapping a saved meal or recent order opens it right here (Tef, 2026-12-15): totals, each item
 // with its own stepper, Nutrition (label + macro breakdown), and Add to order. Looking is just this sheet; nothing goes
@@ -24,12 +26,13 @@ export type MealSheetTarget = { title: string; subtitle?: string; items: CartIte
 export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; onClose: () => void }) {
   const router = useRouter();
   const { inOrder, addOne, removeOne } = useYoursPageOrder();
-  const { requestAddItems } = useCartAddConfirmation();
+  const { requestAddItems, pendingRepeat, pendingConflict } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();
   const [breakdown, setBreakdown] = useState(false);
   // While the nutrition sheet is on top, a close (Escape, a tap outside) belongs to it alone.
   const covered = useRef(false);
-  useEffect(() => { covered.current = breakdown; }, [breakdown]);
+  const asking = Boolean(pendingRepeat || pendingConflict);
+  useEffect(() => { covered.current = breakdown || asking; }, [breakdown, asking]);
   const close = useCallback(() => { if (!covered.current) onClose(); }, [onClose]);
   const totals = buildCartNutritionTotals(meal.items);
   const count = itemCount(meal.items);
@@ -39,11 +42,11 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
     dismissLastAddedPreview();
     onClose();
     if (restaurantId) slideForward(() => router.push(`/restaurant/${restaurantId}`));
-  });
+  }, meal.title);
 
   return (
     <>
-    <ContentSheet title={meal.title} subtitle={meal.subtitle ?? countLabel(count)} onClose={close} tall={meal.items.length > 3}>
+    <ContentSheet title={meal.title} subtitle={meal.subtitle ?? countLabel(count)} lead={meal.logo ? <span className="flex"><NativeRestaurantLogo src={meal.logo} size={44} /></span> : undefined} onClose={close} tall={meal.items.length > 3}>
       <MacroStack values={{ calories: totals.calories, protein: totals.protein, carbs: totals.carbs, totalFat: totals.totalFat }} size="m" align="left" className="pb-3.5 pt-1" />
       <ul className="flex flex-col gap-2.5">
         {meal.items.map((item) => <MealItemRow key={item.id} card item={item} count={inOrder(item)} onAdd={() => addOne(item)} onRemove={() => removeOne(item)} />)}

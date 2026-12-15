@@ -7,15 +7,26 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import { useCart } from "@/stores/cartStore";
 import { getAllRestaurants } from "@/lib/restaurants";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { FormSheet } from "@/components/native/kit/Sheet";
 import OrderSwitchSheet from "@/components/native/order/OrderSwitchSheet";
 import { itemCount } from "@/lib/native/savedLibrary";
 
 export default function CrossRestaurantCartDialog() {
-  const { pendingConflict, confirmAddAnyway, confirmReplaceCart, cancelPendingAdd } = useCartAddConfirmation();
+  const { pendingConflict, pendingRepeat, confirmRepeat, confirmAddAnyway, confirmReplaceCart, cancelPendingAdd } = useCartAddConfirmation();
   const { items } = useCart();
   const cancelButtonRef = useRef<HTMLButtonElement>(null);
   const restaurants = useMemo(() => getAllRestaurants(), []);
 
+  // Only the app adds whole saved meals, so only it asks about a repeat.
+  if (pendingRepeat) {
+    return (
+      <FormSheet title="Already in your order" onClose={cancelPendingAdd}
+        secondary={{ label: "Cancel", onClick: cancelPendingAdd }}
+        primary={{ label: "Add again", onClick: confirmRepeat }}>
+        <p className="text-base leading-[22px] text-slate-600 dark:text-slate-300">{pendingRepeat.name} is already in your order. Add it a second time?</p>
+      </FormSheet>
+    );
+  }
   if (!pendingConflict) {
     return null;
   }

@@ -13,7 +13,7 @@ export function useOpenSavedMeal(restaurants: RestaurantIndexEntry[]): [(meal: {
   const open = ({ items, name, placedAt, actions }: { items: CartItem[]; name?: string; placedAt?: number; actions?: MealSheetAction[] }) => {
     if (!items.length) return;
     const title = name ?? (placedAt ? `Order from ${formatOrderDate(placedAt)}` : "Your order");
-    setMeal({ title, subtitle: mealMeta(items, restaurants), items, actions });
+    setMeal({ title, subtitle: mealMeta(items, restaurants), logo: restaurants.find((r) => r.id === items[0].restaurantId)?.logo, items, actions });
   };
   return [open, meal ? <MealSheet meal={meal} onClose={() => setMeal(null)} /> : null];
 }

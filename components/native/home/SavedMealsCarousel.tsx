@@ -53,7 +53,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
         const rest = current.filter((item) => !added.some((other) => other.id === item.id));
         return replaced ? restoreOrder(rest, before) : rest;
       }));
-    });
+    }, meal.name);
   };
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
 

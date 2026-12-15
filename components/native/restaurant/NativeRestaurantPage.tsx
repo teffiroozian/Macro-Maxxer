@@ -219,7 +219,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   };
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    requestAddItems(added, confirmAdded);
+    requestAddItems(added, confirmAdded, label);
   };
 
   // iOS only opens the keyboard when focus lands inside the tap itself.

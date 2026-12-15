@@ -119,7 +119,7 @@ export default function NativeSavedPage() {
         if (replaced) before.forEach(addItem);
         dismissLastAddedPreview();
       });
-    });
+    }, label);
   };
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
   const order = overlay ? orders.find((o) => o.id === overlay.id) : undefined;

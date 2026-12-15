@@ -165,7 +165,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const confirmAdded = () => dismissLastAddedPreview();
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    requestAddItems(added, confirmAdded);
+    requestAddItems(added, confirmAdded, label);
   };
   const addBuild = (added: CartItem, done: () => void) => {
     requestAddItems([added], () => {

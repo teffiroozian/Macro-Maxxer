@@ -50,7 +50,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
         const rest = current.filter((item) => !added.some((other) => other.id === item.id));
         return replaced ? restoreOrder(rest, before) : rest;
       }));
-    });
+    }, "This order");
   };
   const add = (order: PastOrder) => addToCart(order, (undo) => say(`${orderPlaceName(order.items, restaurants)} order added`, undo));
   const customize = (order: PastOrder) => addToCart(order, () => router.push("/cart"));
