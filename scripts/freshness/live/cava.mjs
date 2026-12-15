@@ -35,7 +35,7 @@ export async function rows() {
 }
 const norm = s => s.toLowerCase().replace(/[®™*]/g, "").replace(/&/g, "+").replace(/\((\d+) ?oz\)/, "($1 oz)").replace(/\s+/g, " ").trim();
 // App name → guide name, where they differ.
-const ALIAS = { "unsweet tea": "black tea unsweetened", "fountain soda": "maine root soda (fountain)", "greyston blondie": "greyston chocolate chip blondie", "salted chocolate oat cookie": "whisked! salted dark chocolate oat cookie",
+const ALIAS = { "unsweet tea": "black tea unsweetened", "fountain soda": "maine root soda (fountain)", "diet fountain soda": "maine root diet soda (fountain)", "bottled soda": "maine root soda (bottled)", "greyston blondie": "greyston chocolate chip blondie", "salted chocolate oat cookie": "whisked! salted dark chocolate oat cookie",
   "kids apple juice": "honest apple juice", "kids chocolate milk": "chocolate milk", "kids milk": "1% milk", "classic pita chips": "pita chips", "side pita": "whole pita", spinach: "baby spinach",
   "traditional hummus": "hummus", "roasted eggplant dip": "roasted eggplant" };
 const PART = { Greens: "BASES", Grains: "BASES" };
