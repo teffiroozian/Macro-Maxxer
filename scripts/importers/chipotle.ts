@@ -25,11 +25,17 @@ import {
   CHIPOTLE_TACO_TORTILLA_NUTRITION_BY_CONTEXT,
 } from "./chipotle-nutrition-mappings";
 
-const CALCULATOR_MENU_PATH = resolve("data/restaurants/chipotle/raw/calculator-menu.json");
-const MENU_METADATA_PATH = resolve("data/restaurants/chipotle/raw/menu-metadata.json");
-const MENU_METADATA_NUTRITION_PATH = resolve("data/restaurants/chipotle/raw/menu-metadata-nutrition.json");
-const NUTRITION_PATH = resolve("data/restaurants/chipotle/raw/nutrition.json");
-const ONLINE_MEALS_PATH = resolve("data/restaurants/chipotle/raw/online-meals.json");
+// The September capture the app shipped with. The config import engine
+// (scripts/pipeline/trial/chipotle-import.ts) passes another capture folder
+// in the same shape to re-import from a newer capture.
+const DEFAULT_EVIDENCE_DIR = "data/restaurants/chipotle/raw";
+const EVIDENCE_FILES = {
+  calculatorMenu: "calculator-menu.json",
+  menuMetadata: "menu-metadata.json",
+  menuMetadataNutrition: "menu-metadata-nutrition.json",
+  nutrition: "nutrition.json",
+  onlineMeals: "online-meals.json",
+} as const;
 const OUTPUT_PATH = resolve("data/restaurants/chipotle/generated/restaurant.json");
 const UNRESOLVED_PATH = resolve("data/restaurants/chipotle/generated/unresolved.json");
 
@@ -546,13 +552,14 @@ function categoryForIngredientName(name: string): string {
 // Main
 // --------------------------------------------------------------------------
 
-export async function buildChipotleFromCaptures() {
+export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EVIDENCE_DIR) {
+  const sourcePath = (key: keyof typeof EVIDENCE_FILES) => `${evidenceDir.replace(/\/$/, "")}/${EVIDENCE_FILES[key]}`;
   const [calculatorMenu, menuMetadata, liveNutritionFile, nutritionFile, onlineMeals] = await Promise.all([
-    readJson<RawCalculatorMenu>(CALCULATOR_MENU_PATH),
-    readJson<RawMenuMetadata>(MENU_METADATA_PATH),
-    readJson<RawMenuMetadataNutrition>(MENU_METADATA_NUTRITION_PATH),
-    readJson<RawNutritionFile>(NUTRITION_PATH),
-    readJson<RawOnlineMeal[]>(ONLINE_MEALS_PATH),
+    readJson<RawCalculatorMenu>(resolve(sourcePath("calculatorMenu"))),
+    readJson<RawMenuMetadata>(resolve(sourcePath("menuMetadata"))),
+    readJson<RawMenuMetadataNutrition>(resolve(sourcePath("menuMetadataNutrition"))),
+    readJson<RawNutritionFile>(resolve(sourcePath("nutrition"))),
+    readJson<RawOnlineMeal[]>(resolve(sourcePath("onlineMeals"))),
   ]);
 
   const pdfIndex = buildPdfIndex(nutritionFile);
@@ -1264,7 +1271,12 @@ export async function buildChipotleFromCaptures() {
   );
 
   const proteinIngredientIdByContext = new Map<string, string>(); // `${proteinSlug}|${context}` -> ingredient id
-  const CORE_SCALABLE_PROTEINS = new Set(["Chicken", "Steak", "Carnitas", "Beef Barbacoa", "Sofritas"]);
+  // Half/Extra protein portions whose live record has zeroed macros are 0.5x/2x the
+  // protein's trusted Normal panel, but only when Chipotle's own live calories for that
+  // exact portion confirm the ratio and the portion explicitly points at the protein
+  // (pricingReferenceItemId). The rule started with the five core proteins and, since the
+  // Dec 2026 re-import, applies to any protein the live evidence validates the same way
+  // (Smoked Brisket: 360 Normal, live 180 Half / 720 Extra).
 
   function proteinNutrition(
     entree: RawEntree,
@@ -1338,7 +1350,6 @@ export async function buildChipotleFromCaptures() {
         const liveCalories = liveNutritionFile.items[content.itemId]?.nutrition?.tcal;
         const relationshipIsExplicit = standardIds.has(content.pricingReferenceItemId ?? "");
         const coreScaleIsValidated =
-          CORE_SCALABLE_PROTEINS.has(proteinName) &&
           relationshipIsExplicit &&
           nutrition !== undefined &&
           Number.isFinite(liveCalories) &&
@@ -2244,11 +2255,21 @@ export async function buildChipotleFromCaptures() {
           ? [saladSupergreensBaseId]
           : sourceEntree.itemType === "KidsQuesadilla"
             ? [ingredientIdFor("CMG-5401"), ingredientIdFor("CMG-5252")]
-            : [];
+            : sourceEntree.itemType === "Quesadilla"
+              ? [ingredientIdFor("CMG-4026"), ingredientIdFor("CMG-5252")]
+              : [];
     for (const baseId of includedBaseIds) {
       const ingredient = generatedIngredients.find((candidate) => candidate.id === baseId);
       const nutrition = ingredient && effectiveGeneratedIngredientNutrition(ingredient);
-      if (nutrition) addResolved({ id: baseId, entry: baseId, nutrition });
+      // The adult Quesadilla base is 1 adult tortilla + 3 standard cheese
+      // portions (CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE); the builder lists
+      // cheese once and triples it itself, so the entry stays a single id.
+      // First seen Dec 2026: Smoked Brisket Fajita Quesadilla (Chipotle: 1140 cal).
+      const multiplier =
+        sourceEntree.itemType === "Quesadilla" && baseId === ingredientIdFor("CMG-5252")
+          ? CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePortionCount
+          : 1;
+      if (nutrition) addResolved({ id: baseId, entry: baseId, nutrition: scaleNutrition(nutrition, multiplier) });
     }
 
     const rawComponents = [
@@ -2396,11 +2417,11 @@ export async function buildChipotleFromCaptures() {
       restaurant: "Chipotle",
       restaurantId,
       sources: {
-        calculatorMenu: "data/restaurants/chipotle/raw/calculator-menu.json",
-        menuMetadata: "data/restaurants/chipotle/raw/menu-metadata.json",
-        menuMetadataNutrition: "data/restaurants/chipotle/raw/menu-metadata-nutrition.json",
-        nutrition: "data/restaurants/chipotle/raw/nutrition.json",
-        onlineMeals: "data/restaurants/chipotle/raw/online-meals.json",
+        calculatorMenu: sourcePath("calculatorMenu"),
+        menuMetadata: sourcePath("menuMetadata"),
+        menuMetadataNutrition: sourcePath("menuMetadataNutrition"),
+        nutrition: sourcePath("nutrition"),
+        onlineMeals: sourcePath("onlineMeals"),
       },
       note:
         "menu-rules.json was deliberately not read by this importer: source-analysis.md §4 confirms calculator-menu.json already carries identical build-rule fields (maxContents, contentGroups, defaultContent, etc.) for every id in its own restaurant-scoped universe, and menu-rules.json/menu-metadata.json are template/national-catalog sources that must never expand restaurant-469 availability beyond calculator-menu.json (import-decisions.md §1).",

@@ -3,6 +3,13 @@ import { dirname, resolve } from "node:path";
 
 import lz4 from "lz4js";
 
+// --out <dir> writes this capture somewhere else (the config import engine's
+// staging evidence folder); the default is the September capture folder.
+const OUT_DIR = (() => {
+  const i = process.argv.indexOf("--out");
+  return (i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : "data/restaurants/chipotle/raw").replace(/\/$/, "");
+})();
+
 const RESTAURANT = "Chipotle";
 const RESTAURANT_ID = "469";
 const CHANNEL_ID = "web";
@@ -22,24 +29,12 @@ const MENU_METADATA_URL =
 const MENU_METADATA_NUTRITION_URL =
   "https://services.chipotle.com/menu-metadata/v1/menu-metadata/nutrition?channel=web&region=US";
 
-const CALCULATOR_MENU_OUTPUT_PATH = resolve(
-  "data/restaurants/chipotle/raw/calculator-menu.json",
-);
-const CALCULATOR_MENU_SOURCE_PATH = resolve(
-  "data/restaurants/chipotle/raw/calculator-menu-source.json",
-);
-const MENU_METADATA_OUTPUT_PATH = resolve(
-  "data/restaurants/chipotle/raw/menu-metadata.json",
-);
-const MENU_METADATA_SOURCE_PATH = resolve(
-  "data/restaurants/chipotle/raw/menu-metadata-source.json",
-);
-const MENU_METADATA_NUTRITION_OUTPUT_PATH = resolve(
-  "data/restaurants/chipotle/raw/menu-metadata-nutrition.json",
-);
-const MENU_METADATA_NUTRITION_SOURCE_PATH = resolve(
-  "data/restaurants/chipotle/raw/menu-metadata-nutrition-source.json",
-);
+const CALCULATOR_MENU_OUTPUT_PATH = resolve(`${OUT_DIR}/calculator-menu.json`);
+const CALCULATOR_MENU_SOURCE_PATH = resolve(`${OUT_DIR}/calculator-menu-source.json`);
+const MENU_METADATA_OUTPUT_PATH = resolve(`${OUT_DIR}/menu-metadata.json`);
+const MENU_METADATA_SOURCE_PATH = resolve(`${OUT_DIR}/menu-metadata-source.json`);
+const MENU_METADATA_NUTRITION_OUTPUT_PATH = resolve(`${OUT_DIR}/menu-metadata-nutrition.json`);
+const MENU_METADATA_NUTRITION_SOURCE_PATH = resolve(`${OUT_DIR}/menu-metadata-nutrition-source.json`);
 
 // Chipotle's Azure API Management gateway requires a subscription key on
 // services.chipotle.com calls. The nutrition-calculator page embeds the
@@ -364,8 +359,8 @@ async function main(): Promise<void> {
     `Decompression size check: reported=${compressedResponse.decompressedMenuSize}, actual=${bytesWritten}, match=${bytesWritten === compressedResponse.decompressedMenuSize}.`,
   );
   console.log("Record counts:", recordCounts);
-  console.log("Saved to data/restaurants/chipotle/raw/calculator-menu.json");
-  console.log("Saved to data/restaurants/chipotle/raw/calculator-menu-source.json");
+  console.log(`Saved to ${OUT_DIR}/calculator-menu.json`);
+  console.log(`Saved to ${OUT_DIR}/calculator-menu-source.json`);
 
   // Fetch and save the companion menu-metadata endpoint as its own,
   // untouched raw source (not merged into calculator-menu.json).
@@ -406,8 +401,8 @@ async function main(): Promise<void> {
   console.log(
     `Collected Chipotle menu-metadata (${menuMetadataMetadata.itemCount} items, ${menuMetadataMetadata.groupCount} groups).`,
   );
-  console.log("Saved to data/restaurants/chipotle/raw/menu-metadata.json");
-  console.log("Saved to data/restaurants/chipotle/raw/menu-metadata-source.json");
+  console.log(`Saved to ${OUT_DIR}/menu-metadata.json`);
+  console.log(`Saved to ${OUT_DIR}/menu-metadata-source.json`);
 
   // The calculator's full-nutrition companion uses the same item-id
   // namespace and response envelope as menu-metadata, but includes detailed
@@ -460,10 +455,8 @@ async function main(): Promise<void> {
   console.log(
     `Collected Chipotle full menu-metadata nutrition (${nutritionMetadataSource.itemCount} items, ${nutritionMetadataSource.groupCount} groups).`,
   );
-  console.log("Saved to data/restaurants/chipotle/raw/menu-metadata-nutrition.json");
-  console.log(
-    "Saved to data/restaurants/chipotle/raw/menu-metadata-nutrition-source.json",
-  );
+  console.log(`Saved to ${OUT_DIR}/menu-metadata-nutrition.json`);
+  console.log(`Saved to ${OUT_DIR}/menu-metadata-nutrition-source.json`);
 }
 
 main().catch((error: unknown) => {

@@ -2,16 +2,30 @@ import { normalizePortionCell, type PortionCell } from "../lib/chipotle-portion"
 import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
+// --out <dir> writes this capture somewhere else (the config import engine's
+// staging evidence folder); the default is the September capture folder.
+const OUT_DIR = (() => {
+  const i = process.argv.indexOf("--out");
+  return (i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : "data/restaurants/chipotle/raw").replace(/\/$/, "");
+})();
+
 // pdfjs-dist ships without types for the legacy Node build's default export
 // shape, so we import it dynamically and treat its surface as unknown.
 type PdfJsModule = typeof import("pdfjs-dist/legacy/build/pdf.mjs");
 
 const RESTAURANT = "Chipotle";
-const SOURCE_URL =
-  "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf";
-const PDF_PATH = resolve("data/restaurants/chipotle/raw/nutrition-paper-menu.pdf");
-const OUTPUT_PATH = resolve("data/restaurants/chipotle/raw/nutrition.json");
-const SOURCE_METADATA_PATH = resolve("data/restaurants/chipotle/raw/nutrition-source.json");
+// --pdf-url names the current paper-menu PDF when Chipotle posts a newer one;
+// the capture (scripts/pipeline/trial/capture-chipotle.mjs) downloads it to
+// <out>/nutrition-paper-menu.pdf before this runs.
+const SOURCE_URL = (() => {
+  const i = process.argv.indexOf("--pdf-url");
+  return i >= 0 && process.argv[i + 1]
+    ? process.argv[i + 1]
+    : "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf";
+})();
+const PDF_PATH = resolve(`${OUT_DIR}/nutrition-paper-menu.pdf`);
+const OUTPUT_PATH = resolve(`${OUT_DIR}/nutrition.json`);
+const SOURCE_METADATA_PATH = resolve(`${OUT_DIR}/nutrition-source.json`);
 
 // Nutrition table pages only. Page 1 is the descriptive front-of-menu page
 // (calorie call-outs mixed into marketing copy) and does not carry the full
@@ -451,8 +465,8 @@ async function main(): Promise<void> {
     restaurant: RESTAURANT,
     sourceType: "official-nutrition-pdf",
     source: SOURCE_URL,
-    localPdfPath: "data/restaurants/chipotle/raw/nutrition-paper-menu.pdf",
-    generatedJsonPath: "data/restaurants/chipotle/raw/nutrition.json",
+    localPdfPath: `${OUT_DIR}/nutrition-paper-menu.pdf`,
+    generatedJsonPath: `${OUT_DIR}/nutrition.json`,
     pdfFilename: "US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
     retrieved: getLocalDate(),
     pageCount: doc.numPages,
@@ -505,8 +519,8 @@ async function main(): Promise<void> {
       `WARNING: ${uncleanValues.length} value cell(s) had non-clean source text (see nutrition-source.json limitations.uncleanValues).`,
     );
   }
-  console.log("Saved to data/restaurants/chipotle/raw/nutrition.json");
-  console.log("Saved to data/restaurants/chipotle/raw/nutrition-source.json");
+  console.log(`Saved to ${OUT_DIR}/nutrition.json`);
+  console.log(`Saved to ${OUT_DIR}/nutrition-source.json`);
 }
 
 main().catch((error: unknown) => {

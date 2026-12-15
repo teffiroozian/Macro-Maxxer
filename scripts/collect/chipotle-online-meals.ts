@@ -1,6 +1,13 @@
 import { mkdir, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
+// --out <dir> writes this capture somewhere else (the config import engine's
+// staging evidence folder); the default is the September capture folder.
+const OUT_DIR = (() => {
+  const i = process.argv.indexOf("--out");
+  return (i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : "data/restaurants/chipotle/raw").replace(/\/$/, "");
+})();
+
 const RESTAURANT = "Chipotle";
 const RESTAURANT_ID = "469";
 const CHANNEL_ID = "web";
@@ -12,10 +19,8 @@ const ONLINE_MEALS_URL = new URL(
   SERVICES_BASE_URL,
 ).toString();
 
-const ONLINE_MEALS_OUTPUT_PATH = resolve("data/restaurants/chipotle/raw/online-meals.json");
-const ONLINE_MEALS_SOURCE_PATH = resolve(
-  "data/restaurants/chipotle/raw/online-meals-source.json",
-);
+const ONLINE_MEALS_OUTPUT_PATH = resolve(`${OUT_DIR}/online-meals.json`);
+const ONLINE_MEALS_SOURCE_PATH = resolve(`${OUT_DIR}/online-meals-source.json`);
 
 // Chipotle's Azure API Management gateway requires a subscription key on
 // services.chipotle.com calls. The nutrition-calculator page embeds the
@@ -248,8 +253,8 @@ async function main(): Promise<void> {
   );
   console.log("Meal counts by type:", mealTypeCounts);
   console.log(`Distinct CMG item IDs referenced: ${cmgItemIds.size}`);
-  console.log("Saved to data/restaurants/chipotle/raw/online-meals.json");
-  console.log("Saved to data/restaurants/chipotle/raw/online-meals-source.json");
+  console.log(`Saved to ${OUT_DIR}/online-meals.json`);
+  console.log(`Saved to ${OUT_DIR}/online-meals-source.json`);
 }
 
 main().catch((error: unknown) => {

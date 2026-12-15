@@ -1,0 +1,33 @@
+{
+  "id": "chipotle",
+  "name": "Chipotle",
+  "evidence": {
+    "dir": "data/restaurants/staging/chipotle/evidence",
+    "previous": {
+      "dir": "data/restaurants/chipotle/raw",
+      "generated": "data/restaurants/chipotle/generated/restaurant.json"
+    },
+    "capture": "node scripts/pipeline/trial/capture-chipotle.mjs --out data/restaurants/staging/chipotle/evidence"
+  },
+  "brand": {
+    "logo": {
+      "sourceUrl": "https://www.chipotle.com/",
+      "sourceLocator": "Chipotle logo, already in the app as public/restaurants/chipotle/brand/",
+      "retrievedAt": "2026-09-14"
+    },
+    "coverColor": {
+      "hex": "#5E1224",
+      "source": "Chipotle maroon, already used for Chipotle in the app (lib/native/brandColors.ts)"
+    }
+  },
+  "app": {
+    "brand": "Chipotle",
+    "nutritionPage": "https://www.chipotle.com/nutrition-calculator",
+    "appFile": "data/restaurants/chipotle/generated/restaurant.json",
+    "note": "The app reads Chipotle from data/restaurants/chipotle/generated/restaurant.json through lib/restaurantBuilders/chipotle/generatedRuntimeAdapter.ts; the builder, cart lookup, saved-meal compatibility and presentation code all import that file directly. A re-import updates that one file in the app, so every Chipotle path stays on the same data."
+  },
+  "sourceRule": "Everything comes from chipotle.com: the nutrition calculator's online menu (services.chipotle.com onlinemenu, restaurant 469) for what is on the menu and how bowls/burritos/tacos are built, menu-metadata (live per-item calories and full panels), the online lifestyle meals, and the current US nutrition paper-menu PDF as the fallback panel source.",
+  "ids": "Item and ingredient ids are chipotle-cmg-<Chipotle CMG item number>, build containers keep their fixed ids (chipotle-burrito, chipotle-bowl, ...) and lifestyle meals chipotle-meal-<Chipotle meal id>, so saved meals and builds keep working across re-imports.",
+  "reader": "Chipotle moved onto the config engine by reading its captures with the Chipotle reader that produced the app's data (scripts/importers/chipotle.ts, buildChipotleFromCaptures(evidenceDir)). On the September capture it reproduces the committed generated dataset byte for byte, so every difference in review.md is a change on chipotle.com.",
+  "customizations": "Chipotle's builder is the general build-your-own system: bases (burrito, bowl, salad, quesadilla, tacos, kids), proteins per context, rice, beans, toppings and portions (light/extra/double) all come from the calculator menu's content groups, re-read on every capture."
+}

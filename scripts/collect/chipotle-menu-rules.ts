@@ -1,6 +1,13 @@
 import { mkdir, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
+// --out <dir> writes this capture somewhere else (the config import engine's
+// staging evidence folder); the default is the September capture folder.
+const OUT_DIR = (() => {
+  const i = process.argv.indexOf("--out");
+  return (i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : "data/restaurants/chipotle/raw").replace(/\/$/, "");
+})();
+
 const RESTAURANT = "Chipotle";
 const COUNTRY = "US";
 
@@ -11,10 +18,8 @@ const MENU_RULES_URL = new URL(
   SERVICES_BASE_URL,
 ).toString();
 
-const MENU_RULES_OUTPUT_PATH = resolve("data/restaurants/chipotle/raw/menu-rules.json");
-const MENU_RULES_SOURCE_PATH = resolve(
-  "data/restaurants/chipotle/raw/menu-rules-source.json",
-);
+const MENU_RULES_OUTPUT_PATH = resolve(`${OUT_DIR}/menu-rules.json`);
+const MENU_RULES_SOURCE_PATH = resolve(`${OUT_DIR}/menu-rules-source.json`);
 
 // Chipotle's Azure API Management gateway requires a subscription key on
 // services.chipotle.com calls. The nutrition-calculator page embeds the
@@ -245,8 +250,8 @@ async function main(): Promise<void> {
       `WARNING: sample item is missing expected rule field(s): ${missingRuleFieldsOnSample.join(", ")}`,
     );
   }
-  console.log("Saved to data/restaurants/chipotle/raw/menu-rules.json");
-  console.log("Saved to data/restaurants/chipotle/raw/menu-rules-source.json");
+  console.log(`Saved to ${OUT_DIR}/menu-rules.json`);
+  console.log(`Saved to ${OUT_DIR}/menu-rules-source.json`);
 }
 
 main().catch((error: unknown) => {
