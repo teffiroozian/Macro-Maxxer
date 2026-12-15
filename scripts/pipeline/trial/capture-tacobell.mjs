@@ -40,7 +40,13 @@ async function get(url, { tries = 3 } = {}) {
   }
 }
 const html = async (url) => (await get(url)).text();
-const nextData = (h) => { const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(h); return m ? JSON.parse(m[1]) : null; };
+// Taco Bell's page data carries some names HTML-encoded ("Taco &amp; Burrito"); the menu shows them decoded.
+const entities = (s) => typeof s !== "string" ? s : s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&reg;/g, "®").replace(/&trade;/g, "™").replace(/&amp;/g, "&");
+const decodeNames = (v) => Array.isArray(v) ? v.map(decodeNames) : v && typeof v === "object"
+  ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === "name" ? entities(x) : decodeNames(x)])) : v;
+const nextData = (h) => { const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(h); return m ? decodeNames(JSON.parse(m[1])) : null; };
 const product = async (path) => nextData(await html(`${ORIGIN}${path}${Q}`))?.props?.pageProps?.product ?? null;
 
 // ---- Catalog: every menu category page (merch left out). Keep the server-rendered product-list section.
@@ -127,8 +133,14 @@ for (const href of cats.keys()) {
     return { quantity, code: d.code ?? null, name: d.name ?? null, calories: d.calories ?? null, accurateCalories: d.accurateCalorie ?? null,
       choice: g.drinkSwap ? "drink" : null, size: g.drinkSwap ? d.drinkSize ?? null : null, minimum: g.minimumQuantity, swapOptions: (g.swapList ?? []).length }; });
   const ownLabel = !groups.length && p.nutritionIXID ? await label(p.nutritionIXID).catch(e => (console.log(`! label ${href}: ${e.message}`), null)) : null;
+  // Cup sizes: each size has its own Nutritionix label on the page (drinks the table doesn't list yet).
+  const sizeLabels = [];
+  for (const v of p.customizationOptions?.variantOptions ?? []) if (v.drinkSize && v.nutritionInfo?.url) {
+    const l = await label(v.nutritionInfo.url).catch(() => null);
+    if (l) sizeLabels.push({ size: v.drinkSize, code: v.code, name: v.name, calories: v.calories, label: l });
+  }
   itemPages.push({ url: href, name: p.name, code: p.code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
-    retrievedAt: at, nutritionLabel: ownLabel, parts });
+    retrievedAt: at, nutritionLabel: ownLabel, ...(sizeLabels.length ? { sizeLabels } : {}), parts });
   if (groups.length && (p.productType === "PartyPack" || /\bkit\b/i.test(p.name)))
     bundlePages.push({ url: href, name: p.name, code: p.code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
       retrievedAt: at, description: p.description ?? null, slots: merged(groups).map(({ g, quantity }) => { const d = groupDefault(g) ?? {};

@@ -174,6 +174,18 @@ for (const item of items) {
   if (!page) continue;
   item.itemPage = { retrievedAt: page.retrievedAt, calories: page.calories, productType: page.productType };
 
+  // Rule 0: a drink whose cup sizes each carry a Nutritionix label on the page (new drinks the table doesn't list yet).
+  // The size with the card's calories is the item; the other sizes are its Level 2 sizes.
+  const sized = (page.sizeLabels ?? []).map(s => ({ s, oz: cfg.bundles?.drinkSizes?.[s.size], n: fromLabel(s.label.unrounded) }))
+    .filter(x => x.oz && String(x.n.calories) === String(x.s.calories));
+  if (sized.length) {
+    const main = sized.find(x => x.n.calories === item.calories) ?? sized[0];
+    const entry = (x) => ({ label: `${x.oz} oz`, panel: x.s.label.url, nutrition: x.n });
+    item.level1 = { panel: main.s.label.url, matchedBy: "item-page size labels", label: `${main.oz} oz`, nutrition: main.n };
+    item.family = []; item.sizeLevel2 = sized.filter(x => x !== main).map(entry);
+    item.held = []; continue;
+  }
+
   // Rule 1: the page carries its own nutrition label. Use it.
   if (page.nutritionLabel) {
     const n = fromLabel(page.nutritionLabel.unrounded);
@@ -422,7 +434,8 @@ const claimed = new Set(items.filter(i => i.chosen).map(i => i.chosen));
 for (const item of items) {
   item.level2 = (item.family ?? []).filter(p => ![...claimed].some(q => q === p || (same(p, q) && tokens([p.base, p.variant].filter(Boolean).join(" ")) === tokens([q.base, q.variant].filter(Boolean).join(" ")))))
     .map(p => ({ label: [p.variant, p.size].filter(Boolean).join(", "), panel: p.raw, nutrition: p.nutrition }));
-  delete item.family; delete item.chosen;
+  if (item.sizeLevel2) item.level2 = item.sizeLevel2;
+  delete item.family; delete item.chosen; delete item.sizeLevel2;
 }
 
 // ---- 4c3. Drink sizes: the item page lists each size's calories. Live item data beats the table, so when
