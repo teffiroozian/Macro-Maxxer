@@ -2,6 +2,7 @@
 # Weekly menu check, run by the LaunchAgent com.macromaxxer.menu-check (Mondays 08:00).
 # Runs npm run freshness:menu in this worktree, logs to data/freshness/weekly.log, shows a macOS notification with
 # the summary plus how many items the app is behind (vs-app.mjs), and opens the report only when something changed.
+# On the month's first run it then runs npm run freshness:nutrition (about an hour) and shows a second notification.
 # It never commits, pushes or publishes, and does not touch any dev server. Turn off: launchctl bootout gui/$(id -u)/com.macromaxxer.menu-check
 set -u
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
@@ -28,4 +29,18 @@ TEXT="$TEXT. ${${BEHIND:-App comparison failed, see weekly.log}//\"/\'}"
 echo "summary: $TEXT" >> "$LOG"
 osascript -e "display notification \"$TEXT\" with title \"Macro Maxxer menu check\""
 [[ "${SUMMARY[2]}" == "changed" ]] && open "$REPORT"
+
+# Monthly: live calories and macros against the app. Once per calendar month: the first Monday, or the next run if the
+# Mac was off then. MM_NUTRITION=1 forces it, MM_NUTRITION=0 skips it. caffeinate keeps the Mac awake until it is done.
+LAST="$(node -p 'JSON.parse(fs.readFileSync("data/freshness/nutrition-last.json")).finishedAt.slice(0,7)' 2>/dev/null)"
+if [[ "${MM_NUTRITION:-}" == 1 || ( "${MM_NUTRITION:-}" != 0 && "$LAST" != "$(date -u +%Y-%m)" ) ]]; then
+  echo "=== $(date '+%Y-%m-%d %H:%M:%S') monthly nutrition check" >> "$LOG"
+  if caffeinate -i npm run -s freshness:nutrition >> "$LOG" 2>&1; then
+    NUTRITION="$(node -p 'JSON.parse(fs.readFileSync("data/freshness/nutrition-last.json")).summary')"
+    osascript -e "display notification \"${NUTRITION//\"/\'}\" with title \"Macro Maxxer calorie check\""
+    [[ "$NUTRITION" == "Calories: no differences" ]] || open "$(ls -t data/freshness/reports/nutrition-*.md | head -1)"
+  else
+    osascript -e 'display notification "The monthly calorie check stopped; see data/freshness/weekly.log" with title "Macro Maxxer calorie check"'
+  fi
+fi
 exit 0

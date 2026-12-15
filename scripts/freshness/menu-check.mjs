@@ -123,17 +123,23 @@ async function main() {
   await mkdir(join(OUT, "reports"), { recursive: true });
   const sourcesPath = join(OUT, "sources.json");
   const registry = await readJson(sourcesPath, { restaurants: {} });
-  const lines = [];
+  const lines = new Map();
+  // A refusal (captcha, 403) is final. A timeout, a 5xx or an empty page is tried once more at the end of the run.
+  const passing = snap => snap.status !== "ok" && !/captcha|human check|block page|Access Denied|HTTP 4\d\d/i.test(snap.reason ?? "");
+  const queue = [...ids], retry = new Set();
 
-  for (const id of ids) {
+  for (let i = 0; i < queue.length; i++) {
+    const id = queue[i];
+    if (i === ids.length) { console.log(`retrying ${retry.size} in a minute`); await new Promise(r => setTimeout(r, 60000)); }
     const src = sources.get(id);
     const snapPath = join(OUT, "snapshots", `${id}.json`);
     const prev = await readJson(snapPath, null);
     process.stdout.write(`${id.padEnd(18)} `);
     const snap = await checkRestaurant(src, prev);
+    if (passing(snap) && !retry.has(id)) { retry.add(id); queue.push(id); console.log(`${snap.status}: ${snap.reason}; will retry`); continue; }
     const line = reportLine(src, snap, prev);
     console.log(`${snap.status.padEnd(7)} ${String(snap.items.length).padStart(4)} items  ${snap.pdfs.length} pdf  ${snap.seconds}s${snap.reason ? `  ${snap.reason}` : ""}`);
-    lines.push(line);
+    lines.set(id, line);
     // Keep a blocked restaurant's old list and its last good check time.
     if (snap.status !== "ok" && prev) snap.lastOkAt = prev.status === "ok" ? prev.checkedAt : prev.lastOkAt ?? null;
     await writeFile(snapPath, JSON.stringify(snap, null, 2) + "\n");
@@ -148,6 +154,7 @@ async function main() {
     };
   }
 
+  const reportLines = ids.map(id => lines.get(id)).join("\n");
   const ordered = Object.fromEntries(ORDER.filter(id => registry.restaurants[id]).map(id => [id, registry.restaurants[id]]));
   await writeFile(sourcesPath, JSON.stringify({ about: "Where the weekly menu check (npm run freshness:menu) reads each restaurant's current item list, and its nutrition PDFs. Written by scripts/freshness/menu-check.mjs.", restaurants: ordered }, null, 2) + "\n");
 
@@ -159,9 +166,9 @@ async function main() {
     // A partial rerun replaces those restaurants' lines in today's report.
     const keep = existing.split("\n").filter(l => !ids.some(id => l.includes(`(${id}, `)));
     existing = keep.join("\n").replace(/\n+$/, "\n");
-    await writeFile(reportPath, existing + lines.join("\n") + "\n");
+    await writeFile(reportPath, existing + reportLines + "\n");
   } else {
-    await writeFile(reportPath, header + lines.join("\n") + "\n");
+    await writeFile(reportPath, header + reportLines + "\n");
   }
   console.log(`\n${ids.length} restaurants in ${secs}s. Report: ${reportPath}`);
   if (args.includes("--vs-app")) {

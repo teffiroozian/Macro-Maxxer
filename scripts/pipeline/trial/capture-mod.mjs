@@ -4,10 +4,10 @@
 //   evidence/ordering-<store>.json  orders.modpizza.com/store/<id>: the store's menu tree from __NEXT_DATA__,
 //                                   trimmed to names, calories, defaults and selection rules
 // Plain HTTP works for all three. Publishes nothing.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
-const stores = process.argv.slice(2).length ? process.argv.slice(2) : ["4080", "4168"];
+const stores = process.argv.slice(2).some((a) => /^\d+$/.test(a)) ? process.argv.slice(2).filter((a) => /^\d+$/.test(a)) : ["4080", "4168"];
 const dir = resolve("data/restaurants/staging/mod/evidence");
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36";
 const get = async (url) => { const r = await fetch(url, { headers: { "user-agent": UA } }); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.text(); };
@@ -77,10 +77,13 @@ writeFileSync(resolve(dir, "fresh-nutrition.json"), JSON.stringify({ url: FRESH_
 // The last full nutrition table MOD published (the live page went calories-only in August 2026).
 const ARCHIVE_TS = "20260613183754";
 const ARCHIVE_URL = `https://web.archive.org/web/${ARCHIVE_TS}id_/https://modpizza.com/nutrition/`;
+// A fixed copy, so a saved one is kept (--archive reads it again): the Internet Archive rate-limits repeat visits.
+if (process.argv.includes("--archive") || !existsSync(resolve(dir, "nutrition-2025.json"))) {
 const archived = await get(ARCHIVE_URL);
 const archUpdated = /Updated ([A-Z][a-z]+ \d+, \d{4})/.exec(text(archived))?.[1] ?? null;
 writeFileSync(resolve(dir, "nutrition-2025.json"), JSON.stringify({ url: "https://modpizza.com/nutrition/", archiveUrl: ARCHIVE_URL, archivedAt: ARCHIVE_TS, retrievedAt,
   updated: archUpdated, sections: readArchived(archived) }, null, 1) + "\n");
+}
 
 // Ordering menu: keep what the import reads, drop prices, images and ids it doesn't need.
 for (const store of stores) {

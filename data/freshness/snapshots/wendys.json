@@ -1,7 +1,7 @@
 {
   "id": "wendys",
   "name": "Wendy's",
-  "checkedAt": "2026-12-15T19:47:26.797Z",
+  "checkedAt": "2026-12-15T21:39:47.122Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -153,5 +153,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 28
+  "seconds": 24.6
 }

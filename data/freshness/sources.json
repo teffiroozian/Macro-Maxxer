@@ -21,14 +21,14 @@
       "status": "ok",
       "reason": null,
       "itemCount": 21,
-      "lastCheckedAt": "2026-12-15T19:47:22.773Z"
+      "lastCheckedAt": "2026-12-15T21:39:42.562Z"
     },
     "cava": {
       "name": "CAVA",
       "menu": {
-        "url": "https://cava.com/menu",
-        "method": "fetch",
-        "how": "cava.com/menu item names; currently refused (Cloudflare human check on all of cava.com)"
+        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+        "method": "pdf",
+        "how": "row names in the nutrition guide PDF, sizes dropped (cava.com/menu itself refuses: Cloudflare human check)"
       },
       "pdfs": [
         {
@@ -36,10 +36,10 @@
           "linkedFrom": null
         }
       ],
-      "status": "blocked",
-      "reason": "HTTP 403: Cloudflare human check",
-      "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T19:47:26.162Z"
+      "status": "ok",
+      "reason": null,
+      "itemCount": 93,
+      "lastCheckedAt": "2026-12-15T21:39:45.971Z"
     },
     "wendys": {
       "name": "Wendy's",
@@ -52,7 +52,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 145,
-      "lastCheckedAt": "2026-12-15T19:47:26.797Z"
+      "lastCheckedAt": "2026-12-15T21:39:47.122Z"
     },
     "tacobell": {
       "name": "Taco Bell",
@@ -64,8 +64,8 @@
       "pdfs": [],
       "status": "ok",
       "reason": null,
-      "itemCount": 154,
-      "lastCheckedAt": "2026-12-15T19:47:54.792Z"
+      "itemCount": 152,
+      "lastCheckedAt": "2026-12-15T21:40:11.711Z"
     },
     "bk": {
       "name": "Burger King",
@@ -83,14 +83,14 @@
       "status": "ok",
       "reason": null,
       "itemCount": 167,
-      "lastCheckedAt": "2026-12-15T19:48:18.030Z"
+      "lastCheckedAt": "2026-12-15T21:40:34.740Z"
     },
     "canes": {
       "name": "Raising Cane's",
       "menu": {
-        "url": "https://www.raisingcanes.com/menu/",
-        "method": "fetch",
-        "how": "raisingcanes.com/menu item names; currently refused (Cloudflare block page, HTTP 403, for plain fetch and headless Chrome)"
+        "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+        "method": "pdf",
+        "how": "row names in the nutrition PDF (raisingcanes.com itself refuses: Cloudflare block page, HTTP 403)"
       },
       "pdfs": [
         {
@@ -98,10 +98,10 @@
           "linkedFrom": "https://www.raisingcanes.com/allergens/"
         }
       ],
-      "status": "blocked",
-      "reason": "HTTP 403: Cloudflare block page",
-      "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T19:48:18.967Z"
+      "status": "ok",
+      "reason": null,
+      "itemCount": 56,
+      "lastCheckedAt": "2026-12-15T21:40:35.240Z"
     },
     "fiveguys": {
       "name": "Five Guys",
@@ -119,7 +119,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 48,
-      "lastCheckedAt": "2026-12-15T19:48:20.219Z"
+      "lastCheckedAt": "2026-12-15T21:40:36.709Z"
     },
     "dominos": {
       "name": "Domino's",
@@ -138,7 +138,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 66,
-      "lastCheckedAt": "2026-12-15T19:48:30.263Z"
+      "lastCheckedAt": "2026-12-15T21:40:46.673Z"
     },
     "panda-express": {
       "name": "Panda Express",
@@ -151,7 +151,7 @@
       "status": "blocked",
       "reason": "HTTP 403: DataDome captcha",
       "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T19:48:33.279Z"
+      "lastCheckedAt": "2026-12-15T21:40:49.440Z"
     },
     "subway": {
       "name": "Subway",
@@ -170,7 +170,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 75,
-      "lastCheckedAt": "2026-12-15T19:48:33.600Z"
+      "lastCheckedAt": "2026-12-15T21:40:49.664Z"
     },
     "habit": {
       "name": "The Habit Burger Grill",
@@ -183,7 +183,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 128,
-      "lastCheckedAt": "2026-12-15T19:48:37.078Z"
+      "lastCheckedAt": "2026-12-15T21:40:50.944Z"
     },
     "mod": {
       "name": "MOD Pizza",
@@ -196,7 +196,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 43,
-      "lastCheckedAt": "2026-12-15T19:48:38.426Z"
+      "lastCheckedAt": "2026-12-15T21:40:52.270Z"
     },
     "panera": {
       "name": "Panera Bread",
@@ -214,7 +214,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 245,
-      "lastCheckedAt": "2026-12-15T19:48:38.861Z"
+      "lastCheckedAt": "2026-12-15T21:40:52.716Z"
     },
     "sweetgreen": {
       "name": "Sweetgreen",
@@ -227,7 +227,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 53,
-      "lastCheckedAt": "2026-12-15T19:48:48.419Z"
+      "lastCheckedAt": "2026-12-15T21:40:59.505Z"
     },
     "wingstop": {
       "name": "Wingstop",
@@ -245,7 +245,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 51,
-      "lastCheckedAt": "2026-12-15T19:48:48.828Z"
+      "lastCheckedAt": "2026-12-15T21:40:59.977Z"
     },
     "daves-hot-chicken": {
       "name": "Dave's Hot Chicken",
@@ -267,7 +267,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 93,
-      "lastCheckedAt": "2026-12-15T19:48:50.171Z"
+      "lastCheckedAt": "2026-12-15T21:41:01.228Z"
     },
     "chick-fil-a": {
       "name": "Chick-fil-A",
@@ -280,7 +280,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 99,
-      "lastCheckedAt": "2026-12-15T19:48:54.262Z"
+      "lastCheckedAt": "2026-12-15T21:41:06.202Z"
     },
     "chipotle": {
       "name": "Chipotle",
@@ -298,7 +298,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 131,
-      "lastCheckedAt": "2026-12-15T19:49:06.447Z"
+      "lastCheckedAt": "2026-12-15T21:41:18.392Z"
     },
     "mcdonalds": {
       "name": "McDonald's",
@@ -311,7 +311,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 160,
-      "lastCheckedAt": "2026-12-15T19:49:07.725Z"
+      "lastCheckedAt": "2026-12-15T21:41:19.663Z"
     },
     "starbucks": {
       "name": "Starbucks",
@@ -324,7 +324,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 318,
-      "lastCheckedAt": "2026-12-15T19:49:08.210Z"
+      "lastCheckedAt": "2026-12-15T21:41:20.038Z"
     }
   }
 }

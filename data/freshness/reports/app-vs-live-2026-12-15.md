@@ -6,7 +6,8 @@ The app's items (origin/feature/ios-app at 4975c70e: lib/restaurantImports/publi
 
 Not counting differences already reviewed (app-known-diffs.json).
 
-- **Taco Bell**: no longer live: Nacho Fries
+- **CAVA**: missing from the app: Maine Root Diet Soda (Fountain), Maine Root Soda (Bottled), Spindrift Grapefruit, Spindrift Raspberry Lime, Sweet Tea
+- **Taco Bell**: no longer live: Nacho Fries, Shredded Beef Nacho Fries, Supreme Nacho Fries
 
 ## Waiting on nutrition
 
@@ -19,10 +20,10 @@ On the live menu, left out of the app on purpose.
 
 | Restaurant | App source date | App items | Live items | New | Gone | Possible renames |
 |---|---|---|---|---|---|---|
+| CAVA | 2026-11-25 | 44 | 93 | 10 | 7 | 25 |
 | In-N-Out Burger | 2026-11-25 | 21 | 21 | 0 | 0 | 0 |
-| CAVA | 2026-11-25 | 44 | blocked | — | — | — |
 | Panda Express | 2026-11-26 | 80 | blocked | — | — | — |
-| Raising Cane's | 2026-12-05 | 37 | blocked | — | — | — |
+| Raising Cane's | 2026-12-05 | 37 | 56 | 30 | 11 | 6 |
 | Five Guys | 2026-12-06 | 34 | 48 | 4 | 10 | 3 |
 | Domino's | 2026-12-07 | 65 | 66 | 2 | 1 | 7 |
 | Panera Bread | 2026-12-08 | 355 | 245 | 35 | 145 | 2 |
@@ -36,13 +37,113 @@ On the live menu, left out of the app on purpose.
 | McDonald's | 2026-12-15 | 178 | 160 | 2 | 22 | 23 |
 | Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
 | Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
+| Taco Bell | 2026-12-15 | 156 | 152 | 0 | 4 | 0 |
 | Sweetgreen | 2026-12-15 | 57 | 53 | 0 | 4 | 0 |
 | Wendy's | 2026-12-15 | 136 | 145 | 2 | 0 | 0 |
-| Taco Bell | 2026-12-15 | 156 | 154 | 0 | 2 | 0 |
+
+## CAVA (cava)
+
+App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T21:39:45.971Z.
+
+New (live, not in app):
+  - Baby Spinach
+  - Black Tea Unsweetened
+  - Classic Lemonade (CA)
+  - Kids Chicken
+  - Maine Root Diet Soda (Fountain)
+  - Maine Root Soda (Bottled)
+  - Spindrift Grapefruit
+  - Spindrift Raspberry Lime
+  - Sweet Tea
+  - Whisked! Apricot Honey (DMV)
+
+In the app as an option or version of another item:
+  - Arugula
+  - Avocado
+  - Balsamic Date Vinaigrette
+  - Black Lentils
+  - Braised Lamb
+  - Brown Rice
+  - Crumbled Feta
+  - Falafel
+  - Fiery Broccoli
+  - Fire-Roasted Corn
+  - Garlic Dressing
+  - Glazed Salmon
+  - Greek Goddess
+  - Greek Vinaigrette
+  - Grilled Chicken
+  - Grilled Steak
+  - Harissa Honey Chicken
+  - Hot Harissa Vinaigrette
+  - Kalamata Olives
+  - Kids Black Lentils
+  - Kids Braised Lamb
+  - Kids Brown Rice
+  - Kids Falafel
+  - Kids Grilled Steak
+  - Kids Harissa Honey Chicken
+  - Kids Roasted Vegetables
+  - Kids Saffron Basmati Rice
+  - Kids Spicy Lamb Meatballs
+  - Lemon Herb Tahini
+  - Persian Cucumber
+  - Pickled Onions
+  - Pita Crisps
+  - Power Greens
+  - Roasted Vegetables
+  - Romaine
+  - Saffron Basmati Rice
+  - Salt-Brined Pickles
+  - Shredded Romaine
+  - Skhug
+  - Spicy Lamb Meatballs
+  - Sumac Cabbage Slaw
+  - Super Greens
+  - Tomato + Cucumber
+  - Tomato + Onion
+  - Whole Pita
+  - Yogurt Dill
+
+Gone (in app, not live):
+  - Grains Bowl
+  - Greens + Grains Bowl
+  - Kids Meal
+  - Open Water Sparkling
+  - Open Water Still
+  - Salad Bowl
+  - Unsweet Tea
+
+Possible renames (app → live):
+  - Kids Milk → 1% Milk
+  - Spindrift Half Tea & Half Lemon → Spindrift Half Tea + Half Lemon
+  - Greek Goddess Salmon → Greek Goddess Salmon Bowl
+  - Pomegranate Glazed Salmon → Pomegranate Glazed Salmon Bowl
+  - Side Red Pepper Hummus → Red Pepper Hummus
+  - Salmon + Yogurt Dill → Salmon + Yogurt Dill Bowl
+  - Spicy Lamb + Avocado → Spicy Lamb + Avocado Bowl
+  - Chicken + Rice → Chicken + Rice Bowl
+  - Side Crazy Feta® → Crazy Feta ®
+  - Falafel Crunch → Falafel Crunch Bowl
+  - Greek Salad → Greek Salad Bowl
+  - Harissa Avocado → Harissa Avocado Bowl
+  - Kids Apple Juice → Honest Apple Juice
+  - Classic Pita Chips → Kids Pita Chips
+  - Side Roasted Eggplant → Roasted Eggplant
+  - Side Pita → Side Quarter Pita
+  - Steak + Feta → Steak + Feta Pita
+  - Steak + Harissa → Steak + Harissa Bowl
+  - Salted Chocolate Oat Cookie → Whisked! Salted Dark Chocolate Oat Cookie
+  - Greyston Blondie → Greyston Chocolate Chip Blondie
+  - Side Harissa → Harissa
+  - Side Hummus → Hummus
+  - Fountain Soda → Maine Root Soda (Fountain)
+  - Pita → Pita Chips
+  - Side Tzatziki → Tzatziki
 
 ## In-N-Out Burger (in-n-out)
 
-App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T19:47:22.773Z.
+App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T21:39:42.562Z.
 
 New (live, not in app):
   - none
@@ -56,21 +157,73 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
-## CAVA (cava)
-
-App source: 2026-11-25 (published entry lastUpdated). Live list unavailable: HTTP 403: Cloudflare human check.
-
 ## Panda Express (panda-express)
 
 App source: 2026-11-26 (published entry lastUpdated). Live list unavailable: HTTP 403: DataDome captcha.
 
 ## Raising Cane's (canes)
 
-App source: 2026-12-05 (published entry lastUpdated). Live list unavailable: HTTP 403: Cloudflare block page.
+App source: 2026-12-05 (published entry lastUpdated). Live checked 2026-12-15T21:40:35.240Z.
+
+New (live, not in app):
+  - Black Pepper Packet
+  - Box Combo - The Posty Way
+  - Coca-Cola Cherry
+  - Coca-Cola Zero
+  - Diet Mountain Dew
+  - Diet Pepsi
+  - Equal Packet
+  - Fanta Fruit Punch
+  - Gatorade Fruit Punch
+  - Honey Mustard
+  - Iodized Salt Packet
+  - Ketchup (Dip N Squeeze Cup)
+  - Kid's Combo (Louisville, KY)
+  - Kid's Combo (Maryland)
+  - Kraft Mayonnaise Packet
+  - Lemon Wedge
+  - Louisiana Hot Sauce Packet
+  - Mello Yello
+  - Mountain Dew
+  - Mug Root Beer
+  - Orange Crush
+  - Pepsi
+  - Pepsi Zero
+  - Pibb Xtra
+  - Powerade Mtn Berry Blast
+  - Splenda Packet
+  - Starry
+  - Sugar Packet
+  - Sweet 'N Low Packet
+  - Tropicana Fruit Punch
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - 100-Finger Tailgate
+  - 200-Finger Tailgate
+  - 25-Finger Tailgate
+  - 300-Finger Tailgate
+  - 50-Finger Tailgate
+  - 75-Finger Tailgate
+  - Bottled Water
+  - Coke Zero
+  - Combo Fries
+  - Ketchup
+  - Kids Fries
+
+Possible renames (app → live):
+  - Half Sweet Tea / Half Lemonade → Half Sweet/Half Lemonade
+  - Half Sweet Tea / Half Unsweet Tea → Half Sweet/Half Unsweet
+  - Half Unsweet Tea / Half Lemonade → Half Unsweet/Half Lemonade
+  - Hi-C Fruit Punch → Hi-C Flashin Fruit Punch
+  - Apple Juice → Apple Juice Drink Pouch
+  - 1% Milk → Milk 1% Box
 
 ## Five Guys (fiveguys)
 
-App source: 2026-12-06 (published entry lastUpdated). Live checked 2026-12-15T19:48:20.219Z.
+App source: 2026-12-06 (published entry lastUpdated). Live checked 2026-12-15T21:40:36.709Z.
 
 New (live, not in app):
   - A1 Sauce
@@ -119,7 +272,7 @@ Possible renames (app → live):
 
 ## Domino's (dominos)
 
-App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T19:48:30.263Z.
+App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T21:40:46.673Z.
 
 New (live, not in app):
   - Parmesan Cheese Packets
@@ -142,7 +295,7 @@ Possible renames (app → live):
 
 ## Panera Bread (panera)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:38.861Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:52.716Z.
 
 New (live, not in app):
   - Agave Lemonade - Half Gallon
@@ -337,7 +490,7 @@ Possible renames (app → live):
 
 ## The Habit Burger Grill (habit)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:37.078Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:50.944Z.
 
 New (live, not in app):
   - Ahi Tuna Filet
@@ -408,7 +561,7 @@ Possible renames (app → live):
 
 ## MOD Pizza (mod)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:38.426Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:52.270Z.
 
 New (live, not in app):
   - Crushed Red Pepper Flake Packet
@@ -439,7 +592,7 @@ Possible renames (app → live):
 
 ## Subway (subway)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:33.600Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:49.664Z.
 
 New (live, not in app):
   - 6 Pack Cookie Box
@@ -470,7 +623,7 @@ Possible renames (app → live):
 
 ## Wingstop (wingstop)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T19:48:48.828Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T21:40:59.977Z.
 
 New (live, not in app):
   - 70 Cent Boneless Wings
@@ -600,7 +753,7 @@ Possible renames (app → live):
 
 ## Dave's Hot Chicken (daves-hot-chicken)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T19:48:50.171Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T21:41:01.228Z.
 
 New (live, not in app):
   - (Not Chicken) Kids Meal
@@ -650,7 +803,7 @@ Possible renames (app → live):
 
 ## Chick-fil-A (chick-fil-a)
 
-App source: 2026-12-14 (raw menu capture date). Live checked 2026-12-15T19:48:54.262Z.
+App source: 2026-12-14 (raw menu capture date). Live checked 2026-12-15T21:41:06.202Z.
 
 New (live, not in app):
   - none
@@ -857,7 +1010,7 @@ Possible renames (app → live):
 
 ## Starbucks (starbucks)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:49:08.210Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:41:20.038Z.
 
 New (live, not in app):
   - Caffè Verona®
@@ -899,7 +1052,7 @@ Possible renames (app → live):
 
 ## McDonald's (mcdonalds)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:49:07.725Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:41:19.663Z.
 
 New (live, not in app):
   - Hamburger: The Classic McDonald's Burger
@@ -959,7 +1112,7 @@ Possible renames (app → live):
 
 ## Chipotle (chipotle)
 
-App source: 2026-12-15 (raw data last committed). Live checked 2026-12-15T19:49:06.447Z.
+App source: 2026-12-15 (raw data last committed). Live checked 2026-12-15T21:41:18.392Z.
 
 New (live, not in app):
   - 2 Large Chips & 3 Large Sides
@@ -995,7 +1148,7 @@ Possible renames (app → live):
 
 ## Burger King (bk)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:48:18.030Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:34.740Z.
 
 New (live, not in app):
   - Chocolate Oreo® Shake
@@ -1022,9 +1175,28 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
+## Taco Bell (tacobell)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:11.711Z.
+
+New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Nacho Fries
+  - Savory Beef Broth
+  - Shredded Beef Nacho Fries
+  - Supreme Nacho Fries
+
+Possible renames (app → live):
+  - none
+
 ## Sweetgreen (sweetgreen)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:48:48.419Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:59.505Z.
 
 New (live, not in app):
   - none
@@ -1043,7 +1215,7 @@ Possible renames (app → live):
 
 ## Wendy's (wendys)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:47:26.797Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:39:47.122Z.
 
 New (live, not in app):
   - 10 PC. Chicken Nugget Combo
@@ -1054,23 +1226,6 @@ In the app as an option or version of another item:
 
 Gone (in app, not live):
   - none
-
-Possible renames (app → live):
-  - none
-
-## Taco Bell (tacobell)
-
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:47:54.792Z.
-
-New (live, not in app):
-  - none
-
-In the app as an option or version of another item:
-  - none
-
-Gone (in app, not live):
-  - Nacho Fries
-  - Savory Beef Broth
 
 Possible renames (app → live):
   - none

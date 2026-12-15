@@ -1,13 +1,10 @@
-import { text } from "../lib.mjs";
-const URL = "https://www.raisingcanes.com/menu/";
+import { names, URL } from "../live/canes.mjs";
 // raisingcanes.com and order.raisingcanes.com answer scripts and headless browsers with a Cloudflare block page (403),
-// so the item list cannot be read automatically. The PDF on Prismic's CDN is still hashed.
+// so the item list comes from the nutrition PDF on Prismic's CDN, which answers normally. Limit: the page that links it
+// is blocked too, so a PDF published at a new address is not noticed here.
 export default {
   id: "canes", name: "Raising Cane's",
-  menu: { url: URL, method: "fetch", how: "raisingcanes.com/menu item names; currently refused (Cloudflare block page, HTTP 403, for plain fetch and headless Chrome)" },
-  pdfs: [{ url: "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf", linkedFrom: "https://www.raisingcanes.com/allergens/" }],
-  async items() {
-    const html = await text(URL);   // throws Blocked today
-    return [...html.matchAll(/<h[23][^>]*>([^<]{2,60})<\/h[23]>/g)].map(m => m[1]);
-  },
+  menu: { url: URL, method: "pdf", how: "row names in the nutrition PDF (raisingcanes.com itself refuses: Cloudflare block page, HTTP 403)" },
+  pdfs: [{ url: URL, linkedFrom: "https://www.raisingcanes.com/allergens/" }],
+  async items() { return (await names()).map(n => n.replace(/\s*-\s*(Kid['’]s|Regular|Large|Jug)$/i, "")); },
 };

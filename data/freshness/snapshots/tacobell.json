@@ -1,7 +1,7 @@
 {
   "id": "tacobell",
   "name": "Taco Bell",
-  "checkedAt": "2026-12-15T19:47:54.792Z",
+  "checkedAt": "2026-12-15T21:40:11.711Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -129,7 +129,6 @@
     "Quesarito",
     "Red Sauce",
     "Reduced-Fat Sour Cream",
-    "Shredded Beef Nacho Fries",
     "Soft Taco",
     "Soft Taco Party Pack",
     "Soft Taco Supreme®",
@@ -142,7 +141,6 @@
     "Strawberry Tropics Energy",
     "Supreme Doritos® Locos Taco Party Pack",
     "Supreme Luxe Box™",
-    "Supreme Nacho Fries",
     "Supreme Soft Taco Party Pack",
     "Supreme Taco Party Pack",
     "Supreme Variety Taco Party Pack",
@@ -162,5 +160,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 23.2
+  "seconds": 23
 }
