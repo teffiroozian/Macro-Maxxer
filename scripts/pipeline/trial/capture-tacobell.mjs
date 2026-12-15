@@ -40,7 +40,13 @@ async function get(url, { tries = 3 } = {}) {
   }
 }
 const html = async (url) => (await get(url)).text();
-const nextData = (h) => { const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(h); return m ? JSON.parse(m[1]) : null; };
+// Taco Bell's page data carries some names HTML-encoded ("Taco &amp; Burrito"); the menu shows them decoded.
+const entities = (s) => typeof s !== "string" ? s : s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&reg;/g, "®").replace(/&trade;/g, "™").replace(/&amp;/g, "&");
+const decodeNames = (v) => Array.isArray(v) ? v.map(decodeNames) : v && typeof v === "object"
+  ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === "name" ? entities(x) : decodeNames(x)])) : v;
+const nextData = (h) => { const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(h); return m ? decodeNames(JSON.parse(m[1])) : null; };
 const product = async (path) => nextData(await html(`${ORIGIN}${path}${Q}`))?.props?.pageProps?.product ?? null;
 
 // ---- Catalog: every menu category page (merch left out). Keep the server-rendered product-list section.
@@ -112,7 +118,7 @@ async function label(url) {
   return unrounded.calories === null ? null : { url, labelName: name ? decode(name) : null, retrievedAt: now(), unrounded };
 }
 
-const itemOptions = {}, comboPages = {}, itemPages = [], bundlePages = [], versionCodes = new Set();
+const itemOptions = {}, comboPages = {}, itemPages = [], bundlePages = [], versionCodes = new Set(), partCodes = new Map();
 const prev = existsSync(resolve(dir, "evidence/protein-versions.json")) ? JSON.parse(readFileSync(resolve(dir, "evidence/protein-versions.json"), "utf8")) : { products: {} };
 for (const code of Object.keys(prev.products)) versionCodes.add(code);
 for (const href of cats.keys()) {
@@ -121,14 +127,20 @@ for (const href of cats.keys()) {
   if (!p) { console.log(`! ${href}: no product data`); continue; }
   const at = now(), groups = p.productGroups ?? [];
   itemOptions[p.code] = { n: p.name, url: href, cats: cats.get(href), ft: p.foodType, cal: p.calories, acc: p.accurateCalorie,
-    nix: p.nutritionIXID ?? null, at, g: options(p.customizationOptions), pg: groups.map(pg) };
+    nix: p.nutritionIXID ?? undefined, at, g: options(p.customizationOptions), pg: groups.map(pg) };
   if (groups.length) comboPages[href] = { name: p.name, code: p.code, groups: groups.map(comboGroup) };
   const parts = merged(groups).map(({ g, quantity }) => { const d = groupDefault(g) ?? {};
     return { quantity, code: d.code ?? null, name: d.name ?? null, calories: d.calories ?? null, accurateCalories: d.accurateCalorie ?? null,
       choice: g.drinkSwap ? "drink" : null, size: g.drinkSwap ? d.drinkSize ?? null : null, minimum: g.minimumQuantity, swapOptions: (g.swapList ?? []).length }; });
   const ownLabel = !groups.length && p.nutritionIXID ? await label(p.nutritionIXID).catch(e => (console.log(`! label ${href}: ${e.message}`), null)) : null;
+  // Cup sizes: each size has its own Nutritionix label on the page (drinks the table doesn't list yet).
+  const sizeLabels = [];
+  for (const v of p.customizationOptions?.variantOptions ?? []) if (v.drinkSize && v.nutritionInfo?.url) {
+    const l = await label(v.nutritionInfo.url).catch(() => null);
+    if (l) sizeLabels.push({ size: v.drinkSize, code: v.code, name: v.name, calories: v.calories, label: l });
+  }
   itemPages.push({ url: href, name: p.name, code: p.code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
-    retrievedAt: at, ...(ownLabel ? { nutritionLabel: ownLabel } : {}), parts });
+    retrievedAt: at, nutritionLabel: ownLabel, ...(sizeLabels.length ? { sizeLabels } : {}), parts });
   if (groups.length && (p.productType === "PartyPack" || /\bkit\b/i.test(p.name)))
     bundlePages.push({ url: href, name: p.name, code: p.code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
       retrievedAt: at, description: p.description ?? null, slots: merged(groups).map(({ g, quantity }) => { const d = groupDefault(g) ?? {};
@@ -137,7 +149,22 @@ for (const href of cats.keys()) {
   // Versions with another filling (" - Chicken") show up as parts or swaps; their own pages carry that filling's edits.
   for (const g of groups) for (const s of [groupDefault(g), ...(g.swapList ?? [])])
     if (s?.code && /^\d+$/.test(s.code) && / - (Chicken|Steak|Beef|Bacon|Sausage|Potato|Black Beans)$/i.test(s.name ?? "")) versionCodes.add(s.code);
+  for (const g of groups) { const d = groupDefault(g);
+    if (!g.drinkSwap && d?.code && /^\d+$/.test(d.code)) partCodes.set(d.code, { name: d.name, parent: href }); }
   console.log(`${p.code} ${p.name}: ${groups.length} groups${ownLabel ? ", label" : ""}`);
+}
+// Parts inside combos and served-with cards that are not menu cards of their own (Birria Dipping Quesadilla inside
+// its broth card): their own page's Nutritionix label, so a combo's parts resolve even when the table only lists the pair.
+const cardCodes = new Set(Object.keys(itemOptions));
+for (const [code, { name, parent }] of partCodes) {
+  if (cardCodes.has(code)) continue;
+  const path = `/food/${parent.split("/")[2]}/${code}`;
+  let p; try { p = await product(path); } catch (e) { console.log(`! part ${code} ${name}: ${e.message}`); continue; }
+  if (!p || p.code !== code) { console.log(`! part ${code} ${name}: no product data`); continue; }
+  const partLabel = p.nutritionIXID ? await label(p.nutritionIXID).catch(() => null) : null;
+  itemPages.push({ url: path, name: p.name, code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
+    retrievedAt: now(), partOf: parent, nutritionLabel: partLabel, parts: [] });
+  console.log(`part ${code} ${p.name}${partLabel ? ": label" : ": no label"}`);
 }
 save("item-options.json", { source: ORIGIN, store: STORE, capturedAt: now(),
   method: "public item pages: each page's own embedded data (__NEXT_DATA__ product.customizationOptions and productGroups), plain fetch",
