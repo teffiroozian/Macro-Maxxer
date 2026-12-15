@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { Check, Minus, Plus, Trash2 } from "lucide-react";
+import { flyToBagIfAdded } from "@/lib/native/flyToBag";
 
 // S4 stepper (Tef's pick, 2026-12-14): a slate track holding raised white buttons.
 // Not added: the track holds one white + button. Added: the track grows to trash/−, the count,
@@ -53,8 +54,11 @@ export default function Stepper({ name, count, max = 99, min = 0, onDecrement, o
     if (count > 0 && !calm()) number.current?.animate([{ transform: `translateY(${up ? 5 : -5}px)`, opacity: 0.2 }, { transform: "translateY(0)", opacity: 1 }], { duration: 180, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" });
   }, [count]);
   const removes = count <= 1 && min === 0;
+  const box = useRef<HTMLSpanElement>(null);
+  // The first add of an item flies a photo of it into the bag (F1); more of the same don't.
+  const increment = () => { if (count === 0) flyToBagIfAdded(box.current); onIncrement(); };
   return (
-    <span className={track}>
+    <span ref={box} className={track}>
       {/* The clip box reaches 3px past the buttons so their shadows are not cut. */}
       <span aria-hidden={added ? undefined : true} className={`grid transition-[grid-template-columns,opacity] duration-200 ease-out motion-reduce:transition-none ${added ? "grid-cols-[1fr] opacity-100" : "pointer-events-none grid-cols-[0fr] opacity-0"}`}>
         <span className="-my-[3px] -ml-[3px] flex min-w-0 items-center overflow-hidden py-[3px] pl-[3px]">
@@ -62,7 +66,7 @@ export default function Stepper({ name, count, max = 99, min = 0, onDecrement, o
           <span ref={number} aria-live="polite" aria-label={`${name}, ${count}`} className="min-w-[26px] px-1.5 text-center text-[15px] font-semibold leading-none tabular-nums text-slate-900 dark:text-slate-50">{Math.max(count, 1)}</span>
         </span>
       </span>
-      <StepperButton kind="plus" label={added ? `One more ${name}` : addLabel ?? `Add ${name}`} onClick={onIncrement} disabled={added ? count >= max : max <= 0} green={added} />
+      <StepperButton kind="plus" label={added ? `One more ${name}` : addLabel ?? `Add ${name}`} onClick={increment} disabled={added ? count >= max : max <= 0} green={added} />
     </span>
   );
 }

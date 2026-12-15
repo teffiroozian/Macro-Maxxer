@@ -6,7 +6,8 @@ import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { ChevronDown, ChevronUp, Pencil } from "lucide-react";
+import { ChevronDown, ChevronUp, Pencil, Trash2 } from "lucide-react";
+import { useSwipeToDelete } from "@/hooks/useSwipeToDelete";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
@@ -90,7 +91,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
         )}
 
         {expanded ? (
-          <ul aria-label="In your order" className="-mt-1 overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
+          <ul aria-label="In your order" className="-mt-1 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
             {items.map((item) => <Row key={item.id} item={item} onQuantity={(q) => (q <= 0 ? removeItem(item.id) : updateQuantity(item.id, q))} />)}
           </ul>
         ) : null}
@@ -117,18 +118,28 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
   );
 }
 
+// Swipe left to delete, as on the Order page's cards (Tef, 2026-12-15).
 function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: number) => void }) {
   const name = formatCartItemName(item);
   const n = item.nutritionPerItem;
   const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
+  const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(() => onQuantity(0));
   return (
-    <li className="flex items-center gap-2.5 border-t border-surface-well py-2.5 first:border-t-0">
-      <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
-      <span className="block min-w-0 flex-1">
-        <span className="block truncate text-[14px] font-bold">{name}</span>
-        <span className="mt-1.5 block"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>
-      </span>
-      <NativeStepper name={name} count={item.quantity} max={9} onDecrement={() => onQuantity(item.quantity - 1)} onIncrement={() => onQuantity(item.quantity + 1)} />
+    <li className="relative border-t border-surface-well first:border-t-0">
+      <button ref={actionRef} type="button" onClick={remove} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }}
+        className="absolute inset-y-1.5 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-2xl bg-error pl-6 text-[12px] font-bold text-white focus-ring">
+        <span className="flex flex-col items-center gap-0.5"><Trash2 size={17} strokeWidth={2.3} aria-hidden="true" />Delete</span>
+      </button>
+      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...cardProps} className="relative flex items-center gap-2.5 bg-white py-2.5 dark:bg-surface-card">
+        <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
+        <span className="block min-w-0 flex-1">
+          <span className="block truncate text-[14px] font-bold">{name}</span>
+          <span className="mt-1.5 block"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>
+        </span>
+        <span data-no-swipe="">
+          <NativeStepper name={name} count={item.quantity} max={9} onDecrement={() => onQuantity(item.quantity - 1)} onIncrement={() => onQuantity(item.quantity + 1)} />
+        </span>
+      </div>
     </li>
   );
 }

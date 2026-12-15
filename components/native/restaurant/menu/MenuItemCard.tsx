@@ -1,3 +1,4 @@
+import { flyToBagIfAdded } from "@/lib/native/flyToBag";
 import Tabs from "@/components/native/kit/Tabs";
 import Stepper from "@/components/native/kit/Stepper";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
@@ -55,7 +56,7 @@ function PickNote({ range, prompt, list }: { range: string; prompt: string; list
 function GridAdd({ title, quantity, onAdd, onRemove }: { title: string; quantity: number; onAdd: () => void; onRemove: () => void }) {
   if (quantity <= 0) {
     return (
-      <button type="button" aria-label={`Add ${title}`} onClick={onAdd}
+      <button type="button" aria-label={`Add ${title}`} onClick={(event) => { flyToBagIfAdded(event.currentTarget); onAdd(); }}
         className="mt-2.5 flex h-[34px] w-full cursor-pointer items-center justify-center gap-1.5 rounded-full bg-slate-100 text-[13px] font-bold text-accent-strong active:bg-slate-200 dark:bg-surface-hover focus-ring">
         <Plus size={13} strokeWidth={3} aria-hidden="true" />Add
       </button>

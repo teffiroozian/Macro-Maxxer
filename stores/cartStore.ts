@@ -334,6 +334,9 @@ export const __cartStoreTestUtils = {
   hydrateCartFromStorage,
 };
 
+// Items in the order right now, for code outside React (the fly-to-bag animation).
+export const getCartCount = () => getSnapshot().items.reduce((sum, item) => sum + item.quantity, 0);
+
 // public api for the cart store for current cart data and functions to change cart
 export const useCart = () => {
   const state = useSyncExternalStore(subscribe, getSnapshot, () => serverCartSnapshot);

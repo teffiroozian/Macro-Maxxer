@@ -12,6 +12,9 @@ export default function NativeRestaurantCover({ name, logo, cover, color, update
 }) {
   const dark = Boolean(color && !cover && isLightCover(color));
   return (
+    <div className="relative w-full">
+    {/* Pulling the page down shows the cover's color above it, not the page's white (Tef, 2026-12-15). */}
+    <div aria-hidden="true" className="absolute inset-x-0 bottom-[calc(100%-1px)] h-[100vh] bg-slate-900" style={{ backgroundColor: cover ? undefined : color }} />
     <div className="relative w-full overflow-hidden rounded-b-[30px] bg-slate-900" style={{ height: COVER_HEIGHT, backgroundColor: cover ? undefined : color }}>
       {cover ? <Image src={cover} alt="" fill priority sizes="100vw" className="object-cover" /> : null}
       {cover || !color ? (
@@ -30,6 +33,7 @@ export default function NativeRestaurantCover({ name, logo, cover, color, update
           {updatedLabel ? <p className={`text-[13px] font-medium ${dark ? "text-slate-900/75" : "text-white/85"}`}>Updated {updatedLabel}</p> : null}
         </div>
       </div>
+    </div>
     </div>
   );
 }

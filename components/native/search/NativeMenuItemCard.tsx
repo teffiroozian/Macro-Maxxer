@@ -6,15 +6,18 @@ import { card } from "@/components/native/saved/savedStyles";
 import { nativeResultPresentation } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
 import type { NativeMenuLayout } from "./NativeLayoutToggle";
+import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { roundCalories } from "@/lib/calorieRounding";
 
 const MACROS = [["calories"], ["protein"], ["carbs"], ["totalFat"]] as const;
 
-export default function NativeMenuItemCard({ result, layout, note = "", onSelect }: {
+export default function NativeMenuItemCard({ result, layout, note = "", score, onSelect }: {
   result: ContentSearchResult;
   layout: NativeMenuLayout;
   // Value of a ranked metric that is not one of the four macros.
   note?: string;
+  // Sorting by Protein Score: the score shows as the app's Protein Score pill.
+  score?: number;
   onSelect: (r: ContentSearchResult) => void;
 }) {
   const view = nativeResultPresentation(result);
@@ -56,6 +59,7 @@ export default function NativeMenuItemCard({ result, layout, note = "", onSelect
         <span className={`line-clamp-2 font-heading font-bold tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${list ? "text-[15px] leading-5" : "min-h-[38px] text-sm leading-[19px]"}`}>{view.name}</span>
         {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
         {!list && note ? <span className="mt-1 block">{noteLine}</span> : null}
+        {score !== undefined ? <NativeProteinScorePill score={score} short={!list} className="mt-1.5" /> : null}
         <span className="mt-1 block">{place}</span>
         {view.nutrition && caption ? <span aria-hidden="true" className={`block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400 ${list ? "mt-2" : "mt-auto pt-1.5"}`}>Per slice</span> : null}
         {view.nutrition ? (

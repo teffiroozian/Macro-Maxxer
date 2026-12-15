@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Bookmark, Check, Ellipsis, Plus } from "lucide-react";
 import { useCart } from "@/stores/cartStore";
+import { flyToBagIfAdded } from "@/lib/native/flyToBag";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
@@ -63,29 +64,41 @@ export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onA
   );
 }
 
-// The + of a saved meal or recent order. Once the order has grown it turns into a dark check for a
-// moment, so the add is seen (Tef, 2026-12-15). Nothing changes if the add did not go through.
+// The + of a saved meal or recent order. C2 (Tef, 2026-12-15): once the order has grown, dark fills
+// the button from its center, a ring ripples out and a check pops in; it holds for 2 seconds and
+// eases back to the +. A photo of the food flies into the bag (F1). Nothing changes if the add
+// did not go through.
+const HOLD_MS = 2000;
+const BACK_MS = 380;
 function AddButton({ title, onAdd }: { title: string; onAdd: () => void }) {
   const { items } = useCart();
   const total = items.reduce((sum, item) => sum + item.quantity, 0);
   const live = useRef(total);
   const timers = useRef<number[]>([]);
-  const [done, setDone] = useState(false);
+  const button = useRef<HTMLButtonElement>(null);
+  const [phase, setPhase] = useState<"idle" | "done" | "back">("idle");
   useEffect(() => { live.current = total; }, [total]);
   useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const add = () => {
     const before = live.current;
+    flyToBagIfAdded(button.current);
     onAdd();
-    timers.current.push(window.setTimeout(() => {
+    timers.current.forEach((id) => window.clearTimeout(id));
+    timers.current = [window.setTimeout(() => {
       if (live.current <= before) return;
-      setDone(true);
-      timers.current.push(window.setTimeout(() => setDone(false), 1600));
-    }, 60));
+      setPhase("done");
+      timers.current.push(window.setTimeout(() => setPhase("back"), HOLD_MS));
+      timers.current.push(window.setTimeout(() => setPhase("idle"), HOLD_MS + BACK_MS));
+    }, 60)];
   };
+  const done = phase === "done";
   return (
-    <button type="button" aria-label={done ? `${title} added to order` : `Add ${title} to order`} onClick={add} style={{ top: "calc(var(--cover-h) + 14px)" }} className="absolute right-3 flex size-11 cursor-pointer items-center justify-center rounded-full transition-transform duration-150 active:scale-90 focus-ring motion-reduce:transition-none">
-      <span key={done ? "done" : "add"} className={`size-11 ${done ? "native-add-done flex items-center justify-center rounded-full bg-slate-900 text-white dark:bg-slate-50 dark:text-slate-900" : addCircle}`}>
-        {done ? <Check size={20} strokeWidth={3} aria-hidden="true" /> : <Plus size={20} strokeWidth={2.8} aria-hidden="true" />}
+    <button ref={button} type="button" aria-label={done ? `${title} added to order` : `Add ${title} to order`} onClick={add} style={{ top: "calc(var(--cover-h) + 14px)" }} className="absolute right-3 flex size-11 cursor-pointer items-center justify-center rounded-full transition-transform duration-150 active:scale-90 focus-ring motion-reduce:transition-none">
+      <span className={`relative size-11 ${addCircle}`}>
+        {done ? <span aria-hidden="true" className="native-add-ring absolute inset-0 rounded-full border-2 border-slate-900 dark:border-slate-50" /> : null}
+        <span aria-hidden="true" className={`absolute inset-0 rounded-full bg-slate-900 dark:bg-slate-50 ${done ? "native-add-fill-in" : phase === "back" ? "native-add-fill-out" : "scale-0"}`} />
+        <Plus size={20} strokeWidth={2.8} aria-hidden="true" className={`relative ${done ? "native-add-plus-out" : phase === "back" ? "native-add-plus-in" : ""}`} />
+        {phase !== "idle" ? <Check size={20} strokeWidth={3} aria-hidden="true" className={`absolute left-1/2 top-1/2 -ml-2.5 -mt-2.5 text-white dark:text-slate-900 ${done ? "native-add-check-in" : "native-add-check-out"}`} /> : null}
       </span>
     </button>
   );
