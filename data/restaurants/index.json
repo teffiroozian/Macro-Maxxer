@@ -20,8 +20,8 @@
     "isMacroFriendly": true,
     "description": "Build your own Chipotle order and see real nutrition update ingredient by ingredient, from entrée to extras.",
     "nutritionSourceUrl": "https://www.chipotle.com/nutrition-calculator",
-    "nutritionSourceAttribution": "Nutrition data sourced from official Chipotle nutrition information.",
-    "lastUpdated": "2026-08-31"
+    "nutritionSourceAttribution": "Nutrition data sourced from official Chipotle nutrition information (read 2026-12-15).",
+    "lastUpdated": "2026-12-15"
   },
   {
     "id": "mcdonalds",

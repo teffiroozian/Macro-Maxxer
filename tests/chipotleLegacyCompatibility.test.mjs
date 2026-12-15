@@ -37,7 +37,8 @@ test("high-confidence one-to-one legacy IDs resolve to canonical generated IDs",
     recordId: "chipotle-meal-6ba21999-f6b8-4a83-803a-bf68ef319c5e",
     method: "one_to_one",
   });
-  assert.equal(CHIPOTLE_LEGACY_COMPATIBILITY_SUMMARY.contextFreeAutomaticIds, 106);
+  // 104 since Dec 2026: the two Side of Cilantro Lime Sauce sizes left the menu.
+  assert.equal(CHIPOTLE_LEGACY_COMPATIBILITY_SUMMARY.contextFreeAutomaticIds, 104);
 });
 
 test("safe old item URLs resolve, including promoted Kids presentation records", () => {

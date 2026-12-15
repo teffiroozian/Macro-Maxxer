@@ -81,6 +81,7 @@ export const CHIPOTLE_PROTEIN_SLUGS = [
   "beef-barbacoa",
   "sofritas",
   "pollo-asado",
+  "smoked-brisket",
 ];
 export const CHIPOTLE_PROTEIN_FAMILIES: ProteinFamily[] = CHIPOTLE_PROTEIN_SLUGS.map((slug) => ({
   primaryId: `chipotle-protein-${slug}`,
