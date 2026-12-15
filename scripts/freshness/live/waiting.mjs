@@ -9,6 +9,9 @@ const ROWS = {
   starbucks: work => read(work, "starbucks", "menu.json").responses.flatMap(r => (r.response.products ?? []).flatMap(p =>
     (p.sizes ?? []).map(s => ({ name: p.name, label: `${p.name}, ${s.name}`, calories: s.nutrition?.calories?.displayValue })))),
   "daves-hot-chicken": work => ["pdf-rows.json", "pdf-drinks-rows.json"].flatMap(f => read(work, "daves-hot-chicken", f).rows.map(r => ({ name: r.name, label: r.name, calories: r.values?.calories?.value }))),
+  // Its guide lists jalapenos only as a pizza or hoagie topping today. A row of their own among the sides and cups is the side cup.
+  dominos: work => read(work, "dominos", "pdf-rows.json").rows.filter(r => /Sides|DIPPING CUPS/i.test(`${r.table}|${r.section}`)).map(r => ({
+    name: /^(side (of )?|sliced )*jalape[nñ]os?( peppers?)?( \(?cup\)?)?$/i.test(r.name) ? "Side Jalapenos" : r.name, label: r.name, calories: r.values?.calories?.value })),
 };
 const words = s => s.toLowerCase().replace(/[®™©]/g, "").replace(/['’]/g, "").replace(/\([^)]*\)/g, " ").split(/[^a-z0-9]+/)
   .map(w => w.replace(/xes$/, "x").replace(/s$/, "")).filter(w => w && !["dave", "spicy", "the", "with", "w"].includes(w));

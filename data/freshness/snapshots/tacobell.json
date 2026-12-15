@@ -1,9 +1,9 @@
 {
   "id": "tacobell",
   "name": "Taco Bell",
-  "checkedAt": "2026-12-15T22:26:25.575Z",
-  "status": "ok",
-  "reason": null,
+  "checkedAt": "2026-12-15T23:41:24.273Z",
+  "status": "blocked",
+  "reason": "network error TimeoutError",
   "items": [
     "2 Chicken Chalupas Supreme Combo",
     "3 Cheese Chicken Flatbread Melt",
@@ -170,5 +170,6 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 45.9
+  "seconds": 188.7,
+  "lastOkAt": "2026-12-15T22:26:25.575Z"
 }
