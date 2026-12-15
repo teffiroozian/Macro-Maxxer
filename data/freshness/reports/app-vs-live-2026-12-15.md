@@ -7,7 +7,7 @@ The app's items (origin/feature/ios-app at 0d96c218: lib/restaurantImports/publi
 Not counting differences already reviewed (app-known-diffs.json).
 
 - **Taco Bell**: missing from the app: Build Your Own Luxe Box, Butter Chicken Chalupa, Butter Chicken Quesadilla, Cherry Pepsi®, Dirty Soda with BAJA BLAST® Zero Sugar, Lipton® Unsweetened Iced Tea, Pineapple Freeze
-- **Domino's**: missing from the app: Coca-Cola Zero Sugar, Lemonade Bottle, Mild Buffalo Wings, Mr. Pibb, Pink Lemonade, Side Jalapenos
+- **Domino's**: missing from the app: Coca-Cola Zero Sugar, Lemonade Bottle, Mild Buffalo Wings, Mr. Pibb, Pink Lemonade
 - **Subway**: missing from the app: Miss Vickie's® Spicy Dill Pickle
 - **Dave's Hot Chicken**: missing from the app: Frozen Hi-C Orange LavaBurst, Orange Creme Slusher
 
@@ -15,6 +15,7 @@ Not counting differences already reviewed (app-known-diffs.json).
 
 On the live menu, left out of the app on purpose.
 
+- **Domino's**: Side Jalapenos (Domino's doesn't publish how much comes in the side cup)
 - **Dave's Hot Chicken**: Dave's Mini Sliders, Dave's NOT Chicken Mini Sliders (Cauli), Mini Slider Hot Boxes, Dave's XL Slider, Mac Loaded Slider, Fried Pickles, Spicy Buffalo Mac & Cheese, Build Your Own Big Trio, Rickmas Meal - Bites, Rickmas Meal - Slider, Lemon Pepper Bites, Lemon Pepper Bites w/ Fries, Lemon Pepper Slider, Lemon Pepper Slider w/ Fries, Lemon Pepper Tender, Lemon Pepper Tender w/ Fries (Dave's publishes no usable nutrition for them)
 - **Starbucks**: Sugar Cookie Pink Drink (no panel published for its Grande size)
 

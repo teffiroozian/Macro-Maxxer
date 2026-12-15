@@ -13899,8 +13899,8 @@
         }
       },
       {
-        "id": "daves-hot-chicken-rocket-creme-slusher",
-        "name": "Rocket Creme Slusher",
+        "id": "daves-hot-chicken-frozen-hi-c-orange-lavaburst",
+        "name": "Frozen Hi-C Orange LavaBurst",
         "image": "/logo.svg",
         "category": "Shakes & Frozen Drinks",
         "categories": [
@@ -13917,6 +13917,69 @@
           }
         ],
         "nutrition": {
+          "calories": 280,
+          "protein": 0,
+          "carbs": 74,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 70,
+          "fiber": 0,
+          "sugars": 74
+        },
+        "defaultOrder": 54,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Dave's Hot Chicken",
+            "menu": {
+              "itemIds": [
+                "Frozen Hi-C Orange LavaBurst"
+              ],
+              "role": "standalone_product",
+              "scope": "https://daveshotchicken.com/menu/129981"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+              "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=drinks",
+              "retrievedAt": "2026-12-11",
+              "provider": "drinks sheet row \"Hi-C Orange Lavaburst\"",
+              "panel": "guide row \"Hi-C Orange Lavaburst\"",
+              "matchedBy": "config name map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "daves-hot-chicken-rocket-creme-slusher",
+        "name": "Rocket Creme Slusher",
+        "image": "/logo.svg",
+        "category": "Shakes & Frozen Drinks",
+        "categories": [
+          "Shakes & Frozen Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Shakes & Frozen Drinks",
+            "order": 8,
+            "itemOrder": 55,
+            "sourceUrl": "https://daveshotchicken.com/menu/129981",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
           "calories": 380,
           "protein": 4,
           "carbs": 67,
@@ -13928,7 +13991,7 @@
           "fiber": 0,
           "sugars": 66
         },
-        "defaultOrder": 54,
+        "defaultOrder": 55,
         "source": {
           "menu": {
             "tags": [],
@@ -13962,6 +14025,69 @@
         }
       },
       {
+        "id": "daves-hot-chicken-orange-creme-slusher",
+        "name": "Orange Creme Slusher",
+        "image": "/logo.svg",
+        "category": "Shakes & Frozen Drinks",
+        "categories": [
+          "Shakes & Frozen Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Shakes & Frozen Drinks",
+            "order": 8,
+            "itemOrder": 56,
+            "sourceUrl": "https://daveshotchicken.com/menu/129981",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 380,
+          "protein": 4,
+          "carbs": 65,
+          "totalFat": 15,
+          "satFat": 8,
+          "transFat": 0,
+          "cholesterol": 40,
+          "sodium": 110,
+          "fiber": 0,
+          "sugars": 65
+        },
+        "defaultOrder": 56,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Dave's Hot Chicken",
+            "menu": {
+              "itemIds": [
+                "Orange Creme Slusher"
+              ],
+              "role": "standalone_product",
+              "scope": "https://daveshotchicken.com/menu/129981"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+              "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=drinks",
+              "retrievedAt": "2026-12-11",
+              "provider": "drinks sheet row \"Creamy Slusher, Hi-C Orange\"",
+              "panel": "guide row \"Creamy Slusher, Hi-C Orange\"",
+              "matchedBy": "config name map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
         "id": "daves-hot-chicken-strawberries-and-creme-slusher",
         "name": "Strawberries and Creme Slusher",
         "image": "/logo.svg",
@@ -13974,7 +14100,7 @@
           {
             "label": "Shakes & Frozen Drinks",
             "order": 8,
-            "itemOrder": 55,
+            "itemOrder": 57,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -13991,7 +14117,7 @@
           "fiber": 0,
           "sugars": 50
         },
-        "defaultOrder": 55,
+        "defaultOrder": 57,
         "source": {
           "menu": {
             "tags": [],
@@ -14039,7 +14165,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 56,
+            "itemOrder": 58,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14056,7 +14182,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 56,
+        "defaultOrder": 58,
         "source": {
           "menu": {
             "tags": [],
@@ -14101,7 +14227,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 57,
+            "itemOrder": 59,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14118,7 +14244,7 @@
           "fiber": 0,
           "sugars": 65
         },
-        "defaultOrder": 57,
+        "defaultOrder": 59,
         "source": {
           "menu": {
             "tags": [],
@@ -14163,7 +14289,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 58,
+            "itemOrder": 60,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14180,7 +14306,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 58,
+        "defaultOrder": 60,
         "source": {
           "menu": {
             "tags": [],
@@ -14225,7 +14351,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 59,
+            "itemOrder": 61,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14242,7 +14368,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 59,
+        "defaultOrder": 61,
         "source": {
           "menu": {
             "tags": [],
@@ -14287,7 +14413,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 60,
+            "itemOrder": 62,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14300,7 +14426,7 @@
           "sodium": 110,
           "sugars": 63
         },
-        "defaultOrder": 60,
+        "defaultOrder": 62,
         "source": {
           "menu": {
             "tags": [],
@@ -14345,7 +14471,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 61,
+            "itemOrder": 63,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14358,7 +14484,7 @@
           "sodium": 90,
           "sugars": 65
         },
-        "defaultOrder": 61,
+        "defaultOrder": 63,
         "source": {
           "menu": {
             "tags": [],
@@ -14404,7 +14530,7 @@
           {
             "label": "Dave's Meals",
             "order": 0,
-            "itemOrder": 62,
+            "itemOrder": 64,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14421,7 +14547,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 62,
+        "defaultOrder": 64,
         "bundle": {
           "slots": [
             {
@@ -14580,7 +14706,7 @@
           {
             "label": "Dave's Meals",
             "order": 0,
-            "itemOrder": 63,
+            "itemOrder": 65,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14597,7 +14723,7 @@
           "fiber": 3,
           "sugars": 18
         },
-        "defaultOrder": 63,
+        "defaultOrder": 65,
         "bundle": {
           "slots": [
             {
@@ -14756,7 +14882,7 @@
           {
             "label": "Dave's Meals",
             "order": 0,
-            "itemOrder": 64,
+            "itemOrder": 66,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14773,7 +14899,7 @@
           "fiber": 3,
           "sugars": 13.5
         },
-        "defaultOrder": 64,
+        "defaultOrder": 66,
         "bundle": {
           "slots": [
             {
@@ -14932,7 +15058,7 @@
           {
             "label": "Dave's Meals",
             "order": 0,
-            "itemOrder": 65,
+            "itemOrder": 67,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -14949,7 +15075,7 @@
           "fiber": 3,
           "sugars": 8
         },
-        "defaultOrder": 65,
+        "defaultOrder": 67,
         "bundle": {
           "slots": [
             {
@@ -15086,7 +15212,7 @@
           {
             "label": "Dave's Meals",
             "order": 0,
-            "itemOrder": 66,
+            "itemOrder": 68,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15103,7 +15229,7 @@
           "fiber": 6,
           "sugars": 122
         },
-        "defaultOrder": 66,
+        "defaultOrder": 68,
         "bundle": {
           "slots": [
             {
@@ -15250,7 +15376,7 @@
           {
             "label": "Dave's Bites & Top Loaded",
             "order": 3,
-            "itemOrder": 67,
+            "itemOrder": 69,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15267,7 +15393,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 67,
+        "defaultOrder": 69,
         "bundle": {
           "slots": [
             {
@@ -15393,7 +15519,7 @@
           {
             "label": "NOT Chicken (Cauli)",
             "order": 4,
-            "itemOrder": 68,
+            "itemOrder": 70,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15410,7 +15536,7 @@
           "fiber": 3,
           "sugars": 12
         },
-        "defaultOrder": 68,
+        "defaultOrder": 70,
         "bundle": {
           "slots": [
             {
@@ -15569,7 +15695,7 @@
           {
             "label": "NOT Chicken (Cauli)",
             "order": 4,
-            "itemOrder": 69,
+            "itemOrder": 71,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15586,7 +15712,7 @@
           "fiber": 3,
           "sugars": 21
         },
-        "defaultOrder": 69,
+        "defaultOrder": 71,
         "bundle": {
           "slots": [
             {
@@ -15745,7 +15871,7 @@
           {
             "label": "NOT Chicken (Cauli)",
             "order": 4,
-            "itemOrder": 70,
+            "itemOrder": 72,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15762,7 +15888,7 @@
           "fiber": 3,
           "sugars": 16.5
         },
-        "defaultOrder": 70,
+        "defaultOrder": 72,
         "bundle": {
           "slots": [
             {
@@ -15921,7 +16047,7 @@
           {
             "label": "NOT Chicken (Cauli)",
             "order": 4,
-            "itemOrder": 71,
+            "itemOrder": 73,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -15938,7 +16064,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 71,
+        "defaultOrder": 73,
         "bundle": {
           "slots": [
             {
@@ -16075,7 +16201,7 @@
           {
             "label": "NOT Chicken (Cauli)",
             "order": 4,
-            "itemOrder": 72,
+            "itemOrder": 74,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16092,7 +16218,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 72,
+        "defaultOrder": 74,
         "bundle": {
           "slots": [
             {
@@ -16218,7 +16344,7 @@
           {
             "label": "Feed a Crowd",
             "order": 5,
-            "itemOrder": 73,
+            "itemOrder": 75,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16235,7 +16361,7 @@
           "fiber": 0,
           "sugars": 80
         },
-        "defaultOrder": 73,
+        "defaultOrder": 75,
         "bundle": {
           "slots": [
             {
@@ -16345,7 +16471,7 @@
           {
             "label": "Feed a Crowd",
             "order": 5,
-            "itemOrder": 74,
+            "itemOrder": 76,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16362,7 +16488,7 @@
           "fiber": 0,
           "sugars": 30
         },
-        "defaultOrder": 74,
+        "defaultOrder": 76,
         "bundle": {
           "slots": [
             {
@@ -16472,7 +16598,7 @@
           {
             "label": "Feed a Crowd",
             "order": 5,
-            "itemOrder": 75,
+            "itemOrder": 77,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16489,7 +16615,7 @@
           "fiber": 0,
           "sugars": 80
         },
-        "defaultOrder": 75,
+        "defaultOrder": 77,
         "bundle": {
           "slots": [
             {
@@ -16589,7 +16715,7 @@
           {
             "label": "Feed a Crowd",
             "order": 5,
-            "itemOrder": 76,
+            "itemOrder": 78,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16606,7 +16732,7 @@
           "fiber": 0,
           "sugars": 30
         },
-        "defaultOrder": 76,
+        "defaultOrder": 78,
         "bundle": {
           "slots": [
             {
@@ -16706,7 +16832,7 @@
           {
             "label": "Feed a Crowd",
             "order": 5,
-            "itemOrder": 77,
+            "itemOrder": 79,
             "sourceUrl": "https://daveshotchicken.com/menu/129981",
             "orderEvidence": "source_sequence"
           }
@@ -16723,7 +16849,7 @@
           "fiber": 0,
           "sugars": 90
         },
-        "defaultOrder": 77,
+        "defaultOrder": 79,
         "bundle": {
           "slots": [
             {
@@ -18710,11 +18836,27 @@
         ]
       },
       {
+        "id": "daves-hot-chicken-frozen-hi-c-orange-lavaburst",
+        "kind": "item",
+        "keys": [
+          "src:frozen-hi-c-orange-lavaburst",
+          "name:shakes and frozen drinks/frozen hi c orange lavaburst"
+        ]
+      },
+      {
         "id": "daves-hot-chicken-rocket-creme-slusher",
         "kind": "item",
         "keys": [
           "src:rocket-creme-slusher",
           "name:shakes and frozen drinks/rocket creme slusher"
+        ]
+      },
+      {
+        "id": "daves-hot-chicken-orange-creme-slusher",
+        "kind": "item",
+        "keys": [
+          "src:orange-creme-slusher",
+          "name:shakes and frozen drinks/orange creme slusher"
         ]
       },
       {
@@ -18903,7 +19045,7 @@
       }
     ]
   },
-  "reviewSha256": "e7fffd4797efc8817ae42170bf964384e5f54f9e08a46461ece4ba4b13a92b13",
+  "reviewSha256": "c958fef45ea31779114a8f24997399abd6b2eccfe6b38a1a8449b52e1ea7726c",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "daveshotchicken.com ordering site, store #1001 Hollywood CA",

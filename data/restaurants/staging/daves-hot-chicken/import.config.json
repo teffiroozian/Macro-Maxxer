@@ -128,14 +128,14 @@
       ["Frozen Minute Maid Strawberry Lemonade", "Minute Maid Pink Strawberry Lemonade"],
       ["Frozen Hi-C Flashin' Fruit Punch", "Hi-C Flashin Fruit Punch"],
       ["Frozen Powerade Mountain Berry Blast", "Powerade Mountain Berry Blast"],
+      ["Frozen Hi-C Orange LavaBurst", "Hi-C Orange Lavaburst"],
       ["Rocket Creme Slusher", "Creamy Slusher, Rocket Cream"],
+      ["Orange Creme Slusher", "Creamy Slusher, Hi-C Orange"],
       ["Strawberries and Creme Slusher", "Creamy Slusher, Strawberry Lemonade", "the sheet has no Strawberries and Creme row; its only strawberry Creamy Slusher (Strawberry Lemonade) is used"]
     ],
     "water": "Bottled Water",
-    "unusedRows": {
-      "Creamy Slusher, Hi-C Orange": "Not sold at the sampled store.",
-      "Hi-C Orange Lavaburst": "Not sold at the sampled store."
-    }
+    "frozenNote": "Frozen Hi-C Orange LavaBurst and Orange Creme Slusher are not sold at store #1001 but were on 9 and 8 of 12 stores read 2026-12-15 (Chicago #1051 and Dallas #1016 among them).",
+    "unusedRows": {}
   },
   "bottles": [
     { "name": "20 oz. Coke", "site": "20 oz. Coke", "label": "coca-cola-original", "container": "20oz-bottle" },

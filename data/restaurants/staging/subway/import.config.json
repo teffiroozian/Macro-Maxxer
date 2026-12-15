@@ -28,12 +28,22 @@
     "drinkLabels": {
       "url": "https://www.pepsicoproductfacts.com/",
       "note": "PepsiCo's own label service (services/labels/index?gtin=…) for the bottles Subway resells; Honest Kids from coca-cola.com/us/en/brands/honest. Kept in data/packaged-drinks.json."
+    },
+    "otherStores": {
+      "stores": {
+        "3456-0": [
+          "11703"
+        ]
+      },
+      "menuUrl": "https://www.subway.com/api/store-menu/<id>?locale=en-us",
+      "why": "Packaged sides store 1135-0 doesn't sell, with Subway's own printed panel (Miss Vickie's Spicy Dill Pickle)."
     }
   },
   "evidence": {
     "pdf": "evidence/pdf-rows.json",
     "store": "evidence/store-1135-0.json",
-    "bottleLabels": "evidence/bottle-labels.json"
+    "bottleLabels": "evidence/bottle-labels.json",
+    "otherStores": "evidence/other-stores.json"
   },
   "reader": "scripts/pipeline/trial/subway-import.mjs",
   "sourceType": "Subway's ordering site per store (printed panel per size, unrounded per-part numbers, default builds) cross-checked against Subway's national nutrition PDF.",

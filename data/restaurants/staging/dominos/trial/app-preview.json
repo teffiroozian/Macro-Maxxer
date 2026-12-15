@@ -18013,8 +18013,8 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings",
-        "name": "Honey BBQ Wings",
+        "id": "dominos-mild-buffalo-wings",
+        "name": "Mild Buffalo Wings",
         "image": "/logo.svg",
         "category": "Chicken",
         "categories": [
@@ -18031,6 +18031,242 @@
           }
         ],
         "nutrition": {
+          "calories": 520,
+          "protein": 30,
+          "carbs": 20,
+          "totalFat": 40,
+          "satFat": 10,
+          "transFat": 0,
+          "cholesterol": 220,
+          "sodium": 2840,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "defaultOrder": 26,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Domino's",
+            "menu": {
+              "itemIds": [
+                "S_MILDWING"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.dominos.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+              "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+              "retrievedAt": "2026-12-07T19:40:33.099Z",
+              "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+              "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+              "matchedBy": "store menu product code + config row map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "variants": [
+          {
+            "id": "dominos-mild-buffalo-wings-8-piece",
+            "label": "8-Piece",
+            "image": "/logo.svg",
+            "categories": [
+              "Chicken"
+            ],
+            "nutrition": {
+              "calories": 520,
+              "protein": 30,
+              "carbs": 20,
+              "totalFat": 40,
+              "satFat": 10,
+              "transFat": 0,
+              "cholesterol": 220,
+              "sodium": 2840,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "W08PMLDW"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                  "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                  "retrievedAt": "2026-12-07T19:40:33.099Z",
+                  "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                  "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "dominos-mild-buffalo-wings-16-piece",
+            "label": "16-Piece",
+            "image": "/logo.svg",
+            "categories": [
+              "Chicken"
+            ],
+            "nutrition": {
+              "calories": 1040,
+              "protein": 60,
+              "carbs": 40,
+              "totalFat": 80,
+              "satFat": 20,
+              "transFat": 0,
+              "cholesterol": 440,
+              "sodium": 5680,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "W16PMLDW"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                  "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                  "retrievedAt": "2026-12-07T19:40:33.099Z",
+                  "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4",
+                  "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "dominos-mild-buffalo-wings-32-piece",
+            "label": "32-Piece",
+            "image": "/logo.svg",
+            "categories": [
+              "Chicken"
+            ],
+            "nutrition": {
+              "calories": 2080,
+              "protein": 120,
+              "carbs": 80,
+              "totalFat": 160,
+              "satFat": 40,
+              "transFat": 0,
+              "cholesterol": 880,
+              "sodium": 11360,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "W32PMLDW"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+                  "linkedFrom": "https://www.dominos.com/content/nutrition ('Nutrition details (PDF)'; dominos.com/en/pages/content/nutritional/cal-o-meter redirects there)",
+                  "retrievedAt": "2026-12-07T19:40:33.099Z",
+                  "provider": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8",
+                  "panel": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          }
+        ],
+        "defaultVariantId": "dominos-mild-buffalo-wings-8-piece",
+        "customization": {
+          "ingredientCategories": [
+            {
+              "name": "Dipping Cups",
+              "id": "dominos-edits-dipping-cups",
+              "ingredients": [
+                "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+                "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+                "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+                "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+                "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
+                "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on"
+              ],
+              "allowNone": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "dominos-honey-bbq-wings",
+        "name": "Honey BBQ Wings",
+        "image": "/logo.svg",
+        "category": "Chicken",
+        "categories": [
+          "Chicken"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Chicken",
+            "order": 4,
+            "itemOrder": 27,
+            "sourceUrl": "https://www.dominos.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
           "calories": 620,
           "protein": 30,
           "carbs": 44,
@@ -18042,7 +18278,7 @@
           "fiber": 0,
           "sugars": 26
         },
-        "defaultOrder": 26,
+        "defaultOrder": 27,
         "source": {
           "menu": {
             "tags": [],
@@ -18261,7 +18497,7 @@
           {
             "label": "Chicken",
             "order": 4,
-            "itemOrder": 27,
+            "itemOrder": 28,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18278,7 +18514,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 27,
+        "defaultOrder": 28,
         "source": {
           "menu": {
             "tags": [],
@@ -18497,7 +18733,7 @@
           {
             "label": "Chicken",
             "order": 4,
-            "itemOrder": 28,
+            "itemOrder": 29,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18514,7 +18750,7 @@
           "fiber": 0,
           "sugars": 20
         },
-        "defaultOrder": 28,
+        "defaultOrder": 29,
         "source": {
           "menu": {
             "tags": [],
@@ -18733,7 +18969,7 @@
           {
             "label": "Chicken",
             "order": 4,
-            "itemOrder": 29,
+            "itemOrder": 30,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18750,7 +18986,7 @@
           "fiber": 0,
           "sugars": 2
         },
-        "defaultOrder": 29,
+        "defaultOrder": 30,
         "source": {
           "menu": {
             "tags": [],
@@ -18969,7 +19205,7 @@
           {
             "label": "Chicken",
             "order": 4,
-            "itemOrder": 30,
+            "itemOrder": 31,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18986,7 +19222,7 @@
           "fiber": 0,
           "sugars": 2.67
         },
-        "defaultOrder": 30,
+        "defaultOrder": 31,
         "source": {
           "menu": {
             "tags": [],
@@ -19205,7 +19441,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 31,
+            "itemOrder": 32,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19222,7 +19458,7 @@
           "fiber": 3,
           "sugars": 90
         },
-        "defaultOrder": 31,
+        "defaultOrder": 32,
         "source": {
           "menu": {
             "tags": [],
@@ -19268,7 +19504,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 32,
+            "itemOrder": 33,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19285,7 +19521,7 @@
           "fiber": 0,
           "sugars": 75
         },
-        "defaultOrder": 32,
+        "defaultOrder": 33,
         "source": {
           "menu": {
             "tags": [],
@@ -19331,7 +19567,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 33,
+            "itemOrder": 34,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19348,7 +19584,7 @@
           "fiber": 2,
           "sugars": 85
         },
-        "defaultOrder": 33,
+        "defaultOrder": 34,
         "source": {
           "menu": {
             "tags": [],
@@ -19394,7 +19630,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 34,
+            "itemOrder": 35,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19411,7 +19647,7 @@
           "fiber": 1,
           "sugars": 80
         },
-        "defaultOrder": 34,
+        "defaultOrder": 35,
         "source": {
           "menu": {
             "tags": [],
@@ -19457,7 +19693,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 35,
+            "itemOrder": 36,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19474,7 +19710,7 @@
           "fiber": 4,
           "sugars": 68
         },
-        "defaultOrder": 35,
+        "defaultOrder": 36,
         "source": {
           "menu": {
             "tags": [],
@@ -19640,7 +19876,7 @@
           {
             "label": "Desserts",
             "order": 5,
-            "itemOrder": 36,
+            "itemOrder": 37,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19657,7 +19893,7 @@
           "fiber": 9,
           "sugars": 162
         },
-        "defaultOrder": 36,
+        "defaultOrder": 37,
         "source": {
           "menu": {
             "tags": [],
@@ -19703,7 +19939,7 @@
           {
             "label": "Oven-Baked Pastas",
             "order": 6,
-            "itemOrder": 37,
+            "itemOrder": 38,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19720,7 +19956,7 @@
           "fiber": 2,
           "sugars": 6
         },
-        "defaultOrder": 37,
+        "defaultOrder": 38,
         "source": {
           "menu": {
             "tags": [],
@@ -19766,7 +20002,7 @@
           {
             "label": "Oven-Baked Pastas",
             "order": 6,
-            "itemOrder": 38,
+            "itemOrder": 39,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19783,7 +20019,7 @@
           "fiber": 2,
           "sugars": 6
         },
-        "defaultOrder": 38,
+        "defaultOrder": 39,
         "source": {
           "menu": {
             "tags": [],
@@ -19829,7 +20065,7 @@
           {
             "label": "Oven-Baked Pastas",
             "order": 6,
-            "itemOrder": 39,
+            "itemOrder": 40,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19846,7 +20082,7 @@
           "fiber": 2,
           "sugars": 5
         },
-        "defaultOrder": 39,
+        "defaultOrder": 40,
         "source": {
           "menu": {
             "tags": [],
@@ -19892,7 +20128,7 @@
           {
             "label": "Oven-Baked Sandwiches",
             "order": 7,
-            "itemOrder": 40,
+            "itemOrder": 41,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19909,7 +20145,7 @@
           "fiber": 0,
           "sugars": 6
         },
-        "defaultOrder": 40,
+        "defaultOrder": 41,
         "source": {
           "menu": {
             "tags": [],
@@ -19955,7 +20191,7 @@
           {
             "label": "Oven-Baked Sandwiches",
             "order": 7,
-            "itemOrder": 41,
+            "itemOrder": 42,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19972,7 +20208,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 41,
+        "defaultOrder": 42,
         "source": {
           "menu": {
             "tags": [],
@@ -20018,7 +20254,7 @@
           {
             "label": "Oven-Baked Sandwiches",
             "order": 7,
-            "itemOrder": 42,
+            "itemOrder": 43,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20035,7 +20271,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 42,
+        "defaultOrder": 43,
         "source": {
           "menu": {
             "tags": [],
@@ -20081,7 +20317,7 @@
           {
             "label": "Oven-Baked Sandwiches",
             "order": 7,
-            "itemOrder": 43,
+            "itemOrder": 44,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20098,7 +20334,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 43,
+        "defaultOrder": 44,
         "source": {
           "menu": {
             "tags": [],
@@ -20144,7 +20380,7 @@
           {
             "label": "Oven-Baked Sandwiches",
             "order": 7,
-            "itemOrder": 44,
+            "itemOrder": 45,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20161,7 +20397,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 44,
+        "defaultOrder": 45,
         "source": {
           "menu": {
             "tags": [],
@@ -20207,7 +20443,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 45,
+            "itemOrder": 46,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20224,7 +20460,7 @@
           "fiber": 1,
           "sugars": 3
         },
-        "defaultOrder": 45,
+        "defaultOrder": 46,
         "source": {
           "menu": {
             "tags": [],
@@ -20287,7 +20523,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 46,
+            "itemOrder": 47,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20304,7 +20540,7 @@
           "fiber": 2,
           "sugars": 3
         },
-        "defaultOrder": 46,
+        "defaultOrder": 47,
         "source": {
           "menu": {
             "tags": [],
@@ -20367,7 +20603,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 47,
+            "itemOrder": 48,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20384,7 +20620,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 47,
+        "defaultOrder": 48,
         "source": {
           "menu": {
             "tags": [],
@@ -20430,7 +20666,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 48,
+            "itemOrder": 49,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20447,7 +20683,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 48,
+        "defaultOrder": 49,
         "source": {
           "menu": {
             "tags": [],
@@ -20493,7 +20729,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 49,
+            "itemOrder": 50,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20510,7 +20746,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 49,
+        "defaultOrder": 50,
         "source": {
           "menu": {
             "tags": [],
@@ -20556,7 +20792,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 50,
+            "itemOrder": 51,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20573,7 +20809,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 50,
+        "defaultOrder": 51,
         "source": {
           "menu": {
             "tags": [],
@@ -20619,7 +20855,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 51,
+            "itemOrder": 52,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20636,7 +20872,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 51,
+        "defaultOrder": 52,
         "source": {
           "menu": {
             "tags": [],
@@ -20682,7 +20918,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 52,
+            "itemOrder": 53,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20699,7 +20935,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 52,
+        "defaultOrder": 53,
         "source": {
           "menu": {
             "tags": [],
@@ -20745,7 +20981,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 53,
+            "itemOrder": 54,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20762,7 +20998,7 @@
           "fiber": 0,
           "sugars": 13
         },
-        "defaultOrder": 53,
+        "defaultOrder": 54,
         "source": {
           "menu": {
             "tags": [],
@@ -20808,7 +21044,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 54,
+            "itemOrder": 55,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20825,7 +21061,7 @@
           "fiber": 1,
           "sugars": 15
         },
-        "defaultOrder": 54,
+        "defaultOrder": 55,
         "source": {
           "menu": {
             "tags": [],
@@ -20871,7 +21107,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 55,
+            "itemOrder": 56,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20888,7 +21124,7 @@
           "fiber": 0,
           "sugars": 52
         },
-        "defaultOrder": 55,
+        "defaultOrder": 56,
         "source": {
           "menu": {
             "tags": [],
@@ -20934,7 +21170,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 56,
+            "itemOrder": 57,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20951,7 +21187,7 @@
           "fiber": 0,
           "sugars": 1
         },
-        "defaultOrder": 56,
+        "defaultOrder": 57,
         "source": {
           "menu": {
             "tags": [],
@@ -20997,7 +21233,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 57,
+            "itemOrder": 58,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21014,7 +21250,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 57,
+        "defaultOrder": 58,
         "source": {
           "menu": {
             "tags": [],
@@ -21060,7 +21296,7 @@
           {
             "label": "Extras",
             "order": 10,
-            "itemOrder": 58,
+            "itemOrder": 59,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21077,7 +21313,7 @@
           "fiber": 0,
           "sugars": 4
         },
-        "defaultOrder": 58,
+        "defaultOrder": 59,
         "source": {
           "menu": {
             "tags": [],
@@ -21123,7 +21359,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 59,
+            "itemOrder": 60,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21140,7 +21376,7 @@
           "fiber": 0,
           "sugars": 65
         },
-        "defaultOrder": 59,
+        "defaultOrder": 60,
         "source": {
           "menu": {
             "tags": [],
@@ -21291,7 +21527,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 60,
+            "itemOrder": 61,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21308,7 +21544,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 60,
+        "defaultOrder": 61,
         "source": {
           "menu": {
             "tags": [],
@@ -21447,6 +21683,69 @@
         "defaultVariantId": "dominos-diet-coke-20-oz-bottle"
       },
       {
+        "id": "dominos-coca-cola-zero-sugar",
+        "name": "Coca-Cola Zero Sugar",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 9,
+            "itemOrder": 62,
+            "sourceUrl": "https://www.dominos.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 0,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 65,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "defaultOrder": 62,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Domino's",
+            "menu": {
+              "itemIds": [
+                "F_ZERO"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.dominos.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.coca-cola.com/us/en/brands/coca-cola/products/zero/zero-sugar",
+              "linkedFrom": "packaged-drinks reference (maker's label)",
+              "retrievedAt": "2026-12-07",
+              "provider": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+              "panel": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+              "matchedBy": "store menu product code + config row map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
         "id": "dominos-fanta-orange",
         "name": "Fanta® Orange",
         "image": "/logo.svg",
@@ -21459,7 +21758,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 61,
+            "itemOrder": 63,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21472,7 +21771,7 @@
           "sodium": 80,
           "sugars": 73
         },
-        "defaultOrder": 61,
+        "defaultOrder": 63,
         "source": {
           "menu": {
             "tags": [],
@@ -21615,7 +21914,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 62,
+            "itemOrder": 64,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21628,7 +21927,7 @@
           "sodium": 110,
           "sugars": 63
         },
-        "defaultOrder": 62,
+        "defaultOrder": 64,
         "source": {
           "menu": {
             "tags": [],
@@ -21759,6 +22058,174 @@
         "defaultVariantId": "dominos-sprite-20-oz-bottle"
       },
       {
+        "id": "dominos-mr-pibb",
+        "name": "Mr. Pibb",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 9,
+            "itemOrder": 65,
+            "sourceUrl": "https://www.dominos.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 250,
+          "protein": 0,
+          "carbs": 67,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 60,
+          "fiber": 0,
+          "sugars": 67
+        },
+        "defaultOrder": 65,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Domino's",
+            "menu": {
+              "itemIds": [
+                "F_MRPIBB"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.dominos.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+              "linkedFrom": "packaged-drinks reference (maker's label)",
+              "retrievedAt": "2026-12-15",
+              "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+              "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+              "matchedBy": "store menu product code + config row map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "variants": [
+          {
+            "id": "dominos-mr-pibb-20-oz-bottle",
+            "label": "20 oz bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 250,
+              "protein": 0,
+              "carbs": 67,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 60,
+              "fiber": 0,
+              "sugars": 67
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "20BPIBB"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "dominos-mr-pibb-2-liter-bottle",
+            "label": "2-liter bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 850,
+              "protein": 0,
+              "carbs": 225,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 200,
+              "fiber": 0,
+              "sugars": 225
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "2LTBPIBB"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/mr-pibb/original",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                  "panel": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          }
+        ],
+        "defaultVariantId": "dominos-mr-pibb-20-oz-bottle"
+      },
+      {
         "id": "dominos-dasani-bottle-water",
         "name": "Dasani® Bottle Water",
         "image": "/logo.svg",
@@ -21771,7 +22238,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 63,
+            "itemOrder": 66,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21788,7 +22255,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 63,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -21834,7 +22301,7 @@
           {
             "label": "Drinks",
             "order": 9,
-            "itemOrder": 64,
+            "itemOrder": 67,
             "sourceUrl": "https://www.dominos.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21851,7 +22318,7 @@
           "fiber": 0,
           "sugars": 73
         },
-        "defaultOrder": 64,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -21988,6 +22455,237 @@
           }
         ],
         "defaultVariantId": "dominos-minute-maid-fruit-punch-20-oz-bottle"
+      },
+      {
+        "id": "dominos-lemonade-bottle",
+        "name": "Lemonade Bottle",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 9,
+            "itemOrder": 68,
+            "sourceUrl": "https://www.dominos.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 250,
+          "protein": 0,
+          "carbs": 73,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 90,
+          "fiber": 0,
+          "sugars": 68
+        },
+        "defaultOrder": 68,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Domino's",
+            "menu": {
+              "itemIds": [
+                "F_LEMND"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.dominos.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+              "linkedFrom": "packaged-drinks reference (maker's label)",
+              "retrievedAt": "2026-12-15",
+              "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+              "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+              "matchedBy": "store menu product code + config row map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "variants": [
+          {
+            "id": "dominos-lemonade-bottle-20-oz-bottle",
+            "label": "20 oz bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 250,
+              "protein": 0,
+              "carbs": 73,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 90,
+              "fiber": 0,
+              "sugars": 68
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "D20BLEMO"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          },
+          {
+            "id": "dominos-lemonade-bottle-2-liter-bottle",
+            "label": "2-liter bottle",
+            "image": "/logo.svg",
+            "categories": [
+              "Drinks"
+            ],
+            "nutrition": {
+              "calories": 850,
+              "protein": 0,
+              "carbs": 245,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 300,
+              "fiber": 0,
+              "sugars": 228
+            },
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Domino's",
+                "menu": {
+                  "itemIds": [
+                    "D2LBLEMO"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.dominos.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade",
+                  "linkedFrom": "packaged-drinks reference (maker's label)",
+                  "retrievedAt": "2026-12-15",
+                  "provider": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                  "panel": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+                  "matchedBy": "store menu product code + config row map"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          }
+        ],
+        "defaultVariantId": "dominos-lemonade-bottle-20-oz-bottle"
+      },
+      {
+        "id": "dominos-pink-lemonade",
+        "name": "Pink Lemonade",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 9,
+            "itemOrder": 69,
+            "sourceUrl": "https://www.dominos.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 850,
+          "protein": 0,
+          "carbs": 245,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 300,
+          "fiber": 0,
+          "sugars": 228
+        },
+        "defaultOrder": 69,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Domino's",
+            "menu": {
+              "itemIds": [
+                "F_PLEMON"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.dominos.com/menu"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/pink-lemonade",
+              "linkedFrom": "packaged-drinks reference (maker's label)",
+              "retrievedAt": "2026-12-15",
+              "provider": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+              "panel": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+              "matchedBy": "store menu product code + config row map"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
       }
     ],
     "ingredients": [
@@ -84406,7 +85104,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
         "name": "Slice Sauce Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84447,7 +85145,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
         "name": "Hot Buffalo Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84488,7 +85186,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
         "name": "Sweet Mango Habanero Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84529,7 +85227,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
         "name": "Honey BBQ Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84570,7 +85268,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-ranch-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
         "name": "Ranch Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84611,7 +85309,7 @@
         }
       },
       {
-        "id": "dominos-honey-bbq-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "id": "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
         "name": "Blue Cheese Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84652,7 +85350,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
         "name": "Slice Sauce Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84693,7 +85391,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
         "name": "Hot Buffalo Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84734,7 +85432,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
         "name": "Sweet Mango Habanero Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84775,7 +85473,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
         "name": "Honey BBQ Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84816,7 +85514,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-ranch-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-ranch-dipping-cup-add-on",
         "name": "Ranch Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84857,7 +85555,7 @@
         }
       },
       {
-        "id": "dominos-plain-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "id": "dominos-honey-bbq-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
         "name": "Blue Cheese Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84898,7 +85596,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
         "name": "Slice Sauce Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84939,7 +85637,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
         "name": "Hot Buffalo Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -84980,7 +85678,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
         "name": "Sweet Mango Habanero Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85021,7 +85719,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
         "name": "Honey BBQ Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85062,7 +85760,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-ranch-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-ranch-dipping-cup-add-on",
         "name": "Ranch Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85103,7 +85801,7 @@
         }
       },
       {
-        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "id": "dominos-plain-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
         "name": "Blue Cheese Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85144,7 +85842,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
         "name": "Slice Sauce Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85185,7 +85883,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
         "name": "Hot Buffalo Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85226,7 +85924,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
         "name": "Sweet Mango Habanero Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85267,7 +85965,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
         "name": "Honey BBQ Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85308,7 +86006,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-ranch-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-ranch-dipping-cup-add-on",
         "name": "Ranch Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85349,7 +86047,7 @@
         }
       },
       {
-        "id": "dominos-garlic-parmesan-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "id": "dominos-sweet-mango-habanero-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
         "name": "Blue Cheese Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85390,7 +86088,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
         "name": "Slice Sauce Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85431,7 +86129,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
         "name": "Hot Buffalo Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85472,7 +86170,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
         "name": "Sweet Mango Habanero Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85513,7 +86211,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
         "name": "Honey BBQ Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85554,7 +86252,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-ranch-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-ranch-dipping-cup-add-on",
         "name": "Ranch Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85595,7 +86293,7 @@
         }
       },
       {
-        "id": "dominos-boneless-chicken--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "id": "dominos-garlic-parmesan-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
         "name": "Blue Cheese Dipping Cup",
         "categories": [
           "Dipping Cups"
@@ -85636,6 +86334,252 @@
         }
       },
       {
+        "id": "dominos-boneless-chicken--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "name": "Slice Sauce Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 170,
+          "protein": 1,
+          "carbs": 2,
+          "totalFat": 18,
+          "satFat": 3.5,
+          "transFat": 0,
+          "cholesterol": 15,
+          "sodium": 370,
+          "fiber": 0,
+          "sugars": 1
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1518,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 170,
+            "protein": 1,
+            "carbs": 2,
+            "totalFat": 18,
+            "satFat": 3.5,
+            "transFat": 0,
+            "cholesterol": 15,
+            "sodium": 370,
+            "fiber": 0,
+            "sugars": 1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Slice Sauce (1 cup): 170 cal"
+          }
+        }
+      },
+      {
+        "id": "dominos-boneless-chicken--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "name": "Hot Buffalo Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 15,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 1,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 860,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1519,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 15,
+            "protein": 0,
+            "carbs": 1,
+            "totalFat": 1,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 860,
+            "fiber": 0,
+            "sugars": 0
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Hot Buffalo (1 cup): 15 cal"
+          }
+        }
+      },
+      {
+        "id": "dominos-boneless-chicken--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "name": "Sweet Mango Habanero Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 70,
+          "protein": 0,
+          "carbs": 17,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 65,
+          "fiber": 0,
+          "sugars": 13
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1520,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 70,
+            "protein": 0,
+            "carbs": 17,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 65,
+            "fiber": 0,
+            "sugars": 13
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Sweet Mango Habanero (1 cup): 70 cal"
+          }
+        }
+      },
+      {
+        "id": "dominos-boneless-chicken--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "name": "Honey BBQ Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 70,
+          "protein": 0,
+          "carbs": 17,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 310,
+          "fiber": 1,
+          "sugars": 15
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1521,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 70,
+            "protein": 0,
+            "carbs": 17,
+            "totalFat": 0,
+            "satFat": 0,
+            "transFat": 0,
+            "cholesterol": 0,
+            "sodium": 310,
+            "fiber": 1,
+            "sugars": 15
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Honey BBQ (1 cup): 70 cal"
+          }
+        }
+      },
+      {
+        "id": "dominos-boneless-chicken--dipping-cups-ranch-dipping-cup-add-on",
+        "name": "Ranch Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 160,
+          "protein": 0,
+          "carbs": 1,
+          "totalFat": 17,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 5,
+          "sodium": 300,
+          "fiber": 0,
+          "sugars": 1
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1522,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 160,
+            "protein": 0,
+            "carbs": 1,
+            "totalFat": 17,
+            "satFat": 3,
+            "transFat": 0,
+            "cholesterol": 5,
+            "sodium": 300,
+            "fiber": 0,
+            "sugars": 1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Ranch (1 cup): 160 cal"
+          }
+        }
+      },
+      {
+        "id": "dominos-boneless-chicken--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "name": "Blue Cheese Dipping Cup",
+        "categories": [
+          "Dipping Cups"
+        ],
+        "nutrition": {
+          "calories": 200,
+          "protein": 1,
+          "carbs": 2,
+          "totalFat": 21,
+          "satFat": 4,
+          "transFat": 0,
+          "cholesterol": 20,
+          "sodium": 270,
+          "fiber": 0,
+          "sugars": 1
+        },
+        "maxQuantity": 1,
+        "defaultOrder": 1523,
+        "nutritionDeltaByCount": {
+          "1": {
+            "calories": 200,
+            "protein": 1,
+            "carbs": 2,
+            "totalFat": 21,
+            "satFat": 4,
+            "transFat": 0,
+            "cholesterol": 20,
+            "sodium": 270,
+            "fiber": 0,
+            "sugars": 1
+          }
+        },
+        "source": {
+          "trial": {
+            "level": "L1",
+            "calories": "PDF DIPPING CUPS Blue Cheese (1 cup): 200 cal"
+          }
+        }
+      },
+      {
         "id": "dominos-cinnamon-bread-bites--included-sweet-icing-dipping-cup",
         "name": "Sweet Icing Dipping Cup",
         "categories": [
@@ -85654,7 +86598,7 @@
           "sugars": 52
         },
         "maxQuantity": 1,
-        "defaultOrder": 1518,
+        "defaultOrder": 1524,
         "nutritionDeltaByCount": {
           "0": {
             "calories": -220,
@@ -85695,7 +86639,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 1519,
+        "defaultOrder": 1525,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 220,
@@ -85736,7 +86680,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 1520,
+        "defaultOrder": 1526,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 230,
@@ -85777,7 +86721,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 1521,
+        "defaultOrder": 1527,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 130,
@@ -85818,7 +86762,7 @@
           "sugars": 1
         },
         "maxQuantity": 1,
-        "defaultOrder": 1522,
+        "defaultOrder": 1528,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 220,
@@ -85859,7 +86803,7 @@
           "sugars": 0
         },
         "maxQuantity": 1,
-        "defaultOrder": 1523,
+        "defaultOrder": 1529,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 230,
@@ -85900,7 +86844,7 @@
           "sugars": 4
         },
         "maxQuantity": 1,
-        "defaultOrder": 1524,
+        "defaultOrder": 1530,
         "nutritionDeltaByCount": {
           "1": {
             "calories": 130,
@@ -97896,6 +98840,80 @@
         ]
       },
       {
+        "id": "dominos-mild-buffalo-wings",
+        "kind": "item",
+        "keys": [
+          "src:S_MILDWING",
+          "name:chicken/mild buffalo wings"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings-8-piece",
+        "kind": "variant",
+        "keys": [
+          "dominos-mild-buffalo-wings/variant-source:W08PMLDW",
+          "dominos-mild-buffalo-wings/variant:8 piece"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings-16-piece",
+        "kind": "variant",
+        "keys": [
+          "dominos-mild-buffalo-wings/variant-source:W16PMLDW",
+          "dominos-mild-buffalo-wings/variant:16 piece"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings-32-piece",
+        "kind": "variant",
+        "keys": [
+          "dominos-mild-buffalo-wings/variant-source:W32PMLDW",
+          "dominos-mild-buffalo-wings/variant:32 piece"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-slice-sauce-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:SIDSLICE:add-on"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-hot-buffalo-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:HOTCUP:add-on"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-sweet-mango-habanero-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:SMHAB:add-on"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-honey-bbq-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:BBQC:add-on"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-ranch-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:SIDRAN:add-on"
+        ]
+      },
+      {
+        "id": "dominos-mild-buffalo-wings--dipping-cups-blue-cheese-dipping-cup-add-on",
+        "kind": "ingredient",
+        "keys": [
+          "dominos-mild-buffalo-wings/ingredient:dipping-cups:Bd:add-on"
+        ]
+      },
+      {
         "id": "dominos-honey-bbq-wings",
         "kind": "item",
         "keys": [
@@ -98603,6 +99621,14 @@
         ]
       },
       {
+        "id": "dominos-coca-cola-zero-sugar",
+        "kind": "item",
+        "keys": [
+          "src:F_ZERO",
+          "name:drinks/coca cola zero sugar"
+        ]
+      },
+      {
         "id": "dominos-fanta-orange",
         "kind": "item",
         "keys": [
@@ -98651,6 +99677,30 @@
         ]
       },
       {
+        "id": "dominos-mr-pibb",
+        "kind": "item",
+        "keys": [
+          "src:F_MRPIBB",
+          "name:drinks/mr pibb"
+        ]
+      },
+      {
+        "id": "dominos-mr-pibb-20-oz-bottle",
+        "kind": "variant",
+        "keys": [
+          "dominos-mr-pibb/variant-source:20BPIBB",
+          "dominos-mr-pibb/variant:20 oz bottle"
+        ]
+      },
+      {
+        "id": "dominos-mr-pibb-2-liter-bottle",
+        "kind": "variant",
+        "keys": [
+          "dominos-mr-pibb/variant-source:2LTBPIBB",
+          "dominos-mr-pibb/variant:2 liter bottle"
+        ]
+      },
+      {
         "id": "dominos-dasani-bottle-water",
         "kind": "item",
         "keys": [
@@ -98681,10 +99731,42 @@
           "dominos-minute-maid-fruit-punch/variant-source:D2LBFPN",
           "dominos-minute-maid-fruit-punch/variant:2 liter bottle"
         ]
+      },
+      {
+        "id": "dominos-lemonade-bottle",
+        "kind": "item",
+        "keys": [
+          "src:F_LEMND",
+          "name:drinks/lemonade bottle"
+        ]
+      },
+      {
+        "id": "dominos-lemonade-bottle-20-oz-bottle",
+        "kind": "variant",
+        "keys": [
+          "dominos-lemonade-bottle/variant-source:D20BLEMO",
+          "dominos-lemonade-bottle/variant:20 oz bottle"
+        ]
+      },
+      {
+        "id": "dominos-lemonade-bottle-2-liter-bottle",
+        "kind": "variant",
+        "keys": [
+          "dominos-lemonade-bottle/variant-source:D2LBLEMO",
+          "dominos-lemonade-bottle/variant:2 liter bottle"
+        ]
+      },
+      {
+        "id": "dominos-pink-lemonade",
+        "kind": "item",
+        "keys": [
+          "src:F_PLEMON",
+          "name:drinks/pink lemonade"
+        ]
       }
     ]
   },
-  "reviewSha256": "8ab4cdb093d331095f8190e00c7e7272cb55ce9e7c24172461e373104dcd5335",
+  "reviewSha256": "b346d92bf3bffe22d3ab91a9618547034be35c2866753b95fe00bda466002e0b",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Domino's #1100, 2601 Plymouth Rd, Ann Arbor, MI 48105",

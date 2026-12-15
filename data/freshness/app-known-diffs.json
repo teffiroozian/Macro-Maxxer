@@ -47,7 +47,8 @@
     "Parmesan Cheese Packets",
     "Philly Cheese Steak (Pizza)",
     "Red Pepper Packets",
-    "Red Pepper Seasoning Flakes"
+    "Red Pepper Seasoning Flakes",
+    "Side Jalapenos"
    ],
    "app": [
     "Buffalo Chicken Sandwich",
@@ -58,7 +59,13 @@
     "Classic Garden Salad",
     "Italian Sandwich",
     "Philly Cheese Steak"
-   ]
+   ],
+   "waiting": {
+    "why": "Domino's doesn't publish how much comes in the side cup",
+    "items": [
+     "Side Jalapenos"
+    ]
+   }
   },
   "panera": {
    "reviewedAt": "2026-12-15",

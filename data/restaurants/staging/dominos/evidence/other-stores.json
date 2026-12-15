@@ -1,0 +1,445 @@
+{
+ "url": "https://order.dominos.com/power/store/<id>/menu?lang=en&structured=true",
+ "retrievedAt": "2026-12-15T22:53:16.656Z",
+ "why": "National products the Ann Arbor store doesn't sell (4140 Atlanta, GA; 8376 Los Angeles, CA). Only these products are read from them.",
+ "stores": {
+  "4140": {
+   "products": {
+    "F_ZERO": {
+     "AvailableToppings": "",
+     "AvailableSides": "",
+     "Code": "F_ZERO",
+     "DefaultToppings": "",
+     "DefaultSides": "",
+     "Description": " Real Coca-Cola® Taste! Now you can cut back on sugar without sacrificing the great Coca-Cola taste you know and love. Coca-Cola Zero Sugar offers you real Coca-Cola taste and uplifting refreshment without any sugar.",
+     "ImageCode": "F_ZERO",
+     "Local": true,
+     "Name": "Coca-Cola Zero Sugar",
+     "ProductType": "Drinks",
+     "Tags": {
+      "OptionQtys": [
+       1
+      ],
+      "MaxOptionQty": "1",
+      "DefaultVariant": "D20BZRO"
+     },
+     "Variants": [
+      "D20BZRO"
+     ]
+    },
+    "F_LEMND": {
+     "AvailableToppings": "",
+     "AvailableSides": "",
+     "Code": "F_LEMND",
+     "DefaultToppings": "",
+     "DefaultSides": "",
+     "Description": "Made with the goodness of real lemons, Minute Maid® Lemonade is the quintessential refreshing beverage with the great taste of a simpler time.",
+     "ImageCode": "F_LEMND",
+     "Local": true,
+     "Name": "Lemonade Bottle",
+     "ProductType": "Drinks",
+     "Tags": {
+      "OptionQtys": [
+       1
+      ],
+      "MaxOptionQty": "1",
+      "DefaultVariant": "D2LBLEMO"
+     },
+     "Variants": [
+      "D20BLEMO",
+      "D2LBLEMO"
+     ]
+    },
+    "F_PLEMON": {
+     "AvailableToppings": "",
+     "AvailableSides": "",
+     "Code": "F_PLEMON",
+     "DefaultToppings": "",
+     "DefaultSides": "",
+     "Description": "",
+     "ImageCode": "F_PLEMON",
+     "Local": true,
+     "Name": "Pink Lemonade",
+     "ProductType": "Drinks",
+     "Tags": {
+      "OptionQtys": [
+       1
+      ],
+      "MaxOptionQty": "1",
+      "DefaultVariant": "D2LBPLEM"
+     },
+     "Variants": [
+      "D2LBPLEM"
+     ]
+    },
+    "S_MILDWING": {
+     "AvailableToppings": "",
+     "AvailableSides": "SIDSLICE,HOTCUP,SMHAB,BBQC,SIDRAN,Bd",
+     "Code": "S_MILDWING",
+     "DefaultToppings": "",
+     "DefaultSides": "",
+     "Description": "Marinated and oven-baked, then smothered in mild buffalo sauce. Customize with your choice of dipping cup.",
+     "ImageCode": "S_MILDWING",
+     "Local": true,
+     "Name": "Mild Buffalo Wings",
+     "ProductType": "Wings",
+     "Tags": {
+      "OptionQtys": [
+       "0",
+       "0.5",
+       "1",
+       "1.5",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "MaxOptionQty": "99",
+      "IsDisplayedOnMakeline": true,
+      "CCABaseBlock": true,
+      "SingleUsePlastic": true,
+      "sodiumWarningEnabled": true,
+      "BundleBuilderProducts": true,
+      "Wings": true,
+      "EffectiveOn": "2011-02-21",
+      "BvCode": "BoneIn",
+      "BazaarVoice": true,
+      "DefaultVariant": "W08PMLDW"
+     },
+     "Variants": [
+      "W08PMLDW",
+      "W16PMLDW",
+      "W32PMLDW"
+     ]
+    }
+   },
+   "variants": {
+    "D20BZRO": {
+     "Code": "D20BZRO",
+     "FlavorCode": "",
+     "ImageCode": "D20BZRO",
+     "Local": true,
+     "Name": "20oz Coca-Cola Zero Sugar",
+     "Price": "2.29",
+     "ProductCode": "F_ZERO",
+     "SizeCode": "20OZB",
+     "Tags": {
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "2.29",
+      "Price1-0": "2.29",
+      "Price1-3": "2.29",
+      "Price2-3": "2.29",
+      "Price1-4": "2.29",
+      "Price2-2": "2.29",
+      "Price1-1": "2.29",
+      "Price2-1": "2.29",
+      "Price1-2": "2.29",
+      "Price2-0": "2.29"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    },
+    "D20BLEMO": {
+     "Code": "D20BLEMO",
+     "FlavorCode": "",
+     "ImageCode": "D20BLEMO",
+     "Local": true,
+     "Name": "20oz Lemonade Bottle",
+     "Price": "2.29",
+     "ProductCode": "F_LEMND",
+     "SizeCode": "20OZB",
+     "Tags": {
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "2.29",
+      "Price1-0": "2.29",
+      "Price1-3": "2.29",
+      "Price2-3": "2.29",
+      "Price1-4": "2.29",
+      "Price2-2": "2.29",
+      "Price1-1": "2.29",
+      "Price2-1": "2.29",
+      "Price1-2": "2.29",
+      "Price2-0": "2.29"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    },
+    "D2LBLEMO": {
+     "Code": "D2LBLEMO",
+     "FlavorCode": "",
+     "ImageCode": "D2LBLEMO",
+     "Local": true,
+     "Name": "2 Liter Lemonade Bottle",
+     "Price": "3.29",
+     "ProductCode": "F_LEMND",
+     "SizeCode": "2LTB",
+     "Tags": {
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "3.29",
+      "Price1-0": "3.29",
+      "Price1-3": "3.29",
+      "Price2-3": "3.29",
+      "Price1-4": "3.29",
+      "Price2-2": "3.29",
+      "Price1-1": "3.29",
+      "Price2-1": "3.29",
+      "Price1-2": "3.29",
+      "Price2-0": "3.29"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    },
+    "D2LBPLEM": {
+     "Code": "D2LBPLEM",
+     "FlavorCode": "",
+     "ImageCode": "D2LBPLEM",
+     "Local": true,
+     "Name": "2-Liter Pink Lemonade",
+     "Price": "3.29",
+     "ProductCode": "F_PLEMON",
+     "SizeCode": "2LTB",
+     "Tags": {
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "3.29",
+      "Price1-0": "3.29",
+      "Price1-3": "3.29",
+      "Price2-3": "3.29",
+      "Price1-4": "3.29",
+      "Price2-2": "3.29",
+      "Price1-1": "3.29",
+      "Price2-1": "3.29",
+      "Price1-2": "3.29",
+      "Price2-0": "3.29"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    },
+    "W08PMLDW": {
+     "Code": "W08PMLDW",
+     "FlavorCode": "MILDWING",
+     "ImageCode": "W08PMLDW",
+     "Local": true,
+     "Name": "8-piece Mild Buffalo Wings",
+     "Price": "9.99",
+     "ProductCode": "S_MILDWING",
+     "SizeCode": "8PCW",
+     "Tags": {
+      "sodiumWarningEnabled": true,
+      "BundleBuilderProducts": true,
+      "Wings": true,
+      "EffectiveOn": "2011-02-21",
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": true,
+     "Pricing": {
+      "Price2-4": "9.99",
+      "Price1-0": "9.99",
+      "Price1-3": "9.99",
+      "Price2-3": "9.99",
+      "Price1-4": "9.99",
+      "Price2-2": "9.99",
+      "Price1-1": "9.99",
+      "Price2-1": "9.99",
+      "Price1-2": "9.99",
+      "Price2-0": "9.99"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": "SIDSLICE,SIDRAN,Bd,BBQC,HOTCUP,SMHAB"
+    },
+    "W16PMLDW": {
+     "Code": "W16PMLDW",
+     "FlavorCode": "MILDWING",
+     "ImageCode": "W16PMLDW",
+     "Local": true,
+     "Name": "16-piece Mild Buffalo Wings",
+     "Price": "17.99",
+     "ProductCode": "S_MILDWING",
+     "SizeCode": "16PCW",
+     "Tags": {
+      "sodiumWarningEnabled": true,
+      "BundleBuilderProducts": true,
+      "Wings": true,
+      "EffectiveOn": "2011-02-21",
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": true,
+     "Pricing": {
+      "Price2-4": "21.99",
+      "Price1-0": "17.99",
+      "Price1-3": "20.99",
+      "Price2-3": "20.99",
+      "Price1-4": "21.99",
+      "Price2-2": "19.99",
+      "Price1-1": "18.99",
+      "Price2-1": "18.99",
+      "Price1-2": "19.99",
+      "Price2-0": "17.99"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": "SIDSLICE,SIDRAN,Bd,BBQC,HOTCUP,SMHAB"
+    },
+    "W32PMLDW": {
+     "Code": "W32PMLDW",
+     "FlavorCode": "MILDWING",
+     "ImageCode": "W32PMLDW",
+     "Local": true,
+     "Name": "32-piece Mild Buffalo Wings",
+     "Price": "35.99",
+     "ProductCode": "S_MILDWING",
+     "SizeCode": "32PCW",
+     "Tags": {
+      "sodiumWarningEnabled": true,
+      "BundleBuilderProducts": true,
+      "Wings": true,
+      "EffectiveOn": "2011-02-21",
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": true,
+     "Pricing": {
+      "Price2-4": "39.99",
+      "Price1-0": "35.99",
+      "Price1-3": "38.99",
+      "Price2-3": "38.99",
+      "Price1-4": "39.99",
+      "Price2-2": "37.99",
+      "Price1-1": "36.99",
+      "Price2-1": "36.99",
+      "Price1-2": "37.99",
+      "Price2-0": "35.99"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": "SIDSLICE,SIDRAN,Bd,BBQC,HOTCUP,SMHAB"
+    }
+   }
+  },
+  "8376": {
+   "products": {
+    "F_MRPIBB": {
+     "AvailableToppings": "",
+     "AvailableSides": "",
+     "Code": "F_MRPIBB",
+     "DefaultToppings": "",
+     "DefaultSides": "",
+     "Description": "Sweet and spicy kick of cherry flavor and +30% more caffeine than before.",
+     "ImageCode": "F_MRPIBB",
+     "Local": true,
+     "Name": "Mr. Pibb",
+     "ProductType": "Drinks",
+     "Tags": {
+      "OptionQtys": [
+       1
+      ],
+      "MaxOptionQty": "1",
+      "sugarWarningEnabled": true,
+      "EffectiveOn": "2025-10-28",
+      "DefaultVariant": "2LTBPIBB"
+     },
+     "Variants": [
+      "20BPIBB",
+      "2LTBPIBB"
+     ]
+    }
+   },
+   "variants": {
+    "20BPIBB": {
+     "Code": "20BPIBB",
+     "FlavorCode": "",
+     "ImageCode": "20BPIBB",
+     "Local": true,
+     "Name": "20oz Bottle Mr. Pibb",
+     "Price": "3.19",
+     "ProductCode": "F_MRPIBB",
+     "SizeCode": "20OZB",
+     "Tags": {
+      "sugarWarningEnabled": true,
+      "EffectiveOn": "2025-10-28",
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "3.19",
+      "Price1-0": "3.19",
+      "Price1-3": "3.19",
+      "Price2-3": "3.19",
+      "Price1-4": "3.19",
+      "Price2-2": "3.19",
+      "Price1-1": "3.19",
+      "Price2-1": "3.19",
+      "Price1-2": "3.19",
+      "Price2-0": "3.19"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    },
+    "2LTBPIBB": {
+     "Code": "2LTBPIBB",
+     "FlavorCode": "",
+     "ImageCode": "2LTBPIBB",
+     "Local": true,
+     "Name": "2-Liter Mr. Pibb",
+     "Price": "4.49",
+     "ProductCode": "F_MRPIBB",
+     "SizeCode": "2LTB",
+     "Tags": {
+      "EffectiveOn": "2025-10-28",
+      "DefaultSides": "",
+      "DefaultToppings": ""
+     },
+     "AllowedCookingInstructions": "",
+     "DefaultCookingInstructions": "",
+     "Prepared": false,
+     "Pricing": {
+      "Price2-4": "4.49",
+      "Price1-0": "4.49",
+      "Price1-3": "4.49",
+      "Price2-3": "4.49",
+      "Price1-4": "4.49",
+      "Price2-2": "4.49",
+      "Price1-1": "4.49",
+      "Price2-1": "4.49",
+      "Price1-2": "4.49",
+      "Price2-0": "4.49"
+     },
+     "Surcharge": "0",
+     "AvailableToppings": ""
+    }
+   }
+  }
+ }
+}

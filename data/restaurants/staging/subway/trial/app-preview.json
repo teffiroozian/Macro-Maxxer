@@ -12931,8 +12931,8 @@
         }
       },
       {
-        "id": "subway-caramel-apple-cookie",
-        "name": "Caramel Apple Cookie",
+        "id": "subway-miss-vickie-s-spicy-dill-pickle",
+        "name": "Miss Vickie’s Spicy Dill Pickle",
         "image": "/logo.svg",
         "category": "Snacks, Sides & Desserts",
         "categories": [
@@ -12949,6 +12949,67 @@
           }
         ],
         "nutrition": {
+          "calories": 200,
+          "protein": 2,
+          "carbs": 23,
+          "totalFat": 11,
+          "satFat": 1.5,
+          "sodium": 220,
+          "fiber": 2,
+          "sugars": 2
+        },
+        "defaultOrder": 39,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Subway",
+            "menu": {
+              "itemIds": [
+                "11703"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.subway.com/en-us/restaurant/1135-0/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+              "linkedFrom": "subway.com ordering site, store 1135-0",
+              "retrievedAt": "2026-12-08T01:28:53.919Z",
+              "provider": "store 3456-0: Subway's printed panel (Side)",
+              "panel": "store 3456-0: Subway's printed panel (Side)",
+              "matchedBy": "store product id"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "subway-caramel-apple-cookie",
+        "name": "Caramel Apple Cookie",
+        "image": "/logo.svg",
+        "category": "Snacks, Sides & Desserts",
+        "categories": [
+          "Snacks, Sides & Desserts"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Snacks, Sides & Desserts",
+            "order": 1,
+            "itemOrder": 40,
+            "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
           "calories": 206.38,
           "protein": 2,
           "carbs": 37.9,
@@ -12960,7 +13021,7 @@
           "fiber": 0.44,
           "sugars": 25
         },
-        "defaultOrder": 39,
+        "defaultOrder": 40,
         "source": {
           "menu": {
             "tags": [],
@@ -13006,7 +13067,7 @@
           {
             "label": "Snacks, Sides & Desserts",
             "order": 1,
-            "itemOrder": 40,
+            "itemOrder": 41,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13023,7 +13084,7 @@
           "fiber": 1.08,
           "sugars": 17.91
         },
-        "defaultOrder": 40,
+        "defaultOrder": 41,
         "source": {
           "menu": {
             "tags": [],
@@ -13069,7 +13130,7 @@
           {
             "label": "Snacks, Sides & Desserts",
             "order": 1,
-            "itemOrder": 41,
+            "itemOrder": 42,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13086,7 +13147,7 @@
           "fiber": 1,
           "sugars": 17
         },
-        "defaultOrder": 41,
+        "defaultOrder": 42,
         "source": {
           "menu": {
             "tags": [],
@@ -13132,7 +13193,7 @@
           {
             "label": "Snacks, Sides & Desserts",
             "order": 1,
-            "itemOrder": 42,
+            "itemOrder": 43,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13149,7 +13210,7 @@
           "fiber": 1,
           "sugars": 16
         },
-        "defaultOrder": 42,
+        "defaultOrder": 43,
         "source": {
           "menu": {
             "tags": [],
@@ -13195,7 +13256,7 @@
           {
             "label": "Snacks, Sides & Desserts",
             "order": 1,
-            "itemOrder": 43,
+            "itemOrder": 44,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13212,7 +13273,7 @@
           "fiber": 0.37,
           "sugars": 15.95
         },
-        "defaultOrder": 43,
+        "defaultOrder": 44,
         "source": {
           "menu": {
             "tags": [],
@@ -13258,7 +13319,7 @@
           {
             "label": "Snacks, Sides & Desserts",
             "order": 1,
-            "itemOrder": 44,
+            "itemOrder": 45,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13275,7 +13336,7 @@
           "fiber": 1,
           "sugars": 20
         },
-        "defaultOrder": 44,
+        "defaultOrder": 45,
         "source": {
           "menu": {
             "tags": [],
@@ -13321,7 +13382,7 @@
           {
             "label": "Soups",
             "order": 2,
-            "itemOrder": 45,
+            "itemOrder": 46,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13337,7 +13398,7 @@
           "fiber": 1,
           "sugars": 7
         },
-        "defaultOrder": 45,
+        "defaultOrder": 46,
         "source": {
           "menu": {
             "tags": [],
@@ -13383,7 +13444,7 @@
           {
             "label": "Soups",
             "order": 2,
-            "itemOrder": 46,
+            "itemOrder": 47,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13399,7 +13460,7 @@
           "fiber": 1,
           "sugars": 1
         },
-        "defaultOrder": 46,
+        "defaultOrder": 47,
         "source": {
           "menu": {
             "tags": [],
@@ -13445,7 +13506,7 @@
           {
             "label": "Soups",
             "order": 2,
-            "itemOrder": 47,
+            "itemOrder": 48,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13460,7 +13521,7 @@
           "fiber": 1,
           "sugars": 4
         },
-        "defaultOrder": 47,
+        "defaultOrder": 48,
         "source": {
           "menu": {
             "tags": [],
@@ -13506,7 +13567,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 48,
+            "itemOrder": 49,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13523,7 +13584,7 @@
           "fiber": 0,
           "sugars": 103.5
         },
-        "defaultOrder": 48,
+        "defaultOrder": 49,
         "source": {
           "menu": {
             "tags": [],
@@ -13776,7 +13837,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 49,
+            "itemOrder": 50,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -13793,7 +13854,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 49,
+        "defaultOrder": 50,
         "source": {
           "menu": {
             "tags": [],
@@ -14046,7 +14107,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 50,
+            "itemOrder": 51,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -14063,7 +14124,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 50,
+        "defaultOrder": 51,
         "source": {
           "menu": {
             "tags": [],
@@ -14316,7 +14377,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 51,
+            "itemOrder": 52,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -14332,7 +14393,7 @@
           "fiber": 0,
           "sugars": 97.5
         },
-        "defaultOrder": 51,
+        "defaultOrder": 52,
         "source": {
           "menu": {
             "tags": [],
@@ -14582,7 +14643,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 52,
+            "itemOrder": 53,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -14598,7 +14659,7 @@
           "fiber": 0,
           "sugars": 109.5
         },
-        "defaultOrder": 52,
+        "defaultOrder": 53,
         "source": {
           "menu": {
             "tags": [],
@@ -14848,7 +14909,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 53,
+            "itemOrder": 54,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -14865,7 +14926,7 @@
           "fiber": 0,
           "sugars": 96
         },
-        "defaultOrder": 53,
+        "defaultOrder": 54,
         "source": {
           "menu": {
             "tags": [],
@@ -15067,7 +15128,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 54,
+            "itemOrder": 55,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15084,7 +15145,7 @@
           "fiber": 0,
           "sugars": 99
         },
-        "defaultOrder": 54,
+        "defaultOrder": 55,
         "source": {
           "menu": {
             "tags": [],
@@ -15286,7 +15347,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 55,
+            "itemOrder": 56,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15303,7 +15364,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 55,
+        "defaultOrder": 56,
         "source": {
           "menu": {
             "tags": [],
@@ -15349,7 +15410,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 56,
+            "itemOrder": 57,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15366,7 +15427,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 56,
+        "defaultOrder": 57,
         "source": {
           "menu": {
             "tags": [],
@@ -15412,7 +15473,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 57,
+            "itemOrder": 58,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15429,7 +15490,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 57,
+        "defaultOrder": 58,
         "source": {
           "menu": {
             "tags": [],
@@ -15475,7 +15536,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 58,
+            "itemOrder": 59,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15492,7 +15553,7 @@
           "fiber": 0,
           "sugars": 38
         },
-        "defaultOrder": 58,
+        "defaultOrder": 59,
         "source": {
           "menu": {
             "tags": [],
@@ -15538,7 +15599,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 59,
+            "itemOrder": 60,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15555,7 +15616,7 @@
           "fiber": 0,
           "sugars": 70
         },
-        "defaultOrder": 59,
+        "defaultOrder": 60,
         "source": {
           "menu": {
             "tags": [],
@@ -15601,7 +15662,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 60,
+            "itemOrder": 61,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15618,7 +15679,7 @@
           "fiber": 0,
           "sugars": 35
         },
-        "defaultOrder": 60,
+        "defaultOrder": 61,
         "source": {
           "menu": {
             "tags": [],
@@ -15664,7 +15725,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 61,
+            "itemOrder": 62,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15681,7 +15742,7 @@
           "fiber": 0,
           "sugars": 35
         },
-        "defaultOrder": 61,
+        "defaultOrder": 62,
         "source": {
           "menu": {
             "tags": [],
@@ -15727,7 +15788,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 62,
+            "itemOrder": 63,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15744,7 +15805,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 62,
+        "defaultOrder": 63,
         "source": {
           "menu": {
             "tags": [],
@@ -15790,7 +15851,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 63,
+            "itemOrder": 64,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15807,7 +15868,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 63,
+        "defaultOrder": 64,
         "source": {
           "menu": {
             "tags": [],
@@ -15853,7 +15914,7 @@
           {
             "label": "Drinks",
             "order": 3,
-            "itemOrder": 64,
+            "itemOrder": 65,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15870,7 +15931,7 @@
           "fiber": 0,
           "sugars": 8
         },
-        "defaultOrder": 64,
+        "defaultOrder": 65,
         "source": {
           "menu": {
             "tags": [],
@@ -15916,7 +15977,7 @@
           {
             "label": "Protein Pockets",
             "order": 4,
-            "itemOrder": 65,
+            "itemOrder": 66,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -15932,7 +15993,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 65,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -16033,7 +16094,7 @@
           {
             "label": "Protein Pockets",
             "order": 4,
-            "itemOrder": 66,
+            "itemOrder": 67,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -16049,7 +16110,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 66,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -16150,7 +16211,7 @@
           {
             "label": "Protein Pockets",
             "order": 4,
-            "itemOrder": 67,
+            "itemOrder": 68,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -16166,7 +16227,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 67,
+        "defaultOrder": 68,
         "source": {
           "menu": {
             "tags": [],
@@ -16271,7 +16332,7 @@
           {
             "label": "Protein Pockets",
             "order": 4,
-            "itemOrder": 68,
+            "itemOrder": 69,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -16287,7 +16348,7 @@
           "fiber": 2,
           "sugars": 4
         },
-        "defaultOrder": 68,
+        "defaultOrder": 69,
         "source": {
           "menu": {
             "tags": [],
@@ -16390,7 +16451,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 69,
+            "itemOrder": 70,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -16407,7 +16468,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 69,
+        "defaultOrder": 70,
         "source": {
           "menu": {
             "tags": [],
@@ -16874,7 +16935,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 70,
+            "itemOrder": 71,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -16891,7 +16952,7 @@
           "fiber": 4,
           "sugars": 8
         },
-        "defaultOrder": 70,
+        "defaultOrder": 71,
         "source": {
           "menu": {
             "tags": [],
@@ -17361,7 +17422,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 71,
+            "itemOrder": 72,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -17378,7 +17439,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 71,
+        "defaultOrder": 72,
         "source": {
           "menu": {
             "tags": [],
@@ -17821,7 +17882,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 72,
+            "itemOrder": 73,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -17838,7 +17899,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 72,
+        "defaultOrder": 73,
         "source": {
           "menu": {
             "tags": [],
@@ -18308,7 +18369,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 73,
+            "itemOrder": 74,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18325,7 +18386,7 @@
           "fiber": 2,
           "sugars": 4
         },
-        "defaultOrder": 73,
+        "defaultOrder": 74,
         "source": {
           "menu": {
             "tags": [],
@@ -18472,7 +18533,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 74,
+            "itemOrder": 75,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18488,7 +18549,7 @@
           "fiber": 2,
           "sugars": 5
         },
-        "defaultOrder": 74,
+        "defaultOrder": 75,
         "source": {
           "menu": {
             "tags": [],
@@ -18635,7 +18696,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 75,
+            "itemOrder": 76,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18651,7 +18712,7 @@
           "fiber": 2,
           "sugars": 3
         },
-        "defaultOrder": 75,
+        "defaultOrder": 76,
         "source": {
           "menu": {
             "tags": [],
@@ -18789,7 +18850,7 @@
           {
             "label": "Breakfast",
             "order": 5,
-            "itemOrder": 76,
+            "itemOrder": 77,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18805,7 +18866,7 @@
           "fiber": 2,
           "sugars": 5
         },
-        "defaultOrder": 76,
+        "defaultOrder": 77,
         "source": {
           "menu": {
             "tags": [],
@@ -18952,7 +19013,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 77,
+            "itemOrder": 78,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -18969,7 +19030,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 77,
+        "defaultOrder": 78,
         "source": {
           "menu": {
             "tags": [],
@@ -19107,7 +19168,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 78,
+            "itemOrder": 79,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19124,7 +19185,7 @@
           "fiber": 4,
           "sugars": 7
         },
-        "defaultOrder": 78,
+        "defaultOrder": 79,
         "source": {
           "menu": {
             "tags": [],
@@ -19263,7 +19324,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 79,
+            "itemOrder": 80,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19280,7 +19341,7 @@
           "fiber": 4,
           "sugars": 11
         },
-        "defaultOrder": 79,
+        "defaultOrder": 80,
         "source": {
           "menu": {
             "tags": [],
@@ -19419,7 +19480,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 80,
+            "itemOrder": 81,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19435,7 +19496,7 @@
           "fiber": 3,
           "sugars": 40
         },
-        "defaultOrder": 80,
+        "defaultOrder": 81,
         "source": {
           "menu": {
             "tags": [],
@@ -19573,7 +19634,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 81,
+            "itemOrder": 82,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19590,7 +19651,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 81,
+        "defaultOrder": 82,
         "source": {
           "menu": {
             "tags": [],
@@ -19728,7 +19789,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 82,
+            "itemOrder": 83,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19745,7 +19806,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 82,
+        "defaultOrder": 83,
         "source": {
           "menu": {
             "tags": [],
@@ -19886,7 +19947,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 83,
+            "itemOrder": 84,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -19903,7 +19964,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 83,
+        "defaultOrder": 84,
         "source": {
           "menu": {
             "tags": [],
@@ -20043,7 +20104,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 84,
+            "itemOrder": 85,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20060,7 +20121,7 @@
           "fiber": 3,
           "sugars": 8
         },
-        "defaultOrder": 84,
+        "defaultOrder": 85,
         "source": {
           "menu": {
             "tags": [],
@@ -20205,7 +20266,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 85,
+            "itemOrder": 86,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20222,7 +20283,7 @@
           "fiber": 8,
           "sugars": 14
         },
-        "defaultOrder": 85,
+        "defaultOrder": 86,
         "source": {
           "menu": {
             "tags": [],
@@ -20361,7 +20422,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 86,
+            "itemOrder": 87,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20378,7 +20439,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 86,
+        "defaultOrder": 87,
         "source": {
           "menu": {
             "tags": [],
@@ -20516,7 +20577,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 87,
+            "itemOrder": 88,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20533,7 +20594,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 87,
+        "defaultOrder": 88,
         "source": {
           "menu": {
             "tags": [],
@@ -20673,7 +20734,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 88,
+            "itemOrder": 89,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20689,7 +20750,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 88,
+        "defaultOrder": 89,
         "source": {
           "menu": {
             "tags": [],
@@ -20825,7 +20886,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 89,
+            "itemOrder": 90,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20842,7 +20903,7 @@
           "fiber": 4,
           "sugars": 8
         },
-        "defaultOrder": 89,
+        "defaultOrder": 90,
         "source": {
           "menu": {
             "tags": [],
@@ -20980,7 +21041,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 90,
+            "itemOrder": 91,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -20997,7 +21058,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 90,
+        "defaultOrder": 91,
         "source": {
           "menu": {
             "tags": [],
@@ -21135,7 +21196,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 91,
+            "itemOrder": 92,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21152,7 +21213,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 91,
+        "defaultOrder": 92,
         "source": {
           "menu": {
             "tags": [],
@@ -21290,7 +21351,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 92,
+            "itemOrder": 93,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21307,7 +21368,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 92,
+        "defaultOrder": 93,
         "source": {
           "menu": {
             "tags": [],
@@ -21445,7 +21506,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 93,
+            "itemOrder": 94,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21462,7 +21523,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 93,
+        "defaultOrder": 94,
         "source": {
           "menu": {
             "tags": [],
@@ -21599,7 +21660,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 94,
+            "itemOrder": 95,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21616,7 +21677,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 94,
+        "defaultOrder": 95,
         "source": {
           "menu": {
             "tags": [],
@@ -21757,7 +21818,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 95,
+            "itemOrder": 96,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21774,7 +21835,7 @@
           "fiber": 3,
           "sugars": 9
         },
-        "defaultOrder": 95,
+        "defaultOrder": 96,
         "source": {
           "menu": {
             "tags": [],
@@ -21915,7 +21976,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 96,
+            "itemOrder": 97,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -21932,7 +21993,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 96,
+        "defaultOrder": 97,
         "source": {
           "menu": {
             "tags": [],
@@ -22072,7 +22133,7 @@
           {
             "label": "Protein Bowls",
             "order": 6,
-            "itemOrder": 97,
+            "itemOrder": 98,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22089,7 +22150,7 @@
           "fiber": 4,
           "sugars": 8
         },
-        "defaultOrder": 97,
+        "defaultOrder": 98,
         "source": {
           "menu": {
             "tags": [],
@@ -22227,7 +22288,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 98,
+            "itemOrder": 99,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22244,7 +22305,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 98,
+        "defaultOrder": 99,
         "source": {
           "menu": {
             "tags": [],
@@ -22386,7 +22447,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 99,
+            "itemOrder": 100,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22403,7 +22464,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 99,
+        "defaultOrder": 100,
         "source": {
           "menu": {
             "tags": [],
@@ -22548,7 +22609,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 100,
+            "itemOrder": 101,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22564,7 +22625,7 @@
           "fiber": 4,
           "sugars": 7
         },
-        "defaultOrder": 100,
+        "defaultOrder": 101,
         "source": {
           "menu": {
             "tags": [],
@@ -22708,7 +22769,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 101,
+            "itemOrder": 102,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22724,7 +22785,7 @@
           "fiber": 3,
           "sugars": 31
         },
-        "defaultOrder": 101,
+        "defaultOrder": 102,
         "source": {
           "menu": {
             "tags": [],
@@ -22867,7 +22928,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 102,
+            "itemOrder": 103,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -22883,7 +22944,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 102,
+        "defaultOrder": 103,
         "source": {
           "menu": {
             "tags": [],
@@ -23026,7 +23087,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 103,
+            "itemOrder": 104,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23043,7 +23104,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 103,
+        "defaultOrder": 104,
         "source": {
           "menu": {
             "tags": [],
@@ -23190,7 +23251,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 104,
+            "itemOrder": 105,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23207,7 +23268,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 104,
+        "defaultOrder": 105,
         "source": {
           "menu": {
             "tags": [],
@@ -23353,7 +23414,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 105,
+            "itemOrder": 106,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23369,7 +23430,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 105,
+        "defaultOrder": 106,
         "source": {
           "menu": {
             "tags": [],
@@ -23512,7 +23573,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 106,
+            "itemOrder": 107,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23528,7 +23589,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 106,
+        "defaultOrder": 107,
         "source": {
           "menu": {
             "tags": [],
@@ -23673,7 +23734,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 107,
+            "itemOrder": 108,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23689,7 +23750,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 107,
+        "defaultOrder": 108,
         "source": {
           "menu": {
             "tags": [],
@@ -23830,7 +23891,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 108,
+            "itemOrder": 109,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -23847,7 +23908,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 108,
+        "defaultOrder": 109,
         "source": {
           "menu": {
             "tags": [],
@@ -23991,7 +24052,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 109,
+            "itemOrder": 110,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24008,7 +24069,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 109,
+        "defaultOrder": 110,
         "source": {
           "menu": {
             "tags": [],
@@ -24151,7 +24212,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 110,
+            "itemOrder": 111,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24167,7 +24228,7 @@
           "fiber": 3,
           "sugars": 6
         },
-        "defaultOrder": 110,
+        "defaultOrder": 111,
         "source": {
           "menu": {
             "tags": [],
@@ -24310,7 +24371,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 111,
+            "itemOrder": 112,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24326,7 +24387,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 111,
+        "defaultOrder": 112,
         "source": {
           "menu": {
             "tags": [],
@@ -24469,7 +24530,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 112,
+            "itemOrder": 113,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24486,7 +24547,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 112,
+        "defaultOrder": 113,
         "source": {
           "menu": {
             "tags": [],
@@ -24628,7 +24689,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 113,
+            "itemOrder": 114,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24644,7 +24705,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 113,
+        "defaultOrder": 114,
         "source": {
           "menu": {
             "tags": [],
@@ -24780,7 +24841,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 114,
+            "itemOrder": 115,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24797,7 +24858,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 114,
+        "defaultOrder": 115,
         "source": {
           "menu": {
             "tags": [],
@@ -24944,7 +25005,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 115,
+            "itemOrder": 116,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -24961,7 +25022,7 @@
           "fiber": 3,
           "sugars": 7
         },
-        "defaultOrder": 115,
+        "defaultOrder": 116,
         "source": {
           "menu": {
             "tags": [],
@@ -25108,7 +25169,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 116,
+            "itemOrder": 117,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25125,7 +25186,7 @@
           "fiber": 3,
           "sugars": 5
         },
-        "defaultOrder": 116,
+        "defaultOrder": 117,
         "source": {
           "menu": {
             "tags": [],
@@ -25270,7 +25331,7 @@
           {
             "label": "Wraps",
             "order": 7,
-            "itemOrder": 117,
+            "itemOrder": 118,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25287,7 +25348,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 117,
+        "defaultOrder": 118,
         "source": {
           "menu": {
             "tags": [],
@@ -25430,7 +25491,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 118,
+            "itemOrder": 119,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25446,7 +25507,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 118,
+        "defaultOrder": 119,
         "source": {
           "menu": {
             "tags": [],
@@ -25584,7 +25645,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 119,
+            "itemOrder": 120,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25601,7 +25662,7 @@
           "fiber": 5,
           "sugars": 7
         },
-        "defaultOrder": 119,
+        "defaultOrder": 120,
         "source": {
           "menu": {
             "tags": [],
@@ -25741,7 +25802,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 120,
+            "itemOrder": 121,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25757,7 +25818,7 @@
           "fiber": 4,
           "sugars": 11
         },
-        "defaultOrder": 120,
+        "defaultOrder": 121,
         "source": {
           "menu": {
             "tags": [],
@@ -25896,7 +25957,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 121,
+            "itemOrder": 122,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -25912,7 +25973,7 @@
           "fiber": 4,
           "sugars": 30
         },
-        "defaultOrder": 121,
+        "defaultOrder": 122,
         "source": {
           "menu": {
             "tags": [],
@@ -26050,7 +26111,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 122,
+            "itemOrder": 123,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26066,7 +26127,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 122,
+        "defaultOrder": 123,
         "source": {
           "menu": {
             "tags": [],
@@ -26204,7 +26265,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 123,
+            "itemOrder": 124,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26220,7 +26281,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 123,
+        "defaultOrder": 124,
         "source": {
           "menu": {
             "tags": [],
@@ -26361,7 +26422,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 124,
+            "itemOrder": 125,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26378,7 +26439,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 124,
+        "defaultOrder": 125,
         "source": {
           "menu": {
             "tags": [],
@@ -26518,7 +26579,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 125,
+            "itemOrder": 126,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26535,7 +26596,7 @@
           "fiber": 4,
           "sugars": 7
         },
-        "defaultOrder": 125,
+        "defaultOrder": 126,
         "source": {
           "menu": {
             "tags": [],
@@ -26680,7 +26741,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 126,
+            "itemOrder": 127,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26696,7 +26757,7 @@
           "fiber": 7,
           "sugars": 10
         },
-        "defaultOrder": 126,
+        "defaultOrder": 127,
         "source": {
           "menu": {
             "tags": [],
@@ -26835,7 +26896,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 127,
+            "itemOrder": 128,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -26851,7 +26912,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 127,
+        "defaultOrder": 128,
         "source": {
           "menu": {
             "tags": [],
@@ -26989,7 +27050,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 128,
+            "itemOrder": 129,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27005,7 +27066,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 128,
+        "defaultOrder": 129,
         "source": {
           "menu": {
             "tags": [],
@@ -27145,7 +27206,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 129,
+            "itemOrder": 130,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27161,7 +27222,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 129,
+        "defaultOrder": 130,
         "source": {
           "menu": {
             "tags": [],
@@ -27297,7 +27358,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 130,
+            "itemOrder": 131,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27314,7 +27375,7 @@
           "fiber": 5,
           "sugars": 8
         },
-        "defaultOrder": 130,
+        "defaultOrder": 131,
         "source": {
           "menu": {
             "tags": [],
@@ -27452,7 +27513,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 131,
+            "itemOrder": 132,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27469,7 +27530,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 131,
+        "defaultOrder": 132,
         "source": {
           "menu": {
             "tags": [],
@@ -27607,7 +27668,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 132,
+            "itemOrder": 133,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27623,7 +27684,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 132,
+        "defaultOrder": 133,
         "source": {
           "menu": {
             "tags": [],
@@ -27761,7 +27822,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 133,
+            "itemOrder": 134,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27777,7 +27838,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 133,
+        "defaultOrder": 134,
         "source": {
           "menu": {
             "tags": [],
@@ -27915,7 +27976,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 134,
+            "itemOrder": 135,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -27932,7 +27993,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 134,
+        "defaultOrder": 135,
         "source": {
           "menu": {
             "tags": [],
@@ -28069,7 +28130,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 135,
+            "itemOrder": 136,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28085,7 +28146,7 @@
           "fiber": 4,
           "sugars": 5
         },
-        "defaultOrder": 135,
+        "defaultOrder": 136,
         "source": {
           "menu": {
             "tags": [],
@@ -28213,7 +28274,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 136,
+            "itemOrder": 137,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28229,7 +28290,7 @@
           "fiber": 4,
           "sugars": 7
         },
-        "defaultOrder": 136,
+        "defaultOrder": 137,
         "source": {
           "menu": {
             "tags": [],
@@ -28370,7 +28431,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 137,
+            "itemOrder": 138,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28386,7 +28447,7 @@
           "fiber": 4,
           "sugars": 7
         },
-        "defaultOrder": 137,
+        "defaultOrder": 138,
         "source": {
           "menu": {
             "tags": [],
@@ -28528,7 +28589,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 138,
+            "itemOrder": 139,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28544,7 +28605,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 138,
+        "defaultOrder": 139,
         "source": {
           "menu": {
             "tags": [],
@@ -28684,7 +28745,7 @@
           {
             "label": "Salads",
             "order": 8,
-            "itemOrder": 139,
+            "itemOrder": 140,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28701,7 +28762,7 @@
           "fiber": 5,
           "sugars": 7
         },
-        "defaultOrder": 139,
+        "defaultOrder": 140,
         "source": {
           "menu": {
             "tags": [],
@@ -28839,7 +28900,7 @@
           {
             "label": "Personal Pizza",
             "order": 9,
-            "itemOrder": 140,
+            "itemOrder": 141,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28856,7 +28917,7 @@
           "fiber": 4,
           "sugars": 8
         },
-        "defaultOrder": 140,
+        "defaultOrder": 141,
         "source": {
           "menu": {
             "tags": [],
@@ -28939,7 +29000,7 @@
           {
             "label": "Fresh Fit for Kids",
             "order": 10,
-            "itemOrder": 141,
+            "itemOrder": 142,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -28955,7 +29016,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 141,
+        "defaultOrder": 142,
         "source": {
           "menu": {
             "tags": [],
@@ -29090,7 +29151,7 @@
           {
             "label": "Fresh Fit for Kids",
             "order": 10,
-            "itemOrder": 142,
+            "itemOrder": 143,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29105,7 +29166,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 142,
+        "defaultOrder": 143,
         "source": {
           "menu": {
             "tags": [],
@@ -29240,7 +29301,7 @@
           {
             "label": "Fresh Fit for Kids",
             "order": 10,
-            "itemOrder": 143,
+            "itemOrder": 144,
             "sourceUrl": "https://www.subway.com/en-us/restaurant/1135-0/menu",
             "orderEvidence": "source_sequence"
           }
@@ -29254,7 +29315,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 143,
+        "defaultOrder": 144,
         "source": {
           "menu": {
             "tags": [],
@@ -60235,6 +60296,14 @@
         ]
       },
       {
+        "id": "subway-miss-vickie-s-spicy-dill-pickle",
+        "kind": "item",
+        "keys": [
+          "src:11703",
+          "name:snacks sides and desserts/miss vickie s spicy dill pickle"
+        ]
+      },
+      {
         "id": "subway-caramel-apple-cookie",
         "kind": "item",
         "keys": [
@@ -62916,7 +62985,7 @@
       }
     ]
   },
-  "reviewSha256": "8bd610db8e6b5d84c75ace6dde1ec1c8873d2ca633d0d8219e46e493207e8e6d",
+  "reviewSha256": "0e45708a1a1af2aae75bfb03ac458d5baa4e3220fe5aef46dae7a915b4264872",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Subway 1135-0, 1315 S University Ave, Ann Arbor, MI",

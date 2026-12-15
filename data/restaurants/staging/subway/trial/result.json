@@ -1,6 +1,6 @@
 {
   "restaurant": "subway",
-  "generatedAt": "2026-12-08T17:28:08.611Z",
+  "generatedAt": "2026-12-15T22:53:37.131Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-08",
     "store": "2026-12-08T01:28:53.919Z"
@@ -22,12 +22,12 @@
     }
   ],
   "score": {
-    "full": 184,
+    "full": 185,
     "partial": 8,
     "calories-only": 0,
     "none": 0,
-    "items": 144,
-    "versions": 192,
+    "items": 145,
+    "versions": 193,
     "ingredientRecords": 497,
     "itemsWithEdits": 107
   },
@@ -1366,6 +1366,13 @@
         "row": "DESSERTS & SIDES|Cookies & Sides|Applesauce**",
         "x": 1,
         "result": "match"
+      },
+      {
+        "name": "Miss Vickie’s Spicy Dill Pickle",
+        "version": null,
+        "card": 200,
+        "pdf": null,
+        "result": "not in the PDF"
       },
       {
         "name": "Steak Philly Salad",
@@ -9274,6 +9281,71 @@
               "level": "L1",
               "method": "published",
               "source": "store 1135-0: Subway's printed panel (Side)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Miss Vickie’s Spicy Dill Pickle",
+      "category": "Snacks, Sides & Desserts",
+      "variants": [
+        {
+          "storeCode": "54089",
+          "completeness": "full",
+          "missing": [
+            "transFat",
+            "cholesterol"
+          ],
+          "from": "store 3456-0: Subway's printed panel (Side)",
+          "numbers": {
+            "calories": {
+              "value": 200,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "protein": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "satFat": {
+              "value": 1.5,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "sodium": {
+              "value": 220,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
+            },
+            "sugars": {
+              "value": 2,
+              "level": "L1",
+              "method": "published",
+              "source": "store 3456-0: Subway's printed panel (Side)"
             }
           }
         }
