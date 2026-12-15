@@ -1,0 +1,33 @@
+{
+ "id": "mcdonalds",
+ "name": "McDonald's",
+ "evidence": {
+  "dir": "data/restaurants/staging/mcdonalds/evidence",
+  "files": { "menu": "menu.json", "itemDetails": "item-details.json", "itemListCatalog": "item-list-catalog.json", "metadata": "source-metadata.json" },
+  "dnaCalculator": "dna-calculator.json",
+  "previous": {
+   "dir": "data/restaurants/mcdonalds/raw",
+   "dnaCalculator": "data/restaurants/mcdonalds/customization/raw/dna-calculator.json"
+  },
+  "capture": "node scripts/restaurants/mcdonalds/capture.mjs --out data/restaurants/staging/mcdonalds/evidence && npx tsx scripts/collect/mcdonalds-customization.ts --out data/restaurants/staging/mcdonalds/evidence/dna-calculator.json"
+ },
+ "brand": {
+  "logo": {
+   "sourceUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+   "sourceLocator": "Golden Arches in the mcdonalds.com header; already in the app as public/restaurants/mcdonalds/logo.png",
+   "retrievedAt": "2026-09-16"
+  },
+  "coverColor": { "hex": "#FFC72C", "source": "McDonald's yellow, already used for McDonald's in the app (lib/native/brandColors.ts)" }
+ },
+ "app": {
+  "brand": "McDonald's",
+  "storeUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+  "nutritionPage": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+  "showPartial": true,
+  "categoryOrder": ["Burgers", "Chicken & Fish", "McNuggets & Strips", "Snack Wraps", "Breakfast", "Fries & Sides", "Happy Meals", "Sweets & Treats", "McCafé", "Drinks", "Sauces & Condiments"]
+ },
+ "sourceRule": "Everything comes from mcdonalds.com: the US full-menu pages (which items are on the menu, and their sections) and McDonald's own nutrition calculator data (dnaapp itemDetails/itemList: per-item and per-size panels, meal components, and the per-ingredient numbers behind burger, sandwich and breakfast edits). McDonald's US publishes no current nutrition PDF.",
+ "ids": "Item id mcd-item-<McDonald's item number>, sizes the same: McDonald's own numbers, so saved meals keep working across re-imports.",
+ "reader": "McDonald's moved onto the config engine by reading its captures with the McDonald's reader the app already used (scripts/importers/mcdonalds.ts, then lib/restaurantBuilders/mcdonalds adaptMcDonaldsMenuForRuntime). On the September capture this reproduces the app's McDonald's menu exactly, so every difference in review.md is a change on mcdonalds.com.",
+ "customizations": "Burger, chicken, fish, breakfast and sauce edits keep their September ordering structure (which parts an item offers, from DoorDash's McDonald's ordering pages); their numbers are McDonald's own per-ingredient data, re-read this run (dna-calculator.json) and compared with September."
+}

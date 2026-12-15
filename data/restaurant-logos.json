@@ -153,6 +153,15 @@
       "retrievedAt": "2026-09-11",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "mcdonalds": {
+      "path": "/restaurants/mcdonalds/brand/logo.svg",
+      "sourcePath": "/restaurants/mcdonalds/brand/logo-source.png",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+      "sourceLocator": "Golden Arches in the mcdonalds.com header; already in the app as public/restaurants/mcdonalds/logo.png",
+      "retrievedAt": "2026-09-16",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }

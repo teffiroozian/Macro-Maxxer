@@ -1,0 +1,31 @@
+{
+  "restaurant": "mcdonalds",
+  "generatedAt": "2026-12-15T01:43:27.654Z",
+  "evidence": "data/restaurants/mcdonalds/raw",
+  "menuRetrievedAt": "2026-09-16T17:23:01.711Z",
+  "score": {
+    "full": 256,
+    "partial": 0,
+    "calories-only": 0,
+    "none": 0,
+    "items": 133,
+    "sizes": 256,
+    "mealRecords": 41,
+    "itemsWithEdits": 41
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "moved": [],
+    "panels": [],
+    "meals": [],
+    "editsOnChangedItems": []
+  },
+  "dnaChanges": [],
+  "review": [],
+  "checks": {
+    "builtIn": [],
+    "appErrors": []
+  }
+}
