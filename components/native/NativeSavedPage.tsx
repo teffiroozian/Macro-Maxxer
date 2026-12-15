@@ -27,7 +27,7 @@ import SavedMealNameSheet from "./saved/SavedMealNameSheet";
 import SavedTabs from "./saved/SavedTabs";
 import SavedToast, { type SavedNotice } from "./saved/SavedToast";
 
-type Overlay = { kind: "menu" | "rename" | "delete" | "order" | "save-order"; id: string };
+type Overlay = { kind: "menu" | "delete" | "order" | "save-order"; id: string };
 
 const SAVED_TABS: SavedTab[] = ["meals", "history"];
 const NOUN: Record<SavedTab, string> = { meals: "saved meals", history: "recent orders" };
@@ -215,14 +215,11 @@ export default function NativeSavedPage() {
       {overlay?.kind === "menu" && meal ? (
         <SavedMealMenu
           key="menu" meal={meal} restaurants={restaurants} onClose={close}
-          onRename={() => show("rename", meal.id)}
+          onRename={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }}
           onEdit={() => { close(); mealEdit.start(meal); }}
           onDuplicate={() => duplicate(meal.id, meal.name)}
           onDelete={() => show("delete", meal.id)}
         />
-      ) : null}
-      {overlay?.kind === "rename" && meal ? (
-        <SavedMealNameSheet key="rename" title="Rename meal" initialName={meal.name} submitLabel="Save" onClose={close} onSubmit={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }} />
       ) : null}
       {overlay?.kind === "delete" && meal ? (
         <SavedDeleteSheet key="delete" name={meal.name} onClose={close} onDelete={() => { close(); updateMeals((current) => current.filter((m) => m.id !== meal.id)); say(`${meal.name} deleted`); }} />

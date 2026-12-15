@@ -6,7 +6,6 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import CarouselDots, { useCarouselPage } from "./CarouselDots";
 import SavedMealCard from "@/components/native/saved/SavedMealCard";
 import SavedMealMenu from "@/components/native/saved/SavedMealMenu";
-import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
@@ -18,7 +17,7 @@ import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 
-type Overlay = { kind: "menu" | "rename" | "delete"; id: string };
+type Overlay = { kind: "menu" | "delete"; id: string };
 
 // The same card as the Saved tab: tap opens the restaurant with the meal in the order,
 // + adds it, the 3 dots hold the rest.
@@ -78,7 +77,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
       {overlay?.kind === "menu" && meal ? (
         <SavedMealMenu
           key="menu" meal={meal} restaurants={restaurants} onClose={close}
-          onRename={() => setOverlay({ kind: "rename", id: meal.id })}
+          onRename={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }}
           onEdit={() => { close(); mealEdit.start(meal); }}
           onDuplicate={() => { close(); updateMeals((current) => duplicateMeal(current, meal.id)); say(`${meal.name} duplicated`); }}
           onDelete={() => setOverlay({ kind: "delete", id: meal.id })}
@@ -86,9 +85,6 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
       ) : null}
       {overlay?.kind === "delete" && meal ? (
         <SavedDeleteSheet key="delete" name={meal.name} onClose={close} onDelete={() => { close(); const removed = meal; updateMeals((current) => current.filter((m) => m.id !== removed.id)); say(`${removed.name} deleted`, () => updateMeals((current) => [...current, removed])); }} />
-      ) : null}
-      {overlay?.kind === "rename" && meal ? (
-        <SavedMealNameSheet key="rename" title="Rename meal" initialName={meal.name} submitLabel="Save" onClose={close} onSubmit={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }} />
       ) : null}
       {toast}
       {mealSheet}

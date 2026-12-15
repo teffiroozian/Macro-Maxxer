@@ -57,7 +57,7 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
         </div>
       ) : null}
       <button type="button" aria-haspopup="dialog" onClick={() => setBreakdown(true)} className="mx-auto mt-2 flex h-11 cursor-pointer items-center gap-0.5 px-3 text-sm font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400">
-        Nutrition<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
+        Full label & macro breakdown<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
       </button>
     </ContentSheet>
     {/* On top of the meal sheet, which stays put underneath: closing lands back on it without a jump. */}

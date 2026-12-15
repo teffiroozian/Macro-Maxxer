@@ -43,14 +43,15 @@ function Header({ id, title, subtitle, lead, badge, right }: { id: string; title
   );
 }
 
-export function ActionSheet({ title, subtitle, lead, onClose, actions }: Common & { actions: SheetAction[] }) {
+// body: shown in place of the actions, in the same sheet (renaming a saved meal).
+export function ActionSheet({ title, subtitle, lead, onClose, actions, body }: Common & { actions: SheetAction[]; body?: ReactNode }) {
   const id = useId();
   const first = useRef<HTMLButtonElement>(null);
   return (
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={first}>
       <Header id={id} title={title} subtitle={subtitle} lead={lead} />
       <div className="min-h-0 overflow-y-auto px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">
-        <ul className={`overflow-hidden rounded-3xl ${card}`}>
+        {body ?? <ul className={`overflow-hidden rounded-3xl ${card}`}>
           {actions.map(({ label, icon: Icon, destructive, onSelect }, index) => (
             <li key={label} className="border-t border-slate-100 first:border-t-0 dark:border-divider">
               <button ref={index === 0 ? first : undefined} type="button" onClick={onSelect}
@@ -60,7 +61,7 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions }: Common 
               </button>
             </li>
           ))}
-        </ul>
+        </ul>}
       </div>
     </SavedSheet>
   );
