@@ -1,7 +1,7 @@
 {
   "restaurant": "bk",
-  "generatedAt": "2026-12-14T20:09:05.166Z",
-  "evidenceRetrievedAt": "2026-12-05T06:54:41.312Z",
+  "generatedAt": "2026-12-15T17:45:01.491Z",
+  "evidenceRetrievedAt": "2026-12-15T17:44:09.810Z",
   "sampledStore": {
     "id": "9866",
     "number": "9866",
@@ -38,12 +38,12 @@
     }
   ],
   "score": {
-    "full": 230,
+    "full": 234,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 112,
-    "variants": 230,
+    "items": 114,
+    "variants": 234,
     "hiddenBundleVersions": 7,
     "bundles": 11,
     "combos": 46,
@@ -2363,7 +2363,7 @@
       "searched": [
         "store menu availability flags"
       ],
-      "found": "54 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Chicken Jr., Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Charlie Brown Loaded Potato Tots, Jalapeño Cheddar Bites, Crispy Tacos, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, HI-C Fruit Punch, FS Fanta Orange, Fanta Strawberry, Fanta® Blue Raspberry Freezee King, Snoopy Cookies & Creme Pie, Chocolate Chip Cookies, Honey Packet, Butter Blend, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match",
+      "found": "50 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Chicken Jr., Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Crispy Tacos, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, HI-C Fruit Punch, FS Fanta Orange, Fanta Strawberry, Fanta® Blue Raspberry Freezee King, Snoopy Cookies & Creme Pie, Honey Packet, Butter Blend, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match",
       "level": "L2",
       "recheck": "next capture"
     },
@@ -8197,6 +8197,159 @@
             "ingredients": [
               "Marinara Sauce: Regular"
             ],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jalapeño Cheddar Bites",
+      "category": "Sides",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "4 Piece",
+          "entryId": "item_46962",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 230,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 6,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 27,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 11,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 4.5,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 15,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 700,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 1,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "8 Piece",
+          "entryId": "item_46963",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 460,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 13,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 54,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 21,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 9,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 30,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 1410,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 3,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
             "selections": []
           }
         }
@@ -17559,6 +17712,159 @@
       ]
     },
     {
+      "name": "Chocolate Chip Cookies",
+      "category": "Sweets",
+      "hidden": false,
+      "variants": [
+        {
+          "label": "1 Cookie",
+          "entryId": "item_81972",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 23,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 8,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 10,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 110,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 14,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        },
+        {
+          "label": "2 Pc.",
+          "entryId": "item_220",
+          "completeness": "full",
+          "missing": [],
+          "from": "store menu",
+          "numbers": {
+            "calories": {
+              "value": 320,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "protein": {
+              "value": 4,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "carbs": {
+              "value": 46,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "satFat": {
+              "value": 8,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "cholesterol": {
+              "value": 20,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sodium": {
+              "value": 220,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "fiber": {
+              "value": 2,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            },
+            "sugars": {
+              "value": 28,
+              "level": "L2",
+              "method": "published",
+              "source": "store menu"
+            }
+          },
+          "edits": {
+            "ingredients": [],
+            "selections": []
+          }
+        }
+      ]
+    },
+    {
       "name": "Hidden Valley™ Ranch Dipping Sauce",
       "category": "Sauces & Condiments",
       "hidden": false,
@@ -21763,7 +22069,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21822,7 +22129,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21881,7 +22189,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }
@@ -21940,7 +22249,8 @@
           "label": "Treat",
           "options": [
             "Soft Serve Cone",
-            "Soft Serve Cup"
+            "Soft Serve Cup",
+            "Chocolate Chip Cookies"
           ],
           "default": "none (add-on, starts empty)"
         }

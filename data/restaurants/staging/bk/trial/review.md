@@ -1,10 +1,10 @@
 # Burger King trial import
 
-Evidence retrieved 2026-12-05T06:54:41.312Z. Menu and nutrition from bk.com's app menu for store 9866 (10 S. W. 8th Street MIAMI, Florida 33130-3012 - USA), pickup; bk.com/nutrition fills explicit zeros. Cross-checked against BK's US nutrition PDF (November 2022).
+Evidence retrieved 2026-12-15T17:44:09.810Z. Menu and nutrition from bk.com's app menu for store 9866 (10 S. W. 8th Street MIAMI, Florida 33130-3012 - USA), pickup; bk.com/nutrition fills explicit zeros. Cross-checked against BK's US nutrition PDF (November 2022).
 
 ## Score
 
-- 112 menu items (230 sizes/versions): 230 full panel, 0 partial, 0 calories only, 0 none.
+- 114 menu items (234 sizes/versions): 234 full panel, 0 partial, 0 calories only, 0 none.
 - 46 items with "Make it a combo"; 11 bundles; 7 bundle-only versions (hidden records).
 - Ingredient edits on 57 items, 726 ingredient records, 317 Light portions, 545 Extra portions.
 
@@ -121,10 +121,10 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 - **Ingredient edits: Light portions (317 options)** (L3): BK's own Light value (half of Regular in 317 of 317). The app labels the half portion "Easy"
 - **Extra portions** (L3): BK's Extra is its own number: 1.5x Regular for sauces and toppings, 2x for patties, cheese and bacon. The app shows it as Extra.
 - **Combo sizes** (L2): BK's meal sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default side is BK's Small-meal default.
-- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
-- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) can be added (any number; BK's online ordering allows one). The Chocolate Chip Cookie is left out (unavailable for pickup and delivery at this store)
+- **Cheeseburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) or Chocolate Chip Cookies 1 Cookie (160) can be added (any number; BK's online ordering allows one).
+- **Hamburger King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) or Chocolate Chip Cookies 1 Cookie (160) can be added (any number; BK's online ordering allows one).
+- **4 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) or Chocolate Chip Cookies 1 Cookie (160) can be added (any number; BK's online ordering allows one).
+- **6 Pc. Chicken Nuggets King Jr. Meal** (L2): Jr Treats: BK's default is a Toy (not food, not shown), so the treat starts empty at 0 cal; Soft Serve Cone (200) or Soft Serve Cup (180) or Chocolate Chip Cookies 1 Cookie (160) can be added (any number; BK's online ordering allows one).
 - **Whopper** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
 - **Texas Whopper®** (L3): "Whopper® Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
 - **Impossible™ Whopper** (L3): "Impossible Whopper Patty": BK's online ordering offers no None; the app allows removing it (exact subtraction)
@@ -151,7 +151,7 @@ Coca Cola classic® 16 fl oz; Coca Cola classic® 20 fl oz; Coca Cola classic® 
 
 - **Current nutrition PDF**: searched bk.com/nutrition (redirects to the Nutrition Explorer), bk.com/allergens (allergen PDF only), BK's file host next to the allergen PDF, web search; found only the November 2022 PDF, not linked from bk.com. L1, recheck every 3 months.
 - **National menu**: searched bk.com/menu; found bk.com shows a menu only after a store is picked; sampled store 9866 (MIAMI, FL). L2, recheck with a second store.
-- **Delivery-only and unavailable entries**: searched store menu availability flags; found 54 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Chicken Jr., Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Charlie Brown Loaded Potato Tots, Jalapeño Cheddar Bites, Crispy Tacos, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, HI-C Fruit Punch, FS Fanta Orange, Fanta Strawberry, Fanta® Blue Raspberry Freezee King, Snoopy Cookies & Creme Pie, Chocolate Chip Cookies, Honey Packet, Butter Blend, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match. L2, recheck next capture.
+- **Delivery-only and unavailable entries**: searched store menu availability flags; found 50 entries not sold for pickup at the sampled store: Digital Exclusives (section), Two Original Chicken Wraps Meal, Bundle Deals (section), Spicy Original Chicken Sandwich, Chicken Jr., Classic Original Chicken Wrap, Spicy Original Chicken Wrap, Honey Mustard Original Chicken Wrap, Crispy Tacos, Cheeseburger King Jr. Meal, Hamburger King Jr. Meal, 4 Pc. Chicken Nuggets King Jr. Meal, 6 Pc. Chicken Nuggets King Jr. Meal, FS Coca-Cola, FS Diet Coke, FS Dr Pepper®, FS Sprite, Canned Water, HI-C Fruit Punch, FS Fanta Orange, Fanta Strawberry, Fanta® Blue Raspberry Freezee King, Snoopy Cookies & Creme Pie, Honey Packet, Butter Blend, Fully Loaded Croissan'wich Meals, Double Sausage, Egg, & Cheese Croissan'wich Meals, Bacon, Sausage, Egg & Cheese Croissan'wich Meals, Fully Loaded Biscuit Meals, Choose Any 2, Croissan'wich and Hash brown, 2 for $3 Mix & Match, Croissan'wich and Small Hash Browns, Double Mix n’ Match, Single Mix n’ Match, Single Mix n' Match, Double Mix n' Match. L2, recheck next capture.
 - **Ice**: searched drink modifiers; found ignored by engine rule. —, recheck never.
 
 ## Skipped
