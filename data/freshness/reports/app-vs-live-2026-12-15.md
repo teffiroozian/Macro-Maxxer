@@ -1,448 +1,38 @@
 # App vs live menus 2026-12-15
 
-The app's items (origin/feature/ios-app: lib/restaurantImports/published.json, and data/restaurants/<id>/generated/restaurant.json for Chick-fil-A, Chipotle, McDonald's, Starbucks) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
+The app's items (origin/feature/ios-app at 6d538000: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
 
 | Restaurant | App source date | App items | Live items | New | Gone | Possible renames |
 |---|---|---|---|---|---|---|
-| Chick-fil-A | 2026-08-24 | 329 | 99 | 8 | 204 | 4 |
-| Starbucks | 2026-09-10 | 260 | 318 | 68 | 10 | 9 |
-| Chipotle | 2026-09-14 | 100 | 82 | 5 | 23 | 0 |
-| McDonald's | 2026-09-16 | 172 | 160 | 11 | 23 | 7 |
 | In-N-Out Burger | 2026-11-25 | 21 | 21 | 0 | 0 | 0 |
 | CAVA | 2026-11-25 | 44 | blocked | — | — | — |
 | Panda Express | 2026-11-26 | 80 | blocked | — | — | — |
-| Taco Bell | 2026-12-03 | 154 | 156 | 9 | 7 | 1 |
-| Wendy's | 2026-12-03 | 138 | 145 | 2 | 2 | 0 |
-| Five Guys | 2026-12-06 | 34 | 48 | 24 | 10 | 3 |
-| Burger King | 2026-12-06 | 129 | 167 | 10 | 2 | 0 |
-| Raising Cane's | 2026-12-06 | 37 | blocked | — | — | — |
+| Wendy's | 2026-12-04 | 138 | 145 | 2 | 2 | 0 |
+| Raising Cane's | 2026-12-05 | 37 | blocked | — | — | — |
+| Five Guys | 2026-12-06 | 34 | 48 | 4 | 10 | 3 |
 | Domino's | 2026-12-07 | 65 | 66 | 2 | 1 | 7 |
 | Panera Bread | 2026-12-08 | 355 | 245 | 35 | 145 | 2 |
-| The Habit Burger Grill | 2026-12-08 | 86 | 128 | 47 | 5 | 7 |
+| The Habit Burger Grill | 2026-12-08 | 86 | 128 | 32 | 5 | 7 |
 | MOD Pizza | 2026-12-08 | 50 | 43 | 5 | 12 | 1 |
-| Subway | 2026-12-08 | 77 | 75 | 7 | 9 | 3 |
+| Subway | 2026-12-08 | 77 | 75 | 3 | 9 | 3 |
 | Sweetgreen | 2026-12-09 | 61 | 53 | 0 | 8 | 0 |
-| Wingstop | 2026-12-10 | 143 | 51 | 6 | 98 | 14 |
-| Dave's Hot Chicken | 2026-12-11 | 71 | 86 | 25 | 10 | 6 |
-
-## Chick-fil-A (chick-fil-a)
-
-App source: 2026-08-24 (raw menu capture date). Live checked 2026-12-15T00:19:52.950Z.
-
-New (live, not in app):
-  - Chick-fil-A® Sauce Flavored Waffle Potato Chips
-  - Chicken Tortilla Soup
-  - Cream Cold Brews
-  - Floats
-  - Frosted Coffees
-  - Hot Coffees
-  - Iced Coffees
-  - Peppermint Chip Milkshake
-
-Gone (in app, not live):
-  - 1/2 Sweet Tea 1/2 Unsweet Tea
-  - 6 pack Chocolate Chunk Cookie
-  - Bacon
-  - Bag of Ice
-  - Barq's® Root Beer
-  - Barq's® Root Beer Float
-  - Berry Parfait w/ Cookie Crumbs
-  - Berry Parfait w/ Granola
-  - Bowl of Chicken Noodle Soup
-  - Breakfast Breads
-  - Breakfast Proteins
-  - Breakfast Waffle
-  - Buttery Biscuit
-  - Caramel Cream Cold Brew
-  - Caramel Frosted Coffee
-  - Caramel Iced Coffee
-  - Chick-fil-A® Breakfast Filet
-  - Chick-fil-A® Deluxe Meal
-  - Chick-fil-A® Deluxe Sandwich w/ American
-  - Chick-fil-A® Deluxe Sandwich w/ Colby Jack
-  - Chick-fil-A® Deluxe Sandwich w/ No Cheese
-  - Chick-fil-A® Deluxe Sandwich w/ Pepper Jack
-  - Chick-fil-A® Deluxe w/ American Meal
-  - Chick-fil-A® Filet
-  - Chick-fil-A® Sandwich Meal
-  - Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet
-  - Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal
-  - Chicken & Waffles Breakfast Sandwich w/ Grilled Filet
-  - Chicken & Waffles Breakfast Sandwich w/ Grilled Filet Meal
-  - Chicken & Waffles Breakfast Sandwich w/ Spicy Filet
-  - Chicken & Waffles Breakfast Sandwich w/ Spicy Filet Meal
-  - Chicken & Waffles Sandwich w/ Chick-fil-A® Filet
-  - Chicken & Waffles Sandwich w/ Chick-fil-A® Filet Meal
-  - Chicken & Waffles Sandwich w/ Grilled Filet
-  - Chicken & Waffles Sandwich w/ Grilled Filet Meal
-  - Chicken & Waffles Sandwich w/ Spicy Filet
-  - Chicken & Waffles Sandwich w/ Spicy Filet Meal
-  - Chili Lime Pepitas
-  - Club w/ Colby Jack Meal
-  - Cobb Salad w/ Chick-fil-A Chick-n-Strips®
-  - Cobb Salad w/ Chick-fil-A® Filet
-  - Cobb Salad w/ Grilled Filet (Cold)
-  - Cobb Salad w/ Grilled Filet (Warm)
-  - Cobb Salad w/ Grilled Nuggets
-  - Cobb Salad w/ No Chicken
-  - Cobb Salad w/ Nuggets
-  - Cobb Salad w/ Spicy Filet
-  - Cobb Salad w/ Spicy Grilled Filet (Cold)
-  - Coca-Cola® Cherry
-  - Coca-Cola® Cherry Float
-  - Coca-Cola® Zero Sugar
-  - Coke® Float
-  - Coke® Zero Sugar
-  - Coke® Zero Sugar Float
-  - Crispy Bell Peppers
-  - Cup of Chicken Noodle Soup
-  - Diet Coke®
-  - Diet Coke® Float
-  - Diet Dr Pepper®
-  - Diet Dr Pepper® Float
-  - Dr Pepper® Float
-  - English Muffin
-  - Filets
-  - Float
-  - Freshly-Brewed Iced Tea Sweetened
-  - Freshly-Brewed Iced Tea Unsweetened
-  - Frosted Barq's® Root Beer
-  - Frosted Coca-Cola® Cherry
-  - Frosted Coke®
-  - Frosted Coke® Zero Sugar
-  - Frosted Diet Coke®
-  - Frosted Diet Dr Pepper®
-  - Frosted Dr Pepper®
-  - Frosted Hi-C® Fruit Punch
-  - Frosted Lemonade w/ Diet Lemonade
-  - Frosted Sprite®
-  - Gallon Chick-fil-A® Diet Lemonade
-  - Gallon Chick-fil-A® Iced Tea (1/2 Sweet Tea, 1/2 Unsweet Tea)
-  - Gallon Chick-fil-A® Lemonade
-  - Gallon Chick-fil-A® Lemonade (1/2 Lemonade, 1/2 Diet Lemonade)
-  - Gallon Freshly-Brewed Iced Tea Sweetened
-  - Gallon Freshly-Brewed Iced Tea Unsweetened
-  - Gallon Pineapple Dragonfruit Diet Lemonade
-  - Gallon Pineapple Dragonfruit Lemonade
-  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)
-  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)
-  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)
-  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)
-  - Gallon Pineapple Dragonfruit Sweet Tea
-  - Gallon Pineapple Dragonfruit Unsweet Tea
-  - Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)
-  - Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)
-  - Gallon Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)
-  - Gallon Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)
-  - Gluten Free Bun
-  - Grape Jam
-  - Grilled Breakfast Filet
-  - Grilled Chicken Club Meal
-  - Grilled Chicken Club w/ American
-  - Grilled Chicken Club w/ Colby Jack
-  - Grilled Chicken Club w/ No Cheese
-  - Grilled Chicken Club w/ Pepper Jack
-  - Grilled Filet
-  - Harvest Nut Granola
-  - Hash Brown Scramble Bowl w/ Bacon
-  - Hash Brown Scramble Bowl w/ Bacon - no hash browns
-  - Hash Brown Scramble Bowl w/ Grilled Filet
-  - Hash Brown Scramble Bowl w/ Grilled Filet - no hash browns
-  - Hash Brown Scramble Bowl w/ No Meat
-  - Hash Brown Scramble Bowl w/ No Meat - no hash browns
-  - Hash Brown Scramble Bowl w/ Nuggets
-  - Hash Brown Scramble Bowl w/ Nuggets - no hash browns
-  - Hash Brown Scramble Bowl w/ Nuggets Meal
-  - Hash Brown Scramble Bowl w/ Sausage
-  - Hash Brown Scramble Bowl w/ Sausage - no hash browns
-  - Hash Brown Scramble Bowl w/ Spicy Chicken
-  - Hash Brown Scramble Bowl w/ Spicy Chicken - no hash browns
-  - Hash Brown Scramble Burrito w/ Bacon
-  - Hash Brown Scramble Burrito w/ Bacon - no hash browns
-  - Hash Brown Scramble Burrito w/ Grilled Filet
-  - Hash Brown Scramble Burrito w/ Grilled Filet - no hash brown
-  - Hash Brown Scramble Burrito w/ No Meat
-  - Hash Brown Scramble Burrito w/ No Meat - no hash browns
-  - Hash Brown Scramble Burrito w/ Nuggets
-  - Hash Brown Scramble Burrito w/ Nuggets - no hash browns
-  - Hash Brown Scramble Burrito w/ Nuggets Meal
-  - Hash Brown Scramble Burrito w/ Sausage
-  - Hash Brown Scramble Burrito w/ Sausage - no hash browns
-  - Hash Brown Scramble Burrito w/ Spicy Chicken
-  - Hash Brown Scramble Burrito w/ Spicy Chicken - no hash browns
-  - Hi-C® Fruit Punch
-  - Hi-C® Fruit Punch Float
-  - Honey
-  - Hot Sauce
-  - Ice Products
-  - Ketchup
-  - Market Salad w/ Chick-fil-A Chick-n-Strips®
-  - Market Salad w/ Chick-fil-A® Filet
-  - Market Salad w/ Grilled Filet (Cold)
-  - Market Salad w/ Grilled Filet (Warm)
-  - Market Salad w/ Grilled Nuggets
-  - Market Salad w/ No Chicken
-  - Market Salad w/ Nuggets
-  - Market Salad w/ Spicy Filet
-  - Market Salad w/ Spicy Grilled Filet (Cold)
-  - Mayo
-  - Mocha Cream Cold Brew
-  - Mocha Frosted Coffee
-  - Mocha Iced Coffee
-  - No Toy
-  - Pepper
-  - Pineapple Dragonfruit & Sprite®
-  - Pineapple Dragonfruit Diet Lemonade
-  - Pineapple Dragonfruit Frosted Lemonade w/ Diet Lemonade
-  - Pineapple Dragonfruit Lemonade
-  - Pineapple Dragonfruit Sunjoy®
-  - Pineapple Dragonfruit Sunjoy® (Sweet Tea, Diet Lemonade)
-  - Pineapple Dragonfruit Sunjoy® (Sweet Tea, Lemonade)
-  - Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Diet Lemonade)
-  - Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Lemonade)
-  - Pineapple Dragonfruit Sweet Tea
-  - Pineapple Dragonfruit Teas
-  - Pineapple Dragonfruit Unsweet Tea
-  - POWERADE®
-  - Powerade® Mountain Berry Blast Float
-  - Prize (3 & under) - While supplies last
-  - Prize (4 & up) - While supplies last
-  - Roasted Almonds
-  - S'mores Frosted Coffee
-  - S'mores Milkshake
-  - Salsa
-  - Salt Packet
-  - Saltines
-  - Sausage Patty
-  - Seasoned Tortilla Strips
-  - Southwest Veggie Wrap
-  - Southwest Veggie Wrap Meal
-  - Spicy Breakfast Filet
-  - Spicy Chicken Sandwich Deluxe Meal
-  - Spicy Deluxe Sandwich w/ American
-  - Spicy Deluxe Sandwich w/ Colby Jack
-  - Spicy Deluxe Sandwich w/ No Cheese
-  - Spicy Deluxe Sandwich w/ Pepper Jack
-  - Spicy Deluxe w/ Pepper Jack Meal
-  - Spicy Filet
-  - Spicy Southwest Salad w/ Chick-fil-A Chick-n-Strips®
-  - Spicy Southwest Salad w/ Chick-fil-A® Filet
-  - Spicy Southwest Salad w/ Grilled Filet (Cold)
-  - Spicy Southwest Salad w/ Grilled Filet (Warm)
-  - Spicy Southwest Salad w/ Grilled Nuggets
-  - Spicy Southwest Salad w/ No Chicken
-  - Spicy Southwest Salad w/ Nuggets
-  - Spicy Southwest Salad w/ Spicy Filet
-  - Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)
-  - Sprite Float®
-  - Sprite®
-  - Strawberry Jam
-  - Toasted Marshmallow Cream Cold Brew
-  - Toasted Marshmallow Hot Coffee
-  - Toasted Marshmallow Iced Coffee
-  - Vanilla Cream Cold Brew
-  - Vanilla Frosted Coffee
-  - Vanilla Iced Coffee
-  - Waffle
-
-Possible renames (app → live):
-  - Hot Coffee → Peppermint Hot Coffee
-  - Iced Coffee → Peppermint Iced Coffee
-  - Frosted Coffee → Peppermint Chip Frosted Coffee
-  - Chick-fil-A® Spicy Chicken Sandwich Meal → Spicy Chick-fil-A® Sauce
-
-## Starbucks (starbucks)
-
-App source: 2026-09-10 (raw menu capture date). Live checked 2026-12-15T00:20:06.846Z.
-
-New (live, not in app):
-  - Aerocano
-  - Apple Crumble Mini Pie
-  - Apple Pomegranate Energy Refresher
-  - Apple Pomegranate Lemonade Refresher
-  - Apple Pomegranate Refresher
-  - Braised Short Rib Grilled Cheese
-  - Caffè Verona®
-  - Caramel Aerocano
-  - Caramel Brulée Chai
-  - Caramel Brulée Latte
-  - Cranberry Bliss® Bar
-  - Cranberry Bliss® Bar Tray
-  - Decaf Pike Place® Roast
-  - Decaf Sumatra
-  - Espresso Roast
-  - Featured Dark Roast - Starbucks® Christmas Blend
-  - Gingerbread Chai
-  - Gingerbread Latte
-  - Guatemala Antigua
-  - Half-Caff – Pike Place® Roast
-  - Iced Caramel Brulée Cream Chai
-  - Iced Caramel Brulée Latte
-  - Iced Gingerbread Latte
-  - Iced Peppermint Mocha
-  - Iced Peppermint White Chocolate Mocha
-  - Iced Snowcap Marshmallow Hot Chocolate
-  - Iced Snowcap Marshmallow Matcha
-  - Iced Snowcap Marshmallow Mocha
-  - Iced Sugar Cookie Latte
-  - Iced Tiramisu Velvet Latte
-  - Italian Roast
-  - Komodo Dragon Blend®
-  - Organic Yukon Blend®
-  - Pecan Mini Pie
-  - Peppermint Hot Chocolate
-  - Peppermint Mocha
-  - Peppermint White Chocolate Mocha
-  - Peppermint White Hot Chocolate
-  - Pike Place® Roast
-  - Pumpkin Mini Pie
-  - Shopping Bag
-  - Snowcap Marshmallow Hot Chocolate
-  - Snowcap Marshmallow Matcha
-  - Snowcap Marshmallow Mocha
-  - Snowman Cookie
-  - Snowy Apple Drink
-  - Snowy Apple Energy Drink
-  - Starbucks 1971 Roast™ Clover Vertica™
-  - Starbucks Siren's Blend™
-  - Starbucks VIA® Instant Decaf Italian Roast
-  - Starbucks VIA® Instant Italian Roast
-  - Starbucks VIA® Instant Pike Place® Roast
-  - Starbucks VIA® Instant Sweetened Iced Coffee
-  - Starbucks VIA® Instant Veranda Blend®
-  - Starbucks® Blonde Espresso Roast
-  - Starbucks® Christmas Blend
-  - Starbucks® Green Apron Blend™
-  - Starbucks® Holiday Blend
-  - Starbucks® Sunsera Blend
-  - Starbucks® Thanksgiving Blend
-  - Sugar Cookie Latte
-  - Sugar Cookie Pink Drink
-  - Sugar Plum Cheese Danish
-  - Sumatra
-  - Tiramisu Velvet Cold Brew
-  - Tiramisu Velvet Latte
-  - Turkey & Stuffing Sandwich
-  - Veranda Blend®
-
-Gone (in app, not live):
-  - Dubai Chocolate Bite
-  - Iced Horchata Shaken Espresso
-  - ImpossibleTM Breakfast Sandwich
-  - Island Colada Drink
-  - Island Colada Energy Drink
-  - Orange Cream Cold Brew
-  - Orange Cream Frappuccino® Blended Beverage
-  - Passionfruit Guava Energy Refresher
-  - Passionfruit Guava Lemonade Refresher
-  - Passionfruit Guava Refresher
-
-Possible renames (app → live):
-  - Apples & Cheese Trio Protein Box → Honeycrisp Apples & Cheese Trio Protein Box
-  - Blonde Roast - Starbucks® Sunsera → Blonde Roast - Starbucks® Christmas Blonde
-  - Iced Orange Cream Chai → Iced Gingerbread Cream Chai
-  - Featured Dark Roast - Starbucks 1971 RoastTM → Starbucks 1971 Roast™
-  - Unicorn Cake Pop → Bearista™ Cake Pop
-  - Horchata Frappuccino® Blended Beverage → Caramel Brulée Frappuccino® Blended Beverage
-  - Iced Orange Cream Matcha → Iced Sugar Cookie Cream Matcha
-  - Passionfruit Guava Lemonade Energy Refresher → Apple Pomegranate Lemonade Energy Refresher
-  - Horchata Crème Frappuccino® Blended Beverage → Peppermint Mocha Frappuccino® Blended Beverage
-
-## Chipotle (chipotle)
-
-App source: 2026-09-14 (raw data last committed). Live checked 2026-12-15T00:20:05.133Z.
-
-New (live, not in app):
-  - 2 Large Chips & 3 Large Sides
-  - Family Meal
-  - Ingredient: Smoked Brisket
-  - Ingredient: Soft Flour Tortillas (10)
-  - Soda/Iced Tea
-
-Gone (in app, not live):
-  - 6 Serving Bowls
-  - Bardi Bowl with Chili Lime Chips
-  - Double High Protein Bowl
-  - Double High Protein Burrito
-  - Fountain Drink
-  - High Protein - Low Calorie Bowl
-  - High Protein Taco
-  - High Protein-High Fiber Bowl
-  - Hunter Woodhall's High Protein Bowl
-  - Ingredient: Cilantro Lime Sauce
-  - Ingredient: Double Wrap with Tortilla
-  - Ingredient: Pollo Asado
-  - Ingredient: Supergreens Salad Mix
-  - Ingredient: Tortilla
-  - Ingredient: Veggie
-  - Josh Hart's High Protein Burrito
-  - Mikal Bridges High Protein Bowl
-  - Napkins & Utensils
-  - Serving Utensils
-  - Side of Cilantro Lime Sauce
-  - Side of Pollo Asado
-  - Tara Davis-Woodhall High Protein Bowl
-  - The Salish Matter Meal
-
-Possible renames (app → live):
-  - none
-
-## McDonald's (mcdonalds)
-
-App source: 2026-09-16 (raw data last committed). Live checked 2026-12-15T00:20:06.409Z.
-
-New (live, not in app):
-  - Coca-Cola® Zero Sugar
-  - Cookie Butter Frappé
-  - Cookie Butter Iced Coffee
-  - Cookie Butter Iced Latte
-  - Cookie Butter Latte
-  - Everything Sundae McFlurry®
-  - Frosted Cranberry Splash with Sprite®
-  - Little Nero's Pizza McShaker® Fries
-  - Lovely Cheese Pizza Sauce
-  - Red Bull® Frosted Cranberry Energizer
-  - Reduced Sugar Red Bull® Frosted Cranberry Energizer
-
-Gone (in app, not live):
-  - Cheeseburger (Second Included)
-  - Coca-Cola® (Small) No Ice
-  - Diet Dr Pepper®
-  - Fanta® Orange
-  - Hot Mustard Sauce
-  - Limited Time Only 10 Piece Spicy Chicken McNuggets®
-  - Limited Time Only Mighty Hot Sauce
-  - McCafé® Caramel Apple Pie Frappé
-  - McCafé® Caramel Apple Pie Iced Coffee
-  - McCafé® Caramel Apple Pie Latte
-  - McCafé® Iced Caramel Apple Pie Latte
-  - McCafé® Iced French Vanilla Latte
-  - McCafé® Iced Sugar Free Vanilla Coffee
-  - McCafé® Iced Sugar Free Vanilla Latte
-  - McCafé® Sugar Free Vanilla Cappuccino
-  - McCafé® Sugar Free Vanilla Latte
-  - Ranch Snack Wrap (Second Included)
-  - Red Bull Zero®
-  - Red Bull®
-  - Sausage Burrito (Second Included)
-  - Spicy Snack Wrap (Second Included)
-  - Sweet Tea Lemonade
-  - Unsweetened Tea Lemonade
-
-Possible renames (app → live):
-  - Reduced Sugar^ Low Fat Chocolate Milk Jug → Reduced Sugar^ Low Fat Chocolate Milk Carton
-  - Now Crispier McCrispy® Strips Ranch & Spicy Snack Wrap® Meal → Ranch & Spicy Snack Wrap® Meal
-  - 1% Low Fat Milk Jug → 1% Low Fat Milk Carton
-  - Now Crispier McCrispy® Strip Ranch Snack Wrap® → Ranch Snack Wrap®
-  - Now Crispier McCrispy® Strips Ranch Snack Wrap® Meal → Ranch Snack Wrap® Meal
-  - Now Crispier McCrispy® Strip Spicy Snack Wrap® → Spicy Snack Wrap®
-  - Now Crispier McCrispy® Strips Spicy Snack Wrap® Meal → Spicy Snack Wrap® Meal
+| Wingstop | 2026-12-11 | 143 | 51 | 3 | 98 | 14 |
+| Dave's Hot Chicken | 2026-12-11 | 71 | 93 | 26 | 5 | 6 |
+| Chick-fil-A | 2026-12-14 | 324 | 99 | 0 | 192 | 0 |
+| Starbucks | 2026-12-15 | 291 | 318 | 27 | 0 | 0 |
+| McDonald's | 2026-12-15 | 178 | 160 | 2 | 22 | 23 |
+| Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
+| Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
+| Taco Bell | 2026-12-15 | 156 | 154 | 0 | 2 | 0 |
 
 ## In-N-Out Burger (in-n-out)
 
-App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T00:18:27.943Z.
+App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T18:18:46.056Z.
 
 New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
   - none
 
 Gone (in app, not live):
@@ -457,42 +47,18 @@ App source: 2026-11-25 (published entry lastUpdated). Live list unavailable: HTT
 
 ## Panda Express (panda-express)
 
-App source: 2026-11-26 (import config retrievedAt). Live list unavailable: HTTP 403: DataDome captcha.
-
-## Taco Bell (tacobell)
-
-App source: 2026-12-03 (import config retrievedAt). Live checked 2026-12-15T00:18:56.591Z.
-
-New (live, not in app):
-  - Birria Dipping Quesadilla
-  - Chicken Enchilada Burrito
-  - Ghost Pepper Quesarito
-  - Ghost Pepper Sauce
-  - Onion and Cilantro Blend
-  - Shredded Beef Nacho Fries
-  - Supreme Nacho Fries
-  - Vanilla Spiced Horchata Freeze
-  - Vanilla Spiced Horchata Refresca
-
-Gone (in app, not live):
-  - Dirty Soda with BAJA BLAST® Zero Sugar
-  - Lipton® Unsweetened Iced Tea
-  - Naked Chicken Chalupa
-  - Pineapple Dragonfruit Dream Refresca
-  - Pineapple Dragonfruit Dream Refresca Freeze
-  - Pineapple Freeze
-  - Steak & Jalapeño Nacho Fries
-
-Possible renames (app → live):
-  - Strawberry Dream Refresca → Strawberry Horchata Refresca
+App source: 2026-11-26 (published entry lastUpdated). Live list unavailable: HTTP 403: DataDome captcha.
 
 ## Wendy's (wendys)
 
-App source: 2026-12-03 (import config retrievedAt). Live checked 2026-12-15T00:18:31.923Z.
+App source: 2026-12-04 (published entry lastUpdated). Live checked 2026-12-15T18:18:50.073Z.
 
 New (live, not in app):
   - 10 PC. Chicken Nugget Combo
   - Physical Frosty® Key Tag
+
+In the app as an option or version of another item:
+  - none
 
 Gone (in app, not live):
   - Wendy's® Holiday Box, 10 PC. Chicken Nuggets
@@ -501,15 +67,23 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
+## Raising Cane's (canes)
+
+App source: 2026-12-05 (published entry lastUpdated). Live list unavailable: HTTP 403: Cloudflare block page.
+
 ## Five Guys (fiveguys)
 
-App source: 2026-12-06 (import config retrievedAt). Live checked 2026-12-15T00:19:20.803Z.
+App source: 2026-12-06 (published entry lastUpdated). Live checked 2026-12-15T18:19:39.977Z.
 
 New (live, not in app):
   - A1 Sauce
+  - Bar-B-Que Sauce
+  - Oreo® Cookies
+  - REESE'S Cups
+
+In the app as an option or version of another item:
   - Bacon
   - Bananas
-  - Bar-B-Que Sauce
   - Coffee
   - Green Peppers
   - Grilled Mushrooms
@@ -521,11 +95,9 @@ New (live, not in app):
   - Mayo
   - Mustard
   - Onions
-  - Oreo® Cookies
   - Oreo® Crème
   - Peanut Butter
   - Pickles
-  - REESE'S Cups
   - Relish
   - Salted Caramel
   - Strawberries
@@ -548,40 +120,16 @@ Possible renames (app → live):
   - Cajun Style Fries → Cajun Style
   - Chocolate Milk → Chocolate
 
-## Burger King (bk)
-
-App source: 2026-12-06 (import config retrievedAt). Live checked 2026-12-15T00:19:18.813Z.
-
-New (live, not in app):
-  - Chocolate Chip Cookies
-  - Chocolate Oreo® Shake
-  - Chocolate Shake
-  - Classic Oreo® Shake
-  - French Toast Sticks With Syrup Meals
-  - Jalapeño Cheddar Bites
-  - Pancake & Sausage Platter
-  - Pancake Platter
-  - Strawberry Shake
-  - Vanilla Shake
-
-Gone (in app, not live):
-  - Bacon and Sausage, Egg, and Cheese Croissan'wich
-  - Value Sprite Zero
-
-Possible renames (app → live):
-  - none
-
-## Raising Cane's (canes)
-
-App source: 2026-12-06 (import config retrievedAt). Live list unavailable: HTTP 403: Cloudflare block page.
-
 ## Domino's (dominos)
 
-App source: 2026-12-07 (import config retrievedAt). Live checked 2026-12-15T00:19:30.843Z.
+App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T18:19:49.950Z.
 
 New (live, not in app):
   - Parmesan Cheese Packets
   - Red Pepper Packets
+
+In the app as an option or version of another item:
+  - none
 
 Gone (in app, not live):
   - Cheese Pizza
@@ -597,7 +145,7 @@ Possible renames (app → live):
 
 ## Panera Bread (panera)
 
-App source: 2026-12-08 (import config retrievedAt). Live checked 2026-12-15T00:24:11.963Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:56.995Z.
 
 New (live, not in app):
   - Agave Lemonade - Half Gallon
@@ -635,6 +183,9 @@ New (live, not in app):
   - Strawberry Basil Lemonade Fresca - Half Gallon
   - Three Cheese Lasagna Soup - Group
   - Three Cheese Lasagna Soup Bread Bowl
+
+In the app as an option or version of another item:
+  - none
 
 Gone (in app, not live):
   - Almond Pastry Boxed Breakfast
@@ -789,41 +340,27 @@ Possible renames (app → live):
 
 ## The Habit Burger Grill (habit)
 
-App source: 2026-12-08 (import config retrievedAt). Live checked 2026-12-15T00:19:37.404Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:55.082Z.
 
 New (live, not in app):
-  - Ahi Tuna
   - Ahi Tuna Filet
   - Ahi Tuna Filet on Seeded Bun
   - American Cheese (1 slice)
-  - Avocado Half
-  - Bacon (2 strips)
   - Beef Patty
-  - Caramelized Onions
   - Chicken Breast
   - Chicken Club on Sourdough
   - Chunky Avocado (1 scoop)
-  - Classic Ranch Dressing
-  - Corn & Black Bean Salsa
   - Croutons (2TBS)
   - Crumbled Cheddar Cheese (1 slice)
-  - Drink
   - Egg, Hardboiled
-  - Garden Ranch
   - Iceberg Lettuce
   - Lettuce Wrap Charburger
-  - Mango Salsa
   - Margarine (2 Tsp)
   - Mayo (1 TBSP)
   - Mug RootBeer
-  - Onion Tanglers
   - Orange Dreamsicle Shake
-  - Parmesan Cheese
   - Pepsi Zero
-  - Pickled Red Onion
-  - Pineapple Slice
   - Plain Bun
-  - Portabella Mushrooms
   - Seeded Bun
   - Side Garden Ranch
   - Sirloin Steak Sandwich on Sourdough
@@ -838,6 +375,22 @@ New (live, not in app):
   - Wheat Bun
   - Whipped Cream (2 TBS)
   - White American (1 slice)
+
+In the app as an option or version of another item:
+  - Ahi Tuna
+  - Avocado Half
+  - Bacon (2 strips)
+  - Caramelized Onions
+  - Classic Ranch Dressing
+  - Corn & Black Bean Salsa
+  - Drink
+  - Garden Ranch
+  - Mango Salsa
+  - Onion Tanglers
+  - Parmesan Cheese
+  - Pickled Red Onion
+  - Pineapple Slice
+  - Portabella Mushrooms
   - Wonton Almond Mix
 
 Gone (in app, not live):
@@ -858,7 +411,7 @@ Possible renames (app → live):
 
 ## MOD Pizza (mod)
 
-App source: 2026-12-08 (import config retrievedAt). Live checked 2026-12-15T00:19:38.886Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:56.551Z.
 
 New (live, not in app):
   - Crushed Red Pepper Flake Packet
@@ -866,6 +419,9 @@ New (live, not in app):
   - Pepper Packet
   - Salt Packet
   - Wrapped Fork & Knife Pack
+
+In the app as an option or version of another item:
+  - none
 
 Gone (in app, not live):
   - Caramelized Pear Iced Tea
@@ -886,15 +442,17 @@ Possible renames (app → live):
 
 ## Subway (subway)
 
-App source: 2026-12-08 (import config retrievedAt). Live checked 2026-12-15T00:19:34.757Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:53.129Z.
 
 New (live, not in app):
   - 6 Pack Cookie Box
+  - Cookies
+  - Fountain Beverage
+
+In the app as an option or version of another item:
   - Bacon, Egg & Cheese Wrap
   - Black Forest Ham, Egg & Cheese Wrap
-  - Cookies
   - Egg & Cheese Wrap
-  - Fountain Beverage
   - Steak, Egg & Cheese Wrap
 
 Gone (in app, not live):
@@ -915,9 +473,12 @@ Possible renames (app → live):
 
 ## Sweetgreen (sweetgreen)
 
-App source: 2026-12-09 (import config retrievedAt). Live checked 2026-12-15T00:19:47.231Z.
+App source: 2026-12-09 (published entry lastUpdated). Live checked 2026-12-15T18:20:06.241Z.
 
 New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
   - none
 
 Gone (in app, not live):
@@ -935,15 +496,17 @@ Possible renames (app → live):
 
 ## Wingstop (wingstop)
 
-App source: 2026-12-10 (import config retrievedAt). Live checked 2026-12-15T00:19:47.658Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T18:20:06.718Z.
 
 New (live, not in app):
-  - 10 pc Wing Combo
-  - 6 pc Wing Combo
   - 70 Cent Boneless Wings
-  - 8 pc Wing Combo
   - Sizzlin' Sichuan 3 pc
   - Soft Drinks
+
+In the app as an option or version of another item:
+  - 10 pc Wing Combo
+  - 6 pc Wing Combo
+  - 8 pc Wing Combo
 
 Gone (in app, not live):
   - 10 Mix & Match Wings
@@ -1063,9 +626,10 @@ Possible renames (app → live):
 
 ## Dave's Hot Chicken (daves-hot-chicken)
 
-App source: 2026-12-11 (import config retrievedAt). Live checked 2026-12-15T00:19:48.838Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T18:20:08.574Z.
 
 New (live, not in app):
+  - (Not Chicken) Kids Meal
   - Build Your Own Big Trio
   - Cauli Bites Hot Box
   - Cauliflower Top Loaded Fries
@@ -1092,17 +656,15 @@ New (live, not in app):
   - Spicy Buffalo Mac & Cheese
   - Top-Loaded Spicy Buffalo Cauli Mac
 
+In the app as an option or version of another item:
+  - Dave's Kids' Meal
+
 Gone (in app, not live):
   - Combo Cauli Slider
   - Combo Cauli Tender
   - Combo Slider
   - Combo Tender
-  - Frozen Hi-C Flashin' Fruit Punch
-  - Frozen Minute Maid Strawberry Lemonade
-  - Frozen Powerade Mountain Berry Blast
   - Ketchup Packet
-  - Rocket Creme Slusher
-  - Strawberries and Creme Slusher
 
 Possible renames (app → live):
   - Mike's Hot Honey Dipper → Side of Mike's Hot Honey Dipper
@@ -1111,3 +673,394 @@ Possible renames (app → live):
   - Spicy BBQ Dipper → Side of Spicy BBQ Dipper
   - Spicy Buffalo Dipper → Side of Spicy Buffalo Dipper
   - French Fries → Fries
+
+## Chick-fil-A (chick-fil-a)
+
+App source: 2026-12-14 (raw menu capture date). Live checked 2026-12-15T18:20:13.329Z.
+
+New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
+  - Floats
+
+Gone (in app, not live):
+  - 1/2 Sweet Tea 1/2 Unsweet Tea
+  - 4 ct Mini Yeast Rolls
+  - 6 pack Chocolate Chunk Cookie
+  - Bacon
+  - Bag of Ice
+  - Barq's® Root Beer
+  - Barq's® Root Beer Float
+  - Berry Parfait w/ Cookie Crumbs
+  - Berry Parfait w/ Granola
+  - Bowl of Chicken Noodle Soup
+  - Bowl of Chicken Tortilla Soup
+  - Breakfast Breads
+  - Breakfast Proteins
+  - Buttery Biscuit
+  - Caramel Cream Cold Brew
+  - Caramel Frosted Coffee
+  - Caramel Iced Coffee
+  - Chick-fil-A® Breakfast Filet
+  - Chick-fil-A® Deluxe Meal
+  - Chick-fil-A® Deluxe Sandwich w/ American
+  - Chick-fil-A® Deluxe Sandwich w/ Colby Jack
+  - Chick-fil-A® Deluxe Sandwich w/ No Cheese
+  - Chick-fil-A® Deluxe Sandwich w/ Pepper Jack
+  - Chick-fil-A® Deluxe w/ American Meal
+  - Chick-fil-A® Filet
+  - Chick-fil-A® Sandwich Meal
+  - Chick-fil-A® Spicy Chicken Sandwich Meal
+  - Chili Lime Pepitas
+  - Club w/ Colby Jack Meal
+  - Cobb Salad w/ Chick-fil-A Chick-n-Strips®
+  - Cobb Salad w/ Chick-fil-A® Filet
+  - Cobb Salad w/ Grilled Filet
+  - Cobb Salad w/ Grilled Filet (Cold)
+  - Cobb Salad w/ Grilled Nuggets
+  - Cobb Salad w/ No Chicken
+  - Cobb Salad w/ Nuggets
+  - Cobb Salad w/ Spicy Filet
+  - Cobb Salad w/ Spicy Grilled Filet (Cold)
+  - Coca-Cola® Cherry
+  - Coca-Cola® Cherry Float
+  - Coca-Cola® Zero Sugar
+  - Coke® Float
+  - Coke® Zero Sugar
+  - Coke® Zero Sugar Float
+  - Crispy Bell Peppers
+  - Cup of Chicken Noodle Soup
+  - Cup of Chicken Tortilla Soup
+  - Diet Coke®
+  - Diet Coke® Float
+  - Diet Dr Pepper®
+  - Diet Dr Pepper® Float
+  - Dr Pepper® Float
+  - English Muffin
+  - Filets
+  - Float
+  - Freshly-Brewed Iced Tea Sweetened
+  - Freshly-Brewed Iced Tea Unsweetened
+  - Frosted Barq's® Root Beer
+  - Frosted Coca-Cola® Cherry
+  - Frosted Coffee
+  - Frosted Coke®
+  - Frosted Coke® Zero Sugar
+  - Frosted Diet Coke®
+  - Frosted Diet Dr Pepper®
+  - Frosted Dr Pepper®
+  - Frosted Hi-C® Fruit Punch
+  - Frosted Lemonade w/ Diet Lemonade
+  - Frosted Sprite®
+  - Gallon Chick-fil-A® Diet Lemonade
+  - Gallon Chick-fil-A® Iced Tea (1/2 Sweet Tea, 1/2 Unsweet Tea)
+  - Gallon Chick-fil-A® Lemonade
+  - Gallon Chick-fil-A® Lemonade (1/2 Lemonade, 1/2 Diet Lemonade)
+  - Gallon Freshly-Brewed Iced Tea Sweetened
+  - Gallon Freshly-Brewed Iced Tea Unsweetened
+  - Gallon Pineapple Dragonfruit Diet Lemonade
+  - Gallon Pineapple Dragonfruit Lemonade
+  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)
+  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)
+  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)
+  - Gallon Pineapple Dragonfruit Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)
+  - Gallon Pineapple Dragonfruit Sweet Tea
+  - Gallon Pineapple Dragonfruit Unsweet Tea
+  - Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)
+  - Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)
+  - Gallon Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)
+  - Gallon Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)
+  - Gluten Free Bun
+  - Grape Jam
+  - Grilled Breakfast Filet
+  - Grilled Chicken Club Meal
+  - Grilled Chicken Club w/ American
+  - Grilled Chicken Club w/ Colby Jack
+  - Grilled Chicken Club w/ No Cheese
+  - Grilled Chicken Club w/ Pepper Jack
+  - Grilled Filet
+  - Harvest Nut Granola
+  - Hash Brown Scramble Bowl w/ Bacon
+  - Hash Brown Scramble Bowl w/ Bacon - no hash browns
+  - Hash Brown Scramble Bowl w/ Grilled Filet
+  - Hash Brown Scramble Bowl w/ Grilled Filet - no hash browns
+  - Hash Brown Scramble Bowl w/ No Meat
+  - Hash Brown Scramble Bowl w/ No Meat - no hash browns
+  - Hash Brown Scramble Bowl w/ Nuggets
+  - Hash Brown Scramble Bowl w/ Nuggets - no hash browns
+  - Hash Brown Scramble Bowl w/ Nuggets Meal
+  - Hash Brown Scramble Bowl w/ Sausage
+  - Hash Brown Scramble Bowl w/ Sausage - no hash browns
+  - Hash Brown Scramble Bowl w/ Spicy Chicken
+  - Hash Brown Scramble Bowl w/ Spicy Chicken - no hash browns
+  - Hash Brown Scramble Burrito w/ Bacon
+  - Hash Brown Scramble Burrito w/ Bacon - no hash browns
+  - Hash Brown Scramble Burrito w/ Grilled Filet
+  - Hash Brown Scramble Burrito w/ Grilled Filet - no hash brown
+  - Hash Brown Scramble Burrito w/ No Meat
+  - Hash Brown Scramble Burrito w/ No Meat - no hash browns
+  - Hash Brown Scramble Burrito w/ Nuggets
+  - Hash Brown Scramble Burrito w/ Nuggets - no hash browns
+  - Hash Brown Scramble Burrito w/ Nuggets Meal
+  - Hash Brown Scramble Burrito w/ Sausage
+  - Hash Brown Scramble Burrito w/ Sausage - no hash browns
+  - Hash Brown Scramble Burrito w/ Spicy Chicken
+  - Hash Brown Scramble Burrito w/ Spicy Chicken - no hash browns
+  - Hi-C® Fruit Punch
+  - Hi-C® Fruit Punch Float
+  - Honey
+  - Hot Coffee
+  - Hot Sauce
+  - Ice Products
+  - Iced Coffee
+  - Ketchup
+  - Market Salad w/ Chick-fil-A Chick-n-Strips®
+  - Market Salad w/ Chick-fil-A® Filet
+  - Market Salad w/ Grilled Filet
+  - Market Salad w/ Grilled Filet (Cold)
+  - Market Salad w/ Grilled Nuggets
+  - Market Salad w/ No Chicken
+  - Market Salad w/ Nuggets
+  - Market Salad w/ Spicy Filet
+  - Market Salad w/ Spicy Grilled Filet (Cold)
+  - Mayo
+  - Mocha Cream Cold Brew
+  - Mocha Frosted Coffee
+  - Mocha Iced Coffee
+  - No Toy
+  - Pepper Packet
+  - Peppermint Cream Cold Brew
+  - Pineapple Dragonfruit & Sprite®
+  - Pineapple Dragonfruit Diet Lemonade
+  - Pineapple Dragonfruit Frosted Lemonade w/ Diet Lemonade
+  - Pineapple Dragonfruit Lemonade
+  - Pineapple Dragonfruit Sunjoy®
+  - Pineapple Dragonfruit Sunjoy® (Sweet Tea, Diet Lemonade)
+  - Pineapple Dragonfruit Sunjoy® (Sweet Tea, Lemonade)
+  - Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Diet Lemonade)
+  - Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Lemonade)
+  - Pineapple Dragonfruit Sweet Tea
+  - Pineapple Dragonfruit Teas
+  - Pineapple Dragonfruit Unsweet Tea
+  - POWERADE®
+  - Powerade® Mountain Berry Blast Float
+  - Prize (4 & up) - While supplies last
+  - Roasted Almonds
+  - Salsa
+  - Salt Packet
+  - Saltines
+  - Sausage Patty
+  - Seasoned Tortilla Strips
+  - Southwest Veggie Wrap
+  - Southwest Veggie Wrap Meal
+  - Spicy Breakfast Filet
+  - Spicy Chicken Sandwich Deluxe Meal
+  - Spicy Deluxe Sandwich w/ American
+  - Spicy Deluxe Sandwich w/ Colby Jack
+  - Spicy Deluxe Sandwich w/ No Cheese
+  - Spicy Deluxe Sandwich w/ Pepper Jack
+  - Spicy Deluxe w/ Pepper Jack Meal
+  - Spicy Filet
+  - Spicy Southwest Salad w/ Chick-fil-A Chick-n-Strips®
+  - Spicy Southwest Salad w/ Chick-fil-A® Filet
+  - Spicy Southwest Salad w/ Grilled Filet
+  - Spicy Southwest Salad w/ Grilled Filet (Cold)
+  - Spicy Southwest Salad w/ Grilled Nuggets
+  - Spicy Southwest Salad w/ No Chicken
+  - Spicy Southwest Salad w/ Nuggets
+  - Spicy Southwest Salad w/ Spicy Filet
+  - Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)
+  - Sprite Float®
+  - Sprite®
+  - Strawberry Jam
+  - Vanilla Cream Cold Brew
+  - Vanilla Frosted Coffee
+  - Vanilla Iced Coffee
+
+Possible renames (app → live):
+  - none
+
+## Starbucks (starbucks)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:20:27.370Z.
+
+New (live, not in app):
+  - Caffè Verona®
+  - Decaf Pike Place® Roast
+  - Decaf Sumatra
+  - Espresso Roast
+  - Guatemala Antigua
+  - Italian Roast
+  - Komodo Dragon Blend®
+  - Organic Yukon Blend®
+  - Pike Place® Roast
+  - Shopping Bag
+  - Starbucks 1971 Roast™
+  - Starbucks 1971 Roast™ Clover Vertica™
+  - Starbucks Siren's Blend™
+  - Starbucks VIA® Instant Decaf Italian Roast
+  - Starbucks VIA® Instant Italian Roast
+  - Starbucks VIA® Instant Pike Place® Roast
+  - Starbucks VIA® Instant Sweetened Iced Coffee
+  - Starbucks VIA® Instant Veranda Blend®
+  - Starbucks® Blonde Espresso Roast
+  - Starbucks® Christmas Blend
+  - Starbucks® Green Apron Blend™
+  - Starbucks® Holiday Blend
+  - Starbucks® Sunsera Blend
+  - Starbucks® Thanksgiving Blend
+  - Sugar Cookie Pink Drink
+  - Sumatra
+  - Veranda Blend®
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - none
+
+Possible renames (app → live):
+  - none
+
+## McDonald's (mcdonalds)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:20:26.947Z.
+
+New (live, not in app):
+  - Hamburger: The Classic McDonald's Burger
+  - World Famous Fries®
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Cheeseburger (Second Included)
+  - Coca-Cola® (Small) No Ice
+  - Diet Dr Pepper®
+  - Fanta® Orange
+  - French Fries
+  - Hamburger
+  - Happy Meal Toy
+  - Hot Mustard Sauce
+  - Iced French Vanilla Latte
+  - Iced Sugar Free Vanilla Coffee
+  - Iced Sugar Free Vanilla Latte
+  - McCrispy® Strips Ranch Snack Wrap® Meal
+  - McCrispy® Strips Spicy Snack Wrap® Meal
+  - Ranch Snack Wrap (Second Included)
+  - Red Bull Zero®
+  - Red Bull®
+  - Sausage Burrito (Second Included)
+  - Spicy Snack Wrap (Second Included)
+  - Sugar Free Vanilla Cappuccino
+  - Sugar Free Vanilla Latte
+  - Sweet Tea Lemonade
+  - Unsweetened Tea Lemonade
+
+Possible renames (app → live):
+  - Iced French Vanilla Coffee → McCafé® Iced French Vanilla Coffee
+  - Premium Roast Decaf Coffee → McCafé® Premium Roast Decaf Coffee
+  - French Vanilla Cappuccino → McCafé® French Vanilla Cappuccino
+  - French Vanilla Latte → McCafé® French Vanilla Latte
+  - Iced Black Coffee → McCafé® Iced Black Coffee
+  - Iced Caramel Coffee → McCafé® Iced Caramel Coffee
+  - Iced Caramel Latte → McCafé® Iced Caramel Latte
+  - Iced Caramel Macchiato → McCafé® Iced Caramel Macchiato
+  - Iced Mocha Latte → McCafé® Iced Mocha Latte
+  - Premium Roast Coffee → McCafé® Premium Roast Coffee
+  - McCrispy® Strips Ranch & Spicy Snack Wrap® Meal → Ranch & Spicy Snack Wrap® Meal
+  - Caramel Cappuccino → McCafé® Caramel Cappuccino
+  - Caramel Frappé → McCafé® Caramel Frappé
+  - Caramel Latte → McCafé® Caramel Latte
+  - Caramel Macchiato → McCafé® Caramel Macchiato
+  - Hot Chocolate → McCafé® Hot Chocolate
+  - Iced Coffee → McCafé® Iced Coffee
+  - Iced Latte → McCafé® Iced Latte
+  - Mocha Frappé → McCafé® Mocha Frappé
+  - Mocha Latte → McCafé® Mocha Latte
+  - Americano → McCafé® Americano
+  - Cappuccino → McCafé® Cappuccino
+  - Latte → McCafé® Latte
+
+## Chipotle (chipotle)
+
+App source: 2026-12-15 (raw data last committed). Live checked 2026-12-15T18:20:25.517Z.
+
+New (live, not in app):
+  - 2 Large Chips & 3 Large Sides
+  - Family Meal
+  - Ingredient: Soft Flour Tortillas (10)
+
+In the app as an option or version of another item:
+  - Soda/Iced Tea
+
+Gone (in app, not live):
+  - 6 Serving Bowls
+  - Double High Protein Bowl
+  - Double High Protein Burrito
+  - Fan Favorite Chicken Bowl
+  - Fan Favorite Steak Salad
+  - Fan Favorite Veggie Burrito
+  - Fountain Drink
+  - High Protein - Low Calorie Bowl
+  - High Protein Taco
+  - High Protein-High Fiber Bowl
+  - Ingredient: Double Wrap with Tortilla
+  - Ingredient: Supergreens Salad Mix
+  - Ingredient: Tortilla
+  - Ingredient: Veggie
+  - Napkins & Utensils
+  - Serving Utensils
+  - Smoked Brisket Burrito
+  - Smoked Brisket Burrito Bowl
+  - Smoked Brisket Fajita Quesadilla
+
+Possible renames (app → live):
+  - none
+
+## Burger King (bk)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:19:37.827Z.
+
+New (live, not in app):
+  - Chocolate Oreo® Shake
+  - Chocolate Shake
+  - Classic Oreo® Shake
+  - French Toast Sticks With Syrup Meals
+  - Pancake & Sausage Platter
+  - Pancake Platter
+  - Strawberry Shake
+  - Vanilla Shake
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Bacon and Sausage, Egg, and Cheese Croissan'wich
+  - Butter Blend
+  - Chicken Jr.
+  - Crispy Tacos
+  - Fanta® Blue Raspberry Freezee King
+  - HI-C Fruit Punch
+  - Value Sprite Zero
+
+Possible renames (app → live):
+  - none
+
+## Taco Bell (tacobell)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:19:14.835Z.
+
+New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Nacho Fries
+  - Savory Beef Broth
+
+Possible renames (app → live):
+  - none

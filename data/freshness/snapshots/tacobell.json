@@ -1,7 +1,7 @@
 {
   "id": "tacobell",
   "name": "Taco Bell",
-  "checkedAt": "2026-12-15T00:18:56.591Z",
+  "checkedAt": "2026-12-15T18:19:14.835Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -74,7 +74,6 @@
     "Discovery Luxe Box™",
     "Doritos® Cheesy Gordita Crunch - Nacho Cheese",
     "Doritos® Locos Taco Party Pack",
-    "Dr Pepper®",
     "Dragonfruit Berry Agua Refresca",
     "Drinks Party Pack",
     "Fire Sauce Packet",
@@ -119,7 +118,6 @@
     "Nacho Cheese Doritos® Locos Tacos",
     "Nacho Cheese Doritos® Locos Tacos Supreme®",
     "Nacho Cheese Sauce",
-    "Nacho Fries",
     "Nachos BellGrande®",
     "Onion and Cilantro Blend",
     "Pepsi®",
@@ -164,5 +162,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 22.2
+  "seconds": 23
 }

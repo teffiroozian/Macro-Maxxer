@@ -1,10 +1,11 @@
 {
   "id": "daves-hot-chicken",
   "name": "Dave's Hot Chicken",
-  "checkedAt": "2026-12-15T00:19:48.838Z",
+  "checkedAt": "2026-12-15T18:20:08.574Z",
   "status": "ok",
   "reason": null,
   "items": [
+    "(Not Chicken) Kids Meal",
     "10 pc. Cauli Tender Bites",
     "10 pc. Cauli Tender Bites w/ Fries",
     "10 pc. Dave's Bites w/ Fries",
@@ -38,6 +39,7 @@
     "Dave's Hot Mozz Hot Box",
     "Dave's Hot Mozz Slider",
     "Dave's Hot Mozz Slider w/ Fries",
+    "Dave's Kids' Meal",
     "Dave's Mini Sliders",
     "Dave's Mini Sliders w/ Fries",
     "Dave's NOT Chicken Mini Sliders (Cauli)",
@@ -50,6 +52,9 @@
     "Dr Pepper",
     "Fried Pickles",
     "Fries",
+    "Frozen Hi-C Flashin' Fruit Punch",
+    "Frozen Minute Maid Strawberry Lemonade",
+    "Frozen Powerade Mountain Berry Blast",
     "Fruity Pebbles Top Loaded Shake",
     "Hot Box - Dave's Bites",
     "Hot Box - Sliders",
@@ -67,6 +72,7 @@
     "Peppermint Oreo Top-Loaded Shake",
     "Potato Roll",
     "Ranch Dipper",
+    "Rocket Creme Slusher",
     "Side of Cheese Sauce",
     "Side of Dave's Sauce Dipper",
     "Side of Daves Sauce Dipper",
@@ -86,6 +92,7 @@
     "Soft Drink",
     "Spicy Buffalo Mac & Cheese",
     "Sprite",
+    "Strawberries and Creme Slusher",
     "Strawberry Shake",
     "Top Loaded Fries",
     "Top-Loaded Spicy Buffalo Cauli Mac",
@@ -125,5 +132,5 @@
       ]
     }
   ],
-  "seconds": 4.1
+  "seconds": 4.8
 }

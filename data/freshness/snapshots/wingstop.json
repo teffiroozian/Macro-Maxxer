@@ -1,7 +1,7 @@
 {
   "id": "wingstop",
   "name": "Wingstop",
-  "checkedAt": "2026-12-15T00:19:47.658Z",
+  "checkedAt": "2026-12-15T18:20:06.718Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -74,5 +74,5 @@
       ]
     }
   ],
-  "seconds": 1.2
+  "seconds": 1.9
 }

@@ -1,7 +1,7 @@
 {
   "id": "panera",
   "name": "Panera Bread",
-  "checkedAt": "2026-12-15T00:24:11.963Z",
+  "checkedAt": "2026-12-15T18:19:56.995Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -269,5 +269,5 @@
       ]
     }
   ],
-  "seconds": 8.8
+  "seconds": 9.2
 }

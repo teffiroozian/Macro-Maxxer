@@ -54,17 +54,24 @@ function compare(live, app) {
 }
 
 // ---- what the app has
+// Every name anywhere in a menu (ingredients, options, versions): a live item found only here is in the app as a choice
+// inside another item, not missing.
+function namesInside(value, out = new Set()) {
+  if (Array.isArray(value)) for (const v of value) namesInside(v, out);
+  else if (value && typeof value === "object") for (const [k, v] of Object.entries(value)) {
+    if (typeof v === "string" && /^(name|label|title|displayName)$/i.test(k)) out.add(v); else namesInside(v, out);
+  }
+  return out;
+}
 function appMenus() {
   const out = {};
   const published = show("lib/restaurantImports/published.json");
   for (const r of Object.values(published.restaurants)) {
     const id = r.entry.id;
-    const cfgPath = join(ROOT, `data/restaurants/staging/${id}/import.config.json`);
-    const cfgDate = existsSync(cfgPath) ? /"retrievedAt":\s*"([^"]+)"/.exec(readFileSync(cfgPath, "utf8"))?.[1] : null;
-    out[id] = { names: r.menu.items.map(i => i.name), sourceDate: (cfgDate ?? r.entry.lastUpdated).slice(0, 10),
-      sourceNote: cfgDate ? "import config retrievedAt" : "published entry lastUpdated" };
+    out[id] = { names: r.menu.items.map(i => i.name), inside: namesInside(r.menu), sourceDate: r.entry.lastUpdated.slice(0, 10), sourceNote: "published entry lastUpdated" };
   }
   for (const [id, dir] of Object.entries(BUILT_IN)) {
+    if (out[id]) continue; // a published import replaces the built-in menu
     const g = show(`data/restaurants/${dir}/generated/restaurant.json`);
     const meta = JSON.stringify(g.importMetadata ?? {});
     const metaDate = /"(?:menuRequestDate|menuRetrievedAt|retrievedAt|capturedAt)":"([^"]+)"/.exec(meta)?.[1];
@@ -72,7 +79,7 @@ function appMenus() {
     let names = (g.items ?? []).map(i => i.name);
     // Chipotle's app items are builder shells (Burrito, Bowl…); its ingredients carry the proteins, salsas and toppings.
     if (id === "chipotle") names = names.concat((g.ingredients ?? []).map(i => `Ingredient: ${i.name}`));
-    out[id] = { names, sourceDate: (metaDate ?? rawDate).slice(0, 10), sourceNote: metaDate ? "raw menu capture date" : "raw data last committed" };
+    out[id] = { names, inside: namesInside(g), sourceDate: (metaDate ?? rawDate).slice(0, 10), sourceNote: metaDate ? "raw menu capture date" : "raw data last committed" };
   }
   return out;
 }
@@ -89,6 +96,12 @@ function chipotleLive(items) {
   return out;
 }
 
+function splitInside(c, inside) {
+  const known = new Set([...inside].flatMap(n => [norm(n), loose(n)]));
+  const has = n => known.has(norm(n.replace(/^Ingredient: /, ""))) || known.has(loose(n.replace(/^Ingredient: /, "")));
+  return { ...c, asOption: c.newItems.filter(has), newItems: c.newItems.filter(n => !has(n)) };
+}
+
 export function vsApp() {
   const app = appMenus();
   const rows = [];
@@ -102,19 +115,19 @@ export function vsApp() {
     const appNames = cleanNames(names);
     if (!snap || snap.status !== "ok") { rows.push({ id, name: snap?.name ?? id, ...a, appCount: appNames.length, blocked: snap?.reason ?? "no live snapshot" }); continue; }
     const live = cleanNames(id === "chipotle" ? chipotleLive(snap.items) : snap.items);
-    rows.push({ id, name: snap.name, ...a, appCount: appNames.length, liveCount: live.length, checkedAt: snap.checkedAt, ...compare(live, appNames) });
+    rows.push({ id, name: snap.name, ...a, appCount: appNames.length, liveCount: live.length, checkedAt: snap.checkedAt, ...splitInside(compare(live, appNames), a.inside) });
   }
   // Most out of date first: oldest source, then most differences.
   rows.sort((x, y) => x.sourceDate.localeCompare(y.sourceDate) || ((y.newItems?.length ?? 0) + (y.gone?.length ?? 0)) - ((x.newItems?.length ?? 0) + (x.gone?.length ?? 0)));
   const date = new Date().toISOString().slice(0, 10);
   const list = xs => xs.length ? xs.map(s => `  - ${s}`).join("\n") : "  - none";
-  let md = `# App vs live menus ${date}\n\nThe app's items (${REF}: lib/restaurantImports/published.json, and data/restaurants/<id>/generated/restaurant.json for Chick-fil-A, Chipotle, McDonald's, Starbucks) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".\n\n`;
+  let md = `# App vs live menus ${date}\n\nThe app's items (${REF} at ${git("rev-parse", "--short", REF).trim()}: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".\n\n`;
   md += `| Restaurant | App source date | App items | Live items | New | Gone | Possible renames |\n|---|---|---|---|---|---|---|\n`;
   for (const r of rows) md += r.blocked ? `| ${r.name} | ${r.sourceDate} | ${r.appCount} | blocked | — | — | — |\n` : `| ${r.name} | ${r.sourceDate} | ${r.appCount} | ${r.liveCount} | ${r.newItems.length} | ${r.gone.length} | ${r.renames.length} |\n`;
   for (const r of rows) {
     md += `\n## ${r.name} (${r.id})\n\nApp source: ${r.sourceDate} (${r.sourceNote}).`;
     if (r.blocked) { md += ` Live list unavailable: ${r.blocked}.\n`; continue; }
-    md += ` Live checked ${r.checkedAt}.\n\nNew (live, not in app):\n${list(r.newItems)}\n\nGone (in app, not live):\n${list(r.gone)}\n\nPossible renames (app → live):\n${list(r.renames.map(x => `${x.app} → ${x.live}`))}\n`;
+    md += ` Live checked ${r.checkedAt}.\n\nNew (live, not in app):\n${list(r.newItems)}\n\nIn the app as an option or version of another item:\n${list(r.asOption)}\n\nGone (in app, not live):\n${list(r.gone)}\n\nPossible renames (app → live):\n${list(r.renames.map(x => `${x.app} → ${x.live}`))}\n`;
   }
   const path = join(OUT, "reports", `app-vs-live-${date}.md`);
   writeFileSync(path, md);
