@@ -159,6 +159,18 @@
           "items": 291
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T02:51:20.567Z",
+      "restaurants": [
+        {
+          "id": "mcdonalds",
+          "reviewSha256": "65e8da42276c056e6f926d46e503dd7c3974bf2af34a985b65b27f221e4658c1",
+          "menuSha256": "1889bde2ae1b1f3328acb43ac572d1a4a674824c953f1a74043d9e65e8126ac9",
+          "items": 179
+        }
+      ]
     }
   ]
 }
