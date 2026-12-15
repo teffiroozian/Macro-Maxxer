@@ -213,6 +213,18 @@
           "items": 143
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T22:09:14.822Z",
+      "restaurants": [
+        {
+          "id": "cava",
+          "reviewSha256": "1c18225902803c2ec02cb7e5a8ad2fd934e8ceee8bd4e6e70633ba29d6991596",
+          "menuSha256": "3e87d5bcd7e22b6aa7e1c3afd82d9227918ecead7d0bc134d3ad4db093f45c85",
+          "items": 49
+        }
+      ]
     }
   ]
 }
