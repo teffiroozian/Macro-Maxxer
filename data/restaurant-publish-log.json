@@ -225,6 +225,36 @@
           "items": 49
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T23:21:30.886Z",
+      "restaurants": [
+        {
+          "id": "tacobell",
+          "reviewSha256": "9863abb173e68af21bf102c93806f9c3e4ccbf8d9e28644add4c11ac23dd2c71",
+          "menuSha256": "c70455654367e64b41705bb3e6ea4e7bf42bf7f98f196a84adbb4831e9643d99",
+          "items": 165
+        },
+        {
+          "id": "dominos",
+          "reviewSha256": "b346d92bf3bffe22d3ab91a9618547034be35c2866753b95fe00bda466002e0b",
+          "menuSha256": "ec18115bc5f4a0c2d9bf845d2fbead3dad4116e11e115b171ed78489dafc6f77",
+          "items": 70
+        },
+        {
+          "id": "subway",
+          "reviewSha256": "0e45708a1a1af2aae75bfb03ac458d5baa4e3220fe5aef46dae7a915b4264872",
+          "menuSha256": "c8e2bbaef1fdb3967f241892736a2b4b13e3a4f2eb953e441dd1e94659948153",
+          "items": 145
+        },
+        {
+          "id": "daves-hot-chicken",
+          "reviewSha256": "c958fef45ea31779114a8f24997399abd6b2eccfe6b38a1a8449b52e1ea7726c",
+          "menuSha256": "cd16c609b96b6734836b19ccfc247b5f693c037df48a79d683939fcd6a24ae92",
+          "items": 80
+        }
+      ]
     }
   ]
 }
