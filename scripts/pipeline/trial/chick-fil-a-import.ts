@@ -38,6 +38,22 @@ function applyReviewed(generated: Json) {
   }
 }
 
+// Chick-fil-A lists some records under several names ("Bacon" / "Extra Bacon") and the reader
+// takes the first one it meets, which follows menu order. Keep the name the app already shows
+// while it is still one of Chick-fil-A's names for that record.
+function keepPreviousNames(generated: Json, before: Json) {
+  const kept: string[] = [];
+  for (const key of ["items", "ingredients"]) {
+    const old = new Map((before[key] as Json[]).map(i => [i.id, i.name as string]));
+    for (const r of generated[key] as Json[]) {
+      const was = old.get(r.id);
+      const aliases: string[] = r.source?.menu?.names ?? [];
+      if (was && was !== r.name && aliases.includes(was)) { kept.push(`${r.id}: kept "${was}" (Chick-fil-A now lists "${r.name}" first)`); r.name = was; }
+    }
+  }
+  return kept;
+}
+
 async function main() {
   // ---- 1. Read the capture with Chick-fil-A's reader.
   const { restaurantOutput, unresolvedOutput, matchReview, groupIds } = await buildChickFilAFromCaptures(evidenceDir, {
@@ -47,13 +63,14 @@ async function main() {
   const remapped = Object.entries(groupIds).filter(([cfa, stable]) => cfa !== stable);
   const generated = restaurantOutput as unknown as Json;
   applyReviewed(generated);
+  const previousText = readFileSync(resolve(cfg.evidence.previous.generated), "utf8");
+  const keptNames = keepPreviousNames(generated, JSON.parse(previousText));
   const generatedText = `${JSON.stringify(generated, null, 2)}\n`;
   const meta = (f: string) => { try { return JSON.parse(readFileSync(resolve(evidenceDir, f), "utf8")) as Json; } catch { return {}; } };
   const capturedAt = String(meta("menu-source.json").retrieved ?? "");
 
   // ---- 2. Built-in checks every run.
   const builtIn: string[] = [];
-  const previousText = readFileSync(resolve(cfg.evidence.previous.generated), "utf8");
   if (isPrevious && generatedText !== previousText) builtIn.push("the committed raw/ capture no longer reproduces the committed Chick-fil-A dataset");
   const items = generated.items as Json[];
   const all = [...items, ...(generated.ingredients as Json[])];
@@ -145,6 +162,7 @@ async function main() {
     `### New records matched by the August rules (${matches.added.length})`, "", ...list(matches.added), "",
     `### Previous decisions that changed (${matches.drift.length})`, "", ...list(matches.drift), "",
     `### Records gone since the previous capture (${matches.removed.length})`, "", ...list(matches.removed), "",
+    `## Names kept (${keptNames.length})`, "", ...list(keptNames), "",
     `## Group ids kept stable (${remapped.length} of Chick-fil-A's renumbered groups)`, "",
     `Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.`, "",
     `## New menu items needing images (${withoutImage.length})`, "", ...list(withoutImage), "",

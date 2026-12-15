@@ -151,7 +151,7 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 - Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
 - English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13
-- Extra Bacon: protein 4 → 3, sodium 210 → 135
+- Bacon: protein 4 → 3, sodium 210 → 135
 - White Bun (Unbuttered): carbs 28 → 29, totalFat 1 → 3
 
 ## Match decisions (nutrition table rows vs menu records)
@@ -167,6 +167,10 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 ### Records gone since the previous capture (0)
 
 - none
+
+## Names kept (1)
+
+- cfa-modifier-1000391: kept "Bacon" (Chick-fil-A now lists "Extra Bacon" first)
 
 ## Group ids kept stable (411 of Chick-fil-A's renumbered groups)
 

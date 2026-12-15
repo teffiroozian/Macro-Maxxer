@@ -82,6 +82,10 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 - none
 
+## Names kept (1)
+
+- cfa-modifier-1000391: kept "Bacon" (Chick-fil-A now lists "Extra Bacon" first)
+
 ## Group ids kept stable (411 of Chick-fil-A's renumbered groups)
 
 Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.

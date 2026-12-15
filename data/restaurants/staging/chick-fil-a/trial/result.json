@@ -1,6 +1,6 @@
 {
   "restaurant": "chickfila",
-  "generatedAt": "2026-12-15T03:32:53.973Z",
+  "generatedAt": "2026-12-15T03:34:30.929Z",
   "evidence": "data/restaurants/staging/chick-fil-a/evidence",
   "menuRetrievedAt": "2026-12-14",
   "score": {
@@ -14,7 +14,7 @@
     "ingredients": 56,
     "unresolved": 59
   },
-  "datasetSha256": "7c8c966adfba813a1a8c2d5a810b4689e9a7708093c828f1cccc7691e47883bc",
+  "datasetSha256": "d84c4ab892eb8081cd732a25d505f5abb32917970dfe74ff6823a29c9ad40b8f",
   "changes": {
     "added": [
       "Chicken Tortilla Soup (Sides, 350 cal) [cfa-group-100354r2]",
@@ -129,7 +129,7 @@
     "ingredientPanels": [
       "Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16",
       "English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13",
-      "Extra Bacon: protein 4 → 3, sodium 210 → 135",
+      "Bacon: protein 4 → 3, sodium 210 → 135",
       "White Bun (Unbuttered): carbs 28 → 29, totalFat 1 → 3"
     ]
   },
