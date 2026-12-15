@@ -15,6 +15,9 @@ import type { RestaurantIndexEntry } from "@/types/restaurant";
 export const ONBOARDED_KEY = "macro-maxxer:onboarded";
 
 const RING = ["chickfila", "chipotle", "fiveguys", "wendys", "mcdonalds", "cava"];
+// Ring radii, in percent of the ring box.
+const INNER = 28.8;
+const OUTER = 44.1;
 const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIcon }[] = [
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN, title: "Most protein", detail: "Highest grams of protein first", Icon: Beef },
   { value: SORT_OPTION_VALUES.LOWEST_CALORIES, title: "Fewest calories", detail: "Lightest items first", Icon: Flame },
@@ -72,26 +75,31 @@ function Footer({ children }: { children: ReactNode }) {
 }
 
 function Welcome({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[]; onNext: () => void }) {
-  const ring = useMemo(() => {
+  // Two rings around the logo (Round 16 D1, Tef 2026-12-15): six favourites close in, twelve more
+  // on the outside, every restaurant logo the same size. Placed in percent so the rings shrink
+  // with a narrow phone.
+  const spots = useMemo(() => {
     const picked = RING.flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
-    return [...picked, ...restaurants.filter((r) => !picked.includes(r))].slice(0, 6);
+    const all = [...picked, ...restaurants.filter((r) => !picked.includes(r))];
+    const at = (radius: number, degrees: number) => ({ left: `${50 + radius * Math.cos((degrees * Math.PI) / 180)}%`, top: `${50 + radius * Math.sin((degrees * Math.PI) / 180)}%` });
+    return [
+      ...all.slice(0, 6).map((r, i) => ({ r, ...at(INNER, -90 + i * 60) })),
+      ...all.slice(6, 18).map((r, i) => ({ r, ...at(OUTER, -75 + i * 30) })),
+    ];
   }, [restaurants]);
   return (
     <>
       <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-7 pt-[var(--safe-area-top)]">
-        <div className="relative size-[300px] shrink-0" aria-hidden="true">
-          <span className="absolute inset-10 rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" />
-          <Image src="/logo.svg" alt="" width={90} height={90} priority className="absolute left-[105px] top-[105px]" />
-          {ring.map((r, i) => {
-            const a = ((-90 + i * 60) * Math.PI) / 180;
-            return (
-              <span key={r.id} className="absolute flex rounded-full shadow-elev-2" style={{ left: 150 + 118 * Math.cos(a) - 26, top: 150 + 118 * Math.sin(a) - 26 }}>
-                <NativeRestaurantLogo src={r.logo} size={52} />
-              </span>
-            );
-          })}
+        <div className="relative -mx-3 aspect-square w-[min(340px,calc(100vw-40px),42dvh)] shrink-0" aria-hidden="true">
+          {[INNER, OUTER].map((radius) => <span key={radius} className="absolute rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" style={{ inset: `${50 - radius}%` }} />)}
+          <Image src="/logo.svg" alt="" width={76} height={76} priority className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+          {spots.map(({ r, left, top }) => (
+            <span key={r.id} className="absolute flex -translate-x-1/2 -translate-y-1/2 rounded-full shadow-elev-2" style={{ left, top }}>
+              <NativeRestaurantLogo src={r.logo} size={38} />
+            </span>
+          ))}
         </div>
-        <h1 className={`${heading} mt-8 text-center`}>Find the most protein where you already eat</h1>
+        <h1 className={`${heading} mt-5 text-center`}>High protein food, anywhere you eat</h1>
         <p className="mt-2.5 text-center text-base leading-[23px] text-slate-600 dark:text-slate-300">Every menu item ranked by protein, calories and Protein Score, from each restaurant’s published nutrition.</p>
       </div>
       <Footer>
