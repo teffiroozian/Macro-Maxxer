@@ -262,7 +262,22 @@ export type MealPreset = {
   }>;
 };
 
+// When an item's total becomes our estimate: once edited (a specialty pizza sharing a printed total),
+// once one of the listed ingredients is edited, or from a number of toppings up (a custom pizza counting each topping's 1-topping amount).
+export type MenuItemEstimate = {
+  whenEdited?: boolean;
+  // Taking any of these ingredients below their default makes it an estimate (a removal priced from a part whose amount
+  // on the item is not printed; adding a serving is the restaurant's own number and stays exact).
+  whenReducedIds?: string[];
+  // Raising any of these above their default makes it an estimate (an Extra calculated from a part that is itself estimated).
+  whenIncreasedIds?: string[];
+  minToppings?: number;
+  toppingTab?: string;
+  note: string;
+};
+
 export type MenuItem = {
+  estimate?: MenuItemEstimate;
   // One primary organization; tags carry cross-category classifications.
   category?: string;
   tags?: string[];
@@ -298,6 +313,8 @@ export type MenuItem = {
   mealPreset?: MealPreset;
   ingredientRef?: string;
   ingredients?: string[];
+  // Default ingredients for one version (a Chicken version includes chicken, not beef). Falls back to `ingredients`.
+  ingredientsByVariantId?: Record<string, string[]>;
   // Default components that are part of the product's composition but are
   // informational only in customization (for example, the fixed chicken
   // filet in a sandwich). They appear in Included and contribute no delta
