@@ -6,7 +6,119 @@
   "menuUrl": "https://www.starbucks.com/apiproxy/v1/ordering/menu",
   "productUrl": "https://www.starbucks.com/apiproxy/v1/ordering/{productNumber}/{form}",
   "delayMs": 4000,
-  "previous": "data/restaurants/starbucks/raw/menu.json"
+  "previous": "data/restaurants/starbucks/raw/menu.json",
+  "canada": "data/restaurants/starbucks/estimates/canada-2016-beverage-nutrition.json"
  },
- "sourceRule": "Everything comes from starbucks.com's own US ordering data (the JSON starbucks.com/menu reads): the menu tree, and per product its sizes, per-size nutrition panel, default recipe and customization options. Starbucks US publishes no nutrition PDF. Customization numbers Starbucks US does not publish come from the existing customization work (scripts/analyze/starbucks-customizations.py): Starbucks Canada's official Add-Ons tables, or subtraction between current US panels, all marked Estimated."
+ "brand": {
+  "logo": {
+   "sourceUrl": "https://www.starbucks.com/menu",
+   "sourceLocator": "Siren logo in the starbucks.com header; already in the app as public/restaurants/starbucks/logo.jpeg",
+   "retrievedAt": "2026-09-11"
+  },
+  "coverColor": { "hex": "#1E3932", "source": "Starbucks house green, already used for Starbucks in the app (lib/native/brandColors.ts)" }
+ },
+ "app": {
+  "brand": "Starbucks",
+  "storeUrl": "https://www.starbucks.com/menu",
+  "nutritionPage": "https://www.starbucks.com/menu",
+  "showPartial": true,
+  "categoryOrder": ["Protein Drinks", "Hot Coffee", "Iced Coffee", "Espresso Drinks", "Frappuccino", "Tea & Chai", "Matcha", "Refreshers", "Other Drinks", "Breakfast", "Bakery & Treats", "Lunch", "Snacks"]
+ },
+ "sourceRule": "Everything comes from starbucks.com's own US ordering data (the JSON starbucks.com/menu reads): the menu tree, and per product its sizes, per-size nutrition panel, default recipe and customization options. Starbucks US publishes no nutrition PDF. Customization numbers Starbucks US does not publish come from Starbucks Canada's official Add-Ons tables or from subtraction between current US panels, all marked Estimated (Tef, 2026-12-10).",
+ "ids": "Item id starbucks-<productNumber>-<form>, size id starbucks-sku-<sku>: Starbucks' own numbers, so saved meals keep working across re-imports.",
+ "categories": {
+  "why": "Starbucks' menu tree (top > section > sub-section) mapped to the app's sections; the first rule that matches any of the item's places wins. 'The Latest' (seasonal) is ignored when the item also sits elsewhere.",
+  "seasonalTop": "The Latest",
+  "rules": [
+   ["Protein Drinks", { "0": "Protein" }],
+   ["Hot Coffee", { "0": "Coffee & Espresso", "2": ["Brewed Coffee", "Coffee Traveler"] }],
+   ["Iced Coffee", { "0": "Coffee & Espresso", "2": ["Iced Coffee", "Cold Brew", "Nitro Cold Brew"] }],
+   ["Espresso Drinks", { "0": "Coffee & Espresso" }],
+   ["Frappuccino", { "0": "Frappuccino® Blended Beverage" }],
+   ["Tea & Chai", { "0": "Tea", "1!": "Matcha" }],
+   ["Matcha", { "0": "Tea", "1": "Matcha" }],
+   ["Refreshers", { "0": "Refreshment" }],
+   ["Other Drinks", { "0": "Other Sips" }],
+   ["Breakfast", { "0": "Food", "1": "Breakfast" }],
+   ["Bakery & Treats", { "0": "Food", "1": ["Bakery", "Treats"] }],
+   ["Lunch", { "0": "Food", "1": "Lunch" }],
+   ["Snacks", { "0": "Food", "1": "Snacks" }]
+  ],
+  "byProduct": { "2122257/single": "Snacks" },
+  "servingByProduct": { "2122257/single": "addon" }
+ },
+ "leaveOut": {
+  "why": "Not something you eat or drink as served.",
+  "products": { "2121746/single": "Shopping Bag (merchandise)" },
+  "tops": { "At Home Coffee": "Bags of whole-bean coffee and VIA instant packets sold to take home; Starbucks prints no nutrition for them (brewed versions of the same coffees are under Hot Coffee)" }
+ },
+ "customizations": {
+  "decision": "Tef 2026-12-10: use Starbucks Canada's official add-on numbers for US drinks, marked Estimated, replaced if US numbers turn up. US-derived parts are Starbucks' own current US panels by subtraction.",
+  "source": "Starbucks Canada Beverage Nutrition Master List (2016), Add-Ons table",
+  "note": "Estimated: Starbucks no longer publishes numbers for drink changes, so edits are worked out from Starbucks' own US drink panels and its Canadian add-on table.",
+  "milkGateCal": 10,
+  "syrup": { "calories": 20, "protein": 0, "carbs": 5, "totalFat": 0, "satFat": 0, "sodium": 0, "fiber": 0, "sugars": 5 },
+  "sugarFreeSyrup": { "calories": 0, "protein": 0, "carbs": 0, "totalFat": 0, "satFat": 0, "sodium": 5, "fiber": 0, "sugars": 0 },
+  "flavouredSyrups": [
+   [111, "Vanilla Syrup"],
+   [91, "Caramel Syrup"],
+   [96, "Hazelnut Syrup"],
+   [93, "Cinnamon Dolce Syrup"],
+   [100, "Peppermint Syrup"],
+   [102, "Raspberry Syrup"]
+  ],
+  "sugarFreeSyrups": [
+   [109, "Sugar-Free Vanilla Syrup"],
+   [1211, "Sugar-Free Caramel Syrup"]
+  ],
+  "sameAsHazelnut": { "why": "Iced Hazelnut, Brown Sugar and Horchata Oatmilk Shaken Espresso have the same US panel at every size, so these pump like hazelnut.", "syrups": [
+   [2123422, "Brown Sugar Syrup"],
+   [27524, "Horchata Syrup"]
+  ] },
+  "mocha": { "productNumber": 650, "name": "Mocha Sauce", "n": { "calories": 35, "protein": 1, "carbs": 7, "totalFat": 0.5, "satFat": 0, "sodium": 0, "fiber": 1, "sugars": 5 } },
+  "shot": { "productNumber": 82, "name": "Espresso Shots", "n": { "calories": 5, "protein": 0.4, "carbs": 1, "totalFat": 0.1, "satFat": 0, "sodium": 0, "fiber": 0, "sugars": 0 } },
+  "matcha": { "productNumber": 47, "name": "Matcha Powder", "n": { "calories": 25, "protein": 0.3, "carbs": 6, "totalFat": 0.1, "satFat": 0, "sodium": 0, "fiber": 0, "sugars": 5 } },
+  "drizzles": [
+   { "productNumber": 126, "name": "Caramel Drizzle", "n": { "calories": 15, "protein": 0, "carbs": 2, "totalFat": 0, "satFat": 0.3, "sodium": 4, "fiber": 0, "sugars": 2 } },
+   { "productNumber": 127, "name": "Mocha Drizzle", "n": { "calories": 10, "protein": 0.2, "carbs": 1, "totalFat": 0.5, "satFat": 0.1, "sodium": 0, "fiber": 0, "sugars": 1 } }
+  ],
+  "whipProductNumber": 125,
+  "whip": {
+   "hot/Short": { "calories": 50, "protein": 0.3, "carbs": 1, "totalFat": 5, "satFat": 3, "sodium": 5, "fiber": 0, "sugars": 1 },
+   "hot/Tall": { "calories": 60, "protein": 0.3, "carbs": 2, "totalFat": 6, "satFat": 4, "sodium": 5, "fiber": 0, "sugars": 1 },
+   "hot/Grande": { "calories": 70, "protein": 0.4, "carbs": 2, "totalFat": 7, "satFat": 4.5, "sodium": 5, "fiber": 0, "sugars": 2 },
+   "hot/Venti": { "calories": 70, "protein": 0.4, "carbs": 2, "totalFat": 7, "satFat": 4.5, "sodium": 5, "fiber": 0, "sugars": 2 },
+   "cold/Tall": { "calories": 80, "protein": 0.4, "carbs": 2, "totalFat": 8, "satFat": 5, "sodium": 10, "fiber": 0, "sugars": 2 },
+   "cold/Grande": { "calories": 110, "protein": 1, "carbs": 3, "totalFat": 11, "satFat": 7, "sodium": 10, "fiber": 0, "sugars": 2 },
+   "cold/Venti": { "calories": 110, "protein": 1, "carbs": 3, "totalFat": 11, "satFat": 7, "sodium": 10, "fiber": 0, "sugars": 2 }
+  },
+  "milks": [
+   [61, "Nonfat", "Nonfat Milk"],
+   [63, "2%", "2% Milk"],
+   [67, "Whole", "Whole Milk"],
+   [64, "Soy", "Soymilk"],
+   [1306, "Coconut", "Coconutmilk"]
+  ],
+  "canadaNames": {
+   "Chai Latte": "Chai Tea Latte", "Iced Chai Latte": "Iced Chai Tea Latte", "London Fog Latte": "London Fog Tea Latte", "Matcha Latte": "Green Tea Latte",
+   "Iced Matcha Latte": "Iced Green Tea Latte", "Matcha Crème Frappuccino Blended Beverage": "Green Tea Crème Frappuccino Blended Beverage",
+   "Strawberry Crème Frappuccino Blended Beverage": "Strawberries & Crème Frappuccino Blended Beverage"
+  },
+  "usColdBrewParts": {
+   "why": "Starbucks' own current US panels, by subtraction: <drink> - Cold Brew - N vanilla pumps x 20 (vanilla is 20 cal a pump in the US too). If the drink is no longer on the menu, the last capture that had it is used.",
+   "vanillaProductNumber": 111,
+   "base": "Cold Brew",
+   "parts": [
+   [2121866, "Vanilla Sweet Cream", "Vanilla Sweet Cream Cold Brew", "Creamer"],
+   [2123906, "Nondairy Vanilla Sweet Cream", "Nondairy Vanilla Sweet Cream Cold Brew", "Creamer"],
+   [2123557, "Salted Caramel Cream Cold Foam", "Salted Caramel Cream Cold Brew", "Cold Foam"],
+   [2123643, "Chocolate Cream Cold Foam", "Chocolate Cream Cold Brew", "Cold Foam"],
+   [40729, "Orange Cream Cold Foam", "Orange Cream Cold Brew", "Cold Foam"],
+   [2123865, "Nondairy Salted Caramel Cream Cold Foam", "Nondairy Salted Caramel Cream Cold Brew", "Cold Foam"],
+   [2123870, "Nondairy Vanilla Sweet Cream Cold Foam", "Cold Brew with Nondairy Vanilla Sweet Cream Cold Foam", "Cold Foam"],
+   [2123868, "Nondairy Chocolate Cream Cold Foam", "Nondairy Chocolate Cream Cold Brew", "Cold Foam"],
+   [28493, "Vanilla Protein Cold Foam", "Vanilla Protein Cream Cold Brew", "Cold Foam"]
+  ]
+  }
+ }
 }

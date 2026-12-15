@@ -90,11 +90,18 @@ export function validateApp(restaurant, { categoryOrder, showPartial }) {
     const customs = [i.customization, ...Object.values(i.customizationByVariantId ?? {})].filter(Boolean);
     const refs = [...(i.ingredients ?? []), ...Object.values(i.ingredientsByVariantId ?? {}).flat(), ...(i.informationalIngredients ?? []).map(x => x.id),
       ...customs.flatMap(c => c.ingredientCategories.flatMap(t => t.ingredients))];
-    for (const id of refs) if (!ingredientIds.has(id)) errors.push(`${i.id}: ingredient ${id} missing`);
+    // An entry may carry a whole count ("id:2" = two portions), which the app reads.
+    for (const ref of refs) { const id = String(ref).replace(/:\d+$/, ""); if (!ingredientIds.has(id)) errors.push(`${i.id}: ingredient ${id} missing`); }
     for (const t of customs.flatMap(c => c.ingredientCategories)) if (t.id && !rules[t.id]) errors.push(`${i.id}: tab ${t.id} has no rule`);
   }
+  // A part offered only in pick-one swap tabs (allowNone false, e.g. Starbucks milk) holds its difference from the
+  // default pick, so it may be negative. Every other part is a portion and can't be.
+  const swapOnly = new Set(), portion = new Set();
+  for (const i of menuItems) for (const c of [i.customization, ...Object.values(i.customizationByVariantId ?? {})].filter(Boolean))
+    for (const t of c.ingredientCategories) for (const id of t.ingredients) ((t.allowNone === false || rules[t.id]?.allowNone === false) ? swapOnly : portion).add(id);
   for (const g of ingredientRecords) {
-    if (!Number.isFinite(g.nutrition.calories) || Object.values(g.nutrition).some(v => !Number.isFinite(v) || v < 0)) errors.push(`${g.id}: bad ingredient nutrition`);
+    const floor = swapOnly.has(g.id) && !portion.has(g.id) ? -Infinity : 0;
+    if (!Number.isFinite(g.nutrition.calories) || Object.values(g.nutrition).some(v => !Number.isFinite(v) || v < floor)) errors.push(`${g.id}: bad ingredient nutrition`);
     for (const [count, d] of Object.entries(g.nutritionDeltaByCount ?? {})) if (Object.values(d).some(v => !Number.isFinite(v))) errors.push(`${g.id}: bad delta at ${count}`);
   }
   for (const [ref, g] of Object.entries(addonGroups)) for (const a of g.itemIds) if (!byId.has(a)) errors.push(`add-on group ${ref}: ${a} missing`);
