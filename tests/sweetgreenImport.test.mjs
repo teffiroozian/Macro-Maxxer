@@ -52,8 +52,8 @@ test("removals are Sweetgreen's own parts; Extra = 2 x Regular on paid parts", (
   }
 });
 
-test("Mediterranean Market: parts over the card are scaled to fit and removals show Estimated", () => {
-  const m = byName("Mediterranean Market");
+test("Golden Hour Hummus: parts over the card are scaled to fit and removals show Estimated", () => {
+  const m = byName("Golden Hour Hummus");
   assert.ok(m.estimate?.whenReducedIds?.length > 0);
 });
 

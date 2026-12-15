@@ -92,48 +92,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-17",
+          "menuItemId": "CMG-19",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-11",
+          "menuItemId": "CMG-17",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-1",
+          "menuItemId": "CMG-11",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-13",
+          "menuItemId": "CMG-18",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-12",
+          "menuItemId": "CMG-1",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-2",
+          "menuItemId": "CMG-13",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-4",
+          "menuItemId": "CMG-12",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-3",
+          "menuItemId": "CMG-2",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-7",
+          "menuItemId": "CMG-4",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-5",
+          "menuItemId": "CMG-3",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-6",
+          "menuItemId": "CMG-7",
           "sortOrder": 15
+        },
+        {
+          "menuItemId": "CMG-5",
+          "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-6",
+          "sortOrder": 17
         }
       ],
       "tags": []
@@ -180,48 +188,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-119",
+          "menuItemId": "CMG-121",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-113",
+          "menuItemId": "CMG-119",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-101",
+          "menuItemId": "CMG-113",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-115",
+          "menuItemId": "CMG-120",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-114",
+          "menuItemId": "CMG-101",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-102",
+          "menuItemId": "CMG-115",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-104",
+          "menuItemId": "CMG-114",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-103",
+          "menuItemId": "CMG-102",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-107",
+          "menuItemId": "CMG-104",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-105",
+          "menuItemId": "CMG-103",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-106",
+          "menuItemId": "CMG-107",
           "sortOrder": 15
+        },
+        {
+          "menuItemId": "CMG-105",
+          "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-106",
+          "sortOrder": 17
         }
       ],
       "tags": []
@@ -422,64 +438,72 @@
           "sortOrder": 44
         },
         {
-          "menuItemId": "CMG-1125",
+          "menuItemId": "CMG-1144",
           "sortOrder": 45
         },
         {
-          "menuItemId": "CMG-1126",
+          "menuItemId": "CMG-1125",
           "sortOrder": 46
         },
         {
-          "menuItemId": "CMG-1127",
+          "menuItemId": "CMG-1126",
           "sortOrder": 47
         },
         {
-          "menuItemId": "CMG-1128",
+          "menuItemId": "CMG-1127",
           "sortOrder": 48
         },
         {
-          "menuItemId": "CMG-1129",
+          "menuItemId": "CMG-1128",
           "sortOrder": 49
         },
         {
-          "menuItemId": "CMG-1135",
+          "menuItemId": "CMG-1129",
           "sortOrder": 50
         },
         {
-          "menuItemId": "CMG-1130",
+          "menuItemId": "CMG-1135",
           "sortOrder": 51
         },
         {
-          "menuItemId": "CMG-1132",
+          "menuItemId": "CMG-1130",
           "sortOrder": 52
         },
         {
-          "menuItemId": "CMG-1131",
+          "menuItemId": "CMG-1132",
           "sortOrder": 53
         },
         {
-          "menuItemId": "CMG-1133",
+          "menuItemId": "CMG-1131",
           "sortOrder": 54
         },
         {
-          "menuItemId": "CMG-1134",
+          "menuItemId": "CMG-1133",
           "sortOrder": 55
         },
         {
-          "menuItemId": "CMG-1136",
+          "menuItemId": "CMG-1134",
           "sortOrder": 56
         },
         {
-          "menuItemId": "CMG-1138",
+          "menuItemId": "CMG-1136",
           "sortOrder": 57
         },
         {
-          "menuItemId": "CMG-1140",
+          "menuItemId": "CMG-1146",
           "sortOrder": 58
         },
         {
-          "menuItemId": "CMG-1141",
+          "menuItemId": "CMG-1138",
           "sortOrder": 59
+        },
+        {
+          "menuItemId": "CMG-1140",
+          "sortOrder": 60
+        },
+        {
+          "menuItemId": "CMG-1141",
+          "sortOrder": 61
         }
       ],
       "tags": []
@@ -574,280 +598,292 @@
           "sortOrder": 19
         },
         {
-          "menuItemId": "CMG-2378",
+          "menuItemId": "CMG-2050",
           "sortOrder": 20
         },
         {
-          "menuItemId": "CMG-2816",
+          "menuItemId": "CMG-2378",
           "sortOrder": 21
         },
         {
-          "menuItemId": "CMG-2805",
+          "menuItemId": "CMG-2816",
           "sortOrder": 22
         },
         {
-          "menuItemId": "CMG-2880",
+          "menuItemId": "CMG-2805",
           "sortOrder": 23
         },
         {
-          "menuItemId": "CMG-2881",
+          "menuItemId": "CMG-2880",
           "sortOrder": 24
         },
         {
-          "menuItemId": "CMG-2884",
+          "menuItemId": "CMG-2881",
           "sortOrder": 25
         },
         {
-          "menuItemId": "CMG-2883",
+          "menuItemId": "CMG-2884",
           "sortOrder": 26
         },
         {
-          "menuItemId": "CMG-2052",
+          "menuItemId": "CMG-2883",
           "sortOrder": 27
         },
         {
-          "menuItemId": "CMG-2051",
+          "menuItemId": "CMG-2052",
           "sortOrder": 28
         },
         {
-          "menuItemId": "CMG-2877",
+          "menuItemId": "CMG-2051",
           "sortOrder": 29
         },
         {
-          "menuItemId": "CMG-2838",
+          "menuItemId": "CMG-2877",
           "sortOrder": 30
         },
         {
-          "menuItemId": "CMG-2101",
+          "menuItemId": "CMG-2838",
           "sortOrder": 31
         },
         {
-          "menuItemId": "CMG-2103",
+          "menuItemId": "CMG-2101",
           "sortOrder": 32
         },
         {
-          "menuItemId": "CMG-2879",
+          "menuItemId": "CMG-2103",
           "sortOrder": 33
         },
         {
-          "menuItemId": "CMG-2878",
+          "menuItemId": "CMG-2879",
           "sortOrder": 34
         },
         {
-          "menuItemId": "CMG-2021",
+          "menuItemId": "CMG-2878",
           "sortOrder": 35
         },
         {
-          "menuItemId": "CMG-2022",
+          "menuItemId": "CMG-2021",
           "sortOrder": 36
         },
         {
-          "menuItemId": "CMG-2023",
+          "menuItemId": "CMG-2022",
           "sortOrder": 37
         },
         {
-          "menuItemId": "CMG-2809",
+          "menuItemId": "CMG-2049",
           "sortOrder": 38
         },
         {
-          "menuItemId": "CMG-2826",
+          "menuItemId": "CMG-2048",
           "sortOrder": 39
         },
         {
-          "menuItemId": "CMG-2054",
+          "menuItemId": "CMG-2023",
           "sortOrder": 40
         },
         {
-          "menuItemId": "CMG-2837",
+          "menuItemId": "CMG-2809",
           "sortOrder": 41
         },
         {
-          "menuItemId": "CMG-2813",
+          "menuItemId": "CMG-2826",
           "sortOrder": 42
         },
         {
-          "menuItemId": "CMG-2811",
+          "menuItemId": "CMG-2054",
           "sortOrder": 43
         },
         {
-          "menuItemId": "CMG-2829",
+          "menuItemId": "CMG-2837",
           "sortOrder": 44
         },
         {
-          "menuItemId": "CMG-2828",
+          "menuItemId": "CMG-2813",
           "sortOrder": 45
         },
         {
-          "menuItemId": "CMG-2827",
+          "menuItemId": "CMG-2811",
           "sortOrder": 46
         },
         {
-          "menuItemId": "CMG-2201",
+          "menuItemId": "CMG-2829",
           "sortOrder": 47
         },
         {
-          "menuItemId": "CMG-2843",
+          "menuItemId": "CMG-2828",
           "sortOrder": 48
         },
         {
-          "menuItemId": "CMG-2844",
+          "menuItemId": "CMG-2827",
           "sortOrder": 49
         },
         {
-          "menuItemId": "CMG-2846",
+          "menuItemId": "CMG-2201",
           "sortOrder": 50
         },
         {
-          "menuItemId": "CMG-2848",
+          "menuItemId": "CMG-2843",
           "sortOrder": 51
         },
         {
-          "menuItemId": "CMG-2845",
+          "menuItemId": "CMG-2844",
           "sortOrder": 52
         },
         {
-          "menuItemId": "CMG-2847",
+          "menuItemId": "CMG-2846",
           "sortOrder": 53
         },
         {
-          "menuItemId": "CMG-2830",
+          "menuItemId": "CMG-2848",
           "sortOrder": 54
         },
         {
-          "menuItemId": "CMG-2102",
+          "menuItemId": "CMG-2845",
           "sortOrder": 55
         },
         {
-          "menuItemId": "CMG-2104",
+          "menuItemId": "CMG-2847",
           "sortOrder": 56
         },
         {
-          "menuItemId": "CMG-2818",
+          "menuItemId": "CMG-2830",
           "sortOrder": 57
         },
         {
-          "menuItemId": "CMG-2807",
+          "menuItemId": "CMG-2102",
           "sortOrder": 58
         },
         {
-          "menuItemId": "CMG-2381",
+          "menuItemId": "CMG-2104",
           "sortOrder": 59
         },
         {
-          "menuItemId": "CMG-2382",
+          "menuItemId": "CMG-2818",
           "sortOrder": 60
         },
         {
-          "menuItemId": "CMG-2383",
+          "menuItemId": "CMG-2807",
           "sortOrder": 61
         },
         {
-          "menuItemId": "CMG-2855",
+          "menuItemId": "CMG-2381",
           "sortOrder": 62
         },
         {
-          "menuItemId": "CMG-2856",
+          "menuItemId": "CMG-2382",
           "sortOrder": 63
         },
         {
-          "menuItemId": "CMG-2857",
+          "menuItemId": "CMG-2383",
           "sortOrder": 64
         },
         {
-          "menuItemId": "CMG-2858",
+          "menuItemId": "CMG-2855",
           "sortOrder": 65
         },
         {
-          "menuItemId": "CMG-2859",
+          "menuItemId": "CMG-2856",
           "sortOrder": 66
         },
         {
-          "menuItemId": "CMG-2385",
+          "menuItemId": "CMG-2857",
           "sortOrder": 67
         },
         {
-          "menuItemId": "CMG-2398",
+          "menuItemId": "CMG-2858",
           "sortOrder": 68
         },
         {
-          "menuItemId": "CMG-2400",
+          "menuItemId": "CMG-2859",
           "sortOrder": 69
         },
         {
-          "menuItemId": "CMG-2420",
+          "menuItemId": "CMG-2385",
           "sortOrder": 70
         },
         {
-          "menuItemId": "CMG-2421",
+          "menuItemId": "CMG-2398",
           "sortOrder": 71
         },
         {
-          "menuItemId": "CMG-2423",
+          "menuItemId": "CMG-2400",
           "sortOrder": 72
         },
         {
-          "menuItemId": "CMG-2435",
+          "menuItemId": "CMG-2420",
           "sortOrder": 73
         },
         {
-          "menuItemId": "CMG-2815",
+          "menuItemId": "CMG-2421",
           "sortOrder": 74
         },
         {
-          "menuItemId": "CMG-2801",
+          "menuItemId": "CMG-2423",
           "sortOrder": 75
         },
         {
-          "menuItemId": "CMG-2817",
+          "menuItemId": "CMG-2435",
           "sortOrder": 76
         },
         {
-          "menuItemId": "CMG-2802",
+          "menuItemId": "CMG-2815",
           "sortOrder": 77
         },
         {
-          "menuItemId": "CMG-2820",
+          "menuItemId": "CMG-2801",
           "sortOrder": 78
         },
         {
-          "menuItemId": "CMG-2819",
+          "menuItemId": "CMG-2817",
           "sortOrder": 79
         },
         {
-          "menuItemId": "CMG-2351",
+          "menuItemId": "CMG-2802",
           "sortOrder": 80
         },
         {
-          "menuItemId": "CMG-2352",
+          "menuItemId": "CMG-2820",
           "sortOrder": 81
         },
         {
-          "menuItemId": "CMG-2353",
+          "menuItemId": "CMG-2819",
           "sortOrder": 82
         },
         {
-          "menuItemId": "CMG-2833",
+          "menuItemId": "CMG-2351",
           "sortOrder": 83
         },
         {
-          "menuItemId": "CMG-2832",
+          "menuItemId": "CMG-2352",
           "sortOrder": 84
         },
         {
-          "menuItemId": "CMG-2831",
+          "menuItemId": "CMG-2353",
           "sortOrder": 85
         },
         {
-          "menuItemId": "CMG-2834",
+          "menuItemId": "CMG-2833",
           "sortOrder": 86
         },
         {
-          "menuItemId": "CMG-2835",
+          "menuItemId": "CMG-2832",
           "sortOrder": 87
         },
         {
-          "menuItemId": "CMG-2153",
+          "menuItemId": "CMG-2831",
           "sortOrder": 88
+        },
+        {
+          "menuItemId": "CMG-2834",
+          "sortOrder": 89
+        },
+        {
+          "menuItemId": "CMG-2835",
+          "sortOrder": 90
+        },
+        {
+          "menuItemId": "CMG-2153",
+          "sortOrder": 91
         }
       ],
       "tags": []
@@ -890,56 +926,64 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-3019",
+          "menuItemId": "CMG-3021",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-3013",
+          "menuItemId": "CMG-3019",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-3002",
+          "menuItemId": "CMG-3013",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-3015",
+          "menuItemId": "CMG-3020",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-3014",
+          "menuItemId": "CMG-3002",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-3003",
+          "menuItemId": "CMG-3015",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-3005",
+          "menuItemId": "CMG-3014",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-3004",
+          "menuItemId": "CMG-3003",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-3008",
+          "menuItemId": "CMG-3005",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-3006",
+          "menuItemId": "CMG-3004",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-1409",
+          "menuItemId": "CMG-3008",
           "sortOrder": 15
         },
         {
-          "menuItemId": "CMG-3011",
+          "menuItemId": "CMG-3006",
           "sortOrder": 16
         },
         {
-          "menuItemId": "CMG-3007",
+          "menuItemId": "CMG-1409",
           "sortOrder": 17
+        },
+        {
+          "menuItemId": "CMG-3011",
+          "sortOrder": 18
+        },
+        {
+          "menuItemId": "CMG-3007",
+          "sortOrder": 19
         }
       ],
       "groups": [],
@@ -1007,56 +1051,64 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-3117",
+          "menuItemId": "CMG-3119",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-3111",
+          "menuItemId": "CMG-3117",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-3102",
+          "menuItemId": "CMG-3111",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-3113",
+          "menuItemId": "CMG-3118",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-3112",
+          "menuItemId": "CMG-3102",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-3103",
+          "menuItemId": "CMG-3113",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-3105",
+          "menuItemId": "CMG-3112",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-3104",
+          "menuItemId": "CMG-3103",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-3108",
+          "menuItemId": "CMG-3105",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-3107",
+          "menuItemId": "CMG-3104",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-1412",
+          "menuItemId": "CMG-3108",
           "sortOrder": 15
         },
         {
-          "menuItemId": "CMG-3106",
+          "menuItemId": "CMG-3107",
           "sortOrder": 16
         },
         {
-          "menuItemId": "CMG-3101",
+          "menuItemId": "CMG-1412",
           "sortOrder": 17
+        },
+        {
+          "menuItemId": "CMG-3106",
+          "sortOrder": 18
+        },
+        {
+          "menuItemId": "CMG-3101",
+          "sortOrder": 19
         }
       ],
       "groups": [],
@@ -1124,48 +1176,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-1218",
+          "menuItemId": "CMG-1220",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-1212",
+          "menuItemId": "CMG-1218",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-1201",
+          "menuItemId": "CMG-1212",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-1214",
+          "menuItemId": "CMG-1219",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-1213",
+          "menuItemId": "CMG-1201",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-1202",
+          "menuItemId": "CMG-1214",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-1204",
+          "menuItemId": "CMG-1213",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-1203",
+          "menuItemId": "CMG-1202",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-1208",
+          "menuItemId": "CMG-1204",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-1205",
+          "menuItemId": "CMG-1203",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-1206",
+          "menuItemId": "CMG-1208",
           "sortOrder": 15
+        },
+        {
+          "menuItemId": "CMG-1205",
+          "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-1206",
+          "sortOrder": 17
         }
       ],
       "groups": [],
@@ -1213,48 +1273,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-431",
+          "menuItemId": "CMG-435",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-412",
+          "menuItemId": "CMG-431",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-401",
+          "menuItemId": "CMG-412",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-422",
+          "menuItemId": "CMG-434",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-413",
+          "menuItemId": "CMG-401",
+          "sortOrder": 9
+        },
+        {
+          "menuItemId": "CMG-422",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-402",
+          "menuItemId": "CMG-413",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-404",
+          "menuItemId": "CMG-402",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-403",
+          "menuItemId": "CMG-404",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-406",
+          "menuItemId": "CMG-403",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-405",
+          "menuItemId": "CMG-406",
           "sortOrder": 15
         },
         {
-          "menuItemId": "CMG-407",
+          "menuItemId": "CMG-405",
           "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-407",
+          "sortOrder": 17
         }
       ],
       "tags": [
@@ -1306,48 +1374,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-317",
+          "menuItemId": "CMG-319",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-311",
+          "menuItemId": "CMG-317",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-301",
+          "menuItemId": "CMG-311",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-313",
+          "menuItemId": "CMG-318",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-312",
+          "menuItemId": "CMG-301",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-302",
+          "menuItemId": "CMG-313",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-304",
+          "menuItemId": "CMG-312",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-303",
+          "menuItemId": "CMG-302",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-307",
+          "menuItemId": "CMG-304",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-305",
+          "menuItemId": "CMG-303",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-306",
+          "menuItemId": "CMG-307",
           "sortOrder": 15
+        },
+        {
+          "menuItemId": "CMG-305",
+          "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-306",
+          "sortOrder": 17
         }
       ],
       "tags": []
@@ -1417,48 +1493,56 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-217",
+          "menuItemId": "CMG-219",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-211",
+          "menuItemId": "CMG-217",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-201",
+          "menuItemId": "CMG-211",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-213",
+          "menuItemId": "CMG-218",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-212",
+          "menuItemId": "CMG-201",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-202",
+          "menuItemId": "CMG-213",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-204",
+          "menuItemId": "CMG-212",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-203",
+          "menuItemId": "CMG-202",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-207",
+          "menuItemId": "CMG-204",
           "sortOrder": 13
         },
         {
-          "menuItemId": "CMG-205",
+          "menuItemId": "CMG-203",
           "sortOrder": 14
         },
         {
-          "menuItemId": "CMG-206",
+          "menuItemId": "CMG-207",
           "sortOrder": 15
+        },
+        {
+          "menuItemId": "CMG-205",
+          "sortOrder": 16
+        },
+        {
+          "menuItemId": "CMG-206",
+          "sortOrder": 17
         }
       ],
       "groups": [],
@@ -1481,7 +1565,7 @@
     {
       "id": "4dedd7da-3b33-4f63-acc4-ce1da5dfe81a",
       "type": "preconfigured",
-      "displayName": "Build-Your-Own",
+      "displayName": "Family Meals",
       "menuItemType": "BuildYourOwn",
       "description": "Limit one per bag",
       "thumbnailImageUrl": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/byoc/web-desktop/BYOC-crop.png",
@@ -1505,9 +1589,9 @@
     {
       "id": "9bec1d5b-2ff9-4947-b4ac-8102fcdd6483",
       "type": "default",
-      "displayName": "Build-Your-Own",
+      "displayName": "Family Meals",
       "menuItemType": "BYOProtein",
-      "description": "Build your own bowls and tacos for a small group with your choice of meat or sofritas. Build-Your-Own meals include tortilla chips, 10 flour tortillas, rice, beans, 3 dips, and guac or queso. Top things off with even more salsas and dips.",
+      "description": "Build your own bowls and tacos for a small group with your choice of meat or sofritas. Family Meals include tortilla chips, 10 flour tortillas, rice, beans, 3 dips, and guac or queso. Top things off with even more salsas and dips.",
       "thumbnailImageUrl": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/byoc/web-desktop/chicken-build.png",
       "bannerImageUrl": "https://www.chipotle.com/content/dam/chipotle/menu/meal-types/byoc/web-desktop/chicken-build.png",
       "includeAdditionalItemSections": true,
@@ -1543,32 +1627,40 @@
           "sortOrder": 4
         },
         {
-          "menuItemId": "CMG-5417",
+          "menuItemId": "CMG-5421",
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-5418",
+          "menuItemId": "CMG-5417",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-5374",
+          "menuItemId": "CMG-5418",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-5384",
+          "menuItemId": "CMG-5420",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-5386",
+          "menuItemId": "CMG-5374",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-5387",
+          "menuItemId": "CMG-5384",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-5385",
+          "menuItemId": "CMG-5386",
           "sortOrder": 11
+        },
+        {
+          "menuItemId": "CMG-5387",
+          "sortOrder": 12
+        },
+        {
+          "menuItemId": "CMG-5385",
+          "sortOrder": 13
         }
       ],
       "tags": []
@@ -13393,16 +13485,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13438,16 +13522,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13483,16 +13559,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13528,16 +13596,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13573,16 +13633,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13618,16 +13670,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13663,16 +13707,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13708,16 +13744,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13753,16 +13781,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13798,16 +13818,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -13843,16 +13855,8 @@
       },
       "tags": [
         {
-          "type": "rewards",
-          "value": "Rewards Exclusive"
-        },
-        {
           "type": "promo",
           "value": "NEW"
-        },
-        {
-          "type": "promo",
-          "value": "nchide"
         }
       ],
       "customizations": [],
@@ -16074,8 +16078,8 @@
       "dietaryTags": []
     },
     "CMG-2026": {
-      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2026-mango-lemonade-fountain-drink/web-desktop/order.png",
-      "groupName": "TractorMangoLemonade",
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2026-mango-pineapple-agua-fresca/web-desktop/order.png",
+      "groupName": "TractorMangoPineappleAguaFresca",
       "showCustomizationNameWhenSelected": false,
       "showCustomizationPrice": true,
       "isRewardsExclusive": false,
@@ -16089,7 +16093,7 @@
         "satu": 0,
         "sodi": 0,
         "suga": 30,
-        "tcal": 130,
+        "tcal": 150,
         "tfat": 0,
         "tran": 0,
         "vita": 40,
@@ -16101,20 +16105,19 @@
       },
       "tags": [
         {
-          "type": "tagline",
-          "value": "Mango with a Lemonade Twist"
-        },
-        {
           "type": "promo",
           "value": "new"
         }
       ],
       "customizations": [],
-      "dietaryTags": []
+      "dietaryTags": [
+        "vege",
+        "vega"
+      ]
     },
     "CMG-2027": {
-      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2026-mango-lemonade-fountain-drink/web-desktop/order.png",
-      "groupName": "TractorMangoLemonade",
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2026-mango-pineapple-agua-fresca/web-desktop/order.png",
+      "groupName": "TractorMangoPineappleAguaFresca",
       "showCustomizationNameWhenSelected": false,
       "showCustomizationPrice": true,
       "isRewardsExclusive": false,
@@ -16128,7 +16131,7 @@
         "satu": 0,
         "sodi": 5,
         "suga": 43,
-        "tcal": 190,
+        "tcal": 210,
         "tfat": 0,
         "tran": 0,
         "vita": 50,
@@ -16140,16 +16143,15 @@
       },
       "tags": [
         {
-          "type": "tagline",
-          "value": "Mango with a Lemonade Twist"
-        },
-        {
           "type": "promo",
           "value": "new"
         }
       ],
       "customizations": [],
-      "dietaryTags": []
+      "dietaryTags": [
+        "vege",
+        "vega"
+      ]
     },
     "CMG-1139": {
       "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1139/web-desktop/order.png",
@@ -16377,6 +16379,1345 @@
       ],
       "customizations": [],
       "dietaryTags": []
+    },
+    "CMG-18": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 3,
+        "fibe": 1,
+        "iron": 2.6,
+        "prot": 19,
+        "satu": 2.5,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 7,
+        "tran": 0,
+        "vita": 80,
+        "vitc": 18
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-120": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 3,
+        "fibe": 1,
+        "iron": 2.6,
+        "prot": 19,
+        "satu": 2.5,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 7,
+        "tran": 0,
+        "vita": 80,
+        "vitc": 18
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-318": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 3,
+        "fibe": 1,
+        "iron": 2.6,
+        "prot": 19,
+        "satu": 2.5,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 7,
+        "tran": 0,
+        "vita": 80,
+        "vitc": 18
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-218": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 3,
+        "fibe": 1,
+        "iron": 2.6,
+        "prot": 19,
+        "satu": 2.5,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 7,
+        "tran": 0,
+        "vita": 80,
+        "vitc": 18
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-1219": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 10,
+        "calf": 0,
+        "carb": 1,
+        "fibe": 0,
+        "iron": 0.8,
+        "prot": 6,
+        "satu": 0.5,
+        "sodi": 130,
+        "suga": 0,
+        "tcal": 50,
+        "tfat": 2.5,
+        "tran": 0,
+        "vita": 30,
+        "vitc": 6
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 1.3
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-434": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 3,
+        "fibe": 1,
+        "iron": 2.6,
+        "prot": 19,
+        "satu": 2.5,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 7,
+        "tran": 0,
+        "vita": 80,
+        "vitc": 18
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-3118": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 10,
+        "calf": 0,
+        "carb": 2,
+        "fibe": 1,
+        "iron": 1.3,
+        "prot": 9,
+        "satu": 1,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 80,
+        "tfat": 3.5,
+        "tran": 0,
+        "vita": 40,
+        "vitc": 9
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-3020": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 10,
+        "calf": 0,
+        "carb": 2,
+        "fibe": 1,
+        "iron": 1.3,
+        "prot": 9,
+        "satu": 1,
+        "sodi": 200,
+        "suga": 0,
+        "tcal": 80,
+        "tfat": 3.5,
+        "tran": 0,
+        "vita": 40,
+        "vitc": 9
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-1142": {
+      "thumbnailUrl": "https://www.chipotle.com/",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 50,
+        "calf": 0,
+        "carb": 6,
+        "fibe": 3,
+        "iron": 5.2,
+        "prot": 37,
+        "satu": 4.5,
+        "sodi": 800,
+        "suga": 0,
+        "tcal": 300,
+        "tfat": 14,
+        "tran": 0,
+        "vita": 170,
+        "vitc": 35
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 8
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": []
+    },
+    "CMG-5420": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 160,
+        "calf": 0,
+        "carb": 19,
+        "fibe": 8,
+        "iron": 15.5,
+        "prot": 111,
+        "satu": 14,
+        "sodi": 2390,
+        "suga": 1,
+        "tcal": 910,
+        "tfat": 42,
+        "tran": 0,
+        "vita": 500,
+        "vitc": 105
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 20
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Fire-Roasted Chilis & Garlic"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-1143": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-7018-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 300,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 8
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "Serves 2"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-1144": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1144-side-of-smoked-serrano-steak/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 30,
+        "calf": 0,
+        "carb": 4,
+        "fibe": 2,
+        "iron": 3.2,
+        "prot": 23,
+        "satu": 3,
+        "sodi": 500,
+        "suga": 0,
+        "tcal": 190,
+        "tfat": 9,
+        "tran": 0,
+        "vita": 100,
+        "vitc": 22
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 5
+      },
+      "tags": [
+        {
+          "type": "tagline",
+          "value": "23g Protein"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-5617": {
+      "thumbnailUrl": "https://www.chipotle.com/",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 80,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-5176": {
+      "thumbnailUrl": "https://www.chipotle.com/",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-5175": {
+      "thumbnailUrl": "https://www.chipotle.com/",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 150,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "keto"
+      ]
+    },
+    "CMG-19": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-121": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-319": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-219": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-1220": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 80,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 1.3
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-435": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-3119": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 120,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-3021": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 120,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-5421": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 1280,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 22
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-1145": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 460,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 8
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Serves 2"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-1146": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1146-side-of-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 290,
+        "tfat": 9,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 5
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "nchide"
+        },
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "tagline",
+          "value": "Crispy Garlic & Chili Heat"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-5177": {
+      "thumbnailUrl": "https://www.chipotle.com/",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 230,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 4
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        },
+        {
+          "type": "promo",
+          "value": "nchide"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-1147": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 2,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 460,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 8
+      },
+      "tags": [],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-5618": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-1147-chicken-chili-crisp/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": false,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 0,
+        "tcal": 120,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "oz",
+        "value": 2
+      },
+      "tags": [],
+      "customizations": [],
+      "dietaryTags": [
+        "sulp"
+      ]
+    },
+    "CMG-2050": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2050-mineragua-sparkling-water/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": true,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 0,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 35,
+        "suga": 0,
+        "tcal": 0,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "fl oz",
+        "value": 12.5
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "vege",
+        "vega"
+      ]
+    },
+    "CMG-2048": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2048-haymaker-dragon-berry/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": true,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 5,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 5,
+        "tcal": 25,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "fl oz",
+        "value": 12
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "vege",
+        "vega"
+      ]
+    },
+    "CMG-2049": {
+      "thumbnailUrl": "https://www.chipotle.com/content/dam/chipotle/menu/menu-items/cmg-2049-haymaker-citrus-ginger/web-desktop/order.png",
+      "showCustomizationNameWhenSelected": false,
+      "showCustomizationPrice": true,
+      "isRewardsExclusive": false,
+      "nutrition": {
+        "calc": 0,
+        "calf": 0,
+        "carb": 6,
+        "fibe": 0,
+        "iron": 0,
+        "prot": 0,
+        "satu": 0,
+        "sodi": 0,
+        "suga": 5,
+        "tcal": 25,
+        "tfat": 0,
+        "tran": 0,
+        "vita": 0,
+        "vitc": 0
+      },
+      "portion": {
+        "unit": "fl oz",
+        "value": 12
+      },
+      "tags": [
+        {
+          "type": "promo",
+          "value": "new"
+        }
+      ],
+      "customizations": [],
+      "dietaryTags": [
+        "vege",
+        "vega"
+      ]
     }
   },
   "itemSections": {
@@ -16503,280 +17844,292 @@
           "sortOrder": 19
         },
         {
-          "menuItemId": "CMG-2378",
+          "menuItemId": "CMG-2050",
           "sortOrder": 20
         },
         {
-          "menuItemId": "CMG-2816",
+          "menuItemId": "CMG-2378",
           "sortOrder": 21
         },
         {
-          "menuItemId": "CMG-2805",
+          "menuItemId": "CMG-2816",
           "sortOrder": 22
         },
         {
-          "menuItemId": "CMG-2880",
+          "menuItemId": "CMG-2805",
           "sortOrder": 23
         },
         {
-          "menuItemId": "CMG-2881",
+          "menuItemId": "CMG-2880",
           "sortOrder": 24
         },
         {
-          "menuItemId": "CMG-2884",
+          "menuItemId": "CMG-2881",
           "sortOrder": 25
         },
         {
-          "menuItemId": "CMG-2883",
+          "menuItemId": "CMG-2884",
           "sortOrder": 26
         },
         {
-          "menuItemId": "CMG-2052",
+          "menuItemId": "CMG-2883",
           "sortOrder": 27
         },
         {
-          "menuItemId": "CMG-2051",
+          "menuItemId": "CMG-2052",
           "sortOrder": 28
         },
         {
-          "menuItemId": "CMG-2877",
+          "menuItemId": "CMG-2051",
           "sortOrder": 29
         },
         {
-          "menuItemId": "CMG-2021",
+          "menuItemId": "CMG-2877",
           "sortOrder": 30
         },
         {
-          "menuItemId": "CMG-2022",
+          "menuItemId": "CMG-2021",
           "sortOrder": 31
         },
         {
-          "menuItemId": "CMG-2023",
+          "menuItemId": "CMG-2022",
           "sortOrder": 32
         },
         {
-          "menuItemId": "CMG-2838",
+          "menuItemId": "CMG-2049",
           "sortOrder": 33
         },
         {
-          "menuItemId": "CMG-2101",
+          "menuItemId": "CMG-2048",
           "sortOrder": 34
         },
         {
-          "menuItemId": "CMG-2103",
+          "menuItemId": "CMG-2023",
           "sortOrder": 35
         },
         {
-          "menuItemId": "CMG-2879",
+          "menuItemId": "CMG-2838",
           "sortOrder": 36
         },
         {
-          "menuItemId": "CMG-2878",
+          "menuItemId": "CMG-2101",
           "sortOrder": 37
         },
         {
-          "menuItemId": "CMG-2809",
+          "menuItemId": "CMG-2103",
           "sortOrder": 38
         },
         {
-          "menuItemId": "CMG-2826",
+          "menuItemId": "CMG-2879",
           "sortOrder": 39
         },
         {
-          "menuItemId": "CMG-2054",
+          "menuItemId": "CMG-2878",
           "sortOrder": 40
         },
         {
-          "menuItemId": "CMG-2837",
+          "menuItemId": "CMG-2809",
           "sortOrder": 41
         },
         {
-          "menuItemId": "CMG-2813",
+          "menuItemId": "CMG-2826",
           "sortOrder": 42
         },
         {
-          "menuItemId": "CMG-2811",
+          "menuItemId": "CMG-2054",
           "sortOrder": 43
         },
         {
-          "menuItemId": "CMG-2829",
+          "menuItemId": "CMG-2837",
           "sortOrder": 44
         },
         {
-          "menuItemId": "CMG-2828",
+          "menuItemId": "CMG-2813",
           "sortOrder": 45
         },
         {
-          "menuItemId": "CMG-2827",
+          "menuItemId": "CMG-2811",
           "sortOrder": 46
         },
         {
-          "menuItemId": "CMG-2201",
+          "menuItemId": "CMG-2829",
           "sortOrder": 47
         },
         {
-          "menuItemId": "CMG-2843",
+          "menuItemId": "CMG-2828",
           "sortOrder": 48
         },
         {
-          "menuItemId": "CMG-2844",
+          "menuItemId": "CMG-2827",
           "sortOrder": 49
         },
         {
-          "menuItemId": "CMG-2846",
+          "menuItemId": "CMG-2201",
           "sortOrder": 50
         },
         {
-          "menuItemId": "CMG-2848",
+          "menuItemId": "CMG-2843",
           "sortOrder": 51
         },
         {
-          "menuItemId": "CMG-2845",
+          "menuItemId": "CMG-2844",
           "sortOrder": 52
         },
         {
-          "menuItemId": "CMG-2847",
+          "menuItemId": "CMG-2846",
           "sortOrder": 53
         },
         {
-          "menuItemId": "CMG-2830",
+          "menuItemId": "CMG-2848",
           "sortOrder": 54
         },
         {
-          "menuItemId": "CMG-2102",
+          "menuItemId": "CMG-2845",
           "sortOrder": 55
         },
         {
-          "menuItemId": "CMG-2104",
+          "menuItemId": "CMG-2847",
           "sortOrder": 56
         },
         {
-          "menuItemId": "CMG-2818",
+          "menuItemId": "CMG-2830",
           "sortOrder": 57
         },
         {
-          "menuItemId": "CMG-2807",
+          "menuItemId": "CMG-2102",
           "sortOrder": 58
         },
         {
-          "menuItemId": "CMG-2381",
+          "menuItemId": "CMG-2104",
           "sortOrder": 59
         },
         {
-          "menuItemId": "CMG-2382",
+          "menuItemId": "CMG-2818",
           "sortOrder": 60
         },
         {
-          "menuItemId": "CMG-2383",
+          "menuItemId": "CMG-2807",
           "sortOrder": 61
         },
         {
-          "menuItemId": "CMG-2855",
+          "menuItemId": "CMG-2381",
           "sortOrder": 62
         },
         {
-          "menuItemId": "CMG-2856",
+          "menuItemId": "CMG-2382",
           "sortOrder": 63
         },
         {
-          "menuItemId": "CMG-2857",
+          "menuItemId": "CMG-2383",
           "sortOrder": 64
         },
         {
-          "menuItemId": "CMG-2858",
+          "menuItemId": "CMG-2855",
           "sortOrder": 65
         },
         {
-          "menuItemId": "CMG-2859",
+          "menuItemId": "CMG-2856",
           "sortOrder": 66
         },
         {
-          "menuItemId": "CMG-2385",
+          "menuItemId": "CMG-2857",
           "sortOrder": 67
         },
         {
-          "menuItemId": "CMG-2398",
+          "menuItemId": "CMG-2858",
           "sortOrder": 68
         },
         {
-          "menuItemId": "CMG-2400",
+          "menuItemId": "CMG-2859",
           "sortOrder": 69
         },
         {
-          "menuItemId": "CMG-2420",
+          "menuItemId": "CMG-2385",
           "sortOrder": 70
         },
         {
-          "menuItemId": "CMG-2421",
+          "menuItemId": "CMG-2398",
           "sortOrder": 71
         },
         {
-          "menuItemId": "CMG-2423",
+          "menuItemId": "CMG-2400",
           "sortOrder": 72
         },
         {
-          "menuItemId": "CMG-2435",
+          "menuItemId": "CMG-2420",
           "sortOrder": 73
         },
         {
-          "menuItemId": "CMG-2815",
+          "menuItemId": "CMG-2421",
           "sortOrder": 74
         },
         {
-          "menuItemId": "CMG-2801",
+          "menuItemId": "CMG-2423",
           "sortOrder": 75
         },
         {
-          "menuItemId": "CMG-2817",
+          "menuItemId": "CMG-2435",
           "sortOrder": 76
         },
         {
-          "menuItemId": "CMG-2802",
+          "menuItemId": "CMG-2815",
           "sortOrder": 77
         },
         {
-          "menuItemId": "CMG-2820",
+          "menuItemId": "CMG-2801",
           "sortOrder": 78
         },
         {
-          "menuItemId": "CMG-2819",
+          "menuItemId": "CMG-2817",
           "sortOrder": 79
         },
         {
-          "menuItemId": "CMG-2351",
+          "menuItemId": "CMG-2802",
           "sortOrder": 80
         },
         {
-          "menuItemId": "CMG-2352",
+          "menuItemId": "CMG-2820",
           "sortOrder": 81
         },
         {
-          "menuItemId": "CMG-2353",
+          "menuItemId": "CMG-2819",
           "sortOrder": 82
         },
         {
-          "menuItemId": "CMG-2833",
+          "menuItemId": "CMG-2351",
           "sortOrder": 83
         },
         {
-          "menuItemId": "CMG-2832",
+          "menuItemId": "CMG-2352",
           "sortOrder": 84
         },
         {
-          "menuItemId": "CMG-2831",
+          "menuItemId": "CMG-2353",
           "sortOrder": 85
         },
         {
-          "menuItemId": "CMG-2834",
+          "menuItemId": "CMG-2833",
           "sortOrder": 86
         },
         {
-          "menuItemId": "CMG-2835",
+          "menuItemId": "CMG-2832",
           "sortOrder": 87
         },
         {
-          "menuItemId": "CMG-2153",
+          "menuItemId": "CMG-2831",
           "sortOrder": 88
+        },
+        {
+          "menuItemId": "CMG-2834",
+          "sortOrder": 89
+        },
+        {
+          "menuItemId": "CMG-2835",
+          "sortOrder": 90
+        },
+        {
+          "menuItemId": "CMG-2153",
+          "sortOrder": 91
         }
       ]
     },
@@ -17752,32 +19105,40 @@
           "sortOrder": 5
         },
         {
-          "menuItemId": "CMG-1137",
+          "menuItemId": "CMG-1145",
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-1140",
+          "menuItemId": "CMG-1137",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-1116",
+          "menuItemId": "CMG-1140",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-1117",
+          "menuItemId": "CMG-1143",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-1118",
+          "menuItemId": "CMG-1116",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-1119",
+          "menuItemId": "CMG-1117",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-1120",
+          "menuItemId": "CMG-1118",
           "sortOrder": 12
+        },
+        {
+          "menuItemId": "CMG-1119",
+          "sortOrder": 13
+        },
+        {
+          "menuItemId": "CMG-1120",
+          "sortOrder": 14
         }
       ]
     },
@@ -17812,32 +19173,40 @@
           "sortOrder": 6
         },
         {
-          "menuItemId": "CMG-1138",
+          "menuItemId": "CMG-1146",
           "sortOrder": 7
         },
         {
-          "menuItemId": "CMG-1141",
+          "menuItemId": "CMG-1138",
           "sortOrder": 8
         },
         {
-          "menuItemId": "CMG-1125",
+          "menuItemId": "CMG-1141",
           "sortOrder": 9
         },
         {
-          "menuItemId": "CMG-1126",
+          "menuItemId": "CMG-1144",
           "sortOrder": 10
         },
         {
-          "menuItemId": "CMG-1128",
+          "menuItemId": "CMG-1125",
           "sortOrder": 11
         },
         {
-          "menuItemId": "CMG-1127",
+          "menuItemId": "CMG-1126",
           "sortOrder": 12
         },
         {
-          "menuItemId": "CMG-1129",
+          "menuItemId": "CMG-1128",
           "sortOrder": 13
+        },
+        {
+          "menuItemId": "CMG-1127",
+          "sortOrder": 14
+        },
+        {
+          "menuItemId": "CMG-1129",
+          "sortOrder": 15
         }
       ]
     }
@@ -17924,12 +19293,12 @@
       },
       "displayRangeFormat": true
     },
-    "TractorMangoLemonade": {
-      "displayName": "Organic Mango Lemonade",
+    "TractorMangoPineappleAguaFresca": {
+      "displayName": "Organic Mango Pineapple Agua Fresca",
       "defaultItemId": "CMG-2026",
       "calories": {
-        "min": 130,
-        "max": 190
+        "min": 150,
+        "max": 210
       },
       "displayRangeFormat": true
     }

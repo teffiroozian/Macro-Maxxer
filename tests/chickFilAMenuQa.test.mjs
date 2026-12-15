@@ -54,10 +54,10 @@ test("every active Chick-fil-A browse category has a configured icon", () => {
 test("cheese SKU families render as one component customization with official variants", () => {
   const expected = new Map([
     ["Chick-fil-A® Deluxe Sandwich", ["American", "Colby Jack", "Pepper Jack", "No Cheese"]],
-    ["Spicy Deluxe Sandwich", ["Pepper Jack", "American", "Colby Jack", "No Cheese"]],
+    ["Spicy Deluxe Sandwich", ["American", "Colby Jack", "Pepper Jack", "No Cheese"]],
     [
       "Chick-fil-A® Grilled Chicken Club Sandwich",
-      ["Colby Jack", "American", "Pepper Jack", "No Cheese"],
+      ["American", "Colby Jack", "Pepper Jack", "No Cheese"],
     ],
   ]);
 
@@ -94,10 +94,10 @@ test("scramble protein SKU families are component choices with exact cart identi
   const expectedChoices = [
     "Nuggets",
     "Sausage",
-    "Grilled Filet",
-    "Spicy Chicken",
     "Bacon",
     "No Meat",
+    "Spicy Chicken",
+    "Grilled Filet",
   ];
   for (const name of ["Hash Brown Scramble Burrito", "Hash Brown Scramble Bowl"]) {
     const matches = visibleItems.filter((item) => item.name === name);
@@ -245,7 +245,10 @@ test("dipping sauces, independently sold 8oz sauces, and dressings remain browse
     "8oz Garden Herb Ranch Sauce",
     "8oz Honey Mustard Sauce",
     "8oz Polynesian Sauce",
+    "8oz Chick-fil-A® Sauce",
+    "8oz Spicy Chick-fil-A® Sauce",
     "Chick-fil-A® Sauce",
+    "Spicy Chick-fil-A® Sauce",
     "Polynesian Sauce",
     "Barbeque Sauce",
     "Garden Herb Ranch Sauce",
@@ -257,14 +260,17 @@ test("dipping sauces, independently sold 8oz sauces, and dressings remain browse
   assert.deepEqual(
     sortItems(sauces, SORT_OPTION_VALUES.DEFAULT_ORDER).map((item) => item.name),
     [
+      "Spicy Chick-fil-A® Sauce",
       "Chick-fil-A® Sauce",
       "Polynesian Sauce",
-      "Barbeque Sauce",
       "Garden Herb Ranch Sauce",
-      "Honey Mustard Sauce",
       "Zesty Buffalo Sauce",
-      "Honey Roasted BBQ Sauce",
+      "Barbeque Sauce",
+      "Honey Mustard Sauce",
       "Sweet & Spicy Sriracha Sauce",
+      "Honey Roasted BBQ Sauce",
+      "8oz Chick-fil-A® Sauce",
+      "8oz Spicy Chick-fil-A® Sauce",
       "8oz Polynesian Sauce",
       "8oz Garden Herb Ranch Sauce",
       "8oz Barbeque Sauce",
@@ -276,10 +282,10 @@ test("dipping sauces, independently sold 8oz sauces, and dressings remain browse
   assert.deepEqual(dressings.map((item) => item.name), [
     "Avocado Lime Ranch Dressing",
     "Garden Herb Ranch Dressing",
-    "Fat-Free Honey Mustard Dressing",
-    "Light Balsamic Vinaigrette Dressing",
     "Zesty Apple Cider Vinaigrette Dressing",
+    "Light Balsamic Vinaigrette Dressing",
     "Creamy Salsa Dressing",
+    "Fat-Free Honey Mustard Dressing",
     "Light Italian Dressing",
   ]);
   const customizationItemIds = new Set(
@@ -342,43 +348,8 @@ test("a cheese choice keeps its SKU and exact nutrition through cart/edit resolu
   });
 });
 
-test("limited Chicken & Waffles items keep their breakfast and sandwich browse categories", () => {
-  const waffles = visibleItems.filter((item) => /Chicken & Waffles/i.test(item.name));
-  assert.equal(waffles.length, 6);
-  assert.ok(waffles.every((item) => item.status === "limited-time"));
-  assert.deepEqual(
-    waffles.map((item) => ({ name: item.name, categories: item.categories })),
-    [
-      {
-        name: "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet",
-        categories: ["Breakfast"],
-      },
-      {
-        name: "Chicken & Waffles Breakfast Sandwich w/ Spicy Filet",
-        categories: ["Breakfast"],
-      },
-      {
-        name: "Chicken & Waffles Breakfast Sandwich w/ Grilled Filet",
-        categories: ["Breakfast"],
-      },
-      {
-        name: "Chicken & Waffles Sandwich w/ Chick-fil-A® Filet",
-        categories: ["Sandwiches"],
-      },
-      {
-        name: "Chicken & Waffles Sandwich w/ Spicy Filet",
-        categories: ["Sandwiches"],
-      },
-      {
-        name: "Chicken & Waffles Sandwich w/ Grilled Filet",
-        categories: ["Sandwiches"],
-      },
-    ],
-  );
-  assert.ok(
-    waffles.some((item) => item.source.menu.officialCategories.includes("Breakfast")),
-    "Breakfast provenance should remain intact",
-  );
+test("Chicken & Waffles (limited time, gone since the Dec 15 2026 re-import) is off the menu", () => {
+  assert.equal(visibleItems.filter((item) => /Chicken & Waffles/i.test(item.name)).length, 0);
 });
 
 test("user-facing names and variant labels contain no raw HTML", () => {
@@ -402,10 +373,12 @@ test("Sides preserve official order, dedupe Berry Parfait, and append Hash Brown
     "Side Salad",
     "Mac & Cheese",
     "Chicken Noodle Soup",
+    "Chicken Tortilla Soup",
     "Kale Crunch Side",
-    "Original Flavor Waffle Potato Chips",
-    "Buddy Fruits® Apple Sauce",
     "Berry Parfait",
+    "Original Flavor Waffle Potato Chips",
+    "Chick-fil-A® Sauce Flavored Waffle Potato Chips",
+    "Buddy Fruits® Apple Sauce",
     "Hash Browns",
   ]);
   assert.equal(sides.filter((name) => name === "Berry Parfait").length, 1);
@@ -422,19 +395,19 @@ test("Bag of Ice and its mixed Gallon Beverages container stay off user surfaces
 
 test("category counts match visible generated menu items", () => {
   assert.deepEqual(countItemsByCategory(visibleItems), {
-    breakfast: 15,
+    breakfast: 12,
     shareables: 4,
-    sides: 10,
-    sandwiches: 9,
+    sides: 12,
+    sandwiches: 6,
     chicken: 3,
     wraps: 2,
-    coffee: 5,
+    coffee: 3,
     treats: 14,
     beverages: 28,
     salads: 3,
-    // The four 8 oz take-home sauce bottles list under Other (lib/menuSections/memberships.ts).
-    sauces: 8,
-    other: 4,
+    // The six 8 oz take-home sauce bottles list under Other (lib/menuSections/memberships.ts).
+    sauces: 9,
+    other: 6,
     condiments: 8,
     dressings: 7,
   });

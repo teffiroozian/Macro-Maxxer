@@ -103,8 +103,6 @@
         "generatedRecordIds": [
           "chipotle-cmg-1009",
           "chipotle-cmg-1025",
-          "chipotle-cmg-5413",
-          "chipotle-cmg-5416",
           "chipotle-cmg-5201",
           "chipotle-cmg-5398",
           "chipotle-cmg-5204",
@@ -123,12 +121,12 @@
         "label": "Protein Meals",
         "legacyCategory": "Protein Meals",
         "generatedRecordIds": [
-          "chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c",
-          "chipotle-meal-3916248a-68fd-4c0f-87e9-38d794e50d7e",
-          "chipotle-meal-2b15ccfe-9059-4e25-9c84-67b5f46c18c9",
-          "chipotle-meal-02774ed8-f878-4dc2-b6cd-5e86977b4907",
-          "chipotle-meal-f4929790-1d6c-4297-a5bd-acdc7f8b67c6",
-          "chipotle-meal-e1d03f68-0189-499b-8c55-403b7058acdd",
+          "chipotle-meal-d9579e15-3a89-450d-8fd1-f30bd5d95970",
+          "chipotle-meal-d5523d1d-c25a-4992-874a-b33906b653e2",
+          "chipotle-meal-048f1fa2-43fa-4650-93a7-fb6d2be19fdd",
+          "chipotle-meal-c4202368-5696-4809-b4b9-79f18c3a83de",
+          "chipotle-meal-497c2d8b-403a-4d57-87af-35ebf13a95f7",
+          "chipotle-meal-d14b1ade-2137-4580-8bc5-8992145c07d0",
           "chipotle-meal-56ab2f6e-747d-46f9-9cf6-9ebc2855d86d",
           "chipotle-meal-6ba21999-f6b8-4a83-803a-bf68ef319c5e",
           "chipotle-meal-be88e387-62ed-4271-877c-7216b6485387",
@@ -142,10 +140,9 @@
         "legacyCategory": "Protein Cups",
         "generatedRecordIds": [
           "chipotle-cmg-1125",
-          "chipotle-cmg-1126",
-          "chipotle-cmg-1141"
+          "chipotle-cmg-1126"
         ],
-        "newPlacementRule": "Side of Pollo Asado joins the surviving Chicken and Steak protein cups. Chicken al Pastor is not migrated."
+        "newPlacementRule": "Chicken and Steak protein cups (Side of Pollo Asado left the menu, Dec 2026). Chicken al Pastor is not migrated."
       },
       {
         "label": "Drinks",
@@ -264,9 +261,9 @@
     ],
     "categorySpecificRules": {
       "Chips & Dips": "Keep legacy traditional Chips, Chips & Guacamole, salsa combinations, and Chips & Queso order. Insert Chili Lime families immediately after their traditional counterparts; put Chili Lime salsa combinations after the traditional salsa block.",
-      "Single Sides": "Keep Guacamole, Cilantro Lime Sauce, Fresh Tomato, Red, Green, Corn, Queso, Tortilla order.",
+      "Single Sides": "Keep Guacamole, Fresh Tomato, Red, Green, Corn, Queso, Tortilla order.",
       "Protein Meals": "Show new official sortOrder 1-5 featured meals first, then preserve Double High Protein Bowl, High Protein-High Fiber Bowl, High Protein-Low Calorie Bowl, Double High Protein Burrito, High Protein Taco relative order.",
-      "Protein Cups": "Chicken, Steak, then current Pollo Asado.",
+      "Protein Cups": "Chicken, Steak.",
       "Drinks": "Preserve the surviving old packaged-drink order, then append current new-only RTD records in official/generated order.",
       "Fountain Drinks": "Preserve the 13 surviving old flavor positions, then append the 10 current new flavors in generated variant order.",
       "Tractor Beverages": "Watermelon Limeade, Lemonade, Mandarin Agua Fresca, Berry Agua Fresca.",
@@ -281,7 +278,6 @@
       {"id": "side-guacamole", "label": "Side of Guacamole", "legacyParentId": "side-of-guacamole", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-1009", "legacyVariantId": "side-of-guacamole"}, {"label": "Large", "recordId": "chipotle-cmg-1025", "legacyVariantId": "large-side-of-guacamole"}]},
       {"id": "chips-guacamole", "label": "Chips & Guacamole", "legacyParentId": "chips-guacamole", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-1003", "legacyVariantId": "chips-guacamole"}, {"label": "Large", "recordId": "chipotle-cmg-1015", "legacyVariantId": "large-chips-large-guacamole"}]},
       {"id": "chips-queso", "label": "Chips & Queso Blanco", "legacyParentId": "chips-queso-blanco", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-1032", "legacyVariantId": "chips-queso-blanco"}, {"label": "Large", "recordId": "chipotle-cmg-1033", "legacyVariantId": "large-chips-large-queso-blanco"}]},
-      {"id": "side-cilantro-lime-sauce", "label": "Side of Cilantro Lime Sauce", "legacyParentId": "side-of-cilantro-lime-sauce", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-5413", "legacyVariantId": "side-of-cilantro-lime-sauce"}, {"label": "Large", "recordId": "chipotle-cmg-5416", "legacyVariantId": "large-side-of-cilantro-lime-sauce"}]},
       {"id": "side-fresh-tomato-salsa", "label": "Side of Fresh Tomato Salsa", "legacyParentId": "side-of-fresh-tomato-salsa", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-5201", "recordType": "ingredient", "legacyVariantId": "side-of-fresh-tomato-salsa"}, {"label": "Large", "recordId": "chipotle-cmg-5398", "legacyVariantId": "large-side-of-fresh-tomato-salsa"}], "contextRestricted": true},
       {"id": "side-tomatillo-red-chili-salsa", "label": "Side of Tomatillo-Red Chili Salsa", "legacyParentId": "side-of-tomatillo-red-chili-salsa", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-5204", "recordType": "ingredient", "legacyVariantId": "side-of-tomatillo-red-chili-salsa"}, {"label": "Large", "recordId": "chipotle-cmg-5500", "legacyVariantId": "large-side-of-tomatillo-red-chili-salsa"}], "contextRestricted": true},
       {"id": "side-tomatillo-green-chili-salsa", "label": "Side of Tomatillo-Green Chili Salsa", "legacyParentId": "side-of-tomatillo-green-chili-salsa", "variants": [{"label": "Regular", "recordId": "chipotle-cmg-5203", "recordType": "ingredient", "legacyVariantId": "side-of-tomatillo-green-chili-salsa"}, {"label": "Large", "recordId": "chipotle-cmg-5400", "legacyVariantId": "large-side-of-tomatillo-green-chili-salsa"}], "contextRestricted": true},
@@ -328,10 +324,10 @@
       "kids16": {"parentRecordId": "chipotle-cmg-5551", "variantIdTemplate": "chipotle-fountain-16-fl-oz-{slug}", "visibilityContext": "kids_meal_only"}
     },
     "counts": {
-      "sideFamilies": 13,
+      "sideFamilies": 12,
       "tractorFamilies": 4,
       "fountainFlavorFamilies": 23,
-      "totalFamilies": 40
+      "totalFamilies": 39
     }
   },
   "navigation": {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-08-24T16:56:55.008Z",
+  "generated": "2026-12-15T03:31:59.654Z",
   "sources": {
     "menu": "data/raw/chick-fil-a/menu.json",
     "nutrition": "data/raw/chick-fil-a/nutrition.csv"
@@ -95,29 +95,24 @@
   },
   "totals": {
     "menuOccurrencesInspected": 2092,
-    "relevantLogicalMenuRecords": 488,
-    "nutritionRows": 366,
+    "relevantLogicalMenuRecords": 476,
+    "nutritionRows": 368,
     "classification": {
-      "total": 488,
+      "total": 476,
       "exact_match": {
-        "count": 280,
-        "percentage": 57.4
+        "count": 291
       },
       "normalized_match": {
-        "count": 12,
-        "percentage": 2.5
+        "count": 12
       },
       "variant_rule_match": {
-        "count": 13,
-        "percentage": 2.7
+        "count": 13
       },
       "ambiguous": {
-        "count": 15,
-        "percentage": 3.1
+        "count": 9
       },
       "no_match": {
-        "count": 168,
-        "percentage": 34.4
+        "count": 151
       },
       "reliablyMatchable": {
         "count": 305,
@@ -1315,111 +1310,6 @@
   },
   "records": [
     {
-      "menuRecordId": "itemGroupId:100100",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal"
-      ],
-      "tags": [
-        "BKFT_CHICK_WAFFLES_SDWCH_MEALS"
-      ],
-      "pins": [
-        "300124"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100100"
-      ],
-      "retailModifiedItemIds": [
-        "1009750"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100101",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Spicy Filet Meal"
-      ],
-      "tags": [
-        "BKFT_CHICK_WAFFLES_SPICY_MEAL"
-      ],
-      "pins": [
-        "300125"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100101"
-      ],
-      "retailModifiedItemIds": [
-        "1009752"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100102",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Grilled Filet Meal"
-      ],
-      "tags": [
-        "CHICK_WAFFLES_GRILLED_FILET_MEAL"
-      ],
-      "pins": [
-        "300126"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100102"
-      ],
-      "retailModifiedItemIds": [
-        "1009751"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "itemGroupId:100109",
       "recordType": "main_menu",
       "itemClass": "ITEM_GROUPING",
@@ -1825,114 +1715,6 @@
       ],
       "retailModifiedItemIds": [
         "1004763"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009734",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet "
-      ],
-      "tags": [
-        "CHICK_WAFFLES_CFA_FILET"
-      ],
-      "pins": [
-        "10187"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100005"
-      ],
-      "retailModifiedItemIds": [
-        "1009734"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009736",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Spicy Filet"
-      ],
-      "tags": [
-        "CHICK_WAFFLES_SPICY_FILET"
-      ],
-      "pins": [
-        "10188"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100005"
-      ],
-      "retailModifiedItemIds": [
-        "1009736"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009735",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Grilled Filet "
-      ],
-      "tags": [
-        "CHICK_WAFFLES_GRILLED_FILET"
-      ],
-      "pins": [
-        "10189"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100005"
-      ],
-      "retailModifiedItemIds": [
-        "1009735"
       ],
       "sellable": true,
       "dotComVisible": false,
@@ -2755,41 +2537,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009737",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Breakfast Waffle"
-      ],
-      "tags": [
-        "PLAIN_WAFFLE"
-      ],
-      "pins": [
-        "10190"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100183"
-      ],
-      "retailModifiedItemIds": [
-        "1009737"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "itemGroupId:100185",
       "recordType": "main_menu",
       "itemClass": "ITEM_GROUPING",
@@ -2838,111 +2585,6 @@
           "protein": "4"
         }
       ]
-    },
-    {
-      "menuRecordId": "itemGroupId:100220",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Chick-fil-A® Filet Meal"
-      ],
-      "tags": [
-        "CHICK_WAFLS_CFA_LCH"
-      ],
-      "pins": [
-        "300485"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100220"
-      ],
-      "retailModifiedItemIds": [
-        "1009753"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100221",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Spicy Filet Meal"
-      ],
-      "tags": [
-        "CHICK_WAFLS_SPICY_MEAL"
-      ],
-      "pins": [
-        "300486"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100221"
-      ],
-      "retailModifiedItemIds": [
-        "1009755"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100222",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "MEALS_GROUP"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Grilled Filet Meal"
-      ],
-      "tags": [
-        "CHICK_WAFLS_GRL_LCH"
-      ],
-      "pins": [
-        "300487"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100222"
-      ],
-      "retailModifiedItemIds": [
-        "1009754"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
     },
     {
       "menuRecordId": "itemGroupId:100234",
@@ -3526,117 +3168,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009738",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Chick-fil-A® Filet"
-      ],
-      "tags": [
-        "CHICK_WAFFLES_SDWCH_LCH"
-      ],
-      "pins": [
-        "160079"
-      ],
-      "categories": [
-        "Entrées"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100188",
-        "100350"
-      ],
-      "retailModifiedItemIds": [
-        "1009738"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009740",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Spicy Filet"
-      ],
-      "tags": [
-        "CHICK_WAFFLES_SPICY_FILET_LCH"
-      ],
-      "pins": [
-        "160080"
-      ],
-      "categories": [
-        "Entrées"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100188",
-        "100350"
-      ],
-      "retailModifiedItemIds": [
-        "1009740"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009739",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Chicken & Waffles Sandwich w/ Grilled Filet"
-      ],
-      "tags": [
-        "CHICK_WAFFLES_GRILLED_FILET_LCH"
-      ],
-      "pins": [
-        "160081"
-      ],
-      "categories": [
-        "Entrées"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100188",
-        "100350"
-      ],
-      "retailModifiedItemIds": [
-        "1009739"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1000231",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -4188,41 +3719,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009741",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Waffle"
-      ],
-      "tags": [
-        "PLAIN_WAFFLE_LUNCH"
-      ],
-      "pins": [
-        "60056"
-      ],
-      "categories": [
-        "Entrées"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100364"
-      ],
-      "retailModifiedItemIds": [
-        "1009741"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1006329",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -4511,6 +4007,22 @@
       ]
     },
     {
+      "menuRecordId": "itemGroupId:100354r2",
+      "recordType": "sides",
+      "itemClass": "ITEM_GROUPING",
+      "names": [
+        "Chicken Tortilla Soup"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "34595"
+        }
+      ]
+    },
+    {
       "menuRecordId": "itemGroupId:100376",
       "recordType": "sides",
       "itemClass": "ITEM_GROUPING",
@@ -4557,56 +4069,6 @@
           "dietary_fiber": "4",
           "sugars": "8",
           "protein": "4"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "itemGroupId:100377",
-      "recordType": "sides",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "SIDES_GROUP"
-      ],
-      "names": [
-        "Berry Parfait"
-      ],
-      "tags": [
-        "YOGURT_GREEK_PARFAIT"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Sides"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100377"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10200",
-          "categories": "Breakfast | Sides",
-          "name": "Berry Parfait",
-          "serving_size": "206",
-          "calories": "270",
-          "total_fat": "9",
-          "saturated_fat": "3.5",
-          "trans_fat": "0",
-          "cholesterol": "20",
-          "sodium": "85",
-          "total_carbohydrates": "35",
-          "dietary_fiber": "1",
-          "sugars": "26",
-          "protein": "13"
         }
       ]
     },
@@ -4658,6 +4120,22 @@
           "dietary_fiber": "2",
           "sugars": "0",
           "protein": "3"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1008615",
+      "recordType": "sides",
+      "itemClass": "ITEM",
+      "names": [
+        "Chick-fil-A® Sauce Flavored Waffle Potato Chips"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "32963"
         }
       ]
     },
@@ -4716,65 +4194,15 @@
       "menuRecordId": "itemGroupId:100385",
       "recordType": "beverages",
       "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
       "names": [
-        "Cream Cold Brew"
+        "Cream Cold Brews"
       ],
-      "tags": [
-        "COLD_BREW"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Coffee"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100385"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "51458",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "700",
-          "calories": "520",
-          "total_fat": "22",
-          "saturated_fat": "14",
-          "trans_fat": "1",
-          "cholesterol": "80",
-          "sodium": "440",
-          "total_carbohydrates": "75",
-          "dietary_fiber": "0",
-          "sugars": "71",
-          "protein": "9"
-        },
-        {
-          "source_id": "51469",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "652",
-          "calories": "370",
-          "total_fat": "17",
-          "saturated_fat": "10",
-          "trans_fat": "0.5",
-          "cholesterol": "65",
-          "sodium": "360",
-          "total_carbohydrates": "48",
-          "dietary_fiber": "0",
-          "sugars": "47",
-          "protein": "8"
+          "source_id": "51458"
         }
       ]
     },
@@ -4782,121 +4210,17 @@
       "menuRecordId": "itemGroupId:100392",
       "recordType": "beverages",
       "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
       "names": [
-        "Iced Coffee"
+        "Iced Coffees"
       ],
-      "tags": [
-        "ICED_COFFEE_BEVS"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Coffee"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100392"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10395",
-          "categories": "Drinks",
-          "name": "Iced Coffee",
-          "serving_size": "661",
-          "calories": "200",
-          "total_fat": "4",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "15",
-          "sodium": "115",
-          "total_carbohydrates": "34",
-          "dietary_fiber": "0",
-          "sugars": "34",
-          "protein": "7"
-        },
-        {
-          "source_id": "51470",
-          "categories": "Coffee",
-          "name": "Iced Coffee",
-          "serving_size": "672",
-          "calories": "260",
-          "total_fat": "9",
-          "saturated_fat": "6",
-          "trans_fat": "0.5",
-          "cholesterol": "35",
-          "sodium": "190",
-          "total_carbohydrates": "38",
-          "dietary_fiber": "0",
-          "sugars": "34",
-          "protein": "8"
-        },
-        {
-          "source_id": "51476",
-          "categories": "Coffee",
-          "name": "Iced Coffee",
-          "serving_size": "624",
-          "calories": "110",
-          "total_fat": "4",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "15",
-          "sodium": "115",
-          "total_carbohydrates": "11",
-          "dietary_fiber": "0",
-          "sugars": "10",
-          "protein": "7"
+          "source_id": "51470"
         }
       ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1010295",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Toasted Marshmallow Hot Coffee"
-      ],
-      "tags": [
-        "TOASTMARSH_HOTCOFFEE"
-      ],
-      "pins": [
-        "100763"
-      ],
-      "categories": [
-        "Beverages",
-        "Coffee"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100087",
-        "100393"
-      ],
-      "retailModifiedItemIds": [
-        "1010295"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
     },
     {
       "menuRecordId": "itemGroupId:100394",
@@ -4950,106 +4274,18 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009681",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "S’mores Frosted Coffee"
-      ],
-      "tags": [
-        "SM_SMORES_FROSTEDCOFFEE"
-      ],
-      "pins": [
-        "70357"
-      ],
-      "categories": [
-        "Coffee",
-        "Treats"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100021",
-        "100396"
-      ],
-      "retailModifiedItemIds": [
-        "1009681"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "itemGroupId:100397",
       "recordType": "beverages",
       "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
       "names": [
-        "Frosted Coffee"
+        "Frosted Coffees"
       ],
-      "tags": [
-        "FROSTED_COFFEE"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Coffee"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100397"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10519",
-          "categories": "Treats | Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
-        },
-        {
-          "source_id": "12414",
-          "categories": "Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
+          "source_id": "12414"
         }
       ]
     },
@@ -5110,49 +4346,18 @@
       "menuRecordId": "itemGroupId:100398",
       "recordType": "beverages",
       "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
       "names": [
         "Pineapple Dragonfruit Lemonade"
       ],
-      "tags": [
-        "PINEAPPLE_DRAGONFRUIT_LEMONADES"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Beverages"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100398"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
+      "status": "ambiguous",
+      "rule": "multiple_exact_rows_identical_serving_and_nutrition",
+      "reason": "Multiple exact-name official rows share the same serving size and nutrition payload.",
       "nutritionMatches": [
         {
-          "source_id": "10095",
-          "categories": "Drinks",
-          "name": "Pineapple Dragonfruit Lemonade",
-          "serving_size": "691",
-          "calories": "290",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "15",
-          "total_carbohydrates": "72",
-          "dietary_fiber": "0",
-          "sugars": "60",
-          "protein": "0"
+          "source_id": "10095"
+        },
+        {
+          "source_id": "48925"
         }
       ]
     },
@@ -5221,154 +4426,6 @@
       "rule": null,
       "reason": "No exact, safely normalized, or allowlisted variant match exists.",
       "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100402",
-      "recordType": "beverages",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
-      "names": [
-        "Cream Cold Brew"
-      ],
-      "tags": [
-        "COLD_BREW"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Beverages"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100402"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
-      "nutritionMatches": [
-        {
-          "source_id": "51458",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "700",
-          "calories": "520",
-          "total_fat": "22",
-          "saturated_fat": "14",
-          "trans_fat": "1",
-          "cholesterol": "80",
-          "sodium": "440",
-          "total_carbohydrates": "75",
-          "dietary_fiber": "0",
-          "sugars": "71",
-          "protein": "9"
-        },
-        {
-          "source_id": "51469",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "652",
-          "calories": "370",
-          "total_fat": "17",
-          "saturated_fat": "10",
-          "trans_fat": "0.5",
-          "cholesterol": "65",
-          "sodium": "360",
-          "total_carbohydrates": "48",
-          "dietary_fiber": "0",
-          "sugars": "47",
-          "protein": "8"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "itemGroupId:100408",
-      "recordType": "beverages",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
-      "names": [
-        "Iced Coffee"
-      ],
-      "tags": [
-        "ICED_COFFEE_BEVS"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Beverages"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100408"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
-      "nutritionMatches": [
-        {
-          "source_id": "10395",
-          "categories": "Drinks",
-          "name": "Iced Coffee",
-          "serving_size": "661",
-          "calories": "200",
-          "total_fat": "4",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "15",
-          "sodium": "115",
-          "total_carbohydrates": "34",
-          "dietary_fiber": "0",
-          "sugars": "34",
-          "protein": "7"
-        },
-        {
-          "source_id": "51470",
-          "categories": "Coffee",
-          "name": "Iced Coffee",
-          "serving_size": "672",
-          "calories": "260",
-          "total_fat": "9",
-          "saturated_fat": "6",
-          "trans_fat": "0.5",
-          "cholesterol": "35",
-          "sodium": "190",
-          "total_carbohydrates": "38",
-          "dietary_fiber": "0",
-          "sugars": "34",
-          "protein": "8"
-        },
-        {
-          "source_id": "51476",
-          "categories": "Coffee",
-          "name": "Iced Coffee",
-          "serving_size": "624",
-          "calories": "110",
-          "total_fat": "4",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "15",
-          "sodium": "115",
-          "total_carbohydrates": "11",
-          "dietary_fiber": "0",
-          "sugars": "10",
-          "protein": "7"
-        }
-      ]
     },
     {
       "menuRecordId": "itemGroupId:100409",
@@ -6554,41 +5611,20 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009674",
+      "menuRecordId": "retailModifiedItemId:1002120",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
-        "S’mores Milkshake"
+        "Peppermint Chip Milkshake"
       ],
-      "tags": [
-        "SM_SMORES_MILKSHAKE"
-      ],
-      "pins": [
-        "70130"
-      ],
-      "categories": [
-        "Treats"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100020",
-        "100297"
-      ],
-      "retailModifiedItemIds": [
-        "1009674"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "555"
+        }
+      ]
     },
     {
       "menuRecordId": "itemGroupId:100439",
@@ -6806,72 +5842,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "itemGroupId:100443",
-      "recordType": "beverages",
-      "itemClass": "ITEM_GROUPING",
-      "itemTypes": [
-        "BEVERAGES_GROUP"
-      ],
-      "names": [
-        "Frosted Coffee"
-      ],
-      "tags": [
-        "FROSTED_COFFEE"
-      ],
-      "pins": [
-        "Unknown"
-      ],
-      "categories": [
-        "Treats"
-      ],
-      "origins": [
-        "categories"
-      ],
-      "itemGroupIds": [
-        "100443"
-      ],
-      "retailModifiedItemIds": [],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
-      "nutritionMatches": [
-        {
-          "source_id": "10519",
-          "categories": "Treats | Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
-        },
-        {
-          "source_id": "12414",
-          "categories": "Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
-        }
-      ]
-    },
-    {
       "menuRecordId": "itemGroupId:100444",
       "recordType": "main_menu",
       "itemClass": "ITEM_GROUPING",
@@ -6938,53 +5908,18 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1006266",
+      "menuRecordId": "itemGroupId:100398r2",
       "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "DESSERTS"
-      ],
+      "itemClass": "ITEM_GROUPING",
       "names": [
         "Chocolate Fudge Brownie"
       ],
-      "tags": [
-        "BROWNIE"
-      ],
-      "pins": [
-        "70086"
-      ],
-      "categories": [
-        "Treats"
-      ],
-      "origins": [
-        "categories",
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1006266"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
       "status": "exact_match",
-      "rule": "exact_name",
+      "rule": "unique_exact_name",
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10264",
-          "categories": "Treats",
-          "name": "Chocolate Fudge Brownie",
-          "serving_size": "85",
-          "calories": "370",
-          "total_fat": "21",
-          "saturated_fat": "8",
-          "trans_fat": "0",
-          "cholesterol": "65",
-          "sodium": "140",
-          "total_carbohydrates": "47",
-          "dietary_fiber": "2",
-          "sugars": "35",
-          "protein": "4"
+          "source_id": "10264"
         }
       ]
     },
@@ -7564,6 +6499,30 @@
       "nutritionMatches": []
     },
     {
+      "menuRecordId": "retailModifiedItemId:1007202",
+      "recordType": "sauces_modifiers",
+      "itemClass": "ITEM",
+      "names": [
+        "8oz Chick-fil-A® Sauce"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1010367",
+      "recordType": "sauces_modifiers",
+      "itemClass": "ITEM",
+      "names": [
+        "8oz Spicy Chick-fil-A® Sauce"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1007205",
       "recordType": "sauces_modifiers",
       "itemClass": "ITEM",
@@ -7696,37 +6655,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009747",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Classic Syrup"
-      ],
-      "tags": [
-        "SYRUP_WFL"
-      ],
-      "pins": [
-        "910037"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009747"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1000034",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -7756,6 +6684,22 @@
       "rule": null,
       "reason": "No exact, safely normalized, or allowlisted variant match exists.",
       "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1010366",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "names": [
+        "Spicy Chick-fil-A® Sauce"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "58560"
+        }
+      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1001323",
@@ -7854,54 +6798,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000010",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "SAUCES"
-      ],
-      "names": [
-        "Barbeque Sauce"
-      ],
-      "tags": [
-        "BBQ_INDIVIDUAL"
-      ],
-      "pins": [
-        "910007"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000010"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10570",
-          "categories": "Dipping Sauces",
-          "name": "Barbeque Sauce",
-          "serving_size": "28",
-          "calories": "45",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "200",
-          "total_carbohydrates": "11",
-          "dietary_fiber": "0",
-          "sugars": "9",
-          "protein": "0"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1000045",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -7945,54 +6841,6 @@
           "total_carbohydrates": "1",
           "dietary_fiber": "0",
           "sugars": "0",
-          "protein": "0"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1000029",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "SAUCES"
-      ],
-      "names": [
-        "Honey Mustard Sauce"
-      ],
-      "tags": [
-        "HONEY_MUSTARD_INDIVIDUAL"
-      ],
-      "pins": [
-        "910010"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000029"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10573",
-          "categories": "Dipping Sauces",
-          "name": "Honey Mustard Sauce",
-          "serving_size": "28",
-          "calories": "50",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "160",
-          "total_carbohydrates": "11",
-          "dietary_fiber": "0",
-          "sugars": "10",
           "protein": "0"
         }
       ]
@@ -8046,20 +6894,20 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1001381",
+      "menuRecordId": "retailModifiedItemId:1000010",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
       "itemTypes": [
         "SAUCES"
       ],
       "names": [
-        "Honey Roasted BBQ Sauce"
+        "Barbeque Sauce"
       ],
       "tags": [
-        "HONEY_ROASTED_BBQ"
+        "BBQ_INDIVIDUAL"
       ],
       "pins": [
-        "910015"
+        "910007"
       ],
       "categories": [],
       "origins": [
@@ -8067,7 +6915,7 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1001381"
+        "1000010"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -8076,19 +6924,67 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10577",
+          "source_id": "10570",
           "categories": "Dipping Sauces",
-          "name": "Honey Roasted BBQ Sauce",
-          "serving_size": "12",
-          "calories": "60",
-          "total_fat": "5",
-          "saturated_fat": "1",
+          "name": "Barbeque Sauce",
+          "serving_size": "28",
+          "calories": "45",
+          "total_fat": "0",
+          "saturated_fat": "0",
           "trans_fat": "0",
-          "cholesterol": "5",
-          "sodium": "75",
-          "total_carbohydrates": "3",
+          "cholesterol": "0",
+          "sodium": "200",
+          "total_carbohydrates": "11",
           "dietary_fiber": "0",
-          "sugars": "2",
+          "sugars": "9",
+          "protein": "0"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000029",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "SAUCES"
+      ],
+      "names": [
+        "Honey Mustard Sauce"
+      ],
+      "tags": [
+        "HONEY_MUSTARD_INDIVIDUAL"
+      ],
+      "pins": [
+        "910010"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000029"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10573",
+          "categories": "Dipping Sauces",
+          "name": "Honey Mustard Sauce",
+          "serving_size": "28",
+          "calories": "50",
+          "total_fat": "0",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "160",
+          "total_carbohydrates": "11",
+          "dietary_fiber": "0",
+          "sugars": "10",
           "protein": "0"
         }
       ]
@@ -8142,6 +7038,54 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1001381",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "SAUCES"
+      ],
+      "names": [
+        "Honey Roasted BBQ Sauce"
+      ],
+      "tags": [
+        "HONEY_ROASTED_BBQ"
+      ],
+      "pins": [
+        "910015"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1001381"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10577",
+          "categories": "Dipping Sauces",
+          "name": "Honey Roasted BBQ Sauce",
+          "serving_size": "12",
+          "calories": "60",
+          "total_fat": "5",
+          "saturated_fat": "1",
+          "trans_fat": "0",
+          "cholesterol": "5",
+          "sodium": "75",
+          "total_carbohydrates": "3",
+          "dietary_fiber": "0",
+          "sugars": "2",
+          "protein": "0"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1000039",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -8173,37 +7117,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000030",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "CONDIMENTS"
-      ],
-      "names": [
-        "Hot Sauce"
-      ],
-      "tags": [
-        "HOT_SAUCE"
-      ],
-      "pins": [
-        "910016"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000030"
-      ],
-      "sellable": false,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1000027",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -8226,68 +7139,6 @@
       "itemGroupIds": [],
       "retailModifiedItemIds": [
         "1000027"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1000032",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "CONDIMENTS"
-      ],
-      "names": [
-        "Grape Jam"
-      ],
-      "tags": [
-        "JELLY_GRAPE"
-      ],
-      "pins": [
-        "910014"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000032"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1000033",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "CONDIMENTS"
-      ],
-      "names": [
-        "Strawberry Jam"
-      ],
-      "tags": [
-        "JELLY_STRAWBERRY"
-      ],
-      "pins": [
-        "910020"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000033"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -8359,21 +7210,20 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000391",
-      "recordType": "ingredients",
+      "menuRecordId": "retailModifiedItemId:1000030",
+      "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
       "itemTypes": [
-        "INGREDIENTS"
+        "CONDIMENTS"
       ],
       "names": [
-        "Bacon",
-        "Extra Bacon"
+        "Hot Sauce"
       ],
       "tags": [
-        "BACON"
+        "HOT_SAUCE"
       ],
       "pins": [
-        "10081"
+        "910016"
       ],
       "categories": [],
       "origins": [
@@ -8381,7 +7231,100 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1000391"
+        "1000030"
+      ],
+      "sellable": false,
+      "dotComVisible": false,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000033",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "CONDIMENTS"
+      ],
+      "names": [
+        "Strawberry Jam"
+      ],
+      "tags": [
+        "JELLY_STRAWBERRY"
+      ],
+      "pins": [
+        "910020"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000033"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000032",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "CONDIMENTS"
+      ],
+      "names": [
+        "Grape Jam"
+      ],
+      "tags": [
+        "JELLY_GRAPE"
+      ],
+      "pins": [
+        "910014"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000032"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007280",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Buttery Biscuit"
+      ],
+      "tags": [
+        "BISCUIT_ALACARTE"
+      ],
+      "pins": [
+        "10010"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007280"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -8390,20 +7333,68 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10135",
-          "categories": "Proteins | Sandwich Toppings",
-          "name": "Bacon",
-          "serving_size": "10",
-          "calories": "50",
-          "total_fat": "3.5",
-          "saturated_fat": "1.5",
+          "source_id": "10214",
+          "categories": "Breakfast",
+          "name": "Buttery Biscuit",
+          "serving_size": "81",
+          "calories": "290",
+          "total_fat": "15",
+          "saturated_fat": "6",
           "trans_fat": "0",
-          "cholesterol": "10",
-          "sodium": "210",
-          "total_carbohydrates": "0",
-          "dietary_fiber": "0",
-          "sugars": "0",
+          "cholesterol": "0",
+          "sodium": "760",
+          "total_carbohydrates": "37",
+          "dietary_fiber": "2",
+          "sugars": "4",
           "protein": "4"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007279",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "English Muffin"
+      ],
+      "tags": [
+        "ENGLISH_MUFFIN_ALACARTE"
+      ],
+      "pins": [
+        "10090"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007279"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10215",
+          "categories": "Breakfast",
+          "name": "English Muffin",
+          "serving_size": "58",
+          "calories": "140",
+          "total_fat": "1",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "190",
+          "total_carbohydrates": "27",
+          "dietary_fiber": "1",
+          "sugars": "1",
+          "protein": "5"
         }
       ]
     },
@@ -8612,6 +7603,55 @@
       "rule": null,
       "reason": "No exact, safely normalized, or allowlisted variant match exists.",
       "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000391",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Bacon",
+        "Extra Bacon"
+      ],
+      "tags": [
+        "BACON"
+      ],
+      "pins": [
+        "10081"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000391"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10135",
+          "categories": "Proteins | Sandwich Toppings",
+          "name": "Bacon",
+          "serving_size": "10",
+          "calories": "50",
+          "total_fat": "3.5",
+          "saturated_fat": "1.5",
+          "trans_fat": "0",
+          "cholesterol": "10",
+          "sodium": "210",
+          "total_carbohydrates": "0",
+          "dietary_fiber": "0",
+          "sugars": "0",
+          "protein": "4"
+        }
+      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1000049",
@@ -9101,6 +8141,37 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1000714",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Whipped Cream"
+      ],
+      "tags": [
+        "WHIPPED_CREAM"
+      ],
+      "pins": [
+        "90087"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000714"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1000713",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
@@ -9123,37 +8194,6 @@
       "itemGroupIds": [],
       "retailModifiedItemIds": [
         "1000713"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009687",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Toasted Marshmallow Whipped Topping"
-      ],
-      "tags": [
-        "MARSHMALLOW_WHIPPED_CREAM"
-      ],
-      "pins": [
-        "90090"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009687"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -9219,37 +8259,6 @@
       "itemGroupIds": [],
       "retailModifiedItemIds": [
         "1007260"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009682",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Chocolate Shortbread & Graham Cracker Crumbles"
-      ],
-      "tags": [
-        "SMORES_GRAHAMCRACKER_FUDGECRUMBLE"
-      ],
-      "pins": [
-        "90089"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009682"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -9355,49 +8364,18 @@
       "menuRecordId": "retailModifiedItemId:1009330",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
         "Pineapple Dragonfruit Lemonade"
       ],
-      "tags": [
-        "PINE_DRAGON_LEMONADE"
-      ],
-      "pins": [
-        "20269"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100023"
-      ],
-      "retailModifiedItemIds": [
-        "1009330"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
+      "status": "ambiguous",
+      "rule": "multiple_exact_rows_identical_serving_and_nutrition",
+      "reason": "Multiple exact-name official rows share the same serving size and nutrition payload.",
       "nutritionMatches": [
         {
-          "source_id": "10095",
-          "categories": "Drinks",
-          "name": "Pineapple Dragonfruit Lemonade",
-          "serving_size": "691",
-          "calories": "290",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "15",
-          "total_carbohydrates": "72",
-          "dietary_fiber": "0",
-          "sugars": "60",
-          "protein": "0"
+          "source_id": "10095"
+        },
+        {
+          "source_id": "48925"
         }
       ]
     },
@@ -9752,68 +8730,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1007483",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "2% Milk"
-      ],
-      "tags": [
-        "2_PER_MILK_ICED_COFFEE"
-      ],
-      "pins": [
-        "90062"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007483"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009679",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Caramel Syrup"
-      ],
-      "tags": [
-        "CARAMEL_SYRUP_MOD"
-      ],
-      "pins": [
-        "90091"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009679"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1000020",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
@@ -9867,6 +8783,37 @@
       "itemGroupIds": [],
       "retailModifiedItemIds": [
         "1000401"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007483",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "2% Milk"
+      ],
+      "tags": [
+        "2_PER_MILK_ICED_COFFEE"
+      ],
+      "pins": [
+        "90062"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007483"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -9969,6 +8916,49 @@
       "nutritionMatches": []
     },
     {
+      "menuRecordId": "retailModifiedItemId:1008316",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "names": [
+        "Seasonal Peppermint Syrup"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1009679",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Caramel Syrup"
+      ],
+      "tags": [
+        "CARAMEL_SYRUP_MOD"
+      ],
+      "pins": [
+        "90091"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1009679"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1007484",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
@@ -10000,35 +8990,20 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009683",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
+      "menuRecordId": "retailModifiedItemId:1008321",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
       "names": [
-        "Toasted Marshmallow Syrup"
+        "Peppermint Iced Coffee"
       ],
-      "tags": [
-        "SMORES_TOASTEDMARSHMALLOW_SYRUP"
-      ],
-      "pins": [
-        "90088"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009683"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "36493"
+        }
+      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1009675",
@@ -10078,58 +9053,6 @@
           "total_carbohydrates": "38",
           "dietary_fiber": "0",
           "sugars": "34",
-          "protein": "8"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009677",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Mocha Iced Coffee"
-      ],
-      "tags": [
-        "MOCHA_ICED_COFFEE"
-      ],
-      "pins": [
-        "20284"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100035",
-        "100388",
-        "100404"
-      ],
-      "retailModifiedItemIds": [
-        "1009677"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "51474",
-          "categories": "Coffee",
-          "name": "Mocha Iced Coffee",
-          "serving_size": "661",
-          "calories": "200",
-          "total_fat": "4.5",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "15",
-          "sodium": "125",
-          "total_carbohydrates": "34",
-          "dietary_fiber": "1",
-          "sugars": "31",
           "protein": "8"
         }
       ]
@@ -10187,39 +9110,56 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1010293",
+      "menuRecordId": "retailModifiedItemId:1009677",
       "recordType": "beverages",
       "itemClass": "ITEM",
       "itemTypes": [
         "BEVERAGES"
       ],
       "names": [
-        "Toasted Marshmallow Iced Coffee"
+        "Mocha Iced Coffee"
       ],
       "tags": [
-        "TOASTMARSH_ICEDCOFFEE"
+        "MOCHA_ICED_COFFEE"
       ],
       "pins": [
-        "100764"
+        "20284"
       ],
       "categories": [],
       "origins": [
         "itemGroups"
       ],
       "itemGroupIds": [
-        "100040",
-        "100390",
-        "100407"
+        "100035",
+        "100388",
+        "100404"
       ],
       "retailModifiedItemIds": [
-        "1010293"
+        "1009677"
       ],
       "sellable": true,
       "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "51474",
+          "categories": "Coffee",
+          "name": "Mocha Iced Coffee",
+          "serving_size": "661",
+          "calories": "200",
+          "total_fat": "4.5",
+          "saturated_fat": "3",
+          "trans_fat": "0",
+          "cholesterol": "15",
+          "sodium": "125",
+          "total_carbohydrates": "34",
+          "dietary_fiber": "1",
+          "sugars": "31",
+          "protein": "8"
+        }
+      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1009678",
@@ -10305,6 +9245,18 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1010373",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "names": [
+        "Peppermint Cream Cold Brew"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1009676",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -10351,57 +9303,6 @@
           "total_carbohydrates": "75",
           "dietary_fiber": "0",
           "sugars": "71",
-          "protein": "9"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007075",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Mocha Cream Cold Brew"
-      ],
-      "tags": [
-        "SM_MOCHA_COLDBREW"
-      ],
-      "pins": [
-        "20249"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100044",
-        "100380"
-      ],
-      "retailModifiedItemIds": [
-        "1007075"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "51464",
-          "categories": "Coffee",
-          "name": "Mocha Cream Cold Brew",
-          "serving_size": "689",
-          "calories": "460",
-          "total_fat": "17",
-          "saturated_fat": "11",
-          "trans_fat": "0.5",
-          "cholesterol": "65",
-          "sodium": "370",
-          "total_carbohydrates": "71",
-          "dietary_fiber": "1",
-          "sugars": "68",
           "protein": "9"
         }
       ]
@@ -10459,102 +9360,69 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1010294",
+      "menuRecordId": "retailModifiedItemId:1007075",
       "recordType": "beverages",
       "itemClass": "ITEM",
       "itemTypes": [
         "BEVERAGES"
       ],
       "names": [
-        "Toasted Marshmallow Cream Cold Brew"
+        "Mocha Cream Cold Brew"
       ],
       "tags": [
-        "TOASTMARSH_COLDBREW"
+        "SM_MOCHA_COLDBREW"
       ],
       "pins": [
-        "100767"
+        "20249"
       ],
       "categories": [],
       "origins": [
         "itemGroups"
       ],
       "itemGroupIds": [
-        "100046"
+        "100044",
+        "100380"
       ],
       "retailModifiedItemIds": [
-        "1010294"
+        "1007075"
       ],
       "sellable": true,
       "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "51464",
+          "categories": "Coffee",
+          "name": "Mocha Cream Cold Brew",
+          "serving_size": "689",
+          "calories": "460",
+          "total_fat": "17",
+          "saturated_fat": "11",
+          "trans_fat": "0.5",
+          "cholesterol": "65",
+          "sodium": "370",
+          "total_carbohydrates": "71",
+          "dietary_fiber": "1",
+          "sugars": "68",
+          "protein": "9"
+        }
+      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1009781",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
         "Cream Cold Brew"
       ],
-      "tags": [
-        "CREAM_COLD_BREW"
-      ],
-      "pins": [
-        "20286"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100047",
-        "100384"
-      ],
-      "retailModifiedItemIds": [
-        "1009781"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "51458",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "700",
-          "calories": "520",
-          "total_fat": "22",
-          "saturated_fat": "14",
-          "trans_fat": "1",
-          "cholesterol": "80",
-          "sodium": "440",
-          "total_carbohydrates": "75",
-          "dietary_fiber": "0",
-          "sugars": "71",
-          "protein": "9"
-        },
-        {
-          "source_id": "51469",
-          "categories": "Coffee",
-          "name": "Cream Cold Brew",
-          "serving_size": "652",
-          "calories": "370",
-          "total_fat": "17",
-          "saturated_fat": "10",
-          "trans_fat": "0.5",
-          "cholesterol": "65",
-          "sodium": "360",
-          "total_carbohydrates": "48",
-          "dietary_fiber": "0",
-          "sugars": "47",
-          "protein": "8"
+          "source_id": "51469"
         }
       ]
     },
@@ -11282,6 +10150,37 @@
       "nutritionMatches": []
     },
     {
+      "menuRecordId": "retailModifiedItemId:1009389",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "BEVERAGES"
+      ],
+      "names": [
+        "Coca-Cola® Cherry Float"
+      ],
+      "tags": [
+        "FLOAT_CHERRYCOKE"
+      ],
+      "pins": [
+        "70340"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1009389"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1009387",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -11344,20 +10243,20 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009389",
+      "menuRecordId": "retailModifiedItemId:1009378",
       "recordType": "beverages",
       "itemClass": "ITEM",
       "itemTypes": [
         "BEVERAGES"
       ],
       "names": [
-        "Coca-Cola® Cherry Float"
+        "Barq’s® Root Beer Float"
       ],
       "tags": [
-        "FLOAT_CHERRYCOKE"
+        "FLOAT_ROOTBEER"
       ],
       "pins": [
-        "70340"
+        "70347"
       ],
       "categories": [],
       "origins": [
@@ -11365,38 +10264,7 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1009389"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1009391",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Sprite Float®"
-      ],
-      "tags": [
-        "FLOAT_SPRITE"
-      ],
-      "pins": [
-        "70342"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009391"
+        "1009378"
       ],
       "sellable": true,
       "dotComVisible": true,
@@ -11485,37 +10353,6 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1009378",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Barq’s® Root Beer Float"
-      ],
-      "tags": [
-        "FLOAT_ROOTBEER"
-      ],
-      "pins": [
-        "70347"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1009378"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1009393",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -11538,6 +10375,37 @@
       "itemGroupIds": [],
       "retailModifiedItemIds": [
         "1009393"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1009391",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "BEVERAGES"
+      ],
+      "names": [
+        "Sprite Float®"
+      ],
+      "tags": [
+        "FLOAT_SPRITE"
+      ],
+      "pins": [
+        "70342"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1009391"
       ],
       "sellable": true,
       "dotComVisible": true,
@@ -13969,68 +12837,18 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1005767",
+      "menuRecordId": "retailModifiedItemId:1008319",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
-        "Frosted Coffee"
+        "Peppermint Chip Frosted Coffee"
       ],
-      "tags": [
-        "SM_FROSTED_COFFEE"
-      ],
-      "pins": [
-        "70059"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100084"
-      ],
-      "retailModifiedItemIds": [
-        "1005767"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "ambiguous",
-      "rule": null,
-      "reason": "An exact menu name maps to multiple nutrition source rows.",
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10519",
-          "categories": "Treats | Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
-        },
-        {
-          "source_id": "12414",
-          "categories": "Coffee",
-          "name": "Frosted Coffee",
-          "serving_size": "374",
-          "calories": "260",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "45",
-          "dietary_fiber": "0",
-          "sugars": "44",
-          "protein": "7"
+          "source_id": "36491"
         }
       ]
     },
@@ -14078,6 +12896,56 @@
           "cholesterol": "40",
           "sodium": "190",
           "total_carbohydrates": "63",
+          "dietary_fiber": "0",
+          "sugars": "60",
+          "protein": "7"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1010015",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "BEVERAGES"
+      ],
+      "names": [
+        "Vanilla Frosted Coffee"
+      ],
+      "tags": [
+        "VANILLA_FROSTED_COFFEE"
+      ],
+      "pins": [
+        "100487"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100084"
+      ],
+      "retailModifiedItemIds": [
+        "1010015"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "51481",
+          "categories": "Treats | Coffee",
+          "name": "Vanilla Frosted Coffee",
+          "serving_size": "400",
+          "calories": "330",
+          "total_fat": "7",
+          "saturated_fat": "4.5",
+          "trans_fat": "0",
+          "cholesterol": "25",
+          "sodium": "140",
+          "total_carbohydrates": "62",
           "dietary_fiber": "0",
           "sugars": "60",
           "protein": "7"
@@ -14135,52 +13003,34 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1010015",
+      "menuRecordId": "retailModifiedItemId:1005767",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
-        "Vanilla Frosted Coffee"
+        "Frosted Coffee"
       ],
-      "tags": [
-        "VANILLA_FROSTED_COFFEE"
-      ],
-      "pins": [
-        "100487"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100084"
-      ],
-      "retailModifiedItemIds": [
-        "1010015"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
       "status": "exact_match",
-      "rule": "exact_name",
+      "rule": "unique_exact_name",
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "51481",
-          "categories": "Treats | Coffee",
-          "name": "Vanilla Frosted Coffee",
-          "serving_size": "400",
-          "calories": "330",
-          "total_fat": "7",
-          "saturated_fat": "4.5",
-          "trans_fat": "0",
-          "cholesterol": "25",
-          "sodium": "140",
-          "total_carbohydrates": "62",
-          "dietary_fiber": "0",
-          "sugars": "60",
-          "protein": "7"
+          "source_id": "10519"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1008320",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "names": [
+        "Peppermint Hot Coffee"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "36495"
         }
       ]
     },
@@ -14188,81 +13038,12 @@
       "menuRecordId": "retailModifiedItemId:1004713",
       "recordType": "beverages",
       "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
       "names": [
         "Hot Coffee"
       ],
-      "tags": [
-        "SM_COFFEE"
-      ],
-      "pins": [
-        "20090"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100089"
-      ],
-      "retailModifiedItemIds": [
-        "1004713"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10427",
-          "categories": "Coffee",
-          "name": "Hot Coffee",
-          "serving_size": "340",
-          "calories": "0",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "10",
-          "total_carbohydrates": "0",
-          "dietary_fiber": "0",
-          "sugars": "0",
-          "protein": "0"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1000714",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Whipped Cream"
-      ],
-      "tags": [
-        "WHIPPED_CREAM"
-      ],
-      "pins": [
-        "90087"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000714"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
       "status": "no_match",
       "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
       "nutritionMatches": []
     },
     {
@@ -14358,102 +13139,6 @@
           "dietary_fiber": "0",
           "sugars": "8",
           "protein": "0"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007280",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Buttery Biscuit"
-      ],
-      "tags": [
-        "BISCUIT_ALACARTE"
-      ],
-      "pins": [
-        "10010"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007280"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10214",
-          "categories": "Breakfast",
-          "name": "Buttery Biscuit",
-          "serving_size": "81",
-          "calories": "290",
-          "total_fat": "15",
-          "saturated_fat": "6",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "760",
-          "total_carbohydrates": "37",
-          "dietary_fiber": "2",
-          "sugars": "4",
-          "protein": "4"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007279",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "English Muffin"
-      ],
-      "tags": [
-        "ENGLISH_MUFFIN_ALACARTE"
-      ],
-      "pins": [
-        "10090"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007279"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10215",
-          "categories": "Breakfast",
-          "name": "English Muffin",
-          "serving_size": "58",
-          "calories": "140",
-          "total_fat": "1",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "190",
-          "total_carbohydrates": "27",
-          "dietary_fiber": "1",
-          "sugars": "1",
-          "protein": "5"
         }
       ]
     },
@@ -15821,56 +14506,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1005315",
-      "recordType": "sides",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "SIDES"
-      ],
-      "names": [
-        "Berry Parfait w/ Cookie Crumbs"
-      ],
-      "tags": [
-        "YOGURT_GREEK_PARFAIT_COOKIE"
-      ],
-      "pins": [
-        "30065"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100014"
-      ],
-      "retailModifiedItemIds": [
-        "1005315"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10202",
-          "categories": "Breakfast | Sides",
-          "name": "Berry Parfait w/ Cookie Crumbs",
-          "serving_size": "195",
-          "calories": "240",
-          "total_fat": "8",
-          "saturated_fat": "3.5",
-          "trans_fat": "0",
-          "cholesterol": "20",
-          "sodium": "85",
-          "total_carbohydrates": "31",
-          "dietary_fiber": "1",
-          "sugars": "25",
-          "protein": "12"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1005316",
       "recordType": "sides",
       "itemClass": "ITEM",
@@ -15917,6 +14552,56 @@
           "dietary_fiber": "1",
           "sugars": "26",
           "protein": "13"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1005315",
+      "recordType": "sides",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "SIDES"
+      ],
+      "names": [
+        "Berry Parfait w/ Cookie Crumbs"
+      ],
+      "tags": [
+        "YOGURT_GREEK_PARFAIT_COOKIE"
+      ],
+      "pins": [
+        "30065"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100014"
+      ],
+      "retailModifiedItemIds": [
+        "1005315"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10202",
+          "categories": "Breakfast | Sides",
+          "name": "Berry Parfait w/ Cookie Crumbs",
+          "serving_size": "195",
+          "calories": "240",
+          "total_fat": "8",
+          "saturated_fat": "3.5",
+          "trans_fat": "0",
+          "cholesterol": "20",
+          "sodium": "85",
+          "total_carbohydrates": "31",
+          "dietary_fiber": "1",
+          "sugars": "25",
+          "protein": "12"
         }
       ]
     },
@@ -16319,6 +15004,22 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1007829",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "names": [
+        "4 ct Mini Yeast Rolls"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10216"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1000005",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
@@ -16365,6 +15066,229 @@
           "protein": "0"
         }
       ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007242",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Buttery White Bun"
+      ],
+      "tags": [
+        "WHITE_BUN_ALACARTE"
+      ],
+      "pins": [
+        "60026"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007242"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10592",
+          "categories": "Buns",
+          "name": "Buttery White Bun",
+          "serving_size": "60",
+          "calories": "180",
+          "total_fat": "6",
+          "saturated_fat": "1",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "240",
+          "total_carbohydrates": "29",
+          "dietary_fiber": "1",
+          "sugars": "4",
+          "protein": "5"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007843",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "White Bun (Unbuttered)"
+      ],
+      "tags": [
+        "WHITE_BUN_UNBUTTERED"
+      ],
+      "pins": [
+        "60043"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007843"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10281",
+          "categories": "Buns",
+          "name": "White Bun (Unbuttered)",
+          "serving_size": "54",
+          "calories": "150",
+          "total_fat": "1",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "240",
+          "total_carbohydrates": "28",
+          "dietary_fiber": "1",
+          "sugars": "4",
+          "protein": "5"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007243",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Multigrain Brioche Bun"
+      ],
+      "tags": [
+        "MULTIGRAIN_BRIOCHE_ALACARTE"
+      ],
+      "pins": [
+        "60042"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007243"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10593",
+          "categories": "Buns",
+          "name": "Multigrain Brioche Bun",
+          "serving_size": "71",
+          "calories": "210",
+          "total_fat": "4.5",
+          "saturated_fat": "1",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "310",
+          "total_carbohydrates": "38",
+          "dietary_fiber": "3",
+          "sugars": "7",
+          "protein": "7"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007244",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Gluten Free Bun"
+      ],
+      "tags": [
+        "GLUTEN_FREE_BUN_ALACARTE"
+      ],
+      "pins": [
+        "60039"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007244"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10591",
+          "categories": "Buns",
+          "name": "Gluten Free Bun",
+          "serving_size": "79",
+          "calories": "180",
+          "total_fat": "3.5",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "400",
+          "total_carbohydrates": "37",
+          "dietary_fiber": "2",
+          "sugars": "7",
+          "protein": "3"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007822",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Wrapped in Lettuce"
+      ],
+      "tags": [
+        "WRAPPED_IN_LETTUCE"
+      ],
+      "pins": [
+        "60048"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007822"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1000058",
@@ -16631,6 +15555,78 @@
           "protein": "1"
         }
       ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000435",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "CONDIMENTS"
+      ],
+      "names": [
+        "Seasoned Tortilla Strips"
+      ],
+      "tags": [
+        "TORTILLA_STRIPS"
+      ],
+      "pins": [
+        "90054"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000435"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10231",
+          "categories": "Salad Toppings",
+          "name": "Seasoned Tortilla Strips",
+          "serving_size": "14",
+          "calories": "70",
+          "total_fat": "4",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "55",
+          "total_carbohydrates": "8",
+          "dietary_fiber": "1",
+          "sugars": "0",
+          "protein": "1"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1003845",
+      "recordType": "sides",
+      "itemClass": "ITEM",
+      "names": [
+        "Cup of Chicken Tortilla Soup"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1003846",
+      "recordType": "sides",
+      "itemClass": "ITEM",
+      "names": [
+        "Bowl of Chicken Tortilla Soup"
+      ],
+      "status": "no_match",
+      "rule": null,
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
+      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1000166",
@@ -17212,20 +16208,20 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000028",
+      "menuRecordId": "retailModifiedItemId:1004249",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
       "itemTypes": [
         "DRESSINGS"
       ],
       "names": [
-        "Fat-Free Honey Mustard Dressing"
+        "Zesty Apple Cider Vinaigrette Dressing"
       ],
       "tags": [
-        "HONEY_MUSTARD_FAT_FREE"
+        "VINAIGRETTE_APPLE_CIDER"
       ],
       "pins": [
-        "910003"
+        "910000"
       ],
       "categories": [],
       "origins": [
@@ -17233,7 +16229,7 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1000028"
+        "1004249"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -17242,19 +16238,19 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10580",
+          "source_id": "10584",
           "categories": "Dressings",
-          "name": "Fat-Free Honey Mustard Dressing",
-          "serving_size": "57",
-          "calories": "90",
-          "total_fat": "0",
-          "saturated_fat": "0",
+          "name": "Zesty Apple Cider Vinaigrette Dressing",
+          "serving_size": "56",
+          "calories": "230",
+          "total_fat": "19",
+          "saturated_fat": "3",
           "trans_fat": "0",
           "cholesterol": "0",
-          "sodium": "330",
-          "total_carbohydrates": "22",
-          "dietary_fiber": "1",
-          "sugars": "18",
+          "sodium": "450",
+          "total_carbohydrates": "16",
+          "dietary_fiber": "0",
+          "sugars": "14",
           "protein": "0"
         }
       ]
@@ -17308,54 +16304,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1004249",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "DRESSINGS"
-      ],
-      "names": [
-        "Zesty Apple Cider Vinaigrette Dressing"
-      ],
-      "tags": [
-        "VINAIGRETTE_APPLE_CIDER"
-      ],
-      "pins": [
-        "910000"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1004249"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10584",
-          "categories": "Dressings",
-          "name": "Zesty Apple Cider Vinaigrette Dressing",
-          "serving_size": "56",
-          "calories": "230",
-          "total_fat": "19",
-          "saturated_fat": "3",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "450",
-          "total_carbohydrates": "16",
-          "dietary_fiber": "0",
-          "sugars": "14",
-          "protein": "0"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1005543",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -17400,6 +16348,54 @@
           "dietary_fiber": "0",
           "sugars": "1",
           "protein": "1"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1000028",
+      "recordType": "sauces_modifiers",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "DRESSINGS"
+      ],
+      "names": [
+        "Fat-Free Honey Mustard Dressing"
+      ],
+      "tags": [
+        "HONEY_MUSTARD_FAT_FREE"
+      ],
+      "pins": [
+        "910003"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1000028"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10580",
+          "categories": "Dressings",
+          "name": "Fat-Free Honey Mustard Dressing",
+          "serving_size": "57",
+          "calories": "90",
+          "total_fat": "0",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "330",
+          "total_carbohydrates": "22",
+          "dietary_fiber": "1",
+          "sugars": "18",
+          "protein": "0"
         }
       ]
     },
@@ -17498,229 +16494,6 @@
           "protein": "1"
         }
       ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007242",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Buttery White Bun"
-      ],
-      "tags": [
-        "WHITE_BUN_ALACARTE"
-      ],
-      "pins": [
-        "60026"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007242"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10592",
-          "categories": "Buns",
-          "name": "Buttery White Bun",
-          "serving_size": "60",
-          "calories": "180",
-          "total_fat": "6",
-          "saturated_fat": "1",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "240",
-          "total_carbohydrates": "29",
-          "dietary_fiber": "1",
-          "sugars": "4",
-          "protein": "5"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007843",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "White Bun (Unbuttered)"
-      ],
-      "tags": [
-        "WHITE_BUN_UNBUTTERED"
-      ],
-      "pins": [
-        "60043"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007843"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10281",
-          "categories": "Buns",
-          "name": "White Bun (Unbuttered)",
-          "serving_size": "54",
-          "calories": "150",
-          "total_fat": "1",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "240",
-          "total_carbohydrates": "28",
-          "dietary_fiber": "1",
-          "sugars": "4",
-          "protein": "5"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007243",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Multigrain Brioche Bun"
-      ],
-      "tags": [
-        "MULTIGRAIN_BRIOCHE_ALACARTE"
-      ],
-      "pins": [
-        "60042"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007243"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10593",
-          "categories": "Buns",
-          "name": "Multigrain Brioche Bun",
-          "serving_size": "71",
-          "calories": "210",
-          "total_fat": "4.5",
-          "saturated_fat": "1",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "310",
-          "total_carbohydrates": "38",
-          "dietary_fiber": "3",
-          "sugars": "7",
-          "protein": "7"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007244",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Gluten Free Bun"
-      ],
-      "tags": [
-        "GLUTEN_FREE_BUN_ALACARTE"
-      ],
-      "pins": [
-        "60039"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007244"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10591",
-          "categories": "Buns",
-          "name": "Gluten Free Bun",
-          "serving_size": "79",
-          "calories": "180",
-          "total_fat": "3.5",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "400",
-          "total_carbohydrates": "37",
-          "dietary_fiber": "2",
-          "sugars": "7",
-          "protein": "3"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007822",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Wrapped in Lettuce"
-      ],
-      "tags": [
-        "WRAPPED_IN_LETTUCE"
-      ],
-      "pins": [
-        "60048"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007822"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1003016",
@@ -18934,6 +17707,22 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1008619",
+      "recordType": "sides",
+      "itemClass": "ITEM",
+      "names": [
+        "Chick-fil-A® Sauce Flavored Waffle Potato Chips"
+      ],
+      "status": "exact_match",
+      "rule": "unique_exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "32963"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1000343",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -19875,34 +18664,15 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000353",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "MISC"
-      ],
+      "menuRecordId": "retailModifiedItemId:1008317",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
       "names": [
-        "Prize (3 & under) - While supplies last"
+        "Peppermint Bark Chips"
       ],
-      "tags": [
-        "SURPRISE_3UNDER"
-      ],
-      "pins": [
-        "40008"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000353"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
       "status": "no_match",
       "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "reason": "No unique exact, safe normalized, or source-ID-verified match exists.",
       "nutritionMatches": []
     },
     {
@@ -20169,37 +18939,6 @@
           "protein": "20"
         }
       ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007257",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Jalapeños"
-      ],
-      "tags": [
-        "JALAPENOS"
-      ],
-      "pins": [
-        "90032"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007257"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1000239",
@@ -20688,54 +19427,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1007394",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)"
-      ],
-      "tags": [
-        "GALLON_SWTTEA_DIETLEM"
-      ],
-      "pins": [
-        "120062"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1007394"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10449",
-          "categories": "Drinks | Catering Drinks",
-          "name": "Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
-          "serving_size": "340",
-          "calories": "90",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "0",
-          "total_carbohydrates": "23",
-          "dietary_fiber": "0",
-          "sugars": "21",
-          "protein": "0"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1007396",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -20784,6 +19475,54 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1007394",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "BEVERAGES"
+      ],
+      "names": [
+        "Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)"
+      ],
+      "tags": [
+        "GALLON_SWTTEA_DIETLEM"
+      ],
+      "pins": [
+        "120062"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1007394"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10449",
+          "categories": "Drinks | Catering Drinks",
+          "name": "Gallon Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+          "serving_size": "340",
+          "calories": "90",
+          "total_fat": "0",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "0",
+          "total_carbohydrates": "23",
+          "dietary_fiber": "0",
+          "sugars": "21",
+          "protein": "0"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1007397",
       "recordType": "beverages",
       "itemClass": "ITEM",
@@ -20827,54 +19566,6 @@
           "total_carbohydrates": "6",
           "dietary_fiber": "0",
           "sugars": "4",
-          "protein": "0"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1001322",
-      "recordType": "beverages",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "BEVERAGES"
-      ],
-      "names": [
-        "Bag of Ice"
-      ],
-      "tags": [
-        "ICE_BAG_5_LB"
-      ],
-      "pins": [
-        "50049"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1001322"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10452",
-          "categories": "Drinks | Catering Drinks",
-          "name": "Bag of Ice",
-          "serving_size": "28",
-          "calories": "0",
-          "total_fat": "0",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "0",
-          "total_carbohydrates": "0",
-          "dietary_fiber": "0",
-          "sugars": "0",
           "protein": "0"
         }
       ]
@@ -21264,6 +19955,54 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1001322",
+      "recordType": "beverages",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "BEVERAGES"
+      ],
+      "names": [
+        "Bag of Ice"
+      ],
+      "tags": [
+        "ICE_BAG_5_LB"
+      ],
+      "pins": [
+        "50049"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1001322"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10452",
+          "categories": "Drinks | Catering Drinks",
+          "name": "Bag of Ice",
+          "serving_size": "28",
+          "calories": "0",
+          "total_fat": "0",
+          "saturated_fat": "0",
+          "trans_fat": "0",
+          "cholesterol": "0",
+          "sodium": "0",
+          "total_carbohydrates": "0",
+          "dietary_fiber": "0",
+          "sugars": "0",
+          "protein": "0"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1004056",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -21376,6 +20115,57 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1006266",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "DESSERTS"
+      ],
+      "names": [
+        "Chocolate Fudge Brownie"
+      ],
+      "tags": [
+        "BROWNIE"
+      ],
+      "pins": [
+        "70086"
+      ],
+      "categories": [
+        "Treats"
+      ],
+      "origins": [
+        "categories",
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1006266"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10264",
+          "categories": "Treats",
+          "name": "Chocolate Fudge Brownie",
+          "serving_size": "85",
+          "calories": "370",
+          "total_fat": "21",
+          "saturated_fat": "8",
+          "trans_fat": "0",
+          "cholesterol": "65",
+          "sodium": "140",
+          "total_carbohydrates": "47",
+          "dietary_fiber": "2",
+          "sugars": "35",
+          "protein": "4"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1008149",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
@@ -21422,37 +20212,6 @@
           "protein": "27"
         }
       ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1008150",
-      "recordType": "ingredients",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "INGREDIENTS"
-      ],
-      "names": [
-        "Extra Spicy Grilled Filet (Cold)"
-      ],
-      "tags": [
-        "SALAD_TOPPING_SPICY_GRILLED_FILET"
-      ],
-      "pins": [
-        "80023"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1008150"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1008151",
@@ -21503,20 +20262,20 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1008152",
+      "menuRecordId": "retailModifiedItemId:1008156",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
       "itemTypes": [
         "INGREDIENTS"
       ],
       "names": [
-        "Extra Chick-fil-A Chick-n-Strips®"
+        "Extra Grilled Filet (Warm)"
       ],
       "tags": [
-        "SALAD_TOPPING_EXTRA_STRIPS"
+        "SALAD_TOPPING_GRILLED_FILLET_WARM"
       ],
       "pins": [
-        "80025"
+        "80019"
       ],
       "categories": [],
       "origins": [
@@ -21524,7 +20283,7 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1008152"
+        "1008156"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -21533,20 +20292,20 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "613",
-          "categories": "Entrées",
-          "name": "Chick-fil-A Chick-n-Strips®",
-          "serving_size": "136",
-          "calories": "310",
-          "total_fat": "14",
-          "saturated_fat": "2.5",
+          "source_id": "10610",
+          "categories": "Proteins",
+          "name": "Grilled Filet",
+          "serving_size": "84",
+          "calories": "110",
+          "total_fat": "2",
+          "saturated_fat": "0",
           "trans_fat": "0",
-          "cholesterol": "75",
-          "sodium": "870",
-          "total_carbohydrates": "16",
+          "cholesterol": "70",
+          "sodium": "370",
+          "total_carbohydrates": "1",
           "dietary_fiber": "0",
-          "sugars": "2",
-          "protein": "29"
+          "sugars": "1",
+          "protein": "21"
         }
       ]
     },
@@ -21597,6 +20356,37 @@
           "protein": "21"
         }
       ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1008150",
+      "recordType": "ingredients",
+      "itemClass": "MODIFIER",
+      "itemTypes": [
+        "INGREDIENTS"
+      ],
+      "names": [
+        "Extra Spicy Grilled Filet (Cold)"
+      ],
+      "tags": [
+        "SALAD_TOPPING_SPICY_GRILLED_FILET"
+      ],
+      "pins": [
+        "80023"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [],
+      "retailModifiedItemIds": [
+        "1008150"
+      ],
+      "sellable": false,
+      "dotComVisible": true,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
     },
     {
       "menuRecordId": "retailModifiedItemId:1008154",
@@ -21695,20 +20485,20 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1008156",
+      "menuRecordId": "retailModifiedItemId:1008152",
       "recordType": "ingredients",
       "itemClass": "MODIFIER",
       "itemTypes": [
         "INGREDIENTS"
       ],
       "names": [
-        "Extra Grilled Filet (Warm)"
+        "Extra Chick-fil-A Chick-n-Strips®"
       ],
       "tags": [
-        "SALAD_TOPPING_GRILLED_FILLET_WARM"
+        "SALAD_TOPPING_EXTRA_STRIPS"
       ],
       "pins": [
-        "80019"
+        "80025"
       ],
       "categories": [],
       "origins": [
@@ -21716,7 +20506,7 @@
       ],
       "itemGroupIds": [],
       "retailModifiedItemIds": [
-        "1008156"
+        "1008152"
       ],
       "sellable": false,
       "dotComVisible": true,
@@ -21725,20 +20515,20 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10610",
-          "categories": "Proteins",
-          "name": "Grilled Filet",
-          "serving_size": "84",
-          "calories": "110",
-          "total_fat": "2",
-          "saturated_fat": "0",
+          "source_id": "613",
+          "categories": "Entrées",
+          "name": "Chick-fil-A Chick-n-Strips®",
+          "serving_size": "136",
+          "calories": "310",
+          "total_fat": "14",
+          "saturated_fat": "2.5",
           "trans_fat": "0",
-          "cholesterol": "70",
-          "sodium": "370",
-          "total_carbohydrates": "1",
+          "cholesterol": "75",
+          "sodium": "870",
+          "total_carbohydrates": "16",
           "dietary_fiber": "0",
-          "sugars": "1",
-          "protein": "21"
+          "sugars": "2",
+          "protein": "29"
         }
       ]
     },
@@ -21793,56 +20583,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1005540",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Cobb Salad w/ Spicy Grilled Filet (Cold)"
-      ],
-      "tags": [
-        "COBB_SPCYGRILL"
-      ],
-      "pins": [
-        "150065"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100452"
-      ],
-      "retailModifiedItemIds": [
-        "1005540"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10460",
-          "categories": "Salads",
-          "name": "Cobb Salad w/ Spicy Grilled Filet (Cold)",
-          "serving_size": "369",
-          "calories": "600",
-          "total_fat": "45",
-          "saturated_fat": "10",
-          "trans_fat": "0",
-          "cholesterol": "205",
-          "sodium": "1610",
-          "total_carbohydrates": "16",
-          "dietary_fiber": "5",
-          "sugars": "8",
-          "protein": "33"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1004655",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -21893,30 +20633,30 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1004268",
+      "menuRecordId": "retailModifiedItemId:1007235",
       "recordType": "main_menu",
       "itemClass": "ITEM",
       "itemTypes": [
         "ENTREES"
       ],
       "names": [
-        "Cobb Salad w/ Chick-fil-A Chick-n-Strips®"
+        "Cobb Salad w/ Grilled Filet (Warm)"
       ],
       "tags": [
-        "COBB_STRIPS"
+        "SALAD_COBB_GRLFILET_WARM"
       ],
       "pins": [
-        "150029"
+        "150105"
       ],
       "categories": [],
       "origins": [
         "itemGroups"
       ],
       "itemGroupIds": [
-        "100456"
+        "100464"
       ],
       "retailModifiedItemIds": [
-        "1004268"
+        "1007235"
       ],
       "sellable": true,
       "dotComVisible": true,
@@ -21925,20 +20665,20 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10467",
+          "source_id": "10473",
           "categories": "Salads",
-          "name": "Cobb Salad w/ Chick-fil-A Chick-n-Strips®",
-          "serving_size": "420",
-          "calories": "810",
-          "total_fat": "56",
-          "saturated_fat": "12",
+          "name": "Cobb Salad w/ Grilled Filet (Warm)",
+          "serving_size": "368",
+          "calories": "600",
+          "total_fat": "44",
+          "saturated_fat": "10",
           "trans_fat": "0",
-          "cholesterol": "215",
-          "sodium": "1750",
-          "total_carbohydrates": "31",
+          "cholesterol": "210",
+          "sodium": "1260",
+          "total_carbohydrates": "16",
           "dietary_fiber": "5",
-          "sugars": "9",
-          "protein": "43"
+          "sugars": "8",
+          "protein": "35"
         }
       ]
     },
@@ -21989,6 +20729,56 @@
           "dietary_fiber": "5",
           "sugars": "8",
           "protein": "35"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1005540",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Cobb Salad w/ Spicy Grilled Filet (Cold)"
+      ],
+      "tags": [
+        "COBB_SPCYGRILL"
+      ],
+      "pins": [
+        "150065"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100452"
+      ],
+      "retailModifiedItemIds": [
+        "1005540"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10460",
+          "categories": "Salads",
+          "name": "Cobb Salad w/ Spicy Grilled Filet (Cold)",
+          "serving_size": "369",
+          "calories": "600",
+          "total_fat": "45",
+          "saturated_fat": "10",
+          "trans_fat": "0",
+          "cholesterol": "205",
+          "sodium": "1610",
+          "total_carbohydrates": "16",
+          "dietary_fiber": "5",
+          "sugars": "8",
+          "protein": "33"
         }
       ]
     },
@@ -22059,30 +20849,30 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1007235",
+      "menuRecordId": "retailModifiedItemId:1004268",
       "recordType": "main_menu",
       "itemClass": "ITEM",
       "itemTypes": [
         "ENTREES"
       ],
       "names": [
-        "Cobb Salad w/ Grilled Filet (Warm)"
+        "Cobb Salad w/ Chick-fil-A Chick-n-Strips®"
       ],
       "tags": [
-        "SALAD_COBB_GRLFILET_WARM"
+        "COBB_STRIPS"
       ],
       "pins": [
-        "150105"
+        "150029"
       ],
       "categories": [],
       "origins": [
         "itemGroups"
       ],
       "itemGroupIds": [
-        "100464"
+        "100456"
       ],
       "retailModifiedItemIds": [
-        "1007235"
+        "1004268"
       ],
       "sellable": true,
       "dotComVisible": true,
@@ -22091,20 +20881,20 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10473",
+          "source_id": "10467",
           "categories": "Salads",
-          "name": "Cobb Salad w/ Grilled Filet (Warm)",
-          "serving_size": "368",
-          "calories": "600",
-          "total_fat": "44",
-          "saturated_fat": "10",
+          "name": "Cobb Salad w/ Chick-fil-A Chick-n-Strips®",
+          "serving_size": "420",
+          "calories": "810",
+          "total_fat": "56",
+          "saturated_fat": "12",
           "trans_fat": "0",
-          "cholesterol": "210",
-          "sodium": "1260",
-          "total_carbohydrates": "16",
+          "cholesterol": "215",
+          "sodium": "1750",
+          "total_carbohydrates": "31",
           "dietary_fiber": "5",
-          "sugars": "8",
-          "protein": "35"
+          "sugars": "9",
+          "protein": "43"
         }
       ]
     },
@@ -22159,54 +20949,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1000435",
-      "recordType": "sauces_modifiers",
-      "itemClass": "MODIFIER",
-      "itemTypes": [
-        "CONDIMENTS"
-      ],
-      "names": [
-        "Seasoned Tortilla Strips"
-      ],
-      "tags": [
-        "TORTILLA_STRIPS"
-      ],
-      "pins": [
-        "90054"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [],
-      "retailModifiedItemIds": [
-        "1000435"
-      ],
-      "sellable": false,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10231",
-          "categories": "Salad Toppings",
-          "name": "Seasoned Tortilla Strips",
-          "serving_size": "14",
-          "calories": "70",
-          "total_fat": "4",
-          "saturated_fat": "0",
-          "trans_fat": "0",
-          "cholesterol": "0",
-          "sodium": "55",
-          "total_carbohydrates": "8",
-          "dietary_fiber": "1",
-          "sugars": "0",
-          "protein": "1"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1005544",
       "recordType": "sauces_modifiers",
       "itemClass": "MODIFIER",
@@ -22251,56 +20993,6 @@
           "dietary_fiber": "1",
           "sugars": "0",
           "protein": "4"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1005539",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)"
-      ],
-      "tags": [
-        "SPICY_SOUTHWEST_SALAD_SGF"
-      ],
-      "pins": [
-        "150064"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100470"
-      ],
-      "retailModifiedItemIds": [
-        "1005539"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10480",
-          "categories": "Salads",
-          "name": "Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)",
-          "serving_size": "424",
-          "calories": "680",
-          "total_fat": "49",
-          "saturated_fat": "10",
-          "trans_fat": "0",
-          "cholesterol": "100",
-          "sodium": "1570",
-          "total_carbohydrates": "27",
-          "dietary_fiber": "7",
-          "sugars": "7",
-          "protein": "33"
         }
       ]
     },
@@ -22351,6 +21043,172 @@
           "dietary_fiber": "7",
           "sugars": "7",
           "protein": "35"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007236",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Spicy Southwest Salad w/ Grilled Filet (Warm)"
+      ],
+      "tags": [
+        "SALAD_SSW_GRLFILET_WARM"
+      ],
+      "pins": [
+        "150107"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100477"
+      ],
+      "retailModifiedItemIds": [
+        "1007236"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10492",
+          "categories": "Salads",
+          "name": "Spicy Southwest Salad w/ Grilled Filet (Warm)",
+          "serving_size": "423",
+          "calories": "680",
+          "total_fat": "48",
+          "saturated_fat": "9.5",
+          "trans_fat": "0",
+          "cholesterol": "110",
+          "sodium": "1220",
+          "total_carbohydrates": "26",
+          "dietary_fiber": "7",
+          "sugars": "7",
+          "protein": "35"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1005533",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Spicy Southwest Salad w/ Chick-fil-A® Filet"
+      ],
+      "tags": [
+        "SALAD_CFA_FILET_SPCYSW"
+      ],
+      "pins": [
+        "150058"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100475"
+      ],
+      "retailModifiedItemIds": [
+        "1005533"
+      ],
+      "sellable": true,
+      "dotComVisible": false,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1005538",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Spicy Southwest Salad w/ Spicy Filet"
+      ],
+      "tags": [
+        "SALAD_SPCY_FILET_SPCYSW"
+      ],
+      "pins": [
+        "150063"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100476"
+      ],
+      "retailModifiedItemIds": [
+        "1005538"
+      ],
+      "sellable": true,
+      "dotComVisible": false,
+      "status": "no_match",
+      "rule": null,
+      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
+      "nutritionMatches": []
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1005539",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)"
+      ],
+      "tags": [
+        "SPICY_SOUTHWEST_SALAD_SGF"
+      ],
+      "pins": [
+        "150064"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100470"
+      ],
+      "retailModifiedItemIds": [
+        "1005539"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10480",
+          "categories": "Salads",
+          "name": "Spicy Southwest Salad w/ Spicy Grilled Filet (Cold)",
+          "serving_size": "424",
+          "calories": "680",
+          "total_fat": "49",
+          "saturated_fat": "10",
+          "trans_fat": "0",
+          "cholesterol": "100",
+          "sodium": "1570",
+          "total_carbohydrates": "27",
+          "dietary_fiber": "7",
+          "sugars": "7",
+          "protein": "33"
         }
       ]
     },
@@ -22505,122 +21363,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1005533",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Spicy Southwest Salad w/ Chick-fil-A® Filet"
-      ],
-      "tags": [
-        "SALAD_CFA_FILET_SPCYSW"
-      ],
-      "pins": [
-        "150058"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100475"
-      ],
-      "retailModifiedItemIds": [
-        "1005533"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1005538",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Spicy Southwest Salad w/ Spicy Filet"
-      ],
-      "tags": [
-        "SALAD_SPCY_FILET_SPCYSW"
-      ],
-      "pins": [
-        "150063"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100476"
-      ],
-      "retailModifiedItemIds": [
-        "1005538"
-      ],
-      "sellable": true,
-      "dotComVisible": false,
-      "status": "no_match",
-      "rule": null,
-      "reason": "No exact, safely normalized, or allowlisted variant match exists.",
-      "nutritionMatches": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1007236",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Spicy Southwest Salad w/ Grilled Filet (Warm)"
-      ],
-      "tags": [
-        "SALAD_SSW_GRLFILET_WARM"
-      ],
-      "pins": [
-        "150107"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100477"
-      ],
-      "retailModifiedItemIds": [
-        "1007236"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10492",
-          "categories": "Salads",
-          "name": "Spicy Southwest Salad w/ Grilled Filet (Warm)",
-          "serving_size": "423",
-          "calories": "680",
-          "total_fat": "48",
-          "saturated_fat": "9.5",
-          "trans_fat": "0",
-          "cholesterol": "110",
-          "sodium": "1220",
-          "total_carbohydrates": "26",
-          "dietary_fiber": "7",
-          "sugars": "7",
-          "protein": "35"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1005532",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -22721,6 +21463,106 @@
       ]
     },
     {
+      "menuRecordId": "retailModifiedItemId:1004660",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Market Salad w/ Grilled Nuggets"
+      ],
+      "tags": [
+        "SALAD_MARKET_GRILLED_NUGGETS"
+      ],
+      "pins": [
+        "150037"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100487"
+      ],
+      "retailModifiedItemIds": [
+        "1004660"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10507",
+          "categories": "Salads",
+          "name": "Market Salad w/ Grilled Nuggets",
+          "serving_size": "335",
+          "calories": "570",
+          "total_fat": "32",
+          "saturated_fat": "6",
+          "trans_fat": "0",
+          "cholesterol": "95",
+          "sodium": "1080",
+          "total_carbohydrates": "41",
+          "dietary_fiber": "6",
+          "sugars": "27",
+          "protein": "32"
+        }
+      ]
+    },
+    {
+      "menuRecordId": "retailModifiedItemId:1007234",
+      "recordType": "main_menu",
+      "itemClass": "ITEM",
+      "itemTypes": [
+        "ENTREES"
+      ],
+      "names": [
+        "Market Salad w/ Grilled Filet (Warm)"
+      ],
+      "tags": [
+        "SALAD_MARKET_GRLFILET_WARM"
+      ],
+      "pins": [
+        "150106"
+      ],
+      "categories": [],
+      "origins": [
+        "itemGroups"
+      ],
+      "itemGroupIds": [
+        "100490"
+      ],
+      "retailModifiedItemIds": [
+        "1007234"
+      ],
+      "sellable": true,
+      "dotComVisible": true,
+      "status": "exact_match",
+      "rule": "exact_name",
+      "reason": null,
+      "nutritionMatches": [
+        {
+          "source_id": "10509",
+          "categories": "Salads",
+          "name": "Market Salad w/ Grilled Filet (Warm)",
+          "serving_size": "325",
+          "calories": "550",
+          "total_fat": "31",
+          "saturated_fat": "6",
+          "trans_fat": "0",
+          "cholesterol": "80",
+          "sodium": "1010",
+          "total_carbohydrates": "42",
+          "dietary_fiber": "5",
+          "sugars": "26",
+          "protein": "28"
+        }
+      ]
+    },
+    {
       "menuRecordId": "retailModifiedItemId:1005542",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -22771,56 +21613,6 @@
       ]
     },
     {
-      "menuRecordId": "retailModifiedItemId:1004247",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Market Salad w/ Chick-fil-A Chick-n-Strips®"
-      ],
-      "tags": [
-        "SALAD_MARKET_STRIPS"
-      ],
-      "pins": [
-        "150028"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100485"
-      ],
-      "retailModifiedItemIds": [
-        "1004247"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10503",
-          "categories": "Salads",
-          "name": "Market Salad w/ Chick-fil-A Chick-n-Strips®",
-          "serving_size": "377",
-          "calories": "750",
-          "total_fat": "43",
-          "saturated_fat": "8",
-          "trans_fat": "0",
-          "cholesterol": "85",
-          "sodium": "1500",
-          "total_carbohydrates": "57",
-          "dietary_fiber": "5",
-          "sugars": "27",
-          "protein": "36"
-        }
-      ]
-    },
-    {
       "menuRecordId": "retailModifiedItemId:1004245",
       "recordType": "main_menu",
       "itemClass": "ITEM",
@@ -22867,56 +21659,6 @@
           "dietary_fiber": "5",
           "sugars": "27",
           "protein": "34"
-        }
-      ]
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1004660",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "itemTypes": [
-        "ENTREES"
-      ],
-      "names": [
-        "Market Salad w/ Grilled Nuggets"
-      ],
-      "tags": [
-        "SALAD_MARKET_GRILLED_NUGGETS"
-      ],
-      "pins": [
-        "150037"
-      ],
-      "categories": [],
-      "origins": [
-        "itemGroups"
-      ],
-      "itemGroupIds": [
-        "100487"
-      ],
-      "retailModifiedItemIds": [
-        "1004660"
-      ],
-      "sellable": true,
-      "dotComVisible": true,
-      "status": "exact_match",
-      "rule": "exact_name",
-      "reason": null,
-      "nutritionMatches": [
-        {
-          "source_id": "10507",
-          "categories": "Salads",
-          "name": "Market Salad w/ Grilled Nuggets",
-          "serving_size": "335",
-          "calories": "570",
-          "total_fat": "32",
-          "saturated_fat": "6",
-          "trans_fat": "0",
-          "cholesterol": "95",
-          "sodium": "1080",
-          "total_carbohydrates": "41",
-          "dietary_fiber": "6",
-          "sugars": "27",
-          "protein": "32"
         }
       ]
     },
@@ -22987,30 +21729,30 @@
       "nutritionMatches": []
     },
     {
-      "menuRecordId": "retailModifiedItemId:1007234",
+      "menuRecordId": "retailModifiedItemId:1004247",
       "recordType": "main_menu",
       "itemClass": "ITEM",
       "itemTypes": [
         "ENTREES"
       ],
       "names": [
-        "Market Salad w/ Grilled Filet (Warm)"
+        "Market Salad w/ Chick-fil-A Chick-n-Strips®"
       ],
       "tags": [
-        "SALAD_MARKET_GRLFILET_WARM"
+        "SALAD_MARKET_STRIPS"
       ],
       "pins": [
-        "150106"
+        "150028"
       ],
       "categories": [],
       "origins": [
         "itemGroups"
       ],
       "itemGroupIds": [
-        "100490"
+        "100485"
       ],
       "retailModifiedItemIds": [
-        "1007234"
+        "1004247"
       ],
       "sellable": true,
       "dotComVisible": true,
@@ -23019,20 +21761,20 @@
       "reason": null,
       "nutritionMatches": [
         {
-          "source_id": "10509",
+          "source_id": "10503",
           "categories": "Salads",
-          "name": "Market Salad w/ Grilled Filet (Warm)",
-          "serving_size": "325",
-          "calories": "550",
-          "total_fat": "31",
-          "saturated_fat": "6",
+          "name": "Market Salad w/ Chick-fil-A Chick-n-Strips®",
+          "serving_size": "377",
+          "calories": "750",
+          "total_fat": "43",
+          "saturated_fat": "8",
           "trans_fat": "0",
-          "cholesterol": "80",
-          "sodium": "1010",
-          "total_carbohydrates": "42",
+          "cholesterol": "85",
+          "sodium": "1500",
+          "total_carbohydrates": "57",
           "dietary_fiber": "5",
-          "sugars": "26",
-          "protein": "28"
+          "sugars": "27",
+          "protein": "36"
         }
       ]
     },

@@ -93,7 +93,7 @@ test("nutrition limits narrow the list, show as chips and clear", () => {
   assert.equal(countActive(clearNutrition(filters)), 0);
   assert.equal(rowsFor(cfa, { filters: clearNutrition(filters), sort: "default-order" }).length, pool);
   assert.ok(nutritionControls(cfa, filters).calories.length > 0);
-  assert.equal(reconcile(cfa, { ...start.filters, proteinMin: 400 }).proteinMin, 40);
+  assert.equal(reconcile(cfa, { ...start.filters, proteinMin: 400 }).proteinMin, 43);
 });
 
 test("sizes and flavors list separately when asked for, with their labels", () => {
@@ -143,7 +143,7 @@ test("featured picks are distinct and each label is true", async () => {
 
 test("search covers the whole menu and leads with the closest names", () => {
   const rows = searchRows(cfa, "grill");
-  assert.ok(rows.length >= 6);
+  assert.ok(rows.length >= 4); // Grilled Chicken Sandwich, Grilled Nuggets, Egg White Grill, Grilled Club (Chicken & Waffles w/ Grilled Filet left in Dec 2026)
   assert.ok(rows[0].name.toLowerCase().startsWith("grill"));
   assert.ok(searchRows(cfa, "lemonade").length > 0);
   assert.deepEqual(searchRows(cfa, "zzzz"), []);

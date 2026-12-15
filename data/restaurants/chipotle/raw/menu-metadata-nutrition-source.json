@@ -4,9 +4,9 @@
   "source": "https://services.chipotle.com/menu-metadata/v1/menu-metadata/nutrition?channel=web&region=US",
   "channel": "web",
   "region": "US",
-  "retrieved": "2026-08-31T23:40:20.861Z",
+  "retrieved": "2026-12-15T03:03:46.222Z",
   "collectorScript": "scripts/collect/chipotle-calculator-menu.ts",
-  "itemCount": 408,
+  "itemCount": 440,
   "groupCount": 18,
   "nutritionDetailSectionCount": 6,
   "subscriptionKeyDiscovery": {

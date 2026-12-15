@@ -66,7 +66,7 @@ test("Make it a combo: small fries and a small Coca-Cola by default", () => {
 
 test("bundles: card total = default picks in the picker", () => {
   const bundles = menu.items.filter(i => i.bundle);
-  assert.equal(bundles.length, 14);
+  assert.equal(bundles.length, 12);
   for (const b of bundles) {
     const slots = resolveBundleSlots(b.bundle, menu.items);
     assert.equal(bundleTotal(slots, defaultBundleSelection(b.bundle.slots)).calories, b.nutrition.calories, b.name);
