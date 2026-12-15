@@ -1,7 +1,7 @@
 {
   "id": "habit",
   "name": "The Habit Burger Grill",
-  "checkedAt": "2026-12-15T18:19:55.082Z",
+  "checkedAt": "2026-12-15T21:40:50.944Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -136,5 +136,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 1.5
+  "seconds": 1.3
 }

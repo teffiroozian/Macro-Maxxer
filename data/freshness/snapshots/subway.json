@@ -1,7 +1,7 @@
 {
   "id": "subway",
   "name": "Subway",
-  "checkedAt": "2026-12-15T18:19:53.129Z",
+  "checkedAt": "2026-12-15T21:40:49.664Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -100,5 +100,5 @@
       ]
     }
   ],
-  "seconds": 1.9
+  "seconds": 1.3
 }

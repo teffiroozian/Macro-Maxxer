@@ -1,7 +1,7 @@
 {
   "id": "bk",
   "name": "Burger King",
-  "checkedAt": "2026-12-15T18:19:37.827Z",
+  "checkedAt": "2026-12-15T21:40:34.740Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -183,5 +183,5 @@
     }
   ],
   "linkedFrom": [],
-  "seconds": 0.9
+  "seconds": 0.5
 }

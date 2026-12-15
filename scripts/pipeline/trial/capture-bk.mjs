@@ -5,11 +5,12 @@
 //   pdf   BK's US nutrition PDF on BK's own file host (bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf). bk.com
 //         links only the allergen PDF on that host (bk.com/allergens redirects to .../nutrition/allergens.pdf); the
 //         nutrition PDF sits beside it, dated November 2022. Saved as is, plus one JSON row per table row, every column.
-//   site  bk.com ordering site in a real browser (Playwright, channel chrome). With a store picked, the site loads that
+//   site  bk.com ordering site in a real browser (Playwright's headless browser). With a store picked, the site loads that
 //         store's whole app menu (use1-prod-bk-menu.rbictg.com/store/<id>-app-menu.json): every section, picker, size,
 //         item, combo, combo slot, modifier group and modifier, each with BK's nutrition. Also bk.com/nutrition
 //         (Nutrition Explorer), which publishes the same items' nutrition including explicit zeros.
 // Everything is captured up front in one pass: every page, size and version.
+import { headlessShell } from "../../freshness/lib.mjs"; // not the installed Chrome app: macOS warns when a job opens it
 import { chromium } from "playwright";
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -90,7 +91,7 @@ async function capturePdf() {
 
 // ---- 2. Ordering site
 async function captureSite() {
-  const browser = await chromium.launch({ headless: true, channel: "chrome" });
+  const browser = await chromium.launch({ headless: true, executablePath: headlessShell() });
   const context = await browser.newContext({ viewport: { width: 1400, height: 1000 } });
   const page = await context.newPage();
   const responses = [];
