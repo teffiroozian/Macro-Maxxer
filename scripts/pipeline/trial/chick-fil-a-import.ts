@@ -54,6 +54,40 @@ function keepPreviousNames(generated: Json, before: Json) {
   return kept;
 }
 
+// Approved overrides (docs/rules/nutrition-override.md): when Chick-fil-A's nutrition table and its
+// ordering app disagree on an item, use the ordering app's panel for that exact item (by tag),
+// marked Estimated. Dropped automatically once the table agrees again.
+function orderingPanel(item: Json) {
+  const n = item.nutrition ?? {};
+  const amount = (x: Json | undefined) => (typeof x?.amount?.count === "number" ? x.amount.count : null);
+  return {
+    calories: n.calories?.total ?? null, protein: amount(n.protein), carbs: amount(n.carbs), totalFat: amount(n.fat?.total),
+    satFat: amount(n.fat?.saturatedFat), transFat: amount(n.fat?.transFat), cholesterol: amount(n.cholesterol),
+    sodium: amount(n.sodium), fiber: amount(n.fiber), sugars: amount(n.sugar),
+  };
+}
+function applyOverrides(generated: Json) {
+  const done: string[] = [];
+  const feed = JSON.parse(readFileSync(resolve(evidenceDir, "ordering-nutrition.json"), "utf8")).items as Json[];
+  const records = new Map([...generated.items, ...generated.ingredients].map((r: Json) => [r.id, r]));
+  for (const o of cfg.reviewed?.nutritionOverrides ?? []) {
+    const row = feed.find(i => i.tag === o.orderingTag);
+    if (!row) { done.push(`${o.orderingTag}: not in the ordering feed any more, override not applied`); continue; }
+    const panel = orderingPanel(row);
+    for (const id of o.ids) {
+      const r = records.get(id);
+      if (!r?.nutrition) { done.push(`${id}: not in this import`); continue; }
+      if (r.nutrition.calories === panel.calories && r.nutrition.carbs === panel.carbs) { done.push(`${id}: table agrees with the ordering app again, no override needed`); continue; }
+      const was = `${r.nutrition.calories} cal`;
+      r.nutrition = Object.fromEntries(Object.keys(r.nutrition).map(k => [k, (panel as Json)[k] ?? r.nutrition[k]]));
+      r.nutritionEstimated = true;
+      r.estimateNote = o.note;
+      done.push(`${r.name} [${id}]: ${was} → ${panel.calories} cal (ordering app ${o.orderingTag}, ${o.approved})`);
+    }
+  }
+  return done;
+}
+
 async function main() {
   // ---- 1. Read the capture with Chick-fil-A's reader.
   const { restaurantOutput, unresolvedOutput, matchReview, groupIds } = await buildChickFilAFromCaptures(evidenceDir, {
@@ -63,6 +97,7 @@ async function main() {
   const remapped = Object.entries(groupIds).filter(([cfa, stable]) => cfa !== stable);
   const generated = restaurantOutput as unknown as Json;
   applyReviewed(generated);
+  const overrides = applyOverrides(generated);
   const previousText = readFileSync(resolve(cfg.evidence.previous.generated), "utf8");
   const keptNames = keepPreviousNames(generated, JSON.parse(previousText));
   const generatedText = `${JSON.stringify(generated, null, 2)}\n`;
@@ -162,6 +197,7 @@ async function main() {
     `### New records matched by the August rules (${matches.added.length})`, "", ...list(matches.added), "",
     `### Previous decisions that changed (${matches.drift.length})`, "", ...list(matches.drift), "",
     `### Records gone since the previous capture (${matches.removed.length})`, "", ...list(matches.removed), "",
+    `## Nutrition overrides (${overrides.length})`, "", ...list(overrides), "",
     `## Names kept (${keptNames.length})`, "", ...list(keptNames), "",
     `## Group ids kept stable (${remapped.length} of Chick-fil-A's renumbered groups)`, "",
     `Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.`, "",

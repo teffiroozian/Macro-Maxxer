@@ -82,6 +82,14 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 - none
 
+## Nutrition overrides (5)
+
+- Buttery Biscuit [cfa-modifier-1007280]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- Buttery Biscuit [cfa-item-1000083]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- Breakfast Breads [cfa-group-100185]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- English Muffin [cfa-modifier-1007279]: 200 cal → 140 cal (ordering app ENGLISH_MUFFIN_ALACARTE, Tef, 2026-12-15)
+- English Muffin [cfa-item-1004563]: 200 cal → 140 cal (ordering app ENGLISH_MUFFIN_ALACARTE, Tef, 2026-12-15)
+
 ## Names kept (1)
 
 - cfa-modifier-1000391: kept "Bacon" (Chick-fil-A now lists "Extra Bacon" first)

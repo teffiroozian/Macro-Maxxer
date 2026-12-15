@@ -1,6 +1,6 @@
 {
   "restaurant": "chickfila",
-  "generatedAt": "2026-12-15T03:34:30.929Z",
+  "generatedAt": "2026-12-15T03:48:39.272Z",
   "evidence": "data/restaurants/staging/chick-fil-a/evidence",
   "menuRetrievedAt": "2026-12-14",
   "score": {
@@ -14,7 +14,7 @@
     "ingredients": 56,
     "unresolved": 59
   },
-  "datasetSha256": "d84c4ab892eb8081cd732a25d505f5abb32917970dfe74ff6823a29c9ad40b8f",
+  "datasetSha256": "e64dabb99b7c78c7f6e9986fc731da2babfe1e882d90ec3886f1fb34df1fb381",
   "changes": {
     "added": [
       "Chicken Tortilla Soup (Sides, 350 cal) [cfa-group-100354r2]",
@@ -80,7 +80,6 @@
     ],
     "panels": [
       "Bacon, Egg & Cheese Muffin: sodium 780 → 710",
-      "Breakfast Breads: calories 290 → 350, carbs 37 → 53, sugars 4 → 16",
       "Chick-fil-A® Chicken Sandwich: totalFat 18 → 16, sodium 1460 → 1470",
       "Chick-fil-A® Deluxe Sandwich: totalFat 22 → 21, sodium 1700 → 1710",
       "Chick-fil-A® Deluxe Sandwich American: totalFat 22 → 21, sodium 1700 → 1710",
@@ -104,8 +103,6 @@
       "Frosted Coffees Peppermint Chip Frosted Coffee: new size (410 cal)",
       "Strawberry Milkshake: sugars 87 → 86",
       "Bacon: protein 4 → 3, sodium 210 → 135",
-      "Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16",
-      "English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13",
       "Chick-fil-A® Deluxe Sandwich w/ American: totalFat 22 → 21, sodium 1700 → 1710",
       "Chick-fil-A® Deluxe Sandwich w/ Colby Jack: totalFat 24 → 23, sodium 1610 → 1620",
       "Chick-fil-A® Deluxe Sandwich w/ Pepper Jack: calories 520 → 510, protein 35 → 34, totalFat 24 → 23, sodium 1610 → 1620",
@@ -127,8 +124,6 @@
       "Jalapeños (Ingredients) [cfa-modifier-1007257]"
     ],
     "ingredientPanels": [
-      "Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16",
-      "English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13",
       "Bacon: protein 4 → 3, sodium 210 → 135",
       "White Bun (Unbuttered): carbs 28 → 29, totalFat 1 → 3"
     ]

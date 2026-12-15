@@ -1,6 +1,6 @@
 {
   "restaurant": "chickfila",
-  "generatedAt": "2026-12-15T03:34:31.824Z",
+  "generatedAt": "2026-12-15T03:48:40.019Z",
   "evidence": "data/restaurants/chick-fil-a/raw",
   "menuRetrievedAt": "2026-12-14",
   "score": {
@@ -14,7 +14,7 @@
     "ingredients": 56,
     "unresolved": 59
   },
-  "datasetSha256": "d84c4ab892eb8081cd732a25d505f5abb32917970dfe74ff6823a29c9ad40b8f",
+  "datasetSha256": "e64dabb99b7c78c7f6e9986fc731da2babfe1e882d90ec3886f1fb34df1fb381",
   "changes": {
     "added": [],
     "removed": [],

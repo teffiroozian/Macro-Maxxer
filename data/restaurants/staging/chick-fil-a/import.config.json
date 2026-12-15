@@ -33,8 +33,39 @@
   "reviewed": {
     "shareables": {
       "note": "Tef's Oct 6 2026 menu redesign (commit 056eed5) moved the tray counts into the Family Style Meals (shareables) section by hand in the generated file. Kept here so a re-import keeps them there.",
-      "items": ["cfa-item-1008141", "cfa-item-1006616", "cfa-item-1007846", "cfa-item-1009275"],
-      "variantServingType": { "cfa-item-1006616": "shareable", "cfa-item-1007846": "shareable" }
-    }
+      "items": [
+        "cfa-item-1008141",
+        "cfa-item-1006616",
+        "cfa-item-1007846",
+        "cfa-item-1009275"
+      ],
+      "variantServingType": {
+        "cfa-item-1006616": "shareable",
+        "cfa-item-1007846": "shareable"
+      }
+    },
+    "nutritionOverrides": [
+      {
+        "ids": [
+          "cfa-modifier-1007280",
+          "cfa-item-1000083",
+          "cfa-group-100185"
+        ],
+        "orderingTag": "BISCUIT_ALACARTE",
+        "table": "Buttery Biscuit 350 cal / 53 g carbs / 16 g sugar",
+        "approved": "Tef, 2026-12-15",
+        "note": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
+      },
+      {
+        "ids": [
+          "cfa-modifier-1007279",
+          "cfa-item-1004563"
+        ],
+        "orderingTag": "ENGLISH_MUFFIN_ALACARTE",
+        "table": "English Muffin 200 cal / 43 g carbs / 13 g sugar",
+        "approved": "Tef, 2026-12-15",
+        "note": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
+      }
+    ]
   }
 }

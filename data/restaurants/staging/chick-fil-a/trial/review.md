@@ -96,10 +96,9 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 - Hot Coffee [cfa-item-1004713]
 
-### Nutrition or sizes changed (35)
+### Nutrition or sizes changed (32)
 
 - Bacon, Egg & Cheese Muffin: sodium 780 → 710
-- Breakfast Breads: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
 - Chick-fil-A® Chicken Sandwich: totalFat 18 → 16, sodium 1460 → 1470
 - Chick-fil-A® Deluxe Sandwich: totalFat 22 → 21, sodium 1700 → 1710
 - Chick-fil-A® Deluxe Sandwich American: totalFat 22 → 21, sodium 1700 → 1710
@@ -123,8 +122,6 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 - Frosted Coffees Peppermint Chip Frosted Coffee: new size (410 cal)
 - Strawberry Milkshake: sugars 87 → 86
 - Bacon: protein 4 → 3, sodium 210 → 135
-- Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
-- English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13
 - Chick-fil-A® Deluxe Sandwich w/ American: totalFat 22 → 21, sodium 1700 → 1710
 - Chick-fil-A® Deluxe Sandwich w/ Colby Jack: totalFat 24 → 23, sodium 1610 → 1620
 - Chick-fil-A® Deluxe Sandwich w/ Pepper Jack: calories 520 → 510, protein 35 → 34, totalFat 24 → 23, sodium 1610 → 1620
@@ -147,10 +144,8 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 - Toasted Marshmallow Syrup (Ingredients) [cfa-modifier-1009683]
 - Jalapeños (Ingredients) [cfa-modifier-1007257]
 
-### Ingredient nutrition changed (4)
+### Ingredient nutrition changed (2)
 
-- Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
-- English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13
 - Bacon: protein 4 → 3, sodium 210 → 135
 - White Bun (Unbuttered): carbs 28 → 29, totalFat 1 → 3
 
@@ -167,6 +162,14 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 ### Records gone since the previous capture (0)
 
 - none
+
+## Nutrition overrides (5)
+
+- Buttery Biscuit [cfa-modifier-1007280]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- Buttery Biscuit [cfa-item-1000083]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- Breakfast Breads [cfa-group-100185]: 350 cal → 290 cal (ordering app BISCUIT_ALACARTE, Tef, 2026-12-15)
+- English Muffin [cfa-modifier-1007279]: 200 cal → 140 cal (ordering app ENGLISH_MUFFIN_ALACARTE, Tef, 2026-12-15)
+- English Muffin [cfa-item-1004563]: 200 cal → 140 cal (ordering app ENGLISH_MUFFIN_ALACARTE, Tef, 2026-12-15)
 
 ## Names kept (1)
 

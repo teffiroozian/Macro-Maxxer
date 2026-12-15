@@ -5241,16 +5241,16 @@
       "servingType": "breakfast",
       "defaultOrder": 28,
       "nutrition": {
-        "calories": 350,
+        "calories": 290,
         "protein": 4,
-        "carbs": 53,
+        "carbs": 37,
         "totalFat": 15,
         "satFat": 6,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 760,
         "fiber": 2,
-        "sugars": 16
+        "sugars": 4
       },
       "sourceOnly": true,
       "source": {
@@ -5295,7 +5295,9 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "nutritionEstimated": true,
+      "estimateNote": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
     },
     {
       "id": "cfa-group-100234",
@@ -45602,16 +45604,16 @@
       "servingType": "breakfast",
       "defaultOrder": 100429,
       "nutrition": {
-        "calories": 350,
+        "calories": 290,
         "protein": 4,
-        "carbs": 53,
+        "carbs": 37,
         "totalFat": 15,
         "satFat": 6,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 760,
         "fiber": 2,
-        "sugars": 16
+        "sugars": 4
       },
       "addonRefs": [
         "cfa-addon-group-100184-0-100103",
@@ -45681,7 +45683,9 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "nutritionEstimated": true,
+      "estimateNote": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
     },
     {
       "id": "cfa-item-1004563",
@@ -45693,16 +45697,16 @@
       "servingType": "breakfast",
       "defaultOrder": 100430,
       "nutrition": {
-        "calories": 200,
+        "calories": 140,
         "protein": 5,
-        "carbs": 43,
+        "carbs": 27,
         "totalFat": 1,
         "satFat": 0,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 190,
         "fiber": 1,
-        "sugars": 13
+        "sugars": 1
       },
       "addonRefs": [
         "cfa-addon-group-100154r2-1-100103",
@@ -45772,7 +45776,9 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "nutritionEstimated": true,
+      "estimateNote": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
     },
     {
       "id": "cfa-item-1007829",
@@ -60116,16 +60122,16 @@
         "Ingredients"
       ],
       "nutrition": {
-        "calories": 350,
+        "calories": 290,
         "protein": 4,
-        "carbs": 53,
+        "carbs": 37,
         "totalFat": 15,
         "satFat": 6,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 760,
         "fiber": 2,
-        "sugars": 16
+        "sugars": 4
       },
       "maxQuantity": 1,
       "defaultOrder": 5000,
@@ -60172,7 +60178,9 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "nutritionEstimated": true,
+      "estimateNote": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
     },
     {
       "id": "cfa-modifier-1007279",
@@ -60182,16 +60190,16 @@
         "Ingredients"
       ],
       "nutrition": {
-        "calories": 200,
+        "calories": 140,
         "protein": 5,
-        "carbs": 43,
+        "carbs": 27,
         "totalFat": 1,
         "satFat": 0,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 190,
         "fiber": 1,
-        "sugars": 13
+        "sugars": 1
       },
       "maxQuantity": 1,
       "defaultOrder": 5000,
@@ -60238,7 +60246,9 @@
           "attached": true,
           "attachmentReason": "safe_match"
         }
-      }
+      },
+      "nutritionEstimated": true,
+      "estimateNote": "Chick-fil-A's nutrition table raised the plain biscuit and English muffin by exactly one jelly packet in Dec 2026 (+60 cal, +16 g carbs, +12 g sugar); the ordering app's panel for the same item (ingredient list has no jelly) is unchanged, so the app uses that."
     },
     {
       "id": "cfa-modifier-1000016",

@@ -32,7 +32,11 @@ Only another first-party number from the same restaurant whose calories and macr
 | MOD Pizza | Italian Chop, Regular | 375 cal (its macros add up to 496) | 470 cal, MOD's 2025 panel | Tef, 2026-12-11 |
 | MOD Pizza | Garden, Regular | 125 cal (its macros add up to 172) | 170 cal, MOD's 2025 panel | Tef, 2026-12-11 |
 | Burger King | Chicken Nuggets 4/6/10/20 pc, fiber | 4/6/11/21 g (1 g per nugget, against 12 g carbs per 4 pc; store menu and nutrition explorer agree) | 0 (<1)/1/2/5 g, BK's 2022 nutrition guide | Tef, 2026-12-13 |
+| Chick-fil-A | Buttery Biscuit (sold alone, and the biscuit you can swap on breakfast sandwiches) | 350 cal, 53 g carbs, 16 g sugar on the Dec 2026 nutrition table (+60 cal, +16 g carbs, +12 g sugar, one jelly packet over the Aug table) | 290 cal, Chick-fil-A's ordering app panel for the same item (no jelly in its ingredients) | Tef, 2026-12-15 |
+| Chick-fil-A | English Muffin (same) | 200 cal, 43 g carbs, 13 g sugar on the Dec 2026 table | 140 cal, ordering app panel | Tef, 2026-12-15 |
 
 The King Jr. nugget meals drop by the same amounts (fiber 7 → 3 and 9 → 4). The BK import applies it from `nutritionOverride` in `data/restaurants/staging/bk/import.config.json` (the 6 pc nuggets sold only in meals included), so a re-import keeps it.
 
 The Large sizes of all three salads and the Small Italian Chop are rescaled from these. The engine change is in `data/restaurants/staging/mod/import.config.json` (`salads.list.<salad>."Regular (entrée)".estimated`) on the data branch.
+
+The Chick-fil-A overrides live in `data/restaurants/staging/chick-fil-a/import.config.json` (`reviewed.nutritionOverrides`) and drop out on their own once the table matches the ordering app again.
