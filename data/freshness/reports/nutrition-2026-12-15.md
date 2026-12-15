@@ -1,11 +1,11 @@
 # Nutrition check 2026-12-15
 
-Live numbers against the app (origin/feature/ios-app at 4975c70e), item by item and size by size. Listed when calories differ by 10 or more, or protein, carbs or fat by 2 g or more. 16 min. Nothing in the app was changed.
+Live numbers against the app (origin/feature/ios-app at 0d96c218), item by item and size by size. Listed when calories differ by 10 or more, or protein, carbs or fat by 2 g or more. 16 min. Nothing in the app was changed.
 
 | Restaurant | Result | Compared | Differ | Protected | Parts | Time |
 |---|---|---|---|---|---|---|
 | In-N-Out Burger | checked | 72 | 0 | 0 | 0 | 1s |
-| CAVA | checked | 45 | 0 | 0 | 0 | 1s |
+| CAVA | checked | 54 | 0 | 0 | 0 | 1s |
 | Wendy's | checked | 277 | 0 | 0 | 0 | 115s |
 | Taco Bell | checked | 235 | 0 | 0 | 0 | 361s |
 | Burger King | checked | 310 | 0 | 0 | 0 | 39s |
@@ -65,7 +65,7 @@ Approved overrides, and what the restaurant prints today:
 ## Notes
 
 - **In-N-Out Burger**: 21 of 21 app items found on the nutrition page
-- **CAVA**: the PDF prints 113 rows: 31 of 31 directly published app items and 64 of 64 printed parts matched; the other 13 app items (build-your-own, dip sides, water) are built from those parts; in the PDF but not matched to the app: Kids Pita Chips, Pita Crisps, Side Quarter Pita, Whisked! Apricot Honey (DMV), Classic Lemonade - Kids (12 oz), Classic Lemonade (CA) - Kids (12 oz), Classic Lemonade (CA) - Small (16 oz), Classic Lemonade (CA) - Large (22 oz), Black Tea Unsweetened - Kids (12 oz), Sweet Tea - Kids (12 oz), Sweet Tea - Small (16 oz), Sweet Tea - Large (22 oz), Jasmine Green Tea - Kids (12 oz), Pomegranate Apple - Kids (12 oz), Cucumber Mint Lime - Kids (12 oz), Blueberry Lavender - Kids (12 oz), Maine Root Soda (Fountain) - Kids (12 oz), Maine Root Soda (Bottled), Maine Root Diet Soda (Fountain) - Kids (12oz), Maine Root Diet Soda (Fountain) - Small (16 oz), Maine Root Diet Soda (Fountain) - Large (22oz), Spindrift Grapefruit, Spindrift Raspberry Lime
+- **CAVA**: the PDF prints 113 rows: 36 of 36 directly published app items and 64 of 64 printed parts matched; the other 13 app items (build-your-own, dip sides, water) are built from those parts; in the PDF but not matched to the app: Kids Pita Chips, Pita Crisps, Side Quarter Pita, Whisked! Apricot Honey (DMV), Classic Lemonade - Kids (12 oz), Classic Lemonade (CA) - Kids (12 oz), Classic Lemonade (CA) - Small (16 oz), Classic Lemonade (CA) - Large (22 oz), Black Tea Unsweetened - Kids (12 oz), Sweet Tea - Kids (12 oz), Jasmine Green Tea - Kids (12 oz), Pomegranate Apple - Kids (12 oz), Cucumber Mint Lime - Kids (12 oz), Blueberry Lavender - Kids (12 oz), Maine Root Soda (Fountain) - Kids (12 oz), Maine Root Diet Soda (Fountain) - Kids (12oz)
 - **Raising Cane's**: menu and combos from the saved ordering-site copy; numbers from the live PDF
 - **MOD Pizza**: only partly live: modpizza.com/nutrition came back without its tables, so those numbers are from 2026-12-08; the ordering menu's calories were read live
 - **Panera Bread**: 317 products read live, 0 detail pages had changed, 0 part lists read again

@@ -965,6 +965,8 @@
     "Hummus",
     "Kids Chicken",
     "Kids Pita Chips",
+    "Maine Root Diet Soda (Fountain)",
+    "Maine Root Soda (Bottled)",
     "Maine Root Soda (Fountain)",
     "Pita Chips",
     "Pomegranate Glazed Salmon Bowl",
@@ -981,8 +983,10 @@
     "Whisked! Salted Dark Chocolate Oat Cookie"
    ],
    "app": [
+    "Bottled Soda",
     "Chicken + Rice",
     "Classic Pita Chips",
+    "Diet Fountain Soda",
     "Falafel Crunch",
     "Fountain Soda",
     "Grains Bowl",
