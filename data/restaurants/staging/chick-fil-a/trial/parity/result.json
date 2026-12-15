@@ -1,0 +1,39 @@
+{
+  "restaurant": "chickfila",
+  "generatedAt": "2026-12-15T03:23:48.995Z",
+  "evidence": "data/restaurants/chick-fil-a/raw",
+  "menuRetrievedAt": "2026-08-24",
+  "score": {
+    "full": 252,
+    "partial": 0,
+    "calories-only": 0,
+    "none": 0,
+    "shownItems": 116,
+    "records": 439,
+    "sizes": 252,
+    "ingredients": 59,
+    "unresolved": 66
+  },
+  "datasetSha256": "97303497616401cc8b8c3cb7608a3a971ce16952816e6f5a84a305b81bd828b5",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "moved": [],
+    "shown": [],
+    "hidden": [],
+    "panels": [],
+    "ingredientsAdded": [],
+    "ingredientsRemoved": [],
+    "ingredientPanels": []
+  },
+  "matches": {
+    "added": [],
+    "removed": [],
+    "drift": []
+  },
+  "newItemsNeedingImages": [],
+  "checks": {
+    "builtIn": []
+  }
+}

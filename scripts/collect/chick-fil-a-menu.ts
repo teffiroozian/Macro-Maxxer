@@ -1,16 +1,18 @@
 import { mkdir, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
+// --out <dir> writes the capture somewhere else (the config import engine uses
+// data/restaurants/staging/chick-fil-a/evidence); default is the August raw/ folder.
+const OUT_ARG = process.argv.indexOf("--out");
+const OUT_DIR = OUT_ARG >= 0 ? process.argv[OUT_ARG + 1] : "data/restaurants/chick-fil-a/raw";
 const RESTAURANT = "Chick-fil-A";
 const LOCATION_ID = "04094";
 const ORDER_TYPE = "pickup";
 const SOURCE_URL = `https://order.api.my.chick-fil-a.com/menu/v1/3.2/${LOCATION_ID}?type=${ORDER_TYPE}`;
 const ORDER_APP_URL = "https://order.chick-fil-a.com/";
 const PROFILE_API_URL = "https://profile.api.my.chick-fil-a.com/";
-const OUTPUT_PATH = resolve("data/restaurants/chick-fil-a/raw/menu.json");
-const SOURCE_METADATA_PATH = resolve(
-  "data/restaurants/chick-fil-a/raw/menu-source.json",
-);
+const OUTPUT_PATH = resolve(OUT_DIR, "menu.json");
+const SOURCE_METADATA_PATH = resolve(OUT_DIR, "menu-source.json");
 
 type JsonObject = Record<string, unknown>;
 

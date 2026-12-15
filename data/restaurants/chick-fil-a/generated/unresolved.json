@@ -1,10 +1,10 @@
 {
   "restaurant": "Chick-fil-A",
   "sources": {
-    "menu": "data/raw/chick-fil-a/menu.json",
-    "nutrition": "data/raw/chick-fil-a/nutrition.csv",
-    "orderingNutrition": "data/raw/chick-fil-a/ordering-nutrition.json",
-    "verifiedMatchingAnalysis": "data/raw/chick-fil-a/match-analysis.json"
+    "menu": "data/restaurants/chick-fil-a/raw/menu.json",
+    "nutrition": "data/restaurants/chick-fil-a/raw/nutrition.csv",
+    "orderingNutrition": "data/restaurants/chick-fil-a/raw/ordering-nutrition.json",
+    "verifiedMatchingAnalysis": "data/restaurants/chick-fil-a/raw/match-analysis.json"
   },
   "generatedFrom": {
     "menuRequestDate": "2026-08-24T07:59:30Z",
