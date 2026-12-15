@@ -7,7 +7,7 @@
   "sourceCode": "ORDER.WENDYS",
   "version": "2.26.3"
  },
- "retrievedAt": "2026-12-04T01:27:24.846Z",
+ "retrievedAt": "2026-12-15T18:25:48.690Z",
  "note": "components: [] returns the standard recipe",
  "items": {
   "5": {
@@ -411,7 +411,7 @@
    "variantIds": [
     "40163"
    ],
-   "name": "Jr. Classic Chocolate Frosty\u00ae",
+   "name": "Jr. Classic Chocolate Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "190 Cal",
@@ -450,7 +450,7 @@
    "variantIds": [
     "40165"
    ],
-   "name": "Classic Chocolate Frosty\u00ae",
+   "name": "Classic Chocolate Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "310 Cal",
@@ -489,7 +489,7 @@
    "variantIds": [
     "40164"
    ],
-   "name": "Medium Classic Chocolate Frosty\u00ae",
+   "name": "Medium Classic Chocolate Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "390 Cal",
@@ -528,7 +528,7 @@
    "variantIds": [
     "40166"
    ],
-   "name": "Large Classic Chocolate Frosty\u00ae",
+   "name": "Large Classic Chocolate Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "510 Cal",
@@ -567,7 +567,7 @@
    "variantIds": [
     "41626"
    ],
-   "name": "Coca-Cola\u00ae",
+   "name": "Coca-Cola®",
    "data": {
     "servingSize": 0,
     "calorieRange": "100 Cal",
@@ -607,7 +607,7 @@
     "40365",
     "42846"
    ],
-   "name": "Coca-Cola\u00ae",
+   "name": "Coca-Cola®",
    "data": {
     "servingSize": 0,
     "calorieRange": "180 Cal",
@@ -646,7 +646,7 @@
    "variantIds": [
     "40366"
    ],
-   "name": "Medium Coca-Cola\u00ae",
+   "name": "Medium Coca-Cola®",
    "data": {
     "servingSize": 0,
     "calorieRange": "250 Cal",
@@ -685,7 +685,7 @@
    "variantIds": [
     "41627"
    ],
-   "name": "Diet Coke\u00ae",
+   "name": "Diet Coke®",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -725,7 +725,7 @@
     "40369",
     "42847"
    ],
-   "name": "Diet Coke\u00ae",
+   "name": "Diet Coke®",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -764,7 +764,7 @@
    "variantIds": [
     "40370"
    ],
-   "name": "Medium Diet Coke\u00ae",
+   "name": "Medium Diet Coke®",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -803,7 +803,7 @@
    "variantIds": [
     "41632"
    ],
-   "name": "Sprite\u00ae",
+   "name": "Sprite®",
    "data": {
     "servingSize": 0,
     "calorieRange": "100 Cal",
@@ -843,7 +843,7 @@
     "40377",
     "42851"
    ],
-   "name": "Small Sprite\u00ae",
+   "name": "Small Sprite®",
    "data": {
     "servingSize": 0,
     "calorieRange": "160 Cal",
@@ -882,7 +882,7 @@
    "variantIds": [
     "40378"
    ],
-   "name": "Medium Sprite\u00ae",
+   "name": "Medium Sprite®",
    "data": {
     "servingSize": 0,
     "calorieRange": "240 Cal",
@@ -960,7 +960,7 @@
    "variantIds": [
     "42842"
    ],
-   "name": "Double Stack\u2122",
+   "name": "Double Stack™",
    "data": {
     "servingSize": 0,
     "calorieRange": "370 Cal",
@@ -1000,7 +1000,7 @@
     "40393",
     "42856"
    ],
-   "name": "Minute Maid\u00ae Light Lemonade",
+   "name": "Minute Maid® Light Lemonade",
    "data": {
     "servingSize": 0,
     "calorieRange": "10 Cal",
@@ -1039,7 +1039,7 @@
    "variantIds": [
     "41634"
    ],
-   "name": "Minute Maid\u00ae Light Lemonade",
+   "name": "Minute Maid® Light Lemonade",
    "data": {
     "servingSize": 0,
     "calorieRange": "5 Cal",
@@ -1078,7 +1078,7 @@
    "variantIds": [
     "40394"
    ],
-   "name": "Medium Minute Maid\u00ae Light Lemonade",
+   "name": "Medium Minute Maid® Light Lemonade",
    "data": {
     "servingSize": 0,
     "calorieRange": "10 Cal",
@@ -1117,7 +1117,7 @@
    "variantIds": [
     "41628"
    ],
-   "name": "Dr Pepper\u00ae",
+   "name": "Dr Pepper®",
    "data": {
     "servingSize": 0,
     "calorieRange": "100 Cal",
@@ -1157,7 +1157,7 @@
     "40373",
     "42848"
    ],
-   "name": "Dr Pepper\u00ae",
+   "name": "Dr Pepper®",
    "data": {
     "servingSize": 0,
     "calorieRange": "170 Cal",
@@ -1196,7 +1196,7 @@
    "variantIds": [
     "40374"
    ],
-   "name": "Medium Dr Pepper\u00ae",
+   "name": "Medium Dr Pepper®",
    "data": {
     "servingSize": 0,
     "calorieRange": "250 Cal",
@@ -1235,7 +1235,7 @@
    "variantIds": [
     "40375"
    ],
-   "name": "Large Dr Pepper\u00ae",
+   "name": "Large Dr Pepper®",
    "data": {
     "servingSize": 0,
     "calorieRange": "310 Cal",
@@ -1272,8 +1272,7 @@
   },
   "248": {
    "variantIds": [
-    "40024",
-    "43213"
+    "40024"
    ],
    "name": "10 PC. Chicken Nuggets",
    "data": {
@@ -1315,7 +1314,7 @@
     "40495",
     "41983"
    ],
-   "name": "Pure Life\u00ae Bottled Water",
+   "name": "Pure Life® Bottled Water",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -1393,7 +1392,7 @@
    "variantIds": [
     "40367"
    ],
-   "name": "Large Coca-Cola\u00ae",
+   "name": "Large Coca-Cola®",
    "data": {
     "servingSize": 0,
     "calorieRange": "320 Cal",
@@ -1432,7 +1431,7 @@
    "variantIds": [
     "40371"
    ],
-   "name": "Large Diet Coke\u00ae",
+   "name": "Large Diet Coke®",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -1471,7 +1470,7 @@
    "variantIds": [
     "40379"
    ],
-   "name": "Large Sprite\u00ae",
+   "name": "Large Sprite®",
    "data": {
     "servingSize": 0,
     "calorieRange": "300 Cal",
@@ -1510,7 +1509,7 @@
    "variantIds": [
     "40395"
    ],
-   "name": "Large Minute Maid\u00ae Light Lemonade",
+   "name": "Large Minute Maid® Light Lemonade",
    "data": {
     "servingSize": 0,
     "calorieRange": "15 Cal",
@@ -1549,7 +1548,7 @@
    "variantIds": [
     "40167"
    ],
-   "name": "Jr. Vanilla Frosty\u00ae",
+   "name": "Jr. Vanilla Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "190 Cal",
@@ -1588,7 +1587,7 @@
    "variantIds": [
     "40170"
    ],
-   "name": "Large Vanilla Frosty\u00ae",
+   "name": "Large Vanilla Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "510 Cal",
@@ -1627,7 +1626,7 @@
    "variantIds": [
     "40169"
    ],
-   "name": "Medium Vanilla Frosty\u00ae",
+   "name": "Medium Vanilla Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "390 Cal",
@@ -1666,7 +1665,7 @@
    "variantIds": [
     "40168"
    ],
-   "name": "Vanilla Frosty\u00ae",
+   "name": "Vanilla Frosty®",
    "data": {
     "servingSize": 0,
     "calorieRange": "310 Cal",
@@ -1824,7 +1823,7 @@
    "variantIds": [
     "41633"
    ],
-   "name": "Hi-C\u00ae Flashin' Fruit Punch\u00ae",
+   "name": "Hi-C® Flashin' Fruit Punch®",
    "data": {
     "servingSize": 0,
     "calorieRange": "120 Cal",
@@ -1864,7 +1863,7 @@
     "40385",
     "42858"
    ],
-   "name": "Hi-C\u00ae Flashin' Fruit Punch\u00ae",
+   "name": "Hi-C® Flashin' Fruit Punch®",
    "data": {
     "servingSize": 0,
     "calorieRange": "200 Cal",
@@ -1903,7 +1902,7 @@
    "variantIds": [
     "40386"
    ],
-   "name": "Medium Hi-C\u00ae Flashin' Fruit Punch\u00ae",
+   "name": "Medium Hi-C® Flashin' Fruit Punch®",
    "data": {
     "servingSize": 0,
     "calorieRange": "290 Cal",
@@ -1942,7 +1941,7 @@
    "variantIds": [
     "40387"
    ],
-   "name": "Large Hi-C\u00ae Flashin' Fruit Punch\u00ae",
+   "name": "Large Hi-C® Flashin' Fruit Punch®",
    "data": {
     "servingSize": 0,
     "calorieRange": "370 Cal",
@@ -1981,7 +1980,7 @@
    "variantIds": [
     "41631"
    ],
-   "name": "Barq's\u00ae Root Beer",
+   "name": "Barq's® Root Beer",
    "data": {
     "servingSize": 0,
     "calorieRange": "100 Cal",
@@ -2021,7 +2020,7 @@
     "40754",
     "42850"
    ],
-   "name": "Barq's\u00ae Root Beer",
+   "name": "Barq's® Root Beer",
    "data": {
     "servingSize": 0,
     "calorieRange": "180 Cal",
@@ -2060,7 +2059,7 @@
    "variantIds": [
     "40756"
    ],
-   "name": "Medium Barq's\u00ae Root Beer",
+   "name": "Medium Barq's® Root Beer",
    "data": {
     "servingSize": 0,
     "calorieRange": "260 Cal",
@@ -2099,7 +2098,7 @@
    "variantIds": [
     "40757"
    ],
-   "name": "Large Barq's\u00ae Root Beer",
+   "name": "Large Barq's® Root Beer",
    "data": {
     "servingSize": 0,
     "calorieRange": "330 Cal",
@@ -2138,7 +2137,7 @@
    "variantIds": [
     "41630"
    ],
-   "name": "Fanta\u00ae Orange",
+   "name": "Fanta® Orange",
    "data": {
     "servingSize": 0,
     "calorieRange": "100 Cal",
@@ -2178,7 +2177,7 @@
     "40381",
     "42849"
    ],
-   "name": "Fanta\u00ae Orange",
+   "name": "Fanta® Orange",
    "data": {
     "servingSize": 0,
     "calorieRange": "180 Cal",
@@ -2217,7 +2216,7 @@
    "variantIds": [
     "40382"
    ],
-   "name": "Medium Fanta\u00ae Orange",
+   "name": "Medium Fanta® Orange",
    "data": {
     "servingSize": 0,
     "calorieRange": "260 Cal",
@@ -2256,7 +2255,7 @@
    "variantIds": [
     "40383"
    ],
-   "name": "Large Fanta\u00ae Orange",
+   "name": "Large Fanta® Orange",
    "data": {
     "servingSize": 0,
     "calorieRange": "320 Cal",
@@ -2295,7 +2294,7 @@
    "variantIds": [
     "41629"
    ],
-   "name": "Coca-Cola\u00ae Zero Sugar",
+   "name": "Coca-Cola® Zero Sugar",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -2335,7 +2334,7 @@
     "40749",
     "42852"
    ],
-   "name": "Coca-Cola\u00ae Zero Sugar ",
+   "name": "Coca-Cola® Zero Sugar ",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -2374,7 +2373,7 @@
    "variantIds": [
     "40751"
    ],
-   "name": "Medium Coca-Cola\u00ae Zero Sugar",
+   "name": "Medium Coca-Cola® Zero Sugar",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -2413,7 +2412,7 @@
    "variantIds": [
     "40752"
    ],
-   "name": "Large Coca-Cola\u00ae Zero Sugar",
+   "name": "Large Coca-Cola® Zero Sugar",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -2489,8 +2488,7 @@
   },
   "382": {
    "variantIds": [
-    "40181",
-    "43212"
+    "40181"
    ],
    "name": "10 PC. Spicy Chicken Nuggets",
    "data": {
@@ -3121,7 +3119,7 @@
     "41327",
     "41987"
    ],
-   "name": "Honest Kids\u00ae Fruit Punch",
+   "name": "Honest Kids® Fruit Punch",
    "data": {
     "servingSize": 0,
     "calorieRange": "35 Cal",
@@ -4023,7 +4021,7 @@
    "variantIds": [
     "41431"
    ],
-   "name": "Simply Orange\u00ae Juice",
+   "name": "Simply Orange® Juice",
    "data": {
     "servingSize": 0,
     "calorieRange": "160 Cal",
@@ -4101,7 +4099,7 @@
    "variantIds": [
     "41661"
    ],
-   "name": "Physical Frosty\u00ae Key Tag",
+   "name": "Physical Frosty® Key Tag",
    "data": {
     "servingSize": 0,
     "calorieRange": "0 Cal",
@@ -4803,6 +4801,45 @@
     "disclaimers": []
    }
   },
+  "3442": {
+   "variantIds": [
+    "42545"
+   ],
+   "name": "Cinnabon® Pull-Apart",
+   "data": {
+    "servingSize": 0,
+    "calorieRange": "550 Cal",
+    "calories": 550,
+    "caloriesFromFat": 240,
+    "totalFat": 26,
+    "saturated": 11,
+    "transFattyAcids": 0,
+    "cholesterol": 35,
+    "sodium": 440,
+    "carbohydrates": 70,
+    "dietaryFiber": 3,
+    "sugars": 30,
+    "protein": 8,
+    "vitaminA": 0,
+    "vitaminC": 0,
+    "calcium": 4,
+    "iron": 15,
+    "monounsaturated": 0,
+    "polyunsaturated": 0,
+    "potassium": 2,
+    "hasEgg": true,
+    "hasFish": false,
+    "hasMilk": true,
+    "hasSoy": true,
+    "hasTreenut": false,
+    "hasPeanut": false,
+    "hasWheat": true,
+    "hasShellfish": false,
+    "hasSesame": false,
+    "vitaminD": 0,
+    "disclaimers": []
+   }
+  },
   "3478": {
    "variantIds": [
     "42573"
@@ -4886,7 +4923,7 @@
     "42798",
     "42864"
    ],
-   "name": "Caramel Vanilla Frosty Swirl\u2122",
+   "name": "Caramel Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "370 Cal",
@@ -4925,7 +4962,7 @@
    "variantIds": [
     "42801"
    ],
-   "name": "Medium Caramel Vanilla Frosty Swirl\u2122",
+   "name": "Medium Caramel Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "460 Cal",
@@ -4964,7 +5001,7 @@
    "variantIds": [
     "42802"
    ],
-   "name": "Large Caramel Vanilla Frosty Swirl\u2122",
+   "name": "Large Caramel Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "560 Cal",
@@ -5004,7 +5041,7 @@
     "42809",
     "42865"
    ],
-   "name": "Caramel Chocolate Frosty Swirl\u2122",
+   "name": "Caramel Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "370 Cal",
@@ -5043,7 +5080,7 @@
    "variantIds": [
     "42810"
    ],
-   "name": "Medium Caramel Chocolate Frosty Swirl\u2122",
+   "name": "Medium Caramel Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "460 Cal",
@@ -5082,7 +5119,7 @@
    "variantIds": [
     "42811"
    ],
-   "name": "Large Caramel Chocolate Frosty Swirl\u2122",
+   "name": "Large Caramel Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "560 Cal",
@@ -5122,7 +5159,7 @@
     "42795",
     "42862"
    ],
-   "name": "Strawberry Vanilla Frosty Swirl\u2122",
+   "name": "Strawberry Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "350 Cal",
@@ -5161,7 +5198,7 @@
    "variantIds": [
     "42796"
    ],
-   "name": "Medium Strawberry Vanilla Frosty Swirl\u2122",
+   "name": "Medium Strawberry Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "450 Cal",
@@ -5200,7 +5237,7 @@
    "variantIds": [
     "42797"
    ],
-   "name": "Large Strawberry Vanilla Frosty Swirl\u2122",
+   "name": "Large Strawberry Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "550 Cal",
@@ -5240,7 +5277,7 @@
     "42806",
     "42863"
    ],
-   "name": "Strawberry Chocolate Frosty Swirl\u2122",
+   "name": "Strawberry Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "350 Cal",
@@ -5279,7 +5316,7 @@
    "variantIds": [
     "42807"
    ],
-   "name": "Medium Strawberry Chocolate Frosty Swirl\u2122",
+   "name": "Medium Strawberry Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "450 Cal",
@@ -5318,7 +5355,7 @@
    "variantIds": [
     "42808"
    ],
-   "name": "Large Strawberry Chocolate Frosty Swirl\u2122",
+   "name": "Large Strawberry Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "550 Cal",
@@ -5358,7 +5395,7 @@
     "42792",
     "42866"
    ],
-   "name": "Brownie Batter Vanilla Frosty Swirl\u2122",
+   "name": "Brownie Batter Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "480 Cal",
@@ -5397,7 +5434,7 @@
    "variantIds": [
     "42793"
    ],
-   "name": "Medium Brownie Batter Vanilla Frosty Swirl\u2122",
+   "name": "Medium Brownie Batter Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "580 Cal",
@@ -5436,7 +5473,7 @@
    "variantIds": [
     "42794"
    ],
-   "name": "Large Brownie Batter Vanilla Frosty Swirl\u2122",
+   "name": "Large Brownie Batter Vanilla Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "680 Cal",
@@ -5476,7 +5513,7 @@
     "42803",
     "42867"
    ],
-   "name": "Brownie Batter Chocolate Frosty Swirl\u2122",
+   "name": "Brownie Batter Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "480 Cal",
@@ -5515,7 +5552,7 @@
    "variantIds": [
     "42804"
    ],
-   "name": "Medium Brownie Batter Chocolate Frosty Swirl\u2122",
+   "name": "Medium Brownie Batter Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "580 Cal",
@@ -5554,7 +5591,7 @@
    "variantIds": [
     "42805"
    ],
-   "name": "Large Brownie Batter Chocolate Frosty Swirl\u2122",
+   "name": "Large Brownie Batter Chocolate Frosty Swirl™",
    "data": {
     "servingSize": 0,
     "calorieRange": "680 Cal",
@@ -5594,7 +5631,7 @@
     "42741",
     "42871"
    ],
-   "name": "OREO\u00ae Brownie Vanilla Frosty Fusion\u2122",
+   "name": "OREO® Brownie Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "500 Cal",
@@ -5633,7 +5670,7 @@
    "variantIds": [
     "42742"
    ],
-   "name": "Medium OREO\u00ae Brownie Vanilla Frosty Fusion\u2122",
+   "name": "Medium OREO® Brownie Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "660 Cal",
@@ -5672,7 +5709,7 @@
    "variantIds": [
     "42743"
    ],
-   "name": "Large OREO\u00ae Brownie Vanilla Frosty Fusion\u2122",
+   "name": "Large OREO® Brownie Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "820 Cal",
@@ -5712,7 +5749,7 @@
     "42744",
     "42872"
    ],
-   "name": "OREO\u00ae Brownie Chocolate Frosty Fusion\u2122",
+   "name": "OREO® Brownie Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "500 Cal",
@@ -5751,7 +5788,7 @@
    "variantIds": [
     "42745"
    ],
-   "name": "Medium OREO\u00ae Brownie Chocolate Frosty Fusion\u2122",
+   "name": "Medium OREO® Brownie Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "660 Cal",
@@ -5790,7 +5827,7 @@
    "variantIds": [
     "42746"
    ],
-   "name": "Large OREO\u00ae Brownie Chocolate Frosty Fusion\u2122",
+   "name": "Large OREO® Brownie Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "820 Cal",
@@ -5830,7 +5867,7 @@
     "42729",
     "42868"
    ],
-   "name": "Caramel Crunch Vanilla Frosty Fusion\u2122",
+   "name": "Caramel Crunch Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "410 Cal",
@@ -5870,7 +5907,7 @@
     "42732",
     "42869"
    ],
-   "name": "Caramel Crunch Chocolate Frosty Fusion\u2122",
+   "name": "Caramel Crunch Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "410 Cal",
@@ -5909,7 +5946,7 @@
    "variantIds": [
     "42730"
    ],
-   "name": "Medium Caramel Crunch Vanilla Frosty Fusion\u2122",
+   "name": "Medium Caramel Crunch Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "200 Cal",
@@ -5948,7 +5985,7 @@
    "variantIds": [
     "42734"
    ],
-   "name": "Medium Caramel Crunch Chocolate Frosty Fusion\u2122",
+   "name": "Medium Caramel Crunch Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "580 Cal",
@@ -5987,7 +6024,7 @@
    "variantIds": [
     "42731"
    ],
-   "name": "Large Caramel Crunch Vanilla Frosty Fusion\u2122",
+   "name": "Large Caramel Crunch Vanilla Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "740 Cal",
@@ -6026,7 +6063,7 @@
    "variantIds": [
     "42733"
    ],
-   "name": "Large Caramel Crunch Chocolate Frosty Fusion\u2122",
+   "name": "Large Caramel Crunch Chocolate Frosty Fusion™",
    "data": {
     "servingSize": 0,
     "calorieRange": "740 Cal",
@@ -6572,7 +6609,7 @@
    "variantIds": [
     "41430"
    ],
-   "name": "Breakfast Baconator\u00ae",
+   "name": "Breakfast Baconator®",
    "data": {
     "servingSize": 0,
     "calorieRange": "630 Cal",
@@ -6611,7 +6648,7 @@
    "variantIds": [
     "41423"
    ],
-   "name": "Bacon Double Stack\u2122",
+   "name": "Bacon Double Stack™",
    "data": {
     "servingSize": 0,
     "calorieRange": "420 Cal",
@@ -6728,7 +6765,7 @@
    "variantIds": [
     "40005"
    ],
-   "name": "Double Stack\u2122",
+   "name": "Double Stack™",
    "data": {
     "servingSize": 0,
     "calorieRange": "380 Cal",
@@ -7196,7 +7233,7 @@
    "variantIds": [
     "41674"
    ],
-   "name": "Big Bacon Classic\u00ae",
+   "name": "Big Bacon Classic®",
    "data": {
     "servingSize": 0,
     "calorieRange": "600 Cal",
@@ -7235,7 +7272,7 @@
    "variantIds": [
     "40004"
    ],
-   "name": "Son of Baconator\u00ae",
+   "name": "Son of Baconator®",
    "data": {
     "servingSize": 0,
     "calorieRange": "590 Cal",
@@ -7274,7 +7311,7 @@
    "variantIds": [
     "40000"
    ],
-   "name": "Dave's Single\u00ae",
+   "name": "Dave's Single®",
    "data": {
     "servingSize": 0,
     "calorieRange": "560 Cal",
@@ -7311,10 +7348,9 @@
   },
   "3836": {
    "variantIds": [
-    "40001",
-    "43209"
+    "40001"
    ],
-   "name": "Dave's Double\u00ae",
+   "name": "Dave's Double®",
    "data": {
     "servingSize": 0,
     "calorieRange": "810 Cal",
@@ -7351,10 +7387,9 @@
   },
   "3837": {
    "variantIds": [
-    "40002",
-    "43210"
+    "40002"
    ],
-   "name": "Dave's Triple\u00ae",
+   "name": "Dave's Triple®",
    "data": {
     "servingSize": 0,
     "calorieRange": "1,100 Cal",
@@ -7393,7 +7428,7 @@
    "variantIds": [
     "40003"
    ],
-   "name": "Baconator\u00ae",
+   "name": "Baconator®",
    "data": {
     "servingSize": 0,
     "calorieRange": "800 Cal",
@@ -7510,7 +7545,7 @@
    "variantIds": [
     "41682"
    ],
-   "name": "Big Bacon Classic\u00ae Double",
+   "name": "Big Bacon Classic® Double",
    "data": {
     "servingSize": 0,
     "calorieRange": "850 Cal",
@@ -7549,7 +7584,7 @@
    "variantIds": [
     "41683"
    ],
-   "name": "Big Bacon Classic\u00ae Triple",
+   "name": "Big Bacon Classic® Triple",
    "data": {
     "servingSize": 0,
     "calorieRange": "1,140 Cal",
@@ -7628,7 +7663,7 @@
     "43089",
     "43102"
    ],
-   "name": "Cookie Dough Frosty Fusion\u00ae, Vanilla",
+   "name": "Cookie Dough Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "540 Cal",
@@ -7668,7 +7703,7 @@
     "43092",
     "43103"
    ],
-   "name": "Cookie Dough Frosty Fusion\u00ae, Chocolate",
+   "name": "Cookie Dough Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "540 Cal",
@@ -7707,7 +7742,7 @@
    "variantIds": [
     "43090"
    ],
-   "name": "Medium Cookie Dough Frosty Fusion\u00ae, Vanilla",
+   "name": "Medium Cookie Dough Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "740 Cal",
@@ -7746,7 +7781,7 @@
    "variantIds": [
     "43093"
    ],
-   "name": "Medium Cookie Dough Frosty Fusion\u00ae, Chocolate",
+   "name": "Medium Cookie Dough Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "740 Cal",
@@ -7785,7 +7820,7 @@
    "variantIds": [
     "43091"
    ],
-   "name": "Large Cookie Dough Frosty Fusion\u00ae, Vanilla",
+   "name": "Large Cookie Dough Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "930 Cal",
@@ -7824,7 +7859,7 @@
    "variantIds": [
     "43094"
    ],
-   "name": "Large Cookie Dough Frosty Fusion\u00ae, Chocolate",
+   "name": "Large Cookie Dough Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "930 Cal",
@@ -8019,7 +8054,7 @@
    "variantIds": [
     "43111"
    ],
-   "name": "Kids' Sprite\u00ae Watermelon",
+   "name": "Kids' Sprite® Watermelon",
    "data": {
     "servingSize": 0,
     "calorieRange": "110 Cal",
@@ -8058,7 +8093,7 @@
    "variantIds": [
     "43104"
    ],
-   "name": "Sprite\u00ae Watermelon",
+   "name": "Sprite® Watermelon",
    "data": {
     "servingSize": 0,
     "calorieRange": "170 Cal",
@@ -8097,7 +8132,7 @@
    "variantIds": [
     "43107"
    ],
-   "name": "Medium Sprite\u00ae Watermelon",
+   "name": "Medium Sprite® Watermelon",
    "data": {
     "servingSize": 0,
     "calorieRange": "260 Cal",
@@ -8136,7 +8171,7 @@
    "variantIds": [
     "43108"
    ],
-   "name": "Large Sprite\u00ae Watermelon",
+   "name": "Large Sprite® Watermelon",
    "data": {
     "servingSize": 0,
     "calorieRange": "370 Cal",
@@ -8254,7 +8289,7 @@
     "43220",
     "43228"
    ],
-   "name": "Peppermint Frosty Swirl\u00ae, Vanilla",
+   "name": "Peppermint Frosty Swirl®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "450 Cal",
@@ -8293,7 +8328,7 @@
    "variantIds": [
     "43222"
    ],
-   "name": "Medium Peppermint Frosty Swirl\u00ae, Vanilla",
+   "name": "Medium Peppermint Frosty Swirl®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "570 Cal",
@@ -8332,7 +8367,7 @@
    "variantIds": [
     "43223"
    ],
-   "name": "Large Peppermint Frosty Swirl\u00ae, Vanilla",
+   "name": "Large Peppermint Frosty Swirl®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "670 Cal",
@@ -8372,7 +8407,7 @@
     "43221",
     "43229"
    ],
-   "name": "Small Peppermint Frosty Swirl\u00ae, Chocolate",
+   "name": "Small Peppermint Frosty Swirl®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "450 Cal",
@@ -8411,7 +8446,7 @@
    "variantIds": [
     "43224"
    ],
-   "name": "Medium Peppermint Frosty Swirl\u00ae, Chocolate",
+   "name": "Medium Peppermint Frosty Swirl®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "570 Cal",
@@ -8450,7 +8485,7 @@
    "variantIds": [
     "43225"
    ],
-   "name": "Large Peppermint Frosty Swirl\u00ae, Chocolate",
+   "name": "Large Peppermint Frosty Swirl®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "670 Cal",
@@ -8490,7 +8525,7 @@
     "43214",
     "43226"
    ],
-   "name": "Peppermint Brownie Frosty Fusion\u00ae, Vanilla",
+   "name": "Peppermint Brownie Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "500 Cal",
@@ -8530,7 +8565,7 @@
     "43215",
     "43227"
    ],
-   "name": "Peppermint Brownie Frosty Fusion\u00ae, Chocolate",
+   "name": "Peppermint Brownie Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "500 Cal",
@@ -8569,7 +8604,7 @@
    "variantIds": [
     "43216"
    ],
-   "name": "Medium Peppermint Brownie Frosty Fusion\u00ae, Vanilla",
+   "name": "Medium Peppermint Brownie Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "710 Cal",
@@ -8608,7 +8643,7 @@
    "variantIds": [
     "43218"
    ],
-   "name": "Medium Peppermint Brownie Frosty Fusion\u00ae, Chocolate",
+   "name": "Medium Peppermint Brownie Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "710 Cal",
@@ -8647,7 +8682,7 @@
    "variantIds": [
     "43217"
    ],
-   "name": "Large Peppermint Brownie Frosty Fusion\u00ae, Vanilla",
+   "name": "Large Peppermint Brownie Frosty Fusion®, Vanilla",
    "data": {
     "servingSize": 0,
     "calorieRange": "890 Cal",
@@ -8686,7 +8721,7 @@
    "variantIds": [
     "43219"
    ],
-   "name": "Large Peppermint Brownie Frosty Fusion\u00ae, Chocolate",
+   "name": "Large Peppermint Brownie Frosty Fusion®, Chocolate",
    "data": {
     "servingSize": 0,
     "calorieRange": "890 Cal",
@@ -8720,85 +8755,6 @@
     "vitaminD": 0,
     "disclaimers": []
    }
-  },
-  "4055": {
-   "variantIds": [
-    "43211"
-   ],
-   "name": "Collectible Knit Hat",
-   "data": {
-    "servingSize": 0,
-    "calorieRange": "0 Cal",
-    "calories": 0,
-    "caloriesFromFat": 0,
-    "totalFat": 0,
-    "saturated": 0,
-    "transFattyAcids": 0,
-    "cholesterol": 0,
-    "sodium": 0,
-    "carbohydrates": 0,
-    "dietaryFiber": 0,
-    "sugars": 0,
-    "protein": 0,
-    "vitaminA": 0,
-    "vitaminC": 0,
-    "calcium": 0,
-    "iron": 0,
-    "monounsaturated": 0,
-    "polyunsaturated": 0,
-    "potassium": 0,
-    "hasEgg": false,
-    "hasFish": false,
-    "hasMilk": false,
-    "hasSoy": false,
-    "hasTreenut": false,
-    "hasPeanut": false,
-    "hasWheat": false,
-    "hasShellfish": false,
-    "hasSesame": false,
-    "vitaminD": 0,
-    "disclaimers": []
-   }
-  },
-  "3442": {
-   "variantIds": [
-    "42545"
-   ],
-   "name": "Cinnabon\u00ae Pull-Apart",
-   "data": {
-    "servingSize": 0.0,
-    "calorieRange": "550 Cal",
-    "calories": 550.0,
-    "caloriesFromFat": 240.0,
-    "totalFat": 26.0,
-    "saturated": 11.0,
-    "transFattyAcids": 0.0,
-    "cholesterol": 35.0,
-    "sodium": 440.0,
-    "carbohydrates": 70.0,
-    "dietaryFiber": 3.0,
-    "sugars": 30.0,
-    "protein": 8.0,
-    "vitaminA": 0.0,
-    "vitaminC": 0.0,
-    "calcium": 4.0,
-    "iron": 15.0,
-    "monounsaturated": 0.0,
-    "polyunsaturated": 0.0,
-    "potassium": 2.0,
-    "hasEgg": true,
-    "hasFish": false,
-    "hasMilk": true,
-    "hasSoy": true,
-    "hasTreenut": false,
-    "hasPeanut": false,
-    "hasWheat": true,
-    "hasShellfish": false,
-    "hasSesame": false,
-    "vitaminD": 0.0,
-    "disclaimers": []
-   },
-   "note": "The product page RSC omits this variant (availableVariants $Q101 unresolved). externalId 3442 is the product page imageId; the service returns 550 Cal, matching the category card. Added 2026-12-04T01:34:02.015198Z"
   }
  }
 }

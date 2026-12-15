@@ -70,7 +70,7 @@ export async function bytes(url, opts) {
   return { buf, lastModified: res.headers.get("last-modified"), finalUrl: res.url };
 }
 
-function headlessShell() {
+export function headlessShell() {
   const base = join(homedir(), "Library/Caches/ms-playwright");
   const dirs = existsSync(base) ? readdirSync(base).filter(d => d.startsWith("chromium_headless_shell-")).sort((a, b) => +b.split("-")[1] - +a.split("-")[1]) : [];
   for (const d of dirs) for (const sub of readdirSync(join(base, d))) {

@@ -7,6 +7,7 @@
 // Every page and every response is captured up front, combos, sizes and versions included.
 import { chromium } from "playwright";
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
+import { headlessShell } from "../../freshness/lib.mjs"; // not the installed Chrome app: macOS warns when a job opens it
 import { resolve } from "node:path";
 
 const OUT = resolve("data/restaurants/staging/wendys/evidence");
@@ -55,7 +56,7 @@ function trim(value, key) {
 }
 
 async function captureMenu() {
-  const browser = await chromium.launch({ headless: true, channel: "chrome" });
+  const browser = await chromium.launch({ headless: true, executablePath: headlessShell() });
   const page = await browser.newPage();
   await page.goto(ORIGIN + BASE, { waitUntil: "domcontentloaded" });
   const rsc = async (path) => {
@@ -155,6 +156,9 @@ export function allVariants(productPages) {
 async function captureNutrition() {
   const productPages = load("product-pages.json");
   const variants = allVariants(productPages);
+  // Variants the page data leaves out (config.missingVariants, e.g. the Cinnabon Pull-Apart): still ask for their panel.
+  const { missingVariants = {} } = JSON.parse(readFileSync(resolve(OUT, "../import.config.json"), "utf8"));
+  for (const m of Object.values(missingVariants)) if (!variants.has(m.variantId)) variants.set(m.variantId, { id: m.variantId, name: m.name, externalId: m.externalId, modifiers: {} });
   // a. Each variant as served (empty component list = the standard recipe).
   const items = {};
   await pool([...variants.values()].map(v => async () => { items[v.externalId] ??= { variantIds: [], name: v.name, data: await nutrition([{ id: v.externalId, components: [] }]) }; items[v.externalId].variantIds.push(v.id); }));

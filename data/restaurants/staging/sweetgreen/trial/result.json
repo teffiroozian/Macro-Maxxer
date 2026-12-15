@@ -1,15 +1,15 @@
 {
   "restaurant": "sweetgreen",
-  "generatedAt": "2026-12-09T22:45:34.191Z",
+  "generatedAt": "2026-12-15T18:29:57.099Z",
   "evidenceRetrievedAt": {
-    "union-square": "2026-12-09T22:00:18.168Z",
-    "back-bay": "2026-12-09T22:00:18.168Z",
-    "dupont": "2026-12-09T22:00:18.168Z"
+    "union-square": "2026-12-15T18:22:23.204Z",
+    "back-bay": "2026-12-15T18:22:23.204Z",
+    "dupont": "2026-12-15T18:22:23.204Z"
   },
   "sources": [
     {
       "id": "table",
-      "what": "Sweetgreen nutrition table, union-square (updated December 7, 2026)",
+      "what": "Sweetgreen nutrition table, union-square (updated December 15, 2026)",
       "url": "https://www.sweetgreen.com/nutrition/union-square"
     },
     {
@@ -29,23 +29,23 @@
     }
   ],
   "score": {
-    "full": 64,
+    "full": 60,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 60,
+    "items": 56,
     "bundles": 4,
-    "sizes": 64,
-    "ingredientRecords": 257,
-    "itemsWithEdits": 35,
+    "sizes": 60,
+    "ingredientRecords": 247,
+    "itemsWithEdits": 31,
     "removals": {
-      "exact": 256,
+      "exact": 216,
       "estimated": 10,
       "skipped": 0
     },
-    "addOns": 1817,
-    "extras": 1512,
-    "lights": 58
+    "addOns": 1535,
+    "extras": 1370,
+    "lights": 48
   },
   "bundleTotals": [
     {
@@ -117,54 +117,6 @@
         }
       ],
       "kept": "maker's label"
-    },
-    {
-      "name": "Chicky Chicky Parm Parm",
-      "field": "calories",
-      "values": [
-        {
-          "source": "Sweetgreen table + ordering site",
-          "value": 1115
-        },
-        {
-          "source": "sweetgreen.com/menu",
-          "value": 1005
-        }
-      ],
-      "kept": "Sweetgreen table + ordering site",
-      "flagged": true
-    },
-    {
-      "name": "Literally The Best Ever",
-      "field": "calories",
-      "values": [
-        {
-          "source": "Sweetgreen table + ordering site",
-          "value": 920
-        },
-        {
-          "source": "sweetgreen.com/menu",
-          "value": 780
-        }
-      ],
-      "kept": "Sweetgreen table + ordering site",
-      "flagged": true
-    },
-    {
-      "name": "JJ's Diner",
-      "field": "calories",
-      "values": [
-        {
-          "source": "Sweetgreen table + ordering site",
-          "value": 1135
-        },
-        {
-          "source": "sweetgreen.com/menu",
-          "value": 965
-        }
-      ],
-      "kept": "Sweetgreen table + ordering site",
-      "flagged": true
     },
     {
       "name": "Classic Chicken Caesar",
@@ -364,34 +316,6 @@
   ],
   "checks": {
     "cards": [
-      {
-        "name": "Meat Tornado",
-        "store": "union-square",
-        "table": 1245,
-        "ordering": 1245,
-        "result": "match"
-      },
-      {
-        "name": "JJ's Diner",
-        "store": "union-square",
-        "table": 1135,
-        "ordering": 1135,
-        "result": "match"
-      },
-      {
-        "name": "Chicky Chicky Parm Parm",
-        "store": "union-square",
-        "table": 1115,
-        "ordering": 1115,
-        "result": "match"
-      },
-      {
-        "name": "Literally The Best Ever",
-        "store": "union-square",
-        "table": 920,
-        "ordering": 920,
-        "result": "match"
-      },
       {
         "name": "Jammy Sunday Chicken",
         "store": "union-square",
@@ -673,6 +597,20 @@
         "result": "match"
       },
       {
+        "name": "Ginger Greens (Regular)",
+        "store": "union-square",
+        "table": 110,
+        "ordering": 110,
+        "result": "match"
+      },
+      {
+        "name": "Ginger Greens (Large)",
+        "store": "union-square",
+        "table": 160,
+        "ordering": 160,
+        "result": "match"
+      },
+      {
         "name": "Signature Lemonade (Regular)",
         "store": "union-square",
         "table": 100,
@@ -778,31 +716,17 @@
         "result": "match"
       },
       {
-        "name": "Ginger Greens (Regular)",
-        "store": "union-square",
-        "table": 110,
-        "ordering": 110,
-        "result": "match"
-      },
-      {
-        "name": "Ginger Greens (Large)",
-        "store": "union-square",
-        "table": 160,
-        "ordering": 160,
-        "result": "match"
-      },
-      {
-        "name": "Mediterranean Market",
+        "name": "Golden Hour Hummus",
         "store": "back-bay",
         "table": 655,
         "ordering": 655,
         "result": "match"
       },
       {
-        "name": "Mezze Medley",
+        "name": "Spicy Chicken & Hummus",
         "store": "back-bay",
-        "table": 955,
-        "ordering": 955,
+        "table": 775,
+        "ordering": 775,
         "result": "match"
       },
       {
@@ -814,34 +738,6 @@
       }
     ],
     "partsSum": [
-      {
-        "name": "Meat Tornado",
-        "card": 1245,
-        "parts": 1245,
-        "macros": "protein 71.9/72 carbs 107/107 totalFat 48.5/49 fiber 1.9/2",
-        "exact": true
-      },
-      {
-        "name": "JJ's Diner",
-        "card": 1135,
-        "parts": 1135,
-        "macros": "protein 37/37 carbs 108/108 totalFat 59/59 fiber 3/3",
-        "exact": true
-      },
-      {
-        "name": "Chicky Chicky Parm Parm",
-        "card": 1115,
-        "parts": 1115,
-        "macros": "protein 56/56 carbs 79/79 totalFat 57/57 fiber 4/4",
-        "exact": true
-      },
-      {
-        "name": "Literally The Best Ever",
-        "card": 920,
-        "parts": 920,
-        "macros": "protein 21/21 carbs 75/75 totalFat 53.5/54 fiber 8/8",
-        "exact": true
-      },
       {
         "name": "Jammy Sunday Chicken",
         "card": 960,
@@ -1039,17 +935,17 @@
         "exact": true
       },
       {
-        "name": "Mediterranean Market",
+        "name": "Golden Hour Hummus",
         "card": 655,
         "parts": 675,
-        "macros": "protein 40/40 carbs 53/53 totalFat 31/31 fiber 10/10",
+        "macros": "protein 41/41 carbs 55/55 totalFat 30/30 fiber 10/10",
         "exact": false
       },
       {
-        "name": "Mezze Medley",
-        "card": 955,
-        "parts": 955,
-        "macros": "protein 37/37 carbs 103/103 totalFat 46/46 fiber 9/9",
+        "name": "Spicy Chicken & Hummus",
+        "card": 775,
+        "parts": 775,
+        "macros": "protein 37/37 carbs 104/104 totalFat 26/26 fiber 9/9",
         "exact": true
       }
     ],
@@ -1063,10 +959,6 @@
       "Mott’s Apple Juice: Mott's (Keurig Dr Pepper): Mott's 100% Apple Juice label, 1 drink box (6.75 fl oz) 100 cal vs Sweetgreen's table 100 (match)"
     ],
     "menuPage": [
-      "Meat Tornado: menu page 1245 cal 72P 107C 49F vs card 1245 72P 107C 49F (match)",
-      "Chicky Chicky Parm Parm: menu page 1005 cal 56P 79C 57F vs card 1115 56P 79C 57F (conflict)",
-      "Literally The Best Ever: menu page 780 cal 21P 75C 54F vs card 920 21P 75C 54F (conflict)",
-      "JJ's Diner: menu page 965 cal 37P 108C 59F vs card 1135 37P 108C 59F (conflict)",
       "Jammy Sunday Chicken: menu page 960 cal 40P 99C 47F vs card 960 40P 99C 47F (match)",
       "Wild Chicken Bello: menu page 965 cal 39P 105C 43F vs card 965 39P 105C 43F (match)",
       "Umami Chicken Rice: menu page 1070 cal 55P 96C 48F vs card 1070 55P 96C 48F (match)",
@@ -1114,7 +1006,7 @@
     ],
     "bundles": [],
     "fits": [
-      "Mediterranean Market: parts 675 > card 655: each default part scaled x 0.97 to fit the card (Estimated removals)"
+      "Golden Hour Hummus: parts 675 > card 655: each default part scaled x 0.97 to fit the card (Estimated removals)"
     ],
     "builtIn": [],
     "appErrors": []
@@ -1130,686 +1022,6 @@
     }
   ],
   "items": [
-    {
-      "name": "Meat Tornado",
-      "category": "Featured Menu",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal",
-          "numbers": {
-            "calories": {
-              "value": 1245,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "protein": {
-              "value": 72,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "carbs": {
-              "value": 107,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "totalFat": {
-              "value": 49,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "satFat": {
-              "value": 17,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "cholesterol": {
-              "value": 195,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "sodium": {
-              "value": 3790,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "fiber": {
-              "value": 2,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            },
-            "sugars": {
-              "value": 37,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Meat Tornado) 1245 cal"
-            }
-          }
-        }
-      ],
-      "edits": {
-        "Tortilla": [
-          "[in] Tortilla"
-        ],
-        "Bases": [
-          "[in] Umami Rice",
-          "+ Chopped Romaine",
-          "+ Organic Shredded Kale",
-          "+ Organic Spring Mix",
-          "+ Organic Baby Spinach",
-          "+ Organic Arugula",
-          "+ Wild Rice",
-          "+ Golden Quinoa"
-        ],
-        "Toppings": [
-          "[in] Crispy Onions",
-          "+ Seasoned Chickpeas",
-          "+ Spicy Broccoli",
-          "+ Roasted Sweet Potatoes",
-          "+ Tomatoes",
-          "+ Corn Salsa",
-          "+ Pickled Onions",
-          "+ Cucumbers",
-          "+ Raw Carrots",
-          "+ Shredded Cabbage",
-          "+ Apples",
-          "+ Garlic Breadcrumbs",
-          "+ Roasted Almonds",
-          "+ Crispy Rice",
-          "+ Crispy Noodles",
-          "+ Sesame Crunch",
-          "+ Cilantro",
-          "+ Basil",
-          "+ Nori Sesame Seasoning",
-          "+ Pickle Spear"
-        ],
-        "Mains": [
-          "[in] Antibiotic-Free Blackened Chicken",
-          "[in] Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
-          "+ Antibiotic-Free Roasted Chicken",
-          "+ Roasted Tofu",
-          "+ Antibiotic-Free Miso Glazed Salmon",
-          "+ Antibiotic-Free Rotisserie-Seasoned Chicken",
-          "+ Avocado Mash"
-        ],
-        "Premiums": [
-          "[in] Crumbled Bacon",
-          "[in] White Cheddar",
-          "+ Warm Portobello Mix",
-          "+ Hummus",
-          "+ Parmesan Crisps",
-          "+ Napa Cabbage Slaw",
-          "+ Shaved Parmesan",
-          "+ Feta Crumble",
-          "+ Sweet Onion Jammy"
-        ],
-        "Dressings (Mixed-in)": [
-          "[x2] Honey BBQ Sauce (2 portions)",
-          "+ Balsamic Vinaigrette",
-          "+ Green Goddess Ranch",
-          "+ Charred Jalapeño Ranch",
-          "+ Caesar",
-          "+ Pesto Vinaigrette",
-          "+ Spicy Cashew",
-          "+ Lime Cilantro Jalapeño Sauce",
-          "+ Sweetgreen Hot Sauce",
-          "+ Hot Honey Mustard Sauce",
-          "+ Miso Sesame Ginger",
-          "+ Citrus Sesame Vinaigrette",
-          "+ Garlic Aioli",
-          "+ Extra Virgin Olive Oil",
-          "+ Balsamic Vinegar",
-          "+ Lime Squeeze",
-          "+ Lemon Squeeze",
-          "+ Crushed Red Pepper",
-          "+ Umami Seasoning"
-        ],
-        "Dressings (On the side)": [
-          "[in] Honey BBQ Sauce (on the side)",
-          "+ Balsamic Vinaigrette (on the side)",
-          "+ Green Goddess Ranch (on the side)",
-          "+ Charred Jalapeño Ranch (on the side)",
-          "+ Caesar (on the side)",
-          "+ Pesto Vinaigrette (on the side)",
-          "+ Spicy Cashew (on the side)",
-          "+ Lime Cilantro Jalapeño Sauce (on the side)",
-          "+ Sweetgreen Hot Sauce (on the side)",
-          "+ Hot Honey Mustard Sauce (on the side)",
-          "+ Miso Sesame Ginger (on the side)",
-          "+ Citrus Sesame Vinaigrette (on the side)",
-          "+ Garlic Aioli (on the side)",
-          "+ Extra Virgin Olive Oil (on the side)",
-          "+ Balsamic Vinegar (on the side)",
-          "+ Crushed Red Pepper (on the side)",
-          "+ Umami Seasoning (on the side)"
-        ]
-      }
-    },
-    {
-      "name": "JJ's Diner",
-      "category": "Featured Menu",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal",
-          "numbers": {
-            "calories": {
-              "value": 1135,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "protein": {
-              "value": 37,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "carbs": {
-              "value": 108,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "totalFat": {
-              "value": 59,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "satFat": {
-              "value": 5,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "cholesterol": {
-              "value": 55,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "sodium": {
-              "value": 3037,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "fiber": {
-              "value": 3,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            },
-            "sugars": {
-              "value": 34,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (JJ's Diner) 1135 cal"
-            }
-          }
-        }
-      ],
-      "edits": {
-        "Bases": [
-          "[in] Golden Quinoa",
-          "+ Chopped Romaine",
-          "+ Organic Shredded Kale",
-          "+ Organic Spring Mix",
-          "+ Organic Baby Spinach",
-          "+ Organic Arugula",
-          "+ Wild Rice",
-          "+ Umami Rice"
-        ],
-        "Tortilla": [
-          "[in] Tortilla"
-        ],
-        "Toppings": [
-          "[in] Tomatoes",
-          "[in] Pickled Onions",
-          "[in] Garlic Breadcrumbs",
-          "[in] Pickle Spear",
-          "+ Seasoned Chickpeas",
-          "+ Spicy Broccoli",
-          "+ Roasted Sweet Potatoes",
-          "+ Corn Salsa",
-          "+ Cucumbers",
-          "+ Raw Carrots",
-          "+ Shredded Cabbage",
-          "+ Apples",
-          "+ Crispy Onions",
-          "+ Roasted Almonds",
-          "+ Crispy Rice",
-          "+ Crispy Noodles",
-          "+ Sesame Crunch",
-          "+ Cilantro",
-          "+ Basil",
-          "+ Nori Sesame Seasoning"
-        ],
-        "Mains": [
-          "[in] Antibiotic-Free Roasted Chicken",
-          "+ Antibiotic-Free Blackened Chicken",
-          "+ Roasted Tofu",
-          "+ Antibiotic-Free Miso Glazed Salmon",
-          "+ Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
-          "+ Antibiotic-Free Rotisserie-Seasoned Chicken",
-          "+ Avocado Mash"
-        ],
-        "Dressings (Mixed-in)": [
-          "[x2] Hot Honey Mustard Sauce (2 portions)",
-          "+ Balsamic Vinaigrette",
-          "+ Green Goddess Ranch",
-          "+ Charred Jalapeño Ranch",
-          "+ Caesar",
-          "+ Pesto Vinaigrette",
-          "+ Spicy Cashew",
-          "+ Lime Cilantro Jalapeño Sauce",
-          "+ Sweetgreen Hot Sauce",
-          "+ Miso Sesame Ginger",
-          "+ Citrus Sesame Vinaigrette",
-          "+ Honey BBQ Sauce",
-          "+ Garlic Aioli",
-          "+ Extra Virgin Olive Oil",
-          "+ Balsamic Vinegar",
-          "+ Lime Squeeze",
-          "+ Lemon Squeeze",
-          "+ Crushed Red Pepper",
-          "+ Umami Seasoning"
-        ],
-        "Dressings (On the side)": [
-          "[in] Hot Honey Mustard Sauce (on the side)",
-          "+ Balsamic Vinaigrette (on the side)",
-          "+ Green Goddess Ranch (on the side)",
-          "+ Charred Jalapeño Ranch (on the side)",
-          "+ Caesar (on the side)",
-          "+ Pesto Vinaigrette (on the side)",
-          "+ Spicy Cashew (on the side)",
-          "+ Lime Cilantro Jalapeño Sauce (on the side)",
-          "+ Sweetgreen Hot Sauce (on the side)",
-          "+ Miso Sesame Ginger (on the side)",
-          "+ Citrus Sesame Vinaigrette (on the side)",
-          "+ Honey BBQ Sauce (on the side)",
-          "+ Garlic Aioli (on the side)",
-          "+ Extra Virgin Olive Oil (on the side)",
-          "+ Balsamic Vinegar (on the side)",
-          "+ Crushed Red Pepper (on the side)",
-          "+ Umami Seasoning (on the side)"
-        ],
-        "Premiums": [
-          "+ Warm Portobello Mix",
-          "+ Hummus",
-          "+ Parmesan Crisps",
-          "+ White Cheddar",
-          "+ Crumbled Bacon",
-          "+ Napa Cabbage Slaw",
-          "+ Shaved Parmesan",
-          "+ Feta Crumble",
-          "+ Sweet Onion Jammy"
-        ]
-      }
-    },
-    {
-      "name": "Chicky Chicky Parm Parm",
-      "category": "Featured Menu",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal",
-          "numbers": {
-            "calories": {
-              "value": 1115,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "protein": {
-              "value": 56,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "carbs": {
-              "value": 79,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "totalFat": {
-              "value": 57,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "satFat": {
-              "value": 17,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "cholesterol": {
-              "value": 125,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "sodium": {
-              "value": 2846,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "fiber": {
-              "value": 4,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            },
-            "sugars": {
-              "value": 4,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Chicky Chicky Parm Parm) 1115 cal"
-            }
-          }
-        }
-      ],
-      "edits": {
-        "Bases": [
-          "[in] Golden Quinoa",
-          "+ Chopped Romaine",
-          "+ Organic Shredded Kale",
-          "+ Organic Spring Mix",
-          "+ Organic Baby Spinach",
-          "+ Organic Arugula",
-          "+ Wild Rice",
-          "+ Umami Rice"
-        ],
-        "Tortilla": [
-          "[in] Tortilla"
-        ],
-        "Toppings": [
-          "[in] Basil",
-          "[in] Tomatoes",
-          "[in] Garlic Breadcrumbs",
-          "+ Seasoned Chickpeas",
-          "+ Spicy Broccoli",
-          "+ Roasted Sweet Potatoes",
-          "+ Corn Salsa",
-          "+ Pickled Onions",
-          "+ Cucumbers",
-          "+ Raw Carrots",
-          "+ Shredded Cabbage",
-          "+ Apples",
-          "+ Crispy Onions",
-          "+ Roasted Almonds",
-          "+ Crispy Rice",
-          "+ Crispy Noodles",
-          "+ Sesame Crunch",
-          "+ Cilantro",
-          "+ Nori Sesame Seasoning",
-          "+ Pickle Spear"
-        ],
-        "Premiums": [
-          "[in] Parmesan Crisps",
-          "[in] Shaved Parmesan",
-          "[in] White Cheddar",
-          "+ Warm Portobello Mix",
-          "+ Hummus",
-          "+ Crumbled Bacon",
-          "+ Napa Cabbage Slaw",
-          "+ Feta Crumble",
-          "+ Sweet Onion Jammy"
-        ],
-        "Mains": [
-          "[in] Antibiotic-Free Roasted Chicken",
-          "+ Antibiotic-Free Blackened Chicken",
-          "+ Roasted Tofu",
-          "+ Antibiotic-Free Miso Glazed Salmon",
-          "+ Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
-          "+ Antibiotic-Free Rotisserie-Seasoned Chicken",
-          "+ Avocado Mash"
-        ],
-        "Dressings (Mixed-in)": [
-          "[in] Pesto Vinaigrette",
-          "[in] Sweetgreen Hot Sauce",
-          "+ Balsamic Vinaigrette",
-          "+ Green Goddess Ranch",
-          "+ Charred Jalapeño Ranch",
-          "+ Caesar",
-          "+ Spicy Cashew",
-          "+ Lime Cilantro Jalapeño Sauce",
-          "+ Hot Honey Mustard Sauce",
-          "+ Miso Sesame Ginger",
-          "+ Citrus Sesame Vinaigrette",
-          "+ Honey BBQ Sauce",
-          "+ Garlic Aioli",
-          "+ Extra Virgin Olive Oil",
-          "+ Balsamic Vinegar",
-          "+ Lime Squeeze",
-          "+ Lemon Squeeze",
-          "+ Crushed Red Pepper",
-          "+ Umami Seasoning"
-        ],
-        "Dressings (On the side)": [
-          "[in] Pesto Vinaigrette (on the side)",
-          "+ Balsamic Vinaigrette (on the side)",
-          "+ Green Goddess Ranch (on the side)",
-          "+ Charred Jalapeño Ranch (on the side)",
-          "+ Caesar (on the side)",
-          "+ Spicy Cashew (on the side)",
-          "+ Lime Cilantro Jalapeño Sauce (on the side)",
-          "+ Sweetgreen Hot Sauce (on the side)",
-          "+ Hot Honey Mustard Sauce (on the side)",
-          "+ Miso Sesame Ginger (on the side)",
-          "+ Citrus Sesame Vinaigrette (on the side)",
-          "+ Honey BBQ Sauce (on the side)",
-          "+ Garlic Aioli (on the side)",
-          "+ Extra Virgin Olive Oil (on the side)",
-          "+ Balsamic Vinegar (on the side)",
-          "+ Crushed Red Pepper (on the side)",
-          "+ Umami Seasoning (on the side)"
-        ]
-      }
-    },
-    {
-      "name": "Literally The Best Ever",
-      "category": "Featured Menu",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal",
-          "numbers": {
-            "calories": {
-              "value": 920,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "protein": {
-              "value": 21,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "carbs": {
-              "value": 75,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "totalFat": {
-              "value": 54,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "satFat": {
-              "value": 6,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "cholesterol": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "sodium": {
-              "value": 2320,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "fiber": {
-              "value": 8,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            },
-            "sugars": {
-              "value": 9,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Literally The Best Ever) 920 cal"
-            }
-          }
-        }
-      ],
-      "edits": {
-        "Bases": [
-          "[in] Chopped Romaine",
-          "+ Organic Shredded Kale",
-          "+ Organic Spring Mix",
-          "+ Organic Baby Spinach",
-          "+ Organic Arugula",
-          "+ Wild Rice",
-          "+ Golden Quinoa",
-          "+ Umami Rice"
-        ],
-        "Tortilla": [
-          "[in] Tortilla"
-        ],
-        "Toppings": [
-          "[in] Tomatoes",
-          "[in] Pickled Onions",
-          "[in] Raw Carrots",
-          "[in] Seasoned Chickpeas",
-          "+ Spicy Broccoli",
-          "+ Roasted Sweet Potatoes",
-          "+ Corn Salsa",
-          "+ Cucumbers",
-          "+ Shredded Cabbage",
-          "+ Apples",
-          "+ Garlic Breadcrumbs",
-          "+ Crispy Onions",
-          "+ Roasted Almonds",
-          "+ Crispy Rice",
-          "+ Crispy Noodles",
-          "+ Sesame Crunch",
-          "+ Cilantro",
-          "+ Basil",
-          "+ Nori Sesame Seasoning",
-          "+ Pickle Spear"
-        ],
-        "Mains": [
-          "[in] Roasted Tofu",
-          "+ Antibiotic-Free Blackened Chicken",
-          "+ Antibiotic-Free Roasted Chicken",
-          "+ Antibiotic-Free Miso Glazed Salmon",
-          "+ Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
-          "+ Antibiotic-Free Rotisserie-Seasoned Chicken",
-          "+ Avocado Mash"
-        ],
-        "Dressings (Mixed-in)": [
-          "[x2] Pesto Vinaigrette (2 portions)",
-          "+ Balsamic Vinaigrette",
-          "+ Green Goddess Ranch",
-          "+ Charred Jalapeño Ranch",
-          "+ Caesar",
-          "+ Spicy Cashew",
-          "+ Lime Cilantro Jalapeño Sauce",
-          "+ Sweetgreen Hot Sauce",
-          "+ Hot Honey Mustard Sauce",
-          "+ Miso Sesame Ginger",
-          "+ Citrus Sesame Vinaigrette",
-          "+ Honey BBQ Sauce",
-          "+ Garlic Aioli",
-          "+ Extra Virgin Olive Oil",
-          "+ Balsamic Vinegar",
-          "+ Lime Squeeze",
-          "+ Lemon Squeeze",
-          "+ Crushed Red Pepper",
-          "+ Umami Seasoning"
-        ],
-        "Dressings (On the side)": [
-          "[in] Lime Cilantro Jalapeño Sauce (on the side)",
-          "+ Balsamic Vinaigrette (on the side)",
-          "+ Green Goddess Ranch (on the side)",
-          "+ Charred Jalapeño Ranch (on the side)",
-          "+ Caesar (on the side)",
-          "+ Pesto Vinaigrette (on the side)",
-          "+ Spicy Cashew (on the side)",
-          "+ Sweetgreen Hot Sauce (on the side)",
-          "+ Hot Honey Mustard Sauce (on the side)",
-          "+ Miso Sesame Ginger (on the side)",
-          "+ Citrus Sesame Vinaigrette (on the side)",
-          "+ Honey BBQ Sauce (on the side)",
-          "+ Garlic Aioli (on the side)",
-          "+ Extra Virgin Olive Oil (on the side)",
-          "+ Balsamic Vinegar (on the side)",
-          "+ Crushed Red Pepper (on the side)",
-          "+ Umami Seasoning (on the side)"
-        ],
-        "Premiums": [
-          "+ Warm Portobello Mix",
-          "+ Hummus",
-          "+ Parmesan Crisps",
-          "+ White Cheddar",
-          "+ Crumbled Bacon",
-          "+ Napa Cabbage Slaw",
-          "+ Shaved Parmesan",
-          "+ Feta Crumble",
-          "+ Sweet Onion Jammy"
-        ]
-      }
-    },
     {
       "name": "Jammy Sunday Chicken",
       "category": "Warm Plates",
@@ -6660,6 +5872,148 @@
       ]
     },
     {
+      "name": "Ginger Greens",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "Regular",
+          "completeness": "full",
+          "missing": [],
+          "from": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal",
+          "numbers": {
+            "calories": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "carbs": {
+              "value": 26,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "sodium": {
+              "value": 130,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            },
+            "sugars": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
+            }
+          }
+        },
+        {
+          "label": "Large",
+          "completeness": "full",
+          "missing": [],
+          "from": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal",
+          "numbers": {
+            "calories": {
+              "value": 160,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "protein": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "carbs": {
+              "value": 39,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "sodium": {
+              "value": 190,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "fiber": {
+              "value": 1,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            },
+            "sugars": {
+              "value": 29,
+              "level": "L1",
+              "method": "published",
+              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Signature Lemonade",
       "category": "Drinks",
       "variants": [
@@ -7709,216 +7063,74 @@
       ]
     },
     {
-      "name": "Ginger Greens",
-      "category": "Drinks",
-      "variants": [
-        {
-          "label": "Regular",
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal",
-          "numbers": {
-            "calories": {
-              "value": 110,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "protein": {
-              "value": 1,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "carbs": {
-              "value": 26,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "totalFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "satFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "cholesterol": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "sodium": {
-              "value": 130,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "fiber": {
-              "value": 1,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            },
-            "sugars": {
-              "value": 19,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Regular)) 110 cal"
-            }
-          }
-        },
-        {
-          "label": "Large",
-          "completeness": "full",
-          "missing": [],
-          "from": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal",
-          "numbers": {
-            "calories": {
-              "value": 160,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "protein": {
-              "value": 1,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "carbs": {
-              "value": 39,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "totalFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "satFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "transFat": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "cholesterol": {
-              "value": 0,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "sodium": {
-              "value": 190,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "fiber": {
-              "value": 1,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            },
-            "sugars": {
-              "value": 29,
-              "level": "L1",
-              "method": "published",
-              "source": "Sweetgreen nutrition table, union-square (Ginger Greens (Large)) 160 cal"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "name": "Mediterranean Market",
+      "name": "Golden Hour Hummus",
       "category": "Featured Menu",
       "store": "Back Bay (Boston)",
       "variants": [
         {
           "completeness": "full",
           "missing": [],
-          "from": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal",
+          "from": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal",
           "numbers": {
             "calories": {
               "value": 655,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "protein": {
-              "value": 40,
+              "value": 41,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "carbs": {
-              "value": 53,
+              "value": 55,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "totalFat": {
-              "value": 31,
+              "value": 30,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "satFat": {
               "value": 8,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "transFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "cholesterol": {
               "value": 110,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "sodium": {
-              "value": 2668,
+              "value": 2818,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "fiber": {
               "value": 10,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             },
             "sugars": {
-              "value": 11,
+              "value": 13,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mediterranean Market) 655 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Golden Hour Hummus) 655 cal"
             }
           }
         }
@@ -7957,9 +7169,10 @@
           "+ Pickle Spear"
         ],
         "Premiums": [
-          "[in] Antibiotic-Free Blackened Chicken",
           "[in] Hummus",
           "[in] Feta Crumble",
+          "[in] Antibiotic-Free Spicy Golden Chicken",
+          "+ Antibiotic-Free Blackened Chicken",
           "+ Antibiotic-Free Roasted Chicken",
           "+ Antibiotic-Free Miso Glazed Salmon",
           "+ Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
@@ -8002,74 +7215,74 @@
       }
     },
     {
-      "name": "Mezze Medley",
+      "name": "Spicy Chicken & Hummus",
       "category": "Featured Menu",
       "store": "Back Bay (Boston)",
       "variants": [
         {
           "completeness": "full",
           "missing": [],
-          "from": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal",
+          "from": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal",
           "numbers": {
             "calories": {
-              "value": 955,
+              "value": 775,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "protein": {
               "value": 37,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "carbs": {
-              "value": 103,
+              "value": 104,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "totalFat": {
-              "value": 46,
+              "value": 26,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "satFat": {
-              "value": 5,
+              "value": 4,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "transFat": {
               "value": 0,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "cholesterol": {
-              "value": 105,
+              "value": 80,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "sodium": {
-              "value": 3220,
+              "value": 3020,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "fiber": {
               "value": 9,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             },
             "sugars": {
-              "value": 15,
+              "value": 17,
               "level": "L1",
               "method": "published",
-              "source": "Sweetgreen nutrition table, back-bay (Mezze Medley) 955 cal"
+              "source": "Sweetgreen nutrition table, back-bay (Spicy Chicken & Hummus) 775 cal"
             }
           }
         }
@@ -8103,9 +7316,10 @@
           "+ Pickle Spear"
         ],
         "Premiums": [
-          "[in] Antibiotic-Free Blackened Chicken",
           "[in] Hummus",
           "[in] Napa Cabbage Slaw",
+          "[in] Antibiotic-Free Spicy Golden Chicken",
+          "+ Antibiotic-Free Blackened Chicken",
           "+ Antibiotic-Free Roasted Chicken",
           "+ Antibiotic-Free Miso Glazed Salmon",
           "+ Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
@@ -8124,9 +7338,9 @@
         ],
         "Dressings": [
           "[in] Lemon Squeeze",
-          "[in] Green Goddess Ranch",
           "[in] Smoky Tahini Dressing",
           "+ Balsamic Vinaigrette",
+          "+ Green Goddess Ranch",
           "+ Charred Jalapeño Ranch",
           "+ Caesar",
           "+ Pesto Vinaigrette",

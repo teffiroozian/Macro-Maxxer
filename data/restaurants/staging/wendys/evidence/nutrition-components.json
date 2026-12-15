@@ -7,7 +7,7 @@
   "sourceCode": "ORDER.WENDYS",
   "version": "2.26.3"
  },
- "retrievedAt": "2026-12-04T01:27:39.330Z",
+ "retrievedAt": "2026-12-15T18:25:59.666Z",
  "note": "x100: 100 units of the component alone (divide by 100). light/extra: one unit with action 16 (Light) or 4 (Extra). Product id 0: components are looked up by id alone.",
  "components": {
   "1": {

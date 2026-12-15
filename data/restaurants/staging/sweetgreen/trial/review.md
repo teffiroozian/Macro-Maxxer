@@ -1,11 +1,11 @@
 # Sweetgreen trial import
 
-Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2026), full panels. Parts: Sweetgreen's ordering site, read 2026-12-09.
+Cards: Sweetgreen's nutrition table for union-square (last updated December 15, 2026), full panels. Parts: Sweetgreen's ordering site, read 2026-12-15.
 
 ## Score
 
-- 60 items in 64 versions + 4 bundles: 64 full panel, 0 partial, 0 calories only, 0 none.
-  - Featured Menu: 6 entries
+- 56 items in 60 versions + 4 bundles: 60 full panel, 0 partial, 0 calories only, 0 none.
+  - Featured Menu: 2 entries
   - Warm Plates: 5 entries
   - Wraps: 4 entries
   - Bowls: 7 entries
@@ -16,7 +16,7 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
   - Dessert: 4 entries
   - Drinks: 15 entries
   - Catering: 4 entries
-- Edits on 35 items (257 ingredient records). Removals: 256 exact, 10 Estimated, 0 skipped. 1817 add-ons, 1512 with Extra, 58 with Light.
+- Edits on 31 items (247 ingredient records). Removals: 216 exact, 10 Estimated, 0 skipped. 1535 add-ons, 1370 with Extra, 48 with Light.
 
 ## Rules
 
@@ -32,18 +32,18 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
 - Bottled and canned drinks use the maker's own label from data/packaged-drinks.json; Sweetgreen's table row is checked against it.
 - Harney & Sons Organic Lemonade: harney.com's own lemonade (16 oz, 170 cal, cane sugar) is not the maple lemonade Sweetgreen sells (80 cal on Sweetgreen's table); no Harney label matches, so Sweetgreen's table is used.
 - Plain water: Sweetgreen's table prints 0 for every nutrient and there is no maker's label to read (house still/sparkling water).
-- Sold at some stores only (seen in the ordering menus of 6 stores on 2026-12-09); each comes from its own store's table and ordering data and says which store.
+- Sold at some stores only (all 292 stores' ordering menus read 2026-12-15: Golden Hour Hummus and Spicy Chicken & Hummus at 18, Mott's Apple Juice at 44); each comes from its own store's table and ordering data and says which store.
 
 ## Card checks (table vs ordering site, parts vs card)
 
-- 64 of 64 table cards equal the ordering site's calories.
-- 32 of 34 items: default parts add up exactly to the card.
+- 60 of 60 table cards equal the ordering site's calories.
+- 28 of 30 items: default parts add up exactly to the card.
   - Hummus + Focaccia: parts 80 vs card 290
-  - Mediterranean Market: parts 675 vs card 655
+  - Golden Hour Hummus: parts 675 vs card 655
 
 ## Parts over the card (scaled to fit, Estimated)
 
-- Mediterranean Market: parts 675 > card 655: each default part scaled x 0.97 to fit the card (Estimated removals)
+- Golden Hour Hummus: parts 675 > card 655: each default part scaled x 0.97 to fit the card (Estimated removals)
 
 ## Packaged drinks
 
@@ -57,10 +57,6 @@ Cards: Sweetgreen's nutrition table for union-square (last updated December 7, 2
 
 ## Menu page cross-check
 
-- Meat Tornado: menu page 1245 cal 72P 107C 49F vs card 1245 72P 107C 49F (match)
-- Chicky Chicky Parm Parm: menu page 1005 cal 56P 79C 57F vs card 1115 56P 79C 57F (conflict)
-- Literally The Best Ever: menu page 780 cal 21P 75C 54F vs card 920 21P 75C 54F (conflict)
-- JJ's Diner: menu page 965 cal 37P 108C 59F vs card 1135 37P 108C 59F (conflict)
 - Jammy Sunday Chicken: menu page 960 cal 40P 99C 47F vs card 960 40P 99C 47F (match)
 - Wild Chicken Bello: menu page 965 cal 39P 105C 43F vs card 965 39P 105C 43F (match)
 - Umami Chicken Rice: menu page 1070 cal 55P 96C 48F vs card 1070 55P 96C 48F (match)

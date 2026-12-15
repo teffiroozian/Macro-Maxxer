@@ -1,7 +1,7 @@
 {
   "restaurant": "wendys",
-  "generatedAt": "2026-12-05T06:32:08.773Z",
-  "evidenceRetrievedAt": "2026-12-04T01:27:24.846Z",
+  "generatedAt": "2026-12-15T18:26:16.923Z",
+  "evidenceRetrievedAt": "2026-12-15T18:25:48.690Z",
   "sources": [
     {
       "id": "wendys-ordering",
@@ -27,10 +27,10 @@
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 124,
+    "items": 122,
     "variants": 199,
     "hiddenBundleVersions": 21,
-    "bundles": 14,
+    "bundles": 12,
     "combos": 25,
     "ingredientRecords": 850,
     "itemsWithEdits": 78
@@ -134,24 +134,6 @@
   "noUnit": [],
   "iceIgnored": 30,
   "bundleTotals": [
-    {
-      "name": "Wendy's® Holiday Box, Dave's Double®",
-      "calories": 1250,
-      "picks": [
-        "Dave's Double® 810",
-        "French Fries Small 260",
-        "Coca-Cola® Small 180"
-      ]
-    },
-    {
-      "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets",
-      "calories": 870,
-      "picks": [
-        "10 PC. Chicken Nuggets 430",
-        "French Fries Small 260",
-        "Coca-Cola® Small 180"
-      ]
-    },
     {
       "name": "Kids' 4PC Nuggets",
       "calories": 470,
@@ -19030,188 +19012,6 @@
               "source": "wendys-nutrition-service"
             }
           }
-        }
-      ]
-    },
-    {
-      "name": "Wendy's® Holiday Box, Dave's Double®",
-      "category": "Bundles",
-      "bundle": true,
-      "url": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-daves-double",
-      "total": {
-        "calories": 1250,
-        "level": "L2",
-        "method": "calculated: sum of default picks",
-        "source": "wendys-nutrition-service"
-      },
-      "slots": [
-        {
-          "label": "Dave's",
-          "options": [
-            "Dave's Double®",
-            "Dave's Triple®"
-          ],
-          "default": "Dave's Double®"
-        },
-        {
-          "label": "Side",
-          "options": [
-            "French Fries (Small/Medium/Large)",
-            "Chili (Small/Large)",
-            "Sour Cream and Chive Baked Potato",
-            "Baconator Fries",
-            "Chili Cheese Fries",
-            "Cheese Fries",
-            "Bacon Cheese Baked Potato",
-            "Chili & Cheese Baked Potato",
-            "Cheese Baked Potato",
-            "Plain Baked Potato",
-            "Apple Bites"
-          ],
-          "default": "French Fries"
-        },
-        {
-          "label": "Drink",
-          "options": [
-            "Coca-Cola® (Small/Medium/Large)",
-            "Coca-Cola® Zero Sugar (Small/Medium/Large)",
-            "Diet Coke® (Small/Medium/Large)",
-            "Sprite® (Small/Medium/Large)",
-            "Dr Pepper® (Small/Medium/Large)",
-            "Barq's® Root Beer (Small/Medium/Large)",
-            "Fanta® Orange (Small/Medium/Large)",
-            "Hi-C® Flashin' Fruit Punch® (Small/Medium/Large)",
-            "Minute Maid® Light Lemonade (Small/Medium/Large)",
-            "Diet Dr Pepper® (Small/Medium/Large)",
-            "Pineapple Mango Lemonade (Small/Medium/Large)",
-            "All-Natural Lemonade (Small/Medium/Large)",
-            "Pineapple Citrus Sparkling Energy (Small/Medium)",
-            "Watermelon Lemonade (Small/Medium/Large)",
-            "Strawberry Lemonade (Small/Medium/Large)",
-            "Sprite® Watermelon (Small/Medium/Large)",
-            "Watermelon Sparkling Energy (Small/Medium)",
-            "Regular Hot Coffee (Small/Medium/Large)",
-            "Classic Chocolate Frosty® (Small/Medium/Large)",
-            "Vanilla Frosty® (Small/Medium/Large)",
-            "OREO® Brownie Vanilla Frosty Fusion™ (Small/Medium/Large)",
-            "Caramel Crunch Vanilla Frosty Fusion™ (Small/Medium/Large)",
-            "Brownie Batter Vanilla Frosty Swirl™ (Small/Medium/Large)",
-            "Strawberry Vanilla Frosty Swirl™ (Small/Medium/Large)",
-            "Caramel Vanilla Frosty Swirl™",
-            "Peppermint Frosty Swirl®, Vanilla (Small/Medium/Large)",
-            "Peppermint Frosty Swirl®, Chocolate (Small/Medium/Large)",
-            "OREO® Brownie Chocolate Frosty Fusion™ (Small/Medium/Large)",
-            "Caramel Crunch Chocolate Frosty Fusion™ (Small/Medium/Large)",
-            "Brownie Batter Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Strawberry Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Caramel Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Peppermint Brownie Frosty Fusion®, Vanilla (Small/Medium/Large)",
-            "Peppermint Brownie Frosty Fusion®, Chocolate (Small/Medium/Large)",
-            "Cookie Dough Frosty Fusion®, Vanilla (Small/Medium/Large)",
-            "Cookie Dough Frosty Fusion®, Chocolate (Small/Medium/Large)",
-            "Honest Kids® Fruit Punch",
-            "Pure Life® Bottled Water",
-            "Milk",
-            "Chocolate Milk",
-            "Simply Orange® Juice",
-            "Cold Brew (Small/Medium/Large)",
-            "Caramel Cold Brew with Cream (Small/Medium/Large)",
-            "Vanilla Cold Brew with Cream (Small/Medium/Large)",
-            "Chocolate Cold Brew with Cream (Small/Medium/Large)",
-            "Cold Brew with Cream and Sugar (Small/Medium/Large)"
-          ],
-          "default": "Coca-Cola®"
-        }
-      ]
-    },
-    {
-      "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets",
-      "category": "Bundles",
-      "bundle": true,
-      "url": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-10-pc-chicken-nuggets",
-      "total": {
-        "calories": 870,
-        "level": "L2",
-        "method": "calculated: sum of default picks",
-        "source": "wendys-nutrition-service"
-      },
-      "slots": [
-        {
-          "label": "10pc Nuggets",
-          "options": [
-            "10 PC. Chicken Nuggets",
-            "10 PC. Spicy Chicken Nuggets"
-          ],
-          "default": "10 PC. Chicken Nuggets"
-        },
-        {
-          "label": "Side",
-          "options": [
-            "French Fries (Small/Medium/Large)",
-            "Chili (Small/Large)",
-            "Sour Cream and Chive Baked Potato",
-            "Baconator Fries",
-            "Chili Cheese Fries",
-            "Cheese Fries",
-            "Bacon Cheese Baked Potato",
-            "Chili & Cheese Baked Potato",
-            "Cheese Baked Potato",
-            "Plain Baked Potato",
-            "Apple Bites"
-          ],
-          "default": "French Fries"
-        },
-        {
-          "label": "Drink",
-          "options": [
-            "Coca-Cola® (Small/Medium/Large)",
-            "Coca-Cola® Zero Sugar (Small/Medium/Large)",
-            "Diet Coke® (Small/Medium/Large)",
-            "Sprite® (Small/Medium/Large)",
-            "Dr Pepper® (Small/Medium/Large)",
-            "Barq's® Root Beer (Small/Medium/Large)",
-            "Fanta® Orange (Small/Medium/Large)",
-            "Hi-C® Flashin' Fruit Punch® (Small/Medium/Large)",
-            "Minute Maid® Light Lemonade (Small/Medium/Large)",
-            "Diet Dr Pepper® (Small/Medium/Large)",
-            "Pineapple Mango Lemonade (Small/Medium/Large)",
-            "All-Natural Lemonade (Small/Medium/Large)",
-            "Pineapple Citrus Sparkling Energy (Small/Medium)",
-            "Watermelon Lemonade (Small/Medium/Large)",
-            "Strawberry Lemonade (Small/Medium/Large)",
-            "Sprite® Watermelon (Small/Medium/Large)",
-            "Watermelon Sparkling Energy (Small/Medium)",
-            "Regular Hot Coffee (Small/Medium/Large)",
-            "Classic Chocolate Frosty® (Small/Medium/Large)",
-            "Vanilla Frosty® (Small/Medium/Large)",
-            "OREO® Brownie Vanilla Frosty Fusion™ (Small/Medium/Large)",
-            "Caramel Crunch Vanilla Frosty Fusion™ (Small/Medium/Large)",
-            "Brownie Batter Vanilla Frosty Swirl™ (Small/Medium/Large)",
-            "Strawberry Vanilla Frosty Swirl™ (Small/Medium/Large)",
-            "Caramel Vanilla Frosty Swirl™",
-            "Peppermint Frosty Swirl®, Vanilla (Small/Medium/Large)",
-            "Peppermint Frosty Swirl®, Chocolate (Small/Medium/Large)",
-            "OREO® Brownie Chocolate Frosty Fusion™ (Small/Medium/Large)",
-            "Caramel Crunch Chocolate Frosty Fusion™ (Small/Medium/Large)",
-            "Brownie Batter Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Strawberry Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Caramel Chocolate Frosty Swirl™ (Small/Medium/Large)",
-            "Peppermint Brownie Frosty Fusion®, Vanilla (Small/Medium/Large)",
-            "Peppermint Brownie Frosty Fusion®, Chocolate (Small/Medium/Large)",
-            "Cookie Dough Frosty Fusion®, Vanilla (Small/Medium/Large)",
-            "Cookie Dough Frosty Fusion®, Chocolate (Small/Medium/Large)",
-            "Honest Kids® Fruit Punch",
-            "Pure Life® Bottled Water",
-            "Milk",
-            "Chocolate Milk",
-            "Simply Orange® Juice",
-            "Cold Brew (Small/Medium/Large)",
-            "Caramel Cold Brew with Cream (Small/Medium/Large)",
-            "Vanilla Cold Brew with Cream (Small/Medium/Large)",
-            "Chocolate Cold Brew with Cream (Small/Medium/Large)",
-            "Cold Brew with Cream and Sugar (Small/Medium/Large)"
-          ],
-          "default": "Coca-Cola®"
         }
       ]
     },

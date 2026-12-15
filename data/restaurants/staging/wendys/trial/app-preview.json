@@ -8,7 +8,7 @@
     "isMacroFriendly": false,
     "nutritionSourceUrl": "https://order.wendys.com/us/en/national/menu",
     "nutritionSourceAttribution": "Wendy's online ordering menu and Wendy's own nutrition service (the numbers its menu shows). Trial import, not published.",
-    "lastUpdated": "2026-12-04T01:27:24.846Z",
+    "lastUpdated": "2026-12-15T18:25:48.690Z",
     "description": "Trial import: full nutrition, sizes, ingredient edits, combos and bundles. Isolated staged preview; not published."
   },
   "menu": {
@@ -63,7 +63,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/daves-single",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:52.417Z",
+              "retrievedAt": "2026-12-15T18:23:17.571Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3835",
               "matchedBy": "ordering-site externalId"
@@ -581,7 +581,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/daves-double",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:52.895Z",
+              "retrievedAt": "2026-12-15T18:23:18.158Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3836",
               "matchedBy": "ordering-site externalId"
@@ -1099,7 +1099,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/daves-triple",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:53.351Z",
+              "retrievedAt": "2026-12-15T18:23:18.630Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3837",
               "matchedBy": "ordering-site externalId"
@@ -1617,7 +1617,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/baconator",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:53.839Z",
+              "retrievedAt": "2026-12-15T18:23:19.035Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3838",
               "matchedBy": "ordering-site externalId"
@@ -2134,7 +2134,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/son-of-baconator",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:54.264Z",
+              "retrievedAt": "2026-12-15T18:23:19.809Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3834",
               "matchedBy": "ordering-site externalId"
@@ -2651,7 +2651,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/big-bacon-classic",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:54.742Z",
+              "retrievedAt": "2026-12-15T18:23:20.234Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3833",
               "matchedBy": "ordering-site externalId"
@@ -3170,7 +3170,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/big-bacon-classic-double",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:55.209Z",
+              "retrievedAt": "2026-12-15T18:23:20.581Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3841",
               "matchedBy": "ordering-site externalId"
@@ -3289,7 +3289,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/big-bacon-classic-triple",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:55.591Z",
+              "retrievedAt": "2026-12-15T18:23:21.136Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3842",
               "matchedBy": "ordering-site externalId"
@@ -3408,7 +3408,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/bacon-double-stack-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:55.950Z",
+              "retrievedAt": "2026-12-15T18:23:21.571Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3713",
               "matchedBy": "ordering-site externalId"
@@ -3522,7 +3522,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/jr-bacon-cheeseburger",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:56.379Z",
+              "retrievedAt": "2026-12-15T18:23:22.184Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3715",
               "matchedBy": "ordering-site externalId"
@@ -3635,7 +3635,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/jr-cheeseburger-deluxe",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:56.731Z",
+              "retrievedAt": "2026-12-15T18:23:22.726Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3905",
               "matchedBy": "ordering-site externalId"
@@ -3751,7 +3751,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/jr-cheeseburger",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:57.164Z",
+              "retrievedAt": "2026-12-15T18:23:23.227Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3714",
               "matchedBy": "ordering-site externalId"
@@ -3864,7 +3864,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/double-stack-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:57.489Z",
+              "retrievedAt": "2026-12-15T18:23:23.668Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3717",
               "matchedBy": "ordering-site externalId"
@@ -3977,7 +3977,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/hamburgers/jr-hamburger",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:57.885Z",
+              "retrievedAt": "2026-12-15T18:23:24.109Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3730",
               "matchedBy": "ordering-site externalId"
@@ -4088,7 +4088,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/nuggs-party-pack",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:58.393Z",
+              "retrievedAt": "2026-12-15T18:23:24.507Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2292",
               "matchedBy": "ordering-site externalId"
@@ -4139,7 +4139,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/nuggs-party-pack",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:25:58.393Z",
+                  "retrievedAt": "2026-12-15T18:23:24.507Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2292",
                   "matchedBy": "ordering-site externalId"
@@ -4190,7 +4190,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/nuggs-party-pack",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:25:58.393Z",
+                  "retrievedAt": "2026-12-15T18:23:24.507Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2293",
                   "matchedBy": "ordering-site externalId"
@@ -4355,7 +4355,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/10-pc-spicy-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:58.792Z",
+              "retrievedAt": "2026-12-15T18:23:24.921Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 382",
               "matchedBy": "ordering-site externalId"
@@ -4855,7 +4855,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/6-pc-spicy-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:59.233Z",
+              "retrievedAt": "2026-12-15T18:23:25.304Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 381",
               "matchedBy": "ordering-site externalId"
@@ -4955,7 +4955,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/4-pc-spicy-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:59.674Z",
+              "retrievedAt": "2026-12-15T18:23:25.764Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 452",
               "matchedBy": "ordering-site externalId"
@@ -5055,7 +5055,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/classic-chicken-sandwich",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:00.042Z",
+              "retrievedAt": "2026-12-15T18:23:26.217Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3839",
               "matchedBy": "ordering-site externalId"
@@ -5568,7 +5568,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/spicy-chicken-sandwich",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:00.390Z",
+              "retrievedAt": "2026-12-15T18:23:26.691Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3840",
               "matchedBy": "ordering-site externalId"
@@ -6081,7 +6081,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/grilled-chicken-wrap",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:00.760Z",
+              "retrievedAt": "2026-12-15T18:23:27.135Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 299",
               "matchedBy": "ordering-site externalId"
@@ -6588,7 +6588,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/asiago-ranch-club-sandwich-classic",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:01.107Z",
+              "retrievedAt": "2026-12-15T18:23:27.545Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3708",
               "matchedBy": "ordering-site externalId"
@@ -7103,7 +7103,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/asiago-ranch-club-sandwich-spicy",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:01.459Z",
+              "retrievedAt": "2026-12-15T18:23:27.939Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3727",
               "matchedBy": "ordering-site externalId"
@@ -7218,7 +7218,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/crispy-chicken-blt",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:01.860Z",
+              "retrievedAt": "2026-12-15T18:23:28.359Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3718",
               "matchedBy": "ordering-site externalId"
@@ -7329,7 +7329,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/crispy-chicken-sandwich",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:02.278Z",
+              "retrievedAt": "2026-12-15T18:23:28.796Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3719",
               "matchedBy": "ordering-site externalId"
@@ -7437,7 +7437,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/10-pc-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:02.990Z",
+              "retrievedAt": "2026-12-15T18:23:29.207Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 248",
               "matchedBy": "ordering-site externalId"
@@ -7937,7 +7937,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/6-pc-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:03.700Z",
+              "retrievedAt": "2026-12-15T18:23:29.532Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 33",
               "matchedBy": "ordering-site externalId"
@@ -8037,7 +8037,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more/4-pc-chicken-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:04.048Z",
+              "retrievedAt": "2026-12-15T18:23:29.923Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 35",
               "matchedBy": "ordering-site externalId"
@@ -8137,7 +8137,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/tenders/3-pc-tenders",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:04.427Z",
+              "retrievedAt": "2026-12-15T18:23:30.330Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3797",
               "matchedBy": "ordering-site externalId"
@@ -8637,7 +8637,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/tenders/4-pc-tenders",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:04.898Z",
+              "retrievedAt": "2026-12-15T18:23:30.773Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3798",
               "matchedBy": "ordering-site externalId"
@@ -9137,7 +9137,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/french-fries",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:05.291Z",
+              "retrievedAt": "2026-12-15T18:23:31.181Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2546",
               "matchedBy": "ordering-site externalId"
@@ -9188,7 +9188,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/french-fries",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:05.291Z",
+                  "retrievedAt": "2026-12-15T18:23:31.181Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2546",
                   "matchedBy": "ordering-site externalId"
@@ -9239,7 +9239,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/french-fries",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:05.291Z",
+                  "retrievedAt": "2026-12-15T18:23:31.181Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 21",
                   "matchedBy": "ordering-site externalId"
@@ -9290,7 +9290,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/french-fries",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:05.291Z",
+                  "retrievedAt": "2026-12-15T18:23:31.181Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 22",
                   "matchedBy": "ordering-site externalId"
@@ -9341,7 +9341,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/french-fries",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:05.291Z",
+                  "retrievedAt": "2026-12-15T18:23:31.181Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 23",
                   "matchedBy": "ordering-site externalId"
@@ -9566,7 +9566,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/baconator-fries",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:05.831Z",
+              "retrievedAt": "2026-12-15T18:23:31.716Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2143",
               "matchedBy": "ordering-site externalId"
@@ -9672,7 +9672,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/chili-cheese-fries",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:06.192Z",
+              "retrievedAt": "2026-12-15T18:23:32.102Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 435",
               "matchedBy": "ordering-site externalId"
@@ -9779,7 +9779,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/cheese-fries",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:06.530Z",
+              "retrievedAt": "2026-12-15T18:23:32.476Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2614",
               "matchedBy": "ordering-site externalId"
@@ -9884,7 +9884,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/chili",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:06.854Z",
+              "retrievedAt": "2026-12-15T18:23:33.155Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 29",
               "matchedBy": "ordering-site externalId"
@@ -9935,7 +9935,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/chili",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:06.854Z",
+                  "retrievedAt": "2026-12-15T18:23:33.155Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 29",
                   "matchedBy": "ordering-site externalId"
@@ -9986,7 +9986,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/fries-sides/chili",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:06.854Z",
+                  "retrievedAt": "2026-12-15T18:23:33.155Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 30",
                   "matchedBy": "ordering-site externalId"
@@ -10134,7 +10134,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/sour-cream-and-chive-baked-potato",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:07.211Z",
+              "retrievedAt": "2026-12-15T18:23:33.608Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 25",
               "matchedBy": "ordering-site externalId"
@@ -10234,7 +10234,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/plain-baked-potato",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:07.683Z",
+              "retrievedAt": "2026-12-15T18:23:34.141Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2163",
               "matchedBy": "ordering-site externalId"
@@ -10322,7 +10322,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/bacon-cheese-baked-potato",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:08.077Z",
+              "retrievedAt": "2026-12-15T18:23:34.546Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 27",
               "matchedBy": "ordering-site externalId"
@@ -10423,7 +10423,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/chili-cheese-baked-potato",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:08.550Z",
+              "retrievedAt": "2026-12-15T18:23:35.032Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2165",
               "matchedBy": "ordering-site externalId"
@@ -10524,7 +10524,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/cheese-baked-potato",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:08.942Z",
+              "retrievedAt": "2026-12-15T18:23:35.457Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2164",
               "matchedBy": "ordering-site externalId"
@@ -10622,7 +10622,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fries-sides/apple-bites",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:09.443Z",
+              "retrievedAt": "2026-12-15T18:23:36.175Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2555",
               "matchedBy": "ordering-site externalId"
@@ -10691,7 +10691,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads/parmesan-caesar-salad",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:11.228Z",
+              "retrievedAt": "2026-12-15T18:23:37.980Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2928",
               "matchedBy": "ordering-site externalId"
@@ -10799,7 +10799,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads/cobb-salad",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:11.656Z",
+              "retrievedAt": "2026-12-15T18:23:38.498Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3271",
               "matchedBy": "ordering-site externalId"
@@ -10908,7 +10908,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads/apple-pecan-salad",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:12.127Z",
+              "retrievedAt": "2026-12-15T18:23:38.926Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2927",
               "matchedBy": "ordering-site externalId"
@@ -11017,7 +11017,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads/taco-salad",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:12.582Z",
+              "retrievedAt": "2026-12-15T18:23:39.345Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3559",
               "matchedBy": "ordering-site externalId"
@@ -11125,7 +11125,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/regular-hot-coffee",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:13.527Z",
+              "retrievedAt": "2026-12-15T18:23:39.776Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3255",
               "matchedBy": "ordering-site externalId"
@@ -11176,7 +11176,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/regular-hot-coffee",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.527Z",
+                  "retrievedAt": "2026-12-15T18:23:39.776Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3255",
                   "matchedBy": "ordering-site externalId"
@@ -11227,7 +11227,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/regular-hot-coffee",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.527Z",
+                  "retrievedAt": "2026-12-15T18:23:39.776Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3256",
                   "matchedBy": "ordering-site externalId"
@@ -11278,7 +11278,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/regular-hot-coffee",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.527Z",
+                  "retrievedAt": "2026-12-15T18:23:39.776Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3257",
                   "matchedBy": "ordering-site externalId"
@@ -11427,7 +11427,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:13.966Z",
+              "retrievedAt": "2026-12-15T18:23:40.298Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3243",
               "matchedBy": "ordering-site externalId"
@@ -11478,7 +11478,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.966Z",
+                  "retrievedAt": "2026-12-15T18:23:40.298Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3243",
                   "matchedBy": "ordering-site externalId"
@@ -11529,7 +11529,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.966Z",
+                  "retrievedAt": "2026-12-15T18:23:40.298Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3244",
                   "matchedBy": "ordering-site externalId"
@@ -11580,7 +11580,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:13.966Z",
+                  "retrievedAt": "2026-12-15T18:23:40.298Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3245",
                   "matchedBy": "ordering-site externalId"
@@ -11717,7 +11717,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/vanilla-cold-brew-with-cream",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:14.390Z",
+              "retrievedAt": "2026-12-15T18:23:40.748Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3656",
               "matchedBy": "ordering-site externalId"
@@ -11768,7 +11768,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/vanilla-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.390Z",
+                  "retrievedAt": "2026-12-15T18:23:40.748Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3656",
                   "matchedBy": "ordering-site externalId"
@@ -11819,7 +11819,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/vanilla-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.390Z",
+                  "retrievedAt": "2026-12-15T18:23:40.748Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3657",
                   "matchedBy": "ordering-site externalId"
@@ -11870,7 +11870,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/vanilla-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.390Z",
+                  "retrievedAt": "2026-12-15T18:23:40.748Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3658",
                   "matchedBy": "ordering-site externalId"
@@ -12008,7 +12008,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/caramel-cold-brew-with-cream",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:14.780Z",
+              "retrievedAt": "2026-12-15T18:23:41.436Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3662",
               "matchedBy": "ordering-site externalId"
@@ -12059,7 +12059,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/caramel-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.780Z",
+                  "retrievedAt": "2026-12-15T18:23:41.436Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3662",
                   "matchedBy": "ordering-site externalId"
@@ -12110,7 +12110,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/caramel-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.780Z",
+                  "retrievedAt": "2026-12-15T18:23:41.436Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3663",
                   "matchedBy": "ordering-site externalId"
@@ -12161,7 +12161,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/caramel-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:14.780Z",
+                  "retrievedAt": "2026-12-15T18:23:41.436Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3664",
                   "matchedBy": "ordering-site externalId"
@@ -12299,7 +12299,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/chocolate-cold-brew-with-cream",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:15.228Z",
+              "retrievedAt": "2026-12-15T18:23:41.847Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3659",
               "matchedBy": "ordering-site externalId"
@@ -12350,7 +12350,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/chocolate-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.228Z",
+                  "retrievedAt": "2026-12-15T18:23:41.847Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3659",
                   "matchedBy": "ordering-site externalId"
@@ -12401,7 +12401,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/chocolate-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.228Z",
+                  "retrievedAt": "2026-12-15T18:23:41.847Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3660",
                   "matchedBy": "ordering-site externalId"
@@ -12452,7 +12452,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/chocolate-cold-brew-with-cream",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.228Z",
+                  "retrievedAt": "2026-12-15T18:23:41.847Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3661",
                   "matchedBy": "ordering-site externalId"
@@ -12590,7 +12590,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew-with-cream-and-sugar",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:15.644Z",
+              "retrievedAt": "2026-12-15T18:23:42.255Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3665",
               "matchedBy": "ordering-site externalId"
@@ -12641,7 +12641,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew-with-cream-and-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.644Z",
+                  "retrievedAt": "2026-12-15T18:23:42.255Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3665",
                   "matchedBy": "ordering-site externalId"
@@ -12692,7 +12692,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew-with-cream-and-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.644Z",
+                  "retrievedAt": "2026-12-15T18:23:42.255Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3666",
                   "matchedBy": "ordering-site externalId"
@@ -12743,7 +12743,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/coffee/cold-brew-with-cream-and-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.644Z",
+                  "retrievedAt": "2026-12-15T18:23:42.255Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3667",
                   "matchedBy": "ordering-site externalId"
@@ -12881,7 +12881,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-lemonade",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:15.998Z",
+              "retrievedAt": "2026-12-15T18:23:42.649Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3928",
               "matchedBy": "ordering-site externalId"
@@ -12932,7 +12932,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.998Z",
+                  "retrievedAt": "2026-12-15T18:23:42.649Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3928",
                   "matchedBy": "ordering-site externalId"
@@ -12983,7 +12983,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.998Z",
+                  "retrievedAt": "2026-12-15T18:23:42.649Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3929",
                   "matchedBy": "ordering-site externalId"
@@ -13034,7 +13034,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:15.998Z",
+                  "retrievedAt": "2026-12-15T18:23:42.649Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3930",
                   "matchedBy": "ordering-site externalId"
@@ -13100,7 +13100,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-mango-lemonade",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:16.429Z",
+              "retrievedAt": "2026-12-15T18:23:43.289Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2955",
               "matchedBy": "ordering-site externalId"
@@ -13151,7 +13151,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-mango-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.429Z",
+                  "retrievedAt": "2026-12-15T18:23:43.289Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2955",
                   "matchedBy": "ordering-site externalId"
@@ -13202,7 +13202,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-mango-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.429Z",
+                  "retrievedAt": "2026-12-15T18:23:43.289Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2956",
                   "matchedBy": "ordering-site externalId"
@@ -13253,7 +13253,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-mango-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.429Z",
+                  "retrievedAt": "2026-12-15T18:23:43.289Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2957",
                   "matchedBy": "ordering-site externalId"
@@ -13319,7 +13319,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/all-natural-lemonade",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:16.930Z",
+              "retrievedAt": "2026-12-15T18:23:43.741Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 420",
               "matchedBy": "ordering-site externalId"
@@ -13370,7 +13370,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/all-natural-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.930Z",
+                  "retrievedAt": "2026-12-15T18:23:43.741Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 420",
                   "matchedBy": "ordering-site externalId"
@@ -13421,7 +13421,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/all-natural-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.930Z",
+                  "retrievedAt": "2026-12-15T18:23:43.741Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 421",
                   "matchedBy": "ordering-site externalId"
@@ -13472,7 +13472,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/all-natural-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:16.930Z",
+                  "retrievedAt": "2026-12-15T18:23:43.741Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 422",
                   "matchedBy": "ordering-site externalId"
@@ -13538,7 +13538,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/strawberry-lemonade",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:17.432Z",
+              "retrievedAt": "2026-12-15T18:23:44.301Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2001",
               "matchedBy": "ordering-site externalId"
@@ -13589,7 +13589,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/strawberry-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.432Z",
+                  "retrievedAt": "2026-12-15T18:23:44.301Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2001",
                   "matchedBy": "ordering-site externalId"
@@ -13640,7 +13640,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/strawberry-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.432Z",
+                  "retrievedAt": "2026-12-15T18:23:44.301Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2002",
                   "matchedBy": "ordering-site externalId"
@@ -13691,7 +13691,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/strawberry-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.432Z",
+                  "retrievedAt": "2026-12-15T18:23:44.301Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2003",
                   "matchedBy": "ordering-site externalId"
@@ -13757,7 +13757,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite-watermelon",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:17.929Z",
+              "retrievedAt": "2026-12-15T18:23:44.768Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3932",
               "matchedBy": "ordering-site externalId"
@@ -13808,7 +13808,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite-watermelon",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.929Z",
+                  "retrievedAt": "2026-12-15T18:23:44.768Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3932",
                   "matchedBy": "ordering-site externalId"
@@ -13859,7 +13859,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite-watermelon",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.929Z",
+                  "retrievedAt": "2026-12-15T18:23:44.768Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3933",
                   "matchedBy": "ordering-site externalId"
@@ -13910,7 +13910,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite-watermelon",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:17.929Z",
+                  "retrievedAt": "2026-12-15T18:23:44.768Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3938",
                   "matchedBy": "ordering-site externalId"
@@ -13976,7 +13976,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-sparkling-energy",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:18.355Z",
+              "retrievedAt": "2026-12-15T18:23:45.258Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3939",
               "matchedBy": "ordering-site externalId"
@@ -14027,7 +14027,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-sparkling-energy",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:18.355Z",
+                  "retrievedAt": "2026-12-15T18:23:45.258Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3939",
                   "matchedBy": "ordering-site externalId"
@@ -14078,7 +14078,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/watermelon-sparkling-energy",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:18.355Z",
+                  "retrievedAt": "2026-12-15T18:23:45.258Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3940",
                   "matchedBy": "ordering-site externalId"
@@ -14144,7 +14144,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-citrus-sparkling-energy",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:18.813Z",
+              "retrievedAt": "2026-12-15T18:23:45.781Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3740",
               "matchedBy": "ordering-site externalId"
@@ -14195,7 +14195,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-citrus-sparkling-energy",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:18.813Z",
+                  "retrievedAt": "2026-12-15T18:23:45.781Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3740",
                   "matchedBy": "ordering-site externalId"
@@ -14246,7 +14246,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/pineapple-citrus-sparkling-energy",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:18.813Z",
+                  "retrievedAt": "2026-12-15T18:23:45.781Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3741",
                   "matchedBy": "ordering-site externalId"
@@ -14312,7 +14312,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:19.385Z",
+              "retrievedAt": "2026-12-15T18:23:46.186Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 44",
               "matchedBy": "ordering-site externalId"
@@ -14363,7 +14363,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.385Z",
+                  "retrievedAt": "2026-12-15T18:23:46.186Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 44",
                   "matchedBy": "ordering-site externalId"
@@ -14414,7 +14414,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.385Z",
+                  "retrievedAt": "2026-12-15T18:23:46.186Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 45",
                   "matchedBy": "ordering-site externalId"
@@ -14465,7 +14465,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.385Z",
+                  "retrievedAt": "2026-12-15T18:23:46.186Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 268",
                   "matchedBy": "ordering-site externalId"
@@ -14531,7 +14531,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola-zero-sugar",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:19.828Z",
+              "retrievedAt": "2026-12-15T18:23:46.591Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 349",
               "matchedBy": "ordering-site externalId"
@@ -14582,7 +14582,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola-zero-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.828Z",
+                  "retrievedAt": "2026-12-15T18:23:46.591Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 349",
                   "matchedBy": "ordering-site externalId"
@@ -14633,7 +14633,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola-zero-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.828Z",
+                  "retrievedAt": "2026-12-15T18:23:46.591Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 350",
                   "matchedBy": "ordering-site externalId"
@@ -14684,7 +14684,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/coca-cola-zero-sugar",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:19.828Z",
+                  "retrievedAt": "2026-12-15T18:23:46.591Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 351",
                   "matchedBy": "ordering-site externalId"
@@ -14750,7 +14750,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-coke",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:20.264Z",
+              "retrievedAt": "2026-12-15T18:23:46.989Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 49",
               "matchedBy": "ordering-site externalId"
@@ -14801,7 +14801,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-coke",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.264Z",
+                  "retrievedAt": "2026-12-15T18:23:46.989Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 49",
                   "matchedBy": "ordering-site externalId"
@@ -14852,7 +14852,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-coke",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.264Z",
+                  "retrievedAt": "2026-12-15T18:23:46.989Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 50",
                   "matchedBy": "ordering-site externalId"
@@ -14903,7 +14903,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-coke",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.264Z",
+                  "retrievedAt": "2026-12-15T18:23:46.989Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 269",
                   "matchedBy": "ordering-site externalId"
@@ -14969,7 +14969,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:20.778Z",
+              "retrievedAt": "2026-12-15T18:23:47.390Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 54",
               "matchedBy": "ordering-site externalId"
@@ -15020,7 +15020,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.778Z",
+                  "retrievedAt": "2026-12-15T18:23:47.390Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 54",
                   "matchedBy": "ordering-site externalId"
@@ -15071,7 +15071,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.778Z",
+                  "retrievedAt": "2026-12-15T18:23:47.390Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 55",
                   "matchedBy": "ordering-site externalId"
@@ -15122,7 +15122,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/sprite",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:20.778Z",
+                  "retrievedAt": "2026-12-15T18:23:47.390Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 270",
                   "matchedBy": "ordering-site externalId"
@@ -15188,7 +15188,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/dr-pepper",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:21.266Z",
+              "retrievedAt": "2026-12-15T18:23:47.829Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 154",
               "matchedBy": "ordering-site externalId"
@@ -15239,7 +15239,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.266Z",
+                  "retrievedAt": "2026-12-15T18:23:47.829Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 154",
                   "matchedBy": "ordering-site externalId"
@@ -15290,7 +15290,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.266Z",
+                  "retrievedAt": "2026-12-15T18:23:47.829Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 155",
                   "matchedBy": "ordering-site externalId"
@@ -15341,7 +15341,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.266Z",
+                  "retrievedAt": "2026-12-15T18:23:47.829Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 156",
                   "matchedBy": "ordering-site externalId"
@@ -15407,7 +15407,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-dr-pepper",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:21.636Z",
+              "retrievedAt": "2026-12-15T18:23:48.155Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2274",
               "matchedBy": "ordering-site externalId"
@@ -15458,7 +15458,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.636Z",
+                  "retrievedAt": "2026-12-15T18:23:48.155Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2274",
                   "matchedBy": "ordering-site externalId"
@@ -15509,7 +15509,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.636Z",
+                  "retrievedAt": "2026-12-15T18:23:48.155Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2275",
                   "matchedBy": "ordering-site externalId"
@@ -15560,7 +15560,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/diet-dr-pepper",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:21.636Z",
+                  "retrievedAt": "2026-12-15T18:23:48.155Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2276",
                   "matchedBy": "ordering-site externalId"
@@ -15626,7 +15626,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/barqs-root-beer",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:22.042Z",
+              "retrievedAt": "2026-12-15T18:23:48.574Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 331",
               "matchedBy": "ordering-site externalId"
@@ -15677,7 +15677,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/barqs-root-beer",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.042Z",
+                  "retrievedAt": "2026-12-15T18:23:48.574Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 331",
                   "matchedBy": "ordering-site externalId"
@@ -15728,7 +15728,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/barqs-root-beer",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.042Z",
+                  "retrievedAt": "2026-12-15T18:23:48.574Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 332",
                   "matchedBy": "ordering-site externalId"
@@ -15779,7 +15779,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/barqs-root-beer",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.042Z",
+                  "retrievedAt": "2026-12-15T18:23:48.574Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 333",
                   "matchedBy": "ordering-site externalId"
@@ -15845,7 +15845,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/fanta-orange",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:22.405Z",
+              "retrievedAt": "2026-12-15T18:23:48.988Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 337",
               "matchedBy": "ordering-site externalId"
@@ -15896,7 +15896,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/fanta-orange",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.405Z",
+                  "retrievedAt": "2026-12-15T18:23:48.988Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 337",
                   "matchedBy": "ordering-site externalId"
@@ -15947,7 +15947,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/fanta-orange",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.405Z",
+                  "retrievedAt": "2026-12-15T18:23:48.988Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 338",
                   "matchedBy": "ordering-site externalId"
@@ -15998,7 +15998,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/fanta-orange",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.405Z",
+                  "retrievedAt": "2026-12-15T18:23:48.988Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 339",
                   "matchedBy": "ordering-site externalId"
@@ -16064,7 +16064,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/minute-maid-light-lemonade",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:22.792Z",
+              "retrievedAt": "2026-12-15T18:23:49.384Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 137",
               "matchedBy": "ordering-site externalId"
@@ -16115,7 +16115,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/minute-maid-light-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.792Z",
+                  "retrievedAt": "2026-12-15T18:23:49.384Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 137",
                   "matchedBy": "ordering-site externalId"
@@ -16166,7 +16166,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/minute-maid-light-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.792Z",
+                  "retrievedAt": "2026-12-15T18:23:49.384Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 144",
                   "matchedBy": "ordering-site externalId"
@@ -16217,7 +16217,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/minute-maid-light-lemonade",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:22.792Z",
+                  "retrievedAt": "2026-12-15T18:23:49.384Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 272",
                   "matchedBy": "ordering-site externalId"
@@ -16283,7 +16283,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/hi-c-flashin-fruit-punch",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:23.159Z",
+              "retrievedAt": "2026-12-15T18:23:49.782Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 325",
               "matchedBy": "ordering-site externalId"
@@ -16334,7 +16334,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/hi-c-flashin-fruit-punch",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:23.159Z",
+                  "retrievedAt": "2026-12-15T18:23:49.782Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 325",
                   "matchedBy": "ordering-site externalId"
@@ -16385,7 +16385,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/hi-c-flashin-fruit-punch",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:23.159Z",
+                  "retrievedAt": "2026-12-15T18:23:49.782Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 326",
                   "matchedBy": "ordering-site externalId"
@@ -16436,7 +16436,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/beverages/hi-c-flashin-fruit-punch",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:23.159Z",
+                  "retrievedAt": "2026-12-15T18:23:49.782Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 327",
                   "matchedBy": "ordering-site externalId"
@@ -16502,7 +16502,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/pure-life-bottled-water",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:23.893Z",
+              "retrievedAt": "2026-12-15T18:23:50.572Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 257",
               "matchedBy": "ordering-site externalId"
@@ -16571,7 +16571,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/milk",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:24.423Z",
+              "retrievedAt": "2026-12-15T18:23:50.978Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 316",
               "matchedBy": "ordering-site externalId"
@@ -16640,7 +16640,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/chocolate-milk",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:24.971Z",
+              "retrievedAt": "2026-12-15T18:23:51.415Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 315",
               "matchedBy": "ordering-site externalId"
@@ -16709,7 +16709,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/honest-kids-fruit-punch",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:25.743Z",
+              "retrievedAt": "2026-12-15T18:23:51.836Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2148",
               "matchedBy": "ordering-site externalId"
@@ -16778,7 +16778,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/beverages/simply-orange-juice",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:26.194Z",
+              "retrievedAt": "2026-12-15T18:23:52.471Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2767",
               "matchedBy": "ordering-site externalId"
@@ -16847,7 +16847,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/classic-chocolate-frosty",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:26.988Z",
+              "retrievedAt": "2026-12-15T18:23:53.352Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 37",
               "matchedBy": "ordering-site externalId"
@@ -16898,7 +16898,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/classic-chocolate-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:26.988Z",
+                  "retrievedAt": "2026-12-15T18:23:53.352Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 37",
                   "matchedBy": "ordering-site externalId"
@@ -16949,7 +16949,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/classic-chocolate-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:26.988Z",
+                  "retrievedAt": "2026-12-15T18:23:53.352Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 38",
                   "matchedBy": "ordering-site externalId"
@@ -17000,7 +17000,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/classic-chocolate-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:26.988Z",
+                  "retrievedAt": "2026-12-15T18:23:53.352Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 39",
                   "matchedBy": "ordering-site externalId"
@@ -17051,7 +17051,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/classic-chocolate-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:26.988Z",
+                  "retrievedAt": "2026-12-15T18:23:53.352Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 40",
                   "matchedBy": "ordering-site externalId"
@@ -17117,7 +17117,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/vanilla-frosty",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:27.438Z",
+              "retrievedAt": "2026-12-15T18:23:54.063Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 276",
               "matchedBy": "ordering-site externalId"
@@ -17168,7 +17168,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/vanilla-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.438Z",
+                  "retrievedAt": "2026-12-15T18:23:54.063Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 276",
                   "matchedBy": "ordering-site externalId"
@@ -17219,7 +17219,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/vanilla-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.438Z",
+                  "retrievedAt": "2026-12-15T18:23:54.063Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 279",
                   "matchedBy": "ordering-site externalId"
@@ -17270,7 +17270,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/vanilla-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.438Z",
+                  "retrievedAt": "2026-12-15T18:23:54.063Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 278",
                   "matchedBy": "ordering-site externalId"
@@ -17321,7 +17321,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/vanilla-frosty",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.438Z",
+                  "retrievedAt": "2026-12-15T18:23:54.063Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 277",
                   "matchedBy": "ordering-site externalId"
@@ -17387,7 +17387,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-vanilla",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:27.823Z",
+              "retrievedAt": "2026-12-15T18:23:54.502Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 4044",
               "matchedBy": "ordering-site externalId"
@@ -17438,7 +17438,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.823Z",
+                  "retrievedAt": "2026-12-15T18:23:54.502Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4044",
                   "matchedBy": "ordering-site externalId"
@@ -17489,7 +17489,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.823Z",
+                  "retrievedAt": "2026-12-15T18:23:54.502Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4046",
                   "matchedBy": "ordering-site externalId"
@@ -17540,7 +17540,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:27.823Z",
+                  "retrievedAt": "2026-12-15T18:23:54.502Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4048",
                   "matchedBy": "ordering-site externalId"
@@ -17714,7 +17714,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-chocolate",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:28.270Z",
+              "retrievedAt": "2026-12-15T18:23:54.889Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 4045",
               "matchedBy": "ordering-site externalId"
@@ -17765,7 +17765,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.270Z",
+                  "retrievedAt": "2026-12-15T18:23:54.889Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4045",
                   "matchedBy": "ordering-site externalId"
@@ -17816,7 +17816,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.270Z",
+                  "retrievedAt": "2026-12-15T18:23:54.889Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4047",
                   "matchedBy": "ordering-site externalId"
@@ -17867,7 +17867,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-brownie-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.270Z",
+                  "retrievedAt": "2026-12-15T18:23:54.889Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4049",
                   "matchedBy": "ordering-site externalId"
@@ -18041,7 +18041,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-vanilla",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:28.760Z",
+              "retrievedAt": "2026-12-15T18:23:55.367Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3921",
               "matchedBy": "ordering-site externalId"
@@ -18092,7 +18092,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.760Z",
+                  "retrievedAt": "2026-12-15T18:23:55.367Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3921",
                   "matchedBy": "ordering-site externalId"
@@ -18143,7 +18143,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.760Z",
+                  "retrievedAt": "2026-12-15T18:23:55.367Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3923",
                   "matchedBy": "ordering-site externalId"
@@ -18194,7 +18194,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:28.760Z",
+                  "retrievedAt": "2026-12-15T18:23:55.367Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3925",
                   "matchedBy": "ordering-site externalId"
@@ -18368,7 +18368,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-chocolate",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:29.183Z",
+              "retrievedAt": "2026-12-15T18:23:55.778Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3922",
               "matchedBy": "ordering-site externalId"
@@ -18419,7 +18419,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.183Z",
+                  "retrievedAt": "2026-12-15T18:23:55.778Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3922",
                   "matchedBy": "ordering-site externalId"
@@ -18470,7 +18470,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.183Z",
+                  "retrievedAt": "2026-12-15T18:23:55.778Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3924",
                   "matchedBy": "ordering-site externalId"
@@ -18521,7 +18521,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/cookie-dough-frosty-fusion-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.183Z",
+                  "retrievedAt": "2026-12-15T18:23:55.778Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3926",
                   "matchedBy": "ordering-site externalId"
@@ -18695,7 +18695,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-vanilla-frosty-fusion-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:29.549Z",
+              "retrievedAt": "2026-12-15T18:23:56.230Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3599",
               "matchedBy": "ordering-site externalId"
@@ -18746,7 +18746,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.549Z",
+                  "retrievedAt": "2026-12-15T18:23:56.230Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3599",
                   "matchedBy": "ordering-site externalId"
@@ -18797,7 +18797,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.549Z",
+                  "retrievedAt": "2026-12-15T18:23:56.230Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3600",
                   "matchedBy": "ordering-site externalId"
@@ -18848,7 +18848,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:29.549Z",
+                  "retrievedAt": "2026-12-15T18:23:56.230Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3601",
                   "matchedBy": "ordering-site externalId"
@@ -19022,7 +19022,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-vanilla-frosty-fusion-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:30.096Z",
+              "retrievedAt": "2026-12-15T18:23:56.646Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3615",
               "matchedBy": "ordering-site externalId"
@@ -19073,7 +19073,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.096Z",
+                  "retrievedAt": "2026-12-15T18:23:56.646Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3615",
                   "matchedBy": "ordering-site externalId"
@@ -19124,7 +19124,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.096Z",
+                  "retrievedAt": "2026-12-15T18:23:56.646Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3617",
                   "matchedBy": "ordering-site externalId"
@@ -19175,7 +19175,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-vanilla-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.096Z",
+                  "retrievedAt": "2026-12-15T18:23:56.646Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3619",
                   "matchedBy": "ordering-site externalId"
@@ -19349,7 +19349,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-vanilla",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:30.517Z",
+              "retrievedAt": "2026-12-15T18:23:57.416Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 4038",
               "matchedBy": "ordering-site externalId"
@@ -19400,7 +19400,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.517Z",
+                  "retrievedAt": "2026-12-15T18:23:57.416Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4038",
                   "matchedBy": "ordering-site externalId"
@@ -19451,7 +19451,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.517Z",
+                  "retrievedAt": "2026-12-15T18:23:57.416Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4039",
                   "matchedBy": "ordering-site externalId"
@@ -19502,7 +19502,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-vanilla",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:30.517Z",
+                  "retrievedAt": "2026-12-15T18:23:57.416Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4040",
                   "matchedBy": "ordering-site externalId"
@@ -19623,7 +19623,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-chocolate",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:31.053Z",
+              "retrievedAt": "2026-12-15T18:23:57.876Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 4041",
               "matchedBy": "ordering-site externalId"
@@ -19674,7 +19674,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.053Z",
+                  "retrievedAt": "2026-12-15T18:23:57.876Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4041",
                   "matchedBy": "ordering-site externalId"
@@ -19725,7 +19725,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.053Z",
+                  "retrievedAt": "2026-12-15T18:23:57.876Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4042",
                   "matchedBy": "ordering-site externalId"
@@ -19776,7 +19776,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/peppermint-frosty-swirl-chocolate",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.053Z",
+                  "retrievedAt": "2026-12-15T18:23:57.876Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 4043",
                   "matchedBy": "ordering-site externalId"
@@ -19897,7 +19897,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-vanilla-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:31.376Z",
+              "retrievedAt": "2026-12-15T18:23:58.296Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3593",
               "matchedBy": "ordering-site externalId"
@@ -19948,7 +19948,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.376Z",
+                  "retrievedAt": "2026-12-15T18:23:58.296Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3593",
                   "matchedBy": "ordering-site externalId"
@@ -19999,7 +19999,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.376Z",
+                  "retrievedAt": "2026-12-15T18:23:58.296Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3594",
                   "matchedBy": "ordering-site externalId"
@@ -20050,7 +20050,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.376Z",
+                  "retrievedAt": "2026-12-15T18:23:58.296Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3595",
                   "matchedBy": "ordering-site externalId"
@@ -20171,7 +20171,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-vanilla-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:31.708Z",
+              "retrievedAt": "2026-12-15T18:23:58.699Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3587",
               "matchedBy": "ordering-site externalId"
@@ -20222,7 +20222,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.708Z",
+                  "retrievedAt": "2026-12-15T18:23:58.699Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3587",
                   "matchedBy": "ordering-site externalId"
@@ -20273,7 +20273,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.708Z",
+                  "retrievedAt": "2026-12-15T18:23:58.699Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3588",
                   "matchedBy": "ordering-site externalId"
@@ -20324,7 +20324,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:31.708Z",
+                  "retrievedAt": "2026-12-15T18:23:58.699Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3589",
                   "matchedBy": "ordering-site externalId"
@@ -20445,7 +20445,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-vanilla-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:32.123Z",
+              "retrievedAt": "2026-12-15T18:23:59.081Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3580",
               "matchedBy": "ordering-site externalId"
@@ -20496,7 +20496,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.123Z",
+                  "retrievedAt": "2026-12-15T18:23:59.081Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3580",
                   "matchedBy": "ordering-site externalId"
@@ -20547,7 +20547,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.123Z",
+                  "retrievedAt": "2026-12-15T18:23:59.081Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3581",
                   "matchedBy": "ordering-site externalId"
@@ -20598,7 +20598,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-vanilla-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.123Z",
+                  "retrievedAt": "2026-12-15T18:23:59.081Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3582",
                   "matchedBy": "ordering-site externalId"
@@ -20719,7 +20719,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-chocolate-frosty-fusion-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:32.546Z",
+              "retrievedAt": "2026-12-15T18:23:59.680Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3606",
               "matchedBy": "ordering-site externalId"
@@ -20770,7 +20770,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.546Z",
+                  "retrievedAt": "2026-12-15T18:23:59.680Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3606",
                   "matchedBy": "ordering-site externalId"
@@ -20821,7 +20821,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.546Z",
+                  "retrievedAt": "2026-12-15T18:23:59.680Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3607",
                   "matchedBy": "ordering-site externalId"
@@ -20872,7 +20872,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/oreo-brownie-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:32.546Z",
+                  "retrievedAt": "2026-12-15T18:23:59.680Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3608",
                   "matchedBy": "ordering-site externalId"
@@ -21046,7 +21046,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-chocolate-frosty-fusion-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:33.323Z",
+              "retrievedAt": "2026-12-15T18:24:00.070Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3616",
               "matchedBy": "ordering-site externalId"
@@ -21097,7 +21097,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.323Z",
+                  "retrievedAt": "2026-12-15T18:24:00.070Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3616",
                   "matchedBy": "ordering-site externalId"
@@ -21148,7 +21148,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.323Z",
+                  "retrievedAt": "2026-12-15T18:24:00.070Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3618",
                   "matchedBy": "ordering-site externalId"
@@ -21199,7 +21199,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-crunch-chocolate-frosty-fusion-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.323Z",
+                  "retrievedAt": "2026-12-15T18:24:00.070Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3620",
                   "matchedBy": "ordering-site externalId"
@@ -21373,7 +21373,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-chocolate-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:33.652Z",
+              "retrievedAt": "2026-12-15T18:24:00.758Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3596",
               "matchedBy": "ordering-site externalId"
@@ -21424,7 +21424,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.652Z",
+                  "retrievedAt": "2026-12-15T18:24:00.758Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3596",
                   "matchedBy": "ordering-site externalId"
@@ -21475,7 +21475,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.652Z",
+                  "retrievedAt": "2026-12-15T18:24:00.758Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3597",
                   "matchedBy": "ordering-site externalId"
@@ -21526,7 +21526,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/brownie-batter-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.652Z",
+                  "retrievedAt": "2026-12-15T18:24:00.758Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3598",
                   "matchedBy": "ordering-site externalId"
@@ -21647,7 +21647,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-chocolate-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:33.982Z",
+              "retrievedAt": "2026-12-15T18:24:01.220Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3590",
               "matchedBy": "ordering-site externalId"
@@ -21698,7 +21698,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.982Z",
+                  "retrievedAt": "2026-12-15T18:24:01.220Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3590",
                   "matchedBy": "ordering-site externalId"
@@ -21749,7 +21749,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.982Z",
+                  "retrievedAt": "2026-12-15T18:24:01.220Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3591",
                   "matchedBy": "ordering-site externalId"
@@ -21800,7 +21800,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/strawberry-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:33.982Z",
+                  "retrievedAt": "2026-12-15T18:24:01.220Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3592",
                   "matchedBy": "ordering-site externalId"
@@ -21921,7 +21921,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-chocolate-frosty-swirl-tm",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:34.406Z",
+              "retrievedAt": "2026-12-15T18:24:01.629Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3584",
               "matchedBy": "ordering-site externalId"
@@ -21972,7 +21972,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:34.406Z",
+                  "retrievedAt": "2026-12-15T18:24:01.629Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3584",
                   "matchedBy": "ordering-site externalId"
@@ -22023,7 +22023,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:34.406Z",
+                  "retrievedAt": "2026-12-15T18:24:01.629Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3585",
                   "matchedBy": "ordering-site externalId"
@@ -22074,7 +22074,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/frosty/caramel-chocolate-frosty-swirl-tm",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:34.406Z",
+                  "retrievedAt": "2026-12-15T18:24:01.629Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 3586",
                   "matchedBy": "ordering-site externalId"
@@ -22195,7 +22195,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/bakery/cinnabon-pull-apart",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:34.762Z",
+              "retrievedAt": "2026-12-15T18:24:02.047Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3442",
               "matchedBy": "ordering-site externalId"
@@ -22258,7 +22258,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/bakery/chocolate-chunk-cookie",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:35.204Z",
+              "retrievedAt": "2026-12-15T18:24:02.505Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2727",
               "matchedBy": "ordering-site externalId"
@@ -22327,7 +22327,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/bakery/sugar-cookie",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:35.532Z",
+              "retrievedAt": "2026-12-15T18:24:02.945Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2726",
               "matchedBy": "ordering-site externalId"
@@ -22396,7 +22396,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/croissants/maple-bacon-chicken-croissant",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:50.695Z",
+              "retrievedAt": "2026-12-15T18:24:17.034Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2764",
               "matchedBy": "ordering-site externalId"
@@ -22726,7 +22726,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/croissants/sausage-egg-swiss-croissant",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:51.595Z",
+              "retrievedAt": "2026-12-15T18:24:17.487Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2763",
               "matchedBy": "ordering-site externalId"
@@ -23056,7 +23056,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/croissants/bacon-egg-swiss-croissant",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:52.075Z",
+              "retrievedAt": "2026-12-15T18:24:17.883Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2762",
               "matchedBy": "ordering-site externalId"
@@ -23386,7 +23386,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/sausage-egg-cheese-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:52.450Z",
+              "retrievedAt": "2026-12-15T18:24:18.300Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2062",
               "matchedBy": "ordering-site externalId"
@@ -23716,7 +23716,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/bacon-egg-cheese-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:52.816Z",
+              "retrievedAt": "2026-12-15T18:24:18.678Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2061",
               "matchedBy": "ordering-site externalId"
@@ -24046,7 +24046,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/egg-cheese-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:53.172Z",
+              "retrievedAt": "2026-12-15T18:24:19.074Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3174",
               "matchedBy": "ordering-site externalId"
@@ -24375,7 +24375,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/honey-buddy-chicken-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:53.612Z",
+              "retrievedAt": "2026-12-15T18:24:19.467Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2024",
               "matchedBy": "ordering-site externalId"
@@ -24704,7 +24704,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/honey-butter-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:53.965Z",
+              "retrievedAt": "2026-12-15T18:24:19.874Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2779",
               "matchedBy": "ordering-site externalId"
@@ -24796,7 +24796,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/sausage-gravy-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:54.453Z",
+              "retrievedAt": "2026-12-15T18:24:20.448Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2033",
               "matchedBy": "ordering-site externalId"
@@ -24888,7 +24888,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/biscuits/sausage-biscuit",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:54.942Z",
+              "retrievedAt": "2026-12-15T18:24:20.950Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2032",
               "matchedBy": "ordering-site externalId"
@@ -24982,7 +24982,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/classics/breakfast-baconator",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:55.402Z",
+              "retrievedAt": "2026-12-15T18:24:21.499Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3711",
               "matchedBy": "ordering-site externalId"
@@ -25309,7 +25309,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/classics/homestyle-french-toast-sticks-4-pc",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:55.749Z",
+              "retrievedAt": "2026-12-15T18:24:21.971Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3186",
               "matchedBy": "ordering-site externalId"
@@ -25382,7 +25382,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/classics/homestyle-french-toast-sticks-6-pc",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:56.110Z",
+              "retrievedAt": "2026-12-15T18:24:22.636Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3187",
               "matchedBy": "ordering-site externalId"
@@ -25688,7 +25688,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/breakfast-burrito/breakfast-burrito-bacon",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:56.629Z",
+              "retrievedAt": "2026-12-15T18:24:23.100Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3440",
               "matchedBy": "ordering-site externalId"
@@ -26014,7 +26014,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/breakfast-burrito/breakfast-burrito-sausage",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:56.939Z",
+              "retrievedAt": "2026-12-15T18:24:23.684Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3478",
               "matchedBy": "ordering-site externalId"
@@ -26340,7 +26340,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets/seasoned-potatoes",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:58.302Z",
+              "retrievedAt": "2026-12-15T18:24:25.429Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2036",
               "matchedBy": "ordering-site externalId"
@@ -26391,7 +26391,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets/seasoned-potatoes",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:58.302Z",
+                  "retrievedAt": "2026-12-15T18:24:25.429Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2036",
                   "matchedBy": "ordering-site externalId"
@@ -26442,7 +26442,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets/seasoned-potatoes",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:58.302Z",
+                  "retrievedAt": "2026-12-15T18:24:25.429Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2621",
                   "matchedBy": "ordering-site externalId"
@@ -26493,7 +26493,7 @@
                   "method": "published",
                   "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets/seasoned-potatoes",
                   "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-                  "retrievedAt": "2026-12-04T01:26:58.302Z",
+                  "retrievedAt": "2026-12-15T18:24:25.429Z",
                   "provider": "Wendy's NutritionServices API",
                   "panel": "externalId 2622",
                   "matchedBy": "ordering-site externalId"
@@ -26647,7 +26647,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3927",
               "matchedBy": "ordering-site externalId"
@@ -26712,7 +26712,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2954",
               "matchedBy": "ordering-site externalId"
@@ -26777,7 +26777,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2222",
               "matchedBy": "ordering-site externalId"
@@ -26842,7 +26842,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 2435",
               "matchedBy": "ordering-site externalId"
@@ -26907,7 +26907,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3931",
               "matchedBy": "ordering-site externalId"
@@ -26972,7 +26972,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 42",
               "matchedBy": "ordering-site externalId"
@@ -27037,7 +27037,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 347",
               "matchedBy": "ordering-site externalId"
@@ -27102,7 +27102,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 47",
               "matchedBy": "ordering-site externalId"
@@ -27167,7 +27167,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 52",
               "matchedBy": "ordering-site externalId"
@@ -27232,7 +27232,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 152",
               "matchedBy": "ordering-site externalId"
@@ -27297,7 +27297,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 329",
               "matchedBy": "ordering-site externalId"
@@ -27362,7 +27362,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 323",
               "matchedBy": "ordering-site externalId"
@@ -27427,7 +27427,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 335",
               "matchedBy": "ordering-site externalId"
@@ -27492,7 +27492,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 142",
               "matchedBy": "ordering-site externalId"
@@ -27557,7 +27557,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3720",
               "matchedBy": "ordering-site externalId"
@@ -27622,7 +27622,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3721",
               "matchedBy": "ordering-site externalId"
@@ -27687,7 +27687,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 3796",
               "matchedBy": "ordering-site externalId"
@@ -27752,7 +27752,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 113",
               "matchedBy": "ordering-site externalId"
@@ -27817,7 +27817,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 267",
               "matchedBy": "ordering-site externalId"
@@ -27882,7 +27882,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 5",
               "matchedBy": "ordering-site externalId"
@@ -27947,7 +27947,7 @@
               "method": "published",
               "url": "https://order.wendys.com/us/en/national/menu",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:24.846Z",
+              "retrievedAt": "2026-12-15T18:25:48.690Z",
               "provider": "Wendy's NutritionServices API",
               "panel": "externalId 128",
               "matchedBy": "ordering-site externalId"
@@ -27963,972 +27963,6 @@
         "sourceOnly": true
       },
       {
-        "id": "wendys-wendy-s-holiday-box-dave-s-double",
-        "name": "Wendy's® Holiday Box, Dave's Double®",
-        "image": "/logo.svg",
-        "category": "Bundles",
-        "categories": [
-          "Bundles"
-        ],
-        "servingType": "single",
-        "portionScope": "individual",
-        "navigationCategories": [
-          {
-            "label": "Bundles",
-            "order": 11,
-            "itemOrder": 131,
-            "sourceUrl": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-daves-double",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 1250,
-          "protein": 54,
-          "carbs": 120,
-          "totalFat": 64,
-          "satFat": 24,
-          "transFat": 2.5,
-          "cholesterol": 150,
-          "sodium": 1880,
-          "fiber": 5,
-          "sugars": 57
-        },
-        "defaultOrder": 131,
-        "bundle": {
-          "slots": [
-            {
-              "id": "s1",
-              "label": "Dave's",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-dave-s-double"
-                },
-                {
-                  "itemId": "wendys-dave-s-triple"
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-dave-s-double"
-              ]
-            },
-            {
-              "id": "s2",
-              "label": "Side",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-french-fries",
-                  "variantIds": [
-                    "wendys-french-fries-small",
-                    "wendys-french-fries-medium",
-                    "wendys-french-fries-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-chili",
-                  "variantIds": [
-                    "wendys-chili-small",
-                    "wendys-chili-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sour-cream-and-chive-baked-potato"
-                },
-                {
-                  "itemId": "wendys-baconator-fries"
-                },
-                {
-                  "itemId": "wendys-chili-cheese-fries"
-                },
-                {
-                  "itemId": "wendys-cheese-fries"
-                },
-                {
-                  "itemId": "wendys-bacon-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-chili-and-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-plain-baked-potato"
-                },
-                {
-                  "itemId": "wendys-apple-bites"
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-french-fries"
-              ]
-            },
-            {
-              "id": "s3",
-              "label": "Drink",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-coca-cola",
-                  "variantIds": [
-                    "wendys-coca-cola-small",
-                    "wendys-coca-cola-medium",
-                    "wendys-coca-cola-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-coca-cola-zero-sugar",
-                  "variantIds": [
-                    "wendys-coca-cola-zero-sugar-small",
-                    "wendys-coca-cola-zero-sugar-medium",
-                    "wendys-coca-cola-zero-sugar-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-diet-coke",
-                  "variantIds": [
-                    "wendys-diet-coke-small",
-                    "wendys-diet-coke-medium",
-                    "wendys-diet-coke-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sprite",
-                  "variantIds": [
-                    "wendys-sprite-small",
-                    "wendys-sprite-medium",
-                    "wendys-sprite-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-dr-pepper",
-                  "variantIds": [
-                    "wendys-dr-pepper-small",
-                    "wendys-dr-pepper-medium",
-                    "wendys-dr-pepper-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-barq-s-root-beer",
-                  "variantIds": [
-                    "wendys-barq-s-root-beer-small",
-                    "wendys-barq-s-root-beer-medium",
-                    "wendys-barq-s-root-beer-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-fanta-orange",
-                  "variantIds": [
-                    "wendys-fanta-orange-small",
-                    "wendys-fanta-orange-medium",
-                    "wendys-fanta-orange-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-hi-c-flashin-fruit-punch",
-                  "variantIds": [
-                    "wendys-hi-c-flashin-fruit-punch-small",
-                    "wendys-hi-c-flashin-fruit-punch-medium",
-                    "wendys-hi-c-flashin-fruit-punch-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-minute-maid-light-lemonade",
-                  "variantIds": [
-                    "wendys-minute-maid-light-lemonade-small",
-                    "wendys-minute-maid-light-lemonade-medium",
-                    "wendys-minute-maid-light-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-diet-dr-pepper",
-                  "variantIds": [
-                    "wendys-diet-dr-pepper-small",
-                    "wendys-diet-dr-pepper-medium",
-                    "wendys-diet-dr-pepper-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-pineapple-mango-lemonade",
-                  "variantIds": [
-                    "wendys-pineapple-mango-lemonade-small",
-                    "wendys-pineapple-mango-lemonade-medium",
-                    "wendys-pineapple-mango-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-all-natural-lemonade",
-                  "variantIds": [
-                    "wendys-all-natural-lemonade-small",
-                    "wendys-all-natural-lemonade-medium",
-                    "wendys-all-natural-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-pineapple-citrus-sparkling-energy",
-                  "variantIds": [
-                    "wendys-pineapple-citrus-sparkling-energy-small",
-                    "wendys-pineapple-citrus-sparkling-energy-medium"
-                  ]
-                },
-                {
-                  "itemId": "wendys-watermelon-lemonade",
-                  "variantIds": [
-                    "wendys-watermelon-lemonade-small",
-                    "wendys-watermelon-lemonade-medium",
-                    "wendys-watermelon-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-lemonade",
-                  "variantIds": [
-                    "wendys-strawberry-lemonade-small",
-                    "wendys-strawberry-lemonade-medium",
-                    "wendys-strawberry-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sprite-watermelon",
-                  "variantIds": [
-                    "wendys-sprite-watermelon-small",
-                    "wendys-sprite-watermelon-medium",
-                    "wendys-sprite-watermelon-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-watermelon-sparkling-energy",
-                  "variantIds": [
-                    "wendys-watermelon-sparkling-energy-small",
-                    "wendys-watermelon-sparkling-energy-medium"
-                  ]
-                },
-                {
-                  "itemId": "wendys-regular-hot-coffee",
-                  "variantIds": [
-                    "wendys-regular-hot-coffee-small",
-                    "wendys-regular-hot-coffee-medium",
-                    "wendys-regular-hot-coffee-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-classic-chocolate-frosty",
-                  "variantIds": [
-                    "wendys-classic-chocolate-frosty-small",
-                    "wendys-classic-chocolate-frosty-medium",
-                    "wendys-classic-chocolate-frosty-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-vanilla-frosty",
-                  "variantIds": [
-                    "wendys-vanilla-frosty-small",
-                    "wendys-vanilla-frosty-medium",
-                    "wendys-vanilla-frosty-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-oreo-brownie-vanilla-frosty-fusion",
-                  "variantIds": [
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-small",
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-medium",
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-crunch-vanilla-frosty-fusion",
-                  "variantIds": [
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-small",
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-medium",
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-brownie-batter-vanilla-frosty-swirl",
-                  "variantIds": [
-                    "wendys-brownie-batter-vanilla-frosty-swirl-small",
-                    "wendys-brownie-batter-vanilla-frosty-swirl-medium",
-                    "wendys-brownie-batter-vanilla-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-vanilla-frosty-swirl",
-                  "variantIds": [
-                    "wendys-strawberry-vanilla-frosty-swirl-small",
-                    "wendys-strawberry-vanilla-frosty-swirl-medium",
-                    "wendys-strawberry-vanilla-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-vanilla-frosty-swirl",
-                  "variantId": "wendys-caramel-vanilla-frosty-swirl-large"
-                },
-                {
-                  "itemId": "wendys-peppermint-frosty-swirl-vanilla",
-                  "variantIds": [
-                    "wendys-peppermint-frosty-swirl-vanilla-small",
-                    "wendys-peppermint-frosty-swirl-vanilla-medium",
-                    "wendys-peppermint-frosty-swirl-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-frosty-swirl-chocolate",
-                  "variantIds": [
-                    "wendys-peppermint-frosty-swirl-chocolate-small",
-                    "wendys-peppermint-frosty-swirl-chocolate-medium",
-                    "wendys-peppermint-frosty-swirl-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-oreo-brownie-chocolate-frosty-fusion",
-                  "variantIds": [
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-small",
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-medium",
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-crunch-chocolate-frosty-fusion",
-                  "variantIds": [
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-small",
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-medium",
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-brownie-batter-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-brownie-batter-chocolate-frosty-swirl-small",
-                    "wendys-brownie-batter-chocolate-frosty-swirl-medium",
-                    "wendys-brownie-batter-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-strawberry-chocolate-frosty-swirl-small",
-                    "wendys-strawberry-chocolate-frosty-swirl-medium",
-                    "wendys-strawberry-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-caramel-chocolate-frosty-swirl-small",
-                    "wendys-caramel-chocolate-frosty-swirl-medium",
-                    "wendys-caramel-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-brownie-frosty-fusion-vanilla",
-                  "variantIds": [
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-small",
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-medium",
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-brownie-frosty-fusion-chocolate",
-                  "variantIds": [
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-small",
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-medium",
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cookie-dough-frosty-fusion-vanilla",
-                  "variantIds": [
-                    "wendys-cookie-dough-frosty-fusion-vanilla-small",
-                    "wendys-cookie-dough-frosty-fusion-vanilla-medium",
-                    "wendys-cookie-dough-frosty-fusion-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cookie-dough-frosty-fusion-chocolate",
-                  "variantIds": [
-                    "wendys-cookie-dough-frosty-fusion-chocolate-small",
-                    "wendys-cookie-dough-frosty-fusion-chocolate-medium",
-                    "wendys-cookie-dough-frosty-fusion-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-honest-kids-fruit-punch"
-                },
-                {
-                  "itemId": "wendys-pure-life-bottled-water"
-                },
-                {
-                  "itemId": "wendys-milk"
-                },
-                {
-                  "itemId": "wendys-chocolate-milk"
-                },
-                {
-                  "itemId": "wendys-simply-orange-juice"
-                },
-                {
-                  "itemId": "wendys-cold-brew",
-                  "variantIds": [
-                    "wendys-cold-brew-small",
-                    "wendys-cold-brew-medium",
-                    "wendys-cold-brew-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-caramel-cold-brew-with-cream-small",
-                    "wendys-caramel-cold-brew-with-cream-medium",
-                    "wendys-caramel-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-vanilla-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-vanilla-cold-brew-with-cream-small",
-                    "wendys-vanilla-cold-brew-with-cream-medium",
-                    "wendys-vanilla-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-chocolate-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-chocolate-cold-brew-with-cream-small",
-                    "wendys-chocolate-cold-brew-with-cream-medium",
-                    "wendys-chocolate-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cold-brew-with-cream-and-sugar",
-                  "variantIds": [
-                    "wendys-cold-brew-with-cream-and-sugar-small",
-                    "wendys-cold-brew-with-cream-and-sugar-medium",
-                    "wendys-cold-brew-with-cream-and-sugar-large"
-                  ]
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-coca-cola"
-              ]
-            }
-          ]
-        },
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Wendy's",
-            "menu": {
-              "itemIds": [
-                "holiday-menu/wendys-holiday-box-daves-double"
-              ],
-              "role": "standalone_product",
-              "scope": "https://order.wendys.com/us/en/national/menu",
-              "trialKind": "bundle"
-            },
-            "nutrition": {
-              "method": "calculated",
-              "url": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-daves-double",
-              "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:49.875Z",
-              "panel": "sum of default contents",
-              "matchedBy": "bundle slots"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        }
-      },
-      {
-        "id": "wendys-wendy-s-holiday-box-10-pc-chicken-nuggets",
-        "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets",
-        "image": "/logo.svg",
-        "category": "Bundles",
-        "categories": [
-          "Bundles"
-        ],
-        "servingType": "single",
-        "portionScope": "individual",
-        "navigationCategories": [
-          {
-            "label": "Bundles",
-            "order": 11,
-            "itemOrder": 132,
-            "sourceUrl": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-10-pc-chicken-nuggets",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 870,
-          "protein": 27,
-          "carbs": 105,
-          "totalFat": 39,
-          "satFat": 8,
-          "transFat": 0,
-          "cholesterol": 75,
-          "sodium": 1370,
-          "fiber": 4,
-          "sugars": 48
-        },
-        "defaultOrder": 132,
-        "bundle": {
-          "slots": [
-            {
-              "id": "s1",
-              "label": "10pc Nuggets",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-10-pc-chicken-nuggets"
-                },
-                {
-                  "itemId": "wendys-10-pc-spicy-chicken-nuggets"
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-10-pc-chicken-nuggets"
-              ]
-            },
-            {
-              "id": "s2",
-              "label": "Side",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-french-fries",
-                  "variantIds": [
-                    "wendys-french-fries-small",
-                    "wendys-french-fries-medium",
-                    "wendys-french-fries-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-chili",
-                  "variantIds": [
-                    "wendys-chili-small",
-                    "wendys-chili-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sour-cream-and-chive-baked-potato"
-                },
-                {
-                  "itemId": "wendys-baconator-fries"
-                },
-                {
-                  "itemId": "wendys-chili-cheese-fries"
-                },
-                {
-                  "itemId": "wendys-cheese-fries"
-                },
-                {
-                  "itemId": "wendys-bacon-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-chili-and-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-cheese-baked-potato"
-                },
-                {
-                  "itemId": "wendys-plain-baked-potato"
-                },
-                {
-                  "itemId": "wendys-apple-bites"
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-french-fries"
-              ]
-            },
-            {
-              "id": "s3",
-              "label": "Drink",
-              "kind": "choice",
-              "options": [
-                {
-                  "itemId": "wendys-coca-cola",
-                  "variantIds": [
-                    "wendys-coca-cola-small",
-                    "wendys-coca-cola-medium",
-                    "wendys-coca-cola-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-coca-cola-zero-sugar",
-                  "variantIds": [
-                    "wendys-coca-cola-zero-sugar-small",
-                    "wendys-coca-cola-zero-sugar-medium",
-                    "wendys-coca-cola-zero-sugar-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-diet-coke",
-                  "variantIds": [
-                    "wendys-diet-coke-small",
-                    "wendys-diet-coke-medium",
-                    "wendys-diet-coke-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sprite",
-                  "variantIds": [
-                    "wendys-sprite-small",
-                    "wendys-sprite-medium",
-                    "wendys-sprite-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-dr-pepper",
-                  "variantIds": [
-                    "wendys-dr-pepper-small",
-                    "wendys-dr-pepper-medium",
-                    "wendys-dr-pepper-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-barq-s-root-beer",
-                  "variantIds": [
-                    "wendys-barq-s-root-beer-small",
-                    "wendys-barq-s-root-beer-medium",
-                    "wendys-barq-s-root-beer-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-fanta-orange",
-                  "variantIds": [
-                    "wendys-fanta-orange-small",
-                    "wendys-fanta-orange-medium",
-                    "wendys-fanta-orange-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-hi-c-flashin-fruit-punch",
-                  "variantIds": [
-                    "wendys-hi-c-flashin-fruit-punch-small",
-                    "wendys-hi-c-flashin-fruit-punch-medium",
-                    "wendys-hi-c-flashin-fruit-punch-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-minute-maid-light-lemonade",
-                  "variantIds": [
-                    "wendys-minute-maid-light-lemonade-small",
-                    "wendys-minute-maid-light-lemonade-medium",
-                    "wendys-minute-maid-light-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-diet-dr-pepper",
-                  "variantIds": [
-                    "wendys-diet-dr-pepper-small",
-                    "wendys-diet-dr-pepper-medium",
-                    "wendys-diet-dr-pepper-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-pineapple-mango-lemonade",
-                  "variantIds": [
-                    "wendys-pineapple-mango-lemonade-small",
-                    "wendys-pineapple-mango-lemonade-medium",
-                    "wendys-pineapple-mango-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-all-natural-lemonade",
-                  "variantIds": [
-                    "wendys-all-natural-lemonade-small",
-                    "wendys-all-natural-lemonade-medium",
-                    "wendys-all-natural-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-pineapple-citrus-sparkling-energy",
-                  "variantIds": [
-                    "wendys-pineapple-citrus-sparkling-energy-small",
-                    "wendys-pineapple-citrus-sparkling-energy-medium"
-                  ]
-                },
-                {
-                  "itemId": "wendys-watermelon-lemonade",
-                  "variantIds": [
-                    "wendys-watermelon-lemonade-small",
-                    "wendys-watermelon-lemonade-medium",
-                    "wendys-watermelon-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-lemonade",
-                  "variantIds": [
-                    "wendys-strawberry-lemonade-small",
-                    "wendys-strawberry-lemonade-medium",
-                    "wendys-strawberry-lemonade-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-sprite-watermelon",
-                  "variantIds": [
-                    "wendys-sprite-watermelon-small",
-                    "wendys-sprite-watermelon-medium",
-                    "wendys-sprite-watermelon-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-watermelon-sparkling-energy",
-                  "variantIds": [
-                    "wendys-watermelon-sparkling-energy-small",
-                    "wendys-watermelon-sparkling-energy-medium"
-                  ]
-                },
-                {
-                  "itemId": "wendys-regular-hot-coffee",
-                  "variantIds": [
-                    "wendys-regular-hot-coffee-small",
-                    "wendys-regular-hot-coffee-medium",
-                    "wendys-regular-hot-coffee-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-classic-chocolate-frosty",
-                  "variantIds": [
-                    "wendys-classic-chocolate-frosty-small",
-                    "wendys-classic-chocolate-frosty-medium",
-                    "wendys-classic-chocolate-frosty-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-vanilla-frosty",
-                  "variantIds": [
-                    "wendys-vanilla-frosty-small",
-                    "wendys-vanilla-frosty-medium",
-                    "wendys-vanilla-frosty-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-oreo-brownie-vanilla-frosty-fusion",
-                  "variantIds": [
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-small",
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-medium",
-                    "wendys-oreo-brownie-vanilla-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-crunch-vanilla-frosty-fusion",
-                  "variantIds": [
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-small",
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-medium",
-                    "wendys-caramel-crunch-vanilla-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-brownie-batter-vanilla-frosty-swirl",
-                  "variantIds": [
-                    "wendys-brownie-batter-vanilla-frosty-swirl-small",
-                    "wendys-brownie-batter-vanilla-frosty-swirl-medium",
-                    "wendys-brownie-batter-vanilla-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-vanilla-frosty-swirl",
-                  "variantIds": [
-                    "wendys-strawberry-vanilla-frosty-swirl-small",
-                    "wendys-strawberry-vanilla-frosty-swirl-medium",
-                    "wendys-strawberry-vanilla-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-vanilla-frosty-swirl",
-                  "variantId": "wendys-caramel-vanilla-frosty-swirl-large"
-                },
-                {
-                  "itemId": "wendys-peppermint-frosty-swirl-vanilla",
-                  "variantIds": [
-                    "wendys-peppermint-frosty-swirl-vanilla-small",
-                    "wendys-peppermint-frosty-swirl-vanilla-medium",
-                    "wendys-peppermint-frosty-swirl-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-frosty-swirl-chocolate",
-                  "variantIds": [
-                    "wendys-peppermint-frosty-swirl-chocolate-small",
-                    "wendys-peppermint-frosty-swirl-chocolate-medium",
-                    "wendys-peppermint-frosty-swirl-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-oreo-brownie-chocolate-frosty-fusion",
-                  "variantIds": [
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-small",
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-medium",
-                    "wendys-oreo-brownie-chocolate-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-crunch-chocolate-frosty-fusion",
-                  "variantIds": [
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-small",
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-medium",
-                    "wendys-caramel-crunch-chocolate-frosty-fusion-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-brownie-batter-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-brownie-batter-chocolate-frosty-swirl-small",
-                    "wendys-brownie-batter-chocolate-frosty-swirl-medium",
-                    "wendys-brownie-batter-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-strawberry-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-strawberry-chocolate-frosty-swirl-small",
-                    "wendys-strawberry-chocolate-frosty-swirl-medium",
-                    "wendys-strawberry-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-chocolate-frosty-swirl",
-                  "variantIds": [
-                    "wendys-caramel-chocolate-frosty-swirl-small",
-                    "wendys-caramel-chocolate-frosty-swirl-medium",
-                    "wendys-caramel-chocolate-frosty-swirl-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-brownie-frosty-fusion-vanilla",
-                  "variantIds": [
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-small",
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-medium",
-                    "wendys-peppermint-brownie-frosty-fusion-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-peppermint-brownie-frosty-fusion-chocolate",
-                  "variantIds": [
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-small",
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-medium",
-                    "wendys-peppermint-brownie-frosty-fusion-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cookie-dough-frosty-fusion-vanilla",
-                  "variantIds": [
-                    "wendys-cookie-dough-frosty-fusion-vanilla-small",
-                    "wendys-cookie-dough-frosty-fusion-vanilla-medium",
-                    "wendys-cookie-dough-frosty-fusion-vanilla-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cookie-dough-frosty-fusion-chocolate",
-                  "variantIds": [
-                    "wendys-cookie-dough-frosty-fusion-chocolate-small",
-                    "wendys-cookie-dough-frosty-fusion-chocolate-medium",
-                    "wendys-cookie-dough-frosty-fusion-chocolate-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-honest-kids-fruit-punch"
-                },
-                {
-                  "itemId": "wendys-pure-life-bottled-water"
-                },
-                {
-                  "itemId": "wendys-milk"
-                },
-                {
-                  "itemId": "wendys-chocolate-milk"
-                },
-                {
-                  "itemId": "wendys-simply-orange-juice"
-                },
-                {
-                  "itemId": "wendys-cold-brew",
-                  "variantIds": [
-                    "wendys-cold-brew-small",
-                    "wendys-cold-brew-medium",
-                    "wendys-cold-brew-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-caramel-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-caramel-cold-brew-with-cream-small",
-                    "wendys-caramel-cold-brew-with-cream-medium",
-                    "wendys-caramel-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-vanilla-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-vanilla-cold-brew-with-cream-small",
-                    "wendys-vanilla-cold-brew-with-cream-medium",
-                    "wendys-vanilla-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-chocolate-cold-brew-with-cream",
-                  "variantIds": [
-                    "wendys-chocolate-cold-brew-with-cream-small",
-                    "wendys-chocolate-cold-brew-with-cream-medium",
-                    "wendys-chocolate-cold-brew-with-cream-large"
-                  ]
-                },
-                {
-                  "itemId": "wendys-cold-brew-with-cream-and-sugar",
-                  "variantIds": [
-                    "wendys-cold-brew-with-cream-and-sugar-small",
-                    "wendys-cold-brew-with-cream-and-sugar-medium",
-                    "wendys-cold-brew-with-cream-and-sugar-large"
-                  ]
-                }
-              ],
-              "defaultItemIds": [
-                "wendys-coca-cola"
-              ]
-            }
-          ]
-        },
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Wendy's",
-            "menu": {
-              "itemIds": [
-                "holiday-menu/wendys-holiday-box-10-pc-chicken-nuggets"
-              ],
-              "role": "standalone_product",
-              "scope": "https://order.wendys.com/us/en/national/menu",
-              "trialKind": "bundle"
-            },
-            "nutrition": {
-              "method": "calculated",
-              "url": "https://order.wendys.com/us/en/national/menu/holiday-menu/wendys-holiday-box-10-pc-chicken-nuggets",
-              "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:25:50.339Z",
-              "panel": "sum of default contents",
-              "matchedBy": "bundle slots"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        }
-      },
-      {
         "id": "wendys-kids-4pc-nuggets",
         "name": "Kids' 4PC Nuggets",
         "image": "/logo.svg",
@@ -28942,7 +27976,7 @@
           {
             "label": "Kids' Meals",
             "order": 10,
-            "itemOrder": 133,
+            "itemOrder": 131,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-4pc-nuggets",
             "orderEvidence": "source_sequence"
           }
@@ -28959,7 +27993,7 @@
           "fiber": 2,
           "sugars": 10
         },
-        "defaultOrder": 133,
+        "defaultOrder": 131,
         "bundle": {
           "slots": [
             {
@@ -29147,7 +28181,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-4pc-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:36.216Z",
+              "retrievedAt": "2026-12-15T18:24:03.368Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -29174,7 +28208,7 @@
           {
             "label": "Kids' Meals",
             "order": 10,
-            "itemOrder": 134,
+            "itemOrder": 132,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-4-pc-spicy-nuggets",
             "orderEvidence": "source_sequence"
           }
@@ -29191,7 +28225,7 @@
           "fiber": 3,
           "sugars": 10
         },
-        "defaultOrder": 134,
+        "defaultOrder": 132,
         "bundle": {
           "slots": [
             {
@@ -29379,7 +28413,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-4-pc-spicy-nuggets",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:36.557Z",
+              "retrievedAt": "2026-12-15T18:24:03.777Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -29406,7 +28440,7 @@
           {
             "label": "Kids' Meals",
             "order": 10,
-            "itemOrder": 135,
+            "itemOrder": 133,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-hamburger",
             "orderEvidence": "source_sequence"
           }
@@ -29423,7 +28457,7 @@
           "fiber": 3,
           "sugars": 15
         },
-        "defaultOrder": 135,
+        "defaultOrder": 133,
         "bundle": {
           "slots": [
             {
@@ -29611,7 +28645,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-hamburger",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:37.118Z",
+              "retrievedAt": "2026-12-15T18:24:04.200Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -29638,7 +28672,7 @@
           {
             "label": "Kids' Meals",
             "order": 10,
-            "itemOrder": 136,
+            "itemOrder": 134,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-cheeseburger",
             "orderEvidence": "source_sequence"
           }
@@ -29655,7 +28689,7 @@
           "fiber": 3,
           "sugars": 15
         },
-        "defaultOrder": 136,
+        "defaultOrder": 134,
         "bundle": {
           "slots": [
             {
@@ -29843,7 +28877,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-cheeseburger",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:37.568Z",
+              "retrievedAt": "2026-12-15T18:24:04.591Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -29870,7 +28904,7 @@
           {
             "label": "Kids' Meals",
             "order": 10,
-            "itemOrder": 137,
+            "itemOrder": 135,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-2-pc-tenders",
             "orderEvidence": "source_sequence"
           }
@@ -29887,7 +28921,7 @@
           "fiber": 3,
           "sugars": 10
         },
-        "defaultOrder": 137,
+        "defaultOrder": 135,
         "bundle": {
           "slots": [
             {
@@ -30075,7 +29109,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal/kids-2-pc-tenders",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:38.080Z",
+              "retrievedAt": "2026-12-15T18:24:05.062Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -30102,7 +29136,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 138,
+            "itemOrder": 136,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/biggie-bites",
             "orderEvidence": "source_sequence"
           }
@@ -30119,7 +29153,7 @@
           "fiber": 3,
           "sugars": 4
         },
-        "defaultOrder": 138,
+        "defaultOrder": 136,
         "bundle": {
           "slots": [
             {
@@ -30232,7 +29266,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/biggie-bites",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:42.209Z",
+              "retrievedAt": "2026-12-15T18:24:08.777Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -30259,7 +29293,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 139,
+            "itemOrder": 137,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/jr-cheeseburger-biggie-bag",
             "orderEvidence": "source_sequence"
           }
@@ -30276,7 +29310,7 @@
           "fiber": 3,
           "sugars": 53
         },
-        "defaultOrder": 139,
+        "defaultOrder": 137,
         "bundle": {
           "slots": [
             {
@@ -30692,7 +29726,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/jr-cheeseburger-biggie-bag",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:42.942Z",
+              "retrievedAt": "2026-12-15T18:24:09.410Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -30719,7 +29753,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 140,
+            "itemOrder": 138,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/crispy-chicken-biggie-bag",
             "orderEvidence": "source_sequence"
           }
@@ -30736,7 +29770,7 @@
           "fiber": 3,
           "sugars": 52
         },
-        "defaultOrder": 140,
+        "defaultOrder": 138,
         "bundle": {
           "slots": [
             {
@@ -31152,7 +30186,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/crispy-chicken-biggie-bag",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:43.472Z",
+              "retrievedAt": "2026-12-15T18:24:09.916Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -31179,7 +30213,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 141,
+            "itemOrder": 139,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/double-stack-tm-biggie-bag",
             "orderEvidence": "source_sequence"
           }
@@ -31196,7 +30230,7 @@
           "fiber": 3,
           "sugars": 53
         },
-        "defaultOrder": 141,
+        "defaultOrder": 139,
         "bundle": {
           "slots": [
             {
@@ -31612,7 +30646,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/double-stack-tm-biggie-bag",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:43.852Z",
+              "retrievedAt": "2026-12-15T18:24:10.300Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -31639,7 +30673,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 142,
+            "itemOrder": 140,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/jr-bacon-cheeseburger-biggie-bag",
             "orderEvidence": "source_sequence"
           }
@@ -31656,7 +30690,7 @@
           "fiber": 3,
           "sugars": 53
         },
-        "defaultOrder": 142,
+        "defaultOrder": 140,
         "bundle": {
           "slots": [
             {
@@ -32072,7 +31106,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/jr-bacon-cheeseburger-biggie-bag",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:44.243Z",
+              "retrievedAt": "2026-12-15T18:24:11.028Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -32099,7 +31133,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 143,
+            "itemOrder": 141,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/biggie-deals/biggie-bundle",
             "orderEvidence": "source_sequence"
           }
@@ -32116,7 +31150,7 @@
           "fiber": 4,
           "sugars": 58
         },
-        "defaultOrder": 143,
+        "defaultOrder": 141,
         "bundle": {
           "slots": [
             {
@@ -32583,7 +31617,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/biggie-deals/biggie-bundle",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:26:44.757Z",
+              "retrievedAt": "2026-12-15T18:24:11.460Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -32610,7 +31644,7 @@
           {
             "label": "Bundles",
             "order": 11,
-            "itemOrder": 144,
+            "itemOrder": 142,
             "sourceUrl": "https://order.wendys.com/us/en/national/menu/breakfast-meal-deals/breakfast-biggie-bundles",
             "orderEvidence": "source_sequence"
           }
@@ -32627,7 +31661,7 @@
           "fiber": 4,
           "sugars": 6
         },
-        "defaultOrder": 144,
+        "defaultOrder": 142,
         "bundle": {
           "slots": [
             {
@@ -32699,7 +31733,7 @@
               "method": "calculated",
               "url": "https://order.wendys.com/us/en/national/menu/breakfast-meal-deals/breakfast-biggie-bundles",
               "linkedFrom": "https://order.wendys.com/us/en/national/menu",
-              "retrievedAt": "2026-12-04T01:27:01.136Z",
+              "retrievedAt": "2026-12-15T18:24:27.606Z",
               "panel": "sum of default contents",
               "matchedBy": "bundle slots"
             },
@@ -95658,22 +94692,6 @@
         ]
       },
       {
-        "id": "wendys-wendy-s-holiday-box-dave-s-double",
-        "kind": "item",
-        "keys": [
-          "src:holiday-menu/wendys-holiday-box-daves-double",
-          "name:bundles/wendy s holiday box dave s double"
-        ]
-      },
-      {
-        "id": "wendys-wendy-s-holiday-box-10-pc-chicken-nuggets",
-        "kind": "item",
-        "keys": [
-          "src:holiday-menu/wendys-holiday-box-10-pc-chicken-nuggets",
-          "name:bundles/wendy s holiday box 10 pc chicken nuggets"
-        ]
-      },
-      {
         "id": "wendys-kids-4pc-nuggets",
         "kind": "item",
         "keys": [
@@ -95771,7 +94789,7 @@
       }
     ]
   },
-  "reviewSha256": "6f98cc0f32a88ea4114dd756aa9ed249a2c9c415660d250b3f3ce8e7c77500cc",
+  "reviewSha256": "8bdd88145657531d28d00d55d731da704b805b1264351006f16020a18a2d7360",
   "sampledLocation": {
     "kind": "public_menu",
     "label": "Wendy's national online menu (no store selected). Menu and nutrition from order.wendys.com, not live store inventory",
@@ -95790,41 +94808,6 @@
       "name": "Combo sizes",
       "reasons": [
         "Wendy's combo sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default is Small."
-      ],
-      "level": 2
-    },
-    {
-      "name": "Wendy's® Holiday Box, Dave's Double® – Side",
-      "reasons": [
-        "no Wendy's default; first option (French Fries Small)"
-      ],
-      "level": 2
-    },
-    {
-      "name": "Wendy's® Holiday Box, Dave's Double® – Drink",
-      "reasons": [
-        "no Wendy's default; Coca-Cola® Small (Coca-Cola® Small)"
-      ],
-      "level": 2
-    },
-    {
-      "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets – 10pc Nuggets",
-      "reasons": [
-        "no Wendy's default; first option (10 PC. Chicken Nuggets)"
-      ],
-      "level": 2
-    },
-    {
-      "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets – Side",
-      "reasons": [
-        "no Wendy's default; first option (French Fries Small)"
-      ],
-      "level": 2
-    },
-    {
-      "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets – Drink",
-      "reasons": [
-        "no Wendy's default; Coca-Cola® Small (Coca-Cola® Small)"
       ],
       "level": 2
     },

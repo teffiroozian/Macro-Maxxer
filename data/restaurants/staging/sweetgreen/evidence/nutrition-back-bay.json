@@ -1,27 +1,27 @@
 {
  "url": "https://www.sweetgreen.com/nutrition/back-bay",
  "linkedFrom": "https://www.sweetgreen.com/nutrition",
- "retrievedAt": "2026-12-09T22:00:18.168Z",
+ "retrievedAt": "2026-12-15T18:22:23.204Z",
  "store": "back-bay",
- "updated": "December 7, 2026",
+ "updated": "December 15, 2026",
  "sections": [
   {
    "title": "Featured Menu",
    "rows": [
     {
-     "name": "Mediterranean Market",
+     "name": "Golden Hour Hummus",
      "values": {
       "servingG": {
-       "raw": "671",
-       "value": 671
+       "raw": "666",
+       "value": 666
       },
       "calories": {
        "raw": "655",
        "value": 655
       },
       "totalFat": {
-       "raw": "31",
-       "value": 31
+       "raw": "30",
+       "value": 30
       },
       "satFat": {
        "raw": "8",
@@ -36,277 +36,77 @@
        "value": 110
       },
       "sodium": {
-       "raw": "2,668",
-       "value": 2668
+       "raw": "2,818",
+       "value": 2818
       },
       "carbs": {
-       "raw": "53",
-       "value": 53
+       "raw": "55",
+       "value": 55
       },
       "fiber": {
        "raw": "10",
        "value": 10
       },
       "sugars": {
-       "raw": "11",
-       "value": 11
+       "raw": "13",
+       "value": 13
       },
       "protein": {
-       "raw": "40",
-       "value": 40
+       "raw": "41",
+       "value": 41
       }
      },
      "allergens": "Dairy, Sesame"
     },
     {
-     "name": "Mezze Medley",
+     "name": "Spicy Chicken & Hummus",
      "values": {
       "servingG": {
-       "raw": "704",
-       "value": 704
+       "raw": "664",
+       "value": 664
       },
       "calories": {
-       "raw": "955",
-       "value": 955
+       "raw": "775",
+       "value": 775
       },
       "totalFat": {
-       "raw": "46",
-       "value": 46
+       "raw": "26",
+       "value": 26
       },
       "satFat": {
-       "raw": "5",
-       "value": 5
+       "raw": "4",
+       "value": 4
       },
       "transFat": {
        "raw": "0",
        "value": 0
       },
       "cholesterol": {
-       "raw": "105",
-       "value": 105
+       "raw": "80",
+       "value": 80
       },
       "sodium": {
-       "raw": "3,220",
-       "value": 3220
+       "raw": "3,020",
+       "value": 3020
       },
       "carbs": {
-       "raw": "103",
-       "value": 103
+       "raw": "104",
+       "value": 104
       },
       "fiber": {
        "raw": "9",
        "value": 9
       },
       "sugars": {
-       "raw": "15",
-       "value": 15
-      },
-      "protein": {
-       "raw": "37",
-       "value": 37
-      }
-     },
-     "allergens": "Dairy, Eggs, Sesame"
-    },
-    {
-     "name": "Meat Tornado",
-     "values": {
-      "servingG": {
-       "raw": "596",
-       "value": 596
-      },
-      "calories": {
-       "raw": "1,245",
-       "value": 1245
-      },
-      "totalFat": {
-       "raw": "49",
-       "value": 49
-      },
-      "satFat": {
        "raw": "17",
        "value": 17
       },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "195",
-       "value": 195
-      },
-      "sodium": {
-       "raw": "3,790",
-       "value": 3790
-      },
-      "carbs": {
-       "raw": "107",
-       "value": 107
-      },
-      "fiber": {
-       "raw": "2",
-       "value": 2
-      },
-      "sugars": {
-       "raw": "37",
-       "value": 37
-      },
-      "protein": {
-       "raw": "72",
-       "value": 72
-      }
-     },
-     "allergens": "Dairy, Wheat"
-    },
-    {
-     "name": "JJ's Diner",
-     "values": {
-      "servingG": {
-       "raw": "548",
-       "value": 548
-      },
-      "calories": {
-       "raw": "1,135",
-       "value": 1135
-      },
-      "totalFat": {
-       "raw": "59",
-       "value": 59
-      },
-      "satFat": {
-       "raw": "5",
-       "value": 5
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "55",
-       "value": 55
-      },
-      "sodium": {
-       "raw": "3,037",
-       "value": 3037
-      },
-      "carbs": {
-       "raw": "108",
-       "value": 108
-      },
-      "fiber": {
-       "raw": "3",
-       "value": 3
-      },
-      "sugars": {
-       "raw": "34",
-       "value": 34
-      },
       "protein": {
        "raw": "37",
        "value": 37
       }
      },
-     "allergens": "Wheat"
-    },
-    {
-     "name": "Chicky Chicky Parm Parm",
-     "values": {
-      "servingG": {
-       "raw": "530",
-       "value": 530
-      },
-      "calories": {
-       "raw": "1,115",
-       "value": 1115
-      },
-      "totalFat": {
-       "raw": "57",
-       "value": 57
-      },
-      "satFat": {
-       "raw": "17",
-       "value": 17
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "125",
-       "value": 125
-      },
-      "sodium": {
-       "raw": "2,846",
-       "value": 2846
-      },
-      "carbs": {
-       "raw": "79",
-       "value": 79
-      },
-      "fiber": {
-       "raw": "4",
-       "value": 4
-      },
-      "sugars": {
-       "raw": "4",
-       "value": 4
-      },
-      "protein": {
-       "raw": "56",
-       "value": 56
-      }
-     },
-     "allergens": "Dairy, Wheat"
-    },
-    {
-     "name": "Literally The Best Ever",
-     "values": {
-      "servingG": {
-       "raw": "616",
-       "value": 616
-      },
-      "calories": {
-       "raw": "920",
-       "value": 920
-      },
-      "totalFat": {
-       "raw": "54",
-       "value": 54
-      },
-      "satFat": {
-       "raw": "6",
-       "value": 6
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "0",
-       "value": 0
-      },
-      "sodium": {
-       "raw": "2,320",
-       "value": 2320
-      },
-      "carbs": {
-       "raw": "75",
-       "value": 75
-      },
-      "fiber": {
-       "raw": "8",
-       "value": 8
-      },
-      "sugars": {
-       "raw": "9",
-       "value": 9
-      },
-      "protein": {
-       "raw": "21",
-       "value": 21
-      }
-     },
-     "allergens": "Wheat, Soy"
+     "allergens": "Dairy, Sesame"
     }
    ]
   },
@@ -1487,6 +1287,55 @@
      "allergens": "Wheat"
     },
     {
+     "name": "Rosemary Focaccia",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "230",
+       "value": 230
+      },
+      "totalFat": {
+       "raw": "7",
+       "value": 7
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "530",
+       "value": 530
+      },
+      "carbs": {
+       "raw": "34",
+       "value": 34
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "2",
+       "value": 2
+      },
+      "protein": {
+       "raw": "8",
+       "value": 8
+      }
+     },
+     "allergens": "Wheat"
+    },
+    {
      "name": "SG X Siete: Green Goddess Ranch Potato Chips",
      "values": {
       "servingG": {
@@ -1534,6 +1383,56 @@
       }
      },
      "allergens": "None"
+    },
+    {
+     "name": "Hummus + Focaccia",
+     "values": {
+      "servingG": {
+       "raw": "47",
+       "value": 47
+      },
+      "calories": {
+       "raw": "290",
+       "value": 290
+      },
+      "totalFat": {
+       "raw": "11",
+       "value": 11
+      },
+      "satFat": {
+       "raw": "1",
+       "value": 1
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "660",
+       "value": 660
+      },
+      "carbs": {
+       "raw": "37",
+       "value": 37
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "3",
+       "value": 3
+      },
+      "protein": {
+       "raw": "10",
+       "value": 10
+      }
+     },
+     "allergens": "Wheat, Sesame"
     },
     {
      "name": "Siete Sea Salt Potato Chips",
@@ -1683,105 +1582,6 @@
       }
      },
      "allergens": "Dairy, Eggs"
-    },
-    {
-     "name": "Rosemary Focaccia",
-     "values": {
-      "servingG": {
-       "raw": "—"
-      },
-      "calories": {
-       "raw": "230",
-       "value": 230
-      },
-      "totalFat": {
-       "raw": "7",
-       "value": 7
-      },
-      "satFat": {
-       "raw": "1",
-       "value": 1
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "0",
-       "value": 0
-      },
-      "sodium": {
-       "raw": "530",
-       "value": 530
-      },
-      "carbs": {
-       "raw": "34",
-       "value": 34
-      },
-      "fiber": {
-       "raw": "0",
-       "value": 0
-      },
-      "sugars": {
-       "raw": "2",
-       "value": 2
-      },
-      "protein": {
-       "raw": "8",
-       "value": 8
-      }
-     },
-     "allergens": "Wheat"
-    },
-    {
-     "name": "Hummus + Focaccia",
-     "values": {
-      "servingG": {
-       "raw": "47",
-       "value": 47
-      },
-      "calories": {
-       "raw": "290",
-       "value": 290
-      },
-      "totalFat": {
-       "raw": "11",
-       "value": 11
-      },
-      "satFat": {
-       "raw": "1",
-       "value": 1
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "0",
-       "value": 0
-      },
-      "sodium": {
-       "raw": "660",
-       "value": 660
-      },
-      "carbs": {
-       "raw": "37",
-       "value": 37
-      },
-      "fiber": {
-       "raw": "0",
-       "value": 0
-      },
-      "sugars": {
-       "raw": "3",
-       "value": 3
-      },
-      "protein": {
-       "raw": "10",
-       "value": 10
-      }
-     },
-     "allergens": "Wheat, Sesame"
     }
    ]
   },
@@ -2627,6 +2427,55 @@
      "allergens": "None"
     },
     {
+     "name": "Sparkling Water",
+     "values": {
+      "servingG": {
+       "raw": "—"
+      },
+      "calories": {
+       "raw": "0",
+       "value": 0
+      },
+      "totalFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "satFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "transFat": {
+       "raw": "0",
+       "value": 0
+      },
+      "cholesterol": {
+       "raw": "0",
+       "value": 0
+      },
+      "sodium": {
+       "raw": "0",
+       "value": 0
+      },
+      "carbs": {
+       "raw": "0",
+       "value": 0
+      },
+      "fiber": {
+       "raw": "0",
+       "value": 0
+      },
+      "sugars": {
+       "raw": "0",
+       "value": 0
+      },
+      "protein": {
+       "raw": "0",
+       "value": 0
+      }
+     },
+     "allergens": "None"
+    },
+    {
      "name": "Organic Hibiscus Berry Tea",
      "values": {
       "servingG": {
@@ -2821,55 +2670,6 @@
       }
      },
      "allergens": "None"
-    },
-    {
-     "name": "Sparkling Water",
-     "values": {
-      "servingG": {
-       "raw": "—"
-      },
-      "calories": {
-       "raw": "0",
-       "value": 0
-      },
-      "totalFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "satFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "transFat": {
-       "raw": "0",
-       "value": 0
-      },
-      "cholesterol": {
-       "raw": "0",
-       "value": 0
-      },
-      "sodium": {
-       "raw": "0",
-       "value": 0
-      },
-      "carbs": {
-       "raw": "0",
-       "value": 0
-      },
-      "fiber": {
-       "raw": "0",
-       "value": 0
-      },
-      "sugars": {
-       "raw": "0",
-       "value": 0
-      },
-      "protein": {
-       "raw": "0",
-       "value": 0
-      }
-     },
-     "allergens": "None"
     }
    ]
   }
@@ -2877,8 +2677,8 @@
  "ingredients": [
   {
    "section": "Featured Menu",
-   "name": "Mediterranean Market",
-   "raw": "Chopped Romaine (140g), Golden Quinoa (83g), Seasoned Chickpeas (48g), Herby Tomato & Cucumber Medley (91g), Roasted Red Peppers (83g), Antibiotic-Free Blackened Chicken (105g), Hummus (47g), Feta Crumble (33g), Smoky Tahini Dressing (41g)",
+   "name": "Golden Hour Hummus",
+   "raw": "Chopped Romaine (140g), Golden Quinoa (83g), Seasoned Chickpeas (48g), Herby Tomato & Cucumber Medley (91g), Roasted Red Peppers (83g), Hummus (47g), Feta Crumble (33g), Antibiotic-Free Spicy Golden Chicken (100g), Smoky Tahini Dressing (41g)",
    "parts": [
     {
      "name": "Chopped Romaine",
@@ -2901,16 +2701,16 @@
      "grams": 83
     },
     {
-     "name": "Antibiotic-Free Blackened Chicken",
-     "grams": 105
-    },
-    {
      "name": "Hummus",
      "grams": 47
     },
     {
      "name": "Feta Crumble",
      "grams": 33
+    },
+    {
+     "name": "Antibiotic-Free Spicy Golden Chicken",
+     "grams": 100
     },
     {
      "name": "Smoky Tahini Dressing",
@@ -2920,8 +2720,8 @@
   },
   {
    "section": "Featured Menu",
-   "name": "Mezze Medley",
-   "raw": "Umami Rice (190g), Seasoned Chickpeas (48g), Herby Tomato & Cucumber Medley (91g), Roasted Red Peppers (83g), Antibiotic-Free Blackened Chicken (105g), Hummus (47g), Napa Cabbage Slaw (49g), Lemon Squeeze (15g), Green Goddess Ranch (35g), Smoky Tahini Dressing (41g)",
+   "name": "Spicy Chicken & Hummus",
+   "raw": "Umami Rice (190g), Seasoned Chickpeas (48g), Herby Tomato & Cucumber Medley (91g), Roasted Red Peppers (83g), Hummus (47g), Napa Cabbage Slaw (49g), Antibiotic-Free Spicy Golden Chicken (100g), Lemon Squeeze (15g), Smoky Tahini Dressing (41g)",
    "parts": [
     {
      "name": "Umami Rice",
@@ -2940,10 +2740,6 @@
      "grams": 83
     },
     {
-     "name": "Antibiotic-Free Blackened Chicken",
-     "grams": 105
-    },
-    {
      "name": "Hummus",
      "grams": 47
     },
@@ -2952,188 +2748,16 @@
      "grams": 49
     },
     {
+     "name": "Antibiotic-Free Spicy Golden Chicken",
+     "grams": 100
+    },
+    {
      "name": "Lemon Squeeze",
      "grams": 15
     },
     {
-     "name": "Green Goddess Ranch",
-     "grams": 35
-    },
-    {
      "name": "Smoky Tahini Dressing",
      "grams": 41
-    }
-   ]
-  },
-  {
-   "section": "Featured Menu",
-   "name": "Meat Tornado",
-   "raw": "Tortilla (102g), Umami Rice (95g), Crispy Onions (6g), Antibiotic-Free Blackened Chicken (105g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Crumbled Bacon (20g), White Cheddar (35g), Honey BBQ Sauce (129g)",
-   "parts": [
-    {
-     "name": "Tortilla",
-     "grams": 102
-    },
-    {
-     "name": "Umami Rice",
-     "grams": 95
-    },
-    {
-     "name": "Crispy Onions",
-     "grams": 6
-    },
-    {
-     "name": "Antibiotic-Free Blackened Chicken",
-     "grams": 105
-    },
-    {
-     "name": "Antibiotic-Free Grass-Fed Caramelized Garlic Steak",
-     "grams": 104
-    },
-    {
-     "name": "Crumbled Bacon",
-     "grams": 20
-    },
-    {
-     "name": "White Cheddar",
-     "grams": 35
-    },
-    {
-     "name": "Honey BBQ Sauce",
-     "grams": 129
-    }
-   ]
-  },
-  {
-   "section": "Featured Menu",
-   "name": "JJ's Diner",
-   "raw": "Golden Quinoa (83g), Tortilla (102g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Pickle Spear (42g), Antibiotic-Free Roasted Chicken (100g), Hot Honey Mustard Sauce (123g)",
-   "parts": [
-    {
-     "name": "Golden Quinoa",
-     "grams": 83
-    },
-    {
-     "name": "Tortilla",
-     "grams": 102
-    },
-    {
-     "name": "Tomatoes",
-     "grams": 46
-    },
-    {
-     "name": "Pickled Onions",
-     "grams": 38
-    },
-    {
-     "name": "Garlic Breadcrumbs",
-     "grams": 14
-    },
-    {
-     "name": "Pickle Spear",
-     "grams": 42
-    },
-    {
-     "name": "Antibiotic-Free Roasted Chicken",
-     "grams": 100
-    },
-    {
-     "name": "Hot Honey Mustard Sauce",
-     "grams": 123
-    }
-   ]
-  },
-  {
-   "section": "Featured Menu",
-   "name": "Chicky Chicky Parm Parm",
-   "raw": "Golden Quinoa (83g), Tortilla (102g), Basil (7g), Tomatoes (46g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), White Cheddar (35g), Pesto Vinaigrette (78g), Sweetgreen Hot Sauce (28g)",
-   "parts": [
-    {
-     "name": "Golden Quinoa",
-     "grams": 83
-    },
-    {
-     "name": "Tortilla",
-     "grams": 102
-    },
-    {
-     "name": "Basil",
-     "grams": 7
-    },
-    {
-     "name": "Tomatoes",
-     "grams": 46
-    },
-    {
-     "name": "Garlic Breadcrumbs",
-     "grams": 14
-    },
-    {
-     "name": "Parmesan Crisps",
-     "grams": 20
-    },
-    {
-     "name": "Antibiotic-Free Roasted Chicken",
-     "grams": 100
-    },
-    {
-     "name": "Shaved Parmesan",
-     "grams": 17
-    },
-    {
-     "name": "White Cheddar",
-     "grams": 35
-    },
-    {
-     "name": "Pesto Vinaigrette",
-     "grams": 78
-    },
-    {
-     "name": "Sweetgreen Hot Sauce",
-     "grams": 28
-    }
-   ]
-  },
-  {
-   "section": "Featured Menu",
-   "name": "Literally The Best Ever",
-   "raw": "Chopped Romaine (140g), Tortilla (102g), Tomatoes (46g), Pickled Onions (38g), Raw Carrots (23g), Seasoned Chickpeas (48g), Roasted Tofu (101g), Pesto Vinaigrette (78g), Lime Cilantro Jalapeño Sauce (40g)",
-   "parts": [
-    {
-     "name": "Chopped Romaine",
-     "grams": 140
-    },
-    {
-     "name": "Tortilla",
-     "grams": 102
-    },
-    {
-     "name": "Tomatoes",
-     "grams": 46
-    },
-    {
-     "name": "Pickled Onions",
-     "grams": 38
-    },
-    {
-     "name": "Raw Carrots",
-     "grams": 23
-    },
-    {
-     "name": "Seasoned Chickpeas",
-     "grams": 48
-    },
-    {
-     "name": "Roasted Tofu",
-     "grams": 101
-    },
-    {
-     "name": "Pesto Vinaigrette",
-     "grams": 78
-    },
-    {
-     "name": "Lime Cilantro Jalapeño Sauce",
-     "grams": 40
     }
    ]
   },
@@ -3970,9 +3594,26 @@
   },
   {
    "section": "Sides",
+   "name": "Rosemary Focaccia",
+   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "parts": []
+  },
+  {
+   "section": "Sides",
    "name": "SG X Siete: Green Goddess Ranch Potato Chips",
    "raw": "Potatoes, Avocado Oil, Seasoning Blend (Onion Powder, Poblano Powder, Sea Salt, Date Sugar, Garlic Powder, Chive Powder, Lemon Juice Powder (Tapioca, Maltodextrin, Lemon Juice, Lemon Oil), Nutritional Yeast, Black Pepper, Citric Acid, Dill, Sumac And Distilled White Vinegar Powder (Tapioca Solids, Distilled White, Vinegar))",
    "parts": []
+  },
+  {
+   "section": "Sides",
+   "name": "Hummus + Focaccia",
+   "raw": "Hummus (47g)",
+   "parts": [
+    {
+     "name": "Hummus",
+     "grams": 47
+    }
+   ]
   },
   {
    "section": "Sides",
@@ -4011,26 +3652,9 @@
    ]
   },
   {
-   "section": "Sides",
-   "name": "Rosemary Focaccia",
-   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
-   "parts": []
-  },
-  {
-   "section": "Sides",
-   "name": "Hummus + Focaccia",
-   "raw": "Hummus (47g)",
-   "parts": [
-    {
-     "name": "Hummus",
-     "grams": 47
-    }
-   ]
-  },
-  {
    "section": "Dessert",
    "name": "Sourdough Chocolate Chip Cookie",
-   "raw": "Ingredient list not available online. Ask for the printed ingredient guide at your local Sweetgreen.",
+   "raw": "Unbleached Wheat Flour, Coconut Sugar, Dark Chocolate Chips (Cacao Beans, Organic Coconut Sugar, Vanilla Beans), Unsalted Butter (Pasteurized Cream), Sourdough Starter (Unbleached Wheat Flour, Water), Organic Agave Syrup, Egg Yolks, Pure Vanilla Extract (Water, Alcohol, Vanilla Bean Extractives), Baking Soda, Kosher Salt",
    "parts": []
   },
   {
@@ -4131,6 +3755,12 @@
   },
   {
    "section": "Drinks",
+   "name": "Sparkling Water",
+   "raw": "Purified water",
+   "parts": []
+  },
+  {
+   "section": "Drinks",
    "name": "Organic Hibiscus Berry Tea",
    "raw": "Triple Filtered Water, Organic Hibiscus, Organic Rosehips, Organic Orange Peel, Crimson Clover, Beet Powder, Natural Strawberry Flavor, Natural Raspberry Flavor, Citric Acid, Pink Himalayan Sea Salt",
    "parts": []
@@ -4151,12 +3781,6 @@
    "section": "Drinks",
    "name": "Spindrift Lemon",
    "raw": "Carbonated Water, Lemon Juice",
-   "parts": []
-  },
-  {
-   "section": "Drinks",
-   "name": "Sparkling Water",
-   "raw": "Purified water",
    "parts": []
   }
  ]
