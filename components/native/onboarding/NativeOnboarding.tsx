@@ -40,7 +40,11 @@ function Dots({ on }: { on: number }) {
 
 export default function NativeOnboarding({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
   const [show, setShow] = useState(false);
-  const [step, setStep] = useState(0);
+  // The step on screen, the one sliding away (if any), and which way: screens swipe sideways
+  // like pages instead of jumping (Tef, 2026-12-15).
+  const [view, setView] = useState<{ step: number; from: number | null; back: boolean }>({ step: 0, from: null, back: false });
+  const [leaving, setLeaving] = useState(false);
+  const go = (step: number) => setView((now) => ({ step, from: now.step, back: step < now.step }));
   useEffect(() => {
     try { if (!localStorage.getItem(ONBOARDED_KEY)) setShow(true); } catch {}
   }, []);
@@ -51,15 +55,34 @@ export default function NativeOnboarding({ restaurants }: { restaurants: Restaur
     return () => { document.body.style.overflow = overflow; };
   }, [show]);
   if (!show) return null;
+  // Done: the onboarding fades away while Home rises into place underneath.
   const finish = () => {
     try { localStorage.setItem(ONBOARDED_KEY, String(Date.now())); } catch {}
-    setShow(false);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setShow(false); return; }
+    setLeaving(true);
+    document.documentElement.classList.add("native-landing");
+    window.setTimeout(() => setShow(false), 320);
+    window.setTimeout(() => document.documentElement.classList.remove("native-landing"), 900);
   };
+  const screen = (step: number) => (
+    step === 0 ? <Welcome restaurants={restaurants} onNext={() => go(1)} />
+      : step === 1 ? <Favorites restaurants={restaurants} onBack={() => go(0)} onNext={() => go(2)} />
+        : <SortStep onBack={() => go(1)} onDone={finish} />
+  );
+  const page = "absolute inset-0 flex flex-col bg-slate-50 dark:bg-app-background";
   return (
-    <div role="dialog" aria-modal="true" aria-label="Welcome to Macro Maxxer" className="fixed inset-0 z-[var(--z-dialog)] flex flex-col bg-slate-50 text-slate-900 dark:bg-app-background dark:text-slate-50">
-      {step === 0 ? <Welcome restaurants={restaurants} onNext={() => setStep(1)} /> : null}
-      {step === 1 ? <Favorites restaurants={restaurants} onBack={() => setStep(0)} onNext={() => setStep(2)} /> : null}
-      {step === 2 ? <SortStep onBack={() => setStep(1)} onDone={finish} /> : null}
+    <div role="dialog" aria-modal="true" aria-label="Welcome to Macro Maxxer" className={`fixed inset-0 z-[var(--z-dialog)] overflow-hidden bg-slate-50 text-slate-900 dark:bg-app-background dark:text-slate-50 ${leaving ? "onboarding-leave pointer-events-none" : ""}`}>
+      {/* Keyed by step, so a screen keeps its state (your picks) while it slides away. */}
+      {(view.from === null ? [view.step] : [view.from, view.step]).map((step) => {
+        const out = step !== view.step;
+        return (
+          <div key={step} aria-hidden={out ? true : undefined} inert={out}
+            className={`${page} ${out ? (view.back ? "onboarding-out-right" : "onboarding-out-left") : view.from === null ? "" : view.back ? "onboarding-in-left" : "onboarding-in-right"}`}
+            onAnimationEnd={out ? (event) => { if (event.target === event.currentTarget) setView((now) => ({ ...now, from: null })); } : undefined}>
+            {screen(step)}
+          </div>
+        );
+      })}
     </div>
   );
 }

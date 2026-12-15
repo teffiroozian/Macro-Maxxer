@@ -1184,3 +1184,23 @@ html[data-nav="back"]::view-transition-new(root) { animation-name: native-pop-in
 @media (prefers-reduced-motion: no-preference) {
     .native-add-done { animation: native-add-done 280ms cubic-bezier(0.2, 0.8, 0.2, 1); }
 }
+
+/* Onboarding: screens swipe sideways (next comes from the right, back from the left), and at the
+   end the onboarding fades off while Home rises into place. With reduced motion the screens swap
+   at once; the out-going screen still ends its (instant) animation so it is removed. */
+@keyframes onboarding-in-right { from { transform: translateX(100%); } }
+@keyframes onboarding-in-left { from { transform: translateX(-100%); } }
+@keyframes onboarding-out-left { to { transform: translateX(-30%); opacity: 0; } }
+@keyframes onboarding-out-right { to { transform: translateX(30%); opacity: 0; } }
+@keyframes onboarding-leave { to { opacity: 0; transform: scale(1.04); } }
+@keyframes native-land { from { opacity: 0; transform: translateY(28px) scale(0.97); } }
+.onboarding-in-right { animation: onboarding-in-right 380ms cubic-bezier(0.22, 0.9, 0.3, 1) both; }
+.onboarding-in-left { animation: onboarding-in-left 380ms cubic-bezier(0.22, 0.9, 0.3, 1) both; }
+.onboarding-out-left { animation: onboarding-out-left 380ms cubic-bezier(0.22, 0.9, 0.3, 1) both; }
+.onboarding-out-right { animation: onboarding-out-right 380ms cubic-bezier(0.22, 0.9, 0.3, 1) both; }
+.onboarding-leave { animation: onboarding-leave 320ms ease-in both; }
+html.native-landing main { animation: native-land 560ms cubic-bezier(0.2, 0.85, 0.25, 1) both; transform-origin: 50% 30%; }
+@media (prefers-reduced-motion: reduce) {
+    .onboarding-in-right, .onboarding-in-left, .onboarding-out-left, .onboarding-out-right { animation-duration: 1ms; }
+    html.native-landing main { animation: none; }
+}
