@@ -1,4 +1,4 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
@@ -25,6 +25,7 @@ import { backfillRecipeIngredients } from "./chick-fil-a-recipes";
 // passes a fresh capture folder.
 const RAW_DIR = "data/restaurants/chick-fil-a/raw";
 const ANALYSIS_FILE = "match-analysis.json";
+const GROUP_IDS_FILE = "group-ids.json";
 const OUTPUT_PATH = resolve("data/restaurants/chick-fil-a/generated/restaurant.json");
 const UNRESOLVED_PATH = resolve("data/restaurants/chick-fil-a/generated/unresolved.json");
 
@@ -938,6 +939,141 @@ function validateAgainstAnalysis(
   }
 }
 
+// ---- Stable item-group ids across Chick-fil-A menu versions.
+// group-ids.json maps Chick-fil-A's itemGroupId in that capture to the id the app uses.
+// A capture without one (August) uses Chick-fil-A's own numbers.
+type GroupIdMap = Record<string, string>;
+
+function readGroupIdMap(path: string): GroupIdMap {
+  return existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as { groups: GroupIdMap }).groups : {};
+}
+
+function groupProfiles(menu: RawMenu) {
+  const names = new Map<string, Set<string>>();
+  const containers = new Map<string, Set<string>>();
+  const add = (map: Map<string, Set<string>>, id: string, value: string) => {
+    if (!map.has(id)) map.set(id, new Set());
+    map.get(id)!.add(value);
+  };
+  const idOf = (entry: RawMenuEntry) => (entry.itemGroupId === undefined ? undefined : String(entry.itemGroupId));
+  for (const category of menu.categories) for (const entry of category.items ?? []) {
+    const id = idOf(entry);
+    if (!id) continue;
+    if (stringValue(entry.name)) add(names, id, normalizeName(stringValue(entry.name)!));
+    add(containers, id, `category:${stringValue(category.name) ?? ""}`);
+  }
+  for (const group of menu.itemGroups) for (const entry of group.items ?? []) {
+    const id = idOf(entry);
+    if (id && stringValue(entry.name)) add(names, id, normalizeName(stringValue(entry.name)!));
+  }
+  // A group's place: the categories that list it and the names of the groups it sits in.
+  for (const group of menu.itemGroups) for (const entry of group.items ?? []) {
+    const id = idOf(entry);
+    if (id) add(containers, id, `in:${[...(names.get(String(group.itemGroupId)) ?? [])].sort().join("|")}`);
+  }
+  return menu.itemGroups.map((group) => {
+    const id = String(group.itemGroupId);
+    const memberIds = (group.items ?? []).map((e) => stringValue(e.retailModifiedItemId) ?? `group:${normalizeName(stringValue(e.name) ?? "")}`).sort();
+    return {
+      id,
+      memberIds,
+      members: memberIds.join("|"),
+      names: [...(names.get(id) ?? [])].sort().join("|"),
+      place: [...(containers.get(id) ?? [])].sort().join("|"),
+      firstPlace: [...(containers.get(id) ?? [])][0] ?? "",
+    };
+  });
+}
+
+export async function stableGroupIds(menu: RawMenu, previousDir: string): Promise<GroupIdMap> {
+  const previous = JSON.parse(await readFile(resolve(previousDir, "menu.json"), "utf8")) as RawMenu;
+  const previousMap = readGroupIdMap(resolve(previousDir, GROUP_IDS_FILE));
+  const before = groupProfiles(previous).map((p) => ({ ...p, stable: previousMap[p.id] ?? p.id }));
+  const usedBefore = new Set(before.map((p) => p.stable));
+  const now = groupProfiles(menu);
+  const map: GroupIdMap = {};
+  const taken = new Set<string>();
+  type Profile = (typeof now)[number];
+  // Match in rounds from strict to loose; a pair is taken only when it is the one candidate both ways.
+  const rounds: Array<(p: Profile) => string> = [
+    (p) => `${p.names}#${p.members}#${p.place}`,
+    (p) => `${p.names}#${p.members}`,
+    (p) => `${p.names}#${p.place}`,
+    (p) => `${p.members}#${p.place}`,
+    (p) => p.members,
+    (p) => p.names,
+  ];
+  // Groups that repeat with the same key (one drink list per meal) are paired in menu order.
+  for (const key of rounds) {
+    const byKey = <T extends Profile>(xs: T[]) => {
+      const out = new Map<string, T[]>();
+      for (const x of xs) {
+        const k = key(x);
+        if (!k.replace(/[#|]/g, "")) continue;
+        if (!out.has(k)) out.set(k, []);
+        out.get(k)!.push(x);
+      }
+      return out;
+    };
+    const open = byKey(now.filter((p) => !map[p.id]));
+    const left = byKey(before.filter((b) => !taken.has(b.stable)));
+    for (const [k, ps] of open) {
+      const bs = left.get(k) ?? [];
+      if (bs.length !== ps.length) continue;
+      ps.forEach((p, i) => {
+        map[p.id] = bs[i].stable;
+        taken.add(bs[i].stable);
+      });
+    }
+  }
+  // Fuzzy last round for what is left: a renamed list ("Iced Coffee" -> "Iced Coffees") or one
+  // that moved section, with mostly the same members (a seasonal flavor swapped). Best member
+  // overlap plus place overlap wins, only when that best is a single group.
+  const overlap = (x: string[], y: string[]) => x.filter((v) => y.includes(v)).length / (new Set([...x, ...y]).size || 1);
+  const related = (x: string, y: string) => Boolean(x && y) && (x.startsWith(y) || y.startsWith(x));
+  // Best pairs first across all that is left, so a meal's drink list can't take the id of the
+  // section list it resembles less.
+  const pairs = now
+    .filter((p) => !map[p.id])
+    .flatMap((p) => before
+      .filter((b) => !taken.has(b.stable) && related(b.names, p.names))
+      .map((b) => ({ p, b, members: overlap(p.memberIds, b.memberIds), place: overlap(p.place.split("|"), b.place.split("|")) }))
+      .filter((x) => x.members >= 0.5)
+      // Chick-fil-A now lists one group in two sections where it had a group per section: the
+      // section it is listed in first decides which of the old ids it keeps.
+      .map((x) => ({ ...x, score: x.members + x.place + (x.b.firstPlace === x.p.firstPlace ? 0.5 : 0) })))
+    .sort((x, y) => y.score - x.score);
+  for (const pair of pairs) {
+    if (map[pair.p.id] || taken.has(pair.b.stable)) continue;
+    const rivals = pairs.filter((x) => x !== pair && x.score === pair.score && !map[x.p.id] && !taken.has(x.b.stable) && (x.p === pair.p || x.b === pair.b));
+    if (rivals.length) continue;
+    map[pair.p.id] = pair.b.stable;
+    taken.add(pair.b.stable);
+  }
+  // New groups keep Chick-fil-A's number unless it belonged to another group before.
+  for (const p of now) {
+    if (map[p.id]) continue;
+    let id = p.id;
+    for (let n = 2; usedBefore.has(id) || taken.has(id); n += 1) id = `${p.id}r${n}`;
+    map[p.id] = id;
+    taken.add(id);
+  }
+  return map;
+}
+
+function applyGroupIds(menu: RawMenu, map: GroupIdMap): void {
+  const fix = (entry: { itemGroupId?: unknown }) => {
+    if (entry.itemGroupId === undefined) return;
+    const stable = map[String(entry.itemGroupId)];
+    if (stable !== undefined && stable !== String(entry.itemGroupId)) entry.itemGroupId = /^\d+$/.test(stable) ? Number(stable) : stable;
+  };
+  for (const category of menu.categories) for (const entry of category.items ?? []) fix(entry);
+  for (const group of menu.itemGroups) {
+    fix(group);
+    for (const entry of group.items ?? []) fix(entry);
+  }
+}
+
 // Re-import mode: the verified August decisions stay the reference. A record that both
 // captures have must be matched exactly as before (same status family, same nutrition rows);
 // a change is drift and is reported for manual review. Records new since the baseline get the
@@ -1670,7 +1806,7 @@ function buildSourceTrace(
 
 export async function buildChickFilAFromCaptures(
   evidenceDir: string = RAW_DIR,
-  options: { baselineAnalysisPath?: string } = {},
+  options: { baselineAnalysisPath?: string; previousEvidenceDir?: string } = {},
 ) {
   const evidence = (file: string) => resolve(evidenceDir, file);
   // A capture that carries its own verified match-analysis.json is checked strictly against it.
@@ -1694,6 +1830,13 @@ export async function buildChickFilAFromCaptures(
     readFile(analysisPath, "utf8"),
   ]);
   const menu = JSON.parse(menuText) as RawMenu;
+  // Chick-fil-A renumbers item groups between menu versions and reuses old numbers for other
+  // items (Dec 2026: 100357 went from Nuggets to Iced Coffees). Group ids must stay stable for
+  // saved meals and home-page picks, so every group is put back on the id it had last time.
+  const groupIds = strict
+    ? readGroupIdMap(evidence(GROUP_IDS_FILE))
+    : await stableGroupIds(menu, options.previousEvidenceDir ?? RAW_DIR);
+  applyGroupIds(menu, groupIds);
   const orderingNutrition = JSON.parse(
     orderingNutritionText,
   ) as OrderingNutritionResponse;
@@ -3870,9 +4013,12 @@ export async function buildChickFilAFromCaptures(
     nutritionAttached: nutritionResolved,
     unresolved: unresolvedRecords.length + syntheticUnresolvedRecords.length,
   };
-  return { restaurantOutput, unresolvedOutput, summary, matchReview };
+  return { restaurantOutput, unresolvedOutput, summary, matchReview, groupIds };
 }
 
+// Legacy entry point (npm run import:chick-fil-a): reads raw/ without the reviewed choices in
+// data/restaurants/staging/chick-fil-a/import.config.json. Use scripts/pipeline/trial/chick-fil-a-import.ts
+// --evidence data/restaurants/chick-fil-a/raw for the app's dataset.
 async function main(): Promise<void> {
   const { restaurantOutput, unresolvedOutput, summary } = await buildChickFilAFromCaptures();
   await Promise.all([

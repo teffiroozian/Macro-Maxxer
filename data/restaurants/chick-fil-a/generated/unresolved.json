@@ -7,9 +7,9 @@
     "verifiedMatchingAnalysis": "data/restaurants/chick-fil-a/raw/match-analysis.json"
   },
   "generatedFrom": {
-    "menuRequestDate": "2026-08-24T07:59:30Z",
-    "menuPublishDate": "2026-08-24T08:00:06Z",
-    "menuHashCode": "206517041"
+    "menuRequestDate": "2026-12-14T20:32:37Z",
+    "menuPublishDate": "2026-12-14T20:33:10Z",
+    "menuHashCode": "365404050"
   },
   "policy": {
     "order": [
@@ -26,22 +26,22 @@
     "missingNutrition": "The restaurant artifact omits nutrition when neither official source resolves safely, and never copies historical production nutrition."
   },
   "summary": {
-    "logicalRecords": 498,
-    "nutritionRows": 366,
-    "orderingNutritionRows": 1222,
-    "exact_match": 280,
+    "logicalRecords": 486,
+    "nutritionRows": 368,
+    "orderingNutritionRows": 1308,
+    "exact_match": 291,
     "normalized_match": 12,
-    "variant_rule_match": 15,
-    "multiple_identical_official_matches": 9,
-    "variant_container": 4,
+    "variant_rule_match": 14,
+    "multiple_identical_official_matches": 8,
+    "variant_container": 0,
     "ambiguous": 0,
-    "no_match": 169,
-    "ordering_source_match": 111,
+    "no_match": 152,
+    "ordering_source_match": 101,
     "contextual_ordering_source_match": 5,
-    "nutritionAttached": 428,
-    "unresolved": 66,
+    "nutritionAttached": 427,
+    "unresolved": 59,
     "unresolvedReasons": {
-      "no_nutrition_match": 62,
+      "no_nutrition_match": 55,
       "entree_only_nutrition_for_meal_container": 4
     }
   },
@@ -51,72 +51,6 @@
     "The full source graph is retained in restaurant.json.sourceRelationships; the generated artifact must not replace production data while unresolved nutrition remains."
   ],
   "records": [
-    {
-      "menuRecordId": "itemGroupId:100100",
-      "standardizedRecordId": "cfa-group-100100",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "retailModifiedItemId": "1009750",
-      "itemGroupId": "100100",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100101",
-      "standardizedRecordId": "cfa-group-100101",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Spicy Filet Meal"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "retailModifiedItemId": "1009752",
-      "itemGroupId": "100101",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100102",
-      "standardizedRecordId": "cfa-group-100102",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Breakfast Sandwich w/ Grilled Filet Meal"
-      ],
-      "categories": [
-        "Breakfast"
-      ],
-      "retailModifiedItemId": "1009751",
-      "itemGroupId": "100102",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
     {
       "menuRecordId": "itemGroupId:100109",
       "standardizedRecordId": "cfa-group-100109",
@@ -525,72 +459,6 @@
       "rule": null,
       "reason": "no_nutrition_match",
       "details": "No unique exact, safe normalized, or source-ID-verified match exists. This structural menu record has no retailModifiedItemId for ordering-source identity.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100220",
-      "standardizedRecordId": "cfa-group-100220",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Sandwich w/ Chick-fil-A® Filet Meal"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "retailModifiedItemId": "1009753",
-      "itemGroupId": "100220",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100221",
-      "standardizedRecordId": "cfa-group-100221",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Sandwich w/ Spicy Filet Meal"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "retailModifiedItemId": "1009755",
-      "itemGroupId": "100221",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "itemGroupId:100222",
-      "standardizedRecordId": "cfa-group-100222",
-      "recordType": "main_menu",
-      "itemClass": "ITEM_GROUPING",
-      "names": [
-        "Chicken & Waffles Sandwich w/ Grilled Filet Meal"
-      ],
-      "categories": [
-        "Meals"
-      ],
-      "retailModifiedItemId": "1009754",
-      "itemGroupId": "100222",
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering source represents this as a dynamic meal/container; no fixed nutrition payload is safe to attach.",
       "candidateNutritionRows": [],
       "candidateRowsHaveIdenticalNutrition": false,
       "orderingCandidateNutritionRows": []
@@ -1592,46 +1460,6 @@
       "candidateNutritionRows": [],
       "candidateRowsHaveIdenticalNutrition": false,
       "orderingCandidateNutritionRows": []
-    },
-    {
-      "menuRecordId": "retailModifiedItemId:1000353",
-      "standardizedRecordId": "cfa-item-1000353",
-      "recordType": "main_menu",
-      "itemClass": "ITEM",
-      "names": [
-        "Prize (3 & under) - While supplies last"
-      ],
-      "categories": [
-        "Uncategorized"
-      ],
-      "retailModifiedItemId": "1000353",
-      "itemGroupId": null,
-      "status": "unresolved",
-      "matchStatus": "no_match",
-      "rule": null,
-      "reason": "no_nutrition_match",
-      "details": "No unique exact, safe normalized, or source-ID-verified match exists. The ordering menu explicitly hides nutrition for this record.",
-      "candidateNutritionRows": [],
-      "candidateRowsHaveIdenticalNutrition": false,
-      "orderingCandidateNutritionRows": [
-        {
-          "sourceId": "retailModifiedItemId:1000353|tag:SURPRISE_3UNDER",
-          "name": "Prize (3 & under) - While supplies last",
-          "servingSize": null,
-          "nutrition": {
-            "calories": 0,
-            "protein": 0,
-            "carbs": 0,
-            "totalFat": 0,
-            "satFat": 0,
-            "transFat": 0,
-            "cholesterol": 0,
-            "sodium": 0,
-            "fiber": 0,
-            "sugars": 0
-          }
-        }
-      ]
     },
     {
       "menuRecordId": "retailModifiedItemId:1000158",

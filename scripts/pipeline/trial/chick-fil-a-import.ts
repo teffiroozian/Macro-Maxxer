@@ -4,7 +4,8 @@
 // Writes staging/chick-fil-a/trial/: restaurant.json + unresolved.json (the dataset the app reads, see
 // config.app.note), result.json and review.md. Publishes nothing.
 // --evidence reads another capture folder in the same shape: `--evidence data/restaurants/chick-fil-a/raw` is the
-// August capture, and must reproduce the committed generated dataset byte for byte (checked below).
+// committed capture (August until the Dec 15 re-import), and must reproduce the committed generated dataset byte
+// for byte (checked below). raw/ also holds that capture's reviewed match-analysis.json and group-ids.json.
 // --accept-matches saves the match decisions (August ones kept, new records' decisions added) as the
 // capture's own match-analysis.json, after they have been reviewed in review.md.
 import { createHash } from "node:crypto";
@@ -39,9 +40,11 @@ function applyReviewed(generated: Json) {
 
 async function main() {
   // ---- 1. Read the capture with Chick-fil-A's reader.
-  const { restaurantOutput, unresolvedOutput, matchReview } = await buildChickFilAFromCaptures(evidenceDir, {
+  const { restaurantOutput, unresolvedOutput, matchReview, groupIds } = await buildChickFilAFromCaptures(evidenceDir, {
     baselineAnalysisPath: resolve(cfg.evidence.previous.dir, "match-analysis.json"),
+    previousEvidenceDir: cfg.evidence.previous.dir,
   });
+  const remapped = Object.entries(groupIds).filter(([cfa, stable]) => cfa !== stable);
   const generated = restaurantOutput as unknown as Json;
   applyReviewed(generated);
   const generatedText = `${JSON.stringify(generated, null, 2)}\n`;
@@ -51,7 +54,7 @@ async function main() {
   // ---- 2. Built-in checks every run.
   const builtIn: string[] = [];
   const previousText = readFileSync(resolve(cfg.evidence.previous.generated), "utf8");
-  if (isPrevious && generatedText !== previousText) builtIn.push("the August capture no longer reproduces the committed Chick-fil-A dataset");
+  if (isPrevious && generatedText !== previousText) builtIn.push("the committed raw/ capture no longer reproduces the committed Chick-fil-A dataset");
   const items = generated.items as Json[];
   const all = [...items, ...(generated.ingredients as Json[])];
   if (items.some(i => !i.sourceOnly && [i.name, ...(i.variants ?? []).map((v: Json) => v.label)].some((n: string) => ICE.test(n) && !/ice ?cream|iced|icedream/i.test(n)))) builtIn.push("an ice option was emitted");
@@ -114,7 +117,7 @@ async function main() {
 
   const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evidence: evidenceDir, menuRetrievedAt: capturedAt,
     score: { ...score, shownItems: shown.length, records: items.length, sizes: rows.length, ingredients: generated.ingredients.length, unresolved: unresolved.length },
-    datasetSha256: createHash("sha256").update(generatedText).digest("hex"), changes, matches, newItemsNeedingImages: withoutImage, checks: { builtIn } };
+    datasetSha256: createHash("sha256").update(generatedText).digest("hex"), changes, matches, groupIdsRemapped: Object.fromEntries(remapped), newItemsNeedingImages: withoutImage, checks: { builtIn } };
   const out = resolve(dir, isPrevious ? "trial/parity" : "trial");
   mkdirSync(out, { recursive: true });
   writeFileSync(resolve(out, "result.json"), JSON.stringify(result, null, 2) + "\n");
@@ -127,7 +130,7 @@ async function main() {
     `- ${shown.length} menu items shown (${items.length} records incl. sizes, meal parts and hidden parts) in ${rows.length} sizes: ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none. ${generated.ingredients.length} ingredients.`,
     ...cats.map(c => `  - ${c}: ${shown.filter(i => i.categories[0] === c).length}`), "",
     `## Rules`, "", `- ${cfg.sourceRule}`, `- ${cfg.ids}`, `- ${cfg.reader}`, `- ${cfg.customizations}`, `- ${cfg.reviewed.shareables.note}`, "",
-    `## Changes against August (${before.items.length} records, ${before.ingredients.length} ingredients)`, "",
+    `## Changes against the previous import (${before.items.length} records, ${before.ingredients.length} ingredients)`, "",
     `### New records (${changes.added.length})`, "", ...list(changes.added), "",
     `### Gone records (${changes.removed.length})`, "", ...list(changes.removed), "",
     `### Renamed (${changes.renamed.length})`, "", ...list(changes.renamed), "",
@@ -140,8 +143,10 @@ async function main() {
     `### Ingredient nutrition changed (${changes.ingredientPanels.length})`, "", ...list(changes.ingredientPanels), "",
     `## Match decisions (nutrition table rows vs menu records)`, "",
     `### New records matched by the August rules (${matches.added.length})`, "", ...list(matches.added), "",
-    `### August decisions that changed (${matches.drift.length})`, "", ...list(matches.drift), "",
-    `### Records gone since August (${matches.removed.length})`, "", ...list(matches.removed), "",
+    `### Previous decisions that changed (${matches.drift.length})`, "", ...list(matches.drift), "",
+    `### Records gone since the previous capture (${matches.removed.length})`, "", ...list(matches.removed), "",
+    `## Group ids kept stable (${remapped.length} of Chick-fil-A's renumbered groups)`, "",
+    `Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.`, "",
     `## New menu items needing images (${withoutImage.length})`, "", ...list(withoutImage), "",
     `## Shown items without a safe nutrition match (${unresolvedShown.length})`, "", ...list(unresolvedShown.map(r => `${r.names?.[0] ?? r.standardizedRecordId} [${r.standardizedRecordId}]: ${r.reason}`)), "",
     `## Checks`, "", `- Built-in: ${builtIn.length ? builtIn.join("; ") : "all pass"}.`, "",
@@ -153,12 +158,13 @@ async function main() {
     writeFileSync(resolve(out, "unresolved.json"), `${JSON.stringify(unresolvedOutput, null, 2)}\n`);
     if (matchReview && process.argv.includes("--accept-matches")) {
       writeFileSync(resolve(evidenceDir, "match-analysis.json"), `${JSON.stringify(matchReview.analysis, null, 2)}\n`);
+      writeFileSync(resolve(evidenceDir, "group-ids.json"), `${JSON.stringify({ note: "Chick-fil-A itemGroupId in this capture -> stable id the app uses (see stableGroupIds in scripts/importers/chick-fil-a.ts)", groups: groupIds }, null, 2)}\n`);
       console.log(`saved reviewed match decisions to ${evidenceDir}/match-analysis.json`);
     }
   }
   console.log(`shown ${shown.length} (${items.length} records, ${rows.length} sizes; full ${score.full}, partial ${score.partial}, calories-only ${score["calories-only"]}, none ${score.none}); ingredients ${generated.ingredients.length}; unresolved ${unresolved.length}`);
-  console.log(isPrevious ? "parity: the August capture reproduces the committed Chick-fil-A dataset byte for byte"
-    : `vs August: +${changes.added.length} new, -${changes.removed.length} gone, ${changes.renamed.length} renamed, ${changes.panels.length} panel changes; matches: ${matches.added.length} new, ${matches.drift.length} changed${existsSync(resolve(evidenceDir, "match-analysis.json")) ? " (capture has its own reviewed match-analysis.json)" : ""}`);
+  console.log(isPrevious ? "parity: the committed raw/ capture reproduces the committed Chick-fil-A dataset byte for byte"
+    : `vs previous import: +${changes.added.length} new, -${changes.removed.length} gone, ${changes.renamed.length} renamed, ${changes.panels.length} panel changes; matches: ${matches.added.length} new, ${matches.drift.length} changed${existsSync(resolve(evidenceDir, "match-analysis.json")) ? " (capture has its own reviewed match-analysis.json)" : ""}`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

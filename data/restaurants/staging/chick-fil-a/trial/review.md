@@ -26,77 +26,14 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 - Ingredients, add-ons, sauces and dressings with their per-item nutrition contexts come from the ordering menu's modifier groups and the ordering nutrition feed, re-read on every capture. Full recipes for display (informational ingredients) are backfilled from the older hand-built menu (scripts/importers/chick-fil-a-recipes.ts).
 - Tef's Oct 6 2026 menu redesign (commit 056eed5) moved the tray counts into the Family Style Meals (shareables) section by hand in the generated file. Kept here so a re-import keeps them there.
 
-## Changes against August (439 records, 59 ingredients)
+## Changes against the August import (439 records, 59 ingredients)
 
-### New records (86)
+### New records (15)
 
-- Chick-fil-A® Chicken Biscuit Meal (Sides, – cal, hidden part) [cfa-group-100092]
-- Spicy Chicken Biscuit Meal (Sides, – cal, hidden part) [cfa-group-100093]
-- Chick-fil-A Chick-n-Minis® Meal (Sides, – cal, hidden part) [cfa-group-100098]
-- Hash Brown Scramble Burrito Meal (Sides, – cal, hidden part) [cfa-group-100118]
-- Hash Brown Scramble Bowl Meal (Sides, – cal, hidden part) [cfa-group-100131]
-- Chicken, Egg & Cheese Biscuit Meal (Sides, – cal, hidden part) [cfa-group-100134]
-- Bacon, Egg, & Cheese Biscuit Meal (Sides, – cal, hidden part) [cfa-group-100135]
-- Sausage, Egg, & Cheese Biscuit Meal (Sides, – cal, hidden part) [cfa-group-100136]
-- Chicken, Egg, & Cheese Muffin Meal (Sides, – cal, hidden part) [cfa-group-100137]
-- Bacon, Egg, & Cheese Muffin Meal (Sides, – cal, hidden part) [cfa-group-100138]
-- Chick-fil-A Chick-n-Minis® (Breakfast, 360 cal) [cfa-group-100140]
-- Hash Brown Scramble Burrito (Breakfast, 700 cal) [cfa-group-100141]
-- Hash Brown Scramble Bowl (Breakfast, 470 cal) [cfa-group-100142]
-- Hash Browns (Sides, 270 cal) [cfa-group-100143]
-- Berry Parfait (Sides, 270 cal) [cfa-group-100144]
-- Fruit Cup (Sides, 70 cal) [cfa-group-100145]
-- Breakfast Proteins (Breakfast, 60 cal, hidden part) [cfa-group-100151]
-- Chick-fil-A® Sandwich Meal (Sides, – cal, hidden part) [cfa-group-100232]
-- Chick-fil-A® Spicy Chicken Sandwich Meal (Sides, – cal, hidden part) [cfa-group-100244]
-- Spicy Chicken Sandwich Deluxe Meal (Sides, – cal, hidden part) [cfa-group-100253]
-- Grilled Chicken Sandwich Meal (Sides, – cal, hidden part) [cfa-group-100258]
-- Grilled Chicken Club Meal (Sides, – cal, hidden part) [cfa-group-100268]
-- Chick-fil-A® Nuggets Meal (Chicken, – cal, hidden part) [cfa-group-100275]
-- Grilled Nuggets Meal (Chicken, – cal, hidden part) [cfa-group-100279]
-- Chick-n-Strips® Meal (Chicken, – cal, hidden part) [cfa-group-100284]
-- Chick-fil-A® Cool Wrap Meal (Wraps, – cal, hidden part) [cfa-group-100287]
-- Southwest Veggie Wrap Meal (Wraps, – cal, hidden part) [cfa-group-100290]
-- 5 Ct Nuggets Kid's Meal (Chicken, – cal, hidden part) [cfa-group-100332]
-- 2 Ct Chick-n-Strips® Kid's Meal (Chicken, – cal, hidden part) [cfa-group-100333]
-- 5 Ct Grilled Nuggets Kid's Meal (Chicken, – cal, hidden part) [cfa-group-100334]
-- Chick-fil-A® Deluxe Sandwich (Sandwiches, 490 cal) [cfa-group-100337]
-- Spicy Deluxe Sandwich (Sandwiches, 540 cal) [cfa-group-100338]
-- Chick-fil-A® Grilled Chicken Club Sandwich (Sandwiches, 520 cal) [cfa-group-100343]
-- Chick-fil-A® Nuggets (Chicken, 250 cal) [cfa-group-100344]
-- Grilled Nuggets (Chicken, 130 cal) [cfa-group-100345]
-- Chick-fil-A Chick-n-Strips® (Chicken, 310 cal) [cfa-group-100346]
-- Filets (Sandwiches, 250 cal, hidden part) [cfa-group-100350]
-- Chicken Noodle Soup (Sides, 190 cal) [cfa-group-100353]
-- Chicken Tortilla Soup (Sides, 350 cal) [cfa-group-100354]
+- Chicken Tortilla Soup (Sides, 350 cal) [cfa-group-100354r2]
 - Chick-fil-A® Sauce Flavored Waffle Potato Chips (Sides, 210 cal) [cfa-item-1008615]
-- Cream Cold Brews (Coffee, 370 cal) [cfa-group-100356]
-- Hot Coffees (Coffee, 0 cal) [cfa-group-100358]
-- Frosted Coffees (Treats, 260 cal) [cfa-group-100359]
-- Pineapple Dragonfruit Teas (Beverages, 150 cal) [cfa-group-100362]
-- Freshly-Brewed Sweetened Iced Tea (Beverages, 120 cal) [cfa-group-100363]
-- Freshly-Brewed Unsweetened Iced Tea (Beverages, 0 cal) [cfa-group-100364]
-- Chick-fil-A® Lemonade (Beverages, 260 cal) [cfa-group-100365]
-- Chick-fil-A® Diet Lemonade (Beverages, 60 cal) [cfa-group-100366]
-- 1/2 Sweet Tea 1/2 Unsweet Tea (Beverages, 45 cal) [cfa-group-100367]
-- Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) (Beverages, 240 cal) [cfa-group-100368]
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) (Beverages, 160 cal) [cfa-group-100370]
-- Diet Coke® (Beverages, 0 cal) [cfa-group-100374]
-- Sprite® (Beverages, 120 cal) [cfa-group-100378]
-- Dr Pepper® (Beverages, 170 cal) [cfa-group-100379]
-- Diet Dr Pepper® (Beverages, 0 cal) [cfa-group-100380]
-- Barq's® Root Beer (Beverages, 130 cal) [cfa-group-100381]
-- Hi-C® Fruit Punch (Beverages, 140 cal) [cfa-group-100383]
-- POWERADE® (Beverages, 70 cal) [cfa-group-100389]
-- Gallon Beverages (Beverages, 190 cal, hidden part) [cfa-group-100390]
-- Seasonal Gallon Beverages (Beverages, 210 cal, hidden part) [cfa-group-100391]
 - Peppermint Chip Milkshake (Treats, 650 cal) [cfa-item-1002120]
-- Pineapple Dragonfruit Frosted Lemonade (Treats, 360 cal) [cfa-group-100393]
-- Frosted Sodas (Treats, 320 cal) [cfa-group-100395]
-- Float (Treats, 320 cal) [cfa-group-100396]
-- Chick-fil-A® Nuggets Family Style Meal (Chicken, – cal, hidden part) [cfa-group-100450]
-- Chick-fil-A Chick-n-Strips® Family Style Meal (Chicken, – cal, hidden part) [cfa-group-100451]
-- Grilled Nuggets Family Style Meal (Chicken, – cal, hidden part) [cfa-group-100452]
+- Chocolate Fudge Brownie (Treats, 370 cal, hidden part) [cfa-group-100398r2]
 - 8oz Chick-fil-A® Sauce (Sauces, 1140 cal) [cfa-item-1007202]
 - 8oz Spicy Chick-fil-A® Sauce (Sauces, 1050 cal) [cfa-item-1010367]
 - Spicy Chick-fil-A® Sauce (Sauces, 130 cal) [cfa-addon-1010366]
@@ -108,329 +45,83 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 - Cup of Chicken Tortilla Soup (Sides, 350 cal, hidden part) [cfa-item-1003845]
 - Bowl of Chicken Tortilla Soup (Sides, 570 cal, hidden part) [cfa-item-1003846]
 - Chick-fil-A® Sauce Flavored Waffle Potato Chips (Sides, 210 cal, hidden part) [cfa-item-1008619]
-- Chick-fil-A Chick-n-Minis® 4 Ct Meal (Breakfast, – cal, hidden part) [cfa-mealgroup-100095]
-- Hash Brown Scramble Burrito w/ Nuggets Meal (Breakfast, – cal, hidden part) [cfa-mealgroup-100106]
-- Hash Brown Scramble Bowl w/ Nuggets Meal (Breakfast, – cal, hidden part) [cfa-mealgroup-100119]
-- Chick-fil-A® Deluxe w/ American Meal (Sandwiches, – cal, hidden part) [cfa-mealgroup-100235]
-- Spicy Deluxe w/ Pepper Jack Meal (Sandwiches, – cal, hidden part) [cfa-mealgroup-100246]
-- Club w/ Colby Jack Meal (Sandwiches, – cal, hidden part) [cfa-mealgroup-100261]
-- Chick-fil-A® Nuggets 8 Ct Meal (Chicken, – cal, hidden part) [cfa-mealgroup-100270]
-- Grilled Nuggets 8 Ct Meal (Chicken, – cal, hidden part) [cfa-mealgroup-100276]
 
-### Gone records (95)
+### Gone records (24)
 
 - Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal (Sides, hidden part) [cfa-group-100100]
 - Chicken & Waffles Breakfast Sandwich w/ Spicy Filet Meal (Sides, hidden part) [cfa-group-100101]
-- Chick-fil-A® Chicken Biscuit Meal (Sides, hidden part) [cfa-group-100109]
-- Spicy Chicken Biscuit Meal (Sides, hidden part) [cfa-group-100113]
-- Chick-fil-A Chick-n-Minis® Meal (Sides, hidden part) [cfa-group-100117]
-- Egg White Grill Meal (Sides, hidden part) [cfa-group-100123]
-- Hash Brown Scramble Bowl Meal (Sides, hidden part) [cfa-group-100152]
-- Chicken, Egg & Cheese Biscuit Meal (Sides, hidden part) [cfa-group-100156]
-- Sausage, Egg, & Cheese Biscuit Meal (Sides, hidden part) [cfa-group-100158]
-- Chicken, Egg, & Cheese Muffin Meal (Sides, hidden part) [cfa-group-100160]
-- Bacon, Egg, & Cheese Muffin Meal (Sides, hidden part) [cfa-group-100161]
-- Sausage, Egg, & Cheese Muffin Meal (Sides, hidden part) [cfa-group-100162]
+- Chicken & Waffles Breakfast Sandwich w/ Grilled Filet Meal (Sides, hidden part) [cfa-group-100102]
 - Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet (Breakfast) [cfa-item-1009734]
 - Chicken & Waffles Breakfast Sandwich w/ Spicy Filet (Breakfast) [cfa-item-1009736]
 - Chicken & Waffles Breakfast Sandwich w/ Grilled Filet (Breakfast) [cfa-item-1009735]
-- Chick-fil-A Chick-n-Minis® (Breakfast) [cfa-group-100164]
-- Hash Brown Scramble Burrito (Breakfast) [cfa-group-100168]
-- Hash Brown Scramble Bowl (Breakfast) [cfa-group-100169]
-- Hash Browns (Sides) [cfa-group-100171]
-- Berry Parfait (Sides) [cfa-group-100172]
-- Fruit Cup (Sides) [cfa-group-100173]
-- Breakfast Proteins (Breakfast, hidden part) [cfa-group-100180]
 - Breakfast Waffle (Breakfast, hidden part) [cfa-item-1009737]
-- Breakfast Breads (Breakfast, hidden part) [cfa-group-100185]
 - Chicken & Waffles Sandwich w/ Chick-fil-A® Filet Meal (Sides, hidden part) [cfa-group-100220]
 - Chicken & Waffles Sandwich w/ Spicy Filet Meal (Sides, hidden part) [cfa-group-100221]
 - Chicken & Waffles Sandwich w/ Grilled Filet Meal (Sides, hidden part) [cfa-group-100222]
-- Chick-fil-A® Sandwich Meal (Sides, hidden part) [cfa-group-100234]
-- Chick-fil-A® Spicy Chicken Sandwich Meal (Sides, hidden part) [cfa-group-100243]
-- Spicy Chicken Sandwich Deluxe Meal (Sides, hidden part) [cfa-group-100251]
-- Grilled Chicken Sandwich Meal (Sides, hidden part) [cfa-group-100257]
-- Grilled Chicken Club Meal (Sides, hidden part) [cfa-group-100264]
-- Chick-fil-A® Nuggets Meal (Chicken, hidden part) [cfa-group-100273]
-- Grilled Nuggets Meal (Chicken, hidden part) [cfa-group-100278]
-- Chick-n-Strips® Meal (Chicken, hidden part) [cfa-group-100285]
-- Chick-fil-A® Cool Wrap Meal (Wraps, hidden part) [cfa-group-100289]
-- Southwest Veggie Wrap Meal (Wraps, hidden part) [cfa-group-100292]
-- 2 Ct Chick-n-Strips® Kid's Meal (Chicken, hidden part) [cfa-group-100340]
-- 5 Ct Grilled Nuggets Kid's Meal (Chicken, hidden part) [cfa-group-100341]
-- Mac & Cheese Kid’s Meal (Sides, hidden part) [cfa-group-100349]
 - Chicken & Waffles Sandwich w/ Chick-fil-A® Filet (Sandwiches) [cfa-item-1009738]
 - Chicken & Waffles Sandwich w/ Spicy Filet (Sandwiches) [cfa-item-1009740]
 - Chicken & Waffles Sandwich w/ Grilled Filet (Sandwiches) [cfa-item-1009739]
 - Waffle (Sandwiches, hidden part) [cfa-item-1009741]
-- Kale Crunch Side (Sides, hidden part) [cfa-group-100376]
-- Cream Cold Brew (Coffee) [cfa-group-100385]
+- Berry Parfait (Sides, hidden part) [cfa-group-100377]
 - Toasted Marshmallow Hot Coffee (Coffee) [cfa-item-1010295]
 - S’mores Frosted Coffee (Treats) [cfa-item-1009681]
-- Pineapple Dragonfruit Sunjoy® (Beverages) [cfa-group-100399]
-- Pineapple Dragonfruit Teas (Beverages) [cfa-group-100400]
 - Cream Cold Brew (Beverages, hidden part) [cfa-group-100402]
 - Iced Coffee (Beverages, hidden part) [cfa-group-100408]
-- Freshly-Brewed Sweetened Iced Tea (Beverages) [cfa-group-100409]
-- Freshly-Brewed Unsweetened Iced Tea (Beverages) [cfa-group-100410]
-- Chick-fil-A® Lemonade (Beverages) [cfa-group-100411]
-- Chick-fil-A® Diet Lemonade (Beverages) [cfa-group-100412]
-- 1/2 Sweet Tea 1/2 Unsweet Tea (Beverages) [cfa-group-100413]
-- Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) (Beverages) [cfa-group-100414]
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) (Beverages) [cfa-group-100415]
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) (Beverages) [cfa-group-100416]
-- Coca-Cola® (Beverages) [cfa-group-100419]
-- Diet Coke® (Beverages) [cfa-group-100420]
-- Coke® Zero Sugar (Beverages) [cfa-group-100421]
-- Coca-Cola® Cherry (Beverages) [cfa-group-100423]
-- Sprite® (Beverages) [cfa-group-100424]
-- Dr Pepper® (Beverages) [cfa-group-100425]
-- Diet Dr Pepper® (Beverages) [cfa-group-100426]
-- Barq's® Root Beer (Beverages) [cfa-group-100427]
-- POWERADE® (Beverages) [cfa-group-100435]
-- Gallon Beverages (Beverages, hidden part) [cfa-group-100436]
-- Seasonal Gallon Beverages (Beverages, hidden part) [cfa-group-100437]
-- Ice Products (Beverages, hidden part) [cfa-group-100438]
 - S’mores Milkshake (Treats) [cfa-item-1009674]
-- Pineapple Dragonfruit Frosted Lemonade (Treats) [cfa-group-100439]
-- Frosted Lemonade (Treats) [cfa-group-100440]
-- Frosted Sodas (Treats) [cfa-group-100441]
 - Frosted Coffee (Treats, hidden part) [cfa-group-100443]
-- Chocolate Chunk Cookie (Treats) [cfa-group-100444]
-- Cobb Salad (Salads) [cfa-group-100466]
-- Spicy Southwest Salad (Salads) [cfa-group-100479]
-- Market Salad (Salads) [cfa-group-100492]
-- Chick-fil-A® Nuggets Family Style Meal (Chicken, hidden part) [cfa-group-100500]
-- Chick-fil-A Chick-n-Strips® Family Style Meal (Chicken, hidden part) [cfa-group-100501]
-- Grilled Nuggets Family Style Meal (Chicken, hidden part) [cfa-group-100502]
 - Toasted Marshmallow Iced Coffee (Coffee, hidden part) [cfa-item-1010293]
 - Toasted Marshmallow Cream Cold Brew (Coffee, hidden part) [cfa-item-1010294]
 - Prize (3 & under) - While supplies last (Sides, hidden part) [cfa-item-1000353]
-- Chick-fil-A Chick-n-Minis® 4 Ct Meal (Breakfast, hidden part) [cfa-mealgroup-100115]
-- Hash Brown Scramble Burrito w/ Nuggets Meal (Breakfast, hidden part) [cfa-mealgroup-100127]
-- Hash Brown Scramble Bowl w/ Nuggets Meal (Breakfast, hidden part) [cfa-mealgroup-100140]
-- Chick-fil-A® Deluxe w/ American Meal (Sandwiches, hidden part) [cfa-mealgroup-100237]
-- Spicy Deluxe w/ Pepper Jack Meal (Sandwiches, hidden part) [cfa-mealgroup-100244]
-- Club w/ Colby Jack Meal (Sandwiches, hidden part) [cfa-mealgroup-100260]
-- Chick-fil-A® Nuggets 8 Ct Meal (Chicken, hidden part) [cfa-mealgroup-100267]
-- Grilled Nuggets 8 Ct Meal (Chicken, hidden part) [cfa-mealgroup-100274]
 
-### Renamed (26)
+### Renamed (8)
 
-- Chicken & Waffles Breakfast Sandwich w/ Grilled Filet Meal → Egg White Grill Meal
-- Hash Brown Scramble Burrito Meal → Sausage, Egg, & Cheese Muffin Meal
-- Bacon, Egg, & Cheese Biscuit Meal → Breakfast Breads
-- 5 Ct Nuggets Kid's Meal → Mac & Cheese Kid’s Meal
-- Chick-fil-A® Deluxe Sandwich → Chick-fil-A Waffle Potato Fries®
-- Spicy Deluxe Sandwich → Mac & Cheese
-- Chick-fil-A® Grilled Chicken Club Sandwich → Kale Crunch Side
-- Chick-fil-A® Nuggets → Iced Coffees
-- Grilled Nuggets → Pineapple Dragonfruit Lemonade
-- Chick-fil-A Chick-n-Strips® → Pineapple Dragonfruit Sunjoy®
-- Filets → Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)
-- Chick-fil-A Waffle Potato Fries® → Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)
-- Mac & Cheese → Coca-Cola®
-- Chicken Noodle Soup → Coke® Zero Sugar
-- Berry Parfait → Coca-Cola® Cherry
-- Iced Coffee → Ice Products
-- Hot Coffee → Frosted Lemonade
-- Frosted Coffee → Chocolate Chunk Cookie
-- Pineapple Dragonfruit Lemonade → Chocolate Fudge Brownie
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) → Cobb Salad
-- Hi-C® Fruit Punch → Spicy Southwest Salad
-- Float → Market Salad
+- Cream Cold Brew → Cream Cold Brews
+- Iced Coffee → Iced Coffees
+- Hot Coffee → Hot Coffees
+- Frosted Coffee → Frosted Coffees
 - Pepper → Pepper Packet
 - Cobb Salad w/ Grilled Filet (Warm) → Cobb Salad w/ Grilled Filet
 - Spicy Southwest Salad w/ Grilled Filet (Warm) → Spicy Southwest Salad w/ Grilled Filet
 - Market Salad w/ Grilled Filet (Warm) → Market Salad w/ Grilled Filet
 
-### Moved section (20)
+### Moved section (1)
 
-- Breakfast Breads: Sides → Breakfast
-- Mac & Cheese Kid’s Meal: Chicken → Sides
-- Chick-fil-A Waffle Potato Fries®: Sandwiches → Sides
-- Mac & Cheese: Sandwiches → Sides
-- Kale Crunch Side: Sandwiches → Sides
-- Iced Coffees: Chicken → Coffee
-- Pineapple Dragonfruit Lemonade: Chicken → Beverages
-- Pineapple Dragonfruit Sunjoy®: Chicken → Beverages
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade): Sandwiches → Beverages
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade): Sides → Beverages
-- Coca-Cola®: Sides → Beverages
-- Coke® Zero Sugar: Sides → Beverages
-- Coca-Cola® Cherry: Sides → Beverages
-- Ice Products: Coffee → Beverages
-- Frosted Lemonade: Coffee → Treats
-- Chocolate Chunk Cookie: Coffee → Treats
-- Chocolate Fudge Brownie: Beverages → Treats
-- Cobb Salad: Beverages → Salads
-- Spicy Southwest Salad: Beverages → Salads
-- Market Salad: Treats → Salads
+- Frosted Coffees: Coffee → Treats
 
-### Now shown on the menu (3)
+### Now shown on the menu (1)
 
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) [cfa-group-100369]
-- Coca-Cola® Cherry [cfa-group-100377]
-- Frosted Lemonade [cfa-group-100394]
+- Hot Coffees [cfa-group-100394]
 
-### Now hidden (4)
+### Now hidden (1)
 
-- Kale Crunch Side [cfa-group-100355]
-- Ice Products [cfa-group-100392]
-- Chocolate Fudge Brownie [cfa-group-100398]
 - Hot Coffee [cfa-item-1004713]
 
-### Nutrition or sizes changed (160)
+### Nutrition or sizes changed (35)
 
 - Bacon, Egg & Cheese Muffin: sodium 780 → 710
-- Breakfast Breads: calories – → 350, protein – → 4, carbs – → 53, totalFat – → 15, satFat – → 6, transFat – → 0, cholesterol – → 0, sodium – → 760, fiber – → 2, sugars – → 16
+- Breakfast Breads: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
 - Chick-fil-A® Chicken Sandwich: totalFat 18 → 16, sodium 1460 → 1470
+- Chick-fil-A® Deluxe Sandwich: totalFat 22 → 21, sodium 1700 → 1710
+- Chick-fil-A® Deluxe Sandwich American: totalFat 22 → 21, sodium 1700 → 1710
+- Chick-fil-A® Deluxe Sandwich Colby Jack: totalFat 24 → 23, sodium 1610 → 1620
+- Chick-fil-A® Deluxe Sandwich Pepper Jack: calories 520 → 510, protein 35 → 34, totalFat 24 → 23, sodium 1610 → 1620
+- Chick-fil-A® Deluxe Sandwich No Cheese: carbs 43 → 42, totalFat 18 → 16, sodium 1470 → 1480
 - Spicy Chicken Sandwich: carbs 45 → 44, totalFat 19 → 18, sodium 1730 → 1740
-- Chick-fil-A Waffle Potato Fries®: calories 490 → 420, protein 32 → 5, carbs 43 → 45, totalFat 22 → 24, satFat 6 → 4, cholesterol 85 → 0, sodium 1700 → 240, fiber 1 → 5, sugars 7 → 1
-- Chick-fil-A Waffle Potato Fries® Small: new size (320 cal)
-- Chick-fil-A Waffle Potato Fries® Medium: new size (420 cal)
-- Chick-fil-A Waffle Potato Fries® Large: new size (600 cal)
-- Chick-fil-A Waffle Potato Fries® American: size gone
-- Chick-fil-A Waffle Potato Fries® Colby Jack: size gone
-- Chick-fil-A Waffle Potato Fries® Pepper Jack: size gone
-- Chick-fil-A Waffle Potato Fries® No Cheese: size gone
-- Mac & Cheese: calories 540 → 450, protein 34 → 20, carbs 47 → 28, totalFat 26 → 29, satFat 8 → 16, cholesterol 85 → 70, sodium 1880 → 1190, fiber 2 → 3, sugars 7 → 3
-- Mac & Cheese Small: new size (270 cal)
-- Mac & Cheese Medium: new size (450 cal)
-- Mac & Cheese Large: new size (840 cal)
-- Mac & Cheese Pepper Jack: size gone
-- Mac & Cheese American: size gone
-- Mac & Cheese Colby Jack: size gone
-- Mac & Cheese No Cheese: size gone
-- Kale Crunch Side: calories 520 → 170, protein 37 → 4, carbs 45 → 13, totalFat 22 → 12, satFat 8 → 1.5, cholesterol 105 → 0, sodium 1055 → 250, fiber 3 → 4, sugars 12 → 8
-- Kale Crunch Side Colby Jack: size gone
-- Kale Crunch Side American: size gone
-- Kale Crunch Side Pepper Jack: size gone
-- Kale Crunch Side No Cheese: size gone
-- Iced Coffees: calories 250 → 110, protein 27 → 7, totalFat 11 → 4, satFat 2.5 → 3, cholesterol 85 → 15, sodium 1210 → 115, sugars 1 → 10
+- Spicy Deluxe Sandwich: carbs 47 → 46, totalFat 26 → 24, sodium 1880 → 1890
+- Spicy Deluxe Sandwich American: totalFat 23 → 22, satFat 6 → 7, sodium 1970 → 1980
+- Spicy Deluxe Sandwich Colby Jack: protein 34 → 33, carbs 47 → 46, totalFat 26 → 24, sodium 1880 → 1890
+- Spicy Deluxe Sandwich Pepper Jack: carbs 47 → 46, totalFat 26 → 24, sodium 1880 → 1890
+- Spicy Deluxe Sandwich No Cheese: totalFat 19 → 18, sodium 1730 → 1740
+- Cream Cold Brews: calories – → 370, protein – → 8, carbs – → 48, totalFat – → 17, satFat – → 10, transFat – → 0.5, cholesterol – → 65, sodium – → 360, fiber – → 0, sugars – → 47
+- Cream Cold Brews Peppermint Cream Cold Brew: new size (480 cal)
+- Cream Cold Brews Toasted Marshmallow: size gone
+- Iced Coffees: calories – → 110, protein – → 7, carbs – → 11, totalFat – → 4, satFat – → 3, transFat – → 0, cholesterol – → 15, sodium – → 115, fiber – → 0, sugars – → 10
 - Iced Coffees Peppermint Iced Coffee: new size (240 cal)
-- Iced Coffees Caramel Iced Coffee: new size (260 cal)
-- Iced Coffees Vanilla Iced Coffee: new size (210 cal)
-- Iced Coffees Mocha Iced Coffee: new size (200 cal)
-- Iced Coffees Iced Coffee: new size (110 cal)
-- Iced Coffees 5 Ct: size gone
-- Iced Coffees 8 Ct: size gone
-- Iced Coffees 12 Ct: size gone
-- Iced Coffees 30 Ct: size gone
-- Pineapple Dragonfruit Lemonade: calories 130 → 290, protein 25 → 0, carbs 1 → 72, totalFat 3 → 0, satFat 0.5 → 0, cholesterol 85 → 0, sodium 440 → 15, sugars 1 → 60
-- Pineapple Dragonfruit Lemonade Lemonade: new size (290 cal)
-- Pineapple Dragonfruit Lemonade Diet Lemonade: new size (90 cal)
-- Pineapple Dragonfruit Lemonade 5 Ct: size gone
-- Pineapple Dragonfruit Lemonade 8 Ct: size gone
-- Pineapple Dragonfruit Lemonade 12 Ct: size gone
-- Pineapple Dragonfruit Lemonade 30 Ct: size gone
-- Pineapple Dragonfruit Sunjoy®: calories 310 → –, protein 29 → –, carbs 16 → –, totalFat 14 → –, satFat 2.5 → –, transFat 0 → –, cholesterol 75 → –, sodium 870 → –, fiber 0 → –, sugars 2 → –
-- Pineapple Dragonfruit Sunjoy® Sweet Tea + Lemonade: new size (240 cal)
-- Pineapple Dragonfruit Sunjoy® Sweet Tea + Diet Lemonade: new size (140 cal)
-- Pineapple Dragonfruit Sunjoy® Unsweet Tea + Lemonade: new size (160 cal)
-- Pineapple Dragonfruit Sunjoy® Unsweet Tea + Diet Lemonade: new size (60 cal)
-- Pineapple Dragonfruit Sunjoy® 2 Ct: size gone
-- Pineapple Dragonfruit Sunjoy® 3 Ct: size gone
-- Pineapple Dragonfruit Sunjoy® 4 Ct: size gone
-- Pineapple Dragonfruit Sunjoy® 10 Ct: size gone
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade): calories – → 110, protein – → 0, carbs – → 29, totalFat – → 0, satFat – → 0, transFat – → 0, cholesterol – → 0, sodium – → 5, fiber – → 0, sugars – → 26
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Small: new size (80 cal)
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Medium: new size (110 cal)
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Large: new size (150 cal)
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Chick-fil-A: size gone
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Grilled: size gone
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) Spicy: size gone
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade): calories 420 → 35, protein 5 → 0, carbs 45 → 10, totalFat 24 → 0, satFat 4 → 0, sodium 240 → 5, fiber 5 → 0, sugars 1 → 7
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Small: new size (30 cal)
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Medium: new size (35 cal)
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Large: new size (60 cal)
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Small: size gone
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Medium: size gone
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) Large: size gone
-- Coca-Cola®: calories 450 → 170, protein 20 → 0, carbs 28 → 46, totalFat 29 → 0, satFat 16 → 0, cholesterol 70 → 0, sodium 1190 → 45, fiber 3 → 0, sugars 3 → 46
-- Coca-Cola® Small: new size (130 cal)
-- Coca-Cola® Medium: new size (170 cal)
-- Coca-Cola® Large: new size (250 cal)
-- Coca-Cola® Small: size gone
-- Coca-Cola® Medium: size gone
-- Coca-Cola® Large: size gone
-- Coke® Zero Sugar: calories 190 → –, protein 11 → –, carbs 27 → –, totalFat 4.5 → –, satFat 1 → –, transFat 0 → –, cholesterol 30 → –, sodium 1290 → –, fiber 2 → –, sugars 2 → –
-- Coke® Zero Sugar Small: new size (0 cal)
-- Coke® Zero Sugar Medium: new size (0 cal)
-- Coke® Zero Sugar Large: new size (0 cal)
-- Coke® Zero Sugar Cup: size gone
-- Coke® Zero Sugar Bowl: size gone
-- Coca-Cola® Cherry: calories 270 → –, protein 13 → –, carbs 35 → –, totalFat 9 → –, satFat 3.5 → –, transFat 0 → –, cholesterol 20 → –, sodium 85 → –, fiber 1 → –, sugars 26 → –
-- Coca-Cola® Cherry Small: new size (140 cal)
-- Coca-Cola® Cherry Medium: new size (180 cal)
-- Coca-Cola® Cherry Large: new size (260 cal)
-- Coca-Cola® Cherry Granola: size gone
-- Coca-Cola® Cherry Cookie Crumbs: size gone
-- Ice Products Caramel: size gone
-- Ice Products Mocha: size gone
-- Ice Products Vanilla: size gone
-- Ice Products Toasted Marshmallow: size gone
-- Ice Products Original: size gone
-- Frosted Lemonade: calories 0 → 350, protein 0 → 7, carbs 0 → 67, totalFat 0 → 7, satFat 0 → 4.5, cholesterol 0 → 25, sodium 10 → 135, sugars 0 → 65
-- Frosted Lemonade Lemonade: new size (350 cal)
-- Frosted Lemonade Diet Lemonade: new size (280 cal)
-- Chocolate Chunk Cookie: calories 260 → 370, protein 7 → 5, carbs 45 → 49, totalFat 7 → 17, satFat 4.5 → 9, cholesterol 25 → 15, sodium 140 → 230, fiber 0 → 3, sugars 44 → 26
-- Chocolate Chunk Cookie 1 Ct: new size (370 cal)
-- Chocolate Chunk Cookie 6 Ct: new size (2220 cal)
-- Chocolate Chunk Cookie Caramel: size gone
-- Chocolate Chunk Cookie Mocha: size gone
-- Chocolate Chunk Cookie Vanilla: size gone
-- Chocolate Chunk Cookie Original: size gone
-- Chocolate Fudge Brownie: calories 290 → 370, protein 0 → 4, carbs 72 → 47, totalFat 0 → 21, satFat 0 → 8, cholesterol 0 → 65, sodium 15 → 140, fiber 0 → 2, sugars 60 → 35
-- Chocolate Fudge Brownie Lemonade: size gone
-- Chocolate Fudge Brownie Diet Lemonade: size gone
+- Iced Coffees Toasted Marshmallow: size gone
+- Hot Coffees Peppermint Hot Coffee: new size (80 cal)
+- Hot Coffees Hot Coffee: new size (0 cal)
+- Frosted Coffees Peppermint Chip Frosted Coffee: new size (410 cal)
 - Strawberry Milkshake: sugars 87 → 86
-- Cobb Salad: calories 35 → 830, protein 0 → 41, carbs 10 → 31, totalFat 0 → 60, satFat 0 → 13, cholesterol 0 → 225, sodium 5 → 2180, fiber 0 → 5, sugars 7 → 8
-- Cobb Salad Nuggets: new size (830 cal)
-- Cobb Salad Grilled Nuggets: new size (630 cal)
-- Cobb Salad Grilled Filet: new size (600 cal)
-- Cobb Salad Grilled Filet (Cold): new size (610 cal)
-- Cobb Salad Spicy Grilled Filet (Cold): new size (600 cal)
-- Cobb Salad Chick-fil-A Filet: new size (830 cal)
-- Cobb Salad Spicy Filet: new size (780 cal)
-- Cobb Salad Chick-fil-A Chick-n-Strips: new size (810 cal)
-- Cobb Salad No Chicken: new size (500 cal)
-- Cobb Salad Small: size gone
-- Cobb Salad Medium: size gone
-- Cobb Salad Large: size gone
-- Spicy Southwest Salad: calories – → 680, protein – → 33, carbs – → 27, totalFat – → 49, satFat – → 10, transFat – → 0, cholesterol – → 100, sodium – → 1570, fiber – → 7, sugars – → 7
-- Spicy Southwest Salad Grilled Filet (Cold): new size (680 cal)
-- Spicy Southwest Salad Grilled Filet: new size (680 cal)
-- Spicy Southwest Salad Chick-fil-A Filet: new size (800 cal)
-- Spicy Southwest Salad Spicy Filet: new size (850 cal)
-- Spicy Southwest Salad Spicy Grilled Filet (Cold): new size (680 cal)
-- Spicy Southwest Salad Nuggets: new size (800 cal)
-- Spicy Southwest Salad Grilled Nuggets: new size (700 cal)
-- Spicy Southwest Salad Chick-fil-A Chick-n-Strips: new size (880 cal)
-- Spicy Southwest Salad No Chicken: new size (570 cal)
-- Spicy Southwest Salad Small: size gone
-- Spicy Southwest Salad Medium: size gone
-- Spicy Southwest Salad Large: size gone
-- Market Salad: calories – → 550, protein – → 28, carbs – → 42, totalFat – → 31, satFat – → 6, transFat – → 0, cholesterol – → 80, sodium – → 1010, fiber – → 5, sugars – → 26
-- Market Salad Grilled Filet (Cold): new size (550 cal)
-- Market Salad Grilled Nuggets: new size (570 cal)
-- Market Salad Grilled Filet: new size (550 cal)
-- Market Salad Spicy Grilled Filet (Cold): new size (540 cal)
-- Market Salad Nuggets: new size (700 cal)
-- Market Salad Chick-fil-A Filet: new size (690 cal)
-- Market Salad Spicy Filet: new size (720 cal)
-- Market Salad Chick-fil-A Chick-n-Strips: new size (750 cal)
-- Market Salad No Chicken: new size (440 cal)
-- Market Salad Coke: size gone
-- Market Salad Coca-Cola Cherry: size gone
-- Market Salad Diet Coke: size gone
-- Market Salad Coke Zero Sugar: size gone
-- Market Salad Barq’s Root Beer: size gone
-- Market Salad Dr Pepper: size gone
-- Market Salad Diet Dr Pepper: size gone
-- Market Salad Hi-C Fruit Punch: size gone
-- Market Salad Sprite: size gone
-- Market Salad Powerade Mountain Berry Blast: size gone
 - Bacon: protein 4 → 3, sodium 210 → 135
 - Buttery Biscuit: calories 290 → 350, carbs 37 → 53, sugars 4 → 16
 - English Muffin: calories 140 → 200, carbs 27 → 43, sugars 1 → 13
@@ -465,268 +156,45 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 ## Match decisions (nutrition table rows vs menu records)
 
-### New records matched by the August rules (80)
+### New records matched by the August rules (0)
 
-- Chick-fil-A® Chicken Biscuit Meal [itemGroupId:100092, main_menu]: no_match
-- Spicy Chicken Biscuit Meal [itemGroupId:100093, main_menu]: no_match
-- Chick-fil-A Chick-n-Minis® Meal [itemGroupId:100098, main_menu]: no_match
-- Hash Brown Scramble Burrito Meal [itemGroupId:100118, main_menu]: no_match
-- Hash Brown Scramble Bowl Meal [itemGroupId:100131, main_menu]: no_match
-- Chicken, Egg & Cheese Biscuit Meal [itemGroupId:100134, main_menu]: no_match
-- Bacon, Egg, & Cheese Biscuit Meal [itemGroupId:100135, main_menu]: no_match
-- Sausage, Egg, & Cheese Biscuit Meal [itemGroupId:100136, main_menu]: no_match
-- Chicken, Egg, & Cheese Muffin Meal [itemGroupId:100137, main_menu]: no_match
-- Bacon, Egg, & Cheese Muffin Meal [itemGroupId:100138, main_menu]: no_match
-- Chick-fil-A Chick-n-Minis® [itemGroupId:100140, main_menu]: exact_match → nutrition row 10147
-- Hash Brown Scramble Burrito [itemGroupId:100141, main_menu]: exact_match → nutrition row 10152
-- Hash Brown Scramble Bowl [itemGroupId:100142, main_menu]: exact_match → nutrition row 10168
-- Hash Browns [itemGroupId:100143, sides]: exact_match → nutrition row 10196
-- Berry Parfait [itemGroupId:100144, sides]: exact_match → nutrition row 10200
-- Fruit Cup [itemGroupId:100145, sides]: exact_match → nutrition row 10207
-- Breakfast Proteins [itemGroupId:100151, main_menu]: no_match
-- Chick-fil-A® Sandwich Meal [itemGroupId:100232, main_menu]: no_match
-- Chick-fil-A® Spicy Chicken Sandwich Meal [itemGroupId:100244, main_menu]: no_match
-- Spicy Chicken Sandwich Deluxe Meal [itemGroupId:100253, main_menu]: no_match
-- Grilled Chicken Sandwich Meal [itemGroupId:100258, main_menu]: no_match
-- Grilled Chicken Club Meal [itemGroupId:100268, main_menu]: no_match
-- Chick-fil-A<sup>®</sup> Nuggets Meal [itemGroupId:100275, main_menu]: no_match
-- Grilled Nuggets Meal [itemGroupId:100279, main_menu]: no_match
-- Chick-n-Strips® Meal [itemGroupId:100284, main_menu]: no_match
-- Chick-fil-A® Cool Wrap Meal [itemGroupId:100287, main_menu]: no_match
-- Southwest Veggie Wrap Meal [itemGroupId:100290, main_menu]: no_match
-- 5 Ct Nuggets Kid's Meal [itemGroupId:100332, main_menu]: exact_match → nutrition row 10546
-- 2 Ct Chick-n-Strips® Kid's Meal [itemGroupId:100333, main_menu]: exact_match → nutrition row 10556
-- 5 Ct Grilled Nuggets Kid's Meal [itemGroupId:100334, main_menu]: exact_match → nutrition row 10558
-- Chick-fil-A® Deluxe Sandwich [itemGroupId:100337, main_menu]: exact_match → nutrition row 10290
-- Spicy Deluxe Sandwich [itemGroupId:100338, main_menu]: exact_match → nutrition row 600
-- Chick-fil-A® Grilled Chicken Club Sandwich [itemGroupId:100343, main_menu]: exact_match → nutrition row 10307
-- Chick-fil-A<sup>®</sup> Nuggets [itemGroupId:100344, main_menu]: normalized_match → nutrition row 616
-- Grilled Nuggets [itemGroupId:100345, main_menu]: exact_match → nutrition row 10322
-- Chick-fil-A Chick-n-Strips® [itemGroupId:100346, main_menu]: exact_match → nutrition row 613
-- Filets [itemGroupId:100350, main_menu]: no_match
-- Chicken Noodle Soup [itemGroupId:100353, sides]: exact_match → nutrition row 10346
-- Chicken Tortilla Soup [itemGroupId:100354, sides]: exact_match → nutrition row 34595
-- Chick-fil-A® Sauce Flavored Waffle Potato Chips [retailModifiedItemId:1008615, sides]: exact_match → nutrition row 32963
-- Cream Cold Brews [itemGroupId:100356, beverages]: exact_match → nutrition row 51458
-- Hot Coffees [itemGroupId:100358, beverages]: exact_match → nutrition row 10427
-- Frosted Coffees [itemGroupId:100359, beverages]: exact_match → nutrition row 12414
-- Pineapple Dragonfruit Teas [itemGroupId:100362, beverages]: no_match
-- Freshly-Brewed Sweetened Iced Tea [itemGroupId:100363, beverages]: exact_match → nutrition row 10354
-- Freshly-Brewed Unsweetened Iced Tea [itemGroupId:100364, beverages]: exact_match → nutrition row 10363
-- Chick-fil-A<sup>®</sup> Lemonade [itemGroupId:100365, beverages]: normalized_match → nutrition row 10367
-- Chick-fil-A<sup>®</sup> Diet Lemonade [itemGroupId:100366, beverages]: normalized_match → nutrition row 10372
-- 1/2 Sweet Tea 1/2 Unsweet Tea [itemGroupId:100367, beverages]: no_match
-- Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) [itemGroupId:100368, beverages]: exact_match → nutrition row 10376
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) [itemGroupId:100370, beverages]: exact_match → nutrition row 10385
-- Diet Coke<sup>®</sup> [itemGroupId:100374, beverages]: no_match
-- Sprite<sup>®</sup> [itemGroupId:100378, beverages]: no_match
-- Dr Pepper<sup>®</sup> [itemGroupId:100379, beverages]: normalized_match → nutrition row 10409
-- Diet Dr Pepper<sup>®</sup> [itemGroupId:100380, beverages]: no_match
-- Barq's<sup>®</sup> Root Beer [itemGroupId:100381, beverages]: no_match
-- Hi-C<sup>®</sup> Fruit Punch [itemGroupId:100383, beverages]: no_match
-- POWERADE<sup>®</sup> [itemGroupId:100389, beverages]: no_match
-- Gallon Beverages [itemGroupId:100390, beverages]: exact_match → nutrition row 10430
-- Seasonal Gallon Beverages [itemGroupId:100391, beverages]: exact_match → nutrition row 22194
-- Peppermint Chip Milkshake [retailModifiedItemId:1002120, beverages]: exact_match → nutrition row 555
-- Pineapple Dragonfruit Frosted Lemonade [itemGroupId:100393, beverages]: multiple_identical_official_matches → nutrition row 10101, 10513
-- Frosted Sodas [itemGroupId:100395, beverages]: exact_match → nutrition row 39783
-- Floats [itemGroupId:100396, beverages]: no_match
-- Chick-fil-A® Nuggets Family Style Meal [itemGroupId:100450, main_menu]: no_match
-- Chick-fil-A Chick-n-Strips® Family Style Meal [itemGroupId:100451, main_menu]: no_match
-- Grilled Nuggets Family Style Meal [itemGroupId:100452, main_menu]: no_match
-- 8oz Chick-fil-A® Sauce [retailModifiedItemId:1007202, sauces_modifiers]: no_match
-- 8oz Spicy Chick-fil-A® Sauce [retailModifiedItemId:1010367, sauces_modifiers]: no_match
-- Spicy Chick-fil-A® Sauce [retailModifiedItemId:1010366, sauces_modifiers]: exact_match → nutrition row 58560
-- Seasonal Peppermint Syrup [retailModifiedItemId:1008316, ingredients]: no_match
-- Peppermint Iced Coffee [retailModifiedItemId:1008321, beverages]: exact_match → nutrition row 36493
-- Peppermint Cream Cold Brew [retailModifiedItemId:1010373, beverages]: no_match
-- Peppermint Chip Frosted Coffee [retailModifiedItemId:1008319, beverages]: exact_match → nutrition row 36491
-- Peppermint Hot Coffee [retailModifiedItemId:1008320, beverages]: exact_match → nutrition row 36495
-- 4 ct Mini Yeast Rolls [retailModifiedItemId:1007829, main_menu]: exact_match → nutrition row 10216
-- Cup of Chicken Tortilla Soup [retailModifiedItemId:1003845, sides]: no_match
-- Bowl of Chicken Tortilla Soup [retailModifiedItemId:1003846, sides]: no_match
-- Chick-fil-A® Sauce Flavored Waffle Potato Chips [retailModifiedItemId:1008619, sides]: exact_match → nutrition row 32963
-- Peppermint Bark Chips [retailModifiedItemId:1008317, ingredients]: no_match
+- none
 
-### August decisions that changed (24)
+### Previous decisions that changed (0)
 
-- Breakfast Breads [itemGroupId:100157]: August no_match [], now exact_match [10212]
-- Mac & Cheese Kid’s Meal [itemGroupId:100336]: August exact_match [10546], now exact_match [47598]
-- Chick-fil-A Waffle Potato Fries<sup>®</sup> [itemGroupId:100351]: August exact_match [10290], now normalized_match [581]
-- Mac & Cheese [itemGroupId:100352]: August exact_match [600], now exact_match [10342]
-- Kale Crunch Side [itemGroupId:100355]: August exact_match [10307], now exact_match [576]
-- Iced Coffees [itemGroupId:100357]: August normalized_match [616], now exact_match [51470]
-- Pineapple Dragonfruit Lemonade [itemGroupId:100360]: August exact_match [10322], now multiple_identical_official_matches [10095, 48925]
-- Pineapple Dragonfruit Sunjoy® [itemGroupId:100361]: August exact_match [613], now no_match []
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) [itemGroupId:100369]: August no_match [], now exact_match [10381]
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade) [itemGroupId:100371]: August normalized_match [581], now exact_match [10389]
-- Coca-Cola<sup>®</sup> [itemGroupId:100373]: August exact_match [10342], now normalized_match [10404]
-- Coke<sup>®</sup> Zero Sugar [itemGroupId:100375]: August exact_match [10346], now no_match []
-- Coca-Cola<sup>®</sup> Cherry [itemGroupId:100377]: August exact_match [10200], now no_match []
-- Ice Products [itemGroupId:100392]: August ambiguous [10395, 51470, 51476], now no_match []
-- Frosted Lemonade [itemGroupId:100394]: August exact_match [10427], now multiple_identical_official_matches [10514, 10516]
-- Chocolate Chunk Cookie [itemGroupId:100397]: August ambiguous [10519, 12414], now multiple_identical_official_matches [10262, 10525]
-- Chocolate Fudge Brownie [itemGroupId:100398]: August exact_match [10095], now exact_match [10264]
-- Cobb Salad [itemGroupId:100417]: August exact_match [10389], now exact_match [10455]
-- Spicy Southwest Salad [itemGroupId:100429]: August no_match [], now exact_match [10478]
-- Market Salad [itemGroupId:100442]: August no_match [], now exact_match [10496]
-- Pineapple Dragonfruit Lemonade [retailModifiedItemId:1009330]: August exact_match [10095], now multiple_identical_official_matches [10095, 48925]
-- Cream Cold Brew [retailModifiedItemId:1009781]: August ambiguous [51458, 51469], now exact_match [51469]
-- Frosted Coffee [retailModifiedItemId:1005767]: August ambiguous [10519, 12414], now exact_match [10519]
-- Hot Coffee [retailModifiedItemId:1004713]: August exact_match [10427], now no_match []
+- none
 
-### Records gone since August (92)
+### Records gone since the previous capture (0)
 
-- Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet Meal [itemGroupId:100100, main_menu]
-- Chicken & Waffles Breakfast Sandwich w/ Spicy Filet Meal [itemGroupId:100101, main_menu]
-- Chick-fil-A® Chicken Biscuit Meal [itemGroupId:100109, main_menu]
-- Spicy Chicken Biscuit Meal [itemGroupId:100113, main_menu]
-- Chick-fil-A Chick-n-Minis® Meal [itemGroupId:100117, main_menu]
-- Egg White Grill Meal [itemGroupId:100123, main_menu]
-- Hash Brown Scramble Bowl Meal [itemGroupId:100152, main_menu]
-- Chicken, Egg & Cheese Biscuit Meal [itemGroupId:100156, main_menu]
-- Sausage, Egg, & Cheese Biscuit Meal [itemGroupId:100158, main_menu]
-- Chicken, Egg, & Cheese Muffin Meal [itemGroupId:100160, main_menu]
-- Bacon, Egg, & Cheese Muffin Meal [itemGroupId:100161, main_menu]
-- Sausage, Egg, & Cheese Muffin Meal [itemGroupId:100162, main_menu]
-- Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A® Filet  [retailModifiedItemId:1009734, main_menu]
-- Chicken & Waffles Breakfast Sandwich w/ Spicy Filet [retailModifiedItemId:1009736, main_menu]
-- Chicken & Waffles Breakfast Sandwich w/ Grilled Filet  [retailModifiedItemId:1009735, main_menu]
-- Chick-fil-A Chick-n-Minis® [itemGroupId:100164, main_menu]
-- Hash Brown Scramble Burrito [itemGroupId:100168, main_menu]
-- Hash Brown Scramble Bowl [itemGroupId:100169, main_menu]
-- Hash Browns [itemGroupId:100171, sides]
-- Berry Parfait [itemGroupId:100172, sides]
-- Fruit Cup [itemGroupId:100173, sides]
-- Breakfast Proteins [itemGroupId:100180, main_menu]
-- Breakfast Waffle [retailModifiedItemId:1009737, main_menu]
-- Breakfast Breads [itemGroupId:100185, main_menu]
-- Chicken & Waffles Sandwich w/ Chick-fil-A® Filet Meal [itemGroupId:100220, main_menu]
-- Chicken & Waffles Sandwich w/ Spicy Filet Meal [itemGroupId:100221, main_menu]
-- Chicken & Waffles Sandwich w/ Grilled Filet Meal [itemGroupId:100222, main_menu]
-- Chick-fil-A® Sandwich Meal [itemGroupId:100234, main_menu]
-- Chick-fil-A® Spicy Chicken Sandwich Meal [itemGroupId:100243, main_menu]
-- Spicy Chicken Sandwich Deluxe Meal [itemGroupId:100251, main_menu]
-- Grilled Chicken Sandwich Meal [itemGroupId:100257, main_menu]
-- Grilled Chicken Club Meal [itemGroupId:100264, main_menu]
-- Chick-fil-A<sup>®</sup> Nuggets Meal [itemGroupId:100273, main_menu]
-- Grilled Nuggets Meal [itemGroupId:100278, main_menu]
-- Chick-n-Strips® Meal [itemGroupId:100285, main_menu]
-- Chick-fil-A® Cool Wrap Meal [itemGroupId:100289, main_menu]
-- Southwest Veggie Wrap Meal [itemGroupId:100292, main_menu]
-- 2 Ct Chick-n-Strips® Kid's Meal [itemGroupId:100340, main_menu]
-- 5 Ct Grilled Nuggets Kid's Meal [itemGroupId:100341, main_menu]
-- Mac & Cheese Kid’s Meal [itemGroupId:100349, main_menu]
-- Chicken & Waffles Sandwich w/ Chick-fil-A® Filet [retailModifiedItemId:1009738, main_menu]
-- Chicken & Waffles Sandwich w/ Spicy Filet [retailModifiedItemId:1009740, main_menu]
-- Chicken & Waffles Sandwich w/ Grilled Filet [retailModifiedItemId:1009739, main_menu]
-- Waffle [retailModifiedItemId:1009741, main_menu]
-- Kale Crunch Side [itemGroupId:100376, sides]
-- Cream Cold Brew [itemGroupId:100385, beverages]
-- Toasted Marshmallow Hot Coffee [retailModifiedItemId:1010295, beverages]
-- S’mores Frosted Coffee [retailModifiedItemId:1009681, beverages]
-- Pineapple Dragonfruit Sunjoy® [itemGroupId:100399, beverages]
-- Pineapple Dragonfruit Teas [itemGroupId:100400, beverages]
-- Cream Cold Brew [itemGroupId:100402, beverages]
-- Iced Coffee [itemGroupId:100408, beverages]
-- Freshly-Brewed Sweetened Iced Tea [itemGroupId:100409, beverages]
-- Freshly-Brewed Unsweetened Iced Tea [itemGroupId:100410, beverages]
-- Chick-fil-A<sup>®</sup> Lemonade [itemGroupId:100411, beverages]
-- Chick-fil-A<sup>®</sup> Diet Lemonade [itemGroupId:100412, beverages]
-- 1/2 Sweet Tea 1/2 Unsweet Tea [itemGroupId:100413, beverages]
-- Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) [itemGroupId:100414, beverages]
-- Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade) [itemGroupId:100415, beverages]
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) [itemGroupId:100416, beverages]
-- Coca-Cola<sup>®</sup> [itemGroupId:100419, beverages]
-- Diet Coke<sup>®</sup> [itemGroupId:100420, beverages]
-- Coke<sup>®</sup> Zero Sugar [itemGroupId:100421, beverages]
-- Coca-Cola<sup>®</sup> Cherry [itemGroupId:100423, beverages]
-- Sprite<sup>®</sup> [itemGroupId:100424, beverages]
-- Dr Pepper<sup>®</sup> [itemGroupId:100425, beverages]
-- Diet Dr Pepper<sup>®</sup> [itemGroupId:100426, beverages]
-- Barq's<sup>®</sup> Root Beer [itemGroupId:100427, beverages]
-- POWERADE<sup>®</sup> [itemGroupId:100435, beverages]
-- Gallon Beverages [itemGroupId:100436, beverages]
-- Seasonal Gallon Beverages [itemGroupId:100437, beverages]
-- Ice Products [itemGroupId:100438, beverages]
-- S’mores Milkshake [retailModifiedItemId:1009674, beverages]
-- Pineapple Dragonfruit Frosted Lemonade [itemGroupId:100439, beverages]
-- Frosted Lemonade [itemGroupId:100440, beverages]
-- Frosted Sodas [itemGroupId:100441, beverages]
-- Frosted Coffee [itemGroupId:100443, beverages]
-- Chocolate Chunk Cookie [itemGroupId:100444, main_menu]
-- Cobb Salad [itemGroupId:100466, main_menu]
-- Spicy Southwest Salad [itemGroupId:100479, main_menu]
-- Market Salad [itemGroupId:100492, main_menu]
-- Chick-fil-A® Nuggets Family Style Meal [itemGroupId:100500, main_menu]
-- Chick-fil-A Chick-n-Strips® Family Style Meal [itemGroupId:100501, main_menu]
-- Grilled Nuggets Family Style Meal [itemGroupId:100502, main_menu]
-- Classic Syrup [retailModifiedItemId:1009747, ingredients]
-- Toasted Marshmallow Whipped Topping [retailModifiedItemId:1009687, ingredients]
-- Chocolate Shortbread & Graham Cracker Crumbles [retailModifiedItemId:1009682, ingredients]
-- Toasted Marshmallow Syrup [retailModifiedItemId:1009683, ingredients]
-- Toasted Marshmallow Iced Coffee [retailModifiedItemId:1010293, beverages]
-- Toasted Marshmallow Cream Cold Brew [retailModifiedItemId:1010294, beverages]
-- Prize (3 & under) - While supplies last [retailModifiedItemId:1000353, main_menu]
-- Jalapeños [retailModifiedItemId:1007257, ingredients]
+- none
 
-## New menu items needing images (40)
+## Group ids kept stable (411 of Chick-fil-A's renumbered groups)
 
-- Chick-fil-A Chick-n-Minis® [cfa-group-100140] (Chick-fil-A photo URL only)
-- Hash Brown Scramble Burrito [cfa-group-100141] (Chick-fil-A photo URL only)
-- Hash Brown Scramble Bowl [cfa-group-100142] (Chick-fil-A photo URL only)
-- Hash Browns [cfa-group-100143] (Chick-fil-A photo URL only)
-- Berry Parfait [cfa-group-100144] (Chick-fil-A photo URL only)
-- Fruit Cup [cfa-group-100145] (Chick-fil-A photo URL only)
-- Chick-fil-A® Deluxe Sandwich [cfa-group-100337] (Chick-fil-A photo URL only)
-- Spicy Deluxe Sandwich [cfa-group-100338] (Chick-fil-A photo URL only)
-- Chick-fil-A® Grilled Chicken Club Sandwich [cfa-group-100343] (Chick-fil-A photo URL only)
-- Chick-fil-A® Nuggets [cfa-group-100344] (Chick-fil-A photo URL only)
-- Grilled Nuggets [cfa-group-100345] (Chick-fil-A photo URL only)
-- Chick-fil-A Chick-n-Strips® [cfa-group-100346] (Chick-fil-A photo URL only)
-- Chicken Noodle Soup [cfa-group-100353] (Chick-fil-A photo URL only)
-- Chicken Tortilla Soup [cfa-group-100354] (Chick-fil-A photo URL only)
+Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.
+
+## New menu items needing images (6)
+
+- Chicken Tortilla Soup [cfa-group-100354r2] (Chick-fil-A photo URL only)
 - Chick-fil-A® Sauce Flavored Waffle Potato Chips [cfa-item-1008615] (Chick-fil-A photo URL only)
-- Cream Cold Brews [cfa-group-100356] (Chick-fil-A photo URL only)
-- Hot Coffees [cfa-group-100358] (Chick-fil-A photo URL only)
-- Frosted Coffees [cfa-group-100359] (Chick-fil-A photo URL only)
-- Pineapple Dragonfruit Teas [cfa-group-100362] (Chick-fil-A photo URL only)
-- Freshly-Brewed Sweetened Iced Tea [cfa-group-100363] (Chick-fil-A photo URL only)
-- Freshly-Brewed Unsweetened Iced Tea [cfa-group-100364] (Chick-fil-A photo URL only)
-- Chick-fil-A® Lemonade [cfa-group-100365] (Chick-fil-A photo URL only)
-- Chick-fil-A® Diet Lemonade [cfa-group-100366] (Chick-fil-A photo URL only)
-- 1/2 Sweet Tea 1/2 Unsweet Tea [cfa-group-100367] (Chick-fil-A photo URL only)
-- Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade) [cfa-group-100368] (Chick-fil-A photo URL only)
-- Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade) [cfa-group-100370] (Chick-fil-A photo URL only)
-- Diet Coke® [cfa-group-100374] (Chick-fil-A photo URL only)
-- Sprite® [cfa-group-100378] (Chick-fil-A photo URL only)
-- Dr Pepper® [cfa-group-100379] (Chick-fil-A photo URL only)
-- Diet Dr Pepper® [cfa-group-100380] (Chick-fil-A photo URL only)
-- Barq's® Root Beer [cfa-group-100381] (Chick-fil-A photo URL only)
-- Hi-C® Fruit Punch [cfa-group-100383] (Chick-fil-A photo URL only)
-- POWERADE® [cfa-group-100389] (Chick-fil-A photo URL only)
 - Peppermint Chip Milkshake [cfa-item-1002120] (Chick-fil-A photo URL only)
-- Pineapple Dragonfruit Frosted Lemonade [cfa-group-100393] (Chick-fil-A photo URL only)
-- Frosted Sodas [cfa-group-100395] (Chick-fil-A photo URL only)
-- Float [cfa-group-100396] (Chick-fil-A photo URL only)
 - 8oz Chick-fil-A® Sauce [cfa-item-1007202] (Chick-fil-A photo URL only)
 - 8oz Spicy Chick-fil-A® Sauce [cfa-item-1010367] (Chick-fil-A photo URL only)
 - Spicy Chick-fil-A® Sauce [cfa-addon-1010366] (Chick-fil-A photo URL only)
 
 ## Shown items without a safe nutrition match (12)
 
-- Pineapple Dragonfruit Sunjoy® [cfa-group-100361]: no_nutrition_match
-- Pineapple Dragonfruit Teas [cfa-group-100362]: no_nutrition_match
-- 1/2 Sweet Tea 1/2 Unsweet Tea [cfa-group-100367]: no_nutrition_match
-- Diet Coke<sup>®</sup> [cfa-group-100374]: no_nutrition_match
-- Coke<sup>®</sup> Zero Sugar [cfa-group-100375]: no_nutrition_match
-- Coca-Cola<sup>®</sup> Cherry [cfa-group-100377]: no_nutrition_match
-- Sprite<sup>®</sup> [cfa-group-100378]: no_nutrition_match
-- Diet Dr Pepper<sup>®</sup> [cfa-group-100380]: no_nutrition_match
-- Barq's<sup>®</sup> Root Beer [cfa-group-100381]: no_nutrition_match
-- Hi-C<sup>®</sup> Fruit Punch [cfa-group-100383]: no_nutrition_match
-- POWERADE<sup>®</sup> [cfa-group-100389]: no_nutrition_match
-- Floats [cfa-group-100396]: no_nutrition_match
+- Pineapple Dragonfruit Sunjoy® [cfa-group-100399]: no_nutrition_match
+- Pineapple Dragonfruit Teas [cfa-group-100400]: no_nutrition_match
+- 1/2 Sweet Tea 1/2 Unsweet Tea [cfa-group-100413]: no_nutrition_match
+- Diet Coke<sup>®</sup> [cfa-group-100420]: no_nutrition_match
+- Coke<sup>®</sup> Zero Sugar [cfa-group-100421]: no_nutrition_match
+- Coca-Cola<sup>®</sup> Cherry [cfa-group-100423]: no_nutrition_match
+- Sprite<sup>®</sup> [cfa-group-100424]: no_nutrition_match
+- Diet Dr Pepper<sup>®</sup> [cfa-group-100426]: no_nutrition_match
+- Barq's<sup>®</sup> Root Beer [cfa-group-100427]: no_nutrition_match
+- Hi-C<sup>®</sup> Fruit Punch [cfa-group-100429]: no_nutrition_match
+- POWERADE<sup>®</sup> [cfa-group-100435]: no_nutrition_match
+- Floats [cfa-group-100442]: no_nutrition_match
 
 ## Checks
 

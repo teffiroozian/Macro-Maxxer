@@ -1,20 +1,20 @@
 # Chick-fil-A trial import
 
-Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and chick-fil-a.com nutrition table, read 2026-08-24.
+Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and chick-fil-a.com nutrition table, read 2026-12-14.
 
 ## Score
 
-- 116 menu items shown (439 records incl. sizes, meal parts and hidden parts) in 252 sizes: 252 full panel, 0 partial, 0 calories only, 0 none. 59 ingredients.
-  - Breakfast: 15
-  - Sides: 10
-  - Sandwiches: 9
+- 113 menu items shown (430 records incl. sizes, meal parts and hidden parts) in 252 sizes: 252 full panel, 0 partial, 0 calories only, 0 none. 56 ingredients.
+  - Breakfast: 12
+  - Sides: 12
+  - Sandwiches: 6
   - Chicken: 3
   - Wraps: 2
-  - Coffee: 5
+  - Coffee: 3
   - Treats: 14
   - Beverages: 28
   - Salads: 3
-  - Sauces: 12
+  - Sauces: 15
   - Condiments: 8
   - Dressings: 7
 
@@ -26,7 +26,7 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 - Ingredients, add-ons, sauces and dressings with their per-item nutrition contexts come from the ordering menu's modifier groups and the ordering nutrition feed, re-read on every capture. Full recipes for display (informational ingredients) are backfilled from the older hand-built menu (scripts/importers/chick-fil-a-recipes.ts).
 - Tef's Oct 6 2026 menu redesign (commit 056eed5) moved the tray counts into the Family Style Meals (shareables) section by hand in the generated file. Kept here so a re-import keeps them there.
 
-## Changes against August (439 records, 59 ingredients)
+## Changes against the previous import (430 records, 56 ingredients)
 
 ### New records (0)
 
@@ -74,13 +74,17 @@ Source: Chick-fil-A ordering menu + ordering nutrition feed (location 04094) and
 
 - none
 
-### August decisions that changed (0)
+### Previous decisions that changed (0)
 
 - none
 
-### Records gone since August (0)
+### Records gone since the previous capture (0)
 
 - none
+
+## Group ids kept stable (411 of Chick-fil-A's renumbered groups)
+
+Chick-fil-A renumbered its item groups and reused old numbers for other items, so each group was matched back to its August id (same members/name/section; full list in result.json groupIdsRemapped and evidence/group-ids.json). Groups that are new get Chick-fil-A's number, with an r2 suffix when that number belonged to another item before.
 
 ## New menu items needing images (0)
 
