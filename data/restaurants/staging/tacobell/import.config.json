@@ -73,6 +73,9 @@
     "Cinnabon Delights® 2 Pack": "Cinnabon® Delights™"
   },
   "skipUrlSections": {},
+  "skipUrls": {
+    "/food/deals-and-combos/birria-dipping-quesadilla-red": "Same Birria Dipping Quesadilla (23930, 500 cal) as /birria-dipping-quesadilla-1, served with Red Sauce instead of the Savory Beef Broth. Kept one card; Red Sauce is on the menu on its own (Dec 15 2026)."
+  },
   "bundles": {
     "category": "Bundles",
     "placement": "after the regular menu categories, before Other",
@@ -115,7 +118,8 @@
     "Cantina Chicken Burrito": "Burritos",
     "Cantina Chicken Soft Taco": "Tacos",
     "Cantina Chicken Crispy Taco": "Tacos",
-    "Cantina Chicken Bowl": "Bowls"
+    "Cantina Chicken Bowl": "Bowls",
+    "Birria Dipping Quesadilla": "Quesadillas"
   },
   "combos": {
     "attachRule": "A combo named '<item> Combo' whose parts include that item once becomes 'Make it a combo' on the item. Everything else stays in Combos & Boxes.",

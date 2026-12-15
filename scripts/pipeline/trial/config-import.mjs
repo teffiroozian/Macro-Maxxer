@@ -73,6 +73,10 @@ for (const p of uniq) {
   push(byTokens, tokens([p.base, p.variant].filter(Boolean).join(" ")), p);
 }
 
+// Cup sizes each item page lists: [name, code, calories, accurateCalorie, nutritionixLabel, drinkSize].
+const sizesByUrl = new Map(Object.values(cfg.evidence.itemOptions ? read(cfg.evidence.itemOptions).products : {}).map(p => [p.url, p.g?.variantOptions ?? []]));
+const isConflict = (a, b) => Math.abs(a - b) > 50 || Math.abs(a - b) > 0.1 * Math.max(Math.abs(a), Math.abs(b));
+
 // ---- 3. Match + 4. sort into levels
 const combo = new RegExp(cfg.comboPattern, "i");
 const items = [];
@@ -80,6 +84,8 @@ for (const c of catalog.values()) {
   const item = { ...c, level1: null, level2: [], level3: null, held: [] };
   items.push(item);
   if (cfg.skipUrlSections[c.section]) { item.skipped = cfg.skipUrlSections[c.section]; continue; }
+  // One product listed on two cards (the same item served with a different side): keep one card.
+  if (cfg.skipUrls?.[c.url]) { item.skipped = cfg.skipUrls[c.url]; continue; }
   // A plain ingredient sold on its own (jalapeños) belongs to Level 3 ingredient edits, not the menu.
   if (cfg.ingredientItems?.includes(c.name)) { item.level3 = "ingredient"; item.held = ["plain ingredient: Level 3"]; item.ingredient = true; continue; }
   if (!c.category) item.held.push("unmapped_category:" + c.section);
@@ -92,7 +98,17 @@ for (const c of catalog.values()) {
   let how = byFull.has(key) ? "exact name" : byBase.has(key) ? "base name" : candidates.length ? "same words" : null;
   if (!candidates.length) { item.held.push("no_nutrition_panel_matched"); continue; }
   const agree = candidates.filter(p => core(p) && p.nutrition.calories === c.calories);
-  const distinct = agree.filter((p, i) => !agree.slice(0, i).some(q => same(p, q)));
+  let distinct = agree.filter((p, i) => !agree.slice(0, i).some(q => same(p, q)));
+  // A drink card can show a cup size's live calories (Large 410) while the table rounds that size differently
+  // (30 fl oz, 420). When the item page lists a size with exactly the card's calories, take the table row for
+  // that cup size if the two agree within the conflict rule. The live page's calories win later (4c3).
+  if (!distinct.length) {
+    const size = (sizesByUrl.get(c.url) ?? []).find(v => v[5] && Number(v[2]) === c.calories);
+    const oz = size && cfg.bundles?.drinkSizes?.[size[5]];
+    const rows = oz ? candidates.filter(p => core(p) && new RegExp(`^${oz}\\s*(fl\\s*)?oz`, "i").test(p.size ?? "") && !isConflict(p.nutrition.calories, c.calories)) : [];
+    const one = rows.filter((p, i) => !rows.slice(0, i).some(q => same(p, q)));
+    if (one.length === 1) { distinct = one; how += `; cup size from the item page (${size[5]} ${size[2]} cal)`; }
+  }
   // Tie-break: several sizes match, and every one is zero calories. Any of them is right.
   const zeroTie = distinct.length > 1 && distinct.every(p => p.nutrition.calories === 0);
   if (zeroTie) item.note = "zero-calorie tie across sizes";
@@ -218,6 +234,8 @@ for (const item of items) {
   }
 
   // Rule 3: a zero-calorie drink. Zero calories means the macros are zero too.
+  // A parent drink page with cup sizes shows 0 for itself; only trust 0 when the menu card says 0 too.
+  if (page.calories === "0" && known(item.calories) && item.calories > 0) continue;
   if (page.calories === "0" && item.category === "Drinks") {
     item.level1 = { panel: "item page: 0 calories", matchedBy: "zero-calorie drink", nutrition: { ...zero } };
     item.held = []; continue;
