@@ -26833,6 +26833,15 @@
             }
           }
         },
+        "estimate": {
+          "whenReducedIds": [
+            "tacobell-butter-chicken-chalupa--butter-chicken"
+          ],
+          "whenIncreasedIds": [
+            "tacobell-butter-chicken-chalupa--butter-chicken"
+          ],
+          "note": "Estimated: Taco Bell lists the normal Butter Chicken portion as 0 calories, so 70 is worked out from its Easy (35) and Extra (140)."
+        },
         "customization": {
           "ingredientCategories": [
             {
@@ -26920,6 +26929,15 @@
               "reason": "Trial import: images not collected yet"
             }
           }
+        },
+        "estimate": {
+          "whenReducedIds": [
+            "tacobell-butter-chicken-quesadilla--butter-chicken"
+          ],
+          "whenIncreasedIds": [
+            "tacobell-butter-chicken-quesadilla--butter-chicken"
+          ],
+          "note": "Estimated: Taco Bell lists the normal Butter Chicken portion as 0 calories, so 70 is worked out from its Easy (35) and Extra (140)."
         },
         "customization": {
           "ingredientCategories": [

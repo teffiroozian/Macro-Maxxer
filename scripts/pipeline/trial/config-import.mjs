@@ -931,6 +931,12 @@ if (cfg.app) {
             maxQuantity: o.included ? (byCount[2] ? 2 : 1) : 1, defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
             source: { trial: { calories: from ?? "item page", macros: `Nutrition Calculator: ${o.ingredient.name}`, matchedBy: o.ingredient.matchedBy, ...(easyNote ? { easy: easyNote } : {}) } } });
           entries.push({ id: ingredientId, kind: "ingredient", keys: [`${itemId}/ingredient:${norm(o.name)}`] });
+          // A normal portion worked out from Easy and Extra: the item's own total is printed, so only an edit of this part is an estimate.
+          if (add.derived) {
+            const ids = [...(record.estimate?.whenReducedIds ?? []), ingredientId];
+            record.estimate = { whenReducedIds: ids, whenIncreasedIds: ids,
+              note: `Estimated: ${cfg.app.brand} lists the normal ${o.name} portion as 0 calories, so ${add.calories} is worked out from its Easy (${easy.calories}) and Extra (${extra.calories}).` };
+          }
           if (easyNote) easyLeftOut++;
           return ingredientId;
         };
