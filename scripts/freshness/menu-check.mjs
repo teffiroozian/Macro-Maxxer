@@ -2,7 +2,8 @@
 // reports what is new, gone or changed since the last run. It does not re-import nutrition and touches no menu data,
 // import configs, evidence files or staging output: it only writes under data/freshness/.
 //
-// Usage: npm run freshness:menu [-- --only <id>[,<id>...]] [-- --no-pdf]
+// Usage: npm run freshness:menu [-- --only <id>[,<id>...]] [-- --no-pdf] [-- --vs-app]
+//   --vs-app also writes data/freshness/reports/app-vs-live-<date>.md (see vs-app.mjs)
 //   data/freshness/snapshots/<id>.json   last good item list, PDF hashes and the PDF links on each linkedFrom page
 //   data/freshness/reports/<date>.md     one line per restaurant: unchanged / +N new / −N removed / PDF changed / blocked
 //   data/freshness/sources.json          where each restaurant's list comes from, and how the last run went
@@ -163,6 +164,10 @@ async function main() {
     await writeFile(reportPath, header + lines.join("\n") + "\n");
   }
   console.log(`\n${ids.length} restaurants in ${secs}s. Report: ${reportPath}`);
+  if (args.includes("--vs-app")) {
+    const { vsApp } = await import("./vs-app.mjs");
+    console.log(`App vs live: ${vsApp().path}`);
+  }
 }
 
 main().catch(e => { console.error(e); process.exit(0); });

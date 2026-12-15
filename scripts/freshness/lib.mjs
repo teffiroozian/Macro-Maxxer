@@ -1,3 +1,6 @@
+import { existsSync, readdirSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
 // Shared helpers for the weekly menu check (scripts/freshness/menu-check.mjs).
 // Plain HTTP with a per-site pace (one request per ~1.1 s), a "blocked" error for refusals, and one headless browser
 // at a time for the sites that only answer a real browser. Nothing here solves a captcha or hides automation.
@@ -67,10 +70,22 @@ export async function bytes(url, opts) {
   return { buf, lastModified: res.headers.get("last-modified"), finalUrl: res.url };
 }
 
+function headlessShell() {
+  const base = join(homedir(), "Library/Caches/ms-playwright");
+  const dirs = existsSync(base) ? readdirSync(base).filter(d => d.startsWith("chromium_headless_shell-")).sort((a, b) => +b.split("-")[1] - +a.split("-")[1]) : [];
+  for (const d of dirs) for (const sub of readdirSync(join(base, d))) {
+    const exe = join(base, d, sub, "chrome-headless-shell");
+    if (existsSync(exe)) return exe;
+  }
+  throw new Error("no Playwright headless shell under ~/Library/Caches/ms-playwright");
+}
+
 // One headless browser at a time; closed as soon as the extractor is done.
 export async function withBrowser(fn) {
   const { chromium } = await import("playwright");
-  const browser = await chromium.launch({ headless: true, channel: "chrome" });
+  // Playwright's own downloaded headless shell, not the installed Google Chrome: launching the Chrome app from a
+  // background job made macOS warn that "node" tried to modify apps (Chrome's updater touching its bundle).
+  const browser = await chromium.launch({ headless: true, executablePath: headlessShell() });
   try {
     const context = await browser.newContext({ userAgent: UA, locale: "en-US", viewport: { width: 1280, height: 900 } });
     const page = await context.newPage();

@@ -1,7 +1,7 @@
 {
   "id": "dominos",
   "name": "Domino's",
-  "checkedAt": "2026-12-14T23:34:11.346Z",
+  "checkedAt": "2026-12-15T00:19:30.843Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -91,5 +91,5 @@
       ]
     }
   ],
-  "seconds": 2.5
+  "seconds": 3.6
 }

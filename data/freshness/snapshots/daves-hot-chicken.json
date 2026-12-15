@@ -1,7 +1,7 @@
 {
   "id": "daves-hot-chicken",
   "name": "Dave's Hot Chicken",
-  "checkedAt": "2026-12-14T23:34:25.516Z",
+  "checkedAt": "2026-12-15T00:19:48.838Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -125,5 +125,5 @@
       ]
     }
   ],
-  "seconds": 3.8
+  "seconds": 4.1
 }
