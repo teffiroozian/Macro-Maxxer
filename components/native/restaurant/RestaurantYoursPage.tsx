@@ -3,16 +3,14 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { BackButton } from "@/components/native/kit/Surface";
 import Tabs from "@/components/native/kit/Tabs";
-import Stepper from "@/components/native/kit/Stepper";
 import { kitButtonClass } from "@/components/native/kit/Button";
-import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { formatOrderDate } from "@/components/native/home/orderPresentation";
+import MealItemRow from "@/components/native/saved/MealItemRow";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import { card, muted, soft } from "@/components/native/saved/savedStyles";
 import { roundCalories } from "@/lib/calorieRounding";
 import { buildCartNutritionTotals } from "@/lib/cart/nutrition";
-import { formatCartItemName } from "@/lib/cart/displayLabels";
 import type { PastOrder, SavedMeal } from "@/lib/native/homeCollections";
 import { countLabel, itemCount } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
@@ -80,24 +78,7 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
                   {expanded ? (
                     <>
                       <ul className="mt-1">
-                        {entry.items.map((item, index) => {
-                          const itemName = formatCartItemName(item);
-                          const n = item.nutritionPerItem;
-                          const times = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
-                          return (
-                            <li key={item.id} className={`flex items-start gap-3 py-2.5 ${index ? "border-t border-slate-100 dark:border-divider" : ""}`}>
-                              <SavedPhoto item={item} className="size-12 shrink-0 rounded-[15px]" />
-                              {/* Stepper on the name's line, so the macros get the full width under it. */}
-                              <span className="min-w-0 flex-1">
-                                <span className="flex items-start gap-2">
-                                  <span className="line-clamp-2 min-w-0 flex-1 pt-1.5 text-[15px] font-bold leading-[19px]">{item.quantity > 1 ? `${item.quantity}× ` : ""}{itemName}</span>
-                                  <Stepper name={itemName} count={inOrder(item)} onIncrement={() => onAddOne(item)} onDecrement={() => onRemoveOne(item)} addLabel={`Add ${itemName}`} />
-                                </span>
-                                <span className="mt-1.5 block"><MacroStack values={{ calories: times(n?.calories), protein: times(n?.protein), carbs: times(n?.carbs), totalFat: times(n?.totalFat) }} size="s" align="left" /></span>
-                              </span>
-                            </li>
-                          );
-                        })}
+                        {entry.items.map((item, index) => <MealItemRow key={item.id} item={item} first={!index} count={inOrder(item)} onAdd={() => onAddOne(item)} onRemove={() => onRemoveOne(item)} />)}
                       </ul>
                       <button type="button" onClick={addAll} className={`mt-2 ${kitButtonClass({ block: true })}`}>Add all {countLabel(count)}</button>
                     </>

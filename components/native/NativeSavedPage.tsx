@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { Search, X } from "lucide-react";
+import { Bookmark, Pencil, Search, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
@@ -18,7 +18,6 @@ import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 import { useSwipePager } from "@/hooks/useSwipePager";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
-import PastOrderSheet from "./saved/PastOrderSheet";
 import SavedDeleteSheet from "./saved/SavedDeleteSheet";
 import SavedEmpty from "./saved/SavedEmpty";
 import SavedFilterBar from "./saved/SavedFilterBar";
@@ -66,7 +65,7 @@ export default function NativeSavedPage() {
     return () => window.removeEventListener("native-nav-reselect-saved", reset);
   }, []);
   const mealEdit = useMealEditActions();
-  const openMeal = useOpenSavedMeal();
+  const [openMeal, mealSheet] = useOpenSavedMeal(restaurants);
   useEffect(() => { takeMealEditFlash(); }, []);
 
   const options = useMemo(() => savedRestaurants(restaurants, meals, [], orders), [meals, orders]);
@@ -195,7 +194,10 @@ export default function NativeSavedPage() {
                         {shownMeals.map((m) => <li key={m.id}><SavedMealCard meal={m} restaurants={restaurants} onOpen={() => openMeal(m)} onMenu={() => show("menu", m.id)} onAdd={() => addToOrder(m.name, m.items)} /></li>)}
                       </ul>
                     ) : null}
-                    {pane === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => show("order", o.id)} /> : null}
+                    {pane === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => openMeal({ ...o, actions: [
+                      { label: "Edit", icon: Pencil, run: () => addToOrder(`${orderPlaceName(o.items, restaurants)} order`, o.items, () => router.push("/cart")) },
+                      { label: "Save meal", icon: Bookmark, run: () => saveOrder(o.id, o.items) },
+                    ] })} /> : null}
                   </div>
                   {!counts[pane] && (total || text) ? (
                     <div role="status" className="px-10 pt-14 text-center">
@@ -228,14 +230,6 @@ export default function NativeSavedPage() {
       {overlay?.kind === "delete" && meal ? (
         <SavedDeleteSheet key="delete" name={meal.name} onClose={close} onDelete={() => { close(); updateMeals((current) => current.filter((m) => m.id !== meal.id)); say(`${meal.name} deleted`); }} />
       ) : null}
-      {overlay?.kind === "order" && order ? (
-        <PastOrderSheet
-          key="order" order={order} restaurants={restaurants} onClose={close}
-          onAdd={() => addToOrder(`${orderPlaceName(order.items, restaurants)} order`, order.items)}
-          onEdit={() => addToOrder(`${orderPlaceName(order.items, restaurants)} order`, order.items, () => router.push("/cart"))}
-          onSave={() => saveOrder(order.id, order.items)}
-        />
-      ) : null}
       {overlay?.kind === "save-order" && order ? (
         <SavedMealNameSheet
           key="save-order" title="Save as a meal" detail={orderItemNames(order.items)} submitLabel="Save meal" onClose={close}
@@ -243,6 +237,7 @@ export default function NativeSavedPage() {
         />
       ) : null}
 
+      {mealSheet}
     </main>
   );
 }

@@ -1,6 +1,5 @@
 "use client";
 import { takePendingItem } from "@/lib/native/pendingItem";
-import { useMealPreviewScope } from "@/lib/native/mealPreview";
 import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
@@ -189,7 +188,6 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     void openPreview(id, item, variant?.id);
   };
   // A saved meal or recent order opened here waits in the island; leaving the restaurant drops it.
-  useMealPreviewScope(id);
   // Arriving from Continue browsing with an item tapped: open it over the menu (after the page slide).
   useEffect(() => {
     const waiting = takePendingItem(id);

@@ -16,8 +16,6 @@ import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { slideForward } from "@/lib/native/pageTransition";
-import { clearMealPreview, useMealPreview, type MealPreview } from "@/lib/native/mealPreview";
-import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 
 // The order, always in reach while you browse: item count and live totals above the
 // tab bar. Tap it to review every item (change a count, or take one off with the trash
@@ -31,7 +29,6 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
   const [confirming, setConfirming] = useState(false);
   const coverage = useMemo(() => buildCartNutritionCoverage(items), [items]);
   const count = items.reduce((sum, item) => sum + item.quantity, 0);
-  const preview = useMealPreview(restaurantId);
 
   useEffect(() => {
     if (!open) return;
@@ -40,8 +37,6 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  // A saved meal or recent order being looked at takes the island until it's added or cleared.
-  if (preview && restaurantId) return <PreviewIsland preview={preview} />;
   if (count === 0) return null;
   if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return null;
   const expanded = open && items.length > 0;
@@ -91,38 +86,6 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
       {confirming ? (
         <OrderClearSheet count={count} onClose={() => setConfirming(false)} onClear={() => { setConfirming(false); setOpen(false); clearCart(); }} />
       ) : null}
-    </>
-  );
-}
-
-// The meal's own totals, not yet in the order. Add puts its items in the order (anything added by
-// hand meanwhile is already there); Clear drops only these items (Tef, 2026-12-14).
-function PreviewIsland({ preview }: { preview: MealPreview }) {
-  const { requestAddItems } = useCartAddConfirmation();
-  const { dismissLastAddedPreview } = useCart();
-  const coverage = useMemo(() => buildCartNutritionCoverage(preview.items), [preview.items]);
-  const count = preview.items.reduce((sum, item) => sum + item.quantity, 0);
-  const add = () => requestAddItems(preview.items, () => { dismissLastAddedPreview(); clearMealPreview(); });
-  return (
-    <>
-      <div aria-hidden="true" className="h-[160px]" />
-      <section aria-label={`${preview.title}, ${count} ${count === 1 ? "item" : "items"}, not in your order yet`} data-floating-island="" className={`${islandAboveTabs} ${islandCard}`}>
-        <div className="flex h-10 items-center gap-2 pl-1.5 pr-2">
-          <span aria-hidden="true" className="flex pl-2">
-            {preview.items.slice(0, 4).map((item) => (
-              <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="-ml-2 size-7 overflow-hidden rounded-full border-2 border-white bg-slate-100 shadow-[0_1px_2px_rgb(15_23_42/0.2)]" fallback={<CutleryIcon className="size-3 text-slate-400" />} />
-            ))}
-          </span>
-          <span className="min-w-0 flex-1 truncate text-sm font-bold">{preview.title}</span>
-          <span className="shrink-0 text-[13px] font-semibold text-slate-500 dark:text-slate-400">{count} {count === 1 ? "item" : "items"}</span>
-        </div>
-        <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
-        <MacroTotalRow result={coverage} />
-        <div className="mt-1 flex gap-2 px-1 pb-0.5">
-          <button type="button" onClick={() => clearMealPreview()} className={`flex-1 ${kitButtonClass({ kind: "secondary" })}`}>Clear</button>
-          <button type="button" onClick={add} className={`flex-[2] ${kitButtonClass()}`}>Add to order</button>
-        </div>
-      </section>
     </>
   );
 }

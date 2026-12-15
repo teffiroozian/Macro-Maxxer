@@ -26,7 +26,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   // Same card as Saved meals (Tef, 2026-12-14): tap opens the restaurant with
   // the order in the Order bar, + adds it, the 3 dots save or edit it.
   const [menu, setMenu] = useState<PastOrder | null>(null);
-  const openOrder = useOpenSavedMeal();
+  const [openOrder, mealSheet] = useOpenSavedMeal(restaurants);
   const [naming, setNaming] = useState<PastOrder | null>(null);
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
@@ -110,6 +110,7 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
         />
       ) : null}
       {notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null}
+      {mealSheet}
     </section>
   );
 }

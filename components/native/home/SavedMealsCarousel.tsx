@@ -23,7 +23,7 @@ type Overlay = { kind: "menu" | "rename" | "delete"; id: string };
 // The same card as the Saved tab: tap opens the restaurant with the meal in the order,
 // + adds it, the 3 dots hold the rest.
 export default function SavedMealsCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
-  const openMeal = useOpenSavedMeal();
+  const [openMeal, mealSheet] = useOpenSavedMeal(restaurants);
   const { meals, updateMeals } = useSavedLibrary();
   const mealEdit = useMealEditActions();
   const { items, changeItems, dismissLastAddedPreview } = useCart();
@@ -91,6 +91,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
         <SavedMealNameSheet key="rename" title="Rename meal" initialName={meal.name} submitLabel="Save" onClose={close} onSubmit={(name) => { close(); updateMeals((current) => changeMeal(current, meal.id, { name })); say(`Renamed to ${name}`); }} />
       ) : null}
       {toast}
+      {mealSheet}
     </section>
   );
 }

@@ -1,6 +1,5 @@
 "use client";
 import { takePendingItem } from "@/lib/native/pendingItem";
-import { useMealPreviewScope } from "@/lib/native/mealPreview";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
@@ -189,7 +188,6 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     void openPreview(id, item, variant?.id);
   };
   // A saved meal or recent order opened here waits in the island; leaving the restaurant drops it.
-  useMealPreviewScope(id);
   // Arriving from Continue browsing with an item tapped: open it over the menu (after the page slide).
   useEffect(() => {
     const waiting = takePendingItem(id);

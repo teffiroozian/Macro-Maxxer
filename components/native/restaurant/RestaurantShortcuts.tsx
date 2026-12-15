@@ -1,9 +1,9 @@
 import { Bookmark, History, type LucideIcon } from "lucide-react";
-import { formatOrderDate, orderPhotos } from "@/components/native/home/orderPresentation";
+import { orderPhotos } from "@/components/native/home/orderPresentation";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import { card, muted, pressable } from "@/components/native/saved/savedStyles";
 import type { PastOrder, SavedMeal } from "@/lib/native/homeCollections";
-import { countLabel, itemCount } from "@/lib/native/savedLibrary";
+import { countLabel } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
 
 export type YoursTab = "meals" | "orders";
@@ -24,7 +24,7 @@ export default function RestaurantShortcuts({ meals, orders, onOpen }: { meals: 
   return (
     <div className="flex gap-2.5 px-[18px] pt-3.5">
       {meals.length ? shortcut("meals", Bookmark, "Saved meals", countLabel(meals.length, "meal"), meals.flatMap((meal) => meal.items)) : null}
-      {orders.length ? shortcut("orders", History, "Last order", `${formatOrderDate(orders[0].placedAt)}, ${countLabel(itemCount(orders[0].items))}`, orders[0].items) : null}
+      {orders.length ? shortcut("orders", History, "Recent orders", `${orders.length} ${orders.length === 1 ? "order" : "orders"}`, orders[0].items) : null}
     </div>
   );
 }
