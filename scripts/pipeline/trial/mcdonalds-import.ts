@@ -17,7 +17,6 @@ import { buildMcDonaldsFromCaptures } from "../../importers/mcdonalds";
 import { adaptMcDonaldsMenuForRuntime, MCDONALDS_GENERATED_RUNTIME_MENU } from "../../../lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter";
 import { buildMcDonaldsRemainingSafeCustomization } from "../../../lib/restaurantBuilders/mcdonalds/remainingSafeCustomization";
 import type { MenuItem, RestaurantMenu } from "../../../types/menu";
-// @ts-expect-error plain .mjs helpers shared by every trial reader
 import { completeness, norm, ICE, validateApp, stage, scoreOf } from "./import-core.mjs";
 
 type Json = Record<string, any>;
@@ -31,7 +30,7 @@ const isPrevious = resolve(evidenceDir) === resolve(cfg.evidence.previous.dir);
 
 async function main() {
   // ---- 1. Read the capture with McDonald's reader, then shape it for the app exactly as the app did.
-  const { output: generated, menu: rawMenu } = await buildMcDonaldsFromCaptures(sources);
+  const { output: generated, menu: rawMenu } = await buildMcDonaldsFromCaptures(sources, isPrevious ? {} : cfg.reviewed);
   const generatedMenu = generated as unknown as RestaurantMenu;
   const runtime = adaptMcDonaldsMenuForRuntime(generatedMenu, buildMcDonaldsRemainingSafeCustomization(generatedMenu));
   const menuItems = runtime.items as MenuItem[];
@@ -71,7 +70,10 @@ async function main() {
       if (dv.length) { changes.panels.push(`${it.name} ${v.label}: ${dv.join(", ")}`); changed = true; }
     }
     for (const o of old.variants ?? []) if (!it.variants?.some(v => v.id === o.id)) changes.panels.push(`${it.name} ${o.label}: size gone`);
-    if (JSON.stringify(old.comboConfig ?? null) !== JSON.stringify(it.comboConfig ?? null)) changes.meals.push(`${it.name}: meal sides/drinks changed`);
+    const choices = (i: MenuItem) => new Set([i.comboConfig, ...Object.values(i.comboConfigByVariantId ?? {})].flatMap(c => [...(c?.sideGroup?.options ?? []), ...(c?.drinkGroup?.options ?? [])].map(o => o.itemId)));
+    const was = choices(old), now = choices(it);
+    const dropped = [...was].filter(x => !now.has(x)).map(x => appById.get(x)?.name ?? x), added = [...now].filter(x => !was.has(x)).map(x => newById.get(x)?.name ?? x);
+    if (dropped.length || added.length) changes.meals.push(`${it.name} meal: ${[...dropped.map(n => `− ${n}`), ...added.map(n => `+ ${n}`)].join(", ")}`);
     if (changed && hasEdits(it)) changes.editsOnChangedItems.push(it.name);
   }
   for (const old of appNow.items) if (!newById.has(old.id)) changes.removed.push(old.sourceOnly ? `${old.name} (meal or hidden part record)` : `${old.name} (${old.categories[0]})`);

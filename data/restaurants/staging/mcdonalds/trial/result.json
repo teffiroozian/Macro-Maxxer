@@ -1,0 +1,78 @@
+{
+  "restaurant": "mcdonalds",
+  "generatedAt": "2026-12-15T01:49:30.524Z",
+  "evidence": "data/restaurants/staging/mcdonalds/evidence",
+  "menuRetrievedAt": "2026-12-15T01:45:36.855Z",
+  "score": {
+    "full": 264,
+    "partial": 0,
+    "calories-only": 0,
+    "none": 0,
+    "items": 138,
+    "sizes": 264,
+    "mealRecords": 41,
+    "itemsWithEdits": 41
+  },
+  "changes": {
+    "added": [
+      "Coca-Cola® Zero Sugar (Drinks, 0 cal Medium)",
+      "Cookie Butter Frappé (McCafé, 630 cal Medium)",
+      "Cookie Butter Iced Coffee (McCafé, 300 cal Medium)",
+      "Cookie Butter Iced Latte (McCafé, 400 cal Medium)",
+      "Cookie Butter Latte (McCafé, 430 cal Medium)",
+      "Lovely Cheese Pizza Sauce (Sauces & Condiments, 100 cal)",
+      "Everything Sundae McFlurry® (Sweets & Treats, 620 cal)",
+      "Frosted Cranberry Splash with Sprite® (McCafé, 340 cal Medium)",
+      "Little Nero’s Pizza McShaker® Fries (Fries & Sides, 340 cal Medium)",
+      "Red Bull® Frosted Cranberry Energizer (Drinks, 300 cal)",
+      "Reduced Sugar Red Bull® Frosted Cranberry Energizer (Drinks, 200 cal)"
+    ],
+    "removed": [
+      "Mighty Hot Sauce (Sauces & Condiments)",
+      "Spicy Chicken McNuggets® (McNuggets & Strips)",
+      "Caramel Apple Pie Frappé (McCafé)",
+      "Caramel Apple Pie Latte (McCafé)",
+      "Caramel Apple Pie Iced Coffee (McCafé)",
+      "Iced Caramel Apple Pie Latte (McCafé)"
+    ],
+    "renamed": [
+      "1% Low Fat Milk Jug → 1% Low Fat Milk Carton",
+      "Reduced Sugar Low Fat Chocolate Milk Jug → Reduced Sugar Low Fat Chocolate Milk Carton"
+    ],
+    "moved": [],
+    "panels": [
+      "Frozen Coca-Cola® Classic Small: calories 60 → 90, carbs 16 → 24, sodium 25 → 0, sugars 16 → 24",
+      "Frozen Coca-Cola® Classic Medium: calories 80 → 110, carbs 21 → 31, sodium 30 → 0, sugars 21 → 31",
+      "Frozen Coca-Cola® Classic Large: calories 110 → 160, carbs 29 → 43, sodium 45 → 0, sugars 29 → 43",
+      "Frozen Fanta® Blue Raspberry Small: calories 60 → 90, carbs 16 → 23, sodium 30 → 10, sugars 16 → 23",
+      "Frozen Fanta® Blue Raspberry Medium: calories 80 → 110, carbs 20 → 31, sodium 35 → 10, sugars 20 → 31",
+      "Frozen Fanta® Blue Raspberry Large: calories 110 → 160, carbs 29 → 42, sodium 50 → 15, sugars 29 → 42",
+      "Vanilla Swirl with Coca-Cola®: calories 250 → 260, carbs 52 → 53, sugars 50 → 49"
+    ],
+    "meals": [
+      "Quarter Pounder® with Cheese Meal meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Big Mac® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Cheeseburger meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Chicken McNuggets® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Deluxe McCrispy® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Quarter Pounder® with Cheese Deluxe meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Double Quarter Pounder® with Cheese meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Filet-O-Fish® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "McCrispy® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "McCrispy® Strips meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Bacon Quarter Pounder® with Cheese meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Quarter Pounder® with Cheese meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Ranch Snack Wrap meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Spicy Deluxe McCrispy® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Spicy McCrispy® meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte",
+      "Spicy Snack Wrap meal: − Caramel Apple Pie Frappé, − Caramel Apple Pie Latte, − Caramel Apple Pie Iced Coffee, − Iced Caramel Apple Pie Latte"
+    ],
+    "editsOnChangedItems": []
+  },
+  "dnaChanges": [],
+  "review": [],
+  "checks": {
+    "builtIn": [],
+    "appErrors": []
+  }
+}
