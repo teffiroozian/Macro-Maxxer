@@ -144,6 +144,15 @@
       "retrievedAt": "2026-12-11",
       "usage": "restaurant-identification",
       "legalReview": "pending"
+    },
+    "starbucks": {
+      "path": "/restaurants/starbucks/brand/logo.svg",
+      "sourcePath": "/restaurants/starbucks/brand/logo-source.png",
+      "sourceUrl": "https://www.starbucks.com/menu",
+      "sourceLocator": "Siren logo in the starbucks.com header; already in the app as public/restaurants/starbucks/logo.jpeg",
+      "retrievedAt": "2026-09-11",
+      "usage": "restaurant-identification",
+      "legalReview": "pending"
     }
   }
 }
