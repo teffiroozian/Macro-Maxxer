@@ -46,17 +46,18 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   if (!items.length && !mealEdit.edit) return toast;
   // Mid-edit of a saved meal, the card leads back to it instead.
+  const editHref = items[0]?.restaurantId ? `/restaurant/${items[0].restaurantId}` : "/cart";
   if (mealEdit.edit) return (
     <section className="native-home-reveal mt-4">
       <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Editing a meal</h2>
       <article className="flex flex-col gap-3 rounded-3xl border border-black/8 bg-white p-4 shadow-elev-2 dark:border-hairline dark:bg-surface-card">
-        <Link href="/cart" className="active:opacity-80 focus-ring">
+        <Link href={editHref} className="active:opacity-80 focus-ring">
           <span className="font-heading block truncate text-lg font-bold tracking-[-0.02em]">{mealEdit.edit.name}</span>
           <span className="block text-[13px] text-slate-500 dark:text-slate-400">{countLabel(itemCount(items))} · not saved yet</span>
         </Link>
         <div className="flex gap-2.5">
           <Button kind="secondary" size="m" onClick={mealEdit.cancel} className="flex-1">Cancel</Button>
-          <Link href="/cart" className={`flex-1 ${kitButtonClass()}`}>Keep editing</Link>
+          <Link href={editHref} className={`flex-1 ${kitButtonClass()}`}>Keep editing</Link>
         </div>
       </article>
     </section>

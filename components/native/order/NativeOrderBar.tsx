@@ -3,7 +3,8 @@ import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, Pencil } from "lucide-react";
+import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import NativeStepper from "@/components/native/item/NativeStepper";
@@ -22,9 +23,12 @@ import { slideForward } from "@/lib/native/pageTransition";
 // at 1) and go to the full order. It replaces the "Just added" sheet and the Undo toast.
 // restaurantId: on a restaurant page the bar only shows that restaurant's order;
 // another restaurant's order stays out of the way until you add from here (Tef, 2026-12-14).
+// While a saved meal is being edited the bar is that meal: "Editing <meal>", always shown,
+// with Cancel and Save meal in place of Clear and View order (Tef, 2026-12-15).
 export default function NativeOrderBar({ restaurantId }: { restaurantId?: string }) {
   const router = useRouter();
   const { items, updateQuantity, removeItem, clearCart } = useCart();
+  const { edit, save, cancel } = useMealEditActions();
   const [open, setOpen] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const coverage = useMemo(() => buildCartNutritionCoverage(items), [items]);
@@ -37,21 +41,25 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  if (count === 0) return null;
-  if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return null;
+  if (!edit) {
+    if (count === 0) return null;
+    if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return null;
+  }
+  const countText = count === 0 ? "No items" : `${count} ${count === 1 ? "item" : "items"}`;
+  const title = edit ? <span className="flex min-w-0 items-center gap-1.5"><Pencil size={14} strokeWidth={2.6} aria-hidden="true" className="shrink-0 text-accent-strong" /><span className="truncate">Editing {edit.name}</span></span> : countText;
   const expanded = open && items.length > 0;
   return (
     <>
       {/* Keeps the last menu cards clear of the bar. */}
-      <div aria-hidden="true" className="h-[104px]" />
+      <div aria-hidden="true" className={edit ? "h-[164px]" : "h-[104px]"} />
       {expanded ? <div aria-hidden="true" onClick={() => setOpen(false)} className="fixed inset-0 z-[29] bg-slate-900/40" /> : null}
       <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
         data-floating-island=""
         className={`${islandAboveTabs} ${islandCard}`}>
         {expanded ? (
           <div className="flex h-10 items-center gap-2 pl-1.5 pr-2">
-            <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{count} {count === 1 ? "item" : "items"}</span>
-            <button type="button" onClick={() => setConfirming(true)} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Clear</button>
+            <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
+            {edit ? null : <button type="button" onClick={() => setConfirming(true)} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Clear</button>}
             <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center gap-[3px] text-sm font-extrabold text-accent-strong focus-ring">
               Hide<ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" />
             </button>
@@ -63,8 +71,8 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
                 <RestaurantItemImage key={item.id} src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="-ml-2 size-7 overflow-hidden rounded-full border-2 border-white bg-slate-100 shadow-[0_1px_2px_rgb(15_23_42/0.2)]" fallback={<CutleryIcon className="size-3 text-slate-400" />} />
               ))}
             </span>
-            <span className="min-w-0 flex-1 truncate text-sm font-bold">{count} {count === 1 ? "item" : "items"}</span>
-            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">Review<ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" /></span>
+            <span className="min-w-0 flex-1 truncate text-sm font-bold">{title}</span>
+            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">{edit ? countText : "Review"}<ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" /></span>
           </button>
         )}
 
@@ -76,7 +84,12 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
 
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <MacroTotalRow result={coverage} />
-        {expanded ? (
+        {edit ? (
+          <div className="mt-1 flex gap-2">
+            <button type="button" onClick={() => { setOpen(false); cancel(); }} className={`flex-1 ${kitButtonClass({ kind: "secondary" })}`}>Cancel</button>
+            <button type="button" disabled={count === 0} onClick={() => { setOpen(false); save(); }} className={`flex-1 disabled:opacity-40 ${kitButtonClass()}`}>Save meal</button>
+          </div>
+        ) : expanded ? (
           <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
             className={`mt-1 ${kitButtonClass({ size: "l" })}`}>
             View order
