@@ -134,6 +134,16 @@ for (const c of catalog.values()) {
   if (c.customizable) item.level3 = "held: no ingredient-level nutrition in the evidence";
 }
 
+// ---- 4a. Carried over: an item still on the menu whose live card, page and table all lost its nutrition (Taco Bell
+// shows "0 Cal" and dropped its table row and label). The last official panel stays, listed in config with the
+// date and why; it needs Tef's OK and drops out by itself once Taco Bell publishes numbers again.
+for (const item of items) {
+  const keep = cfg.carriedOver?.[item.name];
+  if (!keep || item.level1 || item.skipped || (known(item.calories) && item.calories > 0)) continue;
+  item.level1 = { panel: `${keep.panel} (carried over from ${keep.capturedAt})`, matchedBy: "carried over: live data shows 0 Cal", nutrition: { ...Object.fromEntries(NUTRIENTS.map(k => [k, null])), ...keep.nutrition } };
+  item.held = [];
+}
+
 // ---- 4b. Backup source: the item's own page. Only used for items that failed above.
 // The live item page outranks the static table when the two disagree.
 const bundlePagesUrls = new Set(cfg.evidence.bundlePages ? read(cfg.evidence.bundlePages).items.map(p => p.url) : []);
@@ -355,6 +365,10 @@ const customize = { items: 0, options: 0, edits: 0, ingredients: new Set(), with
 // nutrition for every ingredient per 100 g and each item's default recipe in grams. An edit's macros are the
 // ingredient's profile scaled to Taco Bell's own unrounded calories for that edit, so calories never move.
 const calc = cfg.evidence.calculator ? read(cfg.evidence.calculator) : null;
+// An ingredient Taco Bell still sells as an add-in but dropped from the calculator (with its item's table row):
+// its last calculator profile, listed in config with the date and why. Ignored once the calculator lists it again.
+for (const [id, m] of Object.entries(cfg.carriedOverIngredients ?? {}))
+  if (calc && !calc.mods[id] && !Object.values(calc.mods).some(x => x.n === m.n)) calc.mods[id] = { n: m.n, v: m.v, q: m.q, u: m.u, w: m.w };
 const calcNorm = (s) => norm(String(s ?? "").replace(/&reg;|&trade;|&amp;/g, ""));
 const calcIngredient = new Map(Object.entries(calc?.mods ?? {}).map(([id, m]) => [calcNorm(m.n), id]));
 const calcItem = new Map(Object.entries(calc?.items ?? {}).map(([id, i]) => [calcNorm(i.n), id]));
@@ -818,7 +832,9 @@ if (cfg.app) {
     const nutrition = { method: item.kind === "bundle" || item.level1.parts ? "calculated" : "published",
       url: fromPage ? "https://www.tacobell.com" + item.url : nut.url, linkedFrom: nut.linkedFrom,
       retrievedAt: fromPage ? item.itemPage?.retrievedAt ?? nut.retrievedAt : nut.retrievedAt,
-      panel: item.kind === "bundle" ? "sum of default contents" : item.level1.panel, matchedBy: item.kind === "bundle" ? "bundle slots" : item.level1.matchedBy };
+      panel: item.kind === "bundle" ? "sum of default contents" : item.level1.panel, matchedBy: item.kind === "bundle" ? "bundle slots" : item.level1.matchedBy,
+      // Carried over from an earlier capture (live data shows 0 Cal): shown with the Estimated note.
+      ...(/^carried over/.test(item.level1?.matchedBy ?? "") ? { estimated: true, note: cfg.carriedOver[item.name].why } : {}) };
     const category = item.category, position = order.indexOf(category);
     const record = { id: itemId, name: item.name, image: "/logo.svg", category, categories: [category], servingType: "single",
       ...(item.kind === "bundle" ? { portionScope: "shareable" } : {}),
@@ -1099,7 +1115,7 @@ if (cfg.app) {
   for (const [itemId, { name, found }] of hiddenParts) {
     menuItems.push({ id: itemId, name, image: "/logo.svg", category: "Bundles", categories: ["Bundles"], servingType: "single",
       sourceOnly: true, nutrition: panel(found.nutrition), defaultOrder: menuItems.length,
-      source: source([], { trialKind: "bundle part" }, { method: /^derived/.test(found.from) ? "calculated" : "published", panel: found.from, matchedBy: "bundle part" }) });
+      source: source([], { trialKind: "bundle part" }, { method: /^derived/.test(found.from) ? "calculated" : "published", panel: found.from, matchedBy: "bundle part", ...(/^derived/.test(found.from) ? { estimated: true, note: cfg.derivedParts?.[name]?.why } : {}) }) });
     entries.push({ id: itemId, kind: "item", keys: [`name:bundle-part/${norm(name)}/${found.nutrition.calories}`] });
   }
   // Sides that aren't menu items of their own: hidden records the add-on groups point at.

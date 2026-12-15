@@ -212,5 +212,81 @@
       ],
       "from": "calculator recipes: Crunchy Taco Supreme and Soft Taco Supreme add 14.2 g of each"
     }
+  },
+  "carriedOver": {
+    "Flamin' Hot® Mini Taco Salad": {
+      "capturedAt": "2026-12-03",
+      "panel": "Flamin' Hot Mini Taco Salad (Taco Bell nutrition table)",
+      "nutrition": {
+        "calories": 430,
+        "protein": 11,
+        "carbs": 46,
+        "totalFat": 22,
+        "satFat": 5,
+        "transFat": 0,
+        "cholesterol": 20,
+        "sodium": 690,
+        "fiber": 7,
+        "sugars": 2
+      },
+      "why": "Still on the menu with a price on Dec 15 2026, but tacobell.com shows it as 0 Cal, its page has no Nutritionix label and the nutrition table dropped its row. Kept Taco Bell's own panel from the Dec 3 2026 capture until Taco Bell publishes numbers again."
+    },
+    "Flamin' Hot® Grilled Cheese Burrito": {
+      "capturedAt": "2026-12-03",
+      "panel": "Flamin' Hot Grilled Cheese Burrito (Taco Bell nutrition table)",
+      "nutrition": {
+        "calories": 720,
+        "protein": 26,
+        "carbs": 70,
+        "totalFat": 37,
+        "satFat": 15,
+        "transFat": 0,
+        "cholesterol": 70,
+        "sodium": 1570,
+        "fiber": 6,
+        "sugars": 4
+      },
+      "why": "Still on the menu with a price on Dec 15 2026, but tacobell.com shows it as 0 Cal, its page has no Nutritionix label and the nutrition table dropped its row. Kept Taco Bell's own panel from the Dec 3 2026 capture until Taco Bell publishes numbers again."
+    },
+    "Fritos® Flamin' Hot®": {
+      "capturedAt": "2026-12-03",
+      "panel": "Fritos Flamin' Hot Nutritionix label 10197/438506",
+      "nutrition": {
+        "calories": 80,
+        "protein": 1,
+        "carbs": 8,
+        "totalFat": 5,
+        "satFat": 1,
+        "transFat": 0,
+        "cholesterol": 0,
+        "sodium": 85,
+        "fiber": 1,
+        "sugars": 0
+      },
+      "why": "Still on the menu with a price on Dec 15 2026, but tacobell.com shows it as 0 Cal, its page has no Nutritionix label and the nutrition table dropped its row. Kept Taco Bell's own panel from the Dec 3 2026 capture until Taco Bell publishes numbers again."
+    }
+  },
+  "carriedOverIngredients": {
+    "28706": {
+      "n": "Flamin' Hot Fritos&reg;",
+      "v": [
+        571.4286,
+        35.7143,
+        5.3571,
+        0,
+        0,
+        607.1429,
+        57.1429,
+        3.5714,
+        0,
+        0,
+        7.1429
+      ],
+      "q": 3.5274,
+      "u": "oz",
+      "w": 100,
+      "capturedAt": "2026-12-03",
+      "why": "Fritos Flamin' Hot is still an add-in on 38 items (80 cal on each item page, Dec 15 2026) but Taco Bell's Nutrition Calculator dropped the ingredient along with the item's table row. Kept its Dec 3 2026 calculator profile (per 100 g) so the add-in keeps its macros."
+    }
   }
 }
