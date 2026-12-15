@@ -8,6 +8,10 @@ import { sizeChoices } from "@/lib/native/linkedSizes";
 import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
+import SizeDropdown from "./SizeDropdown";
+import { sizeLetters } from "@/lib/native/sizeLetters";
+import { Plus } from "lucide-react";
+import { StepperButton } from "@/components/native/kit/Stepper";
 import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
 import { roundCalories } from "@/lib/calorieRounding";
 import { bundleCalorieRangeText, bundleNeedsPicks, bundlePickPrompt } from "@/lib/bundles";
@@ -42,6 +46,26 @@ function PickNote({ range, prompt, list }: { range: string; prompt: string; list
     <span aria-hidden="true" className={`block ${list ? "mt-2" : "mt-2 text-center"}`}>
       {range ? <span className="block font-heading text-sm font-bold leading-[18px] tracking-[-0.02em] tabular-nums text-slate-900 dark:text-slate-50">{range}</span> : null}
       <span className="mt-0.5 block text-xs font-semibold leading-[15px] text-slate-500 dark:text-slate-400">{prompt}</span>
+    </span>
+  );
+}
+
+// Grid cards: an Add pill across the bottom, so the photo stays clear; once added it becomes the
+// full-width stepper (Round 10 G2, Tef 2026-12-14).
+function GridAdd({ title, quantity, onAdd, onRemove }: { title: string; quantity: number; onAdd: () => void; onRemove: () => void }) {
+  if (quantity <= 0) {
+    return (
+      <button type="button" aria-label={`Add ${title}`} onClick={onAdd}
+        className="mt-2.5 flex h-[34px] w-full cursor-pointer items-center justify-center gap-1.5 rounded-full bg-slate-100 text-[13px] font-bold text-accent-strong active:bg-slate-200 dark:bg-surface-hover focus-ring">
+        <Plus size={13} strokeWidth={3} aria-hidden="true" />Add
+      </button>
+    );
+  }
+  return (
+    <span className="mt-2.5 flex h-[34px] w-full items-center justify-between rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">
+      <StepperButton kind={quantity === 1 ? "trash" : "minus"} label={quantity === 1 ? `Remove ${title}` : `One fewer ${title}`} onClick={onRemove} />
+      <span aria-live="polite" aria-label={`${title}, ${quantity}`} className="font-heading text-[14px] font-bold tabular-nums text-slate-900 dark:text-slate-50">{quantity}</span>
+      <StepperButton kind="plus" label={`One more ${title}`} onClick={onAdd} disabled={quantity >= 99} green />
     </span>
   );
 }
@@ -116,11 +140,18 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
-          <Tabs label={`${title} size`} role="choice" size="s" className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
-            options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
+          {/* Past 4 choices one dropdown; otherwise the size bar, in letters on grid cards (Round 10, Tef 2026-12-14). */}
+          {sizes.length > 4 ? (
+            <SizeDropdown title={`${title} size`} className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
+              options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
+          ) : (
+            <Tabs label={`${title} size`} role="choice" size="s" className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
+              options={sizes.map((size) => { const full = size.label.replace(/\bCt\b/g, "ct"); return { value: size.id, label: list ? full : sizeLetters(full) }; })} />
+          )}
         </>
       ) : null}
-      <span className={`absolute ${list ? "right-2.5 top-2.5" : "right-3 top-[60px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt || bundleNeedsPicks(item) ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
+      {list ? null : <GridAdd title={title} quantity={quantity} onAdd={prompt || bundleNeedsPicks(item) ? onOpen : onAdd} onRemove={onRemove} />}
+      {list ? <span className="absolute right-2.5 top-2.5"><AddControl title={title} quantity={quantity} onAdd={prompt || bundleNeedsPicks(item) ? onOpen : onAdd} onRemove={onRemove} raised={false} /></span> : null}
     </article>
   );
 }
