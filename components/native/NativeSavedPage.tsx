@@ -1,10 +1,9 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { Bookmark, Pencil, Search, X } from "lucide-react";
-import { useRouter } from "next/navigation";
+import { Bookmark, Search, X } from "lucide-react";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import { orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
+import { orderItemNames } from "@/components/native/home/orderPresentation";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { peekMealEditFlash, takeMealEditFlash } from "@/lib/native/mealEdit";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
@@ -36,7 +35,6 @@ const NOUN: Record<SavedTab, string> = { meals: "saved meals", history: "recent 
 const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isComingSoon);
 
 export default function NativeSavedPage() {
-  const router = useRouter();
   const ready = useStorageReady();
   const { meals, orders, updateMeals } = useSavedLibrary();
   const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
@@ -195,7 +193,6 @@ export default function NativeSavedPage() {
                       </ul>
                     ) : null}
                     {pane === "history" && shownOrders.length ? <SavedHistory orders={shownOrders} restaurants={restaurants} onOpen={(o) => openMeal({ ...o, actions: [
-                      { label: "Edit", icon: Pencil, run: () => addToOrder(`${orderPlaceName(o.items, restaurants)} order`, o.items, () => router.push("/cart")) },
                       { label: "Save meal", icon: Bookmark, run: () => saveOrder(o.id, o.items) },
                     ] })} /> : null}
                   </div>

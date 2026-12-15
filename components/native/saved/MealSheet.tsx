@@ -1,6 +1,6 @@
 "use client";
-import { useState } from "react";
-import { ChevronRight, type LucideIcon } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ChevronRight, Plus, type LucideIcon } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { kitButtonClass } from "@/components/native/kit/Button";
@@ -27,6 +27,10 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();
   const [breakdown, setBreakdown] = useState(false);
+  // While the breakdown is on top, a close (Escape, a tap outside) belongs to it alone.
+  const covered = useRef(false);
+  useEffect(() => { covered.current = breakdown; }, [breakdown]);
+  const close = useCallback(() => { if (!covered.current) onClose(); }, [onClose]);
   const totals = buildCartNutritionTotals(meal.items);
   const count = itemCount(meal.items);
   const restaurantId = meal.items[0]?.restaurantId;
@@ -37,21 +41,14 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
     if (restaurantId) slideForward(() => router.push(`/restaurant/${restaurantId}`));
   });
 
-  if (breakdown) return <OrderBreakdownSheet items={meal.items} onClose={() => setBreakdown(false)} />;
   return (
-    <ContentSheet title={meal.title} subtitle={meal.subtitle ?? countLabel(count)} onClose={onClose} tall={meal.items.length > 3}>
-      <div className="flex items-end justify-between gap-3 pb-2 pt-1">
-        <MacroStack values={{ calories: totals.calories, protein: totals.protein, carbs: totals.carbs, totalFat: totals.totalFat }} size="m" align="left" />
-        {meal.items.length > 1 ? (
-          <button type="button" onClick={() => setBreakdown(true)} className="-mr-1 flex h-9 shrink-0 cursor-pointer items-center gap-0.5 rounded-full px-1 text-[13px] font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400">
-            Macro breakdown<ChevronRight size={15} strokeWidth={2.4} aria-hidden="true" />
-          </button>
-        ) : null}
-      </div>
-      <ul className="border-t border-slate-100 dark:border-divider">
-        {meal.items.map((item, index) => <MealItemRow key={item.id} item={item} first={!index} count={inOrder(item)} onAdd={() => addOne(item)} onRemove={() => removeOne(item)} />)}
+    <>
+    <ContentSheet title={meal.title} subtitle={meal.subtitle ?? countLabel(count)} onClose={close} tall={meal.items.length > 3}>
+      <MacroStack values={{ calories: totals.calories, protein: totals.protein, carbs: totals.carbs, totalFat: totals.totalFat }} size="m" align="left" className="pb-3.5 pt-1" />
+      <ul className="flex flex-col gap-2.5">
+        {meal.items.map((item) => <MealItemRow key={item.id} card item={item} count={inOrder(item)} onAdd={() => addOne(item)} onRemove={() => removeOne(item)} />)}
       </ul>
-      <button type="button" onClick={addAll} className={`mt-3 ${kitButtonClass({ size: "l", block: true })}`}>Add all {countLabel(count)} to order</button>
+      <button type="button" onClick={addAll} className={`mt-4 ${kitButtonClass({ size: "l", block: true })}`}><Plus size={18} strokeWidth={2.8} aria-hidden="true" />Add to order</button>
       {meal.actions?.length ? (
         <div className="mt-2 flex gap-2">
           {meal.actions.map(({ label, icon: Icon, run }) => (
@@ -59,6 +56,14 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
           ))}
         </div>
       ) : null}
+      {meal.items.length > 1 ? (
+        <button type="button" onClick={() => setBreakdown(true)} className="mx-auto mt-2 flex h-11 cursor-pointer items-center gap-0.5 px-3 text-sm font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400">
+          Macro breakdown<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
+        </button>
+      ) : null}
     </ContentSheet>
+    {/* On top of the meal sheet, which stays put underneath: closing lands back on it without a jump. */}
+    {breakdown ? <OrderBreakdownSheet items={meal.items} onClose={() => setBreakdown(false)} /> : null}
+    </>
   );
 }
