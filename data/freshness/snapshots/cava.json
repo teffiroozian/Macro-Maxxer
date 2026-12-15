@@ -1,7 +1,7 @@
 {
   "id": "cava",
   "name": "CAVA",
-  "checkedAt": "2026-12-15T18:18:49.499Z",
+  "checkedAt": "2026-12-15T19:47:26.162Z",
   "status": "blocked",
   "reason": "HTTP 403: Cloudflare human check",
   "items": [],

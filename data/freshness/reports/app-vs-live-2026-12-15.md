@@ -1,13 +1,27 @@
 # App vs live menus 2026-12-15
 
-The app's items (origin/feature/ios-app at 6d538000: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
+The app's items (origin/feature/ios-app at 4975c70e: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".
+
+## App behind the live menu
+
+Not counting differences already reviewed (app-known-diffs.json).
+
+- **Taco Bell**: no longer live: Nacho Fries
+
+## Waiting on nutrition
+
+On the live menu, left out of the app on purpose.
+
+- **Dave's Hot Chicken**: Dave's Mini Sliders, Dave's NOT Chicken Mini Sliders (Cauli), Mini Slider Hot Boxes, Dave's XL Slider, Mac Loaded Slider, Fried Pickles, Spicy Buffalo Mac & Cheese, Build Your Own Big Trio (Dave's publishes no usable nutrition for them)
+- **Starbucks**: Sugar Cookie Pink Drink (no panel published for its Grande size)
+
+## All differences
 
 | Restaurant | App source date | App items | Live items | New | Gone | Possible renames |
 |---|---|---|---|---|---|---|
 | In-N-Out Burger | 2026-11-25 | 21 | 21 | 0 | 0 | 0 |
 | CAVA | 2026-11-25 | 44 | blocked | — | — | — |
 | Panda Express | 2026-11-26 | 80 | blocked | — | — | — |
-| Wendy's | 2026-12-04 | 138 | 145 | 2 | 2 | 0 |
 | Raising Cane's | 2026-12-05 | 37 | blocked | — | — | — |
 | Five Guys | 2026-12-06 | 34 | 48 | 4 | 10 | 3 |
 | Domino's | 2026-12-07 | 65 | 66 | 2 | 1 | 7 |
@@ -15,7 +29,6 @@ The app's items (origin/feature/ios-app at 6d538000: lib/restaurantImports/publi
 | The Habit Burger Grill | 2026-12-08 | 86 | 128 | 32 | 5 | 7 |
 | MOD Pizza | 2026-12-08 | 50 | 43 | 5 | 12 | 1 |
 | Subway | 2026-12-08 | 77 | 75 | 3 | 9 | 3 |
-| Sweetgreen | 2026-12-09 | 61 | 53 | 0 | 8 | 0 |
 | Wingstop | 2026-12-11 | 143 | 51 | 3 | 98 | 14 |
 | Dave's Hot Chicken | 2026-12-11 | 71 | 93 | 26 | 5 | 6 |
 | Chick-fil-A | 2026-12-14 | 324 | 99 | 0 | 192 | 0 |
@@ -23,11 +36,13 @@ The app's items (origin/feature/ios-app at 6d538000: lib/restaurantImports/publi
 | McDonald's | 2026-12-15 | 178 | 160 | 2 | 22 | 23 |
 | Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
 | Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
+| Sweetgreen | 2026-12-15 | 57 | 53 | 0 | 4 | 0 |
+| Wendy's | 2026-12-15 | 136 | 145 | 2 | 0 | 0 |
 | Taco Bell | 2026-12-15 | 156 | 154 | 0 | 2 | 0 |
 
 ## In-N-Out Burger (in-n-out)
 
-App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T18:18:46.056Z.
+App source: 2026-11-25 (published entry lastUpdated). Live checked 2026-12-15T19:47:22.773Z.
 
 New (live, not in app):
   - none
@@ -49,31 +64,13 @@ App source: 2026-11-25 (published entry lastUpdated). Live list unavailable: HTT
 
 App source: 2026-11-26 (published entry lastUpdated). Live list unavailable: HTTP 403: DataDome captcha.
 
-## Wendy's (wendys)
-
-App source: 2026-12-04 (published entry lastUpdated). Live checked 2026-12-15T18:18:50.073Z.
-
-New (live, not in app):
-  - 10 PC. Chicken Nugget Combo
-  - Physical Frosty® Key Tag
-
-In the app as an option or version of another item:
-  - none
-
-Gone (in app, not live):
-  - Wendy's® Holiday Box, 10 PC. Chicken Nuggets
-  - Wendy's® Holiday Box, Dave's Double®
-
-Possible renames (app → live):
-  - none
-
 ## Raising Cane's (canes)
 
 App source: 2026-12-05 (published entry lastUpdated). Live list unavailable: HTTP 403: Cloudflare block page.
 
 ## Five Guys (fiveguys)
 
-App source: 2026-12-06 (published entry lastUpdated). Live checked 2026-12-15T18:19:39.977Z.
+App source: 2026-12-06 (published entry lastUpdated). Live checked 2026-12-15T19:48:20.219Z.
 
 New (live, not in app):
   - A1 Sauce
@@ -122,7 +119,7 @@ Possible renames (app → live):
 
 ## Domino's (dominos)
 
-App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T18:19:49.950Z.
+App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T19:48:30.263Z.
 
 New (live, not in app):
   - Parmesan Cheese Packets
@@ -145,7 +142,7 @@ Possible renames (app → live):
 
 ## Panera Bread (panera)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:56.995Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:38.861Z.
 
 New (live, not in app):
   - Agave Lemonade - Half Gallon
@@ -340,7 +337,7 @@ Possible renames (app → live):
 
 ## The Habit Burger Grill (habit)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:55.082Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:37.078Z.
 
 New (live, not in app):
   - Ahi Tuna Filet
@@ -411,7 +408,7 @@ Possible renames (app → live):
 
 ## MOD Pizza (mod)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:56.551Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:38.426Z.
 
 New (live, not in app):
   - Crushed Red Pepper Flake Packet
@@ -442,7 +439,7 @@ Possible renames (app → live):
 
 ## Subway (subway)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T18:19:53.129Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T19:48:33.600Z.
 
 New (live, not in app):
   - 6 Pack Cookie Box
@@ -471,32 +468,9 @@ Possible renames (app → live):
   - Baja Chicken Protein Pocket → Baja Chicken
   - Italian Trio Protein Pocket → Italian Trio
 
-## Sweetgreen (sweetgreen)
-
-App source: 2026-12-09 (published entry lastUpdated). Live checked 2026-12-15T18:20:06.241Z.
-
-New (live, not in app):
-  - none
-
-In the app as an option or version of another item:
-  - none
-
-Gone (in app, not live):
-  - Chicky Chicky Parm Parm
-  - Individually Packaged Entrée (catering, per person)
-  - JJ's Diner
-  - Literally The Best Ever
-  - Meat Tornado
-  - Mediterranean Market
-  - Mezze Medley
-  - Mott's Apple Juice
-
-Possible renames (app → live):
-  - none
-
 ## Wingstop (wingstop)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T18:20:06.718Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T19:48:48.828Z.
 
 New (live, not in app):
   - 70 Cent Boneless Wings
@@ -626,7 +600,7 @@ Possible renames (app → live):
 
 ## Dave's Hot Chicken (daves-hot-chicken)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T18:20:08.574Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T19:48:50.171Z.
 
 New (live, not in app):
   - (Not Chicken) Kids Meal
@@ -676,7 +650,7 @@ Possible renames (app → live):
 
 ## Chick-fil-A (chick-fil-a)
 
-App source: 2026-12-14 (raw menu capture date). Live checked 2026-12-15T18:20:13.329Z.
+App source: 2026-12-14 (raw menu capture date). Live checked 2026-12-15T19:48:54.262Z.
 
 New (live, not in app):
   - none
@@ -883,7 +857,7 @@ Possible renames (app → live):
 
 ## Starbucks (starbucks)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:20:27.370Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:49:08.210Z.
 
 New (live, not in app):
   - Caffè Verona®
@@ -925,7 +899,7 @@ Possible renames (app → live):
 
 ## McDonald's (mcdonalds)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:20:26.947Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:49:07.725Z.
 
 New (live, not in app):
   - Hamburger: The Classic McDonald's Burger
@@ -985,7 +959,7 @@ Possible renames (app → live):
 
 ## Chipotle (chipotle)
 
-App source: 2026-12-15 (raw data last committed). Live checked 2026-12-15T18:20:25.517Z.
+App source: 2026-12-15 (raw data last committed). Live checked 2026-12-15T19:49:06.447Z.
 
 New (live, not in app):
   - 2 Large Chips & 3 Large Sides
@@ -1021,7 +995,7 @@ Possible renames (app → live):
 
 ## Burger King (bk)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:19:37.827Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:48:18.030Z.
 
 New (live, not in app):
   - Chocolate Oreo® Shake
@@ -1048,9 +1022,45 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
+## Sweetgreen (sweetgreen)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:48:48.419Z.
+
+New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Golden Hour Hummus
+  - Individually Packaged Entrée (catering, per person)
+  - Mott's Apple Juice
+  - Spicy Chicken & Hummus
+
+Possible renames (app → live):
+  - none
+
+## Wendy's (wendys)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:47:26.797Z.
+
+New (live, not in app):
+  - 10 PC. Chicken Nugget Combo
+  - Physical Frosty® Key Tag
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - none
+
+Possible renames (app → live):
+  - none
+
 ## Taco Bell (tacobell)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T18:19:14.835Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T19:47:54.792Z.
 
 New (live, not in app):
   - none

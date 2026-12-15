@@ -1,7 +1,7 @@
 {
   "id": "tacobell",
   "name": "Taco Bell",
-  "checkedAt": "2026-12-15T18:19:14.835Z",
+  "checkedAt": "2026-12-15T19:47:54.792Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -162,5 +162,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 23
+  "seconds": 23.2
 }

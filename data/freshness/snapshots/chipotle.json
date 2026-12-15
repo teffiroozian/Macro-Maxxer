@@ -1,7 +1,7 @@
 {
   "id": "chipotle",
   "name": "Chipotle",
-  "checkedAt": "2026-12-15T18:20:25.517Z",
+  "checkedAt": "2026-12-15T19:49:06.447Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -147,5 +147,5 @@
     }
   ],
   "linkedFrom": [],
-  "seconds": 1.4
+  "seconds": 1.3
 }

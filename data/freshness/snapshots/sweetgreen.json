@@ -1,7 +1,7 @@
 {
   "id": "sweetgreen",
   "name": "Sweetgreen",
-  "checkedAt": "2026-12-15T18:20:06.241Z",
+  "checkedAt": "2026-12-15T19:48:48.419Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -61,5 +61,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 0.5
+  "seconds": 0.4
 }

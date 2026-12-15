@@ -1,7 +1,7 @@
 {
   "id": "mcdonalds",
   "name": "McDonald's",
-  "checkedAt": "2026-12-15T18:20:26.947Z",
+  "checkedAt": "2026-12-15T19:49:07.725Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -168,5 +168,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 0.4
+  "seconds": 0.5
 }

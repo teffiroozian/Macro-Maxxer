@@ -102,7 +102,17 @@ function splitInside(c, inside) {
   return { ...c, asOption: c.newItems.filter(has), newItems: c.newItems.filter(n => !has(n)) };
 }
 
+// Differences already looked at (data/freshness/app-known-diffs.json): sizes, flavors, catering rows, store differences
+// and items with no published nutrition. "Behind" is every other live item missing from the app, or app item no longer live.
+const KNOWN_PATH = join(OUT, "app-known-diffs.json");
+const bothSides = r => ({ live: [...r.newItems, ...r.renames.map(x => x.live)], app: [...r.gone, ...r.renames.map(x => x.app)] });
+function behind(r, known) {
+  const k = { live: new Set((known?.live ?? []).map(norm)), app: new Set((known?.app ?? []).map(norm)) }, d = bothSides(r);
+  return { missing: d.live.filter(n => !k.live.has(norm(n))).sort(), outdated: d.app.filter(n => !k.app.has(norm(n))).sort() };
+}
+
 export function vsApp() {
+  const known = existsSync(KNOWN_PATH) ? JSON.parse(readFileSync(KNOWN_PATH, "utf8")).restaurants : {};
   const app = appMenus();
   const rows = [];
   for (const [id, a] of Object.entries(app)) {
@@ -117,11 +127,14 @@ export function vsApp() {
     const live = cleanNames(id === "chipotle" ? chipotleLive(snap.items) : snap.items);
     rows.push({ id, name: snap.name, ...a, appCount: appNames.length, liveCount: live.length, checkedAt: snap.checkedAt, ...splitInside(compare(live, appNames), a.inside) });
   }
+  for (const r of rows) if (!r.blocked) r.behind = behind(r, known[r.id]);
+  const behindRows = rows.filter(r => r.behind && r.behind.missing.length + r.behind.outdated.length);
   // Most out of date first: oldest source, then most differences.
   rows.sort((x, y) => x.sourceDate.localeCompare(y.sourceDate) || ((y.newItems?.length ?? 0) + (y.gone?.length ?? 0)) - ((x.newItems?.length ?? 0) + (x.gone?.length ?? 0)));
   const date = new Date().toISOString().slice(0, 10);
   const list = xs => xs.length ? xs.map(s => `  - ${s}`).join("\n") : "  - none";
   let md = `# App vs live menus ${date}\n\nThe app's items (${REF} at ${git("rev-parse", "--short", REF).trim()}: lib/restaurantImports/published.json, or data/restaurants/<id>/generated/restaurant.json for a restaurant not published there) against the live item lists in data/freshness/snapshots. Names are compared after dropping case, ®/™, punctuation and size words; close pairs are listed as possible renames. "Gone" can also mean an item the live source simply does not list (a size, a flavor, a catering portion): read it as "check", not as "remove".\n\n`;
+  md += `## App behind the live menu\n\nNot counting differences already reviewed (app-known-diffs.json).\n\n${behindRows.length ? behindRows.map(r => `- **${r.name}**: ${[r.behind.missing.length && `missing from the app: ${r.behind.missing.join(", ")}`, r.behind.outdated.length && `no longer live: ${r.behind.outdated.join(", ")}`].filter(Boolean).join("; ")}`).join("\n") : "- none"}\n\n## Waiting on nutrition\n\nOn the live menu, left out of the app on purpose.\n\n${Object.entries(known).filter(([, k]) => k.waiting).map(([id, k]) => `- **${rows.find(r => r.id === id)?.name ?? id}**: ${k.waiting.items.join(", ")} (${k.waiting.why})`).join("\n") || "- none"}\n\n## All differences\n\n`;
   md += `| Restaurant | App source date | App items | Live items | New | Gone | Possible renames |\n|---|---|---|---|---|---|---|\n`;
   for (const r of rows) md += r.blocked ? `| ${r.name} | ${r.sourceDate} | ${r.appCount} | blocked | — | — | — |\n` : `| ${r.name} | ${r.sourceDate} | ${r.appCount} | ${r.liveCount} | ${r.newItems.length} | ${r.gone.length} | ${r.renames.length} |\n`;
   for (const r of rows) {
@@ -131,11 +144,25 @@ export function vsApp() {
   }
   const path = join(OUT, "reports", `app-vs-live-${date}.md`);
   writeFileSync(path, md);
-  return { path, rows };
+  return { path, rows, behindRows };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { path, rows } = vsApp();
+  const { path, rows, behindRows } = vsApp();
+  // --summary: one line for the weekly notification.
+  if (process.argv.includes("--summary")) {
+    console.log(behindRows.length ? `App behind: ${behindRows.map(r => `${r.name} ${r.behind.missing.length + r.behind.outdated.length}`).join(", ")}` : "App is up to date");
+    process.exit(0);
+  }
+  // --accept <id>[,<id>]: mark today's differences of those restaurants as reviewed.
+  const at = process.argv.indexOf("--accept");
+  if (at > 0) {
+    const file = existsSync(KNOWN_PATH) ? JSON.parse(readFileSync(KNOWN_PATH, "utf8")) : { note: "App vs live differences already reviewed: sizes, flavors, catering rows, store differences, items with no published nutrition. Add with: node scripts/freshness/vs-app.mjs --accept <id>", restaurants: {} };
+    const ids = process.argv[at + 1].split(",");
+    for (const r of rows) if (ids.includes(r.id) && !r.blocked) { const d = bothSides(r); file.restaurants[r.id] = { ...file.restaurants[r.id], reviewedAt: new Date().toISOString().slice(0, 10), live: d.live.sort(), app: d.app.sort() }; }
+    writeFileSync(KNOWN_PATH, JSON.stringify(file, null, 1) + "\n");
+    vsApp();
+  }
   for (const r of rows) console.log(`${r.id.padEnd(18)} ${r.sourceDate}  ${r.blocked ? `blocked (${r.blocked})` : `new ${r.newItems.length}, gone ${r.gone.length}, renames ${r.renames.length}`}`);
   console.log(`Report: ${path}`);
 }

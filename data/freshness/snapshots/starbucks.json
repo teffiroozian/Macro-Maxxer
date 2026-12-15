@@ -1,7 +1,7 @@
 {
   "id": "starbucks",
   "name": "Starbucks",
-  "checkedAt": "2026-12-15T18:20:27.370Z",
+  "checkedAt": "2026-12-15T19:49:08.210Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -326,5 +326,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 0.5
+  "seconds": 0.7
 }

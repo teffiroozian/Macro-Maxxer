@@ -21,7 +21,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 21,
-      "lastCheckedAt": "2026-12-15T18:18:46.056Z"
+      "lastCheckedAt": "2026-12-15T19:47:22.773Z"
     },
     "cava": {
       "name": "CAVA",
@@ -39,7 +39,7 @@
       "status": "blocked",
       "reason": "HTTP 403: Cloudflare human check",
       "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T18:18:49.499Z"
+      "lastCheckedAt": "2026-12-15T19:47:26.162Z"
     },
     "wendys": {
       "name": "Wendy's",
@@ -52,7 +52,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 145,
-      "lastCheckedAt": "2026-12-15T18:18:50.073Z"
+      "lastCheckedAt": "2026-12-15T19:47:26.797Z"
     },
     "tacobell": {
       "name": "Taco Bell",
@@ -65,7 +65,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 154,
-      "lastCheckedAt": "2026-12-15T18:19:14.835Z"
+      "lastCheckedAt": "2026-12-15T19:47:54.792Z"
     },
     "bk": {
       "name": "Burger King",
@@ -83,7 +83,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 167,
-      "lastCheckedAt": "2026-12-15T18:19:37.827Z"
+      "lastCheckedAt": "2026-12-15T19:48:18.030Z"
     },
     "canes": {
       "name": "Raising Cane's",
@@ -101,7 +101,7 @@
       "status": "blocked",
       "reason": "HTTP 403: Cloudflare block page",
       "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T18:19:38.755Z"
+      "lastCheckedAt": "2026-12-15T19:48:18.967Z"
     },
     "fiveguys": {
       "name": "Five Guys",
@@ -119,7 +119,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 48,
-      "lastCheckedAt": "2026-12-15T18:19:39.977Z"
+      "lastCheckedAt": "2026-12-15T19:48:20.219Z"
     },
     "dominos": {
       "name": "Domino's",
@@ -138,7 +138,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 66,
-      "lastCheckedAt": "2026-12-15T18:19:49.950Z"
+      "lastCheckedAt": "2026-12-15T19:48:30.263Z"
     },
     "panda-express": {
       "name": "Panda Express",
@@ -151,7 +151,7 @@
       "status": "blocked",
       "reason": "HTTP 403: DataDome captcha",
       "itemCount": 0,
-      "lastCheckedAt": "2026-12-15T18:19:52.861Z"
+      "lastCheckedAt": "2026-12-15T19:48:33.279Z"
     },
     "subway": {
       "name": "Subway",
@@ -170,7 +170,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 75,
-      "lastCheckedAt": "2026-12-15T18:19:53.129Z"
+      "lastCheckedAt": "2026-12-15T19:48:33.600Z"
     },
     "habit": {
       "name": "The Habit Burger Grill",
@@ -183,7 +183,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 128,
-      "lastCheckedAt": "2026-12-15T18:19:55.082Z"
+      "lastCheckedAt": "2026-12-15T19:48:37.078Z"
     },
     "mod": {
       "name": "MOD Pizza",
@@ -196,7 +196,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 43,
-      "lastCheckedAt": "2026-12-15T18:19:56.551Z"
+      "lastCheckedAt": "2026-12-15T19:48:38.426Z"
     },
     "panera": {
       "name": "Panera Bread",
@@ -214,7 +214,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 245,
-      "lastCheckedAt": "2026-12-15T18:19:56.995Z"
+      "lastCheckedAt": "2026-12-15T19:48:38.861Z"
     },
     "sweetgreen": {
       "name": "Sweetgreen",
@@ -227,7 +227,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 53,
-      "lastCheckedAt": "2026-12-15T18:20:06.241Z"
+      "lastCheckedAt": "2026-12-15T19:48:48.419Z"
     },
     "wingstop": {
       "name": "Wingstop",
@@ -245,7 +245,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 51,
-      "lastCheckedAt": "2026-12-15T18:20:06.718Z"
+      "lastCheckedAt": "2026-12-15T19:48:48.828Z"
     },
     "daves-hot-chicken": {
       "name": "Dave's Hot Chicken",
@@ -267,7 +267,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 93,
-      "lastCheckedAt": "2026-12-15T18:20:08.574Z"
+      "lastCheckedAt": "2026-12-15T19:48:50.171Z"
     },
     "chick-fil-a": {
       "name": "Chick-fil-A",
@@ -280,7 +280,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 99,
-      "lastCheckedAt": "2026-12-15T18:20:13.329Z"
+      "lastCheckedAt": "2026-12-15T19:48:54.262Z"
     },
     "chipotle": {
       "name": "Chipotle",
@@ -298,7 +298,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 131,
-      "lastCheckedAt": "2026-12-15T18:20:25.517Z"
+      "lastCheckedAt": "2026-12-15T19:49:06.447Z"
     },
     "mcdonalds": {
       "name": "McDonald's",
@@ -311,7 +311,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 160,
-      "lastCheckedAt": "2026-12-15T18:20:26.947Z"
+      "lastCheckedAt": "2026-12-15T19:49:07.725Z"
     },
     "starbucks": {
       "name": "Starbucks",
@@ -324,7 +324,7 @@
       "status": "ok",
       "reason": null,
       "itemCount": 318,
-      "lastCheckedAt": "2026-12-15T18:20:27.370Z"
+      "lastCheckedAt": "2026-12-15T19:49:08.210Z"
     }
   }
 }
