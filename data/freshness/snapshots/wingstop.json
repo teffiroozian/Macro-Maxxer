@@ -1,0 +1,78 @@
+{
+  "id": "wingstop",
+  "name": "Wingstop",
+  "checkedAt": "2026-12-15T18:20:06.718Z",
+  "status": "ok",
+  "reason": null,
+  "items": [
+    "10 Boneless Wings",
+    "10 pc Wing Combo",
+    "10 Wings",
+    "100 pc Pack",
+    "100 Wings",
+    "15 Crispy Tenders",
+    "15 pc Meal for 2",
+    "15 Wings",
+    "2 Crispy Tenders",
+    "20 Crispy Tenders",
+    "20 Wings",
+    "3 Boneless Wings",
+    "3 Classic Wings",
+    "3 pc Crispy Tender Combo",
+    "30 Crispy Tenders",
+    "30 pc Crew Pack",
+    "30 Wings",
+    "30 Wings for $30",
+    "40 pc Group Pack",
+    "5 Boneless Wings",
+    "5 Classic Wings",
+    "5 pc Crispy Tender Combo",
+    "50 pc Party Pack",
+    "50 Wings",
+    "6 pc Crispy Tender Meal for 2",
+    "6 pc Wing Combo",
+    "7 Crispy Tenders",
+    "70 Cent Boneless Wings",
+    "75 pc Pack",
+    "75 Wings",
+    "8 pc Wing Combo",
+    "Bleu Cheese",
+    "Boneless Meal Deal",
+    "Buffalo Ranch Fries",
+    "Cajun Fried Corn",
+    "Cheese Fries",
+    "Cheese Sauce",
+    "Chicken Sandwich",
+    "Chicken Sandwich Combo",
+    "Dasani Bottled Water®",
+    "Honey Mustard",
+    "Louisiana Voodoo Fries",
+    "Ranch",
+    "Seasoned Fries",
+    "Side of Flavor",
+    "Simply Lemonade®",
+    "Sizzlin' Sichuan 3 pc",
+    "Soft Drinks",
+    "Triple Chocolate Chunk Brownie",
+    "Veggie Sticks",
+    "Watch Party Bundle"
+  ],
+  "pdfs": [
+    {
+      "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+      "linkedFrom": "https://www.wingstop.com/content/html/nutrition.html",
+      "sha256": "e4af5b47847d9e8cd23a793cda8ef32a8d5ea6417060ea154fa7376b208c19d9",
+      "bytes": 440958,
+      "lastModified": "Mon, 14 Apr 2025 18:44:15 GMT"
+    }
+  ],
+  "linkedFrom": [
+    {
+      "url": "https://www.wingstop.com/content/html/nutrition.html",
+      "pdfLinks": [
+        "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf"
+      ]
+    }
+  ],
+  "seconds": 1.9
+}

@@ -1,0 +1,330 @@
+{
+  "about": "Where the weekly menu check (npm run freshness:menu) reads each restaurant's current item list, and its nutrition PDFs. Written by scripts/freshness/menu-check.mjs.",
+  "restaurants": {
+    "in-n-out": {
+      "name": "In-N-Out Burger",
+      "menu": {
+        "url": "https://www.in-n-out.com/menu/nutrition-info",
+        "method": "fetch",
+        "how": "nutrition page panel headings (<header> … <h2>), minus the Condiments / Add Ons / Cookout Truck group panels"
+      },
+      "pdfs": [
+        {
+          "url": "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf",
+          "linkedFrom": "https://www.in-n-out.com/menu/nutrition-info"
+        },
+        {
+          "url": "https://www.in-n-out.com/docs/default-source/downloads/in-n-out_allergen_info.pdf",
+          "linkedFrom": "https://www.in-n-out.com/menu/nutrition-info"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 21,
+      "lastCheckedAt": "2026-12-15T18:18:46.056Z"
+    },
+    "cava": {
+      "name": "CAVA",
+      "menu": {
+        "url": "https://cava.com/menu",
+        "method": "fetch",
+        "how": "cava.com/menu item names; currently refused (Cloudflare human check on all of cava.com)"
+      },
+      "pdfs": [
+        {
+          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+          "linkedFrom": null
+        }
+      ],
+      "status": "blocked",
+      "reason": "HTTP 403: Cloudflare human check",
+      "itemCount": 0,
+      "lastCheckedAt": "2026-12-15T18:18:49.499Z"
+    },
+    "wendys": {
+      "name": "Wendy's",
+      "menu": {
+        "url": "https://order.wendys.com/us/en/national/menu",
+        "method": "fetch",
+        "how": "national menu RSC payload: category links (href menu/<slug>), then each category's products[].name"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 145,
+      "lastCheckedAt": "2026-12-15T18:18:50.073Z"
+    },
+    "tacobell": {
+      "name": "Taco Bell",
+      "menu": {
+        "url": "https://www.tacobell.com/food?store=036165",
+        "method": "fetch",
+        "how": "__NEXT_DATA__ productCategories[].slug, then each /food/<category>?store=036165 page's pageProps.products[].name (merch skipped)"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 154,
+      "lastCheckedAt": "2026-12-15T18:19:14.835Z"
+    },
+    "bk": {
+      "name": "Burger King",
+      "menu": {
+        "url": "https://use1-prod-bk-menu.rbictg.com/store/9866-app-menu.json",
+        "method": "fetch",
+        "how": "store app menu JSON (header x-ui-version): MENU > SECTION entries' direct ITEM / PICKER / COMBO children, nested sections followed, entries not sold for pickup skipped"
+      },
+      "pdfs": [
+        {
+          "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf",
+          "linkedFrom": null
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 167,
+      "lastCheckedAt": "2026-12-15T18:19:37.827Z"
+    },
+    "canes": {
+      "name": "Raising Cane's",
+      "menu": {
+        "url": "https://www.raisingcanes.com/menu/",
+        "method": "fetch",
+        "how": "raisingcanes.com/menu item names; currently refused (Cloudflare block page, HTTP 403, for plain fetch and headless Chrome)"
+      },
+      "pdfs": [
+        {
+          "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+          "linkedFrom": "https://www.raisingcanes.com/allergens/"
+        }
+      ],
+      "status": "blocked",
+      "reason": "HTTP 403: Cloudflare block page",
+      "itemCount": 0,
+      "lastCheckedAt": "2026-12-15T18:19:38.755Z"
+    },
+    "fiveguys": {
+      "name": "Five Guys",
+      "menu": {
+        "url": "https://www.fiveguys.com/menu/",
+        "method": "fetch",
+        "how": "section links on fiveguys.com/menu/, then each section page's product cards (name above description and printed calories)"
+      },
+      "pdfs": [
+        {
+          "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+          "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 48,
+      "lastCheckedAt": "2026-12-15T18:19:39.977Z"
+    },
+    "dominos": {
+      "name": "Domino's",
+      "menu": {
+        "url": "https://order.dominos.com/power/store/1100/menu?lang=en&structured=true",
+        "method": "fetch",
+        "how": "store menu JSON Products[].Name (a name used by two product types gets the type, e.g. 'Philly Cheese Steak (Sandwich)'); donations skipped"
+      },
+      "pdfs": [
+        {
+          "url": "https://www.dominos.com/cms/assets/85be2a65-c195-4644-85a0-f52ad6042ad2",
+          "linkedFrom": "https://www.dominos.com/content/nutrition",
+          "linkPattern": "/cms/assets/[0-9a-f-]{36}"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 66,
+      "lastCheckedAt": "2026-12-15T18:19:49.950Z"
+    },
+    "panda-express": {
+      "name": "Panda Express",
+      "menu": {
+        "url": "https://www.pandaexpress.com/menu",
+        "method": "fetch",
+        "how": "pandaexpress.com/menu item names; currently refused (DataDome captcha, HTTP 403)"
+      },
+      "pdfs": [],
+      "status": "blocked",
+      "reason": "HTTP 403: DataDome captcha",
+      "itemCount": 0,
+      "lastCheckedAt": "2026-12-15T18:19:52.861Z"
+    },
+    "subway": {
+      "name": "Subway",
+      "menu": {
+        "url": "https://www.subway.com/api/store-menu/1135-0?locale=en-us",
+        "method": "fetch",
+        "how": "store-menu JSON categories[].masterProducts[].displayName"
+      },
+      "pdfs": [
+        {
+          "url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf",
+          "linkedFrom": "https://www.subway.com/en-us/menunutrition/nutrition",
+          "linkPattern": "https://media\\.subway\\.com/dam/[^\"'\\s<>]+\\.pdf"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 75,
+      "lastCheckedAt": "2026-12-15T18:19:53.129Z"
+    },
+    "habit": {
+      "name": "The Habit Burger Grill",
+      "menu": {
+        "url": "https://www.habitburger.com/menu/",
+        "method": "fetch",
+        "how": "habitburger.com/menu item cards (h3.item_name) plus every row name of the nutrition table at habitburger.com/nutritional-information/ (desktop <tbody>, th[scope=row])"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 128,
+      "lastCheckedAt": "2026-12-15T18:19:55.082Z"
+    },
+    "mod": {
+      "name": "MOD Pizza",
+      "menu": {
+        "url": "https://orders.modpizza.com/store/4080",
+        "method": "fetch",
+        "how": "store page __NEXT_DATA__: the 'menu' query's categories (hidden ones skipped), products[].name"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 43,
+      "lastCheckedAt": "2026-12-15T18:19:56.551Z"
+    },
+    "panera": {
+      "name": "Panera Bread",
+      "menu": {
+        "url": "https://www.panerabread.com/en-us/menu.html",
+        "method": "playwright",
+        "how": "inside a panerabread.com page: menu versions (mobile-adapter …/v2/versions/500000), then www-api categories (every category's placard ids) and placards (names)"
+      },
+      "pdfs": [
+        {
+          "url": "https://www.panerabread.com/content/dam/panerabread/documents/c10-26-nutrition-guide.pdf",
+          "linkedFrom": "https://www.panerabread.com/en-us/menu/nutritious-eating/allergen-and-nutrition-information.html"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 245,
+      "lastCheckedAt": "2026-12-15T18:19:56.995Z"
+    },
+    "sweetgreen": {
+      "name": "Sweetgreen",
+      "menu": {
+        "url": "https://order.sweetgreen.com/union-square/menu",
+        "method": "fetch",
+        "how": "order.sweetgreen.com/graphql MenuContentRestaurant (union-square): menu.categories[].products[].name"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 53,
+      "lastCheckedAt": "2026-12-15T18:20:06.241Z"
+    },
+    "wingstop": {
+      "name": "Wingstop",
+      "menu": {
+        "url": "https://ecomm.wingstop.com/menu-worker?slug=wingstop-947-dallas-tx-75201&serviceMode=carryout&loyaltyTier=null",
+        "method": "fetch",
+        "how": "menu-worker JSON data.categories[].products[]: item.name, or itemGroup.name for grouped products (flavors live inside each product and are not listed)"
+      },
+      "pdfs": [
+        {
+          "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+          "linkedFrom": "https://www.wingstop.com/content/html/nutrition.html"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 51,
+      "lastCheckedAt": "2026-12-15T18:20:06.718Z"
+    },
+    "daves-hot-chicken": {
+      "name": "Dave's Hot Chicken",
+      "menu": {
+        "url": "https://daveshotchicken.com/api/v2/menus/129981",
+        "method": "fetch",
+        "how": "Olo menu JSON categories[].products[].name (size words and NEW labels dropped)"
+      },
+      "pdfs": [
+        {
+          "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/06/DHC-Nutrition-Chart_FOODS.pdf",
+          "linkedFrom": "https://store.daveshotchicken.com/nutrition-information/"
+        },
+        {
+          "url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf",
+          "linkedFrom": "https://store.daveshotchicken.com/wp-json/wp/v2/media?search=nutrition&per_page=50"
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 93,
+      "lastCheckedAt": "2026-12-15T18:20:08.574Z"
+    },
+    "chick-fil-a": {
+      "name": "Chick-fil-A",
+      "menu": {
+        "url": "https://www.chick-fil-a.com/menu",
+        "method": "fetch",
+        "how": "chick-fil-a.com/menu category links (/menu/<category>), then each category page's item cards (a.c-card__link aria-label)"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 99,
+      "lastCheckedAt": "2026-12-15T18:20:13.329Z"
+    },
+    "chipotle": {
+      "name": "Chipotle",
+      "menu": {
+        "url": "https://services.chipotle.com/menuinnovation/v1/restaurants/469/onlinemenu/compressed?channelId=web&includeUnavailableItems=false",
+        "method": "fetch",
+        "how": "online menu (LZ4 compressed JSON, key from the nutrition-calculator page's servicesconfig meta): entrees/sides/drinks itemName, plus every ingredient inside entrees as 'Ingredient: <name>' (Extra/Half/No variants dropped)"
+      },
+      "pdfs": [
+        {
+          "url": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
+          "linkedFrom": null
+        }
+      ],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 131,
+      "lastCheckedAt": "2026-12-15T18:20:25.517Z"
+    },
+    "mcdonalds": {
+      "name": "McDonald's",
+      "menu": {
+        "url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+        "method": "fetch",
+        "how": "mcdonalds.com full menu page: every product tile's name (div.cmp-category__item-name)"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 160,
+      "lastCheckedAt": "2026-12-15T18:20:26.947Z"
+    },
+    "starbucks": {
+      "name": "Starbucks",
+      "menu": {
+        "url": "https://www.starbucks.com/apiproxy/v1/ordering/menu",
+        "method": "fetch",
+        "how": "ordering menu JSON: every menus[] category and sub-category (any depth), products[].name"
+      },
+      "pdfs": [],
+      "status": "ok",
+      "reason": null,
+      "itemCount": 318,
+      "lastCheckedAt": "2026-12-15T18:20:27.370Z"
+    }
+  }
+}

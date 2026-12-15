@@ -1,0 +1,12 @@
+{
+  "id": "panda-express",
+  "name": "Panda Express",
+  "checkedAt": "2026-12-15T18:19:52.861Z",
+  "status": "blocked",
+  "reason": "HTTP 403: DataDome captcha",
+  "items": [],
+  "pdfs": [],
+  "linkedFrom": [],
+  "seconds": 0.3,
+  "lastOkAt": null
+}

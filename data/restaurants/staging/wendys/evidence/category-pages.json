@@ -1,7 +1,7 @@
 {
  "combos": {
   "url": "https://order.wendys.com/us/en/national/menu/combos",
-  "retrievedAt": "2026-12-04T01:25:33.943Z",
+  "retrievedAt": "2026-12-15T18:22:59.765Z",
   "products": [
    {
     "id": "31009",
@@ -253,158 +253,9 @@
    }
   ]
  },
- "holiday-menu": {
-  "url": "https://order.wendys.com/us/en/national/menu/holiday-menu",
-  "retrievedAt": "2026-12-04T01:25:34.292Z",
-  "products": [
-   {
-    "id": "32066",
-    "name": "Wendy's® Holiday Box, Dave's Double®",
-    "imageId": "2703",
-    "slug": "wendys-holiday-box-daves-double",
-    "calorieRange": "$undefined",
-    "priceRange": "$$11.99",
-    "basePrice": 11.99,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": true,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43209",
-     "43210",
-     "43211"
-    ],
-    "defaultVariantId": "43209",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "FLAVOR"
-   },
-   {
-    "id": "32067",
-    "name": "Wendy's® Holiday Box, 10 PC. Chicken Nuggets",
-    "imageId": "2704",
-    "slug": "wendys-holiday-box-10-pc-chicken-nuggets",
-    "calorieRange": "$undefined",
-    "priceRange": "$$11.99",
-    "basePrice": 11.99,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": true,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43212",
-     "43213"
-    ],
-    "defaultVariantId": "43213",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "FLAVOR"
-   },
-   {
-    "id": "32068",
-    "name": "Peppermint Brownie Frosty Fusion®, Vanilla",
-    "imageId": "2700",
-    "slug": "peppermint-brownie-frosty-fusion-vanilla",
-    "calorieRange": "500-890 Cal",
-    "priceRange": "$$4.19 - $5.49",
-    "basePrice": 0,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": false,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43214",
-     "43216",
-     "43217"
-    ],
-    "defaultVariantId": "43214",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "SIZE"
-   },
-   {
-    "id": "32069",
-    "name": "Peppermint Brownie Frosty Fusion®, Chocolate",
-    "imageId": "2701",
-    "slug": "peppermint-brownie-frosty-fusion-chocolate",
-    "calorieRange": "500-890 Cal",
-    "priceRange": "$$4.19 - $5.49",
-    "basePrice": 0,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": false,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43215",
-     "43218",
-     "43219"
-    ],
-    "defaultVariantId": "43215",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "SIZE"
-   },
-   {
-    "id": "32070",
-    "name": "Peppermint Frosty Swirl®, Vanilla",
-    "imageId": "2698",
-    "slug": "peppermint-frosty-swirl-vanilla",
-    "calorieRange": "450-670 Cal",
-    "priceRange": "$$2.99 - $3.99",
-    "basePrice": 0,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": false,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43220",
-     "43222",
-     "43223"
-    ],
-    "defaultVariantId": "43220",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "SIZE"
-   },
-   {
-    "id": "32071",
-    "name": "Peppermint Frosty Swirl®, Chocolate",
-    "imageId": "2699",
-    "slug": "peppermint-frosty-swirl-chocolate",
-    "calorieRange": "450-670 Cal",
-    "priceRange": "$$2.99 - $3.99",
-    "basePrice": 0,
-    "comboPriceIncrement": "$undefined",
-    "isLimitedTimeOffer": false,
-    "isCombo": false,
-    "isFreestyle": false,
-    "hasRequiredModifiers": false,
-    "availableVariantIds": [
-     "43221",
-     "43224",
-     "43225"
-    ],
-    "defaultVariantId": "43221",
-    "dayparts": [
-     "LUNCH"
-    ],
-    "variantSelectionStyle": "SIZE"
-   }
-  ]
- },
  "hamburgers": {
   "url": "https://order.wendys.com/us/en/national/menu/hamburgers",
-  "retrievedAt": "2026-12-04T01:25:34.636Z",
+  "retrievedAt": "2026-12-15T18:23:00.188Z",
   "products": [
    {
     "id": "30000",
@@ -412,7 +263,7 @@
     "imageId": "2387",
     "slug": "daves-single",
     "calorieRange": "560 Cal",
-    "priceRange": "$$7.11",
+    "priceRange": "$$6.12",
     "basePrice": 0,
     "comboPriceIncrement": "$undefined",
     "isLimitedTimeOffer": false,
@@ -718,7 +569,7 @@
  },
  "chicken-nuggets-more": {
   "url": "https://order.wendys.com/us/en/national/menu/chicken-nuggets-more",
-  "retrievedAt": "2026-12-04T01:25:34.969Z",
+  "retrievedAt": "2026-12-15T18:23:00.581Z",
   "products": [
    {
     "id": "31047",
@@ -1033,7 +884,7 @@
  },
  "tenders": {
   "url": "https://order.wendys.com/us/en/national/menu/tenders",
-  "retrievedAt": "2026-12-04T01:25:35.379Z",
+  "retrievedAt": "2026-12-15T18:23:01.012Z",
   "products": [
    {
     "id": "31818",
@@ -1083,7 +934,7 @@
  },
  "fries-sides": {
   "url": "https://order.wendys.com/us/en/national/menu/fries-sides",
-  "retrievedAt": "2026-12-04T01:25:35.731Z",
+  "retrievedAt": "2026-12-15T18:23:01.422Z",
   "products": [
    {
     "id": "30032",
@@ -1402,7 +1253,7 @@
  },
  "fresh-made-salads": {
   "url": "https://order.wendys.com/us/en/national/menu/fresh-made-salads",
-  "retrievedAt": "2026-12-04T01:25:36.237Z",
+  "retrievedAt": "2026-12-15T18:23:01.861Z",
   "products": [
    {
     "id": "31419",
@@ -1496,7 +1347,7 @@
  },
  "coffee": {
   "url": "https://order.wendys.com/us/en/national/menu/coffee",
-  "retrievedAt": "2026-12-04T01:25:36.647Z",
+  "retrievedAt": "2026-12-15T18:23:02.272Z",
   "products": [
    {
     "id": "31466",
@@ -1652,7 +1503,7 @@
  },
  "beverages": {
   "url": "https://order.wendys.com/us/en/national/menu/beverages",
-  "retrievedAt": "2026-12-04T01:25:36.986Z",
+  "retrievedAt": "2026-12-15T18:23:02.706Z",
   "products": [
    {
     "id": "31974",
@@ -2221,7 +2072,7 @@
  },
  "give-something-back": {
   "url": "https://order.wendys.com/us/en/national/menu/give-something-back",
-  "retrievedAt": "2026-12-04T01:25:37.559Z",
+  "retrievedAt": "2026-12-15T18:23:03.121Z",
   "products": [
    {
     "id": "31062",
@@ -2250,7 +2101,7 @@
  },
  "frosty": {
   "url": "https://order.wendys.com/us/en/national/menu/frosty",
-  "retrievedAt": "2026-12-04T01:25:37.986Z",
+  "retrievedAt": "2026-12-15T18:23:03.947Z",
   "products": [
    {
     "id": "30053",
@@ -2690,7 +2541,7 @@
  },
  "bakery": {
   "url": "https://order.wendys.com/us/en/national/menu/bakery",
-  "retrievedAt": "2026-12-04T01:25:38.314Z",
+  "retrievedAt": "2026-12-15T18:23:04.359Z",
   "products": [
    {
     "id": "31601",
@@ -2765,7 +2616,7 @@
  },
  "wendys-kids-meal": {
   "url": "https://order.wendys.com/us/en/national/menu/wendys-kids-meal",
-  "retrievedAt": "2026-12-04T01:25:38.731Z",
+  "retrievedAt": "2026-12-15T18:23:04.777Z",
   "products": [
    {
     "id": "31653",
@@ -2881,7 +2732,7 @@
  },
  "everyday-value": {
   "url": "https://order.wendys.com/us/en/national/menu/everyday-value",
-  "retrievedAt": "2026-12-04T01:25:39.062Z",
+  "retrievedAt": "2026-12-15T18:23:05.339Z",
   "products": [
    {
     "id": "30008",
@@ -3063,7 +2914,7 @@
  },
  "biggie-deals": {
   "url": "https://order.wendys.com/us/en/national/menu/biggie-deals",
-  "retrievedAt": "2026-12-04T01:25:39.422Z",
+  "retrievedAt": "2026-12-15T18:23:05.698Z",
   "products": [
    {
     "id": "31936",
@@ -3222,7 +3073,7 @@
  },
  "breakfast-combos": {
   "url": "https://order.wendys.com/us/en/national/menu/breakfast-combos",
-  "retrievedAt": "2026-12-04T01:25:39.891Z",
+  "retrievedAt": "2026-12-15T18:23:06.125Z",
   "products": [
    {
     "id": "31616",
@@ -3470,7 +3321,7 @@
  },
  "croissants": {
   "url": "https://order.wendys.com/us/en/national/menu/croissants",
-  "retrievedAt": "2026-12-04T01:25:40.307Z",
+  "retrievedAt": "2026-12-15T18:23:06.635Z",
   "products": [
    {
     "id": "31613",
@@ -3542,7 +3393,7 @@
  },
  "biscuits": {
   "url": "https://order.wendys.com/us/en/national/menu/biscuits",
-  "retrievedAt": "2026-12-04T01:25:40.738Z",
+  "retrievedAt": "2026-12-15T18:23:08.641Z",
   "products": [
    {
     "id": "30702",
@@ -3702,7 +3553,7 @@
  },
  "classics": {
   "url": "https://order.wendys.com/us/en/national/menu/classics",
-  "retrievedAt": "2026-12-04T01:25:41.690Z",
+  "retrievedAt": "2026-12-15T18:23:09.116Z",
   "products": [
    {
     "id": "30860",
@@ -3774,7 +3625,7 @@
  },
  "breakfast-burrito": {
   "url": "https://order.wendys.com/us/en/national/menu/breakfast-burrito",
-  "retrievedAt": "2026-12-04T01:25:42.357Z",
+  "retrievedAt": "2026-12-15T18:23:09.669Z",
   "products": [
    {
     "id": "31599",
@@ -3824,7 +3675,7 @@
  },
  "sides-and-sweets": {
   "url": "https://order.wendys.com/us/en/national/menu/sides-and-sweets",
-  "retrievedAt": "2026-12-04T01:25:42.777Z",
+  "retrievedAt": "2026-12-15T18:23:10.086Z",
   "products": [
    {
     "id": "31601",
@@ -4011,7 +3862,7 @@
  },
  "breakfast-meal-deals": {
   "url": "https://order.wendys.com/us/en/national/menu/breakfast-meal-deals",
-  "retrievedAt": "2026-12-04T01:25:43.214Z",
+  "retrievedAt": "2026-12-15T18:23:10.499Z",
   "products": [
    {
     "id": "31472",
@@ -4042,7 +3893,7 @@
  },
  "breakfast-biggie-deals": {
   "url": "https://order.wendys.com/us/en/national/menu/breakfast-biggie-deals",
-  "retrievedAt": "2026-12-04T01:25:43.693Z",
+  "retrievedAt": "2026-12-15T18:23:10.869Z",
   "products": [
    {
     "id": "30711",

@@ -1,11 +1,11 @@
 # Wendy's trial import
 
-Evidence retrieved 2026-12-04T01:27:24.846Z. National menu on order.wendys.com; nutrition from Wendy's own NutritionServices API (Level 2 ordering data; no Level 1 document exists).
+Evidence retrieved 2026-12-15T18:25:48.690Z. National menu on order.wendys.com; nutrition from Wendy's own NutritionServices API (Level 2 ordering data; no Level 1 document exists).
 
 ## Score
 
-- 124 menu items (199 sizes/versions): 199 full panel, 0 partial, 0 calories only, 0 none.
-- 25 items with "Make it a combo"; 14 bundles; 21 bundle-only versions (hidden records).
+- 122 menu items (199 sizes/versions): 199 full panel, 0 partial, 0 calories only, 0 none.
+- 25 items with "Make it a combo"; 12 bundles; 21 bundle-only versions (hidden records).
 - Ingredient edits on 78 items, 850 ingredient records, 171 Light portions.
 
 ## Checks
@@ -14,7 +14,7 @@ Evidence retrieved 2026-12-04T01:27:24.846Z. National menu on order.wendys.com; 
 - Wendy's Light = half of the ingredient: 178 of 178.
 - Wendy's Extra = double: 178 of 178.
 - Removing an ingredient drops its own value: 257 of 257.
-- Bundle card total = picker total: all 14.
+- Bundle card total = picker total: all 12.
 - App structure: OK.
 
 ## Conflicts (over 10% or 50 cal)
@@ -27,8 +27,6 @@ Evidence retrieved 2026-12-04T01:27:24.846Z. National menu on order.wendys.com; 
 
 ## Bundles (default picks)
 
-- **Wendy's® Holiday Box, Dave's Double®**: 1250 cal = Dave's Double® 810 + French Fries Small 260 + Coca-Cola® Small 180
-- **Wendy's® Holiday Box, 10 PC. Chicken Nuggets**: 870 cal = 10 PC. Chicken Nuggets 430 + French Fries Small 260 + Coca-Cola® Small 180
 - **Kids' 4PC Nuggets**: 470 cal = 4 PC. Chicken Nuggets 170 + French Fries Junior 210 + Milk 90
 - **Kids' 4 PC. Spicy Nuggets**: 490 cal = 4 PC. Spicy Chicken Nuggets 190 + French Fries Junior 210 + Milk 90
 - **Kids' Hamburger**: 530 cal = Kids' Hamburger 230 + French Fries Junior 210 + Milk 90
@@ -46,11 +44,6 @@ Evidence retrieved 2026-12-04T01:27:24.846Z. National menu on order.wendys.com; 
 
 - **Ingredient edits: Light portions (171 options)** (L3): Light is half of the exact ingredient value, checked against Wendy's own Light number (178 of 178 agree). The app labels the half portion "Easy"
 - **Combo sizes** (L2): Wendy's combo sizes (Small/Medium/Large) set the side and drink size together. The app lets the side and drink size be picked separately; the default is Small.
-- **Wendy's® Holiday Box, Dave's Double® – Side** (L2): no Wendy's default; first option (French Fries Small)
-- **Wendy's® Holiday Box, Dave's Double® – Drink** (L2): no Wendy's default; Coca-Cola® Small (Coca-Cola® Small)
-- **Wendy's® Holiday Box, 10 PC. Chicken Nuggets – 10pc Nuggets** (L2): no Wendy's default; first option (10 PC. Chicken Nuggets)
-- **Wendy's® Holiday Box, 10 PC. Chicken Nuggets – Side** (L2): no Wendy's default; first option (French Fries Small)
-- **Wendy's® Holiday Box, 10 PC. Chicken Nuggets – Drink** (L2): no Wendy's default; Coca-Cola® Small (Coca-Cola® Small)
 - **Kids' 4PC Nuggets – Kids' Sides** (L2): no Wendy's default; first option (French Fries Junior)
 - **Kids' 4 PC. Spicy Nuggets – Kids' Sides** (L2): no Wendy's default; first option (French Fries Junior)
 - **Kids' Hamburger – Kids' Sides** (L2): no Wendy's default; first option (French Fries Junior)

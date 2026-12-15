@@ -34,10 +34,11 @@
   "Custom": "Custom", "Kids Meals": "Kids Meals", "Sides": "Sides", "Dessert": "Dessert", "Drinks": "Drinks"
  },
  "regional": {
-  "why": "Sold at some stores only (seen in the ordering menus of 6 stores on 2026-12-09); each comes from its own store's table and ordering data and says which store.",
+  "why": "Sold at some stores only (all 292 stores' ordering menus read 2026-12-15: Golden Hour Hummus and Spicy Chicken & Hummus at 18, Mott's Apple Juice at 44); each comes from its own store's table and ordering data and says which store.",
+  "leftOut": "Sold at 1 to 3 stores only (2026-12-15): Tree Top Apple Juice (3 in Washington); Steak Mezze, Sweetgreen Lemonade, Hibiscus Berry Tea, Strawberry Mint, OLIPOP Root Beer and two Just Ice Teas (Fenway, Boston).",
   "items": [
-   { "store": "back-bay", "name": "Mediterranean Market", "label": "Back Bay (Boston)" },
-   { "store": "back-bay", "name": "Mezze Medley", "label": "Back Bay (Boston)" },
+   { "store": "back-bay", "name": "Golden Hour Hummus", "label": "Back Bay (Boston)" },
+   { "store": "back-bay", "name": "Spicy Chicken & Hummus", "label": "Back Bay (Boston)" },
    { "store": "dupont", "name": "Mott’s Apple Juice", "label": "Dupont (Washington, DC)" }
   ]
  },

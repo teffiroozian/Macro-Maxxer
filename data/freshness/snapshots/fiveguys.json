@@ -1,0 +1,75 @@
+{
+  "id": "fiveguys",
+  "name": "Five Guys",
+  "checkedAt": "2026-12-15T18:19:39.977Z",
+  "status": "ok",
+  "reason": null,
+  "items": [
+    "A1 Sauce",
+    "Bacon",
+    "Bacon Burger",
+    "Bacon Cheese Dog",
+    "Bacon Cheeseburger",
+    "Bacon Dog",
+    "Bacon, Egg & Cheese",
+    "Bananas",
+    "Bar-B-Que Sauce",
+    "BLT",
+    "Cajun Style",
+    "Cheese Dog",
+    "Cheese Veggie Sandwich",
+    "Cheeseburger",
+    "Chocolate",
+    "Coffee",
+    "Egg & Bacon",
+    "Egg & Cheese",
+    "Egg Sandwich",
+    "Five Guys Style",
+    "Green Peppers",
+    "Grilled Cheese",
+    "Grilled Mushrooms",
+    "Grilled Onions",
+    "Hamburger",
+    "Hot Dog",
+    "Hot Sauce",
+    "Jalapeño Peppers",
+    "Ketchup",
+    "Lettuce",
+    "Little Bacon Burger",
+    "Little Bacon Cheeseburger",
+    "Little Cheeseburger",
+    "Little Hamburger",
+    "Mayo",
+    "Mustard",
+    "Onions",
+    "Oreo® Cookies",
+    "Oreo® Crème",
+    "Patty Melt",
+    "Peanut Butter",
+    "Pickles",
+    "REESE'S Cups",
+    "Relish",
+    "Salted Caramel",
+    "Strawberries",
+    "Tomatoes",
+    "Veggie Sandwich"
+  ],
+  "pdfs": [
+    {
+      "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+      "linkedFrom": "https://www.fiveguys.com/nutritional-allergy-information/",
+      "sha256": "836c190333dfa25fb14f7b74e325ed39ae89b73a64e627822ba0f368c51c49ac",
+      "bytes": 172740,
+      "lastModified": "Wed, 02 Sep 2026 14:06:41 GMT"
+    }
+  ],
+  "linkedFrom": [
+    {
+      "url": "https://www.fiveguys.com/nutritional-allergy-information/",
+      "pdfLinks": [
+        "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf"
+      ]
+    }
+  ],
+  "seconds": 10
+}

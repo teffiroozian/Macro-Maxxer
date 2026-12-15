@@ -1,0 +1,20 @@
+{
+  "id": "cava",
+  "name": "CAVA",
+  "checkedAt": "2026-12-15T18:18:49.499Z",
+  "status": "blocked",
+  "reason": "HTTP 403: Cloudflare human check",
+  "items": [],
+  "pdfs": [
+    {
+      "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+      "linkedFrom": null,
+      "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+      "bytes": 527861,
+      "lastModified": "Wed, 14 Oct 2026 16:20:22 GMT"
+    }
+  ],
+  "linkedFrom": [],
+  "seconds": 0.6,
+  "lastOkAt": null
+}
