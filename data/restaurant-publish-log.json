@@ -171,6 +171,18 @@
           "items": 179
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-15T17:39:04.907Z",
+      "restaurants": [
+        {
+          "id": "tacobell",
+          "reviewSha256": "d5a848ceb3d722a609cb1a1b4ca205fd67618111c8403d944b4fb7c5d7e6cff2",
+          "menuSha256": "d75d12399a5dca157077080e8b80fce2ca2c78e329e390472289686334f18ef0",
+          "items": 158
+        }
+      ]
     }
   ]
 }
