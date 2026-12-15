@@ -38,7 +38,7 @@ if [[ "${MM_NUTRITION:-}" == 1 || ( "${MM_NUTRITION:-}" != 0 && "$LAST" != "$(da
   if caffeinate -i npm run -s freshness:nutrition >> "$LOG" 2>&1; then
     NUTRITION="$(node -p 'JSON.parse(fs.readFileSync("data/freshness/nutrition-last.json")).summary')"
     osascript -e "display notification \"${NUTRITION//\"/\'}\" with title \"Macro Maxxer calorie check\""
-    [[ "$NUTRITION" == "Calories: no differences" ]] || open "$(ls -t data/freshness/reports/nutrition-*.md | head -1)"
+    [[ "$(node -p 'JSON.parse(fs.readFileSync("data/freshness/nutrition-last.json")).changed')" == true ]] && open "$(ls -t data/freshness/reports/nutrition-*.md | head -1)"
   else
     osascript -e 'display notification "The monthly calorie check stopped; see data/freshness/weekly.log" with title "Macro Maxxer calorie check"'
   fi

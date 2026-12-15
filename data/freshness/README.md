@@ -12,4 +12,6 @@ The weekly run also compares the live lists with the app (`origin/feature/ios-ap
 
 `weekly.sh` runs it on the first Monday run of each month (`nutrition-last.json` holds the last full run) and shows its own notification. A stopped run continues with `-- --resume`; one restaurant: `-- --only <id>`.
 
+It also looks up the items "waiting" in `app-known-diffs.json` (on the live menu, left out of the app for lack of numbers) and reports "Now has nutrition: <item>" once they are published. After adding one to the app, remove it from that list.
+
 Limits: Panda Express is blocked. CAVA and Raising Cane's are read from their nutrition PDFs (weekly and monthly), so an item that is only on their website is not seen, and neither is a PDF published at a new address. Dave's, Wingstop and Cane's use the saved ordering menu with live PDF numbers.

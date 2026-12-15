@@ -1,6 +1,6 @@
 # Nutrition check 2026-12-15
 
-Live numbers against the app (origin/feature/ios-app at 4975c70e), item by item and size by size. Listed when calories differ by 10 or more, or protein, carbs or fat by 2 g or more. 20 min. Nothing in the app was changed.
+Live numbers against the app (origin/feature/ios-app at 4975c70e), item by item and size by size. Listed when calories differ by 10 or more, or protein, carbs or fat by 2 g or more. 16 min. Nothing in the app was changed.
 
 | Restaurant | Result | Compared | Differ | Protected | Parts | Time |
 |---|---|---|---|---|---|---|
@@ -19,17 +19,24 @@ Live numbers against the app (origin/feature/ios-app at 4975c70e), item by item 
 | Panera Bread | checked | 952 | 0 | 0 | 0 | 25s |
 | Sweetgreen | checked | 111 | 0 | 0 | 0 | 32s |
 | Wingstop | checked | 197 | 0 | 0 | 0 | 2s |
-| Dave's Hot Chicken | checked | 283 | 0 | 0 | 0 | 2s |
+| Dave's Hot Chicken | checked | 283 | 0 | 0 | 0 | 0s |
 | Chick-fil-A | checked | 587 | 0 | 0 | 0 | 5s |
 | Chipotle | checked | 120 | 0 | 0 | 0 | 4s |
 | McDonald's | checked | 364 | 0 | 0 | 0 | 251s |
-| Starbucks | checked | 1070 | 0 | 0 | 0 | 199s |
+| Starbucks | checked | 1070 | 0 | 0 | 0 | 0s |
 
 Compared = items and sizes found on both sides. New and removed items are in the weekly report. Parts = add-ons and build-your-own portions that differ.
 
 ## Differences
 
 - none
+
+## Waiting on nutrition
+
+Items the app leaves out because the restaurant published no numbers for them.
+
+- Dave's Hot Chicken, still waiting: Dave's Mini Sliders, Dave's NOT Chicken Mini Sliders (Cauli), Mini Slider Hot Boxes, Dave's XL Slider, Mac Loaded Slider, Fried Pickles, Spicy Buffalo Mac & Cheese, Build Your Own Big Trio
+- Starbucks, still waiting: Sugar Cookie Pink Drink
 
 ## Protected, source now says something else
 

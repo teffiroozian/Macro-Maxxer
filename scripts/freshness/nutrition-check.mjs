@@ -19,6 +19,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bytes, json, pdfLinks, request } from "./lib.mjs";
 import approved from "./live/overrides.mjs";
+import { canLookUp, nowPublished } from "./live/waiting.mjs";
 import { refresh as paneraLive } from "./live/panera.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url)), ROOT = resolve(HERE, "../.."), OUT = join(ROOT, "data/freshness");
@@ -198,6 +199,7 @@ export function compare(name, app, live) {
 }
 
 // ---- Run
+const WAITING = Object.fromEntries(Object.entries(JSON.parse(readFileSync(join(OUT, "app-known-diffs.json"), "utf8")).restaurants).filter(([, k]) => k.waiting).map(([id, k]) => [id, k.waiting]));
 const registry = JSON.parse(readFileSync(join(OUT, "sources.json"), "utf8")).restaurants;
 const stores = { tacobell: "sampled store", dominos: "store 1100, Ann Arbor", subway: "store 1135-0, Ann Arbor", bk: "sampled store", wingstop: "store 947, Dallas", mod: "stores 4080 and 4168",
   sweetgreen: "Union Square, Back Bay, Dupont", "chick-fil-a": "location 04094", "daves-hot-chicken": "store 1001, Hollywood", canes: "store 1, Baton Rouge" };
@@ -228,7 +230,12 @@ async function check(id, apps) {
     const dir = join(WORK, `data/restaurants/staging/${id}/trial`), live = JSON.parse(readFileSync(join(dir, r.out ?? "app-preview.json"), "utf8"));
     let byHand = null;
     try { byHand = approved[id]?.(WORK) ?? null; } catch (e) { row.notes.push(`approved overrides not read (${e.message.slice(0, 100)})`); }
-    return done({ status: "ok", ...compare(name, app, live.menu ?? live), byHand });
+    let ready = null;
+    if (WAITING[id]) try {
+      if (!canLookUp(id)) throw new Error("no lookup for this restaurant in live/waiting.mjs");
+      ready = nowPublished(id, WAITING[id].items, WORK);
+    } catch (e) { row.notes.push(`waiting items not looked up (${e.message.slice(0, 120)})`); }
+    return done({ status: "ok", ...compare(name, app, live.menu ?? live), byHand, ready });
   } catch (e) { return done({ status: "error", reason: e.message.replace(/\s+/g, " ").slice(0, 240) }); }
 }
 
@@ -241,6 +248,12 @@ function report(rows, seconds) {
     "Compared = items and sizes found on both sides. New and removed items are in the weekly report. Parts = add-ons and build-your-own portions that differ.", "", "## Differences", ""];
   for (const r of rows.filter(r => r.plain?.length)) md.push(`- **${r.name}** (${r.plain.length})${r.store ? `, live numbers from ${r.store}; other stores can differ` : ""}`, ...cap(r.plain, 60));
   if (!rows.some(r => r.plain?.length)) md.push("- none");
+  md.push("", "## Waiting on nutrition", "", "Items the app leaves out because the restaurant published no numbers for them.", "");
+  for (const r of rows.filter(r => WAITING[r.id])) {
+    for (const x of r.ready ?? []) md.push(`- **Now has nutrition: ${x.item}** (${r.name}): ${x.found.join("; ")}`);
+    const still = WAITING[r.id].items.filter(i => !(r.ready ?? []).some(x => x.item === i));
+    if (still.length) md.push(`- ${r.name}, ${r.ready ? "still waiting" : "not looked up"}: ${still.join(", ")}`);
+  }
   md.push("", "## Protected, source now says something else", "", "Estimated, calculated or approved by hand (docs/rules/nutrition-override.md). Not counted as differences.", "");
   for (const r of rows.filter(r => r.kept?.length)) md.push(`- **${r.name}** (${r.kept.length})`, ...cap(r.kept, 40));
   if (!rows.some(r => r.kept?.length)) md.push("- none");
@@ -282,8 +295,9 @@ async function main() {
   const path = join(OUT, `reports/nutrition-${day}.md`);
   writeFileSync(path, report(merged, merged.reduce((s, r) => s + r.seconds, 0)));
   const differ = merged.filter(r => r.plain?.length), failed = merged.filter(r => r.status !== "ok");
-  const summary = `${differ.length ? `Calories: ${differ.map(r => `${r.name} ${r.plain.length}`).join(", ")} differ` : "Calories: no differences"}${failed.length ? `. Not checked: ${failed.map(r => r.name).join(", ")}` : ""}`;
-  if (!only && !has("--saved") && !has("--compare") && merged.length === all.length) writeFileSync(join(OUT, "nutrition-last.json"), JSON.stringify({ finishedAt: new Date().toISOString(), seconds: merged.reduce((n, r) => n + r.seconds, 0), summary }, null, 1) + "\n");
+  const ready = merged.flatMap(r => (r.ready ?? []).map(x => `${x.item} (${r.name})`));
+  const summary = `${differ.length ? `Calories: ${differ.map(r => `${r.name} ${r.plain.length}`).join(", ")} differ` : "Calories: no differences"}${ready.length ? `. Now has nutrition: ${ready.join(", ")}` : ""}${failed.length ? `. Not checked: ${failed.map(r => r.name).join(", ")}` : ""}`;
+  if (!only && !has("--saved") && !has("--compare") && merged.length === all.length) writeFileSync(join(OUT, "nutrition-last.json"), JSON.stringify({ finishedAt: new Date().toISOString(), seconds: merged.reduce((n, r) => n + r.seconds, 0), summary, changed: differ.length + ready.length > 0 }, null, 1) + "\n");
   console.log(`${path}\n${summary}`);
 }
 main().catch(e => { console.error(e); process.exit(1); });
