@@ -1,7 +1,7 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "method": "browser: page __NEXT_DATA__ product record (productGroups and their swap lists)",
+ "method": "page __NEXT_DATA__ product record (productGroups and their swap lists)",
  "items": [
   {
    "url": "/food/deals-and-combos/three-drink-theory-kit",
@@ -10,7 +10,7 @@
    "productType": "Combo",
    "calories": "680",
    "accurateCalories": "682.6774",
-   "retrievedAt": "2026-12-02T23:18:33.174Z",
+   "retrievedAt": "2026-12-15T17:05:46.873Z",
    "description": "Your choice of a Dirty Soda, Taco Bell® Energy, and Agua Refresca.",
    "slots": [
     {
@@ -25,10 +25,6 @@
       {
        "code": "3704Main",
        "name": "MOUNTAIN DEW® BAJA BLAST® dirty soda"
-      },
-      {
-       "code": "3707Main",
-       "name": "Dirty Soda with BAJA BLAST® Zero Sugar"
       },
       {
        "code": "3786Main",
@@ -95,7 +91,7 @@
    "productType": "PartyPack",
    "calories": "0-1120",
    "accurateCalories": "0.0000-1123.8000",
-   "retrievedAt": "2026-12-02T23:18:33.439Z",
+   "retrievedAt": "2026-12-15T17:09:01.620Z",
    "description": "Includes four Medium fountain drinks of your choice.",
    "slots": [
     {
@@ -140,16 +136,8 @@
        "name": "Brisk® Mango Fiesta"
       },
       {
-       "code": "1077Main",
-       "name": "Lipton® Unsweetened Iced Tea"
-      },
-      {
        "code": "1062Main",
        "name": "Mug® Root Beer"
-      },
-      {
-       "code": "1017Main",
-       "name": "Dr Pepper®"
       },
       {
        "code": "1153Main",
@@ -178,7 +166,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.5059",
-   "retrievedAt": "2026-12-02T23:18:34.455Z",
+   "retrievedAt": "2026-12-15T17:09:03.384Z",
    "description": "12 Nacho Cheese Doritos® Locos Tacos",
    "slots": [
     {
@@ -205,7 +193,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "187.3265",
-   "retrievedAt": "2026-12-02T23:18:35.858Z",
+   "retrievedAt": "2026-12-15T17:09:04.596Z",
    "description": "12 Nacho Cheese Doritos® Locos Supreme Tacos",
    "slots": [
     {
@@ -232,7 +220,7 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-02T23:18:37.002Z",
+   "retrievedAt": "2026-12-15T17:09:06.277Z",
    "description": "Includes two Crunchwrap Supremes®, two Bean Burritos, two Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to cart.",
    "slots": [
     {
@@ -304,8 +292,8 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-02T23:18:37.943Z",
-   "description": "Includes two Crunchwrap Supremes®, two Chicken Quesadillas, four Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to car",
+   "retrievedAt": "2026-12-15T17:09:07.544Z",
+   "description": "Includes two Crunchwrap Supremes®, two Chicken Quesadillas, four Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to cart.",
    "slots": [
     {
      "count": 2,
@@ -376,8 +364,8 @@
    "productType": "PartyPack",
    "calories": "220-440",
    "accurateCalories": "219.5465-442.2876",
-   "retrievedAt": "2026-12-02T23:18:40.218Z",
-   "description": "Includes two Cheese Quesadillas, two Bean Burritos, two Spicy Potato Soft Tacos, and two orders of Chips & Nacho Cheese sauce.Set max quantities to add item to ",
+   "retrievedAt": "2026-12-15T17:09:08.671Z",
+   "description": "Includes two Cheese Quesadillas, two Bean Burritos, two Spicy Potato Soft Tacos, and two orders of Chips & Nacho Cheese sauce.Set max quantities to add item to cart.<br/> <p><img src=\"\"https://www.tacobell.com/images/vegetarian_icon_2.png\"\" alt=\"\"\"\" />American Vegetarian Association certified Vegetarian food items, are lacto-ovo, allowing consumption of dairy and eggs but not animal byproducts. We may use the same frying oil to prepare menu items that could contain meat. Vegetarian and meat ingredients are handled in common, and cross contact may occur, which may not be acceptable to certain types of vegetarian diets. Neither Taco Bell®, our employees, nor our franchisees, nor the AVA assume any responsibility for such cross contact.",
    "slots": [
     {
      "count": 2,
@@ -448,7 +436,7 @@
    "productType": "PartyPack",
    "calories": "170-490",
    "accurateCalories": "166.0957-490.8043",
-   "retrievedAt": "2026-12-02T23:18:42.027Z",
+   "retrievedAt": "2026-12-15T17:09:10.466Z",
    "description": "",
    "slots": [
     {
@@ -510,7 +498,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-02T23:18:43.772Z",
+   "retrievedAt": "2026-12-15T17:09:12.021Z",
    "description": "",
    "slots": [
     {
@@ -541,7 +529,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-02T23:18:44.973Z",
+   "retrievedAt": "2026-12-15T17:09:13.384Z",
    "description": "",
    "slots": [
     {
@@ -572,7 +560,7 @@
    "productType": "PartyPack",
    "calories": "180",
    "accurateCalories": "183.0992",
-   "retrievedAt": "2026-12-02T23:18:46.339Z",
+   "retrievedAt": "2026-12-15T17:09:15.088Z",
    "description": "",
    "slots": [
     {
@@ -603,7 +591,7 @@
    "productType": "PartyPack",
    "calories": "200",
    "accurateCalories": "203.9197",
-   "retrievedAt": "2026-12-02T23:18:47.455Z",
+   "retrievedAt": "2026-12-15T17:09:16.473Z",
    "description": "",
    "slots": [
     {
@@ -630,7 +618,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-02T23:18:48.759Z",
+   "retrievedAt": "2026-12-15T17:09:18.089Z",
    "description": "",
    "slots": [
     {
@@ -676,7 +664,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-02T23:18:50.462Z",
+   "retrievedAt": "2026-12-15T17:09:20.236Z",
    "description": "",
    "slots": [
     {

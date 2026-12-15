@@ -12,7 +12,7 @@
 /food/snacks-sweets: 30 cards
 ! /food/sweets-and-snacks: no product list
 /food/quesadillas: 6 cards
-/food/drinks: 38 cards
+/food/drinks: 37 cards
 /food/nachos: 4 cards
 /food/party-packs: 14 cards
 /food/vegetarian: 19 cards
@@ -134,7 +134,6 @@ saved nutrition-browser-rows.json
 1147Main MTN DEW® Zero: 0 groups
 1027Main MTN DEW® Baja Blast®: 0 groups
 1110Main MTN DEW® Baja Blast™ Zero Sugar: 0 groups
-1017Main Dr Pepper®: 0 groups
 1062Main Mug® Root Beer: 0 groups
 1153Main Starry®: 0 groups
 1099Main G2 Gatorade® Fruit Punch: 0 groups
@@ -178,6 +177,21 @@ saved nutrition-browser-rows.json
 32031 Breakfast Crunchwrap Combo: 3 groups
 30017 Hash Brown: 0 groups, label
 2633 Breakfast Salsa: 0 groups, label
+part 28184 Large Seasoned Fries: label
+part 2784 Nacho-Cheese Sauce: label
+part 28068 Seasoned Fries: label
+part 23930 Birria Dipping Quesadilla: no label
+part 5302 Savory Beef Broth: no label
+part 2801 Red Sauce: no label
+part 25507 Chips: label
+part 25508 Supreme Dip: label
+part 29157 Cantina Chicken Rolled Quesadilla: label
+part 2743 Reduced Fat Sour Cream: no label
+part 29102 Cantina Chicken Burrito: label
+part 29100 Cantina Chicken Soft Taco: label
+part 29101 Cantina Chicken Crispy Taco: label
+part 29104 Cantina Chicken Bowl: label
+part 22852 Chalupa Supreme - Chicken: label
 saved item-options.json
 saved combo-groups.json
 saved item-pages.json
@@ -187,5 +201,25 @@ version 22851 Chalupa Supreme - Steak: Steak
 version 22852 Chalupa Supreme - Chicken: Chicken
 version 30072 Breakfast Crunchwrap - Steak: Steak
 saved protein-versions.json
-! calculator: raw saved only (compaction not written yet)
+saved nutrition-calculator.json
 done
+23930 Birria Dipping Quesadilla (in /food/deals-and-combos/birria-dipping-quesadilla-1): 7 options
+2801 Red Sauce (in /food/deals-and-combos/birria-dipping-quesadilla-red): 0 options
+29100 Cantina Chicken Soft Taco (in /food/deals-and-combos/cantina-chicken-soft-taco): 34 options
+29101 Cantina Chicken Crispy Taco (in /food/deals-and-combos/cantina-chicken-crispy-taco): 35 options
+29102 Cantina Chicken Burrito (in /food/deals-and-combos/cantina-chicken-burrito): 35 options
+29104 Cantina Chicken Bowl (in /food/deals-and-combos/cantina-chicken-bowl): 35 options
+5302 Savory Beef Broth (in /food/deals-and-combos/birria-dipping-quesadilla-1): 0 options
+25507 Chips (in /food/deals-and-combos/chips-and-nacho-supreme-dip): 0 options
+25508 Supreme Dip (in /food/deals-and-combos/chips-and-nacho-supreme-dip): 11 options
+28068 Seasoned Fries (in /food/deals-and-combos/nacho-fries): 0 options
+2784 Nacho-Cheese Sauce (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+2797 Spicy Ranch (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+5201 Creamy Chipotle Sauce (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+2896 Avocado Ranch Sauce (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+5207 Creamy Jalapeño Sauce (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+28184 Large Seasoned Fries (in /food/deals-and-combos/large-nacho-fries): 0 options
+29157 Cantina Chicken Rolled Quesadilla (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 34 options
+2743 Reduced Fat Sour Cream (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+2773 Guacamole (in /food/deals-and-combos/cantina-chicken-rolled-quesadilla): 0 options
+saved 19 component products
