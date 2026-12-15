@@ -16,8 +16,8 @@ test("generated Chipotle presentation adapter passes its integrity checks", () =
   const result = validateChipotleGeneratedPresentation();
   assert.deepEqual(result.errors, []);
   assert.deepEqual(result.unplacedBrowseableItemIds, []);
-  assert.equal(result.browseableItemIds.length, 66);
-  assert.equal(result.officialImageRecordIds.length, 148);
+  assert.equal(result.browseableItemIds.length, 63);
+  assert.equal(result.officialImageRecordIds.length, 143);
   assert.deepEqual(
     result.fallbackImageRecordIds.sort(),
     ["chipotle-cmg-6110", "chipotle-cmg-6111", "chipotle-cmg-6112"],
@@ -41,7 +41,7 @@ test("legacy navigation labels resolve only to generated records or browse group
     ],
   );
   assert.equal(chipotlePresentationGroupForGeneratedId("chipotle-bowl"), "bowl");
-  assert.equal(chipotlePresentationGroupForGeneratedId("chipotle-cmg-1141"), "high-protein-menu");
+  assert.equal(chipotlePresentationGroupForGeneratedId("chipotle-cmg-1125"), "high-protein-menu");
   assert.equal(chipotlePresentationGroupForGeneratedId("chipotle-cmg-2810"), "drinks");
 });
 
@@ -63,7 +63,7 @@ test("presentation families keep every generated record and variant identity int
   }
   assert.equal(
     CHIPOTLE_PRESENTATION_CARDS.filter((card) => card.members.length > 1).length,
-    40,
+    39,
   );
   assert.equal(
     CHIPOTLE_PRESENTATION_CARDS.filter((card) => card.id.startsWith("fountain-")).length,

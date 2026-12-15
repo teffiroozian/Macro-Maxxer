@@ -34,7 +34,7 @@
               "chipotle-protein-veggie",
               "chipotle-protein-beef-barbacoa",
               "chipotle-protein-sofritas",
-              "chipotle-protein-pollo-asado"
+              "chipotle-protein-smoked-brisket"
             ],
             "allowNone": false
           },
@@ -57,11 +57,10 @@
               "chipotle-cmg-5252",
               "chipotle-cmg-1029",
               "chipotle-cmg-5201",
-              "chipotle-cmg-5351",
-              "chipotle-cmg-5101",
               "chipotle-cmg-5202",
-              "chipotle-cmg-5412",
-              "chipotle-cmg-1001"
+              "chipotle-cmg-1001",
+              "chipotle-cmg-5351",
+              "chipotle-cmg-5101"
             ],
             "allowNone": false
           },
@@ -88,7 +87,7 @@
             "CMG-6",
             "CMG-4",
             "CMG-5",
-            "CMG-11"
+            "CMG-10"
           ],
           "itemType": "Burrito",
           "itemCategory": "Entree",
@@ -134,7 +133,7 @@
               "chipotle-protein-veggie",
               "chipotle-protein-beef-barbacoa",
               "chipotle-protein-sofritas",
-              "chipotle-protein-pollo-asado"
+              "chipotle-protein-smoked-brisket"
             ],
             "allowNone": false
           },
@@ -157,11 +156,10 @@
               "chipotle-cmg-5252",
               "chipotle-cmg-1029",
               "chipotle-cmg-5201",
-              "chipotle-cmg-5351",
-              "chipotle-cmg-5101",
               "chipotle-cmg-5202",
-              "chipotle-cmg-5412",
-              "chipotle-cmg-1001"
+              "chipotle-cmg-1001",
+              "chipotle-cmg-5351",
+              "chipotle-cmg-5101"
             ],
             "allowNone": false
           },
@@ -188,7 +186,7 @@
             "CMG-106",
             "CMG-104",
             "CMG-105",
-            "CMG-113"
+            "CMG-112"
           ],
           "itemType": "Bowl",
           "itemCategory": "Entree",
@@ -233,7 +231,7 @@
               "chipotle-protein-veggie",
               "chipotle-protein-beef-barbacoa",
               "chipotle-protein-sofritas",
-              "chipotle-protein-pollo-asado"
+              "chipotle-protein-smoked-brisket"
             ],
             "allowNone": false
           },
@@ -257,10 +255,9 @@
               "chipotle-cmg-5252",
               "chipotle-cmg-1029",
               "chipotle-cmg-5201",
-              "chipotle-cmg-5101",
               "chipotle-cmg-5202",
-              "chipotle-cmg-5412",
-              "chipotle-cmg-1001"
+              "chipotle-cmg-1001",
+              "chipotle-cmg-5101"
             ],
             "allowNone": false
           },
@@ -287,7 +284,7 @@
             "CMG-303",
             "CMG-301",
             "CMG-304",
-            "CMG-311"
+            "CMG-310"
           ],
           "itemType": "Salad",
           "itemCategory": "Entree",
@@ -332,7 +329,7 @@
               "chipotle-protein-veggie",
               "chipotle-protein-beef-barbacoa",
               "chipotle-protein-sofritas",
-              "chipotle-protein-pollo-asado"
+              "chipotle-protein-smoked-brisket"
             ],
             "allowNone": true
           },
@@ -366,7 +363,6 @@
             "id": "quesadilla-addons",
             "ingredients": [
               "chipotle-cmg-4134",
-              "chipotle-cmg-5414",
               "chipotle-cmg-1001"
             ],
             "allowNone": true
@@ -385,7 +381,7 @@
             "CMG-401",
             "CMG-407",
             "CMG-402",
-            "CMG-412"
+            "CMG-410"
           ],
           "itemType": "Quesadilla",
           "itemCategory": "Entree",
@@ -406,14 +402,14 @@
       ],
       "servingType": "entree",
       "nutrition": {
-        "calories": 143,
+        "calories": 140,
         "protein": 12.7,
         "carbs": 13,
-        "totalFat": 5.3,
+        "totalFat": 4.8,
         "satFat": 1,
         "transFat": 0,
         "sodium": 263.3,
-        "fiber": 0,
+        "fiber": 0.5,
         "sugars": 0
       },
       "ingredients": [
@@ -431,7 +427,7 @@
               "chipotle-protein-veggie-taco",
               "chipotle-protein-beef-barbacoa-taco",
               "chipotle-protein-sofritas-taco",
-              "chipotle-protein-pollo-asado-taco"
+              "chipotle-protein-smoked-brisket-taco"
             ],
             "allowNone": false
           },
@@ -455,9 +451,9 @@
               "chipotle-cmg-5251",
               "chipotle-cmg-5252",
               "chipotle-cmg-5201",
+              "chipotle-cmg-5202",
               "chipotle-cmg-5351",
               "chipotle-cmg-5101",
-              "chipotle-cmg-5202",
               "chipotle-cmg-5001",
               "chipotle-cmg-5002"
             ],
@@ -467,7 +463,6 @@
             "name": "Addons",
             "id": "tacos-addons",
             "ingredients": [
-              "chipotle-cmg-5414",
               "chipotle-cmg-1034",
               "chipotle-cmg-1207"
             ],
@@ -481,13 +476,13 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-1202",
-            "CMG-1204",
-            "CMG-1201",
-            "CMG-1203",
-            "CMG-1206",
             "CMG-1205",
-            "CMG-1212"
+            "CMG-1206",
+            "CMG-1203",
+            "CMG-1201",
+            "CMG-1204",
+            "CMG-1202",
+            "CMG-1211"
           ],
           "itemType": "Tacos",
           "itemCategory": "Entree",
@@ -533,7 +528,7 @@
               "chipotle-protein-veggie-tacos-3",
               "chipotle-protein-beef-barbacoa-tacos-3",
               "chipotle-protein-sofritas-tacos-3",
-              "chipotle-protein-pollo-asado-tacos-3"
+              "chipotle-protein-smoked-brisket-tacos-3"
             ],
             "allowNone": false
           },
@@ -557,9 +552,9 @@
               "chipotle-cmg-5251",
               "chipotle-cmg-5252",
               "chipotle-cmg-5201",
+              "chipotle-cmg-5202",
               "chipotle-cmg-5351",
               "chipotle-cmg-5101",
-              "chipotle-cmg-5202",
               "chipotle-cmg-5001",
               "chipotle-cmg-5002"
             ],
@@ -570,7 +565,6 @@
             "id": "tacos-addons",
             "ingredients": [
               "chipotle-cmg-1029",
-              "chipotle-cmg-5414",
               "chipotle-cmg-1001"
             ],
             "allowNone": true
@@ -589,7 +583,7 @@
             "CMG-206",
             "CMG-204",
             "CMG-205",
-            "CMG-211"
+            "CMG-210"
           ],
           "itemType": "Tacos",
           "itemCategory": "Entree",
@@ -634,20 +628,11 @@
               "chipotle-protein-carnitas-kids-byo",
               "chipotle-protein-beef-barbacoa-kids-byo",
               "chipotle-protein-sofritas-kids-byo",
-              "chipotle-protein-pollo-asado-kids-byo",
+              "chipotle-protein-smoked-brisket-kids-byo",
               "chipotle-protein-guacamole-kids-byo",
               "chipotle-protein-queso-blanco-kids-byo"
             ],
             "allowNone": false
-          },
-          {
-            "name": "Kids Side",
-            "id": "kidsbyo-kids-side",
-            "ingredients": [
-              "chipotle-cmg-1402",
-              "chipotle-cmg-1401"
-            ],
-            "allowNone": true
           },
           {
             "name": "Toppings",
@@ -661,10 +646,10 @@
               "chipotle-cmg-5001",
               "chipotle-cmg-5201",
               "chipotle-cmg-5052",
-              "chipotle-cmg-5351",
-              "chipotle-cmg-5101",
               "chipotle-cmg-5002",
-              "chipotle-cmg-5202"
+              "chipotle-cmg-5202",
+              "chipotle-cmg-5351",
+              "chipotle-cmg-5101"
             ],
             "allowNone": true
           },
@@ -678,12 +663,21 @@
             "allowNone": false
           },
           {
+            "name": "Kids Side",
+            "id": "kidsbyo-kids-side",
+            "ingredients": [
+              "chipotle-cmg-1402",
+              "chipotle-cmg-1401"
+            ],
+            "allowNone": true
+          },
+          {
             "name": "Kids Drink",
             "id": "kidsbyo-kids-drink",
             "ingredients": [
-              "chipotle-cmg-5553",
               "chipotle-cmg-5552",
               "chipotle-cmg-5551",
+              "chipotle-cmg-5553",
               "chipotle-cmg-5554"
             ],
             "allowNone": true
@@ -696,13 +690,13 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-3007",
             "CMG-3002",
             "CMG-3003",
             "CMG-3004",
             "CMG-3005",
             "CMG-3006",
-            "CMG-3013",
+            "CMG-3007",
+            "CMG-3012",
             "CMG-3011"
           ],
           "itemType": "KidsBYO",
@@ -747,17 +741,8 @@
               "chipotle-protein-carnitas-kids-quesadilla",
               "chipotle-protein-beef-barbacoa-kids-quesadilla",
               "chipotle-protein-sofritas-kids-quesadilla",
-              "chipotle-protein-pollo-asado-kids-quesadilla",
+              "chipotle-protein-smoked-brisket-kids-quesadilla",
               "chipotle-protein-guacamole-kids-quesadilla"
-            ],
-            "allowNone": true
-          },
-          {
-            "name": "Kids Side",
-            "id": "kidsquesadilla-kids-side",
-            "ingredients": [
-              "chipotle-cmg-1402",
-              "chipotle-cmg-1401"
             ],
             "allowNone": true
           },
@@ -788,12 +773,21 @@
             "allowNone": true
           },
           {
+            "name": "Kids Side",
+            "id": "kidsquesadilla-kids-side",
+            "ingredients": [
+              "chipotle-cmg-1402",
+              "chipotle-cmg-1401"
+            ],
+            "allowNone": true
+          },
+          {
             "name": "Kids Drink",
             "id": "kidsquesadilla-kids-drink",
             "ingredients": [
-              "chipotle-cmg-5553",
               "chipotle-cmg-5552",
               "chipotle-cmg-5551",
+              "chipotle-cmg-5553",
               "chipotle-cmg-5554"
             ],
             "allowNone": true
@@ -812,7 +806,7 @@
             "CMG-3104",
             "CMG-3105",
             "CMG-3106",
-            "CMG-3111",
+            "CMG-3110",
             "CMG-3107"
           ],
           "itemType": "KidsQuesadilla",
@@ -826,23 +820,24 @@
       }
     },
     {
-      "id": "chipotle-cmg-1007",
-      "name": "Chips & Tomatillo-Red Chili Salsa",
+      "id": "chipotle-cmg-1002",
+      "name": "Chips",
       "image": "none",
       "categories": [
         "Sides"
       ],
       "servingType": "side",
       "nutrition": {
-        "calories": 570,
+        "calories": 540,
         "protein": 7,
-        "carbs": 77,
+        "carbs": 73,
         "totalFat": 25,
         "satFat": 3.5,
         "transFat": 0,
-        "sodium": 890,
-        "fiber": 8,
-        "sugars": 1
+        "sodium": 390,
+        "fiber": 7,
+        "sugars": 1,
+        "cholesterol": 0
       },
       "defaultOrder": 0,
       "source": {
@@ -850,20 +845,153 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-1007"
+            "CMG-1002"
           ],
-          "itemType": "ChipsSalsa",
+          "itemType": "Chips",
           "itemCategory": "Side",
           "role": "standalone_product"
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-1007",
+          "liveItemId": "CMG-1002",
+          "livePortion": "4oz",
+          "liveValidation": "accepted",
+          "pdfName": "Chips (regular)",
+          "pdfSection": "adult",
+          "metadataCalories": 540,
+          "metadataPortion": "4oz",
+          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-1016",
+      "name": "Large Chips",
+      "image": "none",
+      "categories": [
+        "Sides"
+      ],
+      "servingType": "side",
+      "nutrition": {
+        "calories": 810,
+        "protein": 11,
+        "carbs": 110,
+        "totalFat": 38,
+        "satFat": 5,
+        "transFat": 0,
+        "sodium": 590,
+        "fiber": 11,
+        "sugars": 2,
+        "cholesterol": 0
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-1016"
+          ],
+          "itemType": "Chips",
+          "itemCategory": "Side",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-1016",
+          "livePortion": "6oz",
+          "liveValidation": "accepted",
+          "pdfName": "Chips (large)",
+          "pdfSection": "adult",
+          "metadataCalories": 810,
+          "metadataPortion": "6oz",
+          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-5362",
+      "name": "Chili Lime Chips",
+      "image": "none",
+      "categories": [
+        "Sides"
+      ],
+      "servingType": "side",
+      "nutrition": {
+        "calories": 550,
+        "protein": 9,
+        "carbs": 68,
+        "totalFat": 27,
+        "satFat": 3.5,
+        "transFat": 0,
+        "sodium": 780,
+        "fiber": 7,
+        "sugars": 3
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-5362"
+          ],
+          "itemType": "Chips",
+          "itemCategory": "Side",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-5362",
+          "livePortion": "4oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 550,
+          "metadataPortion": "4oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-5363",
+      "name": "Large Chili Lime Chips",
+      "image": "none",
+      "categories": [
+        "Sides"
+      ],
+      "servingType": "side",
+      "nutrition": {
+        "calories": 790,
+        "protein": 11,
+        "carbs": 107,
+        "totalFat": 36,
+        "satFat": 5,
+        "transFat": 0,
+        "sodium": 1180,
+        "fiber": 2,
+        "sugars": 5
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-5363"
+          ],
+          "itemType": "Chips",
+          "itemCategory": "Side",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-5363",
           "livePortion": "6oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 570,
+          "metadataCalories": 790,
           "metadataPortion": "6oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
@@ -914,6 +1042,50 @@
       }
     },
     {
+      "id": "chipotle-cmg-1007",
+      "name": "Chips & Tomatillo-Red Chili Salsa",
+      "image": "none",
+      "categories": [
+        "Sides"
+      ],
+      "servingType": "side",
+      "nutrition": {
+        "calories": 570,
+        "protein": 7,
+        "carbs": 77,
+        "totalFat": 25,
+        "satFat": 3.5,
+        "transFat": 0,
+        "sodium": 890,
+        "fiber": 8,
+        "sugars": 1
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-1007"
+          ],
+          "itemType": "ChipsSalsa",
+          "itemCategory": "Side",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-1007",
+          "livePortion": "6oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 570,
+          "metadataPortion": "6oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
       "id": "chipotle-cmg-1008",
       "name": "Chips & Roasted Chili-Corn Salsa",
       "image": "none",
@@ -952,6 +1124,50 @@
           "pdfName": null,
           "pdfSection": null,
           "metadataCalories": 620,
+          "metadataPortion": "7.5oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-1005",
+      "name": "Chips & Fresh Tomato Salsa",
+      "image": "none",
+      "categories": [
+        "Sides"
+      ],
+      "servingType": "side",
+      "nutrition": {
+        "calories": 565,
+        "protein": 7,
+        "carbs": 74,
+        "totalFat": 25,
+        "satFat": 3.5,
+        "transFat": 0,
+        "sodium": 940,
+        "fiber": 8,
+        "sugars": 2
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-1005"
+          ],
+          "itemType": "ChipsSalsa",
+          "itemCategory": "Side",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-1005",
+          "livePortion": "7.5oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 565,
           "metadataPortion": "7.5oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
@@ -1118,228 +1334,6 @@
           "liveValidation": "rejected",
           "metadataCalories": 590,
           "note": "Approved chips-and-dip composition: rejected the combination row's zeroed macro panel and summed Chili Lime Chips (CMG-5362) + Large Fresh Tomato Salsa (CMG-5398). A published combination calorie value is preserved only when it is within 10 calories of the component sum."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-1005",
-      "name": "Chips & Fresh Tomato Salsa",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 565,
-        "protein": 7,
-        "carbs": 74,
-        "totalFat": 25,
-        "satFat": 3.5,
-        "transFat": 0,
-        "sodium": 940,
-        "fiber": 8,
-        "sugars": 2
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-1005"
-          ],
-          "itemType": "ChipsSalsa",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-1005",
-          "livePortion": "7.5oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 565,
-          "metadataPortion": "7.5oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-1002",
-      "name": "Chips",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 540,
-        "protein": 7,
-        "carbs": 73,
-        "totalFat": 25,
-        "satFat": 3.5,
-        "transFat": 0,
-        "sodium": 390,
-        "fiber": 7,
-        "sugars": 1,
-        "cholesterol": 0
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-1002"
-          ],
-          "itemType": "Chips",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-1002",
-          "livePortion": "4oz",
-          "liveValidation": "accepted",
-          "pdfName": "Chips (regular)",
-          "pdfSection": "adult",
-          "metadataCalories": 540,
-          "metadataPortion": "4oz",
-          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-1016",
-      "name": "Large Chips",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 810,
-        "protein": 11,
-        "carbs": 110,
-        "totalFat": 38,
-        "satFat": 5,
-        "transFat": 0,
-        "sodium": 590,
-        "fiber": 11,
-        "sugars": 2,
-        "cholesterol": 0
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-1016"
-          ],
-          "itemType": "Chips",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-1016",
-          "livePortion": "6oz",
-          "liveValidation": "accepted",
-          "pdfName": "Chips (large)",
-          "pdfSection": "adult",
-          "metadataCalories": 810,
-          "metadataPortion": "6oz",
-          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5363",
-      "name": "Large Chili Lime Chips",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 790,
-        "protein": 11,
-        "carbs": 107,
-        "totalFat": 36,
-        "satFat": 5,
-        "transFat": 0,
-        "sodium": 1180,
-        "fiber": 2,
-        "sugars": 5
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5363"
-          ],
-          "itemType": "Chips",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5363",
-          "livePortion": "6oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 790,
-          "metadataPortion": "6oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5362",
-      "name": "Chili Lime Chips",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 550,
-        "protein": 9,
-        "carbs": 68,
-        "totalFat": 27,
-        "satFat": 3.5,
-        "transFat": 0,
-        "sodium": 780,
-        "fiber": 7,
-        "sugars": 3
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5362"
-          ],
-          "itemType": "Chips",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5362",
-          "livePortion": "4oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 550,
-          "metadataPortion": "4oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
     },
@@ -1698,137 +1692,6 @@
           "metadataCalories": 120,
           "metadataPortion": "6oz",
           "note": "Approved large-salsa rule: scaled trusted Roasted Chili-Corn Salsa (CMG-5202) nutrition from its published 4oz reference portion to 6oz. Preserved Chipotle's explicit live calorie value; the large row's zeroed macro panel was rejected. Fresh Tomato and Roasted Chili-Corn use the official PDF's 4oz reference portion because the live 3.5oz label is a documented portion-label quirk. Canonicalized equivalent source identities CMG-1048, CMG-5399; CMG-5399 was selected as the nutrition identity because it has the best non-placeholder live portion/panel. All source IDs remain in menu provenance."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5416",
-      "name": "Large Side of Cilantro Lime Sauce",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 320,
-        "protein": 8,
-        "carbs": 12,
-        "totalFat": 24,
-        "satFat": 18,
-        "transFat": 0,
-        "sodium": 1200,
-        "fiber": 4,
-        "sugars": 8
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5416",
-            "CMG-5415"
-          ],
-          "itemType": "CilantroLime",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5416",
-          "livePortion": "8oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 320,
-          "metadataPortion": "8oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists. Canonicalized equivalent source identities CMG-5416, CMG-5415; CMG-5416 was selected as the nutrition identity because it has the best non-placeholder live portion/panel. All source IDs remain in menu provenance."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5413",
-      "name": "Side of Cilantro Lime Sauce",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 160,
-        "protein": 4,
-        "carbs": 6,
-        "totalFat": 12,
-        "satFat": 9,
-        "transFat": 0,
-        "sodium": 600,
-        "fiber": 2,
-        "sugars": 4
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5413"
-          ],
-          "itemType": "CilantroLime",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "approved_equivalent_official_record",
-          "liveItemId": "CMG-5413",
-          "livePortion": "4oz",
-          "liveValidation": "rejected",
-          "metadataCalories": 160,
-          "metadataPortion": "4oz",
-          "note": "Approved record-specific resolution from import-decisions.md §9: CMG-5413 remains the ordering/source identity, but its internally inconsistent repeated 2oz macro panel is rejected. Nutrition comes from equivalent sane official 4oz/160cal Cilantro Lime Sauce record CMG-5414; no values are inferred from CMG-5413's broken macros."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-1141",
-      "name": "Side of Pollo Asado",
-      "image": "none",
-      "categories": [
-        "Sides"
-      ],
-      "servingType": "side",
-      "nutrition": {
-        "calories": 220,
-        "protein": 37,
-        "carbs": 4,
-        "totalFat": 8,
-        "satFat": 3.5,
-        "transFat": 0,
-        "sodium": 440,
-        "fiber": 0,
-        "sugars": 2
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-1141"
-          ],
-          "itemType": "SidePolloAsado",
-          "itemCategory": "Side",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-1141",
-          "livePortion": "5oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 220,
-          "metadataPortion": "5oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
     },
@@ -4183,23 +4046,23 @@
       }
     },
     {
-      "id": "chipotle-cmg-2878",
-      "name": "Open Water Still",
+      "id": "chipotle-cmg-2838",
+      "name": "Tractor Organic Lemonade",
       "image": "none",
       "categories": [
         "Beverages"
       ],
       "servingType": "drink",
       "nutrition": {
-        "calories": 0,
+        "calories": 140,
         "protein": 0,
-        "carbs": 0,
+        "carbs": 36,
         "totalFat": 0,
         "satFat": 0,
         "transFat": 0,
         "sodium": 0,
         "fiber": 0,
-        "sugars": 0
+        "sugars": 33
       },
       "defaultOrder": 0,
       "source": {
@@ -4207,65 +4070,21 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-2878"
+            "CMG-2838"
           ],
-          "itemType": "OpenWater",
+          "itemType": "Tractor RTD",
           "itemCategory": "Drink",
           "role": "standalone_product"
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-2878",
-          "livePortion": "16oz",
+          "liveItemId": "CMG-2838",
+          "livePortion": "12fl oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 0,
-          "metadataPortion": "16oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-2849",
-      "name": "Coke Zero",
-      "image": "none",
-      "categories": [
-        "Beverages"
-      ],
-      "servingType": "drink",
-      "nutrition": {
-        "calories": 0,
-        "protein": 0,
-        "carbs": 0,
-        "totalFat": 0,
-        "satFat": 0,
-        "transFat": 0,
-        "sodium": 70,
-        "fiber": 0,
-        "sugars": 0
-      },
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-2849"
-          ],
-          "itemType": "Coke",
-          "itemCategory": "Drink",
-          "role": "standalone_product"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-2849",
-          "livePortion": "20oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 0,
-          "metadataPortion": "20oz",
+          "metadataCalories": 140,
+          "metadataPortion": "12fl oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
@@ -4315,23 +4134,23 @@
       }
     },
     {
-      "id": "chipotle-cmg-2838",
-      "name": "Tractor Organic Lemonade",
+      "id": "chipotle-cmg-2849",
+      "name": "Coke Zero",
       "image": "none",
       "categories": [
         "Beverages"
       ],
       "servingType": "drink",
       "nutrition": {
-        "calories": 140,
+        "calories": 0,
         "protein": 0,
-        "carbs": 36,
+        "carbs": 0,
         "totalFat": 0,
         "satFat": 0,
         "transFat": 0,
-        "sodium": 0,
+        "sodium": 70,
         "fiber": 0,
-        "sugars": 33
+        "sugars": 0
       },
       "defaultOrder": 0,
       "source": {
@@ -4339,21 +4158,65 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-2838"
+            "CMG-2849"
           ],
-          "itemType": "Tractor RTD",
+          "itemType": "Coke",
           "itemCategory": "Drink",
           "role": "standalone_product"
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-2838",
-          "livePortion": "12fl oz",
+          "liveItemId": "CMG-2849",
+          "livePortion": "20oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 140,
-          "metadataPortion": "12fl oz",
+          "metadataCalories": 0,
+          "metadataPortion": "20oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-2878",
+      "name": "Open Water Still",
+      "image": "none",
+      "categories": [
+        "Beverages"
+      ],
+      "servingType": "drink",
+      "nutrition": {
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "totalFat": 0,
+        "satFat": 0,
+        "transFat": 0,
+        "sodium": 0,
+        "fiber": 0,
+        "sugars": 0
+      },
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-2878"
+          ],
+          "itemType": "OpenWater",
+          "itemCategory": "Drink",
+          "role": "standalone_product"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-2878",
+          "livePortion": "16oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 0,
+          "metadataPortion": "16oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
@@ -5110,33 +4973,30 @@
       }
     },
     {
-      "id": "chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c",
-      "name": "Josh Hart's High Protein Burrito",
+      "id": "chipotle-meal-d9579e15-3a89-450d-8fd1-f30bd5d95970",
+      "name": "Smoked Brisket Burrito Bowl",
       "image": "none",
       "categories": [
         "Preconfigured Meals"
       ],
       "servingType": "combo",
       "nutrition": {
-        "calories": 1345,
-        "protein": 95,
-        "carbs": 135,
-        "totalFat": 47,
-        "satFat": 19,
-        "cholesterol": 320,
-        "sodium": 2880,
-        "fiber": 15,
+        "calories": 830,
+        "protein": 41,
+        "carbs": 74,
+        "totalFat": 40.5,
+        "satFat": 16.5,
+        "transFat": 0,
+        "sodium": 1290,
+        "fiber": 9,
         "sugars": 9
       },
       "ingredients": [
-        "chipotle-protein-chicken:extra",
-        "chipotle-cmg-4026-burrito-base",
+        "chipotle-protein-smoked-brisket",
+        "chipotle-cmg-5001",
         "chipotle-cmg-5051",
-        "chipotle-cmg-5201",
-        "chipotle-cmg-5202",
-        "chipotle-cmg-5251",
-        "chipotle-cmg-5252",
-        "chipotle-cmg-5001"
+        "chipotle-cmg-5101",
+        "chipotle-cmg-5252"
       ],
       "defaultOrder": 0,
       "source": {
@@ -5144,49 +5004,136 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "653abfb2-3b20-4b17-8638-d6a20b2c340c",
-            "ec59f2f3-0c3f-4082-82af-ca58727f3e9f"
+            "d9579e15-3a89-450d-8fd1-f30bd5d95970"
           ],
-          "itemType": "HighProtein",
+          "itemType": "Influencer",
+          "itemCategory": "OnlineMeal",
+          "role": "preconfigured_meal",
+          "buildBaseItemId": "chipotle-bowl"
+        },
+        "nutrition": {
+          "method": "composed_from_components",
+          "note": "Resolved base entree CMG-112 into generated build chipotle-bowl and composed its 5 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"830\") is preserved as provenance only, not used as the computed value."
+        }
+      }
+    },
+    {
+      "id": "chipotle-meal-d5523d1d-c25a-4992-874a-b33906b653e2",
+      "name": "Smoked Brisket Burrito",
+      "image": "none",
+      "categories": [
+        "Preconfigured Meals"
+      ],
+      "servingType": "combo",
+      "nutrition": {
+        "calories": 1215,
+        "protein": 45,
+        "carbs": 119,
+        "totalFat": 58.5,
+        "satFat": 24,
+        "sodium": 2440,
+        "fiber": 8,
+        "sugars": 12
+      },
+      "ingredients": [
+        "chipotle-protein-smoked-brisket",
+        "chipotle-cmg-4026-burrito-base",
+        "chipotle-cmg-5001",
+        "chipotle-cmg-5201",
+        "chipotle-cmg-5202",
+        "chipotle-cmg-5252",
+        "chipotle-cmg-5251"
+      ],
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "d5523d1d-c25a-4992-874a-b33906b653e2"
+          ],
+          "itemType": "Influencer",
           "itemCategory": "OnlineMeal",
           "role": "preconfigured_meal",
           "buildBaseItemId": "chipotle-burrito"
         },
         "nutrition": {
           "method": "composed_from_components",
-          "note": "2 online-meals.json records share this exact composition/price (mealIds: 653abfb2-3b20-4b17-8638-d6a20b2c340c, ec59f2f3-0c3f-4082-82af-ca58727f3e9f) tagged under different mealTypes; canonicalized to one generated record rather than importing duplicates."
+          "note": "Resolved base entree CMG-10 into generated build chipotle-burrito and composed its 7 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1220\") is preserved as provenance only, not used as the computed value."
         }
       }
     },
     {
-      "id": "chipotle-meal-3916248a-68fd-4c0f-87e9-38d794e50d7e",
-      "name": "Bardi Bowl with Chili Lime Chips",
+      "id": "chipotle-meal-048f1fa2-43fa-4650-93a7-fb6d2be19fdd",
+      "name": "Smoked Brisket Fajita Quesadilla",
       "image": "none",
       "categories": [
         "Preconfigured Meals"
       ],
       "servingType": "combo",
       "nutrition": {
-        "calories": 1550,
-        "protein": 60,
-        "carbs": 131,
-        "totalFat": 86,
-        "satFat": 28.5,
+        "calories": 1135,
+        "protein": 51,
+        "carbs": 83,
+        "totalFat": 61.5,
+        "satFat": 26.5,
         "transFat": 0,
-        "sodium": 3090,
-        "fiber": 15,
-        "sugars": 10
+        "sodium": 2650,
+        "fiber": 7,
+        "sugars": 11
+      },
+      "ingredients": [
+        "chipotle-protein-smoked-brisket",
+        "chipotle-cmg-4026",
+        "chipotle-cmg-5252",
+        "chipotle-cmg-5203",
+        "chipotle-cmg-5202",
+        "chipotle-cmg-5204"
+      ],
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "048f1fa2-43fa-4650-93a7-fb6d2be19fdd"
+          ],
+          "itemType": "Influencer",
+          "itemCategory": "OnlineMeal",
+          "role": "preconfigured_meal",
+          "buildBaseItemId": "chipotle-quesadilla"
+        },
+        "nutrition": {
+          "method": "composed_from_components",
+          "note": "Resolved base entree CMG-410 into generated build chipotle-quesadilla and composed its 6 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1140\") is preserved as provenance only, not used as the computed value."
+        }
+      }
+    },
+    {
+      "id": "chipotle-meal-c4202368-5696-4809-b4b9-79f18c3a83de",
+      "name": "Fan Favorite Chicken Bowl",
+      "image": "none",
+      "categories": [
+        "Preconfigured Meals"
+      ],
+      "servingType": "combo",
+      "nutrition": {
+        "calories": 545,
+        "protein": 44,
+        "carbs": 66,
+        "totalFat": 12.5,
+        "satFat": 3.5,
+        "transFat": 0,
+        "cholesterol": 125,
+        "sodium": 1420,
+        "fiber": 9,
+        "sugars": 3
       },
       "ingredients": [
         "chipotle-protein-chicken",
         "chipotle-cmg-5001",
-        "chipotle-cmg-5201",
-        "chipotle-cmg-5203",
-        "chipotle-cmg-5251",
-        "chipotle-cmg-5252",
-        "chipotle-cmg-1001",
-        "chipotle-cmg-1029",
-        "chipotle-cmg-5362"
+        "chipotle-cmg-5051",
+        "chipotle-cmg-5201"
       ],
       "defaultOrder": 0,
       "source": {
@@ -5194,7 +5141,7 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "3916248a-68fd-4c0f-87e9-38d794e50d7e"
+            "c4202368-5696-4809-b4b9-79f18c3a83de"
           ],
           "itemType": "Influencer",
           "itemCategory": "OnlineMeal",
@@ -5203,182 +5150,34 @@
         },
         "nutrition": {
           "method": "composed_from_components",
-          "note": "Resolved base entree CMG-101 into generated build chipotle-bowl and composed its 9 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1550\") is preserved as provenance only, not used as the computed value."
+          "note": "Resolved base entree CMG-101 into generated build chipotle-bowl and composed its 4 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"550\") is preserved as provenance only, not used as the computed value."
         }
       }
     },
     {
-      "id": "chipotle-meal-2b15ccfe-9059-4e25-9c84-67b5f46c18c9",
-      "name": "Mikal Bridges High Protein Bowl",
+      "id": "chipotle-meal-497c2d8b-403a-4d57-87af-35ebf13a95f7",
+      "name": "Fan Favorite Steak Salad",
       "image": "none",
       "categories": [
         "Preconfigured Meals"
       ],
       "servingType": "combo",
       "nutrition": {
-        "calories": 670,
-        "protein": 71,
-        "carbs": 61,
-        "totalFat": 19.5,
-        "satFat": 6.5,
-        "transFat": 0,
-        "cholesterol": 250,
-        "sodium": 1560,
-        "fiber": 5,
-        "sugars": 6
-      },
-      "ingredients": [
-        "chipotle-protein-chicken:extra",
-        "chipotle-cmg-5001",
-        "chipotle-cmg-5203",
-        "chipotle-cmg-5202",
-        "chipotle-cmg-5351"
-      ],
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "2b15ccfe-9059-4e25-9c84-67b5f46c18c9",
-            "f3038bca-5c62-4900-b33a-717650d03467"
-          ],
-          "itemType": "HighProtein",
-          "itemCategory": "OnlineMeal",
-          "role": "preconfigured_meal",
-          "buildBaseItemId": "chipotle-bowl"
-        },
-        "nutrition": {
-          "method": "composed_from_components",
-          "note": "2 online-meals.json records share this exact composition/price (mealIds: 2b15ccfe-9059-4e25-9c84-67b5f46c18c9, f3038bca-5c62-4900-b33a-717650d03467) tagged under different mealTypes; canonicalized to one generated record rather than importing duplicates."
-        }
-      }
-    },
-    {
-      "id": "chipotle-meal-02774ed8-f878-4dc2-b6cd-5e86977b4907",
-      "name": "The Salish Matter Meal",
-      "image": "none",
-      "categories": [
-        "Preconfigured Meals"
-      ],
-      "servingType": "combo",
-      "nutrition": {
-        "calories": 940,
-        "protein": 32,
-        "carbs": 121,
+        "calories": 555,
+        "protein": 31,
+        "carbs": 22,
         "totalFat": 36,
-        "satFat": 10,
-        "transFat": 0,
-        "sodium": 1415,
-        "fiber": 14.5,
-        "sugars": 24
+        "satFat": 11,
+        "sodium": 1555,
+        "fiber": 11,
+        "sugars": 4
       },
       "ingredients": [
-        "chipotle-protein-guacamole-kids-quesadilla",
-        "chipotle-cmg-5401",
+        "chipotle-protein-steak",
+        "chipotle-salad-supergreens-base",
+        "chipotle-cmg-5204",
+        "chipotle-cmg-5101",
         "chipotle-cmg-5252",
-        "chipotle-cmg-5001",
-        "chipotle-cmg-5051",
-        "chipotle-cmg-1401",
-        "chipotle-cmg-5553"
-      ],
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "02774ed8-f878-4dc2-b6cd-5e86977b4907"
-          ],
-          "itemType": "Influencer",
-          "itemCategory": "OnlineMeal",
-          "role": "preconfigured_meal",
-          "buildBaseItemId": "chipotle-kids-quesadilla"
-        },
-        "nutrition": {
-          "method": "composed_from_components",
-          "note": "Resolved base entree CMG-3107 into generated build chipotle-kids-quesadilla and composed its 7 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"880\") is preserved as provenance only, not used as the computed value."
-        }
-      }
-    },
-    {
-      "id": "chipotle-meal-f4929790-1d6c-4297-a5bd-acdc7f8b67c6",
-      "name": "Tara Davis-Woodhall High Protein Bowl",
-      "image": "none",
-      "categories": [
-        "Preconfigured Meals"
-      ],
-      "servingType": "combo",
-      "nutrition": {
-        "calories": 1057.5,
-        "protein": 81,
-        "carbs": 92,
-        "totalFat": 43,
-        "satFat": 10,
-        "transFat": 0,
-        "cholesterol": 250,
-        "sodium": 2655,
-        "fiber": 20.5,
-        "sugars": 6.5
-      },
-      "ingredients": [
-        "chipotle-protein-chicken:extra",
-        "chipotle-cmg-5052",
-        "chipotle-cmg-5204",
-        "chipotle-cmg-5201:light",
-        "chipotle-cmg-5202",
-        "chipotle-cmg-5351",
-        "chipotle-cmg-1001",
-        "chipotle-cmg-5001"
-      ],
-      "defaultOrder": 0,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "f4929790-1d6c-4297-a5bd-acdc7f8b67c6",
-            "8aebe083-fb22-4113-973c-cb22ca4f2c19"
-          ],
-          "itemType": "HighProtein",
-          "itemCategory": "OnlineMeal",
-          "role": "preconfigured_meal",
-          "buildBaseItemId": "chipotle-bowl"
-        },
-        "nutrition": {
-          "method": "composed_from_components",
-          "note": "2 online-meals.json records share this exact composition/price (mealIds: f4929790-1d6c-4297-a5bd-acdc7f8b67c6, 8aebe083-fb22-4113-973c-cb22ca4f2c19) tagged under different mealTypes; canonicalized to one generated record rather than importing duplicates."
-        }
-      }
-    },
-    {
-      "id": "chipotle-meal-e1d03f68-0189-499b-8c55-403b7058acdd",
-      "name": "Hunter Woodhall's High Protein Bowl",
-      "image": "none",
-      "categories": [
-        "Preconfigured Meals"
-      ],
-      "servingType": "combo",
-      "nutrition": {
-        "calories": 1017.5,
-        "protein": 79.5,
-        "carbs": 85,
-        "totalFat": 42.25,
-        "satFat": 10,
-        "transFat": 0,
-        "cholesterol": 250,
-        "sodium": 2490,
-        "fiber": 18,
-        "sugars": 5.5
-      },
-      "ingredients": [
-        "chipotle-protein-chicken:extra",
-        "chipotle-cmg-5001",
-        "chipotle-cmg-5051",
-        "chipotle-cmg-5204",
-        "chipotle-cmg-5201:light",
-        "chipotle-cmg-5202:light",
-        "chipotle-cmg-5351",
         "chipotle-cmg-1001"
       ],
       "defaultOrder": 0,
@@ -5387,17 +5186,65 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "e1d03f68-0189-499b-8c55-403b7058acdd",
-            "57a2be3f-63ee-49c0-9de2-3162ad80c22c"
+            "497c2d8b-403a-4d57-87af-35ebf13a95f7"
           ],
-          "itemType": "HighProtein",
+          "itemType": "Influencer",
           "itemCategory": "OnlineMeal",
           "role": "preconfigured_meal",
-          "buildBaseItemId": "chipotle-bowl"
+          "buildBaseItemId": "chipotle-salad"
         },
         "nutrition": {
           "method": "composed_from_components",
-          "note": "2 online-meals.json records share this exact composition/price (mealIds: e1d03f68-0189-499b-8c55-403b7058acdd, 57a2be3f-63ee-49c0-9de2-3162ad80c22c) tagged under different mealTypes; canonicalized to one generated record rather than importing duplicates."
+          "note": "Resolved base entree CMG-302 into generated build chipotle-salad and composed its 6 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"560\") is preserved as provenance only, not used as the computed value."
+        }
+      }
+    },
+    {
+      "id": "chipotle-meal-d14b1ade-2137-4580-8bc5-8992145c07d0",
+      "name": "Fan Favorite Veggie Burrito",
+      "image": "none",
+      "categories": [
+        "Preconfigured Meals"
+      ],
+      "servingType": "combo",
+      "nutrition": {
+        "calories": 1220,
+        "protein": 33,
+        "carbs": 143,
+        "totalFat": 55,
+        "satFat": 16.5,
+        "sodium": 2630,
+        "fiber": 23,
+        "sugars": 9
+      },
+      "ingredients": [
+        "chipotle-protein-veggie",
+        "chipotle-cmg-4026-burrito-base",
+        "chipotle-cmg-5001",
+        "chipotle-cmg-5052",
+        "chipotle-cmg-5252",
+        "chipotle-cmg-5351",
+        "chipotle-cmg-5202",
+        "chipotle-cmg-5201",
+        "chipotle-cmg-5251",
+        "chipotle-cmg-5301"
+      ],
+      "defaultOrder": 0,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "d14b1ade-2137-4580-8bc5-8992145c07d0"
+          ],
+          "itemType": "Influencer",
+          "itemCategory": "OnlineMeal",
+          "role": "preconfigured_meal",
+          "buildBaseItemId": "chipotle-burrito"
+        },
+        "nutrition": {
+          "method": "composed_from_components",
+          "note": "Resolved base entree CMG-6 into generated build chipotle-burrito and composed its 10 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1220\") is preserved as provenance only, not used as the computed value."
         }
       }
     },
@@ -5506,14 +5353,14 @@
       ],
       "servingType": "combo",
       "nutrition": {
-        "calories": 196.334,
+        "calories": 193.334,
         "protein": 15.033,
         "carbs": 16.666,
-        "totalFat": 7.967,
+        "totalFat": 7.467,
         "satFat": 2.667,
         "transFat": 0,
         "sodium": 559.966,
-        "fiber": 0.999,
+        "fiber": 1.499,
         "sugars": 1
       },
       "ingredients": [
@@ -5635,49 +5482,6 @@
     }
   ],
   "ingredients": [
-    {
-      "id": "chipotle-cmg-4026",
-      "name": "Double Wrap with Tortilla",
-      "categories": [
-        "Tortillas"
-      ],
-      "nutrition": {
-        "calories": 320,
-        "protein": 8,
-        "carbs": 50,
-        "totalFat": 9,
-        "satFat": 0.5,
-        "transFat": 0,
-        "sodium": 600,
-        "fiber": 3,
-        "sugars": 0
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 1,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-4026"
-          ],
-          "itemType": "Option",
-          "itemCategory": "Content",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-4026",
-          "livePortion": "1oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 320,
-          "metadataPortion": "1oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
     {
       "id": "chipotle-cmg-5051",
       "name": "Black Beans",
@@ -6031,6 +5835,94 @@
       }
     },
     {
+      "id": "chipotle-cmg-5202",
+      "name": "Roasted Chili-Corn Salsa",
+      "categories": [
+        "Salsas"
+      ],
+      "nutrition": {
+        "calories": 80,
+        "protein": 3,
+        "carbs": 16,
+        "totalFat": 1.5,
+        "satFat": 0,
+        "transFat": 0,
+        "sodium": 330,
+        "fiber": 3,
+        "sugars": 4,
+        "cholesterol": 0
+      },
+      "maxQuantity": 1,
+      "defaultOrder": 5,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-5202"
+          ],
+          "itemType": "Toppings",
+          "itemCategory": "Content",
+          "role": "selectable_component"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-5202",
+          "livePortion": "3.5oz",
+          "liveValidation": "accepted",
+          "pdfName": "Roasted Chili-Corn Salsa",
+          "pdfSection": "adult",
+          "metadataCalories": 80,
+          "metadataPortion": "3.5oz",
+          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
+        }
+      }
+    },
+    {
+      "id": "chipotle-cmg-1001",
+      "name": "Guacamole",
+      "categories": [
+        "Guacamole"
+      ],
+      "nutrition": {
+        "calories": 230,
+        "protein": 2,
+        "carbs": 8,
+        "totalFat": 22,
+        "satFat": 3.5,
+        "transFat": 0,
+        "sodium": 370,
+        "fiber": 6,
+        "sugars": 1,
+        "cholesterol": 0
+      },
+      "maxQuantity": 1,
+      "defaultOrder": 3,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-1001"
+          ],
+          "itemType": "Toppings",
+          "itemCategory": "Content",
+          "role": "selectable_component"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-1001",
+          "livePortion": "4oz",
+          "liveValidation": "accepted",
+          "pdfName": "Guacamole (topping/side)",
+          "pdfSection": "adult",
+          "metadataCalories": 230,
+          "metadataPortion": "4oz",
+          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
+        }
+      }
+    },
+    {
       "id": "chipotle-cmg-5351",
       "name": "Romaine Lettuce",
       "categories": [
@@ -6114,137 +6006,6 @@
           "pdfSection": "adult",
           "metadataCalories": 20,
           "metadataPortion": "2.5oz",
-          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5202",
-      "name": "Roasted Chili-Corn Salsa",
-      "categories": [
-        "Salsas"
-      ],
-      "nutrition": {
-        "calories": 80,
-        "protein": 3,
-        "carbs": 16,
-        "totalFat": 1.5,
-        "satFat": 0,
-        "transFat": 0,
-        "sodium": 330,
-        "fiber": 3,
-        "sugars": 4,
-        "cholesterol": 0
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 5,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5202"
-          ],
-          "itemType": "Toppings",
-          "itemCategory": "Content",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5202",
-          "livePortion": "3.5oz",
-          "liveValidation": "accepted",
-          "pdfName": "Roasted Chili-Corn Salsa",
-          "pdfSection": "adult",
-          "metadataCalories": 80,
-          "metadataPortion": "3.5oz",
-          "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5412",
-      "name": "Cilantro Lime Sauce",
-      "categories": [
-        "Sauces"
-      ],
-      "nutrition": {
-        "calories": 80,
-        "protein": 2,
-        "carbs": 3,
-        "totalFat": 6,
-        "satFat": 4.5,
-        "transFat": 0,
-        "sodium": 300,
-        "fiber": 1,
-        "sugars": 2
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 1,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5412"
-          ],
-          "itemType": "Toppings",
-          "itemCategory": "Content",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5412",
-          "livePortion": "2oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 80,
-          "metadataPortion": "2oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-1001",
-      "name": "Guacamole",
-      "categories": [
-        "Guacamole"
-      ],
-      "nutrition": {
-        "calories": 230,
-        "protein": 2,
-        "carbs": 8,
-        "totalFat": 22,
-        "satFat": 3.5,
-        "transFat": 0,
-        "sodium": 370,
-        "fiber": 6,
-        "sugars": 1,
-        "cholesterol": 0
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 3,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-1001"
-          ],
-          "itemType": "Toppings",
-          "itemCategory": "Content",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-1001",
-          "livePortion": "4oz",
-          "liveValidation": "accepted",
-          "pdfName": "Guacamole (topping/side)",
-          "pdfSection": "adult",
-          "metadataCalories": 230,
-          "metadataPortion": "4oz",
           "note": "Current live full nutrition is authoritative; cholesterol is preserved from the confidently corresponding official PDF row because the live endpoint omits cholesterol."
         }
       }
@@ -6470,21 +6231,21 @@
       }
     },
     {
-      "id": "chipotle-cmg-5414",
-      "name": "Cilantro Lime Sauce",
+      "id": "chipotle-cmg-4026",
+      "name": "Double Wrap with Tortilla",
       "categories": [
-        "Sauces"
+        "Tortillas"
       ],
       "nutrition": {
-        "calories": 160,
-        "protein": 4,
-        "carbs": 6,
-        "totalFat": 12,
-        "satFat": 9,
+        "calories": 320,
+        "protein": 8,
+        "carbs": 50,
+        "totalFat": 9,
+        "satFat": 0.5,
         "transFat": 0,
         "sodium": 600,
-        "fiber": 2,
-        "sugars": 4
+        "fiber": 3,
+        "sugars": 0
       },
       "maxQuantity": 1,
       "defaultOrder": 1,
@@ -6493,21 +6254,21 @@
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-5414"
+            "CMG-4026"
           ],
-          "itemType": "Addon",
+          "itemType": "Option",
           "itemCategory": "Content",
           "role": "selectable_component"
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-5414",
-          "livePortion": "4oz",
+          "liveItemId": "CMG-4026",
+          "livePortion": "1oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 160,
-          "metadataPortion": "4oz",
+          "metadataCalories": 320,
+          "metadataPortion": "1oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
@@ -6726,49 +6487,6 @@
           "pdfSection": null,
           "metadataCalories": 140,
           "metadataPortion": "1oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-cmg-5553",
-      "name": "Organic Chocolate Milk",
-      "categories": [
-        "Kids Drink"
-      ],
-      "nutrition": {
-        "calories": 160,
-        "protein": 9,
-        "carbs": 24,
-        "totalFat": 3,
-        "satFat": 2,
-        "transFat": 0,
-        "sodium": 220,
-        "fiber": 1,
-        "sugars": 22
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 1,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-5553"
-          ],
-          "itemType": "Beverage",
-          "itemCategory": "Content",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-5553",
-          "livePortion": "8oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 160,
-          "metadataPortion": "8oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
@@ -7816,6 +7534,49 @@
       }
     },
     {
+      "id": "chipotle-cmg-5553",
+      "name": "Organic Chocolate Milk",
+      "categories": [
+        "Kids Drink"
+      ],
+      "nutrition": {
+        "calories": 160,
+        "protein": 9,
+        "carbs": 24,
+        "totalFat": 3,
+        "satFat": 2,
+        "transFat": 0,
+        "sodium": 220,
+        "fiber": 1,
+        "sugars": 22
+      },
+      "maxQuantity": 1,
+      "defaultOrder": 1,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-5553"
+          ],
+          "itemType": "Beverage",
+          "itemCategory": "Content",
+          "role": "selectable_component"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-5553",
+          "livePortion": "8oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 160,
+          "metadataPortion": "8oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
       "id": "chipotle-cmg-5554",
       "name": "Organic Milk",
       "categories": [
@@ -7865,15 +7626,15 @@
         "Tortillas"
       ],
       "nutrition": {
-        "calories": 83,
+        "calories": 80,
         "protein": 2,
         "carbs": 13,
-        "totalFat": 3,
+        "totalFat": 2.5,
         "satFat": 0,
         "transFat": 0,
         "cholesterol": 0,
         "sodium": 160,
-        "fiber": 0,
+        "fiber": 0.5,
         "sugars": 0
       },
       "maxQuantity": 1,
@@ -7947,7 +7708,7 @@
         "Tortillas"
       ],
       "nutrition": {
-        "calories": 67,
+        "calories": 70,
         "protein": 1,
         "carbs": 10,
         "totalFat": 3,
@@ -8212,7 +7973,7 @@
             "CMG-303",
             "CMG-301",
             "CMG-304",
-            "CMG-311"
+            "CMG-310"
           ],
           "itemType": "IncludedBase",
           "itemCategory": "Salad",
@@ -8352,7 +8113,7 @@
       ],
       "defaultVariantId": "chipotle-protein-steak-normal",
       "maxQuantity": 1,
-      "defaultOrder": 10,
+      "defaultOrder": 12,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8398,7 +8159,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 10,
+      "defaultOrder": 12,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8442,7 +8203,7 @@
         "cholesterol": 80
       },
       "maxQuantity": 1,
-      "defaultOrder": 10,
+      "defaultOrder": 12,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8486,7 +8247,7 @@
         "cholesterol": 40
       },
       "maxQuantity": 1,
-      "defaultOrder": 10,
+      "defaultOrder": 12,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8530,7 +8291,7 @@
         "cholesterol": 40
       },
       "maxQuantity": 1,
-      "defaultOrder": 10,
+      "defaultOrder": 12,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8681,7 +8442,7 @@
       ],
       "defaultVariantId": "chipotle-protein-chicken-normal",
       "maxQuantity": 1,
-      "defaultOrder": 7,
+      "defaultOrder": 9,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8727,7 +8488,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 7,
+      "defaultOrder": 9,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8771,7 +8532,7 @@
         "cholesterol": 125
       },
       "maxQuantity": 1,
-      "defaultOrder": 7,
+      "defaultOrder": 9,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8815,7 +8576,7 @@
         "cholesterol": 65
       },
       "maxQuantity": 1,
-      "defaultOrder": 7,
+      "defaultOrder": 9,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -8859,7 +8620,7 @@
         "cholesterol": 65
       },
       "maxQuantity": 1,
-      "defaultOrder": 7,
+      "defaultOrder": 9,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9010,7 +8771,7 @@
       ],
       "defaultVariantId": "chipotle-protein-carnitas-normal",
       "maxQuantity": 1,
-      "defaultOrder": 12,
+      "defaultOrder": 14,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9056,7 +8817,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 12,
+      "defaultOrder": 14,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9100,7 +8861,7 @@
         "cholesterol": 65
       },
       "maxQuantity": 1,
-      "defaultOrder": 12,
+      "defaultOrder": 14,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9144,7 +8905,7 @@
         "cholesterol": 30
       },
       "maxQuantity": 1,
-      "defaultOrder": 12,
+      "defaultOrder": 14,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9188,7 +8949,7 @@
         "cholesterol": 30
       },
       "maxQuantity": 1,
-      "defaultOrder": 12,
+      "defaultOrder": 14,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9257,7 +9018,7 @@
       ],
       "defaultVariantId": "chipotle-protein-veggie-normal",
       "maxQuantity": 1,
-      "defaultOrder": 15,
+      "defaultOrder": 17,
       "hideFromIngredientView": true,
       "source": {
         "provider": "Chipotle",
@@ -9298,7 +9059,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 15,
+      "defaultOrder": 17,
       "hideFromIngredientView": true,
       "source": {
         "provider": "Chipotle",
@@ -9337,7 +9098,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 15,
+      "defaultOrder": 17,
       "hideFromIngredientView": true,
       "source": {
         "provider": "Chipotle",
@@ -9484,7 +9245,7 @@
       ],
       "defaultVariantId": "chipotle-protein-beef-barbacoa-normal",
       "maxQuantity": 1,
-      "defaultOrder": 11,
+      "defaultOrder": 13,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9530,7 +9291,7 @@
         "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 11,
+      "defaultOrder": 13,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9574,7 +9335,7 @@
         "cholesterol": 65
       },
       "maxQuantity": 1,
-      "defaultOrder": 11,
+      "defaultOrder": 13,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9618,7 +9379,7 @@
         "cholesterol": 30
       },
       "maxQuantity": 1,
-      "defaultOrder": 11,
+      "defaultOrder": 13,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9662,7 +9423,7 @@
         "cholesterol": 30
       },
       "maxQuantity": 1,
-      "defaultOrder": 11,
+      "defaultOrder": 13,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9813,7 +9574,7 @@
       ],
       "defaultVariantId": "chipotle-protein-sofritas-normal",
       "maxQuantity": 1,
-      "defaultOrder": 14,
+      "defaultOrder": 16,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9859,7 +9620,7 @@
         "sugars": 1.7
       },
       "maxQuantity": 1,
-      "defaultOrder": 14,
+      "defaultOrder": 16,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9903,7 +9664,7 @@
         "cholesterol": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 14,
+      "defaultOrder": 16,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9947,7 +9708,7 @@
         "cholesterol": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 14,
+      "defaultOrder": 16,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -9991,7 +9752,7 @@
         "cholesterol": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 16,
+      "defaultOrder": 18,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -10017,33 +9778,33 @@
       }
     },
     {
-      "id": "chipotle-protein-pollo-asado",
-      "name": "Pollo Asado",
+      "id": "chipotle-protein-smoked-brisket",
+      "name": "Smoked Brisket",
       "categories": [
         "Proteins"
       ],
       "variants": [
         {
-          "id": "chipotle-protein-pollo-asado-normal",
+          "id": "chipotle-protein-smoked-brisket-normal",
           "label": "Normal",
           "categories": [],
           "nutrition": {
-            "calories": 180,
-            "protein": 29,
-            "carbs": 3,
-            "totalFat": 7,
-            "satFat": 3,
+            "calories": 360,
+            "protein": 22,
+            "carbs": 6,
+            "totalFat": 27,
+            "satFat": 11,
             "transFat": 0,
-            "sodium": 350,
+            "sodium": 390,
             "fiber": 0,
-            "sugars": 1
+            "sugars": 5
           },
           "source": {
             "provider": "Chipotle",
             "restaurantId": 469,
             "menu": {
               "itemIds": [
-                "CMG-11"
+                "CMG-10"
               ],
               "itemType": "Burrito",
               "itemCategory": "Entree",
@@ -10051,38 +9812,38 @@
             },
             "nutrition": {
               "method": "live_full_nutrition",
-              "liveItemId": "CMG-11",
+              "liveItemId": "CMG-10",
               "livePortion": "4oz",
               "liveValidation": "accepted",
               "pdfName": null,
               "pdfSection": null,
-              "metadataCalories": 180,
+              "metadataCalories": 360,
               "metadataPortion": "4oz",
               "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
             }
           }
         },
         {
-          "id": "chipotle-protein-pollo-asado-half",
+          "id": "chipotle-protein-smoked-brisket-half",
           "label": "Half",
           "categories": [],
           "nutrition": {
-            "calories": 90,
-            "protein": 14.5,
-            "carbs": 1.5,
-            "totalFat": 3.5,
-            "satFat": 1.5,
+            "calories": 180,
+            "protein": 11,
+            "carbs": 3,
+            "totalFat": 13.5,
+            "satFat": 5.5,
             "transFat": 0,
-            "sodium": 175,
+            "sodium": 195,
             "fiber": 0,
-            "sugars": 0.5
+            "sugars": 2.5
           },
           "source": {
             "provider": "Chipotle",
             "restaurantId": 469,
             "menu": {
               "itemIds": [
-                "CMG-5609"
+                "CMG-5608"
               ],
               "itemType": "HalfPortion",
               "itemCategory": "Content",
@@ -10090,67 +9851,65 @@
             },
             "nutrition": {
               "method": "approved_portion_scaling",
-              "liveItemId": "CMG-5609",
-              "livePortion": null,
-              "liveValidation": null,
-              "metadataCalories": 90,
-              "metadataPortion": null,
-              "note": "Approved record-specific Pollo Asado resolution from import-decisions.md §8: CMG-5609 is 0.5x the trusted official standard 4oz Pollo Asado panel. Its explicit HalfPortion/pricingReferenceItemId relationship is corroborated by direct official 180cal/4oz standard, 90cal/2oz Kids, and 60cal/1.3oz single-Taco records. CMG-5609 has no direct nutrition record; this does not authorize scaling unrelated LTOs."
+              "liveItemId": "CMG-5608",
+              "livePortion": "0oz",
+              "liveValidation": "rejected",
+              "metadataCalories": 180,
+              "metadataPortion": "0oz",
+              "note": "Approved core-protein Half rule: 0.5x the trusted Normal Smoked Brisket panel. Applied only because CMG-5608.pricingReferenceItemId explicitly points to this protein family and the live 180cal value validates the 0.5x ratio; the live row's zeroed macros/0oz portion were rejected."
             }
           }
         },
         {
-          "id": "chipotle-protein-pollo-asado-extra",
+          "id": "chipotle-protein-smoked-brisket-extra",
           "label": "Extra",
           "categories": [],
           "nutrition": {
-            "calories": 200,
-            "protein": 23,
-            "carbs": 5,
-            "totalFat": 10,
-            "satFat": 2,
+            "calories": 720,
+            "protein": 44,
+            "carbs": 12,
+            "totalFat": 54,
+            "satFat": 22,
             "transFat": 0,
-            "sodium": 680,
-            "fiber": 1,
-            "sugars": 3
+            "sodium": 780,
+            "fiber": 0,
+            "sugars": 10
           },
           "source": {
             "provider": "Chipotle",
             "restaurantId": 469,
             "menu": {
               "itemIds": [
-                "CMG-1110"
+                "CMG-1109"
               ],
               "itemType": "ExtraPortion",
               "itemCategory": "Content",
               "role": "selectable_component"
             },
             "nutrition": {
-              "method": "live_full_nutrition",
-              "liveItemId": "CMG-1110",
-              "livePortion": "4oz",
-              "liveValidation": "accepted",
-              "pdfName": null,
-              "pdfSection": null,
-              "metadataCalories": 200,
-              "metadataPortion": "4oz",
-              "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+              "method": "approved_portion_scaling",
+              "liveItemId": "CMG-1109",
+              "livePortion": "0oz",
+              "liveValidation": "rejected",
+              "metadataCalories": 720,
+              "metadataPortion": "0oz",
+              "note": "Approved core-protein Extra rule: 2x the trusted Normal Smoked Brisket panel. Applied only because CMG-1109.pricingReferenceItemId explicitly points to this protein family and the live 720cal value validates the 2x ratio; the live row's zeroed macros/0oz portion were rejected."
             }
           }
         }
       ],
-      "defaultVariantId": "chipotle-protein-pollo-asado-normal",
+      "defaultVariantId": "chipotle-protein-smoked-brisket-normal",
       "maxQuantity": 1,
-      "defaultOrder": 6,
+      "defaultOrder": 4,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-11",
-            "CMG-113",
-            "CMG-311",
-            "CMG-412"
+            "CMG-10",
+            "CMG-112",
+            "CMG-310",
+            "CMG-410"
           ],
           "itemType": "Protein",
           "itemCategory": "Content",
@@ -10158,42 +9917,42 @@
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-11",
+          "liveItemId": "CMG-10",
           "livePortion": "4oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 180,
+          "metadataCalories": 360,
           "metadataPortion": "4oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
     },
     {
-      "id": "chipotle-protein-pollo-asado-taco",
-      "name": "Pollo Asado",
+      "id": "chipotle-protein-smoked-brisket-taco",
+      "name": "Smoked Brisket",
       "categories": [
         "Proteins"
       ],
       "nutrition": {
-        "calories": 60,
-        "protein": 10,
-        "carbs": 1,
-        "totalFat": 2,
-        "satFat": 1,
+        "calories": 120,
+        "protein": 7.3,
+        "carbs": 2,
+        "totalFat": 9,
+        "satFat": 3.7,
         "transFat": 0,
-        "sodium": 115,
+        "sodium": 130,
         "fiber": 0,
-        "sugars": 0
+        "sugars": 1.7
       },
       "maxQuantity": 1,
-      "defaultOrder": 6,
+      "defaultOrder": 4,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-1212"
+            "CMG-1211"
           ],
           "itemType": "Tacos",
           "itemCategory": "Entree",
@@ -10201,85 +9960,85 @@
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-1212",
-          "livePortion": "1.3oz",
+          "liveItemId": "CMG-1211",
+          "livePortion": "1.33oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 60,
-          "metadataPortion": "1.3oz",
+          "metadataCalories": 120,
+          "metadataPortion": "1.33oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
     },
     {
-      "id": "chipotle-protein-pollo-asado-tacos-3",
-      "name": "Pollo Asado",
+      "id": "chipotle-protein-smoked-brisket-tacos-3",
+      "name": "Smoked Brisket",
+      "categories": [
+        "Proteins"
+      ],
+      "nutrition": {
+        "calories": 360,
+        "protein": 22,
+        "carbs": 6,
+        "totalFat": 27,
+        "satFat": 11,
+        "transFat": 0,
+        "sodium": 390,
+        "fiber": 0,
+        "sugars": 5
+      },
+      "maxQuantity": 1,
+      "defaultOrder": 4,
+      "source": {
+        "provider": "Chipotle",
+        "restaurantId": 469,
+        "menu": {
+          "itemIds": [
+            "CMG-210"
+          ],
+          "itemType": "Tacos",
+          "itemCategory": "Entree",
+          "role": "selectable_component"
+        },
+        "nutrition": {
+          "method": "live_full_nutrition",
+          "liveItemId": "CMG-210",
+          "livePortion": "5oz",
+          "liveValidation": "accepted",
+          "pdfName": null,
+          "pdfSection": null,
+          "metadataCalories": 360,
+          "metadataPortion": "5oz",
+          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
+        }
+      }
+    },
+    {
+      "id": "chipotle-protein-smoked-brisket-kids-byo",
+      "name": "Smoked Brisket",
       "categories": [
         "Proteins"
       ],
       "nutrition": {
         "calories": 180,
-        "protein": 29,
+        "protein": 11,
         "carbs": 3,
-        "totalFat": 7,
-        "satFat": 3,
+        "totalFat": 14,
+        "satFat": 6,
         "transFat": 0,
-        "sodium": 350,
+        "sodium": 190,
         "fiber": 0,
-        "sugars": 1
+        "sugars": 2
       },
       "maxQuantity": 1,
-      "defaultOrder": 6,
+      "defaultOrder": 4,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-211"
-          ],
-          "itemType": "Tacos",
-          "itemCategory": "Entree",
-          "role": "selectable_component"
-        },
-        "nutrition": {
-          "method": "live_full_nutrition",
-          "liveItemId": "CMG-211",
-          "livePortion": "4oz",
-          "liveValidation": "accepted",
-          "pdfName": null,
-          "pdfSection": null,
-          "metadataCalories": 180,
-          "metadataPortion": "4oz",
-          "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
-        }
-      }
-    },
-    {
-      "id": "chipotle-protein-pollo-asado-kids-byo",
-      "name": "Pollo Asado",
-      "categories": [
-        "Proteins"
-      ],
-      "nutrition": {
-        "calories": 90,
-        "protein": 15,
-        "carbs": 1,
-        "totalFat": 3.5,
-        "satFat": 1.5,
-        "transFat": 0,
-        "sodium": 170,
-        "fiber": 0,
-        "sugars": 1
-      },
-      "maxQuantity": 1,
-      "defaultOrder": 6,
-      "source": {
-        "provider": "Chipotle",
-        "restaurantId": 469,
-        "menu": {
-          "itemIds": [
-            "CMG-3013"
+            "CMG-3012"
           ],
           "itemType": "KidsBYO",
           "itemCategory": "Entree",
@@ -10287,42 +10046,42 @@
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-3013",
+          "liveItemId": "CMG-3012",
           "livePortion": "2oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 90,
+          "metadataCalories": 180,
           "metadataPortion": "2oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
     },
     {
-      "id": "chipotle-protein-pollo-asado-kids-quesadilla",
-      "name": "Pollo Asado",
+      "id": "chipotle-protein-smoked-brisket-kids-quesadilla",
+      "name": "Smoked Brisket",
       "categories": [
         "Proteins"
       ],
       "nutrition": {
-        "calories": 90,
-        "protein": 15,
-        "carbs": 1,
+        "calories": 45,
+        "protein": 3,
+        "carbs": 0,
         "totalFat": 3.5,
         "satFat": 1.5,
         "transFat": 0,
-        "sodium": 170,
+        "sodium": 50,
         "fiber": 0,
-        "sugars": 1
+        "sugars": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 6,
+      "defaultOrder": 4,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
         "menu": {
           "itemIds": [
-            "CMG-3111"
+            "CMG-3110"
           ],
           "itemType": "KidsQuesadilla",
           "itemCategory": "Entree",
@@ -10330,13 +10089,13 @@
         },
         "nutrition": {
           "method": "live_full_nutrition",
-          "liveItemId": "CMG-3111",
-          "livePortion": "2oz",
+          "liveItemId": "CMG-3110",
+          "livePortion": "0.5oz",
           "liveValidation": "accepted",
           "pdfName": null,
           "pdfSection": null,
-          "metadataCalories": 90,
-          "metadataPortion": "2oz",
+          "metadataCalories": 45,
+          "metadataPortion": "0.5oz",
           "note": "Current live full nutrition is authoritative; cholesterol remains unavailable because the live endpoint omits it and no confident corresponding PDF row exists."
         }
       }
@@ -10360,7 +10119,7 @@
         "cholesterol": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 17,
+      "defaultOrder": 19,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -10404,7 +10163,7 @@
         "cholesterol": 0
       },
       "maxQuantity": 1,
-      "defaultOrder": 14,
+      "defaultOrder": 16,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -10448,7 +10207,7 @@
         "cholesterol": 30
       },
       "maxQuantity": 1,
-      "defaultOrder": 16,
+      "defaultOrder": 18,
       "source": {
         "provider": "Chipotle",
         "restaurantId": 469,
@@ -10733,24 +10492,24 @@
     "restaurant": "Chipotle",
     "restaurantId": 469,
     "sources": {
-      "calculatorMenu": "data/raw/chipotle/calculator-menu.json",
-      "menuMetadata": "data/raw/chipotle/menu-metadata.json",
-      "menuMetadataNutrition": "data/raw/chipotle/menu-metadata-nutrition.json",
-      "nutrition": "data/raw/chipotle/nutrition.json",
-      "onlineMeals": "data/raw/chipotle/online-meals.json"
+      "calculatorMenu": "data/restaurants/staging/chipotle/evidence/calculator-menu.json",
+      "menuMetadata": "data/restaurants/staging/chipotle/evidence/menu-metadata.json",
+      "menuMetadataNutrition": "data/restaurants/staging/chipotle/evidence/menu-metadata-nutrition.json",
+      "nutrition": "data/restaurants/staging/chipotle/evidence/nutrition.json",
+      "onlineMeals": "data/restaurants/staging/chipotle/evidence/online-meals.json"
     },
     "note": "menu-rules.json was deliberately not read by this importer: source-analysis.md §4 confirms calculator-menu.json already carries identical build-rule fields (maxContents, contentGroups, defaultContent, etc.) for every id in its own restaurant-scoped universe, and menu-rules.json/menu-metadata.json are template/national-catalog sources that must never expand restaurant-469 availability beyond calculator-menu.json (import-decisions.md §1).",
     "logicalRecordCounts": {
-      "total": 151,
-      "menuItems": 77,
-      "ingredients": 74,
+      "total": 146,
+      "menuItems": 74,
+      "ingredients": 72,
       "buildContainers": 8,
-      "selectableComponents": 74,
-      "standaloneSidesAndDrinks": 55,
+      "selectableComponents": 72,
+      "standaloneSidesAndDrinks": 52,
       "preconfiguredMeals": 11
     },
     "nutritionAttachment": {
-      "withFullNutrition": 151,
+      "withFullNutrition": 146,
       "unresolved": 13,
       "unresolvedByReason": {
         "unsupported_preconfigured_meal": 13
@@ -10759,6 +10518,6 @@
   },
   "runtimeIntegration": {
     "status": "prepared_not_promoted",
-    "note": "This generated dataset is NOT wired into data/restaurants/chipotle.json or the runtime app. See data/generated/chipotle/unresolved.json for review items before any runtime integration is considered."
+    "note": "This generated dataset is NOT wired into data/restaurants/chipotle.json or the runtime app. See data/restaurants/chipotle/generated/unresolved.json for review items before any runtime integration is considered."
   }
 }

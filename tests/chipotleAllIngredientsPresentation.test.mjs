@@ -60,7 +60,7 @@ test("Crispy Corn Tortilla is one card with 1 Taco / 2 Tacos / 3 Tacos variants"
     card.variants.map((variant) => variant.label),
     ["1 Taco", "2 Tacos", "3 Tacos"],
   );
-  assert.equal(card.nutrition.calories, 67);
+  assert.equal(card.nutrition.calories, 70);
   const twoTacos = card.variants.find((variant) => variant.id === "chipotle-cmg-5403");
   assert.equal(twoTacos.nutrition.calories, 130);
   const threeTacos = card.variants.find((variant) => variant.id === "chipotle-tortilla-crispy-corn-tacos-3");
@@ -77,7 +77,7 @@ test("Soft Flour Tortilla is one card with only 1 Taco / 2 Tacos / 3 Tacos — n
     card.variants.map((variant) => variant.label),
     ["1 Taco", "2 Tacos", "3 Tacos"],
   );
-  assert.equal(card.nutrition.calories, 83);
+  assert.equal(card.nutrition.calories, 80);
   const twoTacos = card.variants.find((variant) => variant.id === "chipotle-cmg-5404");
   assert.equal(twoTacos.nutrition.calories, 170);
   const threeTacos = card.variants.find((variant) => variant.id === "chipotle-tortilla-soft-flour-tacos-3");
@@ -133,7 +133,7 @@ test("Proteins category shows each of the 6 real proteins exactly once", () => {
     "Beef Barbacoa",
     "Carnitas",
     "Chicken",
-    "Pollo Asado",
+    "Smoked Brisket",
     "Sofritas",
     "Steak",
   ]);
@@ -178,7 +178,7 @@ test("every real protein card has no variants and hides its Taco/Kids/Half/Extra
     carnitas: 210,
     "beef-barbacoa": 170,
     sofritas: 150,
-    "pollo-asado": 180,
+    "smoked-brisket": 360,
   };
   for (const [slug, normalCalories] of Object.entries(expectedNormalCalories)) {
     const card = byId.get(`chipotle-protein-${slug}`);
@@ -256,7 +256,6 @@ test("Toppings shows each normal-builder topping exactly once, matching the regu
   assert.deepEqual(names, [
     "Cheese",
     "Chipotle-Honey Vinaigrette",
-    "Cilantro Lime Sauce",
     "Fajita Veggies",
     "Fresh Tomato Salsa",
     "Guacamole",
@@ -299,16 +298,11 @@ test("Queso Blanco is one card with Standard/Quesadilla variants using real dist
   assert.equal(byId.has("chipotle-cmg-1034"), false);
 });
 
-test("Cilantro Lime Sauce is one card with Standard/Quesadilla & Tacos variants", () => {
-  const card = byId.get("chipotle-cmg-5412");
-  assert.ok(card, "expected the primary Cilantro Lime Sauce card");
-  assert.deepEqual(
-    card.variants.map((variant) => variant.label),
-    ["Standard", "Quesadilla & Tacos"],
-  );
-  assert.equal(card.nutrition.calories, 80);
-  const quesadillaTacos = card.variants.find((variant) => variant.id === "chipotle-cmg-5414");
-  assert.equal(quesadillaTacos.nutrition.calories, 160);
+test("Cilantro Lime Sauce left the menu (Dec 2026) and has no card", () => {
+  // Was one card with Standard (CMG-5412, 80 cal) / Quesadilla & Tacos
+  // (CMG-5414, 160 cal) variants until Chipotle dropped it.
+  assert.equal(byId.has("chipotle-cmg-5412"), false);
+  assert.equal(byId.has("chipotle-cmg-5414"), false);
 });
 
 test("Side and Beverages categories are removed from View All Ingredients entirely", () => {
@@ -340,7 +334,6 @@ test("removed Side/Beverages ingredients still exist untouched in the runtime in
   const runtimeIds = new Set(ingredients.map((ingredient) => ingredient.id));
   for (const sideOnlyId of [
     "chipotle-cmg-5551",
-    "chipotle-cmg-5362",
     "chipotle-cmg-1401",
     "chipotle-cmg-1402",
   ]) {
@@ -349,9 +342,9 @@ test("removed Side/Beverages ingredients still exist untouched in the runtime in
 });
 
 test("All Ingredients total count reflects only the remaining grouped comparison items", () => {
-  // 4 Base + 12 Toppings + 6 Proteins + 2 Rice + 2 Beans = 26, with Side and
+  // 4 Base + 11 Toppings + 6 Proteins + 2 Rice + 2 Beans = 25, with Side and
   // Beverages contributing 0 — not the ~40+ hidden source records.
-  assert.equal(allIngredientMenuItems.length, 26);
+  assert.equal(allIngredientMenuItems.length, 25);
   const countByCategory = {};
   for (const item of allIngredientMenuItems) {
     for (const category of item.categories) {
@@ -360,7 +353,7 @@ test("All Ingredients total count reflects only the remaining grouped comparison
   }
   assert.deepEqual(countByCategory, {
     Base: 4,
-    Toppings: 12,
+    Toppings: 11,
     Proteins: 6,
     Rice: 2,
     Beans: 2,

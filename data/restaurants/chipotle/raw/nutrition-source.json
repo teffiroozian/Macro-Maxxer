@@ -2,10 +2,10 @@
   "restaurant": "Chipotle",
   "sourceType": "official-nutrition-pdf",
   "source": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
-  "localPdfPath": "data/raw/chipotle/nutrition-paper-menu.pdf",
-  "generatedJsonPath": "data/raw/chipotle/nutrition.json",
+  "localPdfPath": "data/restaurants/staging/chipotle/evidence/nutrition-paper-menu.pdf",
+  "generatedJsonPath": "data/restaurants/staging/chipotle/evidence/nutrition.json",
   "pdfFilename": "US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
-  "retrieved": "2026-08-27",
+  "retrieved": "2026-12-14",
   "pageCount": 3,
   "tablePages": [
     2,

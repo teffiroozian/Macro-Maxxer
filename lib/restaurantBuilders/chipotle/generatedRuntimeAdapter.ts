@@ -85,10 +85,8 @@ type RuntimeItemNutritionSource = {
 const RUNTIME_ITEM_NUTRITION_SOURCE_BY_ID: Readonly<
   Record<string, RuntimeItemNutritionSource>
 > = {
-  "chipotle-cmg-1141": {
-    ingredientId: "chipotle-protein-pollo-asado",
-    variantId: "chipotle-protein-pollo-asado-normal",
-  },
+  // Empty since the Dec 2026 re-import: Side of Pollo Asado (chipotle-cmg-1141),
+  // its only entry, left Chipotle's menu.
 };
 
 // Presentation-only order overrides. A maximal sort key keeps Queso Blanco
@@ -564,7 +562,9 @@ function buildGeneratedChipotleBuilderConfig(
       // "chips-sides"/"drinks" below.
       "high-protein-menu": option(
         "high-protein-menu",
-        "chipotle-meal-653abfb2-3b20-4b17-8638-d6a20b2c340c",
+        // Double High Protein Bowl: a standing High Protein meal (the
+        // influencer meals that used to fill this slot rotate).
+        "chipotle-meal-56ab2f6e-747d-46f9-9cf6-9ebc2855d86d",
       ),
       // Label overridden to the short, official "Kid's Meal" navigation
       // name — the id/generatedId pair stays "kids-build-your-own" /
@@ -607,14 +607,13 @@ function buildGeneratedChipotleBuilderConfig(
         crispy: [kidsTacoShellIngredientIds[0]],
         soft: [kidsTacoShellIngredientIds[1]],
       },
-      // The generated Kids Quesadilla composition's own tortilla record
-      // (chipotle-cmg-5401, 80 cal) is a rounded duplicate of the official
-      // single-taco Soft Flour Tortilla panel (chipotle-tortilla-soft-flour-
-      // taco, 83 cal/3g fat/2g protein/13g carbs) — that more accurate,
-      // already-official record is used here instead so Kids Quesadilla's
-      // included tortilla macros match the real single-tortilla panel.
+      // Official calculator default: one kids flour tortilla (CMG-5401,
+      // 80 cal) plus one standard cheese portion (CMG-5252, 110 cal) = 190.
+      // (The single-taco Soft Flour Tortilla now carries the same official
+      // 80-cal panel; it used to be a derived 83 = one third of the 3-taco
+      // panel.)
       kidsQuesadillaIncludedIngredientIds: [
-        "chipotle-tortilla-soft-flour-taco",
+        "chipotle-cmg-5401",
         "chipotle-cmg-5252",
       ],
       kidsMealOptions: [
@@ -673,18 +672,10 @@ function buildGeneratedChipotleBuilderConfig(
           ...adultTacoShellIngredientIds,
         ],
         "kids-build-your-own": ingredientIds("chipotle-kids-build-your-own"),
-        // The generated Kids Quesadilla composition's own tortilla id
-        // (chipotle-cmg-5401) is swapped out for the more accurate
-        // chipotle-tortilla-soft-flour-taco record above, so it's dropped
-        // here too — otherwise it would still surface as a selectable
-        // (if unincluded) duplicate tortilla. The official calculator
-        // separately supplies the standard single Cheese serving as the
-        // other required base component.
+        // The official calculator supplies the standard single Cheese
+        // serving as the other required base component.
         "kids-quesadilla": Array.from(new Set([
-          ...ingredientIds("chipotle-kids-quesadilla").filter(
-            (id) => id !== "chipotle-cmg-5401",
-          ),
-          "chipotle-tortilla-soft-flour-taco",
+          ...ingredientIds("chipotle-kids-quesadilla"),
           "chipotle-cmg-5252",
         ])),
       },
