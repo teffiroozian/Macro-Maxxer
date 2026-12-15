@@ -1,4 +1,5 @@
 "use client";
+import { withoutAdded } from "@/lib/cart/sameItem";
 import Link from "@/components/native/NativeLink";
 import { useCallback, useEffect, useRef, useState } from "react";
 import SavedDeleteSheet from "@/components/native/saved/SavedDeleteSheet";
@@ -50,7 +51,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
     requestAddItems(added, ({ replaced }) => {
       dismissLastAddedPreview();
       say(`${meal.name} added to order`, () => changeItems((current) => {
-        const rest = current.filter((item) => !added.some((other) => other.id === item.id));
+        const rest = withoutAdded(current, added);
         return replaced ? restoreOrder(rest, before) : rest;
       }));
     }, meal.name);

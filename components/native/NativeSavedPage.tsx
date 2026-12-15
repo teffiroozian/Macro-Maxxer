@@ -1,4 +1,5 @@
 "use client";
+import { withoutAdded } from "@/lib/cart/sameItem";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { Bookmark, Search, X } from "lucide-react";
@@ -37,7 +38,7 @@ const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isCom
 export default function NativeSavedPage() {
   const ready = useStorageReady();
   const { meals, orders, updateMeals } = useSavedLibrary();
-  const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
+  const { items: cartItems, addItem, changeItems, dismissLastAddedPreview } = useCart();
   const { requestAddItems } = useCartAddConfirmation();
   const [tab, setTab] = useState<SavedTab>(requestedSavedTab);
   // The tab a slide is heading to: the tab control switches as the slide starts.
@@ -115,7 +116,7 @@ export default function NativeSavedPage() {
       dismissLastAddedPreview();
       if (then) { then(); return; }
       say(`${label} added to order`, () => {
-        added.forEach((item) => removeItem(item.id));
+        changeItems((current) => withoutAdded(current, added));
         if (replaced) before.forEach(addItem);
         dismissLastAddedPreview();
       });

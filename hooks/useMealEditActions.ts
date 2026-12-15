@@ -31,10 +31,20 @@ export function useMealEditActions() {
       router.replace(edit.from);
     }
   };
+  // Saving on the meal's restaurant page stays there (Tef, 2026-12-15): the previous order comes
+  // back and the page offers the updated meal for the order; swiping back returns to where the
+  // edit began. Returns the saved meal when it stayed.
   const save = () => {
-    if (!edit || !items.length) return;
-    updateMeals((current) => changeMeal(current, edit.mealId, { items: copyItems(items) }));
+    if (!edit || !items.length) return null;
+    const saved = copyItems(items);
+    updateMeals((current) => changeMeal(current, edit.mealId, { items: saved }));
+    if (window.location.pathname.startsWith("/restaurant/")) {
+      setEdit(null);
+      changeItems(() => edit.stash);
+      return { name: edit.name, items: saved };
+    }
     finish(`${edit.name} updated`);
+    return null;
   };
   const cancel = () => finish(null);
   return { edit, start, save, cancel };

@@ -309,7 +309,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantShortcuts meals={meals} orders={orders} onOpen={(tab) => slideForward(() => router.push(`${pathname}?yours=${tab}`, { scroll: false }))} />
             <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
-              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
+              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
               <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
               <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
             </div>

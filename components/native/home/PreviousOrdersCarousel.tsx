@@ -1,9 +1,8 @@
 "use client";
+import { withoutAdded } from "@/lib/cart/sameItem";
 import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import { Bookmark, Pencil } from "lucide-react";
-import { ActionSheet } from "@/components/native/kit/Sheet";
 import CarouselDots, { useCarouselPage } from "./CarouselDots";
 import { MealCard } from "@/components/native/saved/SavedMealCard";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
@@ -25,13 +24,11 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const { requestAddItems } = useCartAddConfirmation();
   // Same card as Saved meals (Tef, 2026-12-14): tap opens the restaurant with
   // the order in the Order bar, + adds it, the 3 dots save or edit it.
-  const [menu, setMenu] = useState<PastOrder | null>(null);
   const [openOrder, mealSheet] = useOpenSavedMeal(restaurants);
   const [naming, setNaming] = useState<PastOrder | null>(null);
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
   const closeNotice = useCallback(() => setNotice(null), []);
-  const closeMenu = useCallback(() => setMenu(null), []);
   const dots = useCarouselPage();
   const recent = [...orders].sort((a, b) => b.placedAt - a.placedAt).slice(0, 5);
 
@@ -43,26 +40,19 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
   const addToCart = (order: PastOrder, then: (undo: () => void) => void) => {
     const added = copyItems(order.items);
     const before = items;
-    setMenu(null);
     requestAddItems(added, ({ replaced }) => {
       dismissLastAddedPreview();
       then(() => changeItems((current) => {
-        const rest = current.filter((item) => !added.some((other) => other.id === item.id));
+        const rest = withoutAdded(current, added);
         return replaced ? restoreOrder(rest, before) : rest;
       }));
     }, "This order");
   };
   const add = (order: PastOrder) => addToCart(order, (undo) => say(`${orderPlaceName(order.items, restaurants)} order added`, undo));
-  const customize = (order: PastOrder) => addToCart(order, () => router.push("/cart"));
   const save = (order: PastOrder) => {
     const match = findMatchingMeal(meals, order.items);
-    if (match) {
-      setMenu(null);
-      say(`Already saved as ${match.name}`);
-    } else {
-      setMenu(null);
-      setNaming(order);
-    }
+    if (match) say(`Already saved as ${match.name}`);
+    else setNaming(order);
   };
 
   if (!recent.length) return notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
@@ -82,23 +72,13 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
             place={`${formatOrderDate(order.placedAt)} · ${countLabel(itemCount(order.items))}`}
             variant="order" className="w-[320px] shrink-0 snap-start shadow-elev-2" coverHeight="180px"
             onOpen={() => openOrder(order)}
-            onMenu={() => setMenu(order)}
+            saved={Boolean(findMatchingMeal(meals, order.items))}
+            onMenu={() => save(order)}
             onAdd={() => add(order)}
           />
         ))}
       </div>
       <CarouselDots count={recent.length} page={dots.page} />
-      {menu ? (
-        <ActionSheet
-          title={orderPlaceName(menu.items, restaurants)}
-          subtitle={`${formatOrderDate(menu.placedAt)} · ${countLabel(itemCount(menu.items))}`}
-          onClose={closeMenu}
-          actions={[
-            { label: "Save as meal", icon: Bookmark, onSelect: () => save(menu) },
-            { label: "Edit", icon: Pencil, onSelect: () => customize(menu) },
-          ]}
-        />
-      ) : null}
       {naming ? (
         <SavedMealNameSheet
           title="Save as a meal"

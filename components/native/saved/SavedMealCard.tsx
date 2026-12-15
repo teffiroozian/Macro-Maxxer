@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Check, Ellipsis, Plus } from "lucide-react";
+import { Bookmark, Check, Ellipsis, Plus } from "lucide-react";
 import { useCart } from "@/stores/cartStore";
 import type { SavedMeal } from "@/lib/native/homeCollections";
 import type { CartItem } from "@/types/cart";
@@ -29,11 +29,13 @@ type MealCardProps = {
   coverHeight?: string;
   // A past order has no name: the restaurant's logo and name lead, the date and count sit below.
   variant?: "meal" | "order";
+  // Orders: the corner button saves the order as a meal (no three dots; Tef, 2026-12-15). Filled once saved.
+  saved?: boolean;
   className?: string;
 };
 
 // The card itself, also used for Home's Previous orders.
-export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onAdd, coverHeight = "190px", variant = "meal", className = "" }: MealCardProps) {
+export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onAdd, coverHeight = "190px", variant = "meal", saved = false, className = "" }: MealCardProps) {
   return (
     <article className={`relative overflow-hidden rounded-[28px] ${card} ${className}`} style={{ ["--cover-h" as string]: coverHeight }}>
       <button type="button" aria-label={`Open ${title}`} onClick={onOpen} className="block w-full cursor-pointer rounded-[28px] text-left active:bg-slate-50 dark:active:bg-surface-hover focus-ring">
@@ -53,8 +55,8 @@ export function MealCard({ title, items, place, restaurants, onOpen, onMenu, onA
           <SavedMacros items={items} size="m" align="left" className="mt-4" />
         </span>
       </button>
-      <button type="button" aria-label={`More for ${title}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
-        <span className="flex size-9 items-center justify-center rounded-full bg-white/90 text-slate-900"><Ellipsis size={19} strokeWidth={2.4} aria-hidden="true" /></span>
+      <button type="button" aria-label={variant === "order" ? (saved ? `${title} is saved as a meal` : `Save ${title} as a meal`) : `More for ${title}`} onClick={onMenu} className="absolute right-2.5 top-2.5 flex size-11 cursor-pointer items-center justify-center rounded-full active:opacity-80 focus-ring">
+        <span className="flex size-9 items-center justify-center rounded-full bg-white/90 text-slate-900">{variant === "order" ? <Bookmark size={17} strokeWidth={2.4} fill={saved ? "currentColor" : "none"} aria-hidden="true" /> : <Ellipsis size={19} strokeWidth={2.4} aria-hidden="true" />}</span>
       </button>
       <AddButton title={title} onAdd={onAdd} />
     </article>

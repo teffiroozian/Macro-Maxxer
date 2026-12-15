@@ -7,6 +7,9 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { rowKey, rowTitle, type FeaturedPick, type PickReason } from "@/lib/native/restaurantMenu";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
+import { bundleNeedsPicks, bundlePickPrompt } from "@/lib/bundles";
+import type { CartItem } from "@/types/cart";
+import Stepper from "@/components/native/kit/Stepper";
 import MenuMacros from "./menu/MenuMacros";
 import { defaultSliceView } from "@/lib/pizzaPortions";
 import RestaurantPanel from "./RestaurantPanel";
@@ -41,7 +44,10 @@ function PickDots({ count, position, onPick }: { count: number; position: number
   );
 }
 
-export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: FeaturedPick[]; onOpen: (item: MenuItem) => void }) {
+// Quick add, as on every menu card: the + sits in the card's top right corner.
+type QuickAdd = { inCart: (item: MenuItem) => CartItem | undefined | null; onAdd: (item: MenuItem, title: string) => void; onRemove: (match: CartItem) => void };
+
+export default function RestaurantFeaturedPicks({ picks, onOpen, inCart, onAdd, onRemove }: { picks: FeaturedPick[]; onOpen: (item: MenuItem) => void } & QuickAdd) {
   const list = useRef<HTMLUListElement>(null);
   const [position, setPosition] = useState(0);
   useEffect(() => {
@@ -79,8 +85,10 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
           // Pizzas show a slice, like their menu card; the pick itself still goes by the whole pizza.
           const slices = defaultSliceView(item, whole);
           const shown = slices?.slice ?? whole;
+          const match = inCart(item);
+          const count = match?.quantity ?? 0;
           return (
-            <li key={rowKey(item)} className="w-[330px] max-w-[86vw] flex-none snap-start">
+            <li key={rowKey(item)} className="relative w-[330px] max-w-[86vw] flex-none snap-start">
               <button type="button" onClick={() => onOpen(item)} aria-label={slices
                 ? `${label}: ${title}, per slice ${roundCalories(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${slices.caption}`
                 : `${label}: ${title}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`} className={`relative flex w-full cursor-pointer items-center gap-3 rounded-3xl pb-3.5 pl-2.5 pr-4 pt-4 text-left focus-ring ${card} ${pressable}`}>
@@ -89,12 +97,15 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
                 </span>
                 <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} fitFood containerClassName="flex size-[84px] shrink-0 items-center justify-center overflow-hidden rounded-[18px] dark:bg-image-placeholder" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
                 <span className="block min-w-0 flex-1">
-                  <span className="block truncate font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50">{title}</span>
+                  <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${count ? "pr-[84px]" : "pr-8"}`}>{title}</span>
                   {slices ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{slices.caption}</span> : null}
                   {slices ? <span aria-hidden="true" className="mt-1.5 block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
                   <MenuMacros nutrition={shown} roomy className={slices ? "mt-0.5" : "mt-2"} />
                 </span>
               </button>
+              <span className="absolute right-3 top-3">
+                <Stepper name={title} count={count} onIncrement={() => (bundlePickPrompt(item) || bundleNeedsPicks(item) ? onOpen(item) : onAdd(item, title))} onDecrement={() => { if (match) onRemove(match); }} addLabel={`Add ${title}`} />
+              </span>
             </li>
           );
         })}

@@ -1,7 +1,10 @@
 "use client";
+import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
+import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
+import { copyItems } from "@/lib/native/savedLibrary";
 import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp, Pencil } from "lucide-react";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
@@ -31,6 +34,15 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
   const { edit, save, cancel } = useMealEditActions();
   const [open, setOpen] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  const { requestAddItems } = useCartAddConfirmation();
+  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  const closeNotice = useCallback(() => setNotice(null), []);
+  // A saved edit stays on this page and offers the updated meal for the order.
+  const saveMeal = () => {
+    const meal = save();
+    if (!meal) return;
+    setNotice({ id: Date.now(), text: `${meal.name} updated`, action: { label: "Add to order", run: () => requestAddItems(copyItems(meal.items), undefined, meal.name) } });
+  };
   const coverage = useMemo(() => buildCartNutritionCoverage(items), [items]);
   const count = items.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -41,9 +53,10 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
+  const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   if (!edit) {
-    if (count === 0) return null;
-    if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return null;
+    if (count === 0) return toast;
+    if (restaurantId && !items.some((item) => item.restaurantId === restaurantId)) return toast;
   }
   const countText = count === 0 ? "No items" : `${count} ${count === 1 ? "item" : "items"}`;
   const title = edit ? <span className="flex min-w-0 items-center gap-1.5"><Pencil size={14} strokeWidth={2.6} aria-hidden="true" className="shrink-0 text-accent-strong" /><span className="truncate">Editing {edit.name}</span></span> : countText;
@@ -87,7 +100,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
         {edit ? (
           <div className="mt-1 flex gap-2">
             <button type="button" onClick={() => { setOpen(false); cancel(); }} className={`flex-1 ${kitButtonClass({ kind: "secondary" })}`}>Cancel</button>
-            <button type="button" disabled={count === 0} onClick={() => { setOpen(false); save(); }} className={`flex-1 disabled:opacity-40 ${kitButtonClass()}`}>Save meal</button>
+            <button type="button" disabled={count === 0} onClick={() => { setOpen(false); saveMeal(); }} className={`flex-1 disabled:opacity-40 ${kitButtonClass()}`}>Save meal</button>
           </div>
         ) : expanded ? (
           <button type="button" onClick={() => { setOpen(false); slideForward(() => router.push("/cart")); }}
@@ -96,6 +109,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
           </button>
         ) : null}
       </section>
+      {toast}
       {confirming ? (
         <OrderClearSheet count={count} onClose={() => setConfirming(false)} onClear={() => { setConfirming(false); setOpen(false); clearCart(); }} />
       ) : null}
