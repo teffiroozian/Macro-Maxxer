@@ -82,6 +82,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         src={item.image}
         alt=""
         imagePresentation={item.imagePresentation}
+        fitFood
         containerClassName={`flex size-full items-center justify-center overflow-hidden bg-slate-100 ${item.image ? "dark:bg-image-placeholder" : "dark:bg-surface-hover"} ${list ? "rounded-[18px]" : "rounded-[17px]"}`}
         fallback={<CutleryIcon className="size-6 text-slate-400" />}
       />

@@ -87,7 +87,7 @@ export default function RestaurantFeaturedPicks({ picks, onOpen }: { picks: Feat
                 <span className="absolute -top-[11px] left-4 flex h-6 items-center gap-1 rounded-full bg-surface-card pl-2 pr-2.5 text-xs font-bold text-slate-900 shadow-[0_0_0_1px_rgb(0_0_0/0.08),0_2px_6px_rgb(15_23_42/0.1)] dark:bg-control dark:text-slate-50 dark:shadow-none">
                   <Icon size={12} strokeWidth={2.6} className={`shrink-0 ${color}`} aria-hidden="true" />{label}
                 </span>
-                <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} containerClassName="flex size-[84px] shrink-0 items-center justify-center overflow-hidden rounded-[18px] dark:bg-image-placeholder" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
+                <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} fitFood containerClassName="flex size-[84px] shrink-0 items-center justify-center overflow-hidden rounded-[18px] dark:bg-image-placeholder" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
                 <span className="block min-w-0 flex-1">
                   <span className="block truncate font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50">{title}</span>
                   {slices ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{slices.caption}</span> : null}

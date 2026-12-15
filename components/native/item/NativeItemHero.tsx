@@ -26,7 +26,7 @@ export default function NativeItemHero({ image, presentation, combo, title, subt
         <h1 className="font-heading text-[25px] font-bold leading-[1.15] tracking-[-0.025em] text-slate-900 [text-wrap:balance] dark:text-slate-50">{title}</h1>
         {subtitle ? <p className="text-sm text-slate-500 dark:text-slate-400">{subtitle}</p> : null}
         {proteinScore !== undefined ? <span className="mt-0.5" role="img" aria-label={`Protein Score ${proteinScore.toFixed(1)} grams of protein per 100 calories`}><NativeProteinScorePill score={proteinScore} /></span> : null}
-        <div className="w-full pt-3" role="group" aria-label={`Nutrition per item: ${macroSummary(macros)}`}><MacroStack values={macros} dividers /></div>
+        <div className="w-full pt-3" role="group" aria-label={`Nutrition per item: ${macroSummary(macros)}`}><MacroStack values={macros} size="l" dividers /></div>
       </div>
     </div>
   );

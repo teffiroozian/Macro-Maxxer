@@ -7,6 +7,7 @@ import { formatCoveredMacro, type MacroCoverage } from "@/lib/nutrition";
 // under it, both centered, title-case labels, the same colors everywhere.
 // Unknown values show "—", a known minimum shows "+". Three sizes:
 //   L  MacroTotal  big calories, split bar, 3-up grams (Your meal, Order overview)
+//   item MacroStack size "l": 22px numbers, 13px labels (item page header)
 //   M  MacroStack  16px numbers, 12px labels (cards, islands, Order bar)
 //   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices, review)
 
@@ -22,6 +23,8 @@ export const MACRO_LABELS: Record<StackKey, string> = { calories: "Calories", pr
 const COLUMNS = { 3: "grid-cols-[repeat(3,minmax(max-content,1fr))] gap-x-2", 4: "grid-cols-[repeat(4,minmax(max-content,1fr))] gap-x-2" } as const;
 
 const SIZES = {
+  // Item page header: the item's own numbers read first (Tef, 2026-12-14: 16 felt too small).
+  l: { value: "text-[22px] leading-7", label: "text-[13px] leading-4", gap: "gap-0.5" },
   m: { value: "text-base leading-5", label: "text-xs leading-4", gap: "gap-0.5" },
   s: { value: "text-[13px] leading-4", label: "text-[11px] leading-[14px]", gap: "gap-px" },
   // S on narrow cards (2-column grids): a notch smaller so four values fit.
@@ -44,7 +47,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   coverage?: MacroCoverages;
   // Which columns to show; the default is the four macros.
   keys?: readonly StackKey[];
-  size?: "m" | "s";
+  size?: "l" | "m" | "s";
   // "left": packed at the start and each number/label left-aligned (saved meal cards, Tef 2026-12-14).
   align?: "spread" | "start" | "left";
   // Thin lines between columns, for totals that sit on their own (islands).

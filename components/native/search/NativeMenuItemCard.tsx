@@ -47,6 +47,7 @@ export default function NativeMenuItemCard({ result, layout, note = "", onSelect
         src={view.image}
         alt=""
         imagePresentation={view.imagePresentation}
+        fitFood
         fallbackClassName="object-cover"
         containerClassName={`flex shrink-0 items-center justify-center overflow-hidden bg-slate-100 ${view.image ? "dark:bg-image-placeholder" : "dark:bg-surface-hover"} ${list ? "size-[68px] rounded-[18px] min-[375px]:size-[84px]" : "h-[104px] w-full rounded-[17px]"}`}
         fallback={<CutleryIcon className="size-6 text-slate-400" />}

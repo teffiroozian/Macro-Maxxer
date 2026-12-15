@@ -6,6 +6,7 @@ import ExportOrderDialog from "@/components/cart/ExportOrderDialog";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import OrderActionDock from "@/components/native/order/OrderActionDock";
 import OrderAnalysis from "@/components/native/order/OrderAnalysis";
+import OrderBreakdownSheet from "@/components/native/order/OrderBreakdownSheet";
 import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import OrderEmpty from "@/components/native/order/OrderEmpty";
 import OrderFacts from "@/components/native/order/OrderFacts";
@@ -22,8 +23,7 @@ import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
 import { trackCartView } from "@/lib/analytics";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
-import { buildCartNutritionCoverage, buildCartNutritionTotals, getCartViewAnalytics } from "@/lib/cart/nutrition";
-import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
+import { buildCartNutritionTotals, getCartViewAnalytics } from "@/lib/cart/nutrition";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { createOrder, findMatchingMeal, restoreLine, restoreOrder } from "@/lib/native/orderWorkspace";
 import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
@@ -32,7 +32,7 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { groupByRestaurant } from "./cartPresentation";
 
-type Overlay = "facts" | "clear" | "save" | "export" | "receipt" | "save-finished" | "export-finished";
+type Overlay = "facts" | "breakdown" | "clear" | "save" | "export" | "receipt" | "save-finished" | "export-finished";
 
 const restaurants = getAllRestaurants();
 
@@ -141,7 +141,7 @@ export default function NativeCartPage() {
         </header>
         {filled ? (
           <div className="pb-[76px]">
-            <OrderOverview items={items} totals={totals} approximate={hasPartialNutritionData} />
+            <OrderOverview items={items} totals={totals} approximate={hasPartialNutritionData} onBreakdown={items.length > 1 ? () => setOverlay("breakdown") : undefined} />
             {groups.map(([restaurantId, groupItems]) => (
               <OrderGroup
                 key={restaurantId}
@@ -153,7 +153,7 @@ export default function NativeCartPage() {
                 onQuantity={(item, quantity) => updateQuantity(item.id, quantity)}
               />
             ))}
-            <OrderAnalysis items={items} nutrition={nutrition} scorable={canScoreProtein(buildCartNutritionCoverage(items))} onFacts={() => setOverlay("facts")} />
+            <OrderAnalysis nutrition={nutrition} onFacts={() => setOverlay("facts")} />
             {editing ? <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Add items from any menu, change or remove them here, then save.{editing.stash.length ? " Your order comes back after." : ""}</p> : <p className={`px-8 pt-4 text-center text-sm leading-5 ${muted}`}>Finishing logs this meal to Saved › Recents and clears your order. Macro Maxxer doesn’t place or pay for food.</p>}
           </div>
         ) : null}
@@ -164,6 +164,7 @@ export default function NativeCartPage() {
       {filled || editing ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} editing={editing ? { canSave: filled, onCancel: mealEdit.cancel, onSave: mealEdit.save } : undefined} /> : null}
       <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled || Boolean(editing)} onClose={closeNotice} /> : null}</div>
 
+      {overlay === "breakdown" && filled ? <OrderBreakdownSheet items={items} onClose={close} /> : null}
       {overlay === "clear" && filled ? <OrderClearSheet count={count} onClear={clear} onClose={close} /> : null}
       {overlay === "save" && filled ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={saveAs} onClose={close} />
