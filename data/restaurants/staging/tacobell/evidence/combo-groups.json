@@ -1,158 +1,10 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "capturedAt": "2026-12-15T17:18:23.727Z",
+ "capturedAt": "2026-12-15T22:36:26.335Z",
  "method": "item page __NEXT_DATA__ product.productGroups with each swap option and its sizes (plain fetch)",
  "note": "swaps: [code, name, calories, accurateCalorie, sizes[[name, code, calories, accurate, drinkSize, isComboDefault]]]",
  "pages": {
-  "/food/deals-and-combos/large-nacho-fries": {
-   "name": "Large Nacho Fries",
-   "code": "28183",
-   "groups": [
-    {
-     "id": "165",
-     "title": "group-01-28184-28183-165",
-     "dq": 1,
-     "min": 0,
-     "max": 1,
-     "drink": false,
-     "sauce": false,
-     "defBase": "28184",
-     "defVar": null,
-     "swaps": [
-      [
-       "28184",
-       "Large Seasoned Fries",
-       "440",
-       "437.9825",
-       []
-      ]
-     ]
-    },
-    {
-     "id": "850",
-     "title": "group-02-2784-28183-850",
-     "dq": 1,
-     "min": 0,
-     "max": 1,
-     "drink": false,
-     "sauce": false,
-     "defBase": "2784",
-     "defVar": null,
-     "swaps": [
-      [
-       "2784",
-       "Nacho-Cheese Sauce",
-       "60",
-       "57.0395",
-       []
-      ],
-      [
-       "2797",
-       "Spicy Ranch",
-       "200",
-       "197.5706",
-       []
-      ],
-      [
-       "5201",
-       "Creamy Chipotle Sauce",
-       "200",
-       "200.6774",
-       []
-      ],
-      [
-       "2896",
-       "Avocado Ranch Sauce",
-       "220",
-       "217.1811",
-       []
-      ],
-      [
-       "5207",
-       "Creamy Jalapeño Sauce",
-       "180",
-       "177.3801",
-       []
-      ]
-     ]
-    }
-   ]
-  },
-  "/food/deals-and-combos/nacho-fries": {
-   "name": "Nacho Fries",
-   "code": "28095",
-   "groups": [
-    {
-     "id": "55",
-     "title": "group-01-28068-28095-55",
-     "dq": 1,
-     "min": 0,
-     "max": 1,
-     "drink": false,
-     "sauce": false,
-     "defBase": "28068",
-     "defVar": null,
-     "swaps": [
-      [
-       "28068",
-       "Seasoned Fries",
-       "290",
-       "289.2336",
-       []
-      ]
-     ]
-    },
-    {
-     "id": "850",
-     "title": "group-02-2784-28095-850",
-     "dq": 1,
-     "min": 0,
-     "max": 1,
-     "drink": false,
-     "sauce": false,
-     "defBase": "2784",
-     "defVar": null,
-     "swaps": [
-      [
-       "2784",
-       "Nacho-Cheese Sauce",
-       "60",
-       "57.0395",
-       []
-      ],
-      [
-       "2797",
-       "Spicy Ranch",
-       "200",
-       "197.5706",
-       []
-      ],
-      [
-       "5201",
-       "Creamy Chipotle Sauce",
-       "200",
-       "200.6774",
-       []
-      ],
-      [
-       "2896",
-       "Avocado Ranch Sauce",
-       "220",
-       "217.1811",
-       []
-      ],
-      [
-       "5207",
-       "Creamy Jalapeño Sauce",
-       "180",
-       "177.3801",
-       []
-      ]
-     ]
-    }
-   ]
-  },
   "/food/deals-and-combos/birria-dipping-quesadilla-1": {
    "name": "Birria Dipping Quesadilla",
    "code": "23927",
@@ -15714,6 +15566,1126 @@
        "170",
        "167.8962",
        []
+      ]
+     ]
+    }
+   ]
+  },
+  "/food/deals-and-combos/large-nacho-fries": {
+   "name": "Large Nacho Fries",
+   "code": "28183",
+   "groups": [
+    {
+     "id": "165",
+     "title": "group-01-28184-28183-165",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "28184",
+     "defVar": null,
+     "swaps": [
+      [
+       "28184",
+       "Large Seasoned Fries",
+       "440",
+       "437.9825",
+       []
+      ]
+     ]
+    },
+    {
+     "id": "850",
+     "title": "group-02-2784-28183-850",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "2784",
+     "defVar": null,
+     "swaps": [
+      [
+       "2784",
+       "Nacho-Cheese Sauce",
+       "60",
+       "57.0395",
+       []
+      ],
+      [
+       "2797",
+       "Spicy Ranch",
+       "200",
+       "197.5706",
+       []
+      ],
+      [
+       "5201",
+       "Creamy Chipotle Sauce",
+       "200",
+       "200.6774",
+       []
+      ],
+      [
+       "2896",
+       "Avocado Ranch Sauce",
+       "220",
+       "217.1811",
+       []
+      ],
+      [
+       "5207",
+       "Creamy Jalapeño Sauce",
+       "180",
+       "177.3801",
+       []
+      ]
+     ]
+    }
+   ]
+  },
+  "/food/deals-and-combos/nacho-fries": {
+   "name": "Nacho Fries",
+   "code": "28095",
+   "groups": [
+    {
+     "id": "55",
+     "title": "group-01-28068-28095-55",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "28068",
+     "defVar": null,
+     "swaps": [
+      [
+       "28068",
+       "Seasoned Fries",
+       "290",
+       "289.2336",
+       []
+      ]
+     ]
+    },
+    {
+     "id": "850",
+     "title": "group-02-2784-28095-850",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "2784",
+     "defVar": null,
+     "swaps": [
+      [
+       "2784",
+       "Nacho-Cheese Sauce",
+       "60",
+       "57.0395",
+       []
+      ],
+      [
+       "2797",
+       "Spicy Ranch",
+       "200",
+       "197.5706",
+       []
+      ],
+      [
+       "5201",
+       "Creamy Chipotle Sauce",
+       "200",
+       "200.6774",
+       []
+      ],
+      [
+       "2896",
+       "Avocado Ranch Sauce",
+       "220",
+       "217.1811",
+       []
+      ],
+      [
+       "5207",
+       "Creamy Jalapeño Sauce",
+       "180",
+       "177.3801",
+       []
+      ]
+     ]
+    }
+   ]
+  },
+  "/food/deals-and-combos/build-your-own-luxe-box": {
+   "name": "Build Your Own Luxe Box",
+   "code": "23551",
+   "groups": [
+    {
+     "id": "890",
+     "title": "Choose Your Main",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "22850",
+     "defVar": null,
+     "swaps": [
+      [
+       "22850",
+       "Chalupa Supreme",
+       "350",
+       "353.7225",
+       []
+      ],
+      [
+       "22813",
+       "Cheesy Gordita Crunch",
+       "480",
+       "483.6396",
+       []
+      ],
+      [
+       "22362",
+       "Crunchwrap Supreme®",
+       "530",
+       "534.7357",
+       []
+      ],
+      [
+       "22320",
+       "Cheese Quesadilla",
+       "440",
+       "442.2876",
+       []
+      ],
+      [
+       "23153",
+       "Black Bean Chalupa Supreme",
+       "340",
+       "336.2548",
+       []
+      ],
+      [
+       "26051",
+       "Black Bean Crunchwrap Supreme®",
+       "520",
+       "517.2740",
+       []
+      ],
+      [
+       "22167",
+       "Beefy 5-Layer Burrito",
+       "490",
+       "490.8043",
+       []
+      ]
+     ]
+    },
+    {
+     "id": "889",
+     "title": "Choose Your Classic",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "22200",
+     "defVar": null,
+     "swaps": [
+      [
+       "22100",
+       "Crunchy Taco",
+       "170",
+       "166.0957",
+       []
+      ],
+      [
+       "22259",
+       "Spicy Potato Soft Taco",
+       "240",
+       "237.2787",
+       []
+      ],
+      [
+       "22110",
+       "Soft Taco",
+       "180",
+       "183.0992",
+       []
+      ],
+      [
+       "22172",
+       "Nacho Cheese Doritos® Locos Tacos",
+       "170",
+       "166.5059",
+       []
+      ],
+      [
+       "22283",
+       "Cheesy Bean and Rice Burrito",
+       "400",
+       "403.9170",
+       []
+      ],
+      [
+       "22200",
+       "Bean Burrito",
+       "360",
+       "359.9685",
+       []
+      ],
+      [
+       "22101",
+       "Crunchy Taco Supreme®",
+       "190",
+       "186.9162",
+       []
+      ],
+      [
+       "22111",
+       "Soft Taco Supreme®",
+       "200",
+       "203.9197",
+       []
+      ]
+     ]
+    },
+    {
+     "id": "585",
+     "title": "Choose Your Side",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": false,
+     "sauce": false,
+     "defBase": "22500",
+     "defVar": null,
+     "swaps": [
+      [
+       "22500",
+       "Chips and Nacho Cheese Sauce",
+       "220",
+       "219.5465",
+       []
+      ],
+      [
+       "22525",
+       "Cinnamon Twists",
+       "170",
+       "165.2529",
+       []
+      ],
+      [
+       "22530",
+       "Cheesy Fiesta Potatoes",
+       "240",
+       "238.3137",
+       []
+      ]
+     ]
+    },
+    {
+     "id": "209",
+     "title": "Choose Your Drink",
+     "dq": 1,
+     "min": 0,
+     "max": 1,
+     "drink": true,
+     "sauce": false,
+     "defBase": null,
+     "defVar": [
+      "22901",
+      "Choose Your Drink",
+      "0 - 0"
+     ],
+     "swaps": [
+      [
+       "1491Main",
+       "MTN DEW® Baja Blast® Freeze",
+       "0",
+       null,
+       [
+        [
+         "MTN DEW® Baja Blast® Freeze - Regular",
+         "1491",
+         "150",
+         "150",
+         "REGULAR",
+         1
+        ],
+        [
+         "MTN DEW® Baja Blast® Freeze - Large",
+         "1492",
+         "190",
+         "190",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1634Main",
+       "Wild Strawberry Freeze",
+       "0",
+       null,
+       [
+        [
+         "Wild Strawberry Freeze - Regular",
+         "1634",
+         "150",
+         "150",
+         "REGULAR",
+         1
+        ],
+        [
+         "Wild Strawberry Freeze - Large",
+         "1635",
+         "190",
+         "190",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1099Main",
+       "G2 Gatorade® Fruit Punch",
+       "0",
+       null,
+       [
+        [
+         "G2 Gatorade® Fruit Punch - Medium",
+         "1098",
+         "50",
+         "50",
+         "MEDIUM",
+         1
+        ],
+        [
+         "G2 Gatorade® Fruit Punch - Large",
+         "1099",
+         "80",
+         "80",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1027Main",
+       "MTN DEW® Baja Blast®",
+       "0",
+       null,
+       [
+        [
+         "MTN DEW® Baja Blast® - Medium",
+         "1026",
+         "260",
+         "260",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MTN DEW® Baja Blast® - Large",
+         "1027",
+         "420",
+         "420",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1002Main",
+       "Pepsi®",
+       "0",
+       null,
+       [
+        [
+         "Pepsi® - Medium",
+         "1001",
+         "250",
+         "250",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Pepsi® - Large",
+         "1002",
+         "380",
+         "380",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1007Main",
+       "Diet Pepsi®",
+       "0",
+       null,
+       [
+        [
+         "Diet Pepsi® - Medium",
+         "1006",
+         "0",
+         "0",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Diet Pepsi® - Large",
+         "1007",
+         "0",
+         "0",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1153Main",
+       "Starry®",
+       "0",
+       null,
+       [
+        [
+         "Starry® - Medium",
+         "1152",
+         "240",
+         "240",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Starry® - Large",
+         "1153",
+         "370",
+         "370",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1012Main",
+       "MTN DEW®",
+       "0",
+       null,
+       [
+        [
+         "MTN DEW® - Medium",
+         "1011",
+         "280",
+         "280",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MTN DEW® - Large",
+         "1012",
+         "420",
+         "420",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1219Main",
+       "Brisk® Mango Fiesta",
+       "0",
+       null,
+       [
+        [
+         "Brisk® Mango Fiesta - Medium",
+         "1218",
+         "110",
+         "110",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Brisk® Mango Fiesta - Large",
+         "1219",
+         "170",
+         "170",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1077Main",
+       "Lipton® Unsweetened Iced Tea",
+       "0",
+       null,
+       [
+        [
+         "Lipton® Unsweetened Iced Tea - Medium",
+         "1076",
+         "0",
+         "0",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Lipton® Unsweetened Iced Tea - Large",
+         "1077",
+         "0",
+         "0",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1440Main",
+       "Tropicana® Orange Juice",
+       "0",
+       null,
+       [
+        [
+         "Tropicana® Orange Juice - Regular",
+         "1440",
+         "140",
+         "140",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "1110Main",
+       "MTN DEW® Baja Blast™ Zero Sugar",
+       "0",
+       null,
+       [
+        [
+         "MTN DEW® Baja Blast™ Zero Sugar - Medium",
+         "1109",
+         "10",
+         "10",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MTN DEW® Baja Blast™ Zero Sugar - Large",
+         "1110",
+         "15",
+         "15",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1107Main",
+       "Pepsi® Zero Sugar",
+       "0",
+       null,
+       [
+        [
+         "Pepsi® Zero Sugar - Medium",
+         "1106",
+         "0",
+         "0",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Pepsi® Zero Sugar - Large",
+         "1107",
+         "0",
+         "0",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1062Main",
+       "Mug® Root Beer",
+       "0",
+       null,
+       [
+        [
+         "Mug® Root Beer - Medium",
+         "1061",
+         "240",
+         "240",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Mug® Root Beer - Large",
+         "1062",
+         "360",
+         "360",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1072Main",
+       "Cherry Pepsi®",
+       "0",
+       null,
+       [
+        [
+         "Cherry Pepsi® - Medium",
+         "1071",
+         "260",
+         "260",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Cherry Pepsi® - Large",
+         "1072",
+         "390",
+         "390",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1147Main",
+       "MTN DEW® Zero",
+       "0",
+       null,
+       [
+        [
+         "MTN DEW® Zero - Medium",
+         "1148",
+         "0",
+         "0",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MTN DEW® Zero - Large",
+         "1147",
+         "0",
+         "0",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "1534Main",
+       "Regular Iced Coffee",
+       "0",
+       null,
+       [
+        [
+         "Regular Iced Coffee - Regular",
+         "1534",
+         "0",
+         "0",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "1527Main",
+       "Premium Hot Coffee",
+       "0",
+       null,
+       [
+        [
+         "Premium Hot Coffee - Regular",
+         "1527",
+         "0",
+         "0",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "1280Main",
+       "Hot Cinnabon Delights® Coffee",
+       "0",
+       null,
+       [
+        [
+         "Hot Cinnabon Delights® Coffee - Regular",
+         "1280",
+         "160",
+         "160",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "1281Main",
+       "Iced Cinnabon Delights® Coffee",
+       "0",
+       null,
+       [
+        [
+         "Iced Cinnabon Delights® Coffee - Regular",
+         "1281",
+         "160",
+         "160",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "3077Main",
+       "Tropicana® Original Lemonade",
+       "0",
+       null,
+       [
+        [
+         "Tropicana® Original Lemonade - Medium",
+         "3076",
+         "80",
+         "80",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Tropicana® Original Lemonade - Large",
+         "3077",
+         "120",
+         "120",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "2077Main",
+       "MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze",
+       "0",
+       null,
+       [
+        [
+         "MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze - Regular",
+         "2077",
+         "190",
+         "190",
+         "REGULAR",
+         1
+        ],
+        [
+         "MOUNTAIN DEW ® BAJA BLAST® dirty soda Freeze - Large",
+         "2078",
+         "230",
+         "230",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3704Main",
+       "MOUNTAIN DEW® BAJA BLAST® dirty soda",
+       "0",
+       null,
+       [
+        [
+         "MOUNTAIN DEW® BAJA BLAST® dirty soda - Medium",
+         "3703",
+         "320",
+         "320",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MOUNTAIN DEW® BAJA BLAST® dirty soda - Large",
+         "3704",
+         "460",
+         "460",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3707Main",
+       "Dirty Soda with BAJA BLAST® Zero Sugar",
+       "0",
+       null,
+       [
+        [
+         "Dirty Soda with BAJA BLAST® Zero Sugar - Medium",
+         "3706",
+         "60",
+         "60",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Dirty Soda with BAJA BLAST® Zero Sugar - Large",
+         "3707",
+         "60",
+         "60",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3717Main",
+       "Strawberry Passionfruit Agua Refresca",
+       "0",
+       null,
+       [
+        [
+         "Strawberry Passionfruit Agua Refresca - Medium",
+         "3717",
+         "170",
+         "170",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "3718Main",
+       "Dragonfruit Berry Agua Refresca",
+       "0",
+       null,
+       [
+        [
+         "Dragonfruit Berry Agua Refresca - Medium",
+         "3718",
+         "180",
+         "180",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "3719Main",
+       "Mango Peach Agua Refresca",
+       "0",
+       null,
+       [
+        [
+         "Mango Peach Agua Refresca - Medium",
+         "3719",
+         "170",
+         "170",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "3782Main",
+       "Mountain Dew Baja Midnight™",
+       "0",
+       null,
+       [
+        [
+         "Mountain Dew Baja Midnight™ - Medium",
+         "3781",
+         "280",
+         "280",
+         "MEDIUM",
+         1
+        ],
+        [
+         "Mountain Dew Baja Midnight™ - Large",
+         "3782",
+         "420",
+         "420",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3786Main",
+       "PEPSI® dirty soda",
+       "0",
+       null,
+       [
+        [
+         "PEPSI® dirty soda - Medium",
+         "3785",
+         "300",
+         "300",
+         "MEDIUM",
+         1
+        ],
+        [
+         "PEPSI® dirty soda - Large",
+         "3786",
+         "430",
+         "430",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3789Main",
+       "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda",
+       "0",
+       null,
+       [
+        [
+         "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda - Medium",
+         "3788",
+         "330",
+         "330",
+         "MEDIUM",
+         1
+        ],
+        [
+         "MOUNTAIN DEW BAJA MIDNIGHT™ dirty soda - Large",
+         "3789",
+         "470",
+         "470",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "3792Main",
+       "TROPICANA® Original dirty lemonade",
+       "0",
+       null,
+       [
+        [
+         "TROPICANA® Original dirty lemonade - Medium",
+         "3791",
+         "130",
+         "130",
+         "MEDIUM",
+         1
+        ],
+        [
+         "TROPICANA® Original dirty lemonade - Large",
+         "3792",
+         "170",
+         "170",
+         "LARGE",
+         0
+        ]
+       ]
+      ],
+      [
+       "2426Main",
+       "Pineapple Freeze",
+       "0",
+       null,
+       [
+        [
+         "Pineapple Freeze - Regular",
+         "2426",
+         "160",
+         "160",
+         "REGULAR",
+         1
+        ]
+       ]
+      ],
+      [
+       "3821Main",
+       "Pineapple Citrus Energy",
+       "0",
+       null,
+       [
+        [
+         "Pineapple Citrus Energy - Medium",
+         "3821",
+         "50",
+         "50",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "3820Main",
+       "Strawberry Tropics Energy",
+       "0",
+       null,
+       [
+        [
+         "Strawberry Tropics Energy - Medium",
+         "3820",
+         "50",
+         "50",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "2307Main",
+       "Strawberry Horchata Refresca",
+       "0",
+       null,
+       [
+        [
+         "Strawberry Horchata Refresca - Medium",
+         "2307",
+         "240",
+         "240",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "2308Main",
+       "Vanilla Spiced Horchata Refresca",
+       "0",
+       null,
+       [
+        [
+         "Vanilla Spiced Horchata Refresca - Medium",
+         "2308",
+         "210",
+         "210",
+         "MEDIUM",
+         1
+        ]
+       ]
+      ],
+      [
+       "2309Main",
+       "Vanilla Spiced Horchata Freeze",
+       "0",
+       null,
+       [
+        [
+         "Vanilla Spiced Horchata Freeze - Regular",
+         "2309",
+         "210",
+         "210",
+         "REGULAR",
+         1
+        ],
+        [
+         "Vanilla Spiced Horchata Freeze - Large",
+         "2314",
+         "250",
+         "250",
+         "LARGE",
+         0
+        ]
+       ]
       ]
      ]
     }

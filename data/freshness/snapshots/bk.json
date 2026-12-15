@@ -1,7 +1,7 @@
 {
   "id": "bk",
   "name": "Burger King",
-  "checkedAt": "2026-12-15T21:40:34.740Z",
+  "checkedAt": "2026-12-15T22:33:30.866Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -30,10 +30,12 @@
     "Breakfast Burrito Jr. Meals",
     "Brewed Coffee",
     "Buffalo Sauce",
+    "Butter Blend",
     "Cheeseburger",
     "Cheeseburger King Jr. Meal",
     "Chicken Fries",
     "Chicken Fries Meal",
+    "Chicken Jr.",
     "Chicken Nuggets",
     "Chicken Nuggets Meal",
     "Chocolate Chip Cookies",
@@ -69,6 +71,7 @@
     "Egg-Normous Burrito",
     "Egg-Normous Burrito Meals",
     "Fanta Orange",
+    "Fanta® Blue Raspberry Freezee King",
     "Fanta® Strawberry Freezee King",
     "Fat Free Milk",
     "French Fries",
@@ -89,6 +92,7 @@
     "Have-sies™",
     "HERSHEY'S® Sundae",
     "HERSHEY'S® Sundae Pie",
+    "HI-C Fruit Punch",
     "HI-C Pink Lemonade",
     "Hi-C® Orange",
     "Hidden Valley™ Ranch Dipping Sauce",
@@ -183,5 +187,5 @@
     }
   ],
   "linkedFrom": [],
-  "seconds": 0.5
+  "seconds": 2.7
 }

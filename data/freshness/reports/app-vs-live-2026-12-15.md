@@ -7,12 +7,15 @@ The app's items (origin/feature/ios-app at 0d96c218: lib/restaurantImports/publi
 Not counting differences already reviewed (app-known-diffs.json).
 
 - **Taco Bell**: missing from the app: Build Your Own Luxe Box, Butter Chicken Chalupa, Butter Chicken Quesadilla, Cherry Pepsi®, Dirty Soda with BAJA BLAST® Zero Sugar, Lipton® Unsweetened Iced Tea, Pineapple Freeze
+- **Domino's**: missing from the app: Coca-Cola Zero Sugar, Lemonade Bottle, Mild Buffalo Wings, Mr. Pibb, Pink Lemonade, Side Jalapenos
+- **Subway**: missing from the app: Miss Vickie's® Spicy Dill Pickle
+- **Dave's Hot Chicken**: missing from the app: Frozen Hi-C Orange LavaBurst, Orange Creme Slusher
 
 ## Waiting on nutrition
 
 On the live menu, left out of the app on purpose.
 
-- **Dave's Hot Chicken**: Dave's Mini Sliders, Dave's NOT Chicken Mini Sliders (Cauli), Mini Slider Hot Boxes, Dave's XL Slider, Mac Loaded Slider, Fried Pickles, Spicy Buffalo Mac & Cheese, Build Your Own Big Trio (Dave's publishes no usable nutrition for them)
+- **Dave's Hot Chicken**: Dave's Mini Sliders, Dave's NOT Chicken Mini Sliders (Cauli), Mini Slider Hot Boxes, Dave's XL Slider, Mac Loaded Slider, Fried Pickles, Spicy Buffalo Mac & Cheese, Build Your Own Big Trio, Rickmas Meal - Bites, Rickmas Meal - Slider, Lemon Pepper Bites, Lemon Pepper Bites w/ Fries, Lemon Pepper Slider, Lemon Pepper Slider w/ Fries, Lemon Pepper Tender, Lemon Pepper Tender w/ Fries (Dave's publishes no usable nutrition for them)
 - **Starbucks**: Sugar Cookie Pink Drink (no panel published for its Grande size)
 
 ## All differences
@@ -23,22 +26,22 @@ On the live menu, left out of the app on purpose.
 | Panda Express | 2026-11-26 | 80 | blocked | — | — | — |
 | Raising Cane's | 2026-12-05 | 37 | 56 | 30 | 11 | 6 |
 | Five Guys | 2026-12-06 | 34 | 48 | 4 | 10 | 3 |
-| Domino's | 2026-12-07 | 65 | 66 | 2 | 1 | 7 |
+| Domino's | 2026-12-07 | 65 | 75 | 11 | 1 | 7 |
 | Panera Bread | 2026-12-08 | 355 | 245 | 35 | 145 | 2 |
 | The Habit Burger Grill | 2026-12-08 | 86 | 128 | 32 | 5 | 7 |
-| MOD Pizza | 2026-12-08 | 50 | 43 | 5 | 12 | 1 |
-| Subway | 2026-12-08 | 77 | 75 | 3 | 9 | 3 |
+| MOD Pizza | 2026-12-08 | 50 | 48 | 6 | 8 | 1 |
+| Subway | 2026-12-08 | 77 | 76 | 4 | 9 | 3 |
 | Wingstop | 2026-12-11 | 143 | 51 | 3 | 98 | 14 |
-| Dave's Hot Chicken | 2026-12-11 | 71 | 93 | 26 | 5 | 6 |
+| Dave's Hot Chicken | 2026-12-11 | 71 | 103 | 36 | 5 | 6 |
 | Chick-fil-A | 2026-12-14 | 324 | 99 | 0 | 192 | 0 |
 | Starbucks | 2026-12-15 | 291 | 318 | 27 | 0 | 0 |
 | McDonald's | 2026-12-15 | 178 | 160 | 2 | 22 | 23 |
 | Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
-| Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
 | CAVA | 2026-12-15 | 49 | 93 | 5 | 7 | 27 |
+| Burger King | 2026-12-15 | 136 | 171 | 8 | 3 | 0 |
 | Taco Bell | 2026-12-15 | 156 | 162 | 7 | 1 | 0 |
-| Sweetgreen | 2026-12-15 | 57 | 53 | 0 | 4 | 0 |
 | Wendy's | 2026-12-15 | 136 | 145 | 2 | 0 | 0 |
+| Sweetgreen | 2026-12-15 | 57 | 56 | 0 | 1 | 0 |
 
 ## In-N-Out Burger (in-n-out)
 
@@ -171,11 +174,20 @@ Possible renames (app → live):
 
 ## Domino's (dominos)
 
-App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T21:40:46.673Z.
+App source: 2026-12-07 (published entry lastUpdated). Live checked 2026-12-15T22:33:39.663Z.
 
 New (live, not in app):
+  - Coca-Cola Zero Sugar
+  - Fork
+  - Grated Parmesan Cheese
+  - Lemonade Bottle
+  - Mild Buffalo Wings
+  - Mr. Pibb
   - Parmesan Cheese Packets
+  - Pink Lemonade
   - Red Pepper Packets
+  - Red Pepper Seasoning Flakes
+  - Side Jalapenos
 
 In the app as an option or version of another item:
   - none
@@ -460,9 +472,10 @@ Possible renames (app → live):
 
 ## MOD Pizza (mod)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:52.270Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T22:33:45.265Z.
 
 New (live, not in app):
+  - 2 for $5 Cake Pops
   - Crushed Red Pepper Flake Packet
   - Fountain Drink - PICKUP ONLY
   - Pepper Packet
@@ -479,11 +492,7 @@ Gone (in app, not live):
   - Dr Pepper
   - Fanta Orange
   - Marionberry Lemonade
-  - Pink Vanilla Cake Pop
   - Powerade Mountain Berry Blast
-  - Pumpkin Spice Cake Pop
-  - Strawberry Lemonade No Name Cake
-  - The Honor Roll
   - Vintage Lemonade
 
 Possible renames (app → live):
@@ -491,12 +500,13 @@ Possible renames (app → live):
 
 ## Subway (subway)
 
-App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T21:40:49.664Z.
+App source: 2026-12-08 (published entry lastUpdated). Live checked 2026-12-15T22:33:46.521Z.
 
 New (live, not in app):
   - 6 Pack Cookie Box
   - Cookies
   - Fountain Beverage
+  - Miss Vickie's® Spicy Dill Pickle
 
 In the app as an option or version of another item:
   - Bacon, Egg & Cheese Wrap
@@ -522,7 +532,7 @@ Possible renames (app → live):
 
 ## Wingstop (wingstop)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T21:40:59.977Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T22:33:53.151Z.
 
 New (live, not in app):
   - 70 Cent Boneless Wings
@@ -652,7 +662,7 @@ Possible renames (app → live):
 
 ## Dave's Hot Chicken (daves-hot-chicken)
 
-App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T21:41:01.228Z.
+App source: 2026-12-11 (published entry lastUpdated). Live checked 2026-12-15T22:33:33.604Z.
 
 New (live, not in app):
   - (Not Chicken) Kids Meal
@@ -667,13 +677,23 @@ New (live, not in app):
   - Dave's XL Slider
   - Dave's XL Slider w/ Fries
   - Fried Pickles
+  - Frozen Hi-C Orange LavaBurst
   - Fruity Pebbles Top Loaded Shake
   - Hot Box of Minis
+  - Lemon Pepper Bites
+  - Lemon Pepper Bites w/ Fries
+  - Lemon Pepper Slider
+  - Lemon Pepper Slider w/ Fries
+  - Lemon Pepper Tender
+  - Lemon Pepper Tender w/ Fries
   - Mac Loaded Slider
   - Mac Loaded Slider w/ Fries
   - NOT CKN Mini Slider HotBox
+  - Orange Creme Slusher
   - Peppermint Oreo Top-Loaded Shake
   - Potato Roll
+  - Rickmas Meal - Bites
+  - Rickmas Meal - Slider
   - Side of Daves Sauce Dipper
   - Side of Fried Pickles
   - Side of Ranch
@@ -1045,35 +1065,6 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
-## Burger King (bk)
-
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:34.740Z.
-
-New (live, not in app):
-  - Chocolate Oreo® Shake
-  - Chocolate Shake
-  - Classic Oreo® Shake
-  - French Toast Sticks With Syrup Meals
-  - Pancake & Sausage Platter
-  - Pancake Platter
-  - Strawberry Shake
-  - Vanilla Shake
-
-In the app as an option or version of another item:
-  - none
-
-Gone (in app, not live):
-  - Bacon and Sausage, Egg, and Cheese Croissan'wich
-  - Butter Blend
-  - Chicken Jr.
-  - Crispy Tacos
-  - Fanta® Blue Raspberry Freezee King
-  - HI-C Fruit Punch
-  - Value Sprite Zero
-
-Possible renames (app → live):
-  - none
-
 ## CAVA (cava)
 
 App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:17:47.995Z.
@@ -1171,6 +1162,31 @@ Possible renames (app → live):
   - Pita → Pita Chips
   - Side Tzatziki → Tzatziki
 
+## Burger King (bk)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:33:30.866Z.
+
+New (live, not in app):
+  - Chocolate Oreo® Shake
+  - Chocolate Shake
+  - Classic Oreo® Shake
+  - French Toast Sticks With Syrup Meals
+  - Pancake & Sausage Platter
+  - Pancake Platter
+  - Strawberry Shake
+  - Vanilla Shake
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Bacon and Sausage, Egg, and Cheese Croissan'wich
+  - Crispy Tacos
+  - Value Sprite Zero
+
+Possible renames (app → live):
+  - none
+
 ## Taco Bell (tacobell)
 
 App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:26:25.575Z.
@@ -1193,25 +1209,6 @@ Gone (in app, not live):
 Possible renames (app → live):
   - none
 
-## Sweetgreen (sweetgreen)
-
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:59.505Z.
-
-New (live, not in app):
-  - none
-
-In the app as an option or version of another item:
-  - none
-
-Gone (in app, not live):
-  - Golden Hour Hummus
-  - Individually Packaged Entrée (catering, per person)
-  - Mott's Apple Juice
-  - Spicy Chicken & Hummus
-
-Possible renames (app → live):
-  - none
-
 ## Wendy's (wendys)
 
 App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:39:47.122Z.
@@ -1225,6 +1222,22 @@ In the app as an option or version of another item:
 
 Gone (in app, not live):
   - none
+
+Possible renames (app → live):
+  - none
+
+## Sweetgreen (sweetgreen)
+
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:33:50.735Z.
+
+New (live, not in app):
+  - none
+
+In the app as an option or version of another item:
+  - none
+
+Gone (in app, not live):
+  - Individually Packaged Entrée (catering, per person)
 
 Possible renames (app → live):
   - none

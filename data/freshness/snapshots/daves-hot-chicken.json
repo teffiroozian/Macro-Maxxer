@@ -1,7 +1,7 @@
 {
   "id": "daves-hot-chicken",
   "name": "Dave's Hot Chicken",
-  "checkedAt": "2026-12-15T21:41:01.228Z",
+  "checkedAt": "2026-12-15T22:33:33.604Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -53,6 +53,7 @@
     "Fried Pickles",
     "Fries",
     "Frozen Hi-C Flashin' Fruit Punch",
+    "Frozen Hi-C Orange LavaBurst",
     "Frozen Minute Maid Strawberry Lemonade",
     "Frozen Powerade Mountain Berry Blast",
     "Fruity Pebbles Top Loaded Shake",
@@ -63,15 +64,24 @@
     "Hot Box Roulette- Sliders",
     "Hot Box Roulette- Tenders",
     "Kale Slaw",
+    "Lemon Pepper Bites",
+    "Lemon Pepper Bites w/ Fries",
+    "Lemon Pepper Slider",
+    "Lemon Pepper Slider w/ Fries",
+    "Lemon Pepper Tender",
+    "Lemon Pepper Tender w/ Fries",
     "M&M Top Loaded Shake",
     "Mac & Cheese",
     "Mac Loaded Slider",
     "Mac Loaded Slider w/ Fries",
     "NOT CKN Mini Slider HotBox",
+    "Orange Creme Slusher",
     "Oreo Top Loaded Shake",
     "Peppermint Oreo Top-Loaded Shake",
     "Potato Roll",
     "Ranch Dipper",
+    "Rickmas Meal - Bites",
+    "Rickmas Meal - Slider",
     "Rocket Creme Slusher",
     "Side of Cheese Sauce",
     "Side of Dave's Sauce Dipper",
@@ -132,5 +142,5 @@
       ]
     }
   ],
-  "seconds": 5
+  "seconds": 6.1
 }

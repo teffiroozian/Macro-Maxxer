@@ -41,10 +41,13 @@
     "Chicken Caesar",
     "Chicken Parm",
     "Classic Garden",
+    "Fork",
+    "Grated Parmesan Cheese",
     "Italian",
     "Parmesan Cheese Packets",
     "Philly Cheese Steak (Pizza)",
-    "Red Pepper Packets"
+    "Red Pepper Packets",
+    "Red Pepper Seasoning Flakes"
    ],
    "app": [
     "Buffalo Chicken Sandwich",
@@ -309,6 +312,7 @@
   "mod": {
    "reviewedAt": "2026-12-15",
    "live": [
+    "2 for $5 Cake Pops",
     "Crushed Red Pepper Flake Packet",
     "Fountain Drink - PICKUP ONLY",
     "OG Pepperoni Pizza",
@@ -511,11 +515,19 @@
     "Fries",
     "Fruity Pebbles Top Loaded Shake",
     "Hot Box of Minis",
+    "Lemon Pepper Bites",
+    "Lemon Pepper Bites w/ Fries",
+    "Lemon Pepper Slider",
+    "Lemon Pepper Slider w/ Fries",
+    "Lemon Pepper Tender",
+    "Lemon Pepper Tender w/ Fries",
     "Mac Loaded Slider",
     "Mac Loaded Slider w/ Fries",
     "NOT CKN Mini Slider HotBox",
     "Peppermint Oreo Top-Loaded Shake",
     "Potato Roll",
+    "Rickmas Meal - Bites",
+    "Rickmas Meal - Slider",
     "Side of Dave's Sauce Dipper",
     "Side of Daves Sauce Dipper",
     "Side of Fried Pickles",
@@ -552,7 +564,15 @@
      "Mac Loaded Slider",
      "Fried Pickles",
      "Spicy Buffalo Mac & Cheese",
-     "Build Your Own Big Trio"
+     "Build Your Own Big Trio",
+     "Rickmas Meal - Bites",
+     "Rickmas Meal - Slider",
+     "Lemon Pepper Bites",
+     "Lemon Pepper Bites w/ Fries",
+     "Lemon Pepper Slider",
+     "Lemon Pepper Slider w/ Fries",
+     "Lemon Pepper Tender",
+     "Lemon Pepper Tender w/ Fries"
     ]
    }
   },

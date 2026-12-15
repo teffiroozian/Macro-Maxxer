@@ -1,13 +1,13 @@
 # Taco Bell — trial import review
 
-Store 036165. Menu and nutrition table captured 2026-12-15. 170 item pages captured 2026-12-15. Nothing is published.
+Store 036165. Menu and nutrition table captured 2026-12-15. 177 item pages captured 2026-12-15. Nothing is published.
 
 | | Count |
 |---|---:|
-| Products on the store menu | 157 |
-| Level 1 ready (fixed item, 4 macros, calories match the menu) | 140 |
-| Level 2 ready (items with extra variants or sizes) | 30 items, 49 choices |
-| Level 3 ready (ingredient edits) | 0 of 81 customizable items |
+| Products on the store menu | 164 |
+| Level 1 ready (fixed item, 4 macros, calories match the menu) | 147 |
+| Level 2 ready (items with extra variants or sizes) | 33 items, 54 choices |
+| Level 3 ready (ingredient edits) | 0 of 83 customizable items |
 | Bundles (party packs and kits) | 14, 14 fully resolved |
 | Level 1, incomplete (published with blanks) | 2 |
 | Held | 0 |
@@ -15,7 +15,7 @@ Store 036165. Menu and nutrition table captured 2026-12-15. 170 item pages captu
 
 ## Completeness
 
-99% of published items have full macros (153 full, 0 partial, 2 calories only). 0 items have no official calories and stay out.
+99% of published items have full macros (160 full, 0 partial, 2 calories only). 0 items have no official calories and stay out.
 
 ## Deeper search list
 
@@ -28,29 +28,14 @@ Best sellers first, then the main menu, then the rest.
 
 | Category | Verified | Listed |
 |---|---:|---:|
-| Tacos | 10 | 10 |
+| Tacos | 11 | 11 |
 | Burritos | 10 | 10 |
-| Quesadillas | 6 | 6 |
+| Quesadillas | 7 | 7 |
 | Nachos | 3 | 3 |
 | Specialties | 18 | 18 |
 | Bowls | 2 | 2 |
 
 ## Level 1 — ready
-
-### Sides
-
-- **Large Nacho Fries** — 500 cal, 6P / 52C / 29F _(panel: Large Nacho Fries; exact name)_
-- **Nacho Fries** — 350 cal, 4P / 36C / 21F _(panel: Nacho Fries; exact name)_
-- **Chips and Nacho Supreme Dip** — 360 cal, 10P / 37C / 19F _(panel: Chips and Nacho Supreme Dip; exact name)_
-- **Avocado Verde Salsa Sauce Packet** — 50 cal, 0P / 1C / 5F _(panel: Avocado Salsa Verde Packet; exact name)_
-- **Black Beans** — 50 cal, 3P / 7C / 1.5F _(panel: Black Beans (V); exact name)_
-- **Black Beans and Rice** — 160 cal, 4P / 25C / 4.5F _(panel: Black Beans & Rice (V); exact name)_
-- **Mild Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Mild Sauce Packet (V); exact name)_
-- **Hot Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Hot Sauce Packet (V); exact name)_
-- **Fire Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Fire Sauce Packet (V); exact name)_
-- **Diablo Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Diablo Sauce Packet (V); exact name)_
-- **Fritos® Flamin' Hot®** — 80 cal, 1P / 8C / 5F _(panel: Fritos Flamin' Hot Nutritionix label 10197/438506 (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
-- **Breakfast Salsa** — 0 cal, 0P / 1C / 0F _(panel: Breakfast Salsa Packet (V); exact name)_
 
 ### Tacos
 
@@ -64,6 +49,7 @@ Best sellers first, then the main menu, then the rest.
 - **Nacho Cheese Doritos® Locos Tacos** — 170 cal, 7P / 13C / 10F _(panel: Nacho Cheese Doritos® Locos Taco; same words)_
 - **Nacho Cheese Doritos® Locos Tacos Supreme®** — 190 cal, 8P / 15C / 11F _(panel: Nacho Cheese Doritos® Locos Taco Supreme®; same words)_
 - **Doritos® Cheesy Gordita Crunch - Nacho Cheese** — 480 cal, 20P / 43C / 26F _(panel: Doritos® Cheesy Gordita Crunch - Nacho Cheese; exact name)_
+- **Butter Chicken Chalupa** — 350 cal, 14P / 30C / 19F _(panel: Butter Chicken Chalupa; exact name)_
 
 ### Specialties
 
@@ -72,8 +58,6 @@ Best sellers first, then the main menu, then the rest.
 - **Crunchwrap Supreme®** — 530 cal, 15P / 74C / 20F _(panel: Crunchwrap Supreme®; exact name)_
 - **Ghost Pepper Quesarito** — 640 cal, 20P / 69C / 32F _(panel: Ghost Pepper Quesarito; exact name)_
 - **Quesarito** — 570 cal, 20P / 67C / 24F _(panel: Quesarito; exact name)_
-- **Shredded Beef Nacho Fries** — 480 cal, 13P / 42C / 30F _(panel: Shredded Beef Nacho Fries; exact name)_
-- **Supreme Nacho Fries** — 550 cal, 13P / 45C / 35F _(panel: Supreme Nacho Fries; exact name)_
 - **Flamin' Hot® Mini Taco Salad** — 430 cal, 11P / 46C / 22F _(panel: Flamin' Hot Mini Taco Salad (Taco Bell nutrition table) (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
 - **Beefy Potato Loaded Griller** — 480 cal, 12P / 56C / 23F _(panel: Beefy Potato Loaded Griller; exact name)_
 - **Mini Taco Salad** — 280 cal, 9P / 27C / 15F _(panel: Mini Taco Salad; exact name)_
@@ -85,6 +69,8 @@ Best sellers first, then the main menu, then the rest.
 - **Veggie Mexican Pizza** — 460 cal, 14P / 48C / 23F _(panel: Veggie Mexican Pizza (V); exact name)_
 - **Black Bean Crunchwrap Supreme®** — 520 cal, 13P / 78C / 17F _(panel: Black Bean Crunchwrap Supreme® (V); exact name)_
 - **Pintos N Cheese** — 170 cal, 9P / 19C / 6F _(panel: Pintos N Cheese (V); exact name)_
+- **Shredded Beef Nacho Fries** — 480 cal, 13P / 42C / 30F _(panel: Shredded Beef Nacho Fries; exact name)_
+- **Supreme Nacho Fries** — 550 cal, 13P / 45C / 35F _(panel: Supreme Nacho Fries; exact name)_
 
 ### Burritos
 
@@ -107,6 +93,7 @@ Best sellers first, then the main menu, then the rest.
 - **Cantina Chicken Rolled Quesadilla** — 570 cal, 33P / 46C / 28F _(panel: table: Cantina Chicken Rolled Quesadilla; item-page parts, item alone)_
 - **Steak Quesadilla** — 500 cal, 26P / 44C / 24F _(panel: Quesadilla - Steak; same words)_
 - **Cheese Quesadilla** — 440 cal, 18P / 43C / 22F _(panel: Cheese Quesadilla; exact name)_
+- **Butter Chicken Quesadilla** — 510 cal, 25P / 46C / 25F _(panel: Butter Chicken Quesadilla; exact name)_
 
 ### Nachos
 
@@ -139,6 +126,7 @@ Best sellers first, then the main menu, then the rest.
 - **Grande Toasted Breakfast Burrito Combo** — 730 cal, 23P / 66C / 41F _(panel: sum of parts; item-page parts)_
 - **Breakfast Quesadilla Combo** — 670 cal, 25P / 56C / 38F _(panel: sum of parts; item-page parts)_
 - **Breakfast Crunchwrap Combo** — 830 cal, 23P / 69C / 51F _(panel: sum of parts; item-page parts)_
+- **Build Your Own Luxe Box** — 930 cal, 28P / 110C / 43F _(panel: sum of parts; item-page parts)_
 
 ### Drinks
 
@@ -177,6 +165,25 @@ Best sellers first, then the main menu, then the rest.
 - **Hot Cinnabon Delights® Coffee** — 160 cal, 1P / 34C / 2F _(panel: Cinnabon® Delights™ Coffee - Hot; same words)_
 - **Regular Iced Coffee** — 0 cal, 0P / 0C / 0F _(panel: Premium Roast Coffee - Iced; exact name)_
 - **Iced Cinnabon Delights® Coffee** — 160 cal, 1P / 34C / 2F _(panel: Cinnabon® Delights™ Coffee - Iced; same words)_
+- **Pineapple Freeze** — 160 cal, 0P / 41C / 0F _(panel: Pineapple Freeze™ (16 oz); exact name)_
+- **Dirty Soda with BAJA BLAST® Zero Sugar** — 60 cal, 0P / 9C / 1F _(panel: Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (30 oz); exact name; default cup from the item page (LARGE))_
+- **Cherry Pepsi®** — 390 cal, 0P / 106C / 0F _(panel: https://www.nutritionix.com/label/popup/ingredient/10197/33490; item-page size labels)_
+- **Lipton® Unsweetened Iced Tea** — 0 cal, 0P / 0C / 0F _(panel: Lipton Unsweetened Iced Tea (16 fl oz); exact name)_
+
+### Sides
+
+- **Chips and Nacho Supreme Dip** — 360 cal, 10P / 37C / 19F _(panel: Chips and Nacho Supreme Dip; exact name)_
+- **Avocado Verde Salsa Sauce Packet** — 50 cal, 0P / 1C / 5F _(panel: Avocado Salsa Verde Packet; exact name)_
+- **Black Beans** — 50 cal, 3P / 7C / 1.5F _(panel: Black Beans (V); exact name)_
+- **Black Beans and Rice** — 160 cal, 4P / 25C / 4.5F _(panel: Black Beans & Rice (V); exact name)_
+- **Mild Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Mild Sauce Packet (V); exact name)_
+- **Hot Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Hot Sauce Packet (V); exact name)_
+- **Fire Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Fire Sauce Packet (V); exact name)_
+- **Diablo Sauce Packet** — 0 cal, 0P / 0C / 0F _(panel: Diablo Sauce Packet (V); exact name)_
+- **Fritos® Flamin' Hot®** — 80 cal, 1P / 8C / 5F _(panel: Fritos Flamin' Hot Nutritionix label 10197/438506 (carried over from 2026-12-03); carried over: live data shows 0 Cal)_
+- **Breakfast Salsa** — 0 cal, 0P / 1C / 0F _(panel: Breakfast Salsa Packet (V); exact name)_
+- **Large Nacho Fries** — 500 cal, 6P / 52C / 29F _(panel: Large Nacho Fries; exact name)_
+- **Nacho Fries** — 350 cal, 4P / 36C / 21F _(panel: Nacho Fries; exact name)_
 
 ### Bowls
 
@@ -251,6 +258,8 @@ Best sellers first, then the main menu, then the rest.
 - **Grande Toasted Breakfast Burrito Combo** — 730 cal, 23P / 66C / 41F _(item-page parts: 1 x Grande Toasted Breakfast Burrito Sausage + 1 x Hash Brown; plus a Medium Fountain Drink as a Level 2 choice)_
 - **Breakfast Quesadilla Combo** — 670 cal, 25P / 56C / 38F _(item-page parts: 1 x Breakfast Quesadilla Sausage + 1 x Hash Brown; plus a Medium Fountain Drink as a Level 2 choice)_
 - **Breakfast Crunchwrap Combo** — 830 cal, 23P / 69C / 51F _(item-page parts: 1 x Breakfast Crunchwrap Bacon + 1 x Cinnabon Delights® 2 Pack; plus a Medium Fountain Drink as a Level 2 choice)_
+- **Build Your Own Luxe Box** — 930 cal, 28P / 110C / 43F _(item-page parts: 1 x Chalupa Supreme + 1 x Bean Burrito + 1 x Chips and Nacho Cheese Sauce; plus a Choose Your Drink as a Level 2 choice)_
+- **Cherry Pepsi®** — 390 cal, 0P / 106C / 0F _(item-page size labels)_
 
 ## Level 2 — ready
 
@@ -284,6 +293,9 @@ Best sellers first, then the main menu, then the rest.
 - **Breakfast California Crunchwrap**: Sausage (700 cal)
 - **Breakfast Crunchwrap Bacon**: Steak (650 cal)
 - **Breakfast Crunchwrap Sausage**: Steak (650 cal)
+- **Pineapple Freeze**: 20 oz (190 cal)
+- **Dirty Soda with BAJA BLAST® Zero Sugar**: 16 oz (50 cal); 20 oz (60 cal)
+- **Cherry Pepsi®**: 16 oz (210 cal); 20 oz (260 cal)
 
 ## Bundles
 
@@ -389,12 +401,10 @@ Default contents: 2280 cal, 96P / 186C / 126F
 
 ## Ingredient edits (customize options)
 
-79 items offer edits: 1974 options across 41 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1894 of 1974 options have full macros. Check: 268 options also appear in the calculator's recipe for the same item. 233 agree with Taco Bell's calories within 5. In 35 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
+85 items offer edits: 1983 options across 46 ingredients. Calories come from each item page. Macros come from Taco Bell's Nutrition Calculator (tacobell.com/nutrition/calculator), which lists every ingredient per 100 g: each edit's macros are that profile scaled to Taco Bell's own unrounded calories for the edit. 1899 of 1983 options have full macros. Check: 276 options also appear in the calculator's recipe for the same item. 241 agree with Taco Bell's calories within 5. In 35 the calculator's recipe uses a different amount or a different cheese or bean than the item page; the item page's calories stand and only the profile is borrowed.
 
 - Chalupa Supreme: Cheese
 - Chicken Enchilada Burrito: Cheese
-- Shredded Beef Nacho Fries: Cheese
-- Shredded Beef Nacho Fries: Cheese
 - Avocado Ranch Chicken Stacker: Cheese
 - Avocado Ranch Chicken Stacker: Cheese
 - Cheesy Roll Up: Cheese
@@ -426,8 +436,10 @@ Default contents: 2280 cal, 96P / 186C / 126F
 - Breakfast Quesadilla Sausage: Cheese
 - Breakfast Quesadilla Bacon: Cheese
 - Breakfast Quesadilla Steak: Cheese
+- Shredded Beef Nacho Fries: Cheese
+- Shredded Beef Nacho Fries: Cheese
 
-Still calories only: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles.
+Still calories only: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles, Onion and Cilantro Blend, Make It Dirty, Make it Dirty.
 
 ## Sources
 
@@ -450,7 +462,7 @@ Still calories only: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar
 
 ## Not available
 
-- **Macros for ingredient edits: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles** (80) — searched item page customize data, ordering API (same data; product endpoints need a login), nutrition table, Nutrition Calculator on tacobell.com; found calories only. L3, recheck every 3 months; next: coffee add-ons: Taco Bell lists 0 cal and the calculator has no entry.
+- **Macros for ingredient edits: Chipotle Sauce, Sweetener - Yellow, Sweetener - Pink, Sugar, Sausage Crumbles, Onion and Cilantro Blend, Make It Dirty, Make it Dirty** (84) — searched item page customize data, ordering API (same data; product endpoints need a login), nutrition table, Nutrition Calculator on tacobell.com; found calories only. L3, recheck every 3 months; next: coffee add-ons: Taco Bell lists 0 cal and the calculator has no entry.
 
 ## Held items
 
