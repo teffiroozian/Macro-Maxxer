@@ -1,10 +1,11 @@
 {
   "id": "mod",
   "name": "MOD Pizza",
-  "checkedAt": "2026-12-15T21:40:52.270Z",
+  "checkedAt": "2026-12-15T22:33:45.265Z",
   "status": "ok",
   "reason": null,
   "items": [
+    "2 for $5 Cake Pops",
     "Aloha",
     "Apple CinnaMOD",
     "Apple Juice",
@@ -37,12 +38,16 @@
     "Parmesan Cheese Packet",
     "Pepper Packet",
     "Perfect Pesto",
+    "Pink Vanilla Cake Pop",
+    "Pumpkin Spice Cake Pop",
     "Salt Packet",
     "San Pellegrino",
     "San Pellegrino Blood Orange",
     "San Pellegrino Limonata",
     "Smoke Show",
     "Sprite",
+    "Strawberry Lemonade No Name Cake",
+    "The Honor Roll",
     "The MOD",
     "The MOD Salad",
     "Veg Out",
@@ -51,5 +56,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 0.4
+  "seconds": 1.3
 }

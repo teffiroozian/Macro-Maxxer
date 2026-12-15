@@ -1,6 +1,6 @@
 {
   "restaurant": "daves-hot-chicken",
-  "generatedAt": "2026-12-11T01:20:20.244Z",
+  "generatedAt": "2026-12-15T22:53:37.199Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-11",
     "site": "2026-12-11T00:57:16.548Z"
@@ -21,14 +21,14 @@
     }
   ],
   "score": {
-    "full": 233,
+    "full": 235,
     "partial": 0,
     "calories-only": 1,
     "none": 0,
-    "items": 58,
+    "items": 60,
     "hiddenPieces": 4,
     "bundles": 16,
-    "versions": 234
+    "versions": 236
   },
   "bundleTotals": [
     {
@@ -16099,6 +16099,79 @@
       ]
     },
     {
+      "name": "Frozen Hi-C Orange LavaBurst",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Hi-C Orange Lavaburst\"",
+          "numbers": {
+            "calories": {
+              "value": 280,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "carbs": {
+              "value": 74,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "sodium": {
+              "value": 70,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            },
+            "sugars": {
+              "value": 74,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Hi-C Orange Lavaburst\""
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Rocket Creme Slusher",
       "category": "Shakes & Frozen Drinks",
       "variants": [
@@ -16166,6 +16239,79 @@
               "level": "L1",
               "method": "published",
               "source": "drinks sheet row \"Creamy Slusher, Rocket Cream\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orange Creme Slusher",
+      "category": "Shakes & Frozen Drinks",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "drinks sheet row \"Creamy Slusher, Hi-C Orange\"",
+          "numbers": {
+            "calories": {
+              "value": 380,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "protein": {
+              "value": 4,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "carbs": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "totalFat": {
+              "value": 15,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "satFat": {
+              "value": 8,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "cholesterol": {
+              "value": 40,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "sodium": {
+              "value": 110,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
+            },
+            "sugars": {
+              "value": 65,
+              "level": "L1",
+              "method": "published",
+              "source": "drinks sheet row \"Creamy Slusher, Hi-C Orange\""
             }
           }
         }

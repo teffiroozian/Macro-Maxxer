@@ -1,0 +1,187 @@
+{
+ "url": "https://www.subway.com/api/store-menu/<id>?locale=en-us",
+ "retrievedAt": "2026-12-15T22:53:18.739Z",
+ "why": "Packaged sides store 1135-0 doesn't sell, with Subway's own printed panel (Miss Vickie's Spicy Dill Pickle).",
+ "stores": {
+  "3456-0": {
+   "products": [
+    {
+     "category": "Snacks, Sides & Desserts",
+     "masterProduct": {
+      "id": "11703",
+      "displayName": "Miss Vickie’s® Spicy Dill Pickle",
+      "slug": "miss-vickie-s-spicy-dill-pickle",
+      "image": {
+       "altText": "",
+       "ampAssetId": "",
+       "assetURN": "urn:aaid:aem:5f4f9bde-d368-411c-ae3b-d15f549c00b6",
+       "slug": "miss-vickie-s-spicy-dill-pickle",
+       "queryParams": "preset=UniversalLgSq"
+      },
+      "products": [
+       {
+        "id": "54089",
+        "name": "Miss Vickie's Spicy Dill Pickle Chip",
+        "slug": "miss-vickie-s-spicy-dill-pickle",
+        "price": 1.49,
+        "nutrition": [
+         {
+          "id": 1,
+          "displayName": "SERVING SIZE",
+          "value": 39
+         },
+         {
+          "id": 2,
+          "displayName": "CALORIES",
+          "value": 200
+         },
+         {
+          "id": 4,
+          "displayName": "TOTAL FAT (g)",
+          "value": 11
+         },
+         {
+          "id": 5,
+          "displayName": "Saturated Fat (g)",
+          "value": 1.5
+         },
+         {
+          "id": 8,
+          "displayName": "SODIUM (mg)",
+          "value": 220
+         },
+         {
+          "id": 9,
+          "displayName": "CARBOHYDRATES (g)",
+          "value": 23
+         },
+         {
+          "id": 10,
+          "displayName": "Dietary Fiber (g)",
+          "value": 2
+         },
+         {
+          "id": 11,
+          "displayName": "Sugars (g)",
+          "value": 2
+         },
+         {
+          "id": 12,
+          "displayName": "PROTEIN (g)",
+          "value": 2
+         }
+        ],
+        "image": {
+         "altText": "",
+         "ampAssetId": "",
+         "assetURN": "urn:aaid:aem:5f4f9bde-d368-411c-ae3b-d15f549c00b6",
+         "slug": "miss-vickie-s-spicy-dill-pickle",
+         "queryParams": "preset=UniversalLgSq"
+        },
+        "available": true,
+        "isQuickSell": true,
+        "isModifierFirst": false,
+        "buildName": "Side",
+        "buildTypeId": "11",
+        "pointsForProduct": {
+         "cost": 250,
+         "rewardLevelId": "0c60b83a-24cf-43bc-a18c-1ef4fd49e0a9",
+         "promotionId": 30067
+        },
+        "allergens": [
+         {
+          "id": 1,
+          "displayName": "Egg",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 2,
+          "displayName": "Fish",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 3,
+          "displayName": "Milk/Lactose",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 4,
+          "displayName": "Peanuts",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 5,
+          "displayName": "Sesame",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 6,
+          "displayName": "Shellfish",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 7,
+          "displayName": "Soybeans",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 8,
+          "displayName": "Tree Nuts",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 9,
+          "displayName": "Wheat & Gluten¹",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 10,
+          "displayName": "Sulfites",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 11,
+          "displayName": "MSG/Autolyzed Yeast Hydrolyzed Prot.²",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 12,
+          "displayName": "Nitrites/Nitrates",
+          "contains": false,
+          "mayContain": false
+         },
+         {
+          "id": 13,
+          "displayName": "Mustard",
+          "contains": false,
+          "mayContain": false
+         }
+        ],
+        "resolvedImageUrl": "https://media.subway.com/dam/urn:aaid:aem:5f4f9bde-d368-411c-ae3b-d15f549c00b6/as/miss-vickies-spicy-dill-pickle.webp?preset=UniversalLgSq&crop=0p,0p,100p,100p&width=267"
+       }
+      ],
+      "hasModifiers": false,
+      "badge": null,
+      "badges": [],
+      "displayDescription": "This isn’t just a Dill Pickle Chip, it’s SPICY Dill Pickle with the classic flavor of tangy, puckery, garlicky pickle and the added kick of spicy red pepper. All this with no artificial flavors.",
+      "defaultBuildSize": 2,
+      "isModifierFirst": false,
+      "promotions": [],
+      "resolvedImageUrl": "https://media.subway.com/dam/urn:aaid:aem:5f4f9bde-d368-411c-ae3b-d15f549c00b6/as/miss-vickies-spicy-dill-pickle.webp?preset=UniversalLgSq&crop=0p,0p,100p,100p&width=267"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -99,6 +99,15 @@ async function captureStore() {
   delete menu.Coupons; delete menu.CouponTiers; delete menu.ShortCouponDescriptions; delete menu.VirtualCoupons; // prices and deals, not food
   save("store-menu.json", { url: s.menuUrl, locatorUrl: s.locatorUrl, retrievedAt: now(), store: { id: store.StoreID, address: store.AddressDescription, isOnlineNow: store.IsOnlineNow },
     how: "order.dominos.com/power/store/<id>/menu?lang=en&structured=true, saved whole except coupons. Variants[code].Tags.DefaultToppings is each version's default build (X=1 sauce, C=1 cheese, GOB=1 garlic seasoning ...).", menu });
+  const others = {};
+  for (const [id, codes] of Object.entries(cfg.sources.otherStores.stores)) {
+    await new Promise(r => setTimeout(r, 1200));
+    const m = await get(cfg.sources.otherStores.menuUrl.replace("<id>", id));
+    const products = Object.fromEntries(codes.filter(c => m.Products[c]).map(c => [c, m.Products[c]]));
+    for (const c of codes) if (!products[c]) console.warn(`store ${id} no longer sells ${c}: check another store`);
+    others[id] = { products, variants: Object.fromEntries(Object.values(products).flatMap(p => p.Variants).map(v => [v, m.Variants[v]])) };
+  }
+  save("other-stores.json", { url: cfg.sources.otherStores.menuUrl, retrievedAt: now(), why: cfg.sources.otherStores.why, stores: others });
   console.log(`store ${store.StoreID}: ${Object.keys(menu.Products).length} products, ${Object.keys(menu.Variants).length} versions`);
 }
 

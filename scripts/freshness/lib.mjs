@@ -155,3 +155,16 @@ export function collect(obj, pick, out = []) {
   }
   return out;
 }
+
+// Read the same menu at several stores (one after another) and put the item names together. One store can drop or never
+// sell an item, so an item counts as gone only when every store lacks it. A store that fails fails the whole check:
+// a partial list would look like items disappearing.
+export async function acrossStores(stores, read) {
+  const names = new Set();
+  for (const s of stores) {
+    const got = (await read(s)).filter(Boolean);
+    if (!got.length) throw new Error(`store ${s || "(none picked)"}: no items`);
+    for (const n of got) names.add(n);
+  }
+  return [...names];
+}

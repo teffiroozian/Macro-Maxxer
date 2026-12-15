@@ -1,7 +1,7 @@
 {
   "id": "sweetgreen",
   "name": "Sweetgreen",
-  "checkedAt": "2026-12-15T21:40:59.505Z",
+  "checkedAt": "2026-12-15T22:33:50.735Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -18,6 +18,7 @@
     "Crispy Rice Treat",
     "Fresh Blackberry Basil",
     "Ginger Greens",
+    "Golden Hour Hummus",
     "Guacamole Greens",
     "Harney & Sons Organic Lemonade",
     "Harvest Bowl",
@@ -34,6 +35,7 @@
     "Loonen Still Water",
     "Mini Mezze",
     "Miso Glazed Salmon",
+    "Mott's Apple Juice",
     "OLIPOP Lemon Lime Soda",
     "OLIPOP Vintage Cola",
     "Olive Oil Tortilla",
@@ -50,6 +52,7 @@
     "Signature Lemonade",
     "Sourdough Chocolate Chip Cookie",
     "Sparkling Water",
+    "Spicy Chicken & Hummus",
     "Spindrift Lemon",
     "Spindrift Raspberry Lime",
     "Steak Honey Crunch",
@@ -61,5 +64,5 @@
   ],
   "pdfs": [],
   "linkedFrom": [],
-  "seconds": 0.5
+  "seconds": 2.4
 }

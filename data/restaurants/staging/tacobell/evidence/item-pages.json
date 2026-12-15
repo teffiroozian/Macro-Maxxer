@@ -5,85 +5,17 @@
  "scope": "every menu item (the engine uses a page only where the menu + nutrition table match fails)",
  "items": [
   {
-   "url": "/food/deals-and-combos/large-nacho-fries",
-   "name": "Large Nacho Fries",
-   "code": "28183",
-   "productType": "Combo",
-   "calories": "500",
-   "accurateCalories": "495.0220",
-   "retrievedAt": "2026-12-15T17:15:02.569Z",
-   "nutritionLabel": null,
-   "parts": [
-    {
-     "quantity": 1,
-     "code": "28184",
-     "name": "Large Seasoned Fries",
-     "calories": "440",
-     "accurateCalories": "437.9825",
-     "choice": null,
-     "size": null,
-     "minimum": 0,
-     "swapOptions": 1
-    },
-    {
-     "quantity": 1,
-     "code": "2784",
-     "name": "Nacho-Cheese Sauce",
-     "calories": "60",
-     "accurateCalories": "57.0395",
-     "choice": null,
-     "size": null,
-     "minimum": 0,
-     "swapOptions": 5
-    }
-   ]
-  },
-  {
-   "url": "/food/deals-and-combos/nacho-fries",
-   "name": "Nacho Fries",
-   "code": "28095",
-   "productType": "Combo",
-   "calories": "350",
-   "accurateCalories": "346.2731",
-   "retrievedAt": "2026-12-15T17:15:03.244Z",
-   "nutritionLabel": null,
-   "parts": [
-    {
-     "quantity": 1,
-     "code": "28068",
-     "name": "Seasoned Fries",
-     "calories": "290",
-     "accurateCalories": "289.2336",
-     "choice": null,
-     "size": null,
-     "minimum": 0,
-     "swapOptions": 1
-    },
-    {
-     "quantity": 1,
-     "code": "2784",
-     "name": "Nacho-Cheese Sauce",
-     "calories": "60",
-     "accurateCalories": "57.0395",
-     "choice": null,
-     "size": null,
-     "minimum": 0,
-     "swapOptions": 5
-    }
-   ]
-  },
-  {
    "url": "/food/tacos/soft-taco",
    "name": "Soft Taco",
    "code": "22110",
    "productType": "Standard",
    "calories": "180",
    "accurateCalories": "183.0992",
-   "retrievedAt": "2026-12-15T17:15:04.044Z",
+   "retrievedAt": "2026-12-15T22:30:53.585Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166975",
     "labelName": "Soft Taco - Beef",
-    "retrievedAt": "2026-12-15T17:15:04.608Z",
+    "retrievedAt": "2026-12-15T22:30:54.144Z",
     "unrounded": {
      "calories": 183.0992,
      "totalFat": 8.3175,
@@ -106,11 +38,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-15T17:15:05.228Z",
+   "retrievedAt": "2026-12-15T22:30:55.606Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166772",
     "labelName": "Crunchy Taco",
-    "retrievedAt": "2026-12-15T17:15:05.782Z",
+    "retrievedAt": "2026-12-15T22:30:56.164Z",
     "unrounded": {
      "calories": 166.0957,
      "totalFat": 9.3738,
@@ -133,11 +65,11 @@
    "productType": "Standard",
    "calories": "480",
    "accurateCalories": "483.6396",
-   "retrievedAt": "2026-12-15T17:15:06.701Z",
+   "retrievedAt": "2026-12-15T22:30:57.785Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/354902",
     "labelName": "Cheesy Gordita Crunch",
-    "retrievedAt": "2026-12-15T17:15:07.264Z",
+    "retrievedAt": "2026-12-15T22:30:58.344Z",
     "unrounded": {
      "calories": 483.6396,
      "totalFat": 25.7278,
@@ -160,11 +92,11 @@
    "productType": "Standard",
    "calories": "350",
    "accurateCalories": "353.7225",
-   "retrievedAt": "2026-12-15T17:15:07.866Z",
+   "retrievedAt": "2026-12-15T22:30:59.604Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166739",
     "labelName": "Chalupa Supreme® - Beef",
-    "retrievedAt": "2026-12-15T17:15:08.426Z",
+    "retrievedAt": "2026-12-15T22:31:00.165Z",
     "unrounded": {
      "calories": 353.7225,
      "totalFat": 19.6641,
@@ -187,11 +119,11 @@
    "productType": "Standard",
    "calories": "400",
    "accurateCalories": "403.9170",
-   "retrievedAt": "2026-12-15T17:15:09.163Z",
+   "retrievedAt": "2026-12-15T22:31:01.312Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166744",
     "labelName": "Cheesy Bean & Rice Burrito",
-    "retrievedAt": "2026-12-15T17:15:09.718Z",
+    "retrievedAt": "2026-12-15T22:31:01.880Z",
     "unrounded": {
      "calories": 403.917,
      "totalFat": 15.8549,
@@ -214,7 +146,7 @@
    "productType": "Standard",
    "calories": "490",
    "accurateCalories": "486.7873",
-   "retrievedAt": "2026-12-15T17:15:10.501Z",
+   "retrievedAt": "2026-12-15T22:31:03.736Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -225,11 +157,11 @@
    "productType": "Standard",
    "calories": "240",
    "accurateCalories": "237.2787",
-   "retrievedAt": "2026-12-15T17:15:11.147Z",
+   "retrievedAt": "2026-12-15T22:31:05.311Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166840",
     "labelName": "Spicy Potato Soft Taco",
-    "retrievedAt": "2026-12-15T17:15:11.698Z",
+    "retrievedAt": "2026-12-15T22:31:05.877Z",
     "unrounded": {
      "calories": 237.2787,
      "totalFat": 11.4704,
@@ -252,11 +184,11 @@
    "productType": "Standard",
    "calories": "530",
    "accurateCalories": "534.7357",
-   "retrievedAt": "2026-12-15T17:15:12.359Z",
+   "retrievedAt": "2026-12-15T22:31:07.137Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166771",
     "labelName": "Crunchwrap Supreme®",
-    "retrievedAt": "2026-12-15T17:15:12.918Z",
+    "retrievedAt": "2026-12-15T22:31:07.701Z",
     "unrounded": {
      "calories": 534.7357,
      "totalFat": 20.0174,
@@ -279,11 +211,11 @@
    "productType": "Standard",
    "calories": "490",
    "accurateCalories": "490.8043",
-   "retrievedAt": "2026-12-15T17:15:13.596Z",
+   "retrievedAt": "2026-12-15T22:31:09.036Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166718",
     "labelName": "Beefy 5-Layer Burrito",
-    "retrievedAt": "2026-12-15T17:15:14.163Z",
+    "retrievedAt": "2026-12-15T22:31:09.590Z",
     "unrounded": {
      "calories": 490.8043,
      "totalFat": 17.9311,
@@ -306,11 +238,11 @@
    "productType": "Standard",
    "calories": "730",
    "accurateCalories": "734.5650",
-   "retrievedAt": "2026-12-15T17:15:14.802Z",
+   "retrievedAt": "2026-12-15T22:31:11.353Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166812",
     "labelName": "Nachos BellGrande®",
-    "retrievedAt": "2026-12-15T17:15:15.365Z",
+    "retrievedAt": "2026-12-15T22:31:11.911Z",
     "unrounded": {
      "calories": 734.565,
      "totalFat": 38.3351,
@@ -333,11 +265,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "165.2529",
-   "retrievedAt": "2026-12-15T17:15:15.958Z",
+   "retrievedAt": "2026-12-15T22:31:13.329Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166768",
     "labelName": "Cinnamon Twists (V)",
-    "retrievedAt": "2026-12-15T17:15:16.525Z",
+    "retrievedAt": "2026-12-15T22:31:13.893Z",
     "unrounded": {
      "calories": 165.2529,
      "totalFat": 5.5175,
@@ -360,7 +292,7 @@
    "productType": "Combo",
    "calories": "500",
    "accurateCalories": "500.6691",
-   "retrievedAt": "2026-12-15T17:15:17.133Z",
+   "retrievedAt": "2026-12-15T22:31:14.809Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -394,7 +326,7 @@
    "productType": "Combo",
    "calories": "520",
    "accurateCalories": "517.6561",
-   "retrievedAt": "2026-12-15T17:15:17.743Z",
+   "retrievedAt": "2026-12-15T22:31:16.202Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -428,11 +360,11 @@
    "productType": "Standard",
    "calories": "640",
    "accurateCalories": "640.3901",
-   "retrievedAt": "2026-12-15T17:15:18.354Z",
+   "retrievedAt": "2026-12-15T22:31:16.841Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/1183633",
     "labelName": "Ghost Pepper Quesarito",
-    "retrievedAt": "2026-12-15T17:15:18.909Z",
+    "retrievedAt": "2026-12-15T22:31:17.413Z",
     "unrounded": {
      "calories": 640.3901,
      "totalFat": 31.5807,
@@ -455,11 +387,11 @@
    "productType": "Standard",
    "calories": "570",
    "accurateCalories": "568.4532",
-   "retrievedAt": "2026-12-15T17:15:19.561Z",
+   "retrievedAt": "2026-12-15T22:31:18.688Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166964",
     "labelName": "Quesarito",
-    "retrievedAt": "2026-12-15T17:15:20.113Z",
+    "retrievedAt": "2026-12-15T22:31:19.248Z",
     "unrounded": {
      "calories": 568.4532,
      "totalFat": 24.2764,
@@ -482,11 +414,11 @@
    "productType": "Standard",
    "calories": "370",
    "accurateCalories": "373.8566",
-   "retrievedAt": "2026-12-15T17:15:21.422Z",
+   "retrievedAt": "2026-12-15T22:31:20.755Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/436225",
     "labelName": "Chicken Enchilada Burrito",
-    "retrievedAt": "2026-12-15T17:15:21.986Z",
+    "retrievedAt": "2026-12-15T22:31:21.315Z",
     "unrounded": {
      "calories": 373.8566,
      "totalFat": 11.3256,
@@ -503,51 +435,13 @@
    "parts": []
   },
   {
-   "url": "/food/specialties/shredded-beef-nacho-fries",
-   "name": "Shredded Beef Nacho Fries",
-   "code": "23938",
-   "productType": "Standard",
-   "calories": "480",
-   "accurateCalories": "484.6207",
-   "retrievedAt": "2026-12-15T17:15:22.621Z",
-   "nutritionLabel": {
-    "url": "https://www.nutritionix.com/label/popup/item/10197/1108547",
-    "labelName": "Shredded Beef Nacho Fries",
-    "retrievedAt": "2026-12-15T17:15:23.169Z",
-    "unrounded": {
-     "calories": 484.6207,
-     "totalFat": 29.575,
-     "satFat": 4.4307,
-     "transFat": 0.1342,
-     "cholesterol": 24.0058,
-     "sodium": 1077.5527,
-     "carbs": 42.0172,
-     "fiber": 5.3056,
-     "sugars": 2.9997,
-     "protein": 12.593
-    }
-   },
-   "parts": []
-  },
-  {
-   "url": "/food/specialties/supreme-nacho-fries",
-   "name": "Supreme Nacho Fries",
-   "code": "28046",
-   "productType": "Standard",
-   "calories": "550",
-   "accurateCalories": "545.9356",
-   "retrievedAt": "2026-12-15T17:15:23.872Z",
-   "nutritionLabel": null,
-   "parts": []
-  },
-  {
    "url": "/food/deals-and-combos/discovery-luxe-box-13",
    "name": "Discovery Luxe Box™",
    "code": "28960",
    "productType": "Combo",
    "calories": "1070-1350",
    "accurateCalories": "1073.9381-1354.8881",
-   "retrievedAt": "2026-12-15T17:15:24.553Z",
+   "retrievedAt": "2026-12-15T22:31:23.446Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -614,7 +508,7 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:25.166Z",
+   "retrievedAt": "2026-12-15T22:31:24.536Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -625,7 +519,7 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:25.777Z",
+   "retrievedAt": "2026-12-15T22:31:25.820Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -636,7 +530,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:26.429Z",
+   "retrievedAt": "2026-12-15T22:31:26.803Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -648,7 +542,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1178635",
       "labelName": "Strawberry Horchata Refresca (20 oz)",
-      "retrievedAt": "2026-12-15T17:15:26.985Z",
+      "retrievedAt": "2026-12-15T22:31:27.430Z",
       "unrounded": {
        "calories": 243.1457,
        "totalFat": 2.6818,
@@ -673,7 +567,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:27.609Z",
+   "retrievedAt": "2026-12-15T22:31:28.375Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -685,7 +579,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1178634",
       "labelName": "Vanilla Spiced Horchata Refresca (20 oz)",
-      "retrievedAt": "2026-12-15T17:15:28.162Z",
+      "retrievedAt": "2026-12-15T22:31:28.930Z",
       "unrounded": {
        "calories": 213.3333,
        "totalFat": 2.6667,
@@ -710,7 +604,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:28.831Z",
+   "retrievedAt": "2026-12-15T22:31:30.210Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -722,7 +616,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1178636",
       "labelName": "Horchata Freeze™ (16 oz)",
-      "retrievedAt": "2026-12-15T17:15:29.384Z",
+      "retrievedAt": "2026-12-15T22:31:30.762Z",
       "unrounded": {
        "calories": 205.9502,
        "totalFat": 0.6667,
@@ -746,7 +640,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1178637",
       "labelName": "Horchata Freeze™ (20 oz)",
-      "retrievedAt": "2026-12-15T17:15:29.935Z",
+      "retrievedAt": "2026-12-15T22:31:31.310Z",
       "unrounded": {
        "calories": 245.3401,
        "totalFat": 0.6667,
@@ -771,7 +665,7 @@
    "productType": "Combo",
    "calories": "680",
    "accurateCalories": "682.6774",
-   "retrievedAt": "2026-12-15T17:15:30.650Z",
+   "retrievedAt": "2026-12-15T22:31:32.631Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -816,7 +710,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:31.471Z",
+   "retrievedAt": "2026-12-15T22:31:33.618Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -828,7 +722,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1153004",
       "labelName": "Pineapple Citrus Energy",
-      "retrievedAt": "2026-12-15T17:15:32.929Z",
+      "retrievedAt": "2026-12-15T22:31:34.174Z",
       "unrounded": {
        "calories": 50.37,
        "totalFat": 0,
@@ -853,7 +747,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:15:33.826Z",
+   "retrievedAt": "2026-12-15T22:31:35.823Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -865,7 +759,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1153003",
       "labelName": "Strawberry Tropics Energy",
-      "retrievedAt": "2026-12-15T17:15:34.386Z",
+      "retrievedAt": "2026-12-15T22:31:36.367Z",
       "unrounded": {
        "calories": 50.37,
        "totalFat": 0,
@@ -890,11 +784,11 @@
    "productType": "Standard",
    "calories": "480",
    "accurateCalories": "482.3622",
-   "retrievedAt": "2026-12-15T17:15:36.252Z",
+   "retrievedAt": "2026-12-15T22:31:37.491Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/829438",
     "labelName": "Beefy Potato Loaded Griller",
-    "retrievedAt": "2026-12-15T17:15:36.809Z",
+    "retrievedAt": "2026-12-15T22:31:38.155Z",
     "unrounded": {
      "calories": 482.3622,
      "totalFat": 23.3063,
@@ -917,11 +811,11 @@
    "productType": "Standard",
    "calories": "280",
    "accurateCalories": "278.7733",
-   "retrievedAt": "2026-12-15T17:15:37.984Z",
+   "retrievedAt": "2026-12-15T22:31:39.390Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/829439",
     "labelName": "Mini Taco Salad",
-    "retrievedAt": "2026-12-15T17:15:38.537Z",
+    "retrievedAt": "2026-12-15T22:31:39.945Z",
     "unrounded": {
      "calories": 278.7733,
      "totalFat": 15.2036,
@@ -944,7 +838,7 @@
    "productType": "Combo",
    "calories": "360",
    "accurateCalories": "356.6725",
-   "retrievedAt": "2026-12-15T17:15:39.257Z",
+   "retrievedAt": "2026-12-15T22:31:41.189Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -978,11 +872,11 @@
    "productType": "Standard",
    "calories": "350",
    "accurateCalories": "350.3152",
-   "retrievedAt": "2026-12-15T17:15:39.928Z",
+   "retrievedAt": "2026-12-15T22:31:42.598Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/964760",
     "labelName": "Avocado Ranch Chicken Stacker",
-    "retrievedAt": "2026-12-15T17:15:40.571Z",
+    "retrievedAt": "2026-12-15T22:31:43.148Z",
     "unrounded": {
      "calories": 350.3152,
      "totalFat": 14.5678,
@@ -1005,11 +899,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "174.5323",
-   "retrievedAt": "2026-12-15T17:15:41.166Z",
+   "retrievedAt": "2026-12-15T22:31:44.538Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166743",
     "labelName": "Cheesy Roll Up",
-    "retrievedAt": "2026-12-15T17:15:41.728Z",
+    "retrievedAt": "2026-12-15T22:31:45.152Z",
     "unrounded": {
      "calories": 174.5323,
      "totalFat": 7.6864,
@@ -1032,11 +926,11 @@
    "productType": "Standard",
    "calories": "320",
    "accurateCalories": "322.9435",
-   "retrievedAt": "2026-12-15T17:15:42.314Z",
+   "retrievedAt": "2026-12-15T22:31:46.221Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/441180",
     "labelName": "3-Cheese Chicken Flatbread Melt",
-    "retrievedAt": "2026-12-15T17:15:42.872Z",
+    "retrievedAt": "2026-12-15T22:31:46.762Z",
     "unrounded": {
      "calories": 322.9435,
      "totalFat": 13.5732,
@@ -1059,11 +953,11 @@
    "productType": "Standard",
    "calories": "240",
    "accurateCalories": "238.3137",
-   "retrievedAt": "2026-12-15T17:15:43.459Z",
+   "retrievedAt": "2026-12-15T22:31:48.391Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166751",
     "labelName": "Cheesy Fiesta Potatoes (V)",
-    "retrievedAt": "2026-12-15T17:15:44.016Z",
+    "retrievedAt": "2026-12-15T22:31:48.932Z",
     "unrounded": {
      "calories": 238.3137,
      "totalFat": 12.3864,
@@ -1086,11 +980,11 @@
    "productType": "Standard",
    "calories": "560",
    "accurateCalories": "561.5431",
-   "retrievedAt": "2026-12-15T17:15:44.601Z",
+   "retrievedAt": "2026-12-15T22:31:50.292Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/198433",
     "labelName": "Cheesy Double Beef Burrito",
-    "retrievedAt": "2026-12-15T17:15:45.147Z",
+    "retrievedAt": "2026-12-15T22:31:50.917Z",
     "unrounded": {
      "calories": 561.5431,
      "totalFat": 24.745,
@@ -1113,7 +1007,7 @@
    "productType": "Combo",
    "calories": "650",
    "accurateCalories": "651.7423",
-   "retrievedAt": "2026-12-15T17:15:45.769Z",
+   "retrievedAt": "2026-12-15T22:31:53.124Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1158,7 +1052,7 @@
    "productType": "Combo",
    "calories": "570",
    "accurateCalories": "574.5032",
-   "retrievedAt": "2026-12-15T17:15:46.383Z",
+   "retrievedAt": "2026-12-15T22:31:54.225Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1192,7 +1086,7 @@
    "productType": "Combo",
    "calories": "260",
    "accurateCalories": "256.1243",
-   "retrievedAt": "2026-12-15T17:15:47.016Z",
+   "retrievedAt": "2026-12-15T22:31:55.856Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1226,7 +1120,7 @@
    "productType": "Combo",
    "calories": "320",
    "accurateCalories": "318.0373",
-   "retrievedAt": "2026-12-15T17:15:47.614Z",
+   "retrievedAt": "2026-12-15T22:31:57.219Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1260,7 +1154,7 @@
    "productType": "Combo",
    "calories": "630",
    "accurateCalories": "627.6599",
-   "retrievedAt": "2026-12-15T17:15:48.242Z",
+   "retrievedAt": "2026-12-15T22:31:58.333Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1294,7 +1188,7 @@
    "productType": "Combo",
    "calories": "820-1240",
    "accurateCalories": "817.8381-1239.2581",
-   "retrievedAt": "2026-12-15T17:15:48.940Z",
+   "retrievedAt": "2026-12-15T22:32:00.675Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1361,7 +1255,7 @@
    "productType": "Combo",
    "calories": "860-1280",
    "accurateCalories": "855.6211-1277.0411",
-   "retrievedAt": "2026-12-15T17:15:49.584Z",
+   "retrievedAt": "2026-12-15T22:32:02.469Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1417,7 +1311,7 @@
    "productType": "Combo",
    "calories": "960-1380",
    "accurateCalories": "960.1454-1381.5654",
-   "retrievedAt": "2026-12-15T17:15:50.289Z",
+   "retrievedAt": "2026-12-15T22:32:04.171Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1484,11 +1378,11 @@
    "productType": "Standard",
    "calories": "50",
    "accurateCalories": "49.1706",
-   "retrievedAt": "2026-12-15T17:15:51.364Z",
+   "retrievedAt": "2026-12-15T22:32:05.795Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/441114",
     "labelName": "Avocado Salsa Verde Packet",
-    "retrievedAt": "2026-12-15T17:15:51.971Z",
+    "retrievedAt": "2026-12-15T22:32:06.423Z",
     "unrounded": {
      "calories": 49.1706,
      "totalFat": 5.0547,
@@ -1511,7 +1405,7 @@
    "productType": "Combo",
    "calories": "900-1320",
    "accurateCalories": "900.5325-1321.9525",
-   "retrievedAt": "2026-12-15T17:15:52.898Z",
+   "retrievedAt": "2026-12-15T22:32:08.560Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1556,7 +1450,7 @@
    "productType": "Combo",
    "calories": "650-1070",
    "accurateCalories": "652.8830-1074.3030",
-   "retrievedAt": "2026-12-15T17:15:53.712Z",
+   "retrievedAt": "2026-12-15T22:32:10.674Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1601,7 +1495,7 @@
    "productType": "Combo",
    "calories": "830-1250",
    "accurateCalories": "825.8605-1247.2805",
-   "retrievedAt": "2026-12-15T17:15:54.411Z",
+   "retrievedAt": "2026-12-15T22:32:13.077Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1646,7 +1540,7 @@
    "productType": "Combo",
    "calories": "700-1120",
    "accurateCalories": "700.8314-1122.2514",
-   "retrievedAt": "2026-12-15T17:15:55.128Z",
+   "retrievedAt": "2026-12-15T22:32:14.871Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1691,7 +1585,7 @@
    "productType": "Combo",
    "calories": "500-920",
    "accurateCalories": "498.2871-919.7071",
-   "retrievedAt": "2026-12-15T17:15:55.877Z",
+   "retrievedAt": "2026-12-15T22:32:17.398Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1725,7 +1619,7 @@
    "productType": "Combo",
    "calories": "560-980",
    "accurateCalories": "560.7486-982.1686",
-   "retrievedAt": "2026-12-15T17:15:56.835Z",
+   "retrievedAt": "2026-12-15T22:32:19.834Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1759,7 +1653,7 @@
    "productType": "Combo",
    "calories": "500-920",
    "accurateCalories": "499.5177-920.9377",
-   "retrievedAt": "2026-12-15T17:15:58.181Z",
+   "retrievedAt": "2026-12-15T22:32:22.788Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1793,7 +1687,7 @@
    "productType": "Combo",
    "calories": "560-980",
    "accurateCalories": "561.9795-983.3995",
-   "retrievedAt": "2026-12-15T17:15:58.873Z",
+   "retrievedAt": "2026-12-15T22:32:25.293Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1827,7 +1721,7 @@
    "productType": "Combo",
    "calories": "1150-1430",
    "accurateCalories": "1152.0353-1432.9853",
-   "retrievedAt": "2026-12-15T17:15:59.759Z",
+   "retrievedAt": "2026-12-15T22:32:27.123Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1894,7 +1788,7 @@
    "productType": "Combo",
    "calories": "820-1100",
    "accurateCalories": "822.1529-1103.1029",
-   "retrievedAt": "2026-12-15T17:16:00.549Z",
+   "retrievedAt": "2026-12-15T22:32:29.101Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -1950,11 +1844,11 @@
    "productType": "Standard",
    "calories": "200",
    "accurateCalories": "203.9197",
-   "retrievedAt": "2026-12-15T17:16:01.223Z",
+   "retrievedAt": "2026-12-15T22:32:30.248Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166837",
     "labelName": "Soft Taco Supreme®",
-    "retrievedAt": "2026-12-15T17:16:01.860Z",
+    "retrievedAt": "2026-12-15T22:32:30.862Z",
     "unrounded": {
      "calories": 203.9197,
      "totalFat": 9.3586,
@@ -1977,11 +1871,11 @@
    "productType": "Standard",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-15T17:16:02.624Z",
+   "retrievedAt": "2026-12-15T22:32:32.437Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166774",
     "labelName": "Crunchy Taco Supreme®",
-    "retrievedAt": "2026-12-15T17:16:03.171Z",
+    "retrievedAt": "2026-12-15T22:32:32.977Z",
     "unrounded": {
      "calories": 186.9162,
      "totalFat": 10.4149,
@@ -2004,11 +1898,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "166.5059",
-   "retrievedAt": "2026-12-15T17:16:03.824Z",
+   "retrievedAt": "2026-12-15T22:32:34.247Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166781",
     "labelName": "Nacho Cheese Doritos® Locos Taco",
-    "retrievedAt": "2026-12-15T17:16:04.371Z",
+    "retrievedAt": "2026-12-15T22:32:34.788Z",
     "unrounded": {
      "calories": 166.5059,
      "totalFat": 9.501,
@@ -2031,11 +1925,11 @@
    "productType": "Standard",
    "calories": "190",
    "accurateCalories": "187.3265",
-   "retrievedAt": "2026-12-15T17:16:05.158Z",
+   "retrievedAt": "2026-12-15T22:32:36.418Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166779",
     "labelName": "Nacho Cheese Doritos® Locos Taco Supreme®",
-    "retrievedAt": "2026-12-15T17:16:05.705Z",
+    "retrievedAt": "2026-12-15T22:32:36.960Z",
     "unrounded": {
      "calories": 187.3265,
      "totalFat": 10.5422,
@@ -2058,11 +1952,11 @@
    "productType": "Standard",
    "calories": "340",
    "accurateCalories": "336.2548",
-   "retrievedAt": "2026-12-15T17:16:06.350Z",
+   "retrievedAt": "2026-12-15T22:32:38.175Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/313269",
     "labelName": "Black Bean Chalupa Supreme®",
-    "retrievedAt": "2026-12-15T17:16:06.901Z",
+    "retrievedAt": "2026-12-15T22:32:38.720Z",
     "unrounded": {
      "calories": 336.2548,
      "totalFat": 16.8502,
@@ -2085,11 +1979,11 @@
    "productType": "Standard",
    "calories": "480",
    "accurateCalories": "484.0498",
-   "retrievedAt": "2026-12-15T17:16:07.634Z",
+   "retrievedAt": "2026-12-15T22:32:40.013Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166811",
     "labelName": "Doritos® Cheesy Gordita Crunch - Nacho Cheese",
-    "retrievedAt": "2026-12-15T17:16:08.186Z",
+    "retrievedAt": "2026-12-15T22:32:40.564Z",
     "unrounded": {
      "calories": 484.0498,
      "totalFat": 25.8551,
@@ -2112,11 +2006,11 @@
    "productType": "Standard",
    "calories": "690",
    "accurateCalories": "694.0313",
-   "retrievedAt": "2026-12-15T17:16:08.906Z",
+   "retrievedAt": "2026-12-15T22:32:42.306Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/277318",
     "labelName": "Grilled Cheese Burrito",
-    "retrievedAt": "2026-12-15T17:16:09.454Z",
+    "retrievedAt": "2026-12-15T22:32:42.863Z",
     "unrounded": {
      "calories": 694.0313,
      "totalFat": 35.6963,
@@ -2139,11 +2033,11 @@
    "productType": "Standard",
    "calories": "680",
    "accurateCalories": "676.5696",
-   "retrievedAt": "2026-12-15T17:16:10.359Z",
+   "retrievedAt": "2026-12-15T22:32:43.876Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/384502",
     "labelName": "Black Bean Grilled Cheese Burrito",
-    "retrievedAt": "2026-12-15T17:16:10.909Z",
+    "retrievedAt": "2026-12-15T22:32:44.431Z",
     "unrounded": {
      "calories": 676.5696,
      "totalFat": 32.8824,
@@ -2166,11 +2060,11 @@
    "productType": "Standard",
    "calories": "360",
    "accurateCalories": "359.9685",
-   "retrievedAt": "2026-12-15T17:16:11.529Z",
+   "retrievedAt": "2026-12-15T22:32:46.016Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166716",
     "labelName": "Bean Burrito",
-    "retrievedAt": "2026-12-15T17:16:12.085Z",
+    "retrievedAt": "2026-12-15T22:32:46.559Z",
     "unrounded": {
      "calories": 359.9685,
      "totalFat": 10.3991,
@@ -2193,11 +2087,11 @@
    "productType": "Standard",
    "calories": "390",
    "accurateCalories": "392.9079",
-   "retrievedAt": "2026-12-15T17:16:12.691Z",
+   "retrievedAt": "2026-12-15T22:32:48.073Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166727",
     "labelName": "Burrito Supreme® - Beef",
-    "retrievedAt": "2026-12-15T17:16:13.236Z",
+    "retrievedAt": "2026-12-15T22:32:48.642Z",
     "unrounded": {
      "calories": 392.9079,
      "totalFat": 13.8961,
@@ -2220,11 +2114,11 @@
    "productType": "Standard",
    "calories": "530",
    "accurateCalories": "526.7001",
-   "retrievedAt": "2026-12-15T17:16:13.903Z",
+   "retrievedAt": "2026-12-15T22:32:49.663Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166804",
     "labelName": "Mexican Pizza",
-    "retrievedAt": "2026-12-15T17:16:14.454Z",
+    "retrievedAt": "2026-12-15T22:32:50.209Z",
     "unrounded": {
      "calories": 526.7001,
      "totalFat": 27.2345,
@@ -2247,11 +2141,11 @@
    "productType": "Standard",
    "calories": "460",
    "accurateCalories": "458.3603",
-   "retrievedAt": "2026-12-15T17:16:15.045Z",
+   "retrievedAt": "2026-12-15T22:32:51.253Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/313286",
     "labelName": "Veggie Mexican Pizza (V)",
-    "retrievedAt": "2026-12-15T17:16:15.595Z",
+    "retrievedAt": "2026-12-15T22:32:51.796Z",
     "unrounded": {
      "calories": 458.3603,
      "totalFat": 23.1003,
@@ -2274,11 +2168,11 @@
    "productType": "Standard",
    "calories": "520",
    "accurateCalories": "517.2740",
-   "retrievedAt": "2026-12-15T17:16:16.332Z",
+   "retrievedAt": "2026-12-15T22:32:53.097Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/275133",
     "labelName": "Black Bean Crunchwrap Supreme®",
-    "retrievedAt": "2026-12-15T17:16:16.876Z",
+    "retrievedAt": "2026-12-15T22:32:53.644Z",
     "unrounded": {
      "calories": 517.274,
      "totalFat": 17.2036,
@@ -2301,11 +2195,11 @@
    "productType": "Standard",
    "calories": "230",
    "accurateCalories": "233.7531",
-   "retrievedAt": "2026-12-15T17:16:17.473Z",
+   "retrievedAt": "2026-12-15T22:32:54.589Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166761",
     "labelName": "Chips and Guacamole",
-    "retrievedAt": "2026-12-15T17:16:18.027Z",
+    "retrievedAt": "2026-12-15T22:32:55.132Z",
     "unrounded": {
      "calories": 233.7531,
      "totalFat": 14.8855,
@@ -2328,11 +2222,11 @@
    "productType": "Standard",
    "calories": "220",
    "accurateCalories": "219.5465",
-   "retrievedAt": "2026-12-15T17:16:18.662Z",
+   "retrievedAt": "2026-12-15T22:32:56.131Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166763",
     "labelName": "Chips and Nacho Cheese Sauce (V)",
-    "retrievedAt": "2026-12-15T17:16:19.224Z",
+    "retrievedAt": "2026-12-15T22:32:56.675Z",
     "unrounded": {
      "calories": 219.5465,
      "totalFat": 12.7736,
@@ -2355,11 +2249,11 @@
    "productType": "Standard",
    "calories": "50",
    "accurateCalories": "50.8781",
-   "retrievedAt": "2026-12-15T17:16:19.856Z",
+   "retrievedAt": "2026-12-15T22:32:58.147Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166945",
     "labelName": "Black Beans",
-    "retrievedAt": "2026-12-15T17:16:20.403Z",
+    "retrievedAt": "2026-12-15T22:32:58.697Z",
     "unrounded": {
      "calories": 50.8781,
      "totalFat": 1.3204,
@@ -2382,11 +2276,11 @@
    "productType": "Standard",
    "calories": "160",
    "accurateCalories": "157.6179",
-   "retrievedAt": "2026-12-15T17:16:21.062Z",
+   "retrievedAt": "2026-12-15T22:33:00.233Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166722",
     "labelName": "Black Beans & Rice",
-    "retrievedAt": "2026-12-15T17:16:21.612Z",
+    "retrievedAt": "2026-12-15T22:33:00.776Z",
     "unrounded": {
      "calories": 157.6179,
      "totalFat": 4.5586,
@@ -2409,11 +2303,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "169.7830",
-   "retrievedAt": "2026-12-15T17:16:22.318Z",
+   "retrievedAt": "2026-12-15T22:33:02.582Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166816",
     "labelName": "Pintos N Cheese",
-    "retrievedAt": "2026-12-15T17:16:22.867Z",
+    "retrievedAt": "2026-12-15T22:33:03.129Z",
     "unrounded": {
      "calories": 169.783,
      "totalFat": 6.2346,
@@ -2436,11 +2330,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "167.8962",
-   "retrievedAt": "2026-12-15T17:16:23.528Z",
+   "retrievedAt": "2026-12-15T22:33:04.319Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166766",
     "labelName": "Cinnabon® Delights™ (2 Pack)",
-    "retrievedAt": "2026-12-15T17:16:24.074Z",
+    "retrievedAt": "2026-12-15T22:33:04.876Z",
     "unrounded": {
      "calories": 167.8962,
      "totalFat": 11.3409,
@@ -2463,11 +2357,11 @@
    "productType": "Standard",
    "calories": "1010",
    "accurateCalories": "1007.3773",
-   "retrievedAt": "2026-12-15T17:16:24.815Z",
+   "retrievedAt": "2026-12-15T22:33:06.417Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166765",
     "labelName": "Cinnabon® Delights™ (12 Pack - Serves 4)",
-    "retrievedAt": "2026-12-15T17:16:25.358Z",
+    "retrievedAt": "2026-12-15T22:33:06.980Z",
     "unrounded": {
      "calories": 1007.3773,
      "totalFat": 68.0453,
@@ -2490,11 +2384,11 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "1.4931",
-   "retrievedAt": "2026-12-15T17:16:26.116Z",
+   "retrievedAt": "2026-12-15T22:33:08.054Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/314994",
     "labelName": "Mild Sauce Packet (V)",
-    "retrievedAt": "2026-12-15T17:16:26.684Z",
+    "retrievedAt": "2026-12-15T22:33:08.598Z",
     "unrounded": {
      "calories": 1.4931,
      "totalFat": 0.0185,
@@ -2517,11 +2411,11 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "1.6360",
-   "retrievedAt": "2026-12-15T17:16:27.304Z",
+   "retrievedAt": "2026-12-15T22:33:09.564Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/314995",
     "labelName": "Hot Sauce Packet (V)",
-    "retrievedAt": "2026-12-15T17:16:27.850Z",
+    "retrievedAt": "2026-12-15T22:33:10.118Z",
     "unrounded": {
      "calories": 1.636,
      "totalFat": 0.0036,
@@ -2544,11 +2438,11 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "2.0462",
-   "retrievedAt": "2026-12-15T17:16:28.433Z",
+   "retrievedAt": "2026-12-15T22:33:11.152Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/314996",
     "labelName": "Fire Sauce Packet (V)",
-    "retrievedAt": "2026-12-15T17:16:28.980Z",
+    "retrievedAt": "2026-12-15T22:33:11.705Z",
     "unrounded": {
      "calories": 2.0462,
      "totalFat": 0,
@@ -2571,11 +2465,11 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "2.2623",
-   "retrievedAt": "2026-12-15T17:16:29.582Z",
+   "retrievedAt": "2026-12-15T22:33:12.760Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/314997",
     "labelName": "Diablo Sauce Packet (V)",
-    "retrievedAt": "2026-12-15T17:16:30.129Z",
+    "retrievedAt": "2026-12-15T22:33:13.309Z",
     "unrounded": {
      "calories": 2.2623,
      "totalFat": 0.022,
@@ -2598,11 +2492,11 @@
    "productType": "Standard",
    "calories": "220",
    "accurateCalories": "215.8106",
-   "retrievedAt": "2026-12-15T17:16:30.715Z",
+   "retrievedAt": "2026-12-15T22:33:14.280Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/1190478",
     "labelName": "Ghost Pepper Sauce (1.5 oz)",
-    "retrievedAt": "2026-12-15T17:16:31.262Z",
+    "retrievedAt": "2026-12-15T22:33:14.832Z",
     "unrounded": {
      "calories": 215.8106,
      "totalFat": 21.9127,
@@ -2625,11 +2519,11 @@
    "productType": "Standard",
    "calories": "5",
    "accurateCalories": "5.5250",
-   "retrievedAt": "2026-12-15T17:16:31.861Z",
+   "retrievedAt": "2026-12-15T22:33:15.855Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/1112654",
     "labelName": "Cilantro & Onion Blend (0.5 oz)",
-    "retrievedAt": "2026-12-15T17:16:32.412Z",
+    "retrievedAt": "2026-12-15T22:33:16.491Z",
     "unrounded": {
      "calories": 5.525,
      "totalFat": 0.018,
@@ -2652,7 +2546,7 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:33.086Z",
+   "retrievedAt": "2026-12-15T22:33:18.014Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -2663,7 +2557,7 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:33.699Z",
+   "retrievedAt": "2026-12-15T22:33:19.368Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -2674,7 +2568,7 @@
    "productType": "Standard",
    "calories": "60",
    "accurateCalories": "57.0395",
-   "retrievedAt": "2026-12-15T17:16:34.306Z",
+   "retrievedAt": "2026-12-15T22:33:20.430Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -2685,11 +2579,11 @@
    "productType": "Standard",
    "calories": "35",
    "accurateCalories": "36.5383",
-   "retrievedAt": "2026-12-15T17:16:34.925Z",
+   "retrievedAt": "2026-12-15T22:33:21.703Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/244189",
     "labelName": "Sour Cream (1.2 oz)",
-    "retrievedAt": "2026-12-15T17:16:35.608Z",
+    "retrievedAt": "2026-12-15T22:33:22.338Z",
     "unrounded": {
      "calories": 36.5383,
      "totalFat": 2.0256,
@@ -2712,11 +2606,11 @@
    "productType": "Standard",
    "calories": "180",
    "accurateCalories": "177.3801",
-   "retrievedAt": "2026-12-15T17:16:36.185Z",
+   "retrievedAt": "2026-12-15T22:33:23.290Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/244195",
     "labelName": "Creamy Jalapeno Sauce 1.5 oz",
-    "retrievedAt": "2026-12-15T17:16:36.731Z",
+    "retrievedAt": "2026-12-15T22:33:23.841Z",
     "unrounded": {
      "calories": 177.3801,
      "totalFat": 16.8451,
@@ -2739,11 +2633,11 @@
    "productType": "Standard",
    "calories": "70",
    "accurateCalories": "71.2457",
-   "retrievedAt": "2026-12-15T17:16:37.447Z",
+   "retrievedAt": "2026-12-15T22:33:24.768Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/244190",
     "labelName": "Guacamole (1.6 oz)",
-    "retrievedAt": "2026-12-15T17:16:38.087Z",
+    "retrievedAt": "2026-12-15T22:33:25.430Z",
     "unrounded": {
      "calories": 71.2457,
      "totalFat": 6.2505,
@@ -2766,11 +2660,11 @@
    "productType": "Standard",
    "calories": "200",
    "accurateCalories": "200.6774",
-   "retrievedAt": "2026-12-15T17:16:38.708Z",
+   "retrievedAt": "2026-12-15T22:33:26.525Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/299109",
     "labelName": "Creamy Chipotle Sauce (1.5 oz)",
-    "retrievedAt": "2026-12-15T17:16:39.252Z",
+    "retrievedAt": "2026-12-15T22:33:27.077Z",
     "unrounded": {
      "calories": 200.6774,
      "totalFat": 19.7623,
@@ -2793,11 +2687,11 @@
    "productType": "Standard",
    "calories": "220",
    "accurateCalories": "217.1811",
-   "retrievedAt": "2026-12-15T17:16:39.816Z",
+   "retrievedAt": "2026-12-15T22:33:28.216Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/244198",
     "labelName": "Avocado Ranch Sauce (1.5 oz)",
-    "retrievedAt": "2026-12-15T17:16:40.365Z",
+    "retrievedAt": "2026-12-15T22:33:28.779Z",
     "unrounded": {
      "calories": 217.1811,
      "totalFat": 21.6674,
@@ -2820,11 +2714,11 @@
    "productType": "Standard",
    "calories": "5",
    "accurateCalories": "5.4545",
-   "retrievedAt": "2026-12-15T17:16:41.015Z",
+   "retrievedAt": "2026-12-15T22:33:30.387Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/646137",
     "labelName": "Green Sauce (1 oz)",
-    "retrievedAt": "2026-12-15T17:16:41.561Z",
+    "retrievedAt": "2026-12-15T22:33:30.938Z",
     "unrounded": {
      "calories": 5.4545,
      "totalFat": 0.0261,
@@ -2847,11 +2741,11 @@
    "productType": "Standard",
    "calories": "200",
    "accurateCalories": "197.5706",
-   "retrievedAt": "2026-12-15T17:16:42.186Z",
+   "retrievedAt": "2026-12-15T22:33:32.193Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/244197",
     "labelName": "Spicy Ranch (1.5 oz)",
-    "retrievedAt": "2026-12-15T17:16:42.743Z",
+    "retrievedAt": "2026-12-15T22:33:32.844Z",
     "unrounded": {
      "calories": 197.5706,
      "totalFat": 19.2791,
@@ -2874,11 +2768,11 @@
    "productType": "Standard",
    "calories": "15",
    "accurateCalories": "16.9870",
-   "retrievedAt": "2026-12-15T17:16:43.387Z",
+   "retrievedAt": "2026-12-15T22:33:34.206Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/354341",
     "labelName": "Red Sauce (1.6 oz)",
-    "retrievedAt": "2026-12-15T17:16:43.940Z",
+    "retrievedAt": "2026-12-15T22:33:34.923Z",
     "unrounded": {
      "calories": 16.987,
      "totalFat": 0,
@@ -2901,11 +2795,11 @@
    "productType": "Standard",
    "calories": "15",
    "accurateCalories": "16.6185",
-   "retrievedAt": "2026-12-15T17:16:44.584Z",
+   "retrievedAt": "2026-12-15T22:33:36.652Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/627382",
     "labelName": "Mexican Pizza Sauce (2 oz)",
-    "retrievedAt": "2026-12-15T17:16:45.233Z",
+    "retrievedAt": "2026-12-15T22:33:37.200Z",
     "unrounded": {
      "calories": 16.6185,
      "totalFat": 0,
@@ -2928,7 +2822,7 @@
    "productType": "Standard",
    "calories": "500",
    "accurateCalories": "497.5156",
-   "retrievedAt": "2026-12-15T17:16:45.834Z",
+   "retrievedAt": "2026-12-15T22:33:38.479Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -2939,7 +2833,7 @@
    "productType": "Standard",
    "calories": "440",
    "accurateCalories": "442.2876",
-   "retrievedAt": "2026-12-15T17:16:46.406Z",
+   "retrievedAt": "2026-12-15T22:33:39.530Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -2950,7 +2844,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:46.982Z",
+   "retrievedAt": "2026-12-15T22:33:40.497Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -2962,7 +2856,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/651914",
       "labelName": "Mtn Dew® Baja Blast™ Dirty Soda Freeze (16 oz)",
-      "retrievedAt": "2026-12-15T17:16:47.535Z",
+      "retrievedAt": "2026-12-15T22:33:41.058Z",
       "unrounded": {
        "calories": 193.5534,
        "totalFat": 0.9254,
@@ -2986,7 +2880,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/651915",
       "labelName": "Mtn Dew® Baja Blast™ Dirty Soda Freeze (20 oz)",
-      "retrievedAt": "2026-12-15T17:16:48.088Z",
+      "retrievedAt": "2026-12-15T22:33:41.611Z",
       "unrounded": {
        "calories": 232.2933,
        "totalFat": 0.9254,
@@ -3011,7 +2905,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:48.687Z",
+   "retrievedAt": "2026-12-15T22:33:42.774Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3023,7 +2917,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071307",
       "labelName": "Mtn Dew® Baja Blast™ Dirty Soda (30 oz)",
-      "retrievedAt": "2026-12-15T17:16:49.333Z",
+      "retrievedAt": "2026-12-15T22:33:43.326Z",
       "unrounded": {
        "calories": 464.215,
        "totalFat": 0.969,
@@ -3048,7 +2942,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:49.937Z",
+   "retrievedAt": "2026-12-15T22:33:44.462Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3060,7 +2954,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071311",
       "labelName": "Mtn Dew® Baja Midnight Dirty Soda (16 oz)",
-      "retrievedAt": "2026-12-15T17:16:50.482Z",
+      "retrievedAt": "2026-12-15T22:33:45.114Z",
       "unrounded": {
        "calories": 270.545,
        "totalFat": 0.969,
@@ -3084,7 +2978,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071312",
       "labelName": "Mtn Dew® Baja Midnight Dirty Soda (20 oz)",
-      "retrievedAt": "2026-12-15T17:16:51.035Z",
+      "retrievedAt": "2026-12-15T22:33:45.739Z",
       "unrounded": {
        "calories": 326.695,
        "totalFat": 0.969,
@@ -3108,7 +3002,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071313",
       "labelName": "Mtn Dew® Baja Midnight Dirty Soda (30 oz)",
-      "retrievedAt": "2026-12-15T17:16:51.593Z",
+      "retrievedAt": "2026-12-15T22:33:46.333Z",
       "unrounded": {
        "calories": 467.055,
        "totalFat": 0.969,
@@ -3133,7 +3027,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:52.191Z",
+   "retrievedAt": "2026-12-15T22:33:47.838Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3145,7 +3039,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071320",
       "labelName": "Pepsi® Dirty Soda (16 oz)",
-      "retrievedAt": "2026-12-15T17:16:52.736Z",
+      "retrievedAt": "2026-12-15T22:33:48.400Z",
       "unrounded": {
        "calories": 248.575,
        "totalFat": 0.969,
@@ -3169,7 +3063,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071321",
       "labelName": "Pepsi® Dirty Soda (20 oz)",
-      "retrievedAt": "2026-12-15T17:16:53.285Z",
+      "retrievedAt": "2026-12-15T22:33:49.057Z",
       "unrounded": {
        "calories": 299.225,
        "totalFat": 0.969,
@@ -3193,7 +3087,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071322",
       "labelName": "Pepsi® Dirty Soda (30 oz)",
-      "retrievedAt": "2026-12-15T17:16:53.830Z",
+      "retrievedAt": "2026-12-15T22:33:49.616Z",
       "unrounded": {
        "calories": 425.845,
        "totalFat": 0.969,
@@ -3218,7 +3112,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:54.446Z",
+   "retrievedAt": "2026-12-15T22:33:50.801Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3230,7 +3124,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071332",
       "labelName": "Tropicana® Dirty Lemonade (16 oz)",
-      "retrievedAt": "2026-12-15T17:16:54.996Z",
+      "retrievedAt": "2026-12-15T22:33:51.356Z",
       "unrounded": {
        "calories": 112.315,
        "totalFat": 0.969,
@@ -3254,7 +3148,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071333",
       "labelName": "Tropicana® Dirty Lemonade (20 oz)",
-      "retrievedAt": "2026-12-15T17:16:55.550Z",
+      "retrievedAt": "2026-12-15T22:33:51.906Z",
       "unrounded": {
        "calories": 128.905,
        "totalFat": 0.969,
@@ -3278,7 +3172,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/1071334",
       "labelName": "Tropicana® Dirty Lemonade (30 oz)",
-      "retrievedAt": "2026-12-15T17:16:56.104Z",
+      "retrievedAt": "2026-12-15T22:33:52.553Z",
       "unrounded": {
        "calories": 170.365,
        "totalFat": 0.969,
@@ -3303,7 +3197,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:56.848Z",
+   "retrievedAt": "2026-12-15T22:33:53.604Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3315,7 +3209,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/294882",
       "labelName": "Midnight Mtn Dew® Baja Blast™ (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:16:57.496Z",
+      "retrievedAt": "2026-12-15T22:33:54.298Z",
       "unrounded": {
        "calories": 224.57,
        "totalFat": 0,
@@ -3339,7 +3233,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/294883",
       "labelName": "Midnight Mtn Dew® Baja Blast™ (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:16:58.162Z",
+      "retrievedAt": "2026-12-15T22:33:54.965Z",
       "unrounded": {
        "calories": 280.72,
        "totalFat": 0,
@@ -3363,7 +3257,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/294884",
       "labelName": "Midnight Mtn Dew® Baja Blast™ (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:16:58.807Z",
+      "retrievedAt": "2026-12-15T22:33:55.699Z",
       "unrounded": {
        "calories": 421.08,
        "totalFat": 0,
@@ -3388,7 +3282,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:16:59.416Z",
+   "retrievedAt": "2026-12-15T22:33:56.941Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3400,7 +3294,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/829821",
       "labelName": "Strawberry Passionfruit Agua Refresca",
-      "retrievedAt": "2026-12-15T17:17:00.063Z",
+      "retrievedAt": "2026-12-15T22:33:57.500Z",
       "unrounded": {
        "calories": 168.0924,
        "totalFat": 0.0152,
@@ -3425,7 +3319,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:00.672Z",
+   "retrievedAt": "2026-12-15T22:33:58.650Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3437,7 +3331,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/829825",
       "labelName": "Mango Peach Agua Refresca",
-      "retrievedAt": "2026-12-15T17:17:01.222Z",
+      "retrievedAt": "2026-12-15T22:33:59.201Z",
       "unrounded": {
        "calories": 168.2639,
        "totalFat": 0.0316,
@@ -3462,7 +3356,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:01.879Z",
+   "retrievedAt": "2026-12-15T22:34:00.445Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3474,7 +3368,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/829823",
       "labelName": "Dragonfruit Berry Agua Refresca",
-      "retrievedAt": "2026-12-15T17:17:02.442Z",
+      "retrievedAt": "2026-12-15T22:34:00.998Z",
       "unrounded": {
        "calories": 177.2347,
        "totalFat": 0.0885,
@@ -3499,7 +3393,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:04.628Z",
+   "retrievedAt": "2026-12-15T22:34:03.301Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3511,7 +3405,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/195503",
       "labelName": "Mtn Dew® Baja Blast Freeze™ (16 oz)",
-      "retrievedAt": "2026-12-15T17:17:05.263Z",
+      "retrievedAt": "2026-12-15T22:34:03.853Z",
       "unrounded": {
        "calories": 154.95,
        "totalFat": 0.01,
@@ -3535,7 +3429,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/195504",
       "labelName": "Mtn Dew® Baja Blast Freeze™ (20 oz)",
-      "retrievedAt": "2026-12-15T17:17:05.808Z",
+      "retrievedAt": "2026-12-15T22:34:04.405Z",
       "unrounded": {
        "calories": 193.69,
        "totalFat": 0.01,
@@ -3560,7 +3454,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:06.381Z",
+   "retrievedAt": "2026-12-15T22:34:05.807Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3572,7 +3466,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33454",
       "labelName": "Pepsi® (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:07.022Z",
+      "retrievedAt": "2026-12-15T22:34:06.453Z",
       "unrounded": {
        "calories": 202.6,
        "totalFat": 0,
@@ -3596,7 +3490,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33471",
       "labelName": "Pepsi® (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:07.671Z",
+      "retrievedAt": "2026-12-15T22:34:07.103Z",
       "unrounded": {
        "calories": 253.25,
        "totalFat": 0,
@@ -3620,7 +3514,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33489",
       "labelName": "Pepsi® (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:08.312Z",
+      "retrievedAt": "2026-12-15T22:34:07.749Z",
       "unrounded": {
        "calories": 379.87,
        "totalFat": 0,
@@ -3645,7 +3539,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:08.893Z",
+   "retrievedAt": "2026-12-15T22:34:08.986Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3657,7 +3551,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33443",
       "labelName": "Diet Pepsi® (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:09.927Z",
+      "retrievedAt": "2026-12-15T22:34:09.639Z",
       "unrounded": {
        "calories": 0.78,
        "totalFat": 0,
@@ -3681,7 +3575,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33460",
       "labelName": "Diet Pepsi® (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:10.571Z",
+      "retrievedAt": "2026-12-15T22:34:10.339Z",
       "unrounded": {
        "calories": 0.98,
        "totalFat": 0,
@@ -3705,7 +3599,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33477",
       "labelName": "Diet Pepsi® (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:11.220Z",
+      "retrievedAt": "2026-12-15T22:34:10.998Z",
       "unrounded": {
        "calories": 1.47,
        "totalFat": 0,
@@ -3730,7 +3624,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:12.083Z",
+   "retrievedAt": "2026-12-15T22:34:12.164Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3742,7 +3636,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33711",
       "labelName": "Pepsi® Zero Sugar (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:12.732Z",
+      "retrievedAt": "2026-12-15T22:34:12.820Z",
       "unrounded": {
        "calories": 1.56,
        "totalFat": 0,
@@ -3766,7 +3660,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33712",
       "labelName": "Pepsi® Zero Sugar (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:13.370Z",
+      "retrievedAt": "2026-12-15T22:34:13.492Z",
       "unrounded": {
        "calories": 1.95,
        "totalFat": 0,
@@ -3790,7 +3684,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/44570",
       "labelName": "Pepsi® Zero Sugar (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:14.045Z",
+      "retrievedAt": "2026-12-15T22:34:14.157Z",
       "unrounded": {
        "calories": 2.92,
        "totalFat": 0,
@@ -3815,7 +3709,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:14.725Z",
+   "retrievedAt": "2026-12-15T22:34:15.344Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3827,7 +3721,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33449",
       "labelName": "Mtn Dew® (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:15.372Z",
+      "retrievedAt": "2026-12-15T22:34:16.008Z",
       "unrounded": {
        "calories": 224.76,
        "totalFat": 0.01,
@@ -3851,7 +3745,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33466",
       "labelName": "Mtn Dew® (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:16.018Z",
+      "retrievedAt": "2026-12-15T22:34:16.661Z",
       "unrounded": {
        "calories": 280.95,
        "totalFat": 0.01,
@@ -3875,7 +3769,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33483",
       "labelName": "Mtn Dew® (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:16.715Z",
+      "retrievedAt": "2026-12-15T22:34:17.305Z",
       "unrounded": {
        "calories": 421.42,
        "totalFat": 0.02,
@@ -3900,7 +3794,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:17.343Z",
+   "retrievedAt": "2026-12-15T22:34:18.265Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -3911,7 +3805,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:17.979Z",
+   "retrievedAt": "2026-12-15T22:34:19.555Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -3923,7 +3817,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33450",
       "labelName": "Mtn Dew® Baja Blast™ (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:18.629Z",
+      "retrievedAt": "2026-12-15T22:34:20.208Z",
       "unrounded": {
        "calories": 223.06,
        "totalFat": 0,
@@ -3947,7 +3841,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33467",
       "labelName": "Mtn Dew® Baja Blast™ (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:19.281Z",
+      "retrievedAt": "2026-12-15T22:34:20.930Z",
       "unrounded": {
        "calories": 278.83,
        "totalFat": 0,
@@ -3971,7 +3865,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33484",
       "labelName": "Mtn Dew® Baja Blast™ (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:19.940Z",
+      "retrievedAt": "2026-12-15T22:34:21.577Z",
       "unrounded": {
        "calories": 418.24,
        "totalFat": 0,
@@ -3996,7 +3890,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:20.521Z",
+   "retrievedAt": "2026-12-15T22:34:22.860Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4008,7 +3902,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/44567",
       "labelName": "Mtn Dew® Baja Blast Zero Sugar (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:21.171Z",
+      "retrievedAt": "2026-12-15T22:34:23.515Z",
       "unrounded": {
        "calories": 7.49,
        "totalFat": 0,
@@ -4032,7 +3926,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/44568",
       "labelName": "Mtn Dew® Baja Blast Zero Sugar (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:21.823Z",
+      "retrievedAt": "2026-12-15T22:34:24.168Z",
       "unrounded": {
        "calories": 9.36,
        "totalFat": 0,
@@ -4056,7 +3950,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/44569",
       "labelName": "Mtn Dew® Baja Blast Zero Sugar (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:22.466Z",
+      "retrievedAt": "2026-12-15T22:34:24.851Z",
       "unrounded": {
        "calories": 14.04,
        "totalFat": 0,
@@ -4081,7 +3975,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:23.067Z",
+   "retrievedAt": "2026-12-15T22:34:26.244Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4093,7 +3987,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33453",
       "labelName": "Mug® Root Beer (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:23.718Z",
+      "retrievedAt": "2026-12-15T22:34:26.975Z",
       "unrounded": {
        "calories": 192.41,
        "totalFat": 0,
@@ -4117,7 +4011,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33470",
       "labelName": "Mug® Root Beer (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:24.374Z",
+      "retrievedAt": "2026-12-15T22:34:27.630Z",
       "unrounded": {
        "calories": 240.52,
        "totalFat": 0,
@@ -4141,7 +4035,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33488",
       "labelName": "Mug® Root Beer (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:25.028Z",
+      "retrievedAt": "2026-12-15T22:34:28.686Z",
       "unrounded": {
        "calories": 360.78,
        "totalFat": 0,
@@ -4166,7 +4060,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:25.607Z",
+   "retrievedAt": "2026-12-15T22:34:29.919Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4178,7 +4072,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/110589",
       "labelName": "Starry® (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:26.268Z",
+      "retrievedAt": "2026-12-15T22:34:30.646Z",
       "unrounded": {
        "calories": 195.16,
        "totalFat": 0,
@@ -4202,7 +4096,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/110590",
       "labelName": "Starry® (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:26.915Z",
+      "retrievedAt": "2026-12-15T22:34:31.686Z",
       "unrounded": {
        "calories": 243.95,
        "totalFat": 0,
@@ -4226,7 +4120,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/110591",
       "labelName": "Starry® (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:27.557Z",
+      "retrievedAt": "2026-12-15T22:34:32.352Z",
       "unrounded": {
        "calories": 365.93,
        "totalFat": 0,
@@ -4251,7 +4145,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:28.146Z",
+   "retrievedAt": "2026-12-15T22:34:33.590Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4263,7 +4157,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33728",
       "labelName": "G2 - Fruit Punch (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:28.801Z",
+      "retrievedAt": "2026-12-15T22:34:34.305Z",
       "unrounded": {
        "calories": 42.58,
        "totalFat": 0,
@@ -4287,7 +4181,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33729",
       "labelName": "G2 - Fruit Punch (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:29.454Z",
+      "retrievedAt": "2026-12-15T22:34:34.972Z",
       "unrounded": {
        "calories": 53.22,
        "totalFat": 0,
@@ -4311,7 +4205,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33730",
       "labelName": "G2 - Fruit Punch (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:30.104Z",
+      "retrievedAt": "2026-12-15T22:34:35.680Z",
       "unrounded": {
        "calories": 79.83,
        "totalFat": 0,
@@ -4336,7 +4230,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:31.693Z",
+   "retrievedAt": "2026-12-15T22:34:37.563Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4348,7 +4242,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33441",
       "labelName": "Brisk® Mango Iced Tea (16 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:32.349Z",
+      "retrievedAt": "2026-12-15T22:34:38.207Z",
       "unrounded": {
        "calories": 89.31,
        "totalFat": 0,
@@ -4372,7 +4266,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33458",
       "labelName": "Brisk® Mango Iced Tea (20 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:32.994Z",
+      "retrievedAt": "2026-12-15T22:34:38.858Z",
       "unrounded": {
        "calories": 111.63,
        "totalFat": 0.01,
@@ -4396,7 +4290,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33475",
       "labelName": "Brisk® Mango Iced Tea (30 fl oz)",
-      "retrievedAt": "2026-12-15T17:17:33.639Z",
+      "retrievedAt": "2026-12-15T22:34:39.549Z",
       "unrounded": {
        "calories": 167.45,
        "totalFat": 0.01,
@@ -4421,7 +4315,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:34.273Z",
+   "retrievedAt": "2026-12-15T22:34:40.598Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4432,7 +4326,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:34.862Z",
+   "retrievedAt": "2026-12-15T22:34:41.645Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4444,7 +4338,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/169302",
       "labelName": "Orange Juice",
-      "retrievedAt": "2026-12-15T17:17:35.433Z",
+      "retrievedAt": "2026-12-15T22:34:42.216Z",
       "unrounded": {
        "calories": 140,
        "totalFat": 0,
@@ -4469,7 +4363,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:36.044Z",
+   "retrievedAt": "2026-12-15T22:34:43.745Z",
    "nutritionLabel": null,
    "sizeLabels": [
     {
@@ -4481,7 +4375,7 @@
      "label": {
       "url": "https://www.nutritionix.com/label/popup/item/10197/216679",
       "labelName": "Lowfat Milk - Federal (Regional)",
-      "retrievedAt": "2026-12-15T17:17:36.600Z",
+      "retrievedAt": "2026-12-15T22:34:44.456Z",
       "unrounded": {
        "calories": 84.9747,
        "totalFat": 1.9845,
@@ -4506,7 +4400,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:37.347Z",
+   "retrievedAt": "2026-12-15T22:34:45.439Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4517,7 +4411,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:37.988Z",
+   "retrievedAt": "2026-12-15T22:34:46.787Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4528,7 +4422,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:38.720Z",
+   "retrievedAt": "2026-12-15T22:34:48.267Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4539,7 +4433,7 @@
    "productType": "Drink",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:17:39.363Z",
+   "retrievedAt": "2026-12-15T22:34:49.839Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4550,7 +4444,7 @@
    "productType": "PartyPack",
    "calories": "0-1120",
    "accurateCalories": "0.0000-1123.8000",
-   "retrievedAt": "2026-12-15T17:17:39.964Z",
+   "retrievedAt": "2026-12-15T22:34:51.537Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4573,7 +4467,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.5059",
-   "retrievedAt": "2026-12-15T17:17:40.628Z",
+   "retrievedAt": "2026-12-15T22:34:52.993Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4596,7 +4490,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "187.3265",
-   "retrievedAt": "2026-12-15T17:17:41.251Z",
+   "retrievedAt": "2026-12-15T22:34:54.298Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4619,7 +4513,7 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-15T17:17:41.876Z",
+   "retrievedAt": "2026-12-15T22:34:55.826Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4675,7 +4569,7 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-15T17:17:42.577Z",
+   "retrievedAt": "2026-12-15T22:34:57.385Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4731,7 +4625,7 @@
    "productType": "PartyPack",
    "calories": "220-440",
    "accurateCalories": "219.5465-442.2876",
-   "retrievedAt": "2026-12-15T17:17:43.288Z",
+   "retrievedAt": "2026-12-15T22:34:58.761Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4787,7 +4681,7 @@
    "productType": "PartyPack",
    "calories": "170-490",
    "accurateCalories": "166.0957-490.8043",
-   "retrievedAt": "2026-12-15T17:17:44.009Z",
+   "retrievedAt": "2026-12-15T22:35:00.983Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4821,7 +4715,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-15T17:17:44.750Z",
+   "retrievedAt": "2026-12-15T22:35:02.545Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4844,7 +4738,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-15T17:17:45.387Z",
+   "retrievedAt": "2026-12-15T22:35:04.190Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4867,7 +4761,7 @@
    "productType": "PartyPack",
    "calories": "180",
    "accurateCalories": "183.0992",
-   "retrievedAt": "2026-12-15T17:17:46.066Z",
+   "retrievedAt": "2026-12-15T22:35:05.811Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4890,7 +4784,7 @@
    "productType": "PartyPack",
    "calories": "200",
    "accurateCalories": "203.9197",
-   "retrievedAt": "2026-12-15T17:17:46.693Z",
+   "retrievedAt": "2026-12-15T22:35:07.566Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4913,7 +4807,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-15T17:17:47.310Z",
+   "retrievedAt": "2026-12-15T22:35:09.250Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4947,7 +4841,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-15T17:17:47.973Z",
+   "retrievedAt": "2026-12-15T22:35:10.824Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -4981,7 +4875,7 @@
    "productType": "Standard",
    "calories": "510",
    "accurateCalories": "513.3874",
-   "retrievedAt": "2026-12-15T17:17:48.613Z",
+   "retrievedAt": "2026-12-15T22:35:12.126Z",
    "nutritionLabel": null,
    "parts": []
   },
@@ -4992,11 +4886,11 @@
    "productType": "Standard",
    "calories": "350",
    "accurateCalories": "349.6773",
-   "retrievedAt": "2026-12-15T17:17:49.244Z",
+   "retrievedAt": "2026-12-15T22:35:13.813Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282320",
     "labelName": "Cheesy Toasted Breakfast Burrito - Bacon",
-    "retrievedAt": "2026-12-15T17:17:49.920Z",
+    "retrievedAt": "2026-12-15T22:35:14.486Z",
     "unrounded": {
      "calories": 349.6773,
      "totalFat": 16.3205,
@@ -5019,11 +4913,11 @@
    "productType": "Standard",
    "calories": "350",
    "accurateCalories": "349.4633",
-   "retrievedAt": "2026-12-15T17:17:50.536Z",
+   "retrievedAt": "2026-12-15T22:35:16.056Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282319",
     "labelName": "Cheesy Toasted Breakfast Burrito - Sausage",
-    "retrievedAt": "2026-12-15T17:17:51.078Z",
+    "retrievedAt": "2026-12-15T22:35:16.707Z",
     "unrounded": {
      "calories": 349.4633,
      "totalFat": 17.3878,
@@ -5046,11 +4940,11 @@
    "productType": "Standard",
    "calories": "340",
    "accurateCalories": "341.1801",
-   "retrievedAt": "2026-12-15T17:17:51.674Z",
+   "retrievedAt": "2026-12-15T22:35:17.936Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282321",
     "labelName": "Cheesy Toasted Breakfast Burrito - Fiesta Potato (V)",
-    "retrievedAt": "2026-12-15T17:17:52.221Z",
+    "retrievedAt": "2026-12-15T22:35:18.478Z",
     "unrounded": {
      "calories": 341.1801,
      "totalFat": 14.0865,
@@ -5073,11 +4967,11 @@
    "productType": "Standard",
    "calories": "560",
    "accurateCalories": "562.7091",
-   "retrievedAt": "2026-12-15T17:17:52.872Z",
+   "retrievedAt": "2026-12-15T22:35:19.477Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282325",
     "labelName": "Grande Toasted Breakfast Burrito - Steak",
-    "retrievedAt": "2026-12-15T17:17:53.421Z",
+    "retrievedAt": "2026-12-15T22:35:20.021Z",
     "unrounded": {
      "calories": 562.7091,
      "totalFat": 27.1023,
@@ -5100,11 +4994,11 @@
    "productType": "Standard",
    "calories": "570",
    "accurateCalories": "566.1969",
-   "retrievedAt": "2026-12-15T17:17:54.020Z",
+   "retrievedAt": "2026-12-15T22:35:21.090Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282327",
     "labelName": "Grande Toasted Breakfast Burrito - Sausage",
-    "retrievedAt": "2026-12-15T17:17:54.565Z",
+    "retrievedAt": "2026-12-15T22:35:21.821Z",
     "unrounded": {
      "calories": 566.1969,
      "totalFat": 30.4767,
@@ -5127,11 +5021,11 @@
    "productType": "Standard",
    "calories": "570",
    "accurateCalories": "566.4109",
-   "retrievedAt": "2026-12-15T17:17:55.156Z",
+   "retrievedAt": "2026-12-15T22:35:22.905Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/282326",
     "labelName": "Grande Toasted Breakfast Burrito - Bacon",
-    "retrievedAt": "2026-12-15T17:17:55.704Z",
+    "retrievedAt": "2026-12-15T22:35:23.449Z",
     "unrounded": {
      "calories": 566.4109,
      "totalFat": 29.4094,
@@ -5154,7 +5048,7 @@
    "productType": "Combo",
    "calories": "730-1010",
    "accurateCalories": "733.4931-1014.4431",
-   "retrievedAt": "2026-12-15T17:17:56.309Z",
+   "retrievedAt": "2026-12-15T22:35:25.618Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -5199,11 +5093,11 @@
    "productType": "Standard",
    "calories": "500",
    "accurateCalories": "499.5257",
-   "retrievedAt": "2026-12-15T17:17:56.902Z",
+   "retrievedAt": "2026-12-15T22:35:26.658Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/208070",
     "labelName": "Breakfast Quesadilla - Sausage",
-    "retrievedAt": "2026-12-15T17:17:57.451Z",
+    "retrievedAt": "2026-12-15T22:35:27.218Z",
     "unrounded": {
      "calories": 499.5257,
      "totalFat": 26.6493,
@@ -5226,11 +5120,11 @@
    "productType": "Standard",
    "calories": "500",
    "accurateCalories": "499.7397",
-   "retrievedAt": "2026-12-15T17:17:58.046Z",
+   "retrievedAt": "2026-12-15T22:35:28.244Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/208069",
     "labelName": "Breakfast Quesadilla - Bacon",
-    "retrievedAt": "2026-12-15T17:17:58.592Z",
+    "retrievedAt": "2026-12-15T22:35:28.789Z",
     "unrounded": {
      "calories": 499.7397,
      "totalFat": 25.5819,
@@ -5253,11 +5147,11 @@
    "productType": "Standard",
    "calories": "500",
    "accurateCalories": "496.0379",
-   "retrievedAt": "2026-12-15T17:17:59.190Z",
+   "retrievedAt": "2026-12-15T22:35:32.311Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/208071",
     "labelName": "Breakfast Quesadilla - Steak",
-    "retrievedAt": "2026-12-15T17:17:59.736Z",
+    "retrievedAt": "2026-12-15T22:35:33.096Z",
     "unrounded": {
      "calories": 496.0379,
      "totalFat": 23.2749,
@@ -5280,7 +5174,7 @@
    "productType": "Combo",
    "calories": "670-950",
    "accurateCalories": "666.8219-947.7719",
-   "retrievedAt": "2026-12-15T17:18:00.397Z",
+   "retrievedAt": "2026-12-15T22:35:35.138Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -5325,11 +5219,11 @@
    "productType": "Standard",
    "calories": "640",
    "accurateCalories": "636.7627",
-   "retrievedAt": "2026-12-15T17:18:01.904Z",
+   "retrievedAt": "2026-12-15T22:35:36.506Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166712",
     "labelName": "Breakfast California Crunchwrap - Bacon",
-    "retrievedAt": "2026-12-15T17:18:02.460Z",
+    "retrievedAt": "2026-12-15T22:35:37.066Z",
     "unrounded": {
      "calories": 636.7627,
      "totalFat": 37.4581,
@@ -5352,11 +5246,11 @@
    "productType": "Standard",
    "calories": "660",
    "accurateCalories": "657.7149",
-   "retrievedAt": "2026-12-15T17:18:03.036Z",
+   "retrievedAt": "2026-12-15T22:35:38.275Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166711",
     "labelName": "Breakfast Crunchwrap - Bacon",
-    "retrievedAt": "2026-12-15T17:18:03.580Z",
+    "retrievedAt": "2026-12-15T22:35:38.824Z",
     "unrounded": {
      "calories": 657.7149,
      "totalFat": 39.9195,
@@ -5379,11 +5273,11 @@
    "productType": "Standard",
    "calories": "740",
    "accurateCalories": "743.9578",
-   "retrievedAt": "2026-12-15T17:18:04.174Z",
+   "retrievedAt": "2026-12-15T22:35:40.178Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/420115",
     "labelName": "Breakfast Crunchwrap - Sausage Patty",
-    "retrievedAt": "2026-12-15T17:18:04.721Z",
+    "retrievedAt": "2026-12-15T22:35:40.736Z",
     "unrounded": {
      "calories": 743.9578,
      "totalFat": 49.0078,
@@ -5406,7 +5300,7 @@
    "productType": "Combo",
    "calories": "830-1110",
    "accurateCalories": "825.6111-1106.5611",
-   "retrievedAt": "2026-12-15T17:18:05.364Z",
+   "retrievedAt": "2026-12-15T22:35:42.285Z",
    "nutritionLabel": null,
    "parts": [
     {
@@ -5451,11 +5345,11 @@
    "productType": "Standard",
    "calories": "170",
    "accurateCalories": "167.2962",
-   "retrievedAt": "2026-12-15T17:18:05.965Z",
+   "retrievedAt": "2026-12-15T22:35:43.742Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166950",
     "labelName": "Hash Brown",
-    "retrievedAt": "2026-12-15T17:18:06.512Z",
+    "retrievedAt": "2026-12-15T22:35:44.365Z",
     "unrounded": {
      "calories": 167.2962,
      "totalFat": 11.4838,
@@ -5478,11 +5372,11 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "4.1674",
-   "retrievedAt": "2026-12-15T17:18:07.128Z",
+   "retrievedAt": "2026-12-15T22:35:46.097Z",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/314998",
     "labelName": "Breakfast Salsa Packet (V)",
-    "retrievedAt": "2026-12-15T17:18:07.671Z",
+    "retrievedAt": "2026-12-15T22:35:46.644Z",
     "unrounded": {
      "calories": 4.1674,
      "totalFat": 0,
@@ -5499,87 +5393,411 @@
    "parts": []
   },
   {
-   "url": "/food/deals-and-combos/28184",
-   "name": "Large Seasoned Fries",
-   "code": "28184",
+   "url": "/food/deals-and-combos/large-nacho-fries",
+   "name": "Large Nacho Fries",
+   "code": "28183",
+   "productType": "Combo",
+   "calories": "500",
+   "accurateCalories": "495.0220",
+   "retrievedAt": "2026-12-15T22:35:47.280Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "28184",
+     "name": "Large Seasoned Fries",
+     "calories": "440",
+     "accurateCalories": "437.9825",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "2784",
+     "name": "Nacho-Cheese Sauce",
+     "calories": "60",
+     "accurateCalories": "57.0395",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 5
+    }
+   ]
+  },
+  {
+   "url": "/food/deals-and-combos/nacho-fries",
+   "name": "Nacho Fries",
+   "code": "28095",
+   "productType": "Combo",
+   "calories": "350",
+   "accurateCalories": "346.2731",
+   "retrievedAt": "2026-12-15T22:35:48.039Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "28068",
+     "name": "Seasoned Fries",
+     "calories": "290",
+     "accurateCalories": "289.2336",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 1
+    },
+    {
+     "quantity": 1,
+     "code": "2784",
+     "name": "Nacho-Cheese Sauce",
+     "calories": "60",
+     "accurateCalories": "57.0395",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 5
+    }
+   ]
+  },
+  {
+   "url": "/food/tacos/butter-chicken-chalupa",
+   "name": "Butter Chicken Chalupa",
+   "code": "21865",
    "productType": "Standard",
-   "calories": "440",
-   "accurateCalories": "437.9825",
-   "retrievedAt": "2026-12-15T17:18:08.802Z",
-   "partOf": "/food/deals-and-combos/large-nacho-fries",
+   "calories": "350",
+   "accurateCalories": "346.1973",
+   "retrievedAt": "2026-12-15T22:35:48.663Z",
    "nutritionLabel": {
-    "url": "https://www.nutritionix.com/label/popup/item/10197/422544",
-    "labelName": "Large Seasoned Fries (5.3 oz)",
-    "retrievedAt": "2026-12-15T17:18:08.802Z",
+    "url": "https://www.nutritionix.com/label/popup/item/10197/1183624",
+    "labelName": "Butter Chicken Chalupa",
+    "retrievedAt": "2026-12-15T22:35:49.235Z",
     "unrounded": {
-     "calories": 437.9825,
-     "totalFat": 25.2754,
-     "satFat": 1.9713,
-     "transFat": 0,
-     "cholesterol": 0,
-     "sodium": 874.6562,
-     "carbs": 47.5699,
-     "fiber": 4.8862,
-     "sugars": 0.4207,
-     "protein": 5.056
+     "calories": 346.1973,
+     "totalFat": 18.7702,
+     "satFat": 5.1678,
+     "transFat": 0.0468,
+     "cholesterol": 38.094,
+     "sodium": 583.6299,
+     "carbs": 30.3273,
+     "fiber": 3.4324,
+     "sugars": 4.0539,
+     "protein": 14.1917
     }
    },
    "parts": []
   },
   {
-   "url": "/food/deals-and-combos/2784",
-   "name": "Nacho-Cheese Sauce",
-   "code": "2784",
+   "url": "/food/quesadillas/butter-chicken-quesadilla",
+   "name": "Butter Chicken Quesadilla",
+   "code": "21866",
    "productType": "Standard",
-   "calories": "60",
-   "accurateCalories": "57.0395",
-   "retrievedAt": "2026-12-15T17:18:09.923Z",
-   "partOf": "/food/deals-and-combos/nacho-fries",
+   "calories": "510",
+   "accurateCalories": "513.1869",
+   "retrievedAt": "2026-12-15T22:35:49.840Z",
    "nutritionLabel": {
-    "url": "https://www.nutritionix.com/label/popup/item/10197/244192",
-    "labelName": "Nacho Cheese Sauce (1.4 oz)",
-    "retrievedAt": "2026-12-15T17:18:09.923Z",
+    "url": "https://www.nutritionix.com/label/popup/item/10197/1183625",
+    "labelName": "Butter Chicken Quesadilla",
+    "retrievedAt": "2026-12-15T22:35:50.399Z",
     "unrounded": {
-     "calories": 57.0395,
-     "totalFat": 4.1386,
-     "satFat": 0.4574,
-     "transFat": 0,
-     "cholesterol": 0.7472,
-     "sodium": 211.0471,
-     "carbs": 4.3261,
-     "fiber": 0.1736,
-     "sugars": 0.9099,
-     "protein": 0.6221
+     "calories": 513.1869,
+     "totalFat": 25.3337,
+     "satFat": 13.1698,
+     "transFat": 0.2017,
+     "cholesterol": 79.213,
+     "sodium": 1275.7917,
+     "carbs": 46.1651,
+     "fiber": 4.4882,
+     "sugars": 4.5624,
+     "protein": 25.1353
     }
    },
    "parts": []
   },
   {
-   "url": "/food/deals-and-combos/28068",
-   "name": "Seasoned Fries",
-   "code": "28068",
+   "url": "/food/specialties/shredded-beef-nacho-fries",
+   "name": "Shredded Beef Nacho Fries",
+   "code": "23938",
    "productType": "Standard",
-   "calories": "290",
-   "accurateCalories": "289.2336",
-   "retrievedAt": "2026-12-15T17:18:11.055Z",
-   "partOf": "/food/deals-and-combos/nacho-fries",
+   "calories": "480",
+   "accurateCalories": "484.6207",
+   "retrievedAt": "2026-12-15T22:35:51.190Z",
    "nutritionLabel": {
-    "url": "https://www.nutritionix.com/label/popup/item/10197/394624",
-    "labelName": "Seasoned Fries (3.5 oz)",
-    "retrievedAt": "2026-12-15T17:18:11.054Z",
+    "url": "https://www.nutritionix.com/label/popup/item/10197/1108547",
+    "labelName": "Shredded Beef Nacho Fries",
+    "retrievedAt": "2026-12-15T22:35:51.747Z",
     "unrounded": {
-     "calories": 289.2336,
-     "totalFat": 16.6913,
-     "satFat": 1.3018,
-     "transFat": 0,
-     "cholesterol": 0,
-     "sodium": 577.6031,
-     "carbs": 31.4141,
-     "fiber": 3.2267,
-     "sugars": 0.2778,
-     "protein": 3.3389
+     "calories": 484.6207,
+     "totalFat": 29.575,
+     "satFat": 4.4307,
+     "transFat": 0.1342,
+     "cholesterol": 24.0058,
+     "sodium": 1077.5527,
+     "carbs": 42.0172,
+     "fiber": 5.3056,
+     "sugars": 2.9997,
+     "protein": 12.593
     }
    },
+   "parts": []
+  },
+  {
+   "url": "/food/specialties/supreme-nacho-fries",
+   "name": "Supreme Nacho Fries",
+   "code": "28046",
+   "productType": "Standard",
+   "calories": "550",
+   "accurateCalories": "545.9356",
+   "retrievedAt": "2026-12-15T22:35:52.760Z",
+   "nutritionLabel": null,
+   "parts": []
+  },
+  {
+   "url": "/food/drinks/pineapple-freeze",
+   "name": "Pineapple Freeze",
+   "code": "2426Main",
+   "productType": "Drink",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-15T22:35:53.487Z",
+   "nutritionLabel": null,
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/build-your-own-luxe-box",
+   "name": "Build Your Own Luxe Box",
+   "code": "23551",
+   "productType": "Combo",
+   "calories": "670-2050",
+   "accurateCalories": "667.6034-2052.9958",
+   "retrievedAt": "2026-12-15T22:35:54.364Z",
+   "nutritionLabel": null,
+   "parts": [
+    {
+     "quantity": 1,
+     "code": "22850",
+     "name": "Choose Your Main",
+     "calories": "340 - 530",
+     "accurateCalories": "353.7225",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 7
+    },
+    {
+     "quantity": 1,
+     "code": "22200",
+     "name": "Choose Your Classic",
+     "calories": "170 - 400",
+     "accurateCalories": "359.9685",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 8
+    },
+    {
+     "quantity": 1,
+     "code": "22500",
+     "name": "Choose Your Side",
+     "calories": "170 - 240",
+     "accurateCalories": "219.5465",
+     "choice": null,
+     "size": null,
+     "minimum": 0,
+     "swapOptions": 3
+    },
+    {
+     "quantity": 1,
+     "code": "22901",
+     "name": "Choose Your Drink",
+     "calories": "0 - 0",
+     "accurateCalories": "0.0000-280.9500",
+     "choice": "drink",
+     "size": "MEDIUM",
+     "minimum": 0,
+     "swapOptions": 37
+    }
+   ]
+  },
+  {
+   "url": "/food/drinks/dirty-soda-with-mountain-dew-baja-blast-zero-sugar",
+   "name": "Dirty Soda with BAJA BLAST® Zero Sugar",
+   "code": "3707Main",
+   "productType": "Drink",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-15T22:35:55.096Z",
+   "nutritionLabel": null,
+   "sizeLabels": [
+    {
+     "size": "SMALL",
+     "code": "3705",
+     "name": "Dirty Soda with BAJA BLAST® Zero Sugar - Small",
+     "calories": "50",
+     "isDefault": false,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/item/10197/1071308",
+      "labelName": "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (16 oz)",
+      "retrievedAt": "2026-12-15T22:35:55.645Z",
+      "unrounded": {
+       "calories": 53.465,
+       "totalFat": 0.969,
+       "satFat": 0.612,
+       "transFat": 0.042,
+       "cholesterol": 3.195,
+       "sodium": 72.05,
+       "carbs": 9.12,
+       "fiber": 0,
+       "sugars": 7.341,
+       "protein": 0.392
+      }
+     }
+    },
+    {
+     "size": "MEDIUM",
+     "code": "3706",
+     "name": "Dirty Soda with BAJA BLAST® Zero Sugar - Medium",
+     "calories": "60",
+     "isDefault": false,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/item/10197/1071309",
+      "labelName": "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (20 oz)",
+      "retrievedAt": "2026-12-15T22:35:56.196Z",
+      "unrounded": {
+       "calories": 55.335,
+       "totalFat": 0.969,
+       "satFat": 0.612,
+       "transFat": 0.042,
+       "cholesterol": 3.195,
+       "sodium": 89.01,
+       "carbs": 9.14,
+       "fiber": 0,
+       "sugars": 7.341,
+       "protein": 0.422
+      }
+     }
+    },
+    {
+     "size": "LARGE",
+     "code": "3707",
+     "name": "Dirty Soda with BAJA BLAST® Zero Sugar - Large",
+     "calories": "60",
+     "isDefault": true,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/item/10197/1071310",
+      "labelName": "Mtn Dew® Baja Blast™ Zero Sugar Dirty Soda (30 oz)",
+      "retrievedAt": "2026-12-15T22:35:56.743Z",
+      "unrounded": {
+       "calories": 60.015,
+       "totalFat": 0.969,
+       "satFat": 0.612,
+       "transFat": 0.042,
+       "cholesterol": 3.195,
+       "sodium": 131.39,
+       "carbs": 9.19,
+       "fiber": 0,
+       "sugars": 7.341,
+       "protein": 0.492
+      }
+     }
+    }
+   ],
+   "parts": []
+  },
+  {
+   "url": "/food/drinks/cherry-pepsi",
+   "name": "Cherry Pepsi®",
+   "code": "1072Main",
+   "productType": "Drink",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-15T22:35:57.512Z",
+   "nutritionLabel": null,
+   "sizeLabels": [
+    {
+     "size": "SMALL",
+     "code": "1070",
+     "name": "Cherry Pepsi® - Small",
+     "calories": "210",
+     "isDefault": false,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33455",
+      "labelName": "Pepsi® Wild Cherry (16 fl oz)",
+      "retrievedAt": "2026-12-15T22:35:58.152Z",
+      "unrounded": {
+       "calories": 207.83,
+       "totalFat": 0,
+       "satFat": 0,
+       "transFat": 0,
+       "cholesterol": 0,
+       "sodium": 42.83,
+       "carbs": 56.38,
+       "fiber": 0,
+       "sugars": 56.17,
+       "protein": 0
+      }
+     }
+    },
+    {
+     "size": "MEDIUM",
+     "code": "1071",
+     "name": "Cherry Pepsi® - Medium",
+     "calories": "260",
+     "isDefault": false,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33472",
+      "labelName": "Pepsi® Wild Cherry (20 fl oz)",
+      "retrievedAt": "2026-12-15T22:35:58.806Z",
+      "unrounded": {
+       "calories": 259.79,
+       "totalFat": 0,
+       "satFat": 0,
+       "transFat": 0,
+       "cholesterol": 0,
+       "sodium": 53.54,
+       "carbs": 70.47,
+       "fiber": 0,
+       "sugars": 70.21,
+       "protein": 0
+      }
+     }
+    },
+    {
+     "size": "LARGE",
+     "code": "1072",
+     "name": "Cherry Pepsi® - Large",
+     "calories": "390",
+     "isDefault": true,
+     "label": {
+      "url": "https://www.nutritionix.com/label/popup/ingredient/10197/33490",
+      "labelName": "Pepsi® Wild Cherry (30 fl oz)",
+      "retrievedAt": "2026-12-15T22:35:59.451Z",
+      "unrounded": {
+       "calories": 389.69,
+       "totalFat": 0,
+       "satFat": 0,
+       "transFat": 0,
+       "cholesterol": 0,
+       "sodium": 80.31,
+       "carbs": 105.7,
+       "fiber": 0,
+       "sugars": 105.31,
+       "protein": 0
+      }
+     }
+    }
+   ],
+   "parts": []
+  },
+  {
+   "url": "/food/drinks/lipton-unsweetened-iced-tea",
+   "name": "Lipton® Unsweetened Iced Tea",
+   "code": "1077Main",
+   "productType": "Drink",
+   "calories": "0",
+   "accurateCalories": "0",
+   "retrievedAt": "2026-12-15T22:36:00.159Z",
+   "nutritionLabel": null,
    "parts": []
   },
   {
@@ -5589,7 +5807,7 @@
    "productType": "Standard",
    "calories": "500",
    "accurateCalories": "500.6691",
-   "retrievedAt": "2026-12-15T17:18:11.650Z",
+   "retrievedAt": "2026-12-15T22:36:01.254Z",
    "partOf": "/food/deals-and-combos/discovery-luxe-box-13",
    "nutritionLabel": null,
    "parts": []
@@ -5601,7 +5819,7 @@
    "productType": "Standard",
    "calories": "0",
    "accurateCalories": "0",
-   "retrievedAt": "2026-12-15T17:18:12.364Z",
+   "retrievedAt": "2026-12-15T22:36:02.344Z",
    "partOf": "/food/deals-and-combos/discovery-luxe-box-13",
    "nutritionLabel": null,
    "parts": []
@@ -5613,7 +5831,7 @@
    "productType": "Standard",
    "calories": "15",
    "accurateCalories": "16.9870",
-   "retrievedAt": "2026-12-15T17:18:13.032Z",
+   "retrievedAt": "2026-12-15T22:36:03.367Z",
    "partOf": "/food/deals-and-combos/birria-dipping-quesadilla-red",
    "nutritionLabel": null,
    "parts": []
@@ -5625,12 +5843,12 @@
    "productType": "Standard",
    "calories": "160",
    "accurateCalories": "162.5074",
-   "retrievedAt": "2026-12-15T17:18:14.211Z",
+   "retrievedAt": "2026-12-15T22:36:05.596Z",
    "partOf": "/food/deals-and-combos/chips-and-nacho-supreme-dip",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/423326",
     "labelName": "Nacho Chips (1.1 oz)",
-    "retrievedAt": "2026-12-15T17:18:14.211Z",
+    "retrievedAt": "2026-12-15T22:36:05.596Z",
     "unrounded": {
      "calories": 162.5074,
      "totalFat": 8.635,
@@ -5653,12 +5871,12 @@
    "productType": "Standard",
    "calories": "190",
    "accurateCalories": "194.1651",
-   "retrievedAt": "2026-12-15T17:18:15.459Z",
+   "retrievedAt": "2026-12-15T22:36:07.470Z",
    "partOf": "/food/deals-and-combos/chips-and-nacho-supreme-dip",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/872518",
     "labelName": "Nacho Supreme Dip",
-    "retrievedAt": "2026-12-15T17:18:15.458Z",
+    "retrievedAt": "2026-12-15T22:36:07.470Z",
     "unrounded": {
      "calories": 194.1651,
      "totalFat": 10.3358,
@@ -5681,12 +5899,12 @@
    "productType": "Standard",
    "calories": "570",
    "accurateCalories": "566.0335",
-   "retrievedAt": "2026-12-15T17:18:17.072Z",
+   "retrievedAt": "2026-12-15T22:36:09.573Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-rolled-quesadilla-combo",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/752915",
     "labelName": "Cantina Chicken Rolled Quesadilla",
-    "retrievedAt": "2026-12-15T17:18:17.072Z",
+    "retrievedAt": "2026-12-15T22:36:09.573Z",
     "unrounded": {
      "calories": 566.0335,
      "totalFat": 27.7663,
@@ -5709,7 +5927,7 @@
    "productType": "Standard",
    "calories": "35",
    "accurateCalories": "36.5383",
-   "retrievedAt": "2026-12-15T17:18:17.712Z",
+   "retrievedAt": "2026-12-15T22:36:11.141Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-rolled-quesadilla-combo",
    "nutritionLabel": null,
    "parts": []
@@ -5721,12 +5939,12 @@
    "productType": "Standard",
    "calories": "530",
    "accurateCalories": "525.3326",
-   "retrievedAt": "2026-12-15T17:18:18.833Z",
+   "retrievedAt": "2026-12-15T22:36:13.280Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-burrito-combo",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/423325",
     "labelName": "Cantina Chicken Burrito",
-    "retrievedAt": "2026-12-15T17:18:18.833Z",
+    "retrievedAt": "2026-12-15T22:36:13.280Z",
     "unrounded": {
      "calories": 525.3326,
      "totalFat": 27.9853,
@@ -5749,12 +5967,12 @@
    "productType": "Standard",
    "calories": "210",
    "accurateCalories": "206.9537",
-   "retrievedAt": "2026-12-15T17:18:20.065Z",
+   "retrievedAt": "2026-12-15T22:36:15.166Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-soft-taco",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/423323",
     "labelName": "Cantina Chicken Soft Taco",
-    "retrievedAt": "2026-12-15T17:18:20.065Z",
+    "retrievedAt": "2026-12-15T22:36:15.166Z",
     "unrounded": {
      "calories": 206.9537,
      "totalFat": 9.5725,
@@ -5777,12 +5995,12 @@
    "productType": "Standard",
    "calories": "270",
    "accurateCalories": "268.8667",
-   "retrievedAt": "2026-12-15T17:18:21.297Z",
+   "retrievedAt": "2026-12-15T22:36:16.906Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-crispy-taco-combo",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/423320",
     "labelName": "Cantina Chicken Crispy Taco",
-    "retrievedAt": "2026-12-15T17:18:21.297Z",
+    "retrievedAt": "2026-12-15T22:36:16.906Z",
     "unrounded": {
      "calories": 268.8667,
      "totalFat": 14.7616,
@@ -5805,12 +6023,12 @@
    "productType": "Standard",
    "calories": "580",
    "accurateCalories": "578.4892",
-   "retrievedAt": "2026-12-15T17:18:22.491Z",
+   "retrievedAt": "2026-12-15T22:36:19.022Z",
    "partOf": "/food/deals-and-combos/cantina-chicken-bowl",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/423324",
     "labelName": "Cantina Chicken Bowl",
-    "retrievedAt": "2026-12-15T17:18:22.491Z",
+    "retrievedAt": "2026-12-15T22:36:19.022Z",
     "unrounded": {
      "calories": 578.4892,
      "totalFat": 28.5248,
@@ -5833,12 +6051,12 @@
    "productType": "Standard",
    "calories": "330",
    "accurateCalories": "329.8824",
-   "retrievedAt": "2026-12-15T17:18:23.709Z",
+   "retrievedAt": "2026-12-15T22:36:20.586Z",
    "partOf": "/food/deals-and-combos/supreme-luxe-box",
    "nutritionLabel": {
     "url": "https://www.nutritionix.com/label/popup/item/10197/166740",
     "labelName": "Chalupa Supreme® - Chicken",
-    "retrievedAt": "2026-12-15T17:18:23.709Z",
+    "retrievedAt": "2026-12-15T22:36:20.586Z",
     "unrounded": {
      "calories": 329.8824,
      "totalFat": 16.5404,
@@ -5850,6 +6068,90 @@
      "fiber": 3.149,
      "sugars": 3.4875,
      "protein": 15.4097
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/28184",
+   "name": "Large Seasoned Fries",
+   "code": "28184",
+   "productType": "Standard",
+   "calories": "440",
+   "accurateCalories": "437.9825",
+   "retrievedAt": "2026-12-15T22:36:22.310Z",
+   "partOf": "/food/deals-and-combos/large-nacho-fries",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/422544",
+    "labelName": "Large Seasoned Fries (5.3 oz)",
+    "retrievedAt": "2026-12-15T22:36:22.310Z",
+    "unrounded": {
+     "calories": 437.9825,
+     "totalFat": 25.2754,
+     "satFat": 1.9713,
+     "transFat": 0,
+     "cholesterol": 0,
+     "sodium": 874.6562,
+     "carbs": 47.5699,
+     "fiber": 4.8862,
+     "sugars": 0.4207,
+     "protein": 5.056
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/2784",
+   "name": "Nacho-Cheese Sauce",
+   "code": "2784",
+   "productType": "Standard",
+   "calories": "60",
+   "accurateCalories": "57.0395",
+   "retrievedAt": "2026-12-15T22:36:24.390Z",
+   "partOf": "/food/deals-and-combos/nacho-fries",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/244192",
+    "labelName": "Nacho Cheese Sauce (1.4 oz)",
+    "retrievedAt": "2026-12-15T22:36:24.390Z",
+    "unrounded": {
+     "calories": 57.0395,
+     "totalFat": 4.1386,
+     "satFat": 0.4574,
+     "transFat": 0,
+     "cholesterol": 0.7472,
+     "sodium": 211.0471,
+     "carbs": 4.3261,
+     "fiber": 0.1736,
+     "sugars": 0.9099,
+     "protein": 0.6221
+    }
+   },
+   "parts": []
+  },
+  {
+   "url": "/food/deals-and-combos/28068",
+   "name": "Seasoned Fries",
+   "code": "28068",
+   "productType": "Standard",
+   "calories": "290",
+   "accurateCalories": "289.2336",
+   "retrievedAt": "2026-12-15T22:36:26.317Z",
+   "partOf": "/food/deals-and-combos/nacho-fries",
+   "nutritionLabel": {
+    "url": "https://www.nutritionix.com/label/popup/item/10197/394624",
+    "labelName": "Seasoned Fries (3.5 oz)",
+    "retrievedAt": "2026-12-15T22:36:26.317Z",
+    "unrounded": {
+     "calories": 289.2336,
+     "totalFat": 16.6913,
+     "satFat": 1.3018,
+     "transFat": 0,
+     "cholesterol": 0,
+     "sodium": 577.6031,
+     "carbs": 31.4141,
+     "fiber": 3.2267,
+     "sugars": 0.2778,
+     "protein": 3.3389
     }
    },
    "parts": []

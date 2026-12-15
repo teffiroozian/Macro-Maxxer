@@ -36,6 +36,7 @@ Only another first-party number from the same restaurant whose calories and macr
 | Chick-fil-A | English Muffin (same) | 200 cal, 43 g carbs, 13 g sugar on the Dec 2026 table | 140 cal, ordering app panel | Tef, 2026-12-15 |
 | Taco Bell | Flamin' Hot Mini Taco Salad, Flamin' Hot Grilled Cheese Burrito, Fritos Flamin' Hot (and Fritos as an add-in on 38 items) | 0 Cal on the Dec 15 2026 menu cards and item pages; table row, label and calculator ingredient gone, items still sold | Taco Bell's own Dec 3 2026 panels (430 / 720 / 80 cal) and calculator profile, carried over | Tef, 2026-12-15 |
 | Taco Bell | Birria Dipping Quesadilla inside the Discovery Luxe Box (with broth, no Red Sauce) | 500 cal on its page, no macros published alone | Table row (with Red Sauce, 520) minus Red Sauce's own label | Tef, 2026-12-15 |
+| Taco Bell | Butter Chicken as an ingredient (Butter Chicken Chalupa and Quesadilla; Estimated only when it is edited) | Normal portion 0 cal, while its Easy is 35 and Extra is 140 | 70 cal (twice Easy, half Extra), macros from Taco Bell's calculator | Tef, 2026-12-15 |
 
 The King Jr. nugget meals drop by the same amounts (fiber 7 → 3 and 9 → 4). The BK import applies it from `nutritionOverride` in `data/restaurants/staging/bk/import.config.json` (the 6 pc nuggets sold only in meals included), so a re-import keeps it.
 

@@ -48,6 +48,13 @@ for (const [catId, section] of Object.entries(cfg.sections)) {
     for (const mp of c?.masterProducts ?? []) { if (seen.has(String(mp.id))) continue; seen.add(String(mp.id)); listed.push({ mp, section, sub: clean(c.displayName) }); }
   }
 }
+// Packaged sides only other stores sell (config.sources.otherStores), placed after the last one of the same sub-category.
+for (const [store, o] of Object.entries(read("otherStores").stores)) for (const { category, masterProduct: mp } of o.products) {
+  if (seen.has(String(mp.id))) continue;
+  const at = listed.findLastIndex(x => x.sub === clean(category));
+  if (at < 0) throw new Error(`other stores: no sub-category ${category} for ${mp.displayName}`);
+  seen.add(String(mp.id)); listed.splice(at + 1, 0, { mp, section: listed[at].section, sub: listed[at].sub, store });
+}
 // Promotional categories must only repeat products listed above.
 const promoIds = cfg.promoCategories.flatMap(id => [id, ...(cats.get(id)?.subCategories ?? []).map(String)]);
 for (const c of promoIds.map(id => cats.get(id)).filter(Boolean))
@@ -157,7 +164,7 @@ const items = [], checks = { sums: [], pdf: [], builtIn: [] }, leftOut = [];
 const bottleByStore = new Map(cfg.bottles.map(b => [b.store, b]));
 const FOUNTAIN = "9049", COOKIES = "4282";
 const drinkNotes = [];
-for (const { mp, section, sub } of listed) {
+for (const { mp, section, sub, store } of listed) {
   const id = String(mp.id), storeName = clean(mp.displayName), M = S.modifiers[id];
   if (cfg.leftOut[id]) { leftOut.push({ code: id, name: storeName, why: cfg.leftOut[id] }); continue; }
   if (bottleByStore.has(id)) continue; // drinks below, with the fountain flavors
@@ -165,7 +172,7 @@ for (const { mp, section, sub } of listed) {
   if (!M?.modifiers) { // packaged sides, soups: the store's printed panel as sold
     const p = mp.products[0], n = panelOf(p.nutrition);
     if (!known(n.calories)) { leftOut.push({ code: id, name: storeName, why: "the store prints no calories for it" }); continue; }
-    items.push({ name: storeName, storeName, section, sub, key: id, versions: [{ label: null, code: String(p.id), n, from: `store ${S.store}: Subway's printed panel (${p.buildName})`, method: "published", tabs: [] }] });
+    items.push({ name: storeName, storeName, section, sub, key: id, versions: [{ label: null, code: String(p.id), n, from: `store ${store ?? S.store}: Subway's printed panel (${p.buildName})`, method: "published", tabs: [] }] });
     continue;
   }
   const builds = mp.products.filter(p => p.available !== false);

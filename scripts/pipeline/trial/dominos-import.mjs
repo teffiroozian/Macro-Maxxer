@@ -21,6 +21,11 @@ const dir = resolve("data/restaurants/staging/dominos");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (k) => JSON.parse(readFileSync(resolve(dir, cfg.evidence[k]), "utf8"));
 const pdfEv = read("pdf"), storeEv = read("store"), M = storeEv.menu;
+// Products only other stores sell (config.sources.otherStores): added when the sampled store lacks them.
+for (const o of Object.values(read("otherStores").stores)) {
+  for (const [k, v] of Object.entries(o.products)) M.Products[k] ??= v;
+  for (const [k, v] of Object.entries(o.variants)) M.Variants[k] ??= v;
+}
 const SITE = cfg.app.storeUrl, PZ = cfg.pizza;
 const SIDES = "Sandwiches, Pasta, Chicken & Sides";
 

@@ -4,8 +4,8 @@ Nutrition from Dave's Hot Chicken Nutrition Information (revised 3/16/26, DHC-Nu
 
 ## Score
 
-- 58 menu items and 16 bundles; 4 hidden combo pieces.
-- Versions: 233 full panel, 0 partial, 1 calories only, 0 none.
+- 60 menu items and 16 bundles; 4 hidden combo pieces.
+- Versions: 235 full panel, 0 partial, 1 calories only, 0 none.
 
 ## Checks
 

@@ -126,10 +126,19 @@ for (const c of catalog.values()) {
     const alt = candidates.filter(p => core(p) && p.base === chosen.base && p.variant === chosen.variant && p.nutrition.calories === Number(pageDefault[2]));
     if (alt.length && alt.every(p => same(p, alt[0]))) { chosen = alt[0]; how += `; default cup from the item page (${pageDefault[5]})`; }
   }
+  // Two cups with the same calories (Dirty Soda Zero: 20 oz and 30 oz are both 60): the page's default size decides.
+  const defaultOz = pageDefault && Number(pageDefault[2]) > 0 && cfg.bundles?.drinkSizes?.[pageDefault[5]];
+  const isOz = (p) => new RegExp(`^${defaultOz}\\s*(fl\\s*)?oz`, "i").test(p.size ?? "");
+  if (defaultOz && !isOz(chosen)) {
+    const cup = candidates.filter(p => core(p) && p.base === chosen.base && p.variant === chosen.variant && p.nutrition.calories === Number(pageDefault[2]) && isOz(p));
+    if (cup.length === 1) { chosen = cup[0]; how += `; default cup from the item page (${pageDefault[5]})`; }
+  }
   item.level1 = { panel: chosen.raw, matchedBy: how, label: [chosen.variant, chosen.size].filter(Boolean).join(", ") || null, nutrition: chosen.nutrition };
   // L2 = the other published variants and sizes of the same product
   const family = byBase.get(norm(chosen.base)) ?? [];
-  item.family = family.filter(p => p !== chosen && core(p) && !same(p, chosen) && (p.variant || p.size));
+  item.family = family.filter(p => p !== chosen && core(p) && (p.variant || p.size)
+    // Cups that share a calorie count are still separate cups, unless it's a zero-calorie drink (kept as one).
+    && (!same(p, chosen) || (p.nutrition.calories > 0 && p.variant === chosen.variant && p.size && chosen.size && p.size !== chosen.size && (sizesByUrl.get(c.url) ?? []).some(v => v[5]))));
   item.chosen = chosen;
   if (c.customizable) item.level3 = "held: no ingredient-level nutrition in the evidence";
 }
@@ -149,6 +158,14 @@ for (const item of items) {
 const bundlePagesUrls = new Set(cfg.evidence.bundlePages ? read(cfg.evidence.bundlePages).items.map(p => p.url) : []);
 const pagesFile = cfg.evidence.itemPages;
 const pages = pagesFile ? new Map(read(pagesFile).items.map(p => [p.url, p])) : new Map();
+// "Build your own" boxes name their default picks after the slot ("Choose Your Main"); the code is the real product's.
+for (const page of pages.values()) {
+  const groups = cfg.evidence.comboGroups && page.parts?.some(p => /^choose /i.test(p.name ?? "")) ? read(cfg.evidence.comboGroups).pages[page.url]?.groups ?? [] : [];
+  for (const part of page.parts ?? []) {
+    const pick = !part.choice && /^choose /i.test(part.name ?? "") && groups.flatMap(g => g.swaps).find(w => w[0] === part.code);
+    if (pick) { [, part.name, part.calories, part.accurateCalories] = pick; page.defaultPicks = true; }
+  }
+}
 // Round the way a printed US label does, so label numbers line up with the table's.
 const fda = {
   calories: v => v < 5 ? 0 : v <= 50 ? Math.round(v / 5) * 5 : Math.round(v / 10) * 10,
@@ -265,11 +282,13 @@ for (const item of items) {
     if (missing.length) { item.held = ["parts without nutrition: " + missing.join(", ")]; continue; }
     const sideCalories = addOns.reduce((n, a) => n + a.nutrition.calories * a.quantity, 0);
     // Self-check against the page's own unrounded total. Each part is rounded, so allow 5 per part.
-    const pageLow = Number(String(page.accurateCalories).split("-")[0]);
+    // A build-your-own box prints the range over every pick (670-2050), so its card is the default picks' own total.
+    const picked = page.defaultPicks ? allFixed.reduce((n, p) => n + Number(p.accurateCalories) * p.quantity, 0) : null;
+    const pageLow = picked ?? Number(String(page.accurateCalories).split("-")[0]);
     const count = allFixed.reduce((n, p) => n + p.quantity, 0);
     if (Math.abs(total.calories + sideCalories - pageLow) > 5 * count) { item.held = [`parts add up to ${total.calories} cal, the page says ${Math.round(pageLow)}`]; continue; }
     // Macros come from the parts. For calories the live page wins over our sum of rounded parts.
-    const shown = Number(String(page.calories).split("-")[0]);
+    const shown = picked !== null ? fda.calories(picked) : Number(String(page.calories).split("-")[0]);
     item.level1 = { panel: "sum of parts", matchedBy: "item-page parts", nutrition: { ...total, calories: shown - sideCalories }, parts: used, partsCalories: total.calories, pageCalories: page.calories };
     if (addOns.length) item.addOns = addOns;
     item.kind = choices.length ? "combo" : "served-with";
@@ -416,6 +435,13 @@ for (const item of items) {
       included: (o[5] ?? []).some(m => m[0] === "MINUS"),
       edits: Object.fromEntries((o[5] ?? []).map(m => [MODS[m[0]] ?? m[0].toLowerCase(), { calories: Number(m[2]), accurateCalories: Number(m[3]) }])) })) }));
   if (!groups.length) continue;
+  // An included filling listed at 0 calories while its Easy and Extra are not (Butter Chicken: 0 / 35.4 / 141.8): Taco
+  // Bell's Easy is half and Extra is double the normal amount, so the normal amount is twice Easy when both agree.
+  for (const g of groups) for (const o of g.options) {
+    const { add: normal, easy, extra } = o.edits;
+    if (o.defaultProtein && normal?.accurateCalories === 0 && easy?.accurateCalories > 0 && Math.abs(extra?.accurateCalories - 4 * easy.accurateCalories) < 0.1)
+      Object.assign(normal, { accurateCalories: 2 * easy.accurateCalories, calories: fda.calories(2 * easy.accurateCalories), derived: "twice Easy, half Extra" });
+  }
   for (const g of groups) for (const o of g.options) {
     // A composite option (Supreme = sour cream + tomatoes): equal weights of its parts, scaled to Taco Bell's calories.
     const composite = calc && cfg.compositeOptions?.[o.name];
@@ -468,7 +494,7 @@ for (const p of Object.values(cfg.evidence.proteinVersions ? read(cfg.evidence.p
 // A variant sold as its own menu product is that product's Level 1, not another product's choice.
 const claimed = new Set(items.filter(i => i.chosen).map(i => i.chosen));
 for (const item of items) {
-  item.level2 = (item.family ?? []).filter(p => ![...claimed].some(q => q === p || (same(p, q) && tokens([p.base, p.variant].filter(Boolean).join(" ")) === tokens([q.base, q.variant].filter(Boolean).join(" ")))))
+  item.level2 = (item.family ?? []).filter(p => ![...claimed].some(q => q === p || (same(p, q) && !(p.size && q.size && p.size !== q.size && p.nutrition.calories > 0) && tokens([p.base, p.variant].filter(Boolean).join(" ")) === tokens([q.base, q.variant].filter(Boolean).join(" ")))))
     .map(p => ({ label: [p.variant, p.size].filter(Boolean).join(", "), panel: p.raw, nutrition: p.nutrition }));
   if (item.sizeLevel2) item.level2 = item.sizeLevel2;
   delete item.family; delete item.chosen; delete item.sizeLevel2;
@@ -905,6 +931,12 @@ if (cfg.app) {
             maxQuantity: o.included ? (byCount[2] ? 2 : 1) : 1, defaultOrder: ingredientRecords.length, nutritionDeltaByCount: byCount,
             source: { trial: { calories: from ?? "item page", macros: `Nutrition Calculator: ${o.ingredient.name}`, matchedBy: o.ingredient.matchedBy, ...(easyNote ? { easy: easyNote } : {}) } } });
           entries.push({ id: ingredientId, kind: "ingredient", keys: [`${itemId}/ingredient:${norm(o.name)}`] });
+          // A normal portion worked out from Easy and Extra: the item's own total is printed, so only an edit of this part is an estimate.
+          if (add.derived) {
+            const ids = [...(record.estimate?.whenReducedIds ?? []), ingredientId];
+            record.estimate = { whenReducedIds: ids, whenIncreasedIds: ids,
+              note: `Estimated: ${cfg.app.brand} lists the normal ${o.name} portion as 0 calories, so ${add.calories} is worked out from its Easy (${easy.calories}) and Extra (${extra.calories}).` };
+          }
           if (easyNote) easyLeftOut++;
           return ingredientId;
         };

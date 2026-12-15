@@ -47,24 +47,38 @@ const entities = (s) => typeof s !== "string" ? s : s.replace(/&#x([0-9a-f]+);/g
 const decodeNames = (v) => Array.isArray(v) ? v.map(decodeNames) : v && typeof v === "object"
   ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === "name" ? entities(x) : decodeNames(x)])) : v;
 const nextData = (h) => { const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(h); return m ? decodeNames(JSON.parse(m[1])) : null; };
-const product = async (path) => nextData(await html(`${ORIGIN}${path}${Q}`))?.props?.pageProps?.product ?? null;
+// Items the sampled store doesn't list are read from the default menu (no store picked): one store can lack a national item.
+const onlyDefault = new Set();
+const product = async (path, q = onlyDefault.has(path) ? "" : Q) => nextData(await html(`${ORIGIN}${path}${q}`))?.props?.pageProps?.product ?? null;
 
 // ---- Catalog: every menu category page (merch left out). Keep the server-rendered product-list section.
-const root = nextData(await html(`${ORIGIN}/food${Q}`)).props.pageProps;
-const slugs = root.productCategories.filter(c => !c.hideFromMenu && c.slug && c.slug !== "/food/merch").map(c => c.slug);
 const catalog = [], cats = new Map();
-for (const slug of slugs) {
-  const h = await html(`${ORIGIN}${slug}${Q}`);
-  const start = h.search(/<section class="[^"]*styles_product-list__/);
-  if (start < 0) { console.log(`! ${slug}: no product list`); continue; }
-  const section = h.slice(start, h.indexOf("</section>", start) + "</section>".length);
-  catalog.push({ label: slug.replace("/food/", ""), url: `${ORIGIN}${slug}${Q}`, observedAt: now(), html: section });
-  for (const chunk of section.split("styles_product-card__").slice(1)) {
-    const href = /href="([^"?]+)/.exec(chunk)?.[1];
-    if (href) cats.set(href, [...(cats.get(href) ?? []), slug.replace("/food/", "")]);
+for (const q of [Q, ""]) {
+  const root = nextData(await html(`${ORIGIN}/food${q}`)).props.pageProps;
+  const slugs = root.productCategories.filter(c => !c.hideFromMenu && c.slug && c.slug !== "/food/merch").map(c => c.slug);
+  const sampled = new Set(cats.keys());
+  for (const slug of slugs) {
+    const h = await html(`${ORIGIN}${slug}${q}`);
+    const start = h.search(/<section class="[^"]*styles_product-list__/);
+    if (start < 0) { console.log(`! ${slug}${q}: no product list`); continue; }
+    let section = h.slice(start, h.indexOf("</section>", start) + "</section>".length);
+    if (!q) {   // keep only the cards the sampled store doesn't have
+      const [head, ...cards] = section.split(/(?=<[^<>]*styles_product-card__)/);
+      const extra = cards.filter(c => { const href = /href="([^"?]+)/.exec(c)?.[1]; return href && !sampled.has(href); });
+      if (!extra.length) continue;
+      section = head + extra.join("");
+    }
+    catalog.push({ label: slug.replace("/food/", ""), url: `${ORIGIN}${slug}${q}`, observedAt: now(), html: section });
+    for (const chunk of section.split("styles_product-card__").slice(1)) {
+      const href = /href="([^"?]+)/.exec(chunk)?.[1];
+      if (!href) continue;
+      if (!q) onlyDefault.add(href);
+      cats.set(href, [...(cats.get(href) ?? []), slug.replace("/food/", "")]);
+    }
+    console.log(`${slug}${q || " (default menu)"}: ${section.split("styles_product-card__").length - 1} cards`);
   }
-  console.log(`${slug}: ${section.split("styles_product-card__").length - 1} cards`);
 }
+console.log(`only on the default menu: ${[...onlyDefault].join(", ") || "none"}`);
 save("catalog-browser.json", catalog);
 
 // ---- Nutrition table (Nutritionix page tacobell.com/nutrition/info links to), as rendered rows.
@@ -159,7 +173,7 @@ const cardCodes = new Set(Object.keys(itemOptions));
 for (const [code, { name, parent }] of partCodes) {
   if (cardCodes.has(code)) continue;
   const path = `/food/${parent.split("/")[2]}/${code}`;
-  let p; try { p = await product(path); } catch (e) { console.log(`! part ${code} ${name}: ${e.message}`); continue; }
+  let p; try { p = await product(path); if (p?.code !== code) p = await product(path, ""); } catch (e) { console.log(`! part ${code} ${name}: ${e.message}`); continue; }
   if (!p || p.code !== code) { console.log(`! part ${code} ${name}: no product data`); continue; }
   const partLabel = p.nutritionIXID ? await label(p.nutritionIXID).catch(() => null) : null;
   itemPages.push({ url: path, name: p.name, code, productType: p.productType, calories: p.calories, accurateCalories: p.accurateCalorie,
@@ -180,7 +194,7 @@ save("bundle-pages.json", { source: ORIGIN, store: STORE, method: "page __NEXT_D
 // ---- Version pages: the version's own included protein with its Remove / Easy / Extra.
 const versions = {};
 for (const code of versionCodes) {
-  let p; try { p = await product(`/food/specialties/${code}`); } catch (e) { console.log(`! version ${code}: ${e.message}`); continue; }
+  let p; try { p = await product(`/food/specialties/${code}`); if (p?.code !== code) p = await product(`/food/specialties/${code}`, ""); } catch (e) { console.log(`! version ${code}: ${e.message}`); continue; }
   if (!p || p.code !== code) { console.log(`! version ${code}: no product data`); continue; }
   const protein = (p.customizationOptions?.proteinOptions ?? []).filter(o => o.defaultProtein)
     .map(o => [o.name, o.code, o.calories, o.accurateCalorie, (o.variantOptions ?? []).map(v => [v.modifierType, v.code, v.calories, v.accurateCalorie]), 1]);

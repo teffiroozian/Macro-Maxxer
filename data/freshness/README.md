@@ -15,3 +15,12 @@ The weekly run also compares the live lists with the app (`origin/feature/ios-ap
 It also looks up the items "waiting" in `app-known-diffs.json` (on the live menu, left out of the app for lack of numbers) and reports "Now has nutrition: <item>" once they are published. After adding one to the app, remove it from that list.
 
 Limits: Panda Express is blocked. CAVA and Raising Cane's are read from their nutrition PDFs (weekly and monthly), so an item that is only on their website is not seen, and neither is a PDF published at a new address. Dave's, Wingstop and Cane's use the saved ordering menu with live PDF numbers.
+
+## Stores
+
+A menu read at one store misses national items that store doesn't sell (Taco Bell's Butter Chicken launch, Dec 2026). So every restaurant whose menu depends on a store is read at several, and an item is gone only when all of them lack it (`acrossStores` in `scripts/freshness/lib.mjs`):
+
+- Taco Bell: San Jose store plus the default menu (no store picked); the capture for imports and the monthly check reads both too.
+- Burger King 9866, 11000, 2500. Dave's menus for Hollywood, Chicago, Dallas. Domino's 1100, 4140, 8376. MOD 4080, 4168. Subway 1135-0, 3456-0. Sweetgreen Union Square, Back Bay, Dupont. Wingstop 947, 2391.
+
+If one of those stores closes, the check reports an error for that restaurant: swap in another store in `scripts/freshness/sources/<id>.mjs`.

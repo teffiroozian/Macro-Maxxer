@@ -1,7 +1,7 @@
 {
   "id": "dominos",
   "name": "Domino's",
-  "checkedAt": "2026-12-15T21:40:46.673Z",
+  "checkedAt": "2026-12-15T22:33:39.663Z",
   "status": "ok",
   "reason": null,
   "items": [
@@ -22,6 +22,7 @@
     "Chicken Parm",
     "Cinnamon Bread Bites",
     "Classic Garden",
+    "Coca-Cola Zero Sugar",
     "Coke®",
     "Dasani® Bottle Water",
     "Diet Coke®",
@@ -29,9 +30,11 @@
     "Domino™",
     "ExtravaganZZa",
     "Fanta® Orange",
+    "Fork",
     "Garlic Bread Bites",
     "Garlic Dipping Cup",
     "Garlic Parmesan Wings",
+    "Grated Parmesan Cheese",
     "Honey BBQ Dipping Cup",
     "Honey BBQ Wings",
     "Honolulu Hawaiian",
@@ -39,6 +42,7 @@
     "Hot Buffalo Wings",
     "Icing Dipping Cup",
     "Italian",
+    "Lemonade Bottle",
     "Loaded Chicken – Classic Hot Buffalo",
     "Loaded Chicken – Crispy Bacon & Tomato",
     "Loaded Chicken – Spicy Jalapeno - Pineapple",
@@ -46,18 +50,23 @@
     "Marinara Dipping Cup",
     "MeatZZa",
     "Memphis BBQ Chicken",
+    "Mild Buffalo Wings",
     "Minute Maid® Fruit Punch",
+    "Mr. Pibb",
     "Pacific Veggie",
     "Parmesan Bread Bites",
     "Parmesan Cheese Packets",
     "Pepperoni Stuffed Cheesy Bread",
     "Philly Cheese Steak (Pizza)",
     "Philly Cheese Steak (Sandwich)",
+    "Pink Lemonade",
     "Pizza",
     "Plain Wings",
     "Ranch Dipping Cup",
     "Ranch Dressing",
     "Red Pepper Packets",
+    "Red Pepper Seasoning Flakes",
+    "Side Jalapenos",
     "Slice Sauce Dipping Cup",
     "Spicy Buffalo 5-Cheese Mac & Cheese",
     "Spicy Chicken Bacon Ranch",
@@ -91,5 +100,5 @@
       ]
     }
   ],
-  "seconds": 2.8
+  "seconds": 5.6
 }

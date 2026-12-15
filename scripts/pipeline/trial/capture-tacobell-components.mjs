@@ -29,11 +29,15 @@ const opt = (o) => o && o.name ? [o.name, o.code, o.calories, o.accurateCalorie,
   o.isHasDefaultItem ? 1 : 0, o.defaultProtein ? 1 : 0] : [null, null, null, null, null, [], 0, 0];
 const products = {};
 for (const [code, { name, parent }] of wanted) {
-  const url = `https://www.tacobell.com/food/${parent.split("/")[2]}/${code}?store=${store}`;
-  const res = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" } });
-  const html = await res.text();
-  const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(html);
-  const prod = m && JSON.parse(m[1]).props.pageProps.product;
+  // Not sold at the sampled store: read it from the default menu (no store picked), as capture-tacobell.mjs does.
+  let prod, res;
+  for (const q of [`?store=${store}`, ""]) {
+    res = await fetch(`https://www.tacobell.com/food/${parent.split("/")[2]}/${code}${q}`, { headers: { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" } });
+    const m = /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(await res.text());
+    prod = m && JSON.parse(m[1]).props.pageProps.product;
+    if (prod?.code === code) break;
+    await new Promise(r => setTimeout(r, 700));
+  }
   if (!prod || prod.code !== code) { console.log(`! ${code} ${name}: no product data (HTTP ${res.status})`); continue; }
   const g = {};
   for (const [k, v] of Object.entries(prod.customizationOptions ?? {}))

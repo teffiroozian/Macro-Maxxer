@@ -10,7 +10,7 @@
    "productType": "Combo",
    "calories": "680",
    "accurateCalories": "682.6774",
-   "retrievedAt": "2026-12-15T17:15:30.650Z",
+   "retrievedAt": "2026-12-15T22:31:32.631Z",
    "description": "Your choice of a Dirty Soda, Taco Bell® Energy, and Agua Refresca.",
    "slots": [
     {
@@ -91,7 +91,7 @@
    "productType": "PartyPack",
    "calories": "0-1120",
    "accurateCalories": "0.0000-1123.8000",
-   "retrievedAt": "2026-12-15T17:17:39.964Z",
+   "retrievedAt": "2026-12-15T22:34:51.537Z",
    "description": "Includes four Medium fountain drinks of your choice.",
    "slots": [
     {
@@ -166,7 +166,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.5059",
-   "retrievedAt": "2026-12-15T17:17:40.628Z",
+   "retrievedAt": "2026-12-15T22:34:52.993Z",
    "description": "12 Nacho Cheese Doritos® Locos Tacos",
    "slots": [
     {
@@ -193,7 +193,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "187.3265",
-   "retrievedAt": "2026-12-15T17:17:41.251Z",
+   "retrievedAt": "2026-12-15T22:34:54.298Z",
    "description": "12 Nacho Cheese Doritos® Locos Supreme Tacos",
    "slots": [
     {
@@ -220,7 +220,7 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-15T17:17:41.876Z",
+   "retrievedAt": "2026-12-15T22:34:55.826Z",
    "description": "Includes two Crunchwrap Supremes®, two Bean Burritos, two Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to cart.",
    "slots": [
     {
@@ -292,7 +292,7 @@
    "productType": "PartyPack",
    "calories": "180-530",
    "accurateCalories": "183.0992-534.7357",
-   "retrievedAt": "2026-12-15T17:17:42.577Z",
+   "retrievedAt": "2026-12-15T22:34:57.385Z",
    "description": "Includes two Crunchwrap Supremes®, two Chicken Quesadillas, four Soft Tacos, and two orders of Chips & Nacho Cheese sauce. Set max quantities to add item to cart.",
    "slots": [
     {
@@ -364,7 +364,7 @@
    "productType": "PartyPack",
    "calories": "220-440",
    "accurateCalories": "219.5465-442.2876",
-   "retrievedAt": "2026-12-15T17:17:43.288Z",
+   "retrievedAt": "2026-12-15T22:34:58.761Z",
    "description": "Includes two Cheese Quesadillas, two Bean Burritos, two Spicy Potato Soft Tacos, and two orders of Chips & Nacho Cheese sauce.Set max quantities to add item to cart.<br/> <p><img src=\"\"https://www.tacobell.com/images/vegetarian_icon_2.png\"\" alt=\"\"\"\" />American Vegetarian Association certified Vegetarian food items, are lacto-ovo, allowing consumption of dairy and eggs but not animal byproducts. We may use the same frying oil to prepare menu items that could contain meat. Vegetarian and meat ingredients are handled in common, and cross contact may occur, which may not be acceptable to certain types of vegetarian diets. Neither Taco Bell®, our employees, nor our franchisees, nor the AVA assume any responsibility for such cross contact.",
    "slots": [
     {
@@ -436,7 +436,7 @@
    "productType": "PartyPack",
    "calories": "170-490",
    "accurateCalories": "166.0957-490.8043",
-   "retrievedAt": "2026-12-15T17:17:44.009Z",
+   "retrievedAt": "2026-12-15T22:35:00.983Z",
    "description": "",
    "slots": [
     {
@@ -498,7 +498,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-15T17:17:44.750Z",
+   "retrievedAt": "2026-12-15T22:35:02.545Z",
    "description": "",
    "slots": [
     {
@@ -529,7 +529,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-15T17:17:45.387Z",
+   "retrievedAt": "2026-12-15T22:35:04.190Z",
    "description": "",
    "slots": [
     {
@@ -560,7 +560,7 @@
    "productType": "PartyPack",
    "calories": "180",
    "accurateCalories": "183.0992",
-   "retrievedAt": "2026-12-15T17:17:46.066Z",
+   "retrievedAt": "2026-12-15T22:35:05.811Z",
    "description": "",
    "slots": [
     {
@@ -591,7 +591,7 @@
    "productType": "PartyPack",
    "calories": "200",
    "accurateCalories": "203.9197",
-   "retrievedAt": "2026-12-15T17:17:46.693Z",
+   "retrievedAt": "2026-12-15T22:35:07.566Z",
    "description": "",
    "slots": [
     {
@@ -618,7 +618,7 @@
    "productType": "PartyPack",
    "calories": "170",
    "accurateCalories": "166.0957",
-   "retrievedAt": "2026-12-15T17:17:47.310Z",
+   "retrievedAt": "2026-12-15T22:35:09.250Z",
    "description": "",
    "slots": [
     {
@@ -664,7 +664,7 @@
    "productType": "PartyPack",
    "calories": "190",
    "accurateCalories": "186.9162",
-   "retrievedAt": "2026-12-15T17:17:47.973Z",
+   "retrievedAt": "2026-12-15T22:35:10.824Z",
    "description": "",
    "slots": [
     {

@@ -1,6 +1,6 @@
 {
   "restaurant": "dominos",
-  "generatedAt": "2026-12-07T22:38:00.766Z",
+  "generatedAt": "2026-12-15T22:53:36.933Z",
   "evidenceRetrievedAt": {
     "pdf": "2026-12-07T19:40:33.099Z",
     "store": "2026-12-07T19:40:34.376Z"
@@ -22,14 +22,14 @@
     }
   ],
   "score": {
-    "full": 225,
+    "full": 234,
     "partial": 0,
     "calories-only": 0,
     "none": 0,
-    "items": 65,
-    "sizes": 225,
-    "ingredientRecords": 1525,
-    "itemsWithEdits": 34
+    "items": 70,
+    "sizes": 234,
+    "ingredientRecords": 1531,
+    "itemsWithEdits": 35
   },
   "checks": {
     "specialty": [
@@ -1921,13 +1921,6 @@
       "table": "Hand Tossed Breakfast Pizzas",
       "calories": 15,
       "why": "Breakfast pizzas are marked variance (select markets) and are not on the sampled store's menu"
-    },
-    {
-      "id": "Sandwiches, Pasta, Chicken & Sides|CHICKEN|Mild Buffalo Wings",
-      "name": "Mild Buffalo Wings",
-      "table": "Sandwiches, Pasta, Chicken & Sides",
-      "calories": 260,
-      "why": "not on the sampled store's menu"
     },
     {
       "id": "Sandwiches, Pasta, Chicken & Sides|DIPPING CUPS|Nacho Cheese Dipping Cup",
@@ -14653,6 +14646,229 @@
       }
     },
     {
+      "name": "Mild Buffalo Wings",
+      "category": "Chicken",
+      "variants": [
+        {
+          "label": "8-Piece",
+          "storeCode": "W08PMLDW",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2",
+          "numbers": {
+            "calories": {
+              "value": 520,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "protein": {
+              "value": 30,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "carbs": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "totalFat": {
+              "value": 40,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "satFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "cholesterol": {
+              "value": 220,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "sodium": {
+              "value": 2840,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 2"
+            }
+          }
+        },
+        {
+          "label": "16-Piece",
+          "storeCode": "W16PMLDW",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4",
+          "numbers": {
+            "calories": {
+              "value": 1040,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "protein": {
+              "value": 60,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "carbs": {
+              "value": 40,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "totalFat": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "satFat": {
+              "value": 20,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "cholesterol": {
+              "value": 440,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "sodium": {
+              "value": 5680,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 4"
+            }
+          }
+        },
+        {
+          "label": "32-Piece",
+          "storeCode": "W32PMLDW",
+          "completeness": "full",
+          "missing": [],
+          "from": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8",
+          "numbers": {
+            "calories": {
+              "value": 2080,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "protein": {
+              "value": 120,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "carbs": {
+              "value": 80,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "totalFat": {
+              "value": 160,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "satFat": {
+              "value": 40,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "cholesterol": {
+              "value": 880,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "sodium": {
+              "value": 11360,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "calculated: PDF \"Mild Buffalo Wings\" (4 pieces) x 8"
+            }
+          }
+        }
+      ],
+      "edits": {
+        "Dipping Cups": [
+          "Slice Sauce Dipping Cup",
+          "Hot Buffalo Dipping Cup",
+          "Sweet Mango Habanero Dipping Cup",
+          "Honey BBQ Dipping Cup",
+          "Ranch Dipping Cup",
+          "Blue Cheese Dipping Cup"
+        ]
+      }
+    },
+    {
       "name": "Honey BBQ Wings",
       "category": "Chicken",
       "variants": [
@@ -18217,6 +18433,80 @@
       ]
     },
     {
+      "name": "Coca-Cola Zero Sugar",
+      "category": "Drinks",
+      "variants": [
+        {
+          "storeCode": "D20BZRO",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 65,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Fanta® Orange",
       "category": "Drinks",
       "variants": [
@@ -18423,6 +18713,150 @@
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mr. Pibb",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "20BPIBB",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 250,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 60,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 67,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "2LTBPIBB",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 850,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 225,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 200,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 225,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz)"
             }
           }
         }
@@ -18641,6 +19075,224 @@
               "level": "L1",
               "method": "calculated",
               "source": "The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lemonade Bottle",
+      "category": "Drinks",
+      "variants": [
+        {
+          "label": "20 oz bottle",
+          "storeCode": "D20BLEMO",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 250,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "carbs": {
+              "value": 73,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "sodium": {
+              "value": 90,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            },
+            "sugars": {
+              "value": 68,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz)"
+            }
+          }
+        },
+        {
+          "label": "2-liter bottle",
+          "storeCode": "D2LBLEMO",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 850,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 245,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 300,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 228,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pink Lemonade",
+      "category": "Drinks",
+      "variants": [
+        {
+          "storeCode": "D2LBPLEM",
+          "completeness": "full",
+          "missing": [],
+          "from": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)",
+          "numbers": {
+            "calories": {
+              "value": 850,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "carbs": {
+              "value": 245,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sodium": {
+              "value": 300,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
+            },
+            "sugars": {
+              "value": 228,
+              "level": "L1",
+              "method": "calculated",
+              "source": "The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz)"
             }
           }
         }

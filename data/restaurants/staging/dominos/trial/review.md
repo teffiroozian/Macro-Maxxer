@@ -4,19 +4,19 @@ Nutrition from "Domino's Nutrition Guide, October 2026" (NutritionGuide_October 
 
 ## Score
 
-- 65 menu items in 225 versions (sizes and crusts): 225 full panel, 0 partial, 0 calories only, 0 none.
+- 70 menu items in 234 versions (sizes and crusts): 234 full panel, 0 partial, 0 calories only, 0 none.
   - Build Your Pizza: 2 items, 22 versions
   - Build Your Own Domino™: 1 items, 1 versions
   - Specialty Pizzas: 12 items, 132 versions
   - Breads: 6 items, 8 versions
-  - Chicken: 10 items, 22 versions
+  - Chicken: 11 items, 25 versions
   - Desserts: 6 items, 7 versions
   - Oven-Baked Pastas: 3 items, 3 versions
   - Oven-Baked Sandwiches: 5 items, 5 versions
   - Salads: 2 items, 2 versions
-  - Drinks: 6 items, 11 versions
+  - Drinks: 10 items, 17 versions
   - Extras: 12 items, 12 versions
-- Edits on 34 items (1525 ingredient records). No bundles (Domino's sells no combo meals; deals are coupons).
+- Edits on 35 items (1531 ingredient records). No bundles (Domino's sells no combo meals; deals are coupons).
 
 ## Serving model
 
@@ -174,13 +174,19 @@ Domino's prints no drink numbers (its guide points to the package label). Each d
 - Coke® 2-liter bottle: 810 cal (calculated; The Coca-Cola Company: Coca-Cola label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste, read 2026-12-07)
 - Diet Coke® 20 oz bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
 - Diet Coke® 2-liter bottle: 0 cal (calculated; The Coca-Cola Company: Diet Coke label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/diet-coke/products/original, read 2026-12-07)
+- Coca-Cola Zero Sugar 20 oz bottle: 0 cal (calculated; The Coca-Cola Company: Coca-Cola Zero Sugar label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/coca-cola/products/zero/zero-sugar, read 2026-12-07)
 - Fanta® Orange 20 oz bottle: 270 cal (published; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
 - Fanta® Orange 2-liter bottle: 910 cal (calculated; The Coca-Cola Company: Fanta Orange label, 1 bottle (20 fl oz), x 3.38 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/fanta/products/orange, read 2026-12-07)
 - Sprite® 20 oz bottle: 230 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
 - Sprite® 2-liter bottle: 790 cal (calculated; The Coca-Cola Company: Sprite label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/sprite/products/original, read 2026-12-07)
+- Mr. Pibb 20 oz bottle: 250 cal (calculated; The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 1.67 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/mr-pibb/original, read 2026-12-15)
+- Mr. Pibb 2-liter bottle: 850 cal (calculated; The Coca-Cola Company: Mr. Pibb label, 1 can (12 fl oz), x 5.64 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/mr-pibb/original, read 2026-12-15)
 - Dasani® Bottle Water 20 oz bottle: 0 cal (published; The Coca-Cola Company: Dasani Purified Water label, 1 bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/dasani/purified-water, read 2026-12-07)
 - Minute Maid® Fruit Punch 20 oz bottle: 280 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
 - Minute Maid® Fruit Punch 2-liter bottle: 930 cal (calculated; The Coca-Cola Company: Minute Maid Fruit Punch label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks, read 2026-12-07)
+- Lemonade Bottle 20 oz bottle: 250 cal (calculated; The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 2.5 for the 20 oz bottle (20 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade, read 2026-12-15)
+- Lemonade Bottle 2-liter bottle: 850 cal (calculated; The Coca-Cola Company: Minute Maid Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/lemonade, read 2026-12-15)
+- Pink Lemonade 2-liter bottle: 850 cal (calculated; The Coca-Cola Company: Minute Maid Pink Lemonade label, 8 fl oz (240 mL), x 8.45 for the 2-liter bottle (67.628 fl oz); https://www.coca-cola.com/us/en/brands/minute-maid/products/lemonades-and-fruit-drinks/pink-lemonade, read 2026-12-15)
 
 ## Left out
 
@@ -193,7 +199,7 @@ Domino's prints no drink numbers (its guide points to the package label). Each d
 - 42 guide rows — Small Crunchy Thin is not on the sampled store's menu (Crunchy Thin there: Medium and Large): 10" Small Crunchy Thin Crust Pizza
 - 9 guide rows — X-Large Hand Tossed is not on the sampled store's menu (X-Large there: New York Style only); its numbers are used only as the base for X-Large New York Style specialty pizzas: 16" Extra Large Hand Tossed Pizza
 - 22 guide rows — Breakfast pizzas are marked variance (select markets) and are not on the sampled store's menu: Hand Tossed Breakfast Pizzas
-- 2 guide rows — not on the sampled store's menu: Mild Buffalo Wings; Nacho Cheese Dipping Cup
+- 1 guide rows — not on the sampled store's menu: Nacho Cheese Dipping Cup
 - 3 guide rows — second supplier of a dressing (the higher-calorie Marzetti row is used): Ken's Ranch Dressing; Ken's Caesar Dressing; Ken's Lite Balsamic with Olive Oil
 - 55 guide rows — Hoagies are marked variance (select markets) and are not on the sampled store's menu: Domino's Hoagies
 

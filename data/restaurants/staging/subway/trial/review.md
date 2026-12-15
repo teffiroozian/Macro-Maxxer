@@ -4,9 +4,9 @@ Menu, cards and parts from Subway's ordering site for 1315 S University Ave, Ann
 
 ## Score
 
-- 144 menu items in 192 versions: 184 full panel, 8 partial, 0 calories only, 0 none.
+- 145 menu items in 193 versions: 185 full panel, 8 partial, 0 calories only, 0 none.
   - Sandwiches: 25 items, 50 versions
-  - Snacks, Sides & Desserts: 20 items, 20 versions
+  - Snacks, Sides & Desserts: 21 items, 21 versions
   - Soups: 3 items, 3 versions
   - Drinks: 17 items, 36 versions
   - Protein Pockets: 4 items, 4 versions
@@ -38,8 +38,8 @@ Menu, cards and parts from Subway's ordering site for 1315 S University Ave, Ann
 ## Checks
 
 - Printed total vs the sum of Subway's default parts (conflict rule: over 10% or over 50 cal): 136 of 136 agree; 0 do not (printed kept).
-- Card vs the PDF (6" rows x 2 for footlongs): 126 match, 4 close, 0 conflict, 26 not in the PDF.
-  - not in the PDF: Doritos Chicken Nachos, Doritos Steak Nachos, Doritos Cheese Nachos, Simply Cheetos Puffs White Cheddar, Lays Classic, SunChips Harvest Cheddar, Miss Vickie’s Jalapeño, Doritos Nacho Cheese, Lays Baked Original, Doritos Cool Ranch, Lays Baked BBQ, Lay's BBQ, SunChips Garden Salsa, Ham & Salami Salad, Spicy Pepperoni Salad, Ham & Salami Wrap, Spicy Pepperoni Wrap, Fritos Chicken Enchilada 6-inch, Fritos Chicken Enchilada Footlong, Ham & Salami 6-inch, Ham & Salami Footlong, Spicy Pepperoni 6-inch, Spicy Pepperoni Footlong, Ham & Salami Protein Bowl, Spicy Pepperoni Protein Bowl, Caramel Apple Cookie
+- Card vs the PDF (6" rows x 2 for footlongs): 126 match, 4 close, 0 conflict, 27 not in the PDF.
+  - not in the PDF: Doritos Chicken Nachos, Doritos Steak Nachos, Doritos Cheese Nachos, Simply Cheetos Puffs White Cheddar, Lays Classic, SunChips Harvest Cheddar, Miss Vickie’s Jalapeño, Doritos Nacho Cheese, Lays Baked Original, Doritos Cool Ranch, Lays Baked BBQ, Lay's BBQ, SunChips Garden Salsa, Miss Vickie’s Spicy Dill Pickle, Ham & Salami Salad, Spicy Pepperoni Salad, Ham & Salami Wrap, Spicy Pepperoni Wrap, Fritos Chicken Enchilada 6-inch, Fritos Chicken Enchilada Footlong, Ham & Salami 6-inch, Ham & Salami Footlong, Spicy Pepperoni 6-inch, Spicy Pepperoni Footlong, Ham & Salami Protein Bowl, Spicy Pepperoni Protein Bowl, Caramel Apple Cookie
 - Built-in: Light/Extra deltas = Subway's portions: yes. No ice: yes. Every part off leaves at least the label's rounding: yes (57 versions end a few calories below zero, inside label rounding). Every PDF row used or explained: yes.
 - App structure: OK.
 

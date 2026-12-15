@@ -29,11 +29,27 @@
     "brandMenu": {
       "url": "https://www.dominos.com/menu",
       "note": "Read in a browser 2026-12-07: section order (Build Your Pizza, Build Your Own Domino, Specialty Pizzas, Breads, Chicken, Desserts, Oven-Baked Pastas, Oven-Baked Sandwiches, Salads, Drinks, Extras) and specialty descriptions. No calories printed."
+    },
+    "otherStores": {
+      "stores": {
+        "4140": [
+          "F_ZERO",
+          "F_LEMND",
+          "F_PLEMON",
+          "S_MILDWING"
+        ],
+        "8376": [
+          "F_MRPIBB"
+        ]
+      },
+      "menuUrl": "https://order.dominos.com/power/store/<id>/menu?lang=en&structured=true",
+      "why": "National products the Ann Arbor store doesn't sell (4140 Atlanta, GA; 8376 Los Angeles, CA). Only these products are read from them."
     }
   },
   "evidence": {
     "pdf": "evidence/pdf-rows.json",
-    "store": "evidence/store-menu.json"
+    "store": "evidence/store-menu.json",
+    "otherStores": "evidence/other-stores.json"
   },
   "pdf": {
     "specialtyPage": 16,
@@ -403,6 +419,18 @@
       "cups": "Wings"
     },
     {
+      "code": "S_MILDWING",
+      "category": "Chicken",
+      "pdf": "Mild Buffalo Wings",
+      "per": 4,
+      "counts": {
+        "W08PMLDW": 8,
+        "W16PMLDW": 16,
+        "W32PMLDW": 32
+      },
+      "cups": "Wings"
+    },
+    {
       "code": "S_BBQW",
       "category": "Chicken",
       "pdf": "Honey BBQ Wings",
@@ -725,10 +753,6 @@
       "why": "not on the sampled store's menu"
     },
     {
-      "match": "\\|Mild Buffalo Wings",
-      "why": "not on the sampled store's menu"
-    },
-    {
       "match": "\\|Ken's ",
       "why": "second supplier of a dressing (the higher-calorie Marzetti row is used)"
     },
@@ -763,6 +787,14 @@
       }
     },
     {
+      "code": "F_ZERO",
+      "ref": "coca-cola-zero-sugar",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
       "code": "F_ORAN",
       "ref": "fanta-orange",
       "sizes": {
@@ -779,6 +811,14 @@
       }
     },
     {
+      "code": "F_MRPIBB",
+      "ref": "mr-pibb",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
       "code": "F_WATER",
       "ref": "dasani",
       "sizes": {
@@ -789,6 +829,22 @@
     {
       "code": "F_FPUNCH",
       "ref": "minute-maid-fruit-punch",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_LEMND",
+      "ref": "minute-maid-lemonade",
+      "sizes": {
+        "20OZB": "20oz-bottle",
+        "2LTB": "2l-bottle"
+      }
+    },
+    {
+      "code": "F_PLEMON",
+      "ref": "minute-maid-pink-lemonade",
       "sizes": {
         "20OZB": "20oz-bottle",
         "2LTB": "2l-bottle"
