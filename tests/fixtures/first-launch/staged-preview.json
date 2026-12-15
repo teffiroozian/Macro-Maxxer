@@ -5089,7 +5089,7 @@
         "isMacroFriendly": false,
         "nutritionSourceUrl": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
         "nutritionSourceAttribution": "Official CAVA retail guide and Paramus pickup ordering data. Ordering calories and rules take precedence. Builder portion and dip-side macro estimates are labeled; kids use dedicated panels. Drinks retain their published serving basis.",
-        "lastUpdated": "2026-11-25T01:10:06.270Z",
+        "lastUpdated": "2026-12-15T21:49:28.629Z",
         "description": "Official menu panels and functional builders. Proportional macro estimates are labeled. Isolated staged preview; not published."
       },
       "menu": {
@@ -62264,6 +62264,596 @@
               }
             ],
             "defaultVariantId": "cava-unsweet-tea-large-22-oz-without-ice"
+          },
+          {
+            "id": "cava-sweet-tea",
+            "name": "Sweet Tea",
+            "importClassification": {
+              "capabilities": [
+                "standard",
+                "variant"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "nutrition": {
+              "calories": 200,
+              "protein": 0,
+              "carbs": 51,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 20,
+              "fiber": 0,
+              "sugars": 51
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA",
+                "menu": {
+                  "itemIds": [
+                    "guide:sweet-tea"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "fixedDefault": true,
+                  "defaultRecipe": [
+                    "Sweetened iced black tea."
+                  ],
+                  "defaultVariant": "Large (22 oz, without ice)"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 87",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "locator": "page 3 · table 1 · row 87",
+                  "retrievedAt": "2026-12-15T21:49:28.629Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "serving": "22 oz",
+                  "verification": "official_guide_row",
+                  "policy": "standard-default-v2"
+                },
+                "image": {
+                  "status": "missing",
+                  "reason": "No photo recorded for this drink",
+                  "fallback": "/logo.svg"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "cava-sweet-tea-small-16-oz-without-ice",
+                "label": "Small (16 oz, without ice)",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 150,
+                  "protein": 0,
+                  "carbs": 37,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 15,
+                  "fiber": 0,
+                  "sugars": 37
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "CAVA",
+                    "menu": {
+                      "itemIds": [
+                        "small"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "fixedDefault": true,
+                      "defaultRecipe": [
+                        "Sweetened iced black tea."
+                      ],
+                      "defaultVariant": "Small (16 oz, without ice)"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                      "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 86",
+                      "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "locator": "page 3 · table 1 · row 86",
+                      "retrievedAt": "2026-12-15T21:49:28.629Z",
+                      "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                      "serving": "16 oz",
+                      "verification": "official_guide_row",
+                      "policy": "standard-default-v2"
+                    },
+                    "image": {
+                      "status": "missing",
+                      "reason": "No photo recorded for this drink",
+                      "fallback": "/logo.svg"
+                    }
+                  }
+                },
+                "image": "/logo.svg"
+              },
+              {
+                "id": "cava-sweet-tea-large-22-oz-without-ice",
+                "label": "Large (22 oz, without ice)",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 200,
+                  "protein": 0,
+                  "carbs": 51,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 20,
+                  "fiber": 0,
+                  "sugars": 51
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "CAVA",
+                    "menu": {
+                      "itemIds": [
+                        "large"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "fixedDefault": true,
+                      "defaultRecipe": [
+                        "Sweetened iced black tea."
+                      ],
+                      "defaultVariant": "Large (22 oz, without ice)"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                      "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 87",
+                      "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "locator": "page 3 · table 1 · row 87",
+                      "retrievedAt": "2026-12-15T21:49:28.629Z",
+                      "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                      "serving": "22 oz",
+                      "verification": "official_guide_row",
+                      "policy": "standard-default-v2"
+                    },
+                    "image": {
+                      "status": "missing",
+                      "reason": "No photo recorded for this drink",
+                      "fallback": "/logo.svg"
+                    }
+                  }
+                },
+                "image": "/logo.svg"
+              }
+            ],
+            "defaultVariantId": "cava-sweet-tea-large-22-oz-without-ice"
+          },
+          {
+            "id": "cava-diet-fountain-soda",
+            "name": "Diet Fountain Soda",
+            "importClassification": {
+              "capabilities": [
+                "standard",
+                "variant"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 50,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA",
+                "menu": {
+                  "itemIds": [
+                    "guide:maine-root-diet-soda-fountain"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "fixedDefault": true,
+                  "defaultRecipe": [
+                    "Maine Root diet fountain soda; restaurant-published generic reference"
+                  ],
+                  "defaultVariant": "Large (22 oz, without ice)"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 106",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "locator": "page 3 · table 1 · row 106",
+                  "retrievedAt": "2026-12-15T21:49:28.629Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "serving": "22 oz",
+                  "verification": "official_guide_row",
+                  "policy": "standard-default-v2"
+                },
+                "image": {
+                  "status": "missing",
+                  "reason": "No photo recorded for this drink",
+                  "fallback": "/logo.svg"
+                }
+              }
+            },
+            "variants": [
+              {
+                "id": "cava-diet-fountain-soda-small-16-oz-without-ice",
+                "label": "Small (16 oz, without ice)",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 0,
+                  "protein": 0,
+                  "carbs": 0,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 40,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "CAVA",
+                    "menu": {
+                      "itemIds": [
+                        "small"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "fixedDefault": true,
+                      "defaultRecipe": [
+                        "Maine Root diet fountain soda; restaurant-published generic reference"
+                      ],
+                      "defaultVariant": "Small (16 oz, without ice)"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                      "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 105",
+                      "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "locator": "page 3 · table 1 · row 105",
+                      "retrievedAt": "2026-12-15T21:49:28.629Z",
+                      "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                      "serving": "16 oz",
+                      "verification": "official_guide_row",
+                      "policy": "standard-default-v2"
+                    },
+                    "image": {
+                      "status": "missing",
+                      "reason": "No photo recorded for this drink",
+                      "fallback": "/logo.svg"
+                    }
+                  }
+                },
+                "image": "/logo.svg"
+              },
+              {
+                "id": "cava-diet-fountain-soda-large-22-oz-without-ice",
+                "label": "Large (22 oz, without ice)",
+                "categories": [
+                  "Drinks"
+                ],
+                "nutrition": {
+                  "calories": 0,
+                  "protein": 0,
+                  "carbs": 0,
+                  "totalFat": 0,
+                  "satFat": 0,
+                  "transFat": 0,
+                  "cholesterol": 0,
+                  "sodium": 50,
+                  "fiber": 0,
+                  "sugars": 0
+                },
+                "source": {
+                  "menu": {
+                    "tags": [],
+                    "pins": []
+                  },
+                  "generated": {
+                    "provider": "CAVA",
+                    "menu": {
+                      "itemIds": [
+                        "large"
+                      ],
+                      "role": "standalone_product",
+                      "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "fixedDefault": true,
+                      "defaultRecipe": [
+                        "Maine Root diet fountain soda; restaurant-published generic reference"
+                      ],
+                      "defaultVariant": "Large (22 oz, without ice)"
+                    },
+                    "nutrition": {
+                      "method": "published",
+                      "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                      "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 106",
+                      "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                      "locator": "page 3 · table 1 · row 106",
+                      "retrievedAt": "2026-12-15T21:49:28.629Z",
+                      "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                      "serving": "22 oz",
+                      "verification": "official_guide_row",
+                      "policy": "standard-default-v2"
+                    },
+                    "image": {
+                      "status": "missing",
+                      "reason": "No photo recorded for this drink",
+                      "fallback": "/logo.svg"
+                    }
+                  }
+                },
+                "image": "/logo.svg"
+              }
+            ],
+            "defaultVariantId": "cava-diet-fountain-soda-large-22-oz-without-ice"
+          },
+          {
+            "id": "cava-bottled-soda",
+            "name": "Bottled Soda",
+            "importClassification": {
+              "capabilities": [
+                "standard"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "nutrition": {
+              "calories": 145,
+              "protein": 0,
+              "carbs": 35,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 35,
+              "fiber": 0,
+              "sugars": 35
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA",
+                "menu": {
+                  "itemIds": [
+                    "guide:maine-root-soda-bottled"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "fixedDefault": true,
+                  "defaultRecipe": [
+                    "Bottled Maine Root soda; restaurant-published generic reference"
+                  ],
+                  "defaultVariant": "Complete unmodified Bottled Soda"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 103",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "locator": "page 3 · table 1 · row 103",
+                  "retrievedAt": "2026-12-15T21:49:28.629Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "serving": null,
+                  "verification": "official_guide_row",
+                  "policy": "standard-default-v2"
+                },
+                "image": {
+                  "status": "missing",
+                  "reason": "No photo recorded for this drink",
+                  "fallback": "/logo.svg"
+                }
+              }
+            }
+          },
+          {
+            "id": "cava-spindrift-grapefruit",
+            "name": "Spindrift Grapefruit",
+            "importClassification": {
+              "capabilities": [
+                "standard"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "nutrition": {
+              "calories": 17,
+              "protein": 0,
+              "carbs": 4,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 3
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA",
+                "menu": {
+                  "itemIds": [
+                    "guide:spindrift-grapefruit"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "fixedDefault": true,
+                  "defaultRecipe": [
+                    "Sparkling grapefruit water."
+                  ],
+                  "defaultVariant": "Complete unmodified Spindrift Grapefruit"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 107",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "locator": "page 3 · table 1 · row 107",
+                  "retrievedAt": "2026-12-15T21:49:28.629Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "serving": null,
+                  "verification": "official_guide_row",
+                  "policy": "standard-default-v2"
+                },
+                "image": {
+                  "status": "missing",
+                  "reason": "No photo recorded for this drink",
+                  "fallback": "/logo.svg"
+                }
+              }
+            }
+          },
+          {
+            "id": "cava-spindrift-raspberry-lime",
+            "name": "Spindrift Raspberry Lime",
+            "importClassification": {
+              "capabilities": [
+                "standard"
+              ],
+              "availability": {
+                "kind": "permanent"
+              },
+              "nutrition": "official"
+            },
+            "image": "/logo.svg",
+            "category": "Drinks",
+            "categories": [
+              "Drinks"
+            ],
+            "servingType": "single",
+            "nutrition": {
+              "calories": 5,
+              "protein": 0,
+              "carbs": 1,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 1
+            },
+            "defaultOrder": 0,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "CAVA",
+                "menu": {
+                  "itemIds": [
+                    "guide:spindrift-raspberry-lime"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "fixedDefault": true,
+                  "defaultRecipe": [
+                    "Sparkling raspberry lime water."
+                  ],
+                  "defaultVariant": "Complete unmodified Spindrift Raspberry Lime"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
+                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 3 · table 1 · row 108",
+                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+                  "locator": "page 3 · table 1 · row 108",
+                  "retrievedAt": "2026-12-15T21:49:28.629Z",
+                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
+                  "serving": null,
+                  "verification": "official_guide_row",
+                  "policy": "standard-default-v2"
+                },
+                "image": {
+                  "status": "missing",
+                  "reason": "No photo recorded for this drink",
+                  "fallback": "/logo.svg"
+                }
+              }
+            }
           }
         ],
         "ingredients": [
@@ -65536,7 +66126,12 @@
             "cava-steak-harissa",
             "cava-open-water-still",
             "cava-side-tzatziki",
-            "cava-unsweet-tea"
+            "cava-unsweet-tea",
+            "cava-sweet-tea",
+            "cava-diet-fountain-soda",
+            "cava-bottled-soda",
+            "cava-spindrift-grapefruit",
+            "cava-spindrift-raspberry-lime"
           ]
         },
         "builderConfig": {
@@ -66645,10 +67240,82 @@
             "keys": [
               "src:builder-serving:b8a7f8011e3dec5bc0a04c5d0409e8631fad8aa9302660676c0a298d3448525a"
             ]
+          },
+          {
+            "id": "cava-sweet-tea",
+            "kind": "item",
+            "keys": [
+              "src:guide:sweet-tea",
+              "name:drinks/sweet tea"
+            ]
+          },
+          {
+            "id": "cava-sweet-tea-small-16-oz-without-ice",
+            "kind": "variant",
+            "keys": [
+              "cava-sweet-tea/variant-source:small",
+              "cava-sweet-tea/variant:small 16 oz without ice"
+            ]
+          },
+          {
+            "id": "cava-sweet-tea-large-22-oz-without-ice",
+            "kind": "variant",
+            "keys": [
+              "cava-sweet-tea/variant-source:large",
+              "cava-sweet-tea/variant:large 22 oz without ice"
+            ]
+          },
+          {
+            "id": "cava-diet-fountain-soda",
+            "kind": "item",
+            "keys": [
+              "src:guide:maine-root-diet-soda-fountain",
+              "name:drinks/diet fountain soda"
+            ]
+          },
+          {
+            "id": "cava-diet-fountain-soda-small-16-oz-without-ice",
+            "kind": "variant",
+            "keys": [
+              "cava-diet-fountain-soda/variant-source:small",
+              "cava-diet-fountain-soda/variant:small 16 oz without ice"
+            ]
+          },
+          {
+            "id": "cava-diet-fountain-soda-large-22-oz-without-ice",
+            "kind": "variant",
+            "keys": [
+              "cava-diet-fountain-soda/variant-source:large",
+              "cava-diet-fountain-soda/variant:large 22 oz without ice"
+            ]
+          },
+          {
+            "id": "cava-bottled-soda",
+            "kind": "item",
+            "keys": [
+              "src:guide:maine-root-soda-bottled",
+              "name:drinks/bottled soda"
+            ]
+          },
+          {
+            "id": "cava-spindrift-grapefruit",
+            "kind": "item",
+            "keys": [
+              "src:guide:spindrift-grapefruit",
+              "name:drinks/spindrift grapefruit"
+            ]
+          },
+          {
+            "id": "cava-spindrift-raspberry-lime",
+            "kind": "item",
+            "keys": [
+              "src:guide:spindrift-raspberry-lime",
+              "name:drinks/spindrift raspberry lime"
+            ]
           }
         ]
       },
-      "reviewSha256": "5ff1738be4bf4cb205528dabf4250e152d9949b3d01ffa728b18d2d6b940be1b",
+      "reviewSha256": "1c18225902803c2ec02cb7e5a8ad2fd934e8ceee8bd4e6e70633ba29d6991596",
       "sampledLocation": {
         "kind": "pickup",
         "label": "Paramus, NJ (Bergen Town Center), store 10044",
