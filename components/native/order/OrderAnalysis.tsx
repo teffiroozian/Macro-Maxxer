@@ -4,7 +4,7 @@ import { card } from "@/components/native/saved/savedStyles";
 import type { Nutrition } from "@/types/nutrition";
 
 // The Your Order page's Nutrition Facts: the item page's card, tap anywhere for the full label (Tef, 2026-12-14).
-// The macro breakdown moved to a sheet that opens from the header (OrderBreakdownSheet).
+// Both this card and the header link open NutritionSheet, each on its own tab.
 export default function OrderAnalysis({ nutrition, onFacts }: { nutrition: Nutrition; onFacts: () => void }) {
   return (
     <section className="px-[18px] pt-[22px]" aria-labelledby="order-facts-title">

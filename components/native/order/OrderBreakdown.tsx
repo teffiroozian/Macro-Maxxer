@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import { Candy, ChevronDown, Droplet, Drumstick, Flame, Hexagon, Leaf, Wheat, type LucideIcon } from "lucide-react";
-import { ContentSheet } from "@/components/native/kit/Sheet";
 import { formatNutrient } from "@/components/native/cart/cartPresentation";
 import { muted, soft } from "@/components/native/saved/savedStyles";
 import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
@@ -25,9 +24,9 @@ const ICONS: Record<Metric["key"], LucideIcon> = { protein: Drumstick, carbs: Wh
 const CORE = new Set<Metric["key"]>(["calories", "protein", "carbs", "totalFat"]);
 const isCore = (key: Metric["key"]): key is CoreKey => CORE.has(key);
 
-// Macro breakdown sheet, opened from the Your Order header (Round 9 H1, Tef 2026-12-14): each item
-// ranked by the picked nutrient. The nutrient is picked with the app's category chips; no Protein Score.
-export default function OrderBreakdownSheet({ items, onClose }: { items: CartItem[]; onClose: () => void }) {
+// Macro breakdown (Round 9 H1, Tef 2026-12-14): each item ranked by the picked nutrient. The nutrient
+// is picked with the app's category chips; no Protein Score. Shown as a tab of NutritionSheet.
+export default function OrderBreakdown({ items }: { items: CartItem[] }) {
   const [metric, setMetric] = useState<Metric["key"]>("protein");
   const [open, setOpen] = useState<string | null>(null);
   const lines = buildOrderBreakdown(items).map((line, index) => {
@@ -47,7 +46,7 @@ export default function OrderBreakdownSheet({ items, onClose }: { items: CartIte
   const noun = (kind?: string) => (kind === "items" ? "items" : "ingredients");
 
   return (
-    <ContentSheet title="Macro breakdown" onClose={onClose} tall>
+    <>
       {/* The menu's category chips (Explore), so the sheet looks like the rest of the app (Tef, 2026-12-14). */}
       <div role="tablist" aria-label="Nutrient" className="-mx-1 flex gap-0.5 overflow-x-auto rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] [scrollbar-width:none] dark:bg-surface-card [&::-webkit-scrollbar]:hidden">
         {offered.map(({ key, label }) => {
@@ -105,6 +104,6 @@ export default function OrderBreakdownSheet({ items, onClose }: { items: CartIte
             );
           })}
         </ul>
-    </ContentSheet>
+    </>
   );
 }

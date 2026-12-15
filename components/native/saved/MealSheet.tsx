@@ -6,7 +6,7 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import { ContentSheet } from "@/components/native/kit/Sheet";
-import OrderBreakdownSheet from "@/components/native/order/OrderBreakdownSheet";
+import NutritionSheet from "@/components/native/order/NutritionSheet";
 import MealItemRow from "@/components/native/saved/MealItemRow";
 import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import { buildCartNutritionTotals } from "@/lib/cart/nutrition";
@@ -19,7 +19,7 @@ export type MealSheetAction = { label: string; icon: LucideIcon; run: () => void
 export type MealSheetTarget = { title: string; subtitle?: string; items: CartItem[]; actions?: MealSheetAction[] };
 
 // Tapping a saved meal or recent order opens it right here (Tef, 2026-12-15): totals, each item
-// with its own stepper, the macro breakdown, and Add all. Looking is just this sheet; nothing goes
+// with its own stepper, Nutrition (label + macro breakdown), and Add to order. Looking is just this sheet; nothing goes
 // in the order until you add, so restaurant pages have no "viewing" state.
 export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; onClose: () => void }) {
   const router = useRouter();
@@ -27,7 +27,7 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();
   const [breakdown, setBreakdown] = useState(false);
-  // While the breakdown is on top, a close (Escape, a tap outside) belongs to it alone.
+  // While the nutrition sheet is on top, a close (Escape, a tap outside) belongs to it alone.
   const covered = useRef(false);
   useEffect(() => { covered.current = breakdown; }, [breakdown]);
   const close = useCallback(() => { if (!covered.current) onClose(); }, [onClose]);
@@ -56,14 +56,12 @@ export default function MealSheet({ meal, onClose }: { meal: MealSheetTarget; on
           ))}
         </div>
       ) : null}
-      {meal.items.length > 1 ? (
-        <button type="button" onClick={() => setBreakdown(true)} className="mx-auto mt-2 flex h-11 cursor-pointer items-center gap-0.5 px-3 text-sm font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400">
-          Macro breakdown<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
-        </button>
-      ) : null}
+      <button type="button" aria-haspopup="dialog" onClick={() => setBreakdown(true)} className="mx-auto mt-2 flex h-11 cursor-pointer items-center gap-0.5 px-3 text-sm font-semibold text-slate-500 active:opacity-70 focus-ring dark:text-slate-400">
+        Nutrition<ChevronRight size={16} strokeWidth={2.4} aria-hidden="true" />
+      </button>
     </ContentSheet>
     {/* On top of the meal sheet, which stays put underneath: closing lands back on it without a jump. */}
-    {breakdown ? <OrderBreakdownSheet items={meal.items} onClose={() => setBreakdown(false)} /> : null}
+    {breakdown ? <NutritionSheet items={meal.items} onClose={() => setBreakdown(false)} /> : null}
     </>
   );
 }

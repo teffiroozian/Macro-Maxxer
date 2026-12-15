@@ -6,15 +6,13 @@ import ExportOrderDialog from "@/components/cart/ExportOrderDialog";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import OrderActionDock from "@/components/native/order/OrderActionDock";
 import OrderAnalysis from "@/components/native/order/OrderAnalysis";
-import OrderBreakdownSheet from "@/components/native/order/OrderBreakdownSheet";
+import NutritionSheet from "@/components/native/order/NutritionSheet";
 import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import OrderEmpty from "@/components/native/order/OrderEmpty";
-import OrderFacts from "@/components/native/order/OrderFacts";
 import OrderGroup from "@/components/native/order/OrderGroup";
 import OrderOverview from "@/components/native/order/OrderOverview";
 import OrderReceipt from "@/components/native/order/OrderReceipt";
 import OrderSavePreview from "@/components/native/order/OrderSavePreview";
-import OrderSheet from "@/components/native/order/OrderSheet";
 import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { muted } from "@/components/native/saved/savedStyles";
@@ -164,15 +162,10 @@ export default function NativeCartPage() {
       {filled || editing ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} editing={editing ? { canSave: filled, onCancel: mealEdit.cancel, onSave: mealEdit.save } : undefined} /> : null}
       <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled || Boolean(editing)} onClose={closeNotice} /> : null}</div>
 
-      {overlay === "breakdown" && filled ? <OrderBreakdownSheet items={items} onClose={close} /> : null}
+      {(overlay === "breakdown" || overlay === "facts") && filled ? <NutritionSheet items={items} start={overlay} onClose={close} /> : null}
       {overlay === "clear" && filled ? <OrderClearSheet count={count} onClear={clear} onClose={close} /> : null}
       {overlay === "save" && filled ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={saveAs} onClose={close} />
-      ) : null}
-      {overlay === "facts" && filled ? (
-        <OrderSheet title="Nutrition Facts" onClose={close}>
-          <OrderFacts totals={nutrition} count={count} approximate={hasPartialNutritionData} />
-        </OrderSheet>
       ) : null}
       {overlay === "receipt" && finished ? (
         <OrderReceipt order={finished.order} saved={Boolean(finishedMeal)} onUndo={undoFinish}

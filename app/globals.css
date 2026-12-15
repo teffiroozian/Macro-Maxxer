@@ -1170,3 +1170,11 @@ html[data-nav="back"]::view-transition-new(root) { animation-name: native-pop-in
     html[data-nav]::view-transition-old(root) { animation-direction: reverse; }
 }
 @keyframes native-fade { from { opacity: 0; } }
+
+/* Welcome screen rings (Round 17 R1): a full turn, slow and steady. Duration and direction are set
+   inline per ring; each logo runs the same turn backwards so it stays upright. No motion at all for
+   reduced-motion users. */
+@keyframes welcome-ring-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: no-preference) {
+    .welcome-ring-spin { animation: welcome-ring-turn linear infinite; will-change: transform; }
+}

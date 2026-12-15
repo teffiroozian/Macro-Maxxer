@@ -16,8 +16,11 @@ export const ONBOARDED_KEY = "macro-maxxer:onboarded";
 
 const RING = ["chickfila", "chipotle", "fiveguys", "wendys", "mcdonalds", "cava"];
 // Ring radii, in percent of the ring box.
-const INNER = 28.8;
-const OUTER = 44.1;
+// Ring radius in percent of the ring box, seconds per turn, and direction (Round 17 R1).
+const RINGS = [
+  { radius: 30.5, turn: 90, reverse: true, from: 0, count: 6, start: -90 },
+  { radius: 44.6, turn: 150, reverse: false, from: 6, count: 12, start: -75 },
+];
 const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIcon }[] = [
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN, title: "Most protein", detail: "Highest grams of protein first", Icon: Beef },
   { value: SORT_OPTION_VALUES.LOWEST_CALORIES, title: "Fewest calories", detail: "Lightest items first", Icon: Flame },
@@ -75,28 +78,36 @@ function Footer({ children }: { children: ReactNode }) {
 }
 
 function Welcome({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[]; onNext: () => void }) {
-  // Two rings around the logo (Round 16 D1, Tef 2026-12-15): six favourites close in, twelve more
-  // on the outside, every restaurant logo the same size. Placed in percent so the rings shrink
-  // with a narrow phone.
-  const spots = useMemo(() => {
+  // Two rings around the logo (Round 16 D1 + Round 17 R1, Tef 2026-12-15): six favourites close in,
+  // twelve more outside, every restaurant logo the same size. The rings turn slowly in opposite
+  // directions; each logo turns back at the same pace, so it stays upright. Placed in percent so
+  // the rings shrink with a narrow phone.
+  const rings = useMemo(() => {
     const picked = RING.flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
     const all = [...picked, ...restaurants.filter((r) => !picked.includes(r))];
-    const at = (radius: number, degrees: number) => ({ left: `${50 + radius * Math.cos((degrees * Math.PI) / 180)}%`, top: `${50 + radius * Math.sin((degrees * Math.PI) / 180)}%` });
-    return [
-      ...all.slice(0, 6).map((r, i) => ({ r, ...at(INNER, -90 + i * 60) })),
-      ...all.slice(6, 18).map((r, i) => ({ r, ...at(OUTER, -75 + i * 30) })),
-    ];
+    return RINGS.map((ring) => ({
+      ...ring,
+      spots: all.slice(ring.from, ring.from + ring.count).map((r, i) => {
+        const angle = ((ring.start + (i * 360) / ring.count) * Math.PI) / 180;
+        return { r, left: `${50 + ring.radius * Math.cos(angle)}%`, top: `${50 + ring.radius * Math.sin(angle)}%` };
+      }),
+    }));
   }, [restaurants]);
+  const spin = (turn: number, reverse: boolean) => ({ animationDuration: `${turn}s`, animationDirection: reverse ? "reverse" : "normal" });
   return (
     <>
-      <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-7 pt-[var(--safe-area-top)]">
-        <div className="relative -mx-3 aspect-square w-[min(340px,calc(100vw-40px),42dvh)] shrink-0" aria-hidden="true">
-          {[INNER, OUTER].map((radius) => <span key={radius} className="absolute rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" style={{ inset: `${50 - radius}%` }} />)}
+      <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto overflow-x-hidden px-7 pt-[var(--safe-area-top)]">
+        <div className="relative -mx-7 aspect-square w-[min(372px,calc(100vw-18px),46dvh)] shrink-0" aria-hidden="true">
+          {rings.map(({ radius }) => <span key={radius} className="absolute rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" style={{ inset: `${50 - radius}%` }} />)}
           <Image src="/logo.svg" alt="" width={76} height={76} priority className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          {spots.map(({ r, left, top }) => (
-            <span key={r.id} className="absolute flex -translate-x-1/2 -translate-y-1/2 rounded-full shadow-elev-2" style={{ left, top }}>
-              <NativeRestaurantLogo src={r.logo} size={38} />
-            </span>
+          {rings.map(({ radius, turn, reverse, spots }) => (
+            <div key={radius} className="welcome-ring-spin absolute inset-0" style={spin(turn, reverse)}>
+              {spots.map(({ r, left, top }) => (
+                <span key={r.id} className="absolute -translate-x-1/2 -translate-y-1/2" style={{ left, top }}>
+                  <span className="welcome-ring-spin flex rounded-full shadow-elev-2" style={spin(turn, !reverse)}><NativeRestaurantLogo src={r.logo} size={38} /></span>
+                </span>
+              ))}
+            </div>
           ))}
         </div>
         <h1 className={`${heading} mt-5 text-center`}>High protein food, anywhere you eat</h1>
