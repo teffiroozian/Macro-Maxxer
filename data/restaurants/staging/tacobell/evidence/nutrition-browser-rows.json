@@ -2,7 +2,7 @@
  "url": "https://www.nutritionix.com/taco-bell/menu/premium",
  "linkedFrom": "https://www.tacobell.com/nutrition/info",
  "method": "server HTML (plain fetch), table rows as text",
- "retrievedAt": "2026-12-15T17:04:56.191Z",
+ "retrievedAt": "2026-12-15T17:15:01.863Z",
  "sourceUpdatedAt": "2026-12-14T00:00:00Z",
  "rows": [
   {

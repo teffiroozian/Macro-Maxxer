@@ -1,7 +1,7 @@
 {
  "source": "https://www.tacobell.com",
  "store": "036165",
- "capturedAt": "2026-12-15T17:10:49.915Z",
+ "capturedAt": "2026-12-15T17:18:43.441Z",
  "method": "public item pages /food/<section>/<code>: the page's own embedded data (__NEXT_DATA__ product.customizationOptions). Passive capture of what the page loads; no login, no ordering API.",
  "note": "Products inside served-with wrapper pages (Cantina items, Nacho Fries, Chips and Nacho Supreme Dip). Same option shape as item-options.json; parent is the menu card's page.",
  "products": {
@@ -13,7 +13,7 @@
    "cal": "35",
    "acc": "36.5383",
    "nix": null,
-   "at": "2026-12-15T17:10:47.757Z",
+   "at": "2026-12-15T17:18:41.933Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -105,7 +105,7 @@
    "cal": "70",
    "acc": "71.2457",
    "nix": null,
-   "at": "2026-12-15T17:10:49.214Z",
+   "at": "2026-12-15T17:18:42.739Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -197,7 +197,7 @@
    "cal": "60",
    "acc": "57.0395",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/244192",
-   "at": "2026-12-15T17:10:39.254Z",
+   "at": "2026-12-15T17:18:36.262Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -289,7 +289,7 @@
    "cal": "200",
    "acc": "197.5706",
    "nix": null,
-   "at": "2026-12-15T17:10:40.747Z",
+   "at": "2026-12-15T17:18:37.120Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -381,7 +381,7 @@
    "cal": "15",
    "acc": "16.9870",
    "nix": null,
-   "at": "2026-12-15T17:10:28.377Z",
+   "at": "2026-12-15T17:18:28.923Z",
    "g": {
     "addonOptions": [],
     "frescoProduct": {
@@ -479,7 +479,7 @@
    "cal": "220",
    "acc": "217.1811",
    "nix": null,
-   "at": "2026-12-15T17:10:42.908Z",
+   "at": "2026-12-15T17:18:38.743Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -571,7 +571,7 @@
    "cal": "200",
    "acc": "200.6774",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/384495",
-   "at": "2026-12-15T17:10:41.834Z",
+   "at": "2026-12-15T17:18:37.906Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -663,7 +663,7 @@
    "cal": "180",
    "acc": "177.3801",
    "nix": null,
-   "at": "2026-12-15T17:10:44.214Z",
+   "at": "2026-12-15T17:18:39.559Z",
    "g": {
     "addonOptions": [],
     "frescoProduct": {
@@ -761,7 +761,7 @@
    "cal": "0",
    "acc": "0",
    "nix": "",
-   "at": "2026-12-15T17:10:34.659Z",
+   "at": "2026-12-15T17:18:33.035Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -853,7 +853,7 @@
    "cal": "500",
    "acc": "500.6691",
    "nix": null,
-   "at": "2026-12-15T17:10:27.280Z",
+   "at": "2026-12-15T17:18:28.118Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [
@@ -1136,7 +1136,7 @@
    "cal": "160",
    "acc": "162.5074",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423326",
-   "at": "2026-12-15T17:10:35.818Z",
+   "at": "2026-12-15T17:18:33.845Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -1228,7 +1228,7 @@
    "cal": "190",
    "acc": "194.1651",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/872518",
-   "at": "2026-12-15T17:10:36.985Z",
+   "at": "2026-12-15T17:18:34.635Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [
@@ -1646,7 +1646,7 @@
    "cal": "290",
    "acc": "289.2336",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/394624",
-   "at": "2026-12-15T17:10:38.176Z",
+   "at": "2026-12-15T17:18:35.427Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -1738,7 +1738,7 @@
    "cal": "440",
    "acc": "437.9825",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/422544",
-   "at": "2026-12-15T17:10:45.274Z",
+   "at": "2026-12-15T17:18:40.346Z",
    "g": {
     "addonOptions": [],
     "includeOptions": [],
@@ -1830,7 +1830,7 @@
    "cal": "210",
    "acc": "206.9537",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423323",
-   "at": "2026-12-15T17:10:29.579Z",
+   "at": "2026-12-15T17:18:29.746Z",
    "g": {
     "addonOptions": [
      [
@@ -2840,7 +2840,7 @@
    "cal": "270",
    "acc": "268.8667",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423320",
-   "at": "2026-12-15T17:10:30.610Z",
+   "at": "2026-12-15T17:18:30.554Z",
    "g": {
     "addonOptions": [
      [
@@ -3833,7 +3833,7 @@
    "cal": "530",
    "acc": "525.3326",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423325",
-   "at": "2026-12-15T17:10:32.058Z",
+   "at": "2026-12-15T17:18:31.364Z",
    "g": {
     "addonOptions": [
      [
@@ -4882,7 +4882,7 @@
    "cal": "580",
    "acc": "578.4892",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/423324",
-   "at": "2026-12-15T17:10:33.324Z",
+   "at": "2026-12-15T17:18:32.183Z",
    "g": {
     "addonOptions": [
      [
@@ -5973,7 +5973,7 @@
    "cal": "570",
    "acc": "566.0335",
    "nix": "https://www.nutritionix.com/label/popup/item/10197/752915",
-   "at": "2026-12-15T17:10:46.647Z",
+   "at": "2026-12-15T17:18:41.151Z",
    "g": {
     "addonOptions": [
      [
