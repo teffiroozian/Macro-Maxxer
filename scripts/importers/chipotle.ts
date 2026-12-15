@@ -1271,7 +1271,12 @@ export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EV
   );
 
   const proteinIngredientIdByContext = new Map<string, string>(); // `${proteinSlug}|${context}` -> ingredient id
-  const CORE_SCALABLE_PROTEINS = new Set(["Chicken", "Steak", "Carnitas", "Beef Barbacoa", "Sofritas"]);
+  // Half/Extra protein portions whose live record has zeroed macros are 0.5x/2x the
+  // protein's trusted Normal panel, but only when Chipotle's own live calories for that
+  // exact portion confirm the ratio and the portion explicitly points at the protein
+  // (pricingReferenceItemId). The rule started with the five core proteins and, since the
+  // Dec 2026 re-import, applies to any protein the live evidence validates the same way
+  // (Smoked Brisket: 360 Normal, live 180 Half / 720 Extra).
 
   function proteinNutrition(
     entree: RawEntree,
@@ -1345,7 +1350,6 @@ export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EV
         const liveCalories = liveNutritionFile.items[content.itemId]?.nutrition?.tcal;
         const relationshipIsExplicit = standardIds.has(content.pricingReferenceItemId ?? "");
         const coreScaleIsValidated =
-          CORE_SCALABLE_PROTEINS.has(proteinName) &&
           relationshipIsExplicit &&
           nutrition !== undefined &&
           Number.isFinite(liveCalories) &&
@@ -2306,7 +2310,21 @@ export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EV
     }
 
     const resolvedComponents = [...resolvedById.values()];
-    const composed = addNutrition(...resolvedComponents.map((entry) => entry.nutrition));
+    // An adult Quesadilla's tortilla + 3 cheese base is structural to the
+    // chipotle-quesadilla build container (the builder adds it itself, as it
+    // does for a from-scratch quesadilla), so a quesadilla meal counts it in
+    // its total without listing it as a selection. First seen Dec 2026:
+    // Smoked Brisket Fajita Quesadilla, which Chipotle lists at 1140 cal.
+    const structuralBase =
+      sourceEntree.itemType === "Quesadilla"
+        ? addNutrition(
+            scaleNutrition(CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.tortillaPerUnitNutrition, CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.tortillaCount),
+            scaleNutrition(CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePerUnitNutrition, CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePortionCount),
+          )
+        : undefined;
+    const composed = addNutrition(
+      ...[structuralBase, ...resolvedComponents.map((entry) => entry.nutrition)].filter((part): part is Nutrition => part !== undefined),
+    );
     presetComponents.set(id, resolvedComponents);
     generatedItems.push({
       id,

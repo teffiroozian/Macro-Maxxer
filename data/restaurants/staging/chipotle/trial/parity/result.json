@@ -1,0 +1,53 @@
+{
+  "restaurant": "chipotle",
+  "generatedAt": "2026-12-15T03:06:58.636Z",
+  "evidence": "data/restaurants/chipotle/raw",
+  "menuRetrievedAt": "2026-08-31T23:40:20.861Z",
+  "pdfSource": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
+  "score": {
+    "full": 121,
+    "partial": 0,
+    "calories-only": 0,
+    "none": 0,
+    "items": 77,
+    "sizes": 121,
+    "ingredients": 74,
+    "unresolved": 13
+  },
+  "datasetSha256": "fa1e4c7f44f288c44d007a058eec5ea07babc8e5029097e8aa68d56f08e32c73",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "moved": [],
+    "panels": [],
+    "ingredientsAdded": [],
+    "ingredientsRemoved": [],
+    "ingredientsRenamed": [],
+    "ingredientPanels": [],
+    "builds": []
+  },
+  "review": [
+    "Build-Your-Own Pollo Asado [CMG-5418, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Steak [CMG-5384, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Carnitas [CMG-5387, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Sofritas [CMG-5385, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Beef Barbacoa [CMG-5386, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Chicken [CMG-5374, catering_entree]: unsupported_preconfigured_meal",
+    "2 Large Chips & 3 Large Sides [CMG-5390, catering_entree]: unsupported_preconfigured_meal",
+    "Build-Your-Own Chicken [e4200067-da42-490c-81f1-37d26ddd9722, preconfigured_meal]: unsupported_preconfigured_meal",
+    "Build-Your-Own Steak [152806dc-2504-4a51-8db2-498d705d8bb9, preconfigured_meal]: unsupported_preconfigured_meal",
+    "Build-Your-Own Sofritas [1cc081cb-4180-4257-a827-79a4064bc0e8, preconfigured_meal]: unsupported_preconfigured_meal",
+    "2 Large Chips & 3 Large Sides [8cf8f280-5a7a-421a-98fc-13dc60ebc0e1, preconfigured_meal]: unsupported_preconfigured_meal",
+    "High Protein Cup - Chicken [a768473c-b6a7-47eb-b1f8-b5765e1ab3e6, preconfigured_meal]: unsupported_preconfigured_meal",
+    "High Protein Cup - Steak [e744e8b4-d7e6-489c-a2c4-6364f1d4d60f, preconfigured_meal]: unsupported_preconfigured_meal"
+  ],
+  "mealChecks": [
+    "The Salish Matter Meal: parts add up to 940 cal, Chipotle lists 880",
+    "Tara Davis-Woodhall High Protein Bowl: parts add up to 1058 cal, Chipotle lists 1018"
+  ],
+  "newItemsNeedingImages": [],
+  "checks": {
+    "builtIn": []
+  }
+}
