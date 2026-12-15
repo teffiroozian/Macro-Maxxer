@@ -3,11 +3,11 @@ import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { ChevronDown, ChevronUp, Trash2 } from "lucide-react";
-import { ActionSheet } from "@/components/native/kit/Sheet";
+import { ChevronDown, ChevronUp } from "lucide-react";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import NativeStepper from "@/components/native/item/NativeStepper";
+import OrderClearSheet from "./OrderClearSheet";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getCartItemImagePresentation } from "@/lib/cart/cartItemLookup";
@@ -84,8 +84,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
         ) : null}
       </section>
       {confirming ? (
-        <ActionSheet title="Clear your order?" subtitle={`${count} ${count === 1 ? "item" : "items"} will be removed.`} onClose={() => setConfirming(false)}
-          actions={[{ label: "Clear order", icon: Trash2, destructive: true, onSelect: () => { setConfirming(false); setOpen(false); clearCart(); } }]} />
+        <OrderClearSheet count={count} onClose={() => setConfirming(false)} onClear={() => { setConfirming(false); setOpen(false); clearCart(); }} />
       ) : null}
     </>
   );

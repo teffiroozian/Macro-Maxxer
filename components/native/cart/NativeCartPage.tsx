@@ -1,7 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
-import { Ellipsis } from "lucide-react";
+import { Trash2 } from "lucide-react";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import ExportOrderDialog from "@/components/cart/ExportOrderDialog";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
@@ -11,8 +10,6 @@ import OrderClearSheet from "@/components/native/order/OrderClearSheet";
 import OrderEmpty from "@/components/native/order/OrderEmpty";
 import OrderFacts from "@/components/native/order/OrderFacts";
 import OrderGroup from "@/components/native/order/OrderGroup";
-import OrderMealPicker from "@/components/native/order/OrderMealPicker";
-import OrderMenu from "@/components/native/order/OrderMenu";
 import OrderOverview from "@/components/native/order/OrderOverview";
 import OrderReceipt from "@/components/native/order/OrderReceipt";
 import OrderSavePreview from "@/components/native/order/OrderSavePreview";
@@ -30,19 +27,17 @@ import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { createOrder, findMatchingMeal, restoreLine, restoreOrder } from "@/lib/native/orderWorkspace";
 import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
-import { requestSavedTab } from "@/lib/native/savedTabRequest";
 import { getAllRestaurants } from "@/lib/restaurants";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { groupByRestaurant } from "./cartPresentation";
 
-type Overlay = "facts" | "menu" | "clear" | "save" | "meals" | "export" | "receipt";
+type Overlay = "facts" | "clear" | "save" | "export" | "receipt" | "save-finished" | "export-finished";
 
 const restaurants = getAllRestaurants();
 
 export default function NativeCartPage() {
   const ready = useStorageReady();
-  const router = useRouter();
   const { items, totals, hasPartialNutritionData, updateQuantity, removeItem, clearCart, changeItems, dismissLastAddedPreview } = useCart();
   const { meals, orders, updateMeals, updateOrders } = useSavedLibrary();
   const { requestAddItems } = useCartAddConfirmation();
@@ -120,10 +115,13 @@ export default function NativeCartPage() {
     updateOrders((current) => current.filter((order) => order.id !== finished.order.id));
     changeItems((current) => restoreOrder(current, finished.items));
   };
-  const viewHistory = () => {
-    close();
-    requestSavedTab("history");
-    router.replace("/saved");
+  // Saving the order you just finished as a meal, from the receipt.
+  const finishedMeal = finished ? findMatchingMeal(meals, finished.items) : undefined;
+  const saveFinished = (name: string) => {
+    if (!finished) return;
+    setOverlay("receipt");
+    updateMeals((current) => [...current, createMeal(name, finished.items)]);
+    say(`${name} saved`);
   };
 
   return (
@@ -134,9 +132,10 @@ export default function NativeCartPage() {
             <h1 className="font-heading text-[28px] font-bold leading-9 tracking-[-0.02em]">{editing ? "Edit meal" : "Your Order"}</h1>
             <p aria-live="polite" className={`mt-0.5 min-h-5 text-[15px] leading-5 ${muted}`}>{!ready ? "" : editing ? `${editing.name}${filled ? ` · ${countLabel(count)}` : ""}` : filled ? `${countLabel(count)}${groups.length > 1 ? ` from ${groups.length} restaurants` : ""}` : "No items yet"}</p>
           </div>
-          {filled ? (
-            <button type="button" aria-label="More order actions" aria-haspopup="dialog" onClick={() => setOverlay("menu")} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-black/8 bg-surface-card shadow-elev-2 active:bg-slate-100 dark:border-hairline dark:active:bg-surface-hover focus-ring">
-              <Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" />
+          {/* Clearing is one tap away (Tef, 2026-12-14); exporting moved to the receipt after Finish order. */}
+          {filled && !editing ? (
+            <button type="button" aria-haspopup="dialog" onClick={() => setOverlay("clear")} className="flex h-11 shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-black/8 bg-surface-card px-4 text-[15px] font-semibold text-slate-900 shadow-elev-2 active:bg-slate-100 dark:border-hairline dark:text-slate-50 dark:active:bg-surface-hover focus-ring">
+              <Trash2 size={16} strokeWidth={2.3} aria-hidden="true" />Clear
             </button>
           ) : null}
         </header>
@@ -159,15 +158,13 @@ export default function NativeCartPage() {
           </div>
         ) : null}
         {editing && !filled ? <p className={`px-8 pt-16 text-center text-base leading-6 ${muted}`}>This meal is empty. Add an item from any menu, or cancel to keep it as it was.</p> : null}
-        {ready && !filled && !editing ? <OrderEmpty orders={orders} restaurants={restaurants} onChooseMeal={() => setOverlay("meals")} onOrderAgain={(order) => add(countLabel(itemCount(order.items)), order.items)} /> : null}
+        {ready && !filled && !editing ? <OrderEmpty orders={orders} restaurants={restaurants} onOrderAgain={(order) => add(countLabel(itemCount(order.items)), order.items)} /> : null}
       </main>
 
       {filled || editing ? <OrderActionDock saved={Boolean(savedMeal)} onSave={save} onFinish={finish} editing={editing ? { canSave: filled, onCancel: mealEdit.cancel, onSave: mealEdit.save } : undefined} /> : null}
       <div aria-live="polite">{notice ? <SavedToast notice={notice} raised={filled || Boolean(editing)} onClose={closeNotice} /> : null}</div>
 
-      {overlay === "menu" && filled ? <OrderMenu onExport={() => setOverlay("export")} onAddMeal={() => setOverlay("meals")} onClear={() => setOverlay("clear")} onClose={close} /> : null}
       {overlay === "clear" && filled ? <OrderClearSheet count={count} onClear={clear} onClose={close} /> : null}
-      {overlay === "meals" ? <OrderMealPicker meals={meals} restaurants={restaurants} onAdd={(meal) => add(meal.name, meal.items)} onClose={close} /> : null}
       {overlay === "save" && filled ? (
         <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={saveAs} onClose={close} />
       ) : null}
@@ -176,8 +173,14 @@ export default function NativeCartPage() {
           <OrderFacts totals={nutrition} count={count} approximate={hasPartialNutritionData} />
         </OrderSheet>
       ) : null}
-      {overlay === "receipt" && finished ? <OrderReceipt order={finished.order} onUndo={undoFinish} onHistory={viewHistory} onClose={close} /> : null}
-      {overlay === "export" && filled ? <ExportOrderDialog items={items} nutritionTotals={nutrition} onClose={close} /> : null}
+      {overlay === "receipt" && finished ? (
+        <OrderReceipt order={finished.order} saved={Boolean(finishedMeal)} onUndo={undoFinish}
+          onSave={() => setOverlay("save-finished")} onExport={() => setOverlay("export-finished")} onClose={close} />
+      ) : null}
+      {overlay === "save-finished" && finished ? (
+        <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={finished.items} restaurants={restaurants} />} submitLabel="Save meal" onSubmit={saveFinished} onClose={() => setOverlay("receipt")} />
+      ) : null}
+      {overlay === "export-finished" && finished ? <ExportOrderDialog items={finished.items} nutritionTotals={buildCartNutritionTotals(finished.items)} onClose={() => setOverlay("receipt")} /> : null}
 
       {editState ? (
         <ItemRouteModal

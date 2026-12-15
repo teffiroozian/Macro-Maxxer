@@ -2,18 +2,17 @@ import Link from "@/components/native/NativeLink";
 import { formatOrderDate, orderItemNames, orderPlaceName } from "@/components/native/home/orderPresentation";
 import SavedMacros from "@/components/native/saved/SavedMacros";
 import SavedPlace from "@/components/native/saved/SavedPlace";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import { card, muted, primaryButton, soft } from "@/components/native/saved/savedStyles";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 
 const FOOD = "/restaurants/chipotle/menu/high-protein";
 const PHOTOS = [`${FOOD}/high-protein-low-calorie-bowl.jpg`, `${FOOD}/double-high-protein-bowl.jpg`, `${FOOD}/double-high-protein-burrito.jpg`];
-const softButton = "flex w-full cursor-pointer items-center justify-center bg-accent-soft font-bold text-accent-strong active:opacity-80 focus-ring";
 
-export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderAgain }: {
+export default function OrderEmpty({ orders, restaurants, onOrderAgain }: {
   orders: PastOrder[];
   restaurants: RestaurantIndexEntry[];
-  onChooseMeal: () => void;
   onOrderAgain: (order: PastOrder) => void;
 }) {
   return (
@@ -28,7 +27,6 @@ export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderA
         <h2 className="mt-3.5 font-heading text-[17px] font-bold leading-6 tracking-[-0.02em]">Build your next meal</h2>
         <p className={`mt-1.5 text-base leading-[22px] ${soft}`}>Add items from any restaurant and watch the macros add up as you go.</p>
         <Link href="/search" className={`mt-5 ${primaryButton}`}>Browse restaurants</Link>
-        <button type="button" onClick={onChooseMeal} className={`mt-2.5 h-[50px] rounded-2xl text-base ${softButton}`}>Choose a saved meal</button>
       </section>
       {orders.length ? (
         <section className="pt-[18px]">
@@ -42,7 +40,7 @@ export default function OrderEmpty({ orders, restaurants, onChooseMeal, onOrderA
                 </div>
                 <p className="mt-2 truncate text-sm font-semibold leading-[19px]">{orderItemNames(order.items)}</p>
                 <SavedMacros items={order.items} size="s" className="mt-3" />
-                <button type="button" aria-label={`Order again, ${orderItemNames(order.items)}`} onClick={() => onOrderAgain(order)} className={`mt-3.5 h-11 rounded-[14px] text-[15px] ${softButton}`}>Order again</button>
+                <button type="button" aria-label={`Order again, ${orderItemNames(order.items)}`} onClick={() => onOrderAgain(order)} className={`mt-3.5 ${kitButtonClass({ kind: "secondary", block: true })}`}>Order again</button>
               </article>
             ))}
           </div>

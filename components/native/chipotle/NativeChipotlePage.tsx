@@ -1,4 +1,5 @@
 "use client";
+import { takePendingItem } from "@/lib/native/pendingItem";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
@@ -185,6 +186,13 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     const { item, variant } = source(row);
     void openPreview(id, item, variant?.id);
   };
+  // Arriving from Continue browsing with an item tapped: open it over the menu (after the page slide).
+  useEffect(() => {
+    const waiting = takePendingItem(id);
+    if (!waiting) return;
+    const timer = window.setTimeout(() => void openPreview(id, waiting.item, waiting.variantId), 420);
+    return () => window.clearTimeout(timer);
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   const addOne = (row: MenuItem) => {
     const match = inCart(row);
     if (match) {

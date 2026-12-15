@@ -10,7 +10,7 @@ import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import { scaleNutrition, sliceCaption, sliceCountOf } from "@/lib/pizzaPortions";
 import { roundCalories } from "@/lib/calorieRounding";
-import { bundleCalorieRangeText, bundlePickPrompt } from "@/lib/bundles";
+import { bundleCalorieRangeText, bundleNeedsPicks, bundlePickPrompt } from "@/lib/bundles";
 
 export type MenuCardProps = {
   item: MenuItem;
@@ -97,7 +97,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         {list ? (
           // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
           <span className="flex min-w-0 flex-1 flex-col pt-px">
-            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[100px]" : "pr-11"}`}>{name}</span>
+            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[92px]" : "pr-10"}`}>{name}</span>
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
             {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} size="s" className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
@@ -119,7 +119,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
             options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
         </>
       ) : null}
-      <span className={`absolute ${list ? "right-2.5 top-2.5" : "right-3 top-[60px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
+      <span className={`absolute ${list ? "right-2.5 top-2.5" : "right-3 top-[60px]"}`}><AddControl title={title} quantity={quantity} onAdd={prompt || bundleNeedsPicks(item) ? onOpen : onAdd} onRemove={onRemove} raised={!list} /></span>
     </article>
   );
 }

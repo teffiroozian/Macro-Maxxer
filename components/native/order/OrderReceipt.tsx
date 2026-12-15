@@ -1,5 +1,6 @@
 "use client";
-import { Check } from "lucide-react";
+import { Bookmark, Check, Share } from "lucide-react";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import SavedMacros from "@/components/native/saved/SavedMacros";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import SavedSheet from "@/components/native/saved/SavedSheet";
@@ -8,7 +9,8 @@ import { formatCartItemName } from "@/lib/cart/displayLabels";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { customizationLine, formatOrderTime } from "@/lib/native/savedLibrary";
 
-export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { order: PastOrder; onUndo: () => void; onHistory: () => void; onClose: () => void }) {
+// After Finish order: Undo and Save (as a meal) side by side, Export underneath (Tef, 2026-12-14).
+export default function OrderReceipt({ order, saved, onUndo, onSave, onExport, onClose }: { order: PastOrder; saved: boolean; onUndo: () => void; onSave: () => void; onExport: () => void; onClose: () => void }) {
   return (
     <SavedSheet titleId="order-receipt-title" onClose={onClose}>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-5">
@@ -34,8 +36,13 @@ export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { or
       <div className="flex shrink-0 flex-col gap-2.5 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
         <div className="flex gap-2">
           <button type="button" onClick={onUndo} className={quietButton}>Undo</button>
-          <button type="button" onClick={onHistory} className={quietButton}>View orders</button>
+          <button type="button" onClick={onSave} disabled={saved} className={quietButton}>
+            <Bookmark size={17} strokeWidth={2.3} fill={saved ? "currentColor" : "none"} aria-hidden="true" />{saved ? "Saved" : "Save"}
+          </button>
         </div>
+        <button type="button" onClick={onExport} className={kitButtonClass({ kind: "text", block: true })}>
+          <Share size={17} strokeWidth={2.3} aria-hidden="true" />Export
+        </button>
       </div>
     </SavedSheet>
   );

@@ -1,12 +1,13 @@
 "use client";
 import { islandCard, islandOnPage } from "@/components/native/kit/Island";
+import Stepper from "@/components/native/kit/Stepper";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useMemo, useState } from "react";
 import NativeItemTopBar, { useItemTopBar } from "./NativeItemTopBar";
 import restaurantIndex from "@/data/restaurants/index.json";
 import {
   bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
-  isSlotFull, optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
+  isKindLimitReached, isSlotFull, optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -27,39 +28,29 @@ export type BundlePick = { slotId: string; slotLabel: string; label: string; ite
 
 const plural = (n: number, word: string) => `${n} ${word.toLowerCase()}${n === 1 || /s$/i.test(word) ? "" : "s"}`;
 
-function StepButton({ kind, label, disabled, onClick }: { kind: "add" | "remove"; label: string; disabled?: boolean; onClick: () => void }) {
-  return (
-    <button type="button" aria-label={label} disabled={disabled} onClick={onClick}
-      className={`relative flex size-9 items-center justify-center rounded-full before:absolute before:-inset-1 disabled:opacity-35 focus-ring ${kind === "add" ? "bg-accent-strong text-white" : "bg-white text-slate-700 shadow-[0_0_0_1.5px_#e2e8f0] dark:bg-surface-card dark:text-slate-200"}`}>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
-        {kind === "add" ? <path d="M12 5v14M5 12h14" /> : <path d="M5 12h14" />}
-      </svg>
-    </button>
-  );
-}
-
 // Counter rows: mix slots (pick N in any mix) and add-ons (any number, start at 0).
+// Tapping a row adds one; the S4 stepper adds or takes away. Once the slot is full, or its flavor
+// limit is reached ("up to 2 flavors"), rows not yet picked can't be added (Tef, 2026-12-14).
 function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; selection: BundleSelection; onStep: (itemId: string, delta: 1 | -1) => void }) {
   const [expanded, setExpanded] = useState(false);
   const picks = selection[slot.id] ?? {};
   const full = isSlotFull(selection, slot);
+  const limited = isKindLimitReached(selection, slot);
   const visible = expanded ? slot.resolved : slot.resolved.slice(0, LIST_PREVIEW);
   return (
     <div className="flex flex-col gap-2 px-5">
       {visible.map((option) => {
         const count = picks[option.id] ?? 0;
+        const blocked = full || (count === 0 && limited) || (slot.maxPerOption ? count >= slot.maxPerOption : false);
         return (
-          <div key={option.id} className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING}`}>
+          <div key={option.id} onClick={(event) => { if (!blocked && !(event.target as HTMLElement).closest("button")) onStep(option.id, 1); }}
+            className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING} ${blocked ? "" : "cursor-pointer active:scale-[.99]"} ${blocked && count === 0 ? "opacity-50" : ""}`}>
             <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className="size-12 flex-none rounded-xl p-1" />
             <span className="flex min-w-0 flex-1 flex-col gap-2">
-              <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
+              <span className="line-clamp-2 font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
               <NativeMacroLine macros={toMacros(option.nutrition)} align="start" />
             </span>
-            <span className="flex flex-none items-center gap-0.5">
-              {count > 0 ? <StepButton kind="remove" label={`Remove one ${option.item.name}`} onClick={() => onStep(option.id, -1)} /> : null}
-              {count > 0 ? <span aria-live="polite" className="min-w-[22px] text-center font-heading text-sm font-bold tabular-nums">{count}</span> : null}
-              <StepButton kind="add" label={`Add one ${option.item.name}`} disabled={full || (slot.maxPerOption ? count >= slot.maxPerOption : false)} onClick={() => onStep(option.id, 1)} />
-            </span>
+            <Stepper name={option.item.name} count={count} max={blocked ? count : Number.POSITIVE_INFINITY} onDecrement={() => onStep(option.id, -1)} onIncrement={() => onStep(option.id, 1)} />
           </div>
         );
       })}
@@ -87,11 +78,7 @@ function FixedRow({ slot, count, onStep }: { slot: ResolvedBundleSlot; count: nu
           <span className={`truncate font-heading text-[13px] font-bold leading-[1.2] ${removed ? "text-slate-400 line-through" : "text-slate-900 dark:text-slate-50"}`}>{option.item.name}</span>
           <span className="text-xs text-slate-500 dark:text-slate-400">{removed ? "Removed" : `${formatMacro("calories", option.nutrition.calories)} cal${quantity > 1 ? " each" : ""}`}</span>
         </span>
-        <span className="flex flex-none items-center gap-0.5">
-          {count > 0 ? <StepButton kind="remove" label={`Remove one ${option.item.name}`} onClick={() => onStep(option.id, -1)} /> : null}
-          {quantity > 1 || count > 0 ? <span aria-live="polite" className="min-w-[22px] text-center font-heading text-sm font-bold tabular-nums">{count}</span> : null}
-          {count < quantity ? <StepButton kind="add" label={`Add back ${option.item.name}`} onClick={() => onStep(option.id, 1)} /> : null}
-        </span>
+        <Stepper name={option.item.name} count={count} max={quantity} onDecrement={() => onStep(option.id, -1)} onIncrement={() => onStep(option.id, 1)} />
       </div>
       {count > 1 ? <div className="px-1"><NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), count)} /></div> : null}
     </div>
@@ -216,7 +203,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   image?: string; onBack: () => void; onSubmit: (args: { nutrition: Nutrition; picks: BundlePick[]; quantity: number }) => void;
 }) {
   const slots = useMemo(() => resolveBundleSlots(item.bundle, menuItems), [item.bundle, menuItems]);
-  const [selection, setSelection] = useState<BundleSelection>(() => defaultBundleSelection(item.bundle.slots));
+  const [selection, setSelection] = useState<BundleSelection>(() => defaultBundleSelection(item.bundle.slots, { startEmpty: true }));
   const [quantity, setQuantity] = useState(1);
   const topBar = useItemTopBar();
 
@@ -237,7 +224,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
   const macros = anyPicked ? (coverage.totals as ReturnType<typeof toMacros>) : EMPTY;
   const islandCoverage = scaleCoverageTotals(coverage, quantity);
   const hasChoiceDefaults = slots.some((slot) => (slot.kind === "choice" || slot.kind === "group") && slot.defaultItemIds?.length);
-  const usingDefaults = isDefaultSelection(slots, selection);
+  const usingDefaults = isDefaultSelection(slots, selection, { startEmpty: true });
   const mixSlot = slots.find((slot) => slot.kind === "mix");
   const itemCount = slots.filter((s) => s.kind !== "addon").reduce((n, s) => n + (s.kind === "choice" ? 1 : s.quantity ?? 1), 0);
 
@@ -264,7 +251,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
           restaurantName={restaurantName} restaurantLogo={logo} editing={false} macros={macros} />
         {hasChoiceDefaults ? (
           <div className="-mt-3 flex justify-center rounded-b-[28px] bg-white pb-3 dark:bg-surface-card">
-            <button type="button" disabled={usingDefaults} onClick={() => setSelection(defaultBundleSelection(item.bundle.slots))}
+            <button type="button" disabled={usingDefaults} onClick={() => setSelection(defaultBundleSelection(item.bundle.slots, { startEmpty: true }))}
               className="min-h-9 text-[13px] font-semibold text-accent-strong disabled:text-slate-400 focus-ring">
               {usingDefaults ? "Using defaults" : "Reset to defaults"}
             </button>

@@ -21,12 +21,14 @@ const CATERING_WORDS = /catering|tailgate|group pack|party|feast|famil|crowd|pla
 export const isCateringCategory = (id: string) => CATERING_WORDS.test(id);
 
 // An item sized for a group, read from its name: party/crew/group packs,
-// catering, "Meal for 2", family meals, dozens, per-person shares, or 25+
+// catering, "Meal for 2", family meals, dozens, per-person shares, or 13+
 // pieces ("30 Classic Wings", "25-Finger Tailgate", "30 for $30"). These never
 // show as featured picks or in the main Full menu, wherever they are filed.
 const GROUP_ITEM = /party pack|crew pack|group pack|watch party|catering|tailgate|\bfeast\b|platter|\bfamily\b|per person|\bdozen\b|\b(?:meal|feast|bundle|box|pack|deal|combo)s? for (?:\d+|two|four)\b/i;
 const PIECE_COUNT = /(\d+)\s*(?:-\s*)?(?:pc\b|pcs\b|piece|ct\b|count\b|(?:classic |boneless |mix & match |spicy |chicken |crispy )*(?:wings?|tenders?|fingers?|nuggets?|nuggs?|strips?)\b)|^(\d+) for \$/i;
-export const GROUP_PIECES = 25;
+// More than 12 pieces is for sharing (Tef, 2026-12-14): 15 and 20 wings move out; a 12-count nugget or a
+// 10-piece wing order stays a one-person item.
+export const GROUP_PIECES = 13;
 export function isGroupSizeItem(name: string | undefined): boolean {
   if (!name) return false;
   if (GROUP_ITEM.test(name)) return true;
