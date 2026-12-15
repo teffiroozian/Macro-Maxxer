@@ -6,7 +6,7 @@ The app's items (origin/feature/ios-app at 0d96c218: lib/restaurantImports/publi
 
 Not counting differences already reviewed (app-known-diffs.json).
 
-- **Taco Bell**: no longer live: Nacho Fries, Shredded Beef Nacho Fries, Supreme Nacho Fries
+- **Taco Bell**: missing from the app: Build Your Own Luxe Box, Butter Chicken Chalupa, Butter Chicken Quesadilla, Cherry Pepsi®, Dirty Soda with BAJA BLAST® Zero Sugar, Lipton® Unsweetened Iced Tea, Pineapple Freeze
 
 ## Waiting on nutrition
 
@@ -36,7 +36,7 @@ On the live menu, left out of the app on purpose.
 | Chipotle | 2026-12-15 | 97 | 82 | 3 | 19 | 0 |
 | Burger King | 2026-12-15 | 136 | 167 | 8 | 7 | 0 |
 | CAVA | 2026-12-15 | 49 | 93 | 5 | 7 | 27 |
-| Taco Bell | 2026-12-15 | 156 | 152 | 0 | 4 | 0 |
+| Taco Bell | 2026-12-15 | 156 | 162 | 7 | 1 | 0 |
 | Sweetgreen | 2026-12-15 | 57 | 53 | 0 | 4 | 0 |
 | Wendy's | 2026-12-15 | 136 | 145 | 2 | 0 | 0 |
 
@@ -1173,19 +1173,22 @@ Possible renames (app → live):
 
 ## Taco Bell (tacobell)
 
-App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T21:40:11.711Z.
+App source: 2026-12-15 (published entry lastUpdated). Live checked 2026-12-15T22:26:25.575Z.
 
 New (live, not in app):
-  - none
+  - Build Your Own Luxe Box
+  - Butter Chicken Chalupa
+  - Butter Chicken Quesadilla
+  - Cherry Pepsi®
+  - Dirty Soda with BAJA BLAST® Zero Sugar
+  - Lipton® Unsweetened Iced Tea
+  - Pineapple Freeze
 
 In the app as an option or version of another item:
   - none
 
 Gone (in app, not live):
-  - Nacho Fries
   - Savory Beef Broth
-  - Shredded Beef Nacho Fries
-  - Supreme Nacho Fries
 
 Possible renames (app → live):
   - none

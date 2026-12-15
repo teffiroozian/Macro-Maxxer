@@ -59,13 +59,13 @@
       "menu": {
         "url": "https://www.tacobell.com/food?store=036165",
         "method": "fetch",
-        "how": "__NEXT_DATA__ productCategories[].slug, then each /food/<category>?store=036165 page's pageProps.products[].name (merch skipped)"
+        "how": "__NEXT_DATA__ productCategories[].slug, then each /food/<category>?store=036165 page's pageProps.products[].name (merch skipped); the same again with no store picked (the default menu), so an item counts as gone only when both lack it"
       },
       "pdfs": [],
       "status": "ok",
       "reason": null,
-      "itemCount": 152,
-      "lastCheckedAt": "2026-12-15T21:40:11.711Z"
+      "itemCount": 162,
+      "lastCheckedAt": "2026-12-15T22:26:25.575Z"
     },
     "bk": {
       "name": "Burger King",
