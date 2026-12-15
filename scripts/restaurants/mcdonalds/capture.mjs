@@ -2,7 +2,10 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const OUT = path.join(ROOT, "data/restaurants/mcdonalds/raw");
+// --out <dir> writes the capture somewhere else (the config-driven re-import
+// uses data/restaurants/staging/mcdonalds/evidence); default is the original raw folder.
+const outArg = process.argv.indexOf("--out");
+const OUT = outArg >= 0 ? path.resolve(ROOT, process.argv[outArg + 1]) : path.join(ROOT, "data/restaurants/mcdonalds/raw");
 const BASE = "https://www.mcdonalds.com";
 const FULL_MENU = `${BASE}/us/en-us/full-menu.html`;
 const ITEM_LIST = `${BASE}/dnaapp/itemList`;
@@ -383,7 +386,7 @@ async function main() {
   const ids = [...new Set(menuItems.map((row) => row.itemId).filter(Number.isInteger))].sort((a, b) => a - b);
 
   const failures = [];
-  const detailPairs = await mapLimit(ids, 6, async (id) => {
+  const detailPairs = await mapLimit(ids, 2, async (id) => {
     const url = `${ITEM_DETAILS}?country=US&language=en&showLiveData=true&item=${id}`;
     try {
       const { text } = await fetchText(url);

@@ -3,7 +3,9 @@ import { resolve } from "node:path";
 import { writeAtomically } from "../lib/write-atomically";
 
 const ENDPOINT = "https://www.mcdonalds.com/dnaapp/itemList";
-const OUTPUT = resolve("data/restaurants/mcdonalds/customization/raw/dna-calculator.json");
+// --out <file> writes elsewhere (the re-import keeps a fresh copy beside its evidence to compare).
+const outArg = process.argv.indexOf("--out");
+const OUTPUT = resolve(outArg >= 0 ? process.argv[outArg + 1] : "data/restaurants/mcdonalds/customization/raw/dna-calculator.json");
 
 type RequestDefinition = {
   id: string;
