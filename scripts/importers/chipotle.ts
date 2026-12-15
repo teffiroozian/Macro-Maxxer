@@ -2255,11 +2255,21 @@ export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EV
           ? [saladSupergreensBaseId]
           : sourceEntree.itemType === "KidsQuesadilla"
             ? [ingredientIdFor("CMG-5401"), ingredientIdFor("CMG-5252")]
-            : [];
+            : sourceEntree.itemType === "Quesadilla"
+              ? [ingredientIdFor("CMG-4026"), ingredientIdFor("CMG-5252")]
+              : [];
     for (const baseId of includedBaseIds) {
       const ingredient = generatedIngredients.find((candidate) => candidate.id === baseId);
       const nutrition = ingredient && effectiveGeneratedIngredientNutrition(ingredient);
-      if (nutrition) addResolved({ id: baseId, entry: baseId, nutrition });
+      // The adult Quesadilla base is 1 adult tortilla + 3 standard cheese
+      // portions (CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE); the builder lists
+      // cheese once and triples it itself, so the entry stays a single id.
+      // First seen Dec 2026: Smoked Brisket Fajita Quesadilla (Chipotle: 1140 cal).
+      const multiplier =
+        sourceEntree.itemType === "Quesadilla" && baseId === ingredientIdFor("CMG-5252")
+          ? CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePortionCount
+          : 1;
+      if (nutrition) addResolved({ id: baseId, entry: baseId, nutrition: scaleNutrition(nutrition, multiplier) });
     }
 
     const rawComponents = [
@@ -2310,21 +2320,7 @@ export async function buildChipotleFromCaptures(evidenceDir: string = DEFAULT_EV
     }
 
     const resolvedComponents = [...resolvedById.values()];
-    // An adult Quesadilla's tortilla + 3 cheese base is structural to the
-    // chipotle-quesadilla build container (the builder adds it itself, as it
-    // does for a from-scratch quesadilla), so a quesadilla meal counts it in
-    // its total without listing it as a selection. First seen Dec 2026:
-    // Smoked Brisket Fajita Quesadilla, which Chipotle lists at 1140 cal.
-    const structuralBase =
-      sourceEntree.itemType === "Quesadilla"
-        ? addNutrition(
-            scaleNutrition(CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.tortillaPerUnitNutrition, CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.tortillaCount),
-            scaleNutrition(CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePerUnitNutrition, CHIPOTLE_ADULT_QUESADILLA_IMPLICIT_BASE.cheesePortionCount),
-          )
-        : undefined;
-    const composed = addNutrition(
-      ...[structuralBase, ...resolvedComponents.map((entry) => entry.nutrition)].filter((part): part is Nutrition => part !== undefined),
-    );
+    const composed = addNutrition(...resolvedComponents.map((entry) => entry.nutrition));
     presetComponents.set(id, resolvedComponents);
     generatedItems.push({
       id,

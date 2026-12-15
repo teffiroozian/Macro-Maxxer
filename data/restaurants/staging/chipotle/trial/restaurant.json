@@ -5077,12 +5077,15 @@
         "carbs": 83,
         "totalFat": 61.5,
         "satFat": 26.5,
+        "transFat": 0,
         "sodium": 2650,
         "fiber": 7,
         "sugars": 11
       },
       "ingredients": [
         "chipotle-protein-smoked-brisket",
+        "chipotle-cmg-4026",
+        "chipotle-cmg-5252",
         "chipotle-cmg-5203",
         "chipotle-cmg-5202",
         "chipotle-cmg-5204"
@@ -5102,7 +5105,7 @@
         },
         "nutrition": {
           "method": "composed_from_components",
-          "note": "Resolved base entree CMG-410 into generated build chipotle-quesadilla and composed its 4 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1140\") is preserved as provenance only, not used as the computed value."
+          "note": "Resolved base entree CMG-410 into generated build chipotle-quesadilla and composed its 6 generated ingredient component(s), preserving source portion variants and quantities. The source's free-text calories field (\"1140\") is preserved as provenance only, not used as the computed value."
         }
       }
     },

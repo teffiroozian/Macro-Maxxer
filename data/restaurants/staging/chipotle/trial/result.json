@@ -1,6 +1,6 @@
 {
   "restaurant": "chipotle",
-  "generatedAt": "2026-12-15T03:06:59.044Z",
+  "generatedAt": "2026-12-15T03:08:52.461Z",
   "evidence": "data/restaurants/staging/chipotle/evidence",
   "menuRetrievedAt": "2026-12-15T03:03:46.222Z",
   "pdfSource": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
@@ -14,7 +14,7 @@
     "ingredients": 72,
     "unresolved": 13
   },
-  "datasetSha256": "e59e6632d47db050a39d80fc3532457e9ef1f40e815e8efde324d46641e18b11",
+  "datasetSha256": "b25074937f1c01e13ab2ee3ecf6b99693233aacc00b8777982aa1ecf7bbc036d",
   "changes": {
     "added": [
       "Smoked Brisket Burrito Bowl (Preconfigured Meals, 830 cal) [chipotle-meal-d9579e15-3a89-450d-8fd1-f30bd5d95970]",
