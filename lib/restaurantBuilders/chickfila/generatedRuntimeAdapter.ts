@@ -45,11 +45,13 @@ function hasAnyGroup(groups: Set<string>, names: readonly string[]) {
 // extra), not browse taxonomy. Precedence resolves ingredients that occur in
 // several flows to one stable browse category without exposing those raw
 // operational names in the UI.
-function canonicalIngredientCategory(groups: Set<string>): ChickfilaIngredientCategory | undefined {
+function canonicalIngredientCategory(groups: Set<string>, name = ""): ChickfilaIngredientCategory | undefined {
   if (hasAnyGroup(groups, ["Bread Carriers", "Breakfast Bread Carriers"])) {
     return "Buns & Bread";
   }
-  if (hasAnyGroup(groups, ["Cheese", "Shredded Cheese Group"])) {
+  // Chick-fil-A dropped its separate "Cheese" modifier group in Dec 2026 (cheese is now only
+  // in the paid/breakfast modifier lists), so sliced cheeses are also known by name.
+  if (hasAnyGroup(groups, ["Cheese", "Shredded Cheese Group"]) || / Cheese$/.test(name)) {
     return "Cheese";
   }
   if (groups.has("Extra Salad Proteins")) {
@@ -58,7 +60,7 @@ function canonicalIngredientCategory(groups: Set<string>): ChickfilaIngredientCa
   if (hasAnyGroup(groups, ["Coffee Removals", "Creamers"])) {
     return "Milk & Creamers";
   }
-  if (hasAnyGroup(groups, ["Sweeteners", "Syrup Extra", "Syrup Removal", "Tea & Lemonade Modifiers", "Individual Sauces"])) {
+  if (hasAnyGroup(groups, ["Sweeteners", "Syrup Extra", "Syrup Removal", "Flavored Syrups", "Seasonal Flavors", "Tea & Lemonade Modifiers", "Individual Sauces"])) {
     return "Syrups & Sweeteners";
   }
   if (hasAnyGroup(groups, ["Parfait Modifiers", "Icedream Modifiers", "Inclusions Removal", "Milkshake Modifiers"])) {
@@ -82,6 +84,7 @@ const sourceGroupsByIngredient = buildIngredientSourceGroups(sourceItems);
 const ingredients = (sourceMenu.ingredients ?? []).map((ingredient): IngredientItem => {
   const category = canonicalIngredientCategory(
     sourceGroupsByIngredient.get(ingredient.id) ?? new Set<string>(),
+    ingredient.name,
   );
 
   return category ? { ...ingredient, categories: [category] } : ingredient;

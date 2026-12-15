@@ -13,7 +13,7 @@ test("visible Chick-fil-A ingredients have exactly one canonical browse category
     (ingredient) => ingredient.nutrition,
   );
 
-  assert.equal(visibleIngredients.length, 51);
+  assert.equal(visibleIngredients.length, 48);
   assert.ok(
     visibleIngredients.every((ingredient) => ingredient.categories?.length === 1),
   );
@@ -29,11 +29,11 @@ test("visible Chick-fil-A ingredients have exactly one canonical browse category
     Proteins: 11,
     "Buns & Bread": 7,
     Cheese: 4,
-    Toppings: 5,
+    Toppings: 4,
     "Salad & Fruit Toppings": 9,
     "Milk & Creamers": 3,
-    "Syrups & Sweeteners": 7,
-    "Dessert Toppings & Mix-ins": 5,
+    "Syrups & Sweeteners": 6,
+    "Dessert Toppings & Mix-ins": 4,
   });
 });
 
