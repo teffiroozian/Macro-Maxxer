@@ -1,4 +1,6 @@
 // Capture Burger King evidence for the trial import. Usage: node scripts/pipeline/trial/capture-bk.mjs [--only pdf|site]
+//   Extra store (gap pass): --store "<locator search>" --out <file in evidence/> captures only that store's app menu,
+//   to see which items the sampled store doesn't sell but other stores do (config.evidence.otherStores).
 // Source map (see data/restaurants/staging/bk/import.config.json):
 //   pdf   BK's US nutrition PDF on BK's own file host (bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf). bk.com
 //         links only the allergen PDF on that host (bk.com/allergens redirects to .../nutrition/allergens.pdf); the
@@ -17,6 +19,9 @@ const OUT = resolve("data/restaurants/staging/bk/evidence");
 mkdirSync(OUT, { recursive: true });
 const cfg = JSON.parse(readFileSync(resolve("data/restaurants/staging/bk/import.config.json"), "utf8"));
 const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1] : null;
+const arg = (k) => process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null;
+const storeSearch = arg("--store") ?? cfg.sampledStore.search, storeOut = arg("--out");
+if (arg("--store") && !storeOut) throw new Error("--store needs --out <file>");
 const now = () => new Date().toISOString();
 const save = (name, data) => writeFileSync(resolve(OUT, name), JSON.stringify(data, null, 1) + "\n");
 
@@ -100,7 +105,7 @@ async function captureSite() {
   await page.goto("https://www.bk.com/store-locator", { waitUntil: "networkidle", timeout: 90000 }).catch(() => {});
   await page.getByRole("button", { name: "Reject All" }).click({ timeout: 10000 }).catch(() => {}); // decline non-essential cookies
   const box = page.getByPlaceholder(/address/i).first();
-  await box.click(); await box.fill(cfg.sampledStore.search); await page.waitForTimeout(2500);
+  await box.click(); await box.fill(storeSearch); await page.waitForTimeout(2500);
   await page.keyboard.press("ArrowDown"); await page.keyboard.press("Enter"); await page.waitForTimeout(5000);
   const storeText = (await page.getByText("Order Here").first().locator("xpath=ancestor::*[contains(., 'miles')][1]").innerText().catch(() => "")).replace(/\s+/g, " ").trim();
   await page.getByText("Order Here").first().click();
@@ -111,10 +116,11 @@ async function captureSite() {
   const storeDoc = responses.find(x => /getRestaurantsByStoreNumber/.test(x.url));
   let address = null;
   try { const s = JSON.parse(storeDoc.body).result?.[0]; address = s ? { number: s.number, name: s.name, physicalAddress: s.physicalAddress } : null; } catch { /* keep the locator text */ }
-  save("store-menu.json", { url: menu.url, retrievedAt: menu.at, storeId, store: address ?? { locatorText: storeText }, search: cfg.sampledStore.search, serviceMode: "pickup",
+  save(storeOut ?? "store-menu.json", { url: menu.url, retrievedAt: menu.at, storeId, store: address ?? { locatorText: storeText }, search: storeSearch, serviceMode: "pickup",
     note: "The store's whole app menu as bk.com loads it after the store is picked. Entries: MENU > SECTION > PICKER / ITEM / COMBO; PICKER > PICKER_ASPECT > ASPECT_OPTION; COMBO > COMBO_SLOT > ITEM; ITEM > MODIFIER_GROUP > MODIFIER. availability {pickup:false} = not sold for pickup at this store.",
     menu: JSON.parse(menu.body) });
   console.log(`store menu: store ${storeId}, ${JSON.parse(menu.body).entries.length} entries`);
+  if (storeOut) { await browser.close(); return; } // another store: its menu only
 
   // b. Nutrition Explorer (bk.com/nutrition redirects here).
   await page.goto("https://www.bk.com/nutrition", { waitUntil: "networkidle", timeout: 90000 }).catch(() => {});
@@ -129,5 +135,8 @@ async function captureSite() {
   await browser.close();
 }
 
+if (storeOut) await captureSite();
+else {
 if (!only || only === "pdf") await capturePdf();
 if (!only || only === "site") await captureSite();
+}

@@ -23,7 +23,22 @@ const nameOf = (e) => String(e?.name?.en ?? e?.name?.locale ?? "").replace(/\s+/
 const entriesOf = (e) => Array.isArray(e?.options) ? e.options : e?.options?.entries ?? [];
 const defaultsOf = (e) => Array.isArray(e?.options) ? [] : e?.options?.defaults ?? [];
 // Sold for pickup at the sampled store: neither the link to it nor the entry itself says pickup: false.
-const sold = (link, e) => link?.availability?.pickup !== false && e?.availability?.pickup !== false;
+// Gap pass: other stores' menus (config.evidence.otherStores). An item, picker, combo or modifier the sampled store
+// doesn't sell but another sampled store sells for pickup counts as sold (entry ids and nutrition are national).
+// Sections are not widened, so delivery-only deal sections stay out.
+const otherStores = (cfg.evidence.otherStores ?? []).map(f => JSON.parse(readFileSync(resolve(dir, f), "utf8")));
+const elsewhere = new Map();
+for (const st of otherStores) for (const e of st.menu.entries)
+  if (!["SECTION", "MENU"].includes(e.type) && e.availability?.pickup !== false) elsewhere.set(e.id, [...(elsewhere.get(e.id) ?? []), st.storeId]);
+const soldHere = (link, e) => link?.availability?.pickup !== false && e?.availability?.pickup !== false;
+const fromElsewhere = new Map(); // name -> store ids, for the review
+const sold = (link, e) => {
+  if (soldHere(link, e)) return true;
+  const at = e && elsewhere.get(e.id);
+  if (!at) return false;
+  fromElsewhere.set(nameOf(e), at);
+  return true;
+};
 const nameKey = (name) => norm(String(name).replace(/['’]/g, "")); // "Barq's" and "Barqs" are one name
 const kids = (e) => (e?.productType ?? []).includes("NON_FOOD");
 
@@ -543,7 +558,8 @@ const pdfCompared = cross.match.length + cross.close.length + cross.conflict.len
 const notAvailable = [
   { what: "Current nutrition PDF", searched: ["bk.com/nutrition (redirects to the Nutrition Explorer)", "bk.com/allergens (allergen PDF only)", "BK's file host next to the allergen PDF", "web search"], found: "only the November 2022 PDF, not linked from bk.com", level: "L1", recheck: "every 3 months" },
   { what: "National menu", searched: ["bk.com/menu"], found: `bk.com shows a menu only after a store is picked; sampled store ${storeEv.storeId} (${storeEv.store?.physicalAddress?.city ?? "?"}, ${storeEv.store?.physicalAddress?.stateProvinceShort ?? "?"})`, level: "L2", recheck: "with a second store" },
-  { what: "Delivery-only and unavailable entries", searched: ["store menu availability flags"], found: `${unsold.length} entries not sold for pickup at the sampled store: ${[...new Set(unsold)].join(", ")}`, level: "L2", recheck: "next capture" },
+  ...(otherStores.length ? [{ what: "Not sold at the sampled store but sold at another sampled store (included)", searched: otherStores.map(st => `store ${st.storeId} (${st.search})`), found: fromElsewhere.size ? [...fromElsewhere].map(([n, at]) => `${n} (${at.join(", ")})`).join(", ") : "none", level: "L2", recheck: "next capture" }] : []),
+  { what: "Delivery-only and unavailable entries", searched: ["store menu availability flags", ...otherStores.map(st => `store ${st.storeId}`)], found: `${unsold.length} entries not sold for pickup at the sampled store: ${[...new Set(unsold)].join(", ")}`, level: "L2", recheck: "next capture" },
   { what: "Ice", searched: ["drink modifiers"], found: "ignored by engine rule", level: "—", recheck: "never" },
 ];
 const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evidenceRetrievedAt: storeEv.retrievedAt, sampledStore: { id: storeEv.storeId, ...storeEv.store },

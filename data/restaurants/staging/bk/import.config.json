@@ -108,7 +108,14 @@
   "evidence": {
     "storeMenu": "evidence/store-menu.json",
     "explorer": "evidence/nutrition-explorer.json",
-    "pdf": "evidence/pdf-rows.json"
+    "pdf": "evidence/pdf-rows.json",
+    "otherStores": [
+      "evidence/store-menu-nyc.json",
+      "evidence/store-menu-chicago.json",
+      "evidence/store-menu-la.json",
+      "evidence/store-menu-dallas.json"
+    ],
+    "otherStoresNote": "Gap pass (2026-12-15): menus of 4 more stores (capture-bk.mjs --store ... --out ...). An entry the sampled store doesn't sell for pickup but one of these does is included; nutrition is national (same entry id)."
   },
   "categoryMap": {
     "Digital Exclusives": null,
