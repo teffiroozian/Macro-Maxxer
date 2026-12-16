@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { matchFoodIcon, ingredientIcon, FOOD_ICON_FALLBACK } from "../lib/foodIcons.ts";
+import { sauceLidLabel, sauceLidSvg } from "../lib/sauceLid.ts";
 
 const json = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), "utf8"));
 const names = new Set();
@@ -43,7 +44,7 @@ test("Raising Cane's: every ingredient and item name gets a real icon", () => {
   for (const n of all) {
     const icon = ingredientIcon(n);
     assert.notEqual(icon, FOOD_ICON_FALLBACK, n);
-    assert.ok(existsSync(new URL(`../public${icon}`, import.meta.url)), n);
+    assert.ok(icon.startsWith("data:image/svg+xml") || existsSync(new URL(`../public${icon}`, import.meta.url)), n);
   }
   const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
   const expected = {
@@ -66,7 +67,7 @@ test("Five Guys: every ingredient and item name gets a real icon", () => {
   for (const n of [...fg.ingredients.map((i) => i.name), ...fg.items.map((i) => i.name)]) {
     const icon = ingredientIcon(n);
     assert.notEqual(icon, FOOD_ICON_FALLBACK, n);
-    assert.ok(existsSync(new URL(`../public${icon}`, import.meta.url)), n);
+    assert.ok(icon.startsWith("data:image/svg+xml") || existsSync(new URL(`../public${icon}`, import.meta.url)), n);
   }
   const icon = (n) => matchFoodIcon(n)?.replace("/icons/food/", "").replace(".svg", "");
   const expected = {
@@ -76,4 +77,15 @@ test("Five Guys: every ingredient and item name gets a real icon", () => {
     "Malt Vinegar": "sauce-vinaigrette", "Banana Peppers": "jalapeno", "Whopper": "patty", "Hamburger Patty": "patty",
   };
   for (const [n, id] of Object.entries(expected)) assert.equal(icon(n), id, n);
+});
+
+test("sauces get a sealed lid with their own name; Domino's dipping cups are round", () => {
+  const svg = (n) => decodeURIComponent(ingredientIcon(n).replace("data:image/svg+xml;charset=utf-8,", ""));
+  assert.match(svg("Honey BBQ Dipping Cup"), /<circle/);
+  assert.doesNotMatch(svg("Cane's Sauce"), /<circle/);
+  assert.match(svg("Cane's Sauce"), />CANE'S</);
+  assert.equal(sauceLidLabel("Ranch Dipping Cup"), "RANCH");
+  assert.equal(sauceLidLabel("Chick-fil-A® Sauce"), "CHICK-FIL-A");
+  assert.equal(sauceLidLabel("Sauce"), "SAUCE");
+  assert.match(sauceLidSvg("Sweet & Sour Sauce", "sweet-sour"), /SWEET &amp;/);
 });

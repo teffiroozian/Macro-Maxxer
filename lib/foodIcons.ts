@@ -2,6 +2,8 @@
 // gets its icon from keywords in its name, so one icon set serves every restaurant.
 // Rules run in order and the first match wins: put specific names before general ones.
 
+import { sauceLidIcon } from "./sauceLid";
+
 const BASE = "/icons/food/";
 export const FOOD_ICON_FALLBACK = `${BASE}dot.svg`;
 
@@ -54,6 +56,7 @@ const RULES: Rule[] = [
   ["syrup-generic", /\bsyrup\b|\bpuree\b|drizzle/],
   // Sauces, dressings and dips: one cup, tinted.
   ["sauce-canes", /cane'?s sauce/],
+  ["sauce-creamy-dressing", /blue cheese (dipping|dip\b|sauce)/],
   ["sauce-mango-habanero", /mango habanero (sauce|dipping)/],
   ["sauce-garlic-butter", /^garlic (dipping cup|sauce|butter)/],
   ["sauce-icing", /\bicing\b/],
@@ -215,6 +218,11 @@ export function matchFoodIcon(name: string): string | undefined {
 
 // Ingredient rows: shared icon when the name matches, else a colored dot. Restaurant
 // ingredient photos are replaced on purpose so every row uses the same icon style.
+// Sauces get a sealed-lid cup with their own name on it; round where the restaurant's
+// cups are round (Domino's names them "... Dipping Cup").
 export function ingredientIcon(name: string): string {
-  return matchFoodIcon(name) ?? FOOD_ICON_FALLBACK;
+  const icon = matchFoodIcon(name);
+  const sauce = icon?.match(/\/sauce-([a-z-]+)\.svg$/)?.[1];
+  if (sauce) return sauceLidIcon(name, sauce, /dipping cup/.test(normalizeFoodName(name)));
+  return icon ?? FOOD_ICON_FALLBACK;
 }
