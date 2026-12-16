@@ -147,3 +147,15 @@ export function getBuilderPortionId(group:OrderingGroup,selectedId:string):strin
   return options.find(option=>option.effect.kind!=="none"&&selected.effect.kind!=="none"&&
     (["calories","protein","carbs","totalFat"] as const).every(key=>option.effect.kind!=="none"&&selected.effect.kind!=="none"&&option.effect.nutrition[key]===selected.effect.nutrition[key]))?.id??selectedId;
 }
+
+// Soft limits (Tef, 2026-12-16): an "up to N" group in a build-your-own keeps its label, but people
+// can go past it, since a store will add more toppings for a price. "Pick N" groups (a plate's two
+// entrees) and one-pick groups stay as they are; each option's own max (Extra = 2x) still holds.
+export function softLimits(plan:OrderingPlan):OrderingPlan{
+  const visit=(groups:OrderingGroup[]):OrderingGroup[]=>groups.map(group=>{
+    const options=group.options.map(option=>option.groups?{...option,groups:visit(option.groups)}:option);
+    const soft=group.max!==null&&group.max>1&&group.min<group.max&&group.selectionMode!=="single-component";
+    return soft?{...group,storeLimit:group.max!,max:null,options}:{...group,options};
+  });
+  return {...plan,groups:visit(plan.groups)};
+}

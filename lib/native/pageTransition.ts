@@ -10,7 +10,8 @@ import { clearPressState } from "@/lib/native/pressState";
 // while the next page renders, then the whole web view slides in. Nothing in
 // the page itself moves or changes.
 //
-// The swipe-back gesture never comes through here: WKWebView animates that
+// The swipe-back gesture comes through __mmSwipeBack (below) when the app
+// kept a picture of the screen underneath; otherwise WKWebView animates that
 // one itself. Tab switches don't either, as on iOS. Browsers without view
 // transitions just navigate.
 
@@ -162,3 +163,18 @@ export function slideTo(direction: SlideDirection, navigate: () => void) {
 
 export const slideForward = (navigate: () => void) => slideTo("forward", navigate);
 export const slideBack = (navigate: () => void) => slideTo("back", navigate);
+
+// The app's own edge swipe (NativeTabBarPlugin.edgePanned) slides the page off over a picture of
+// the screen underneath, then calls this to go back under that picture; it lifts the picture once
+// the page is drawn, so the person never sees a blank or half-built screen.
+declare global { interface Window { __mmSwipeBack?: () => Promise<boolean> } }
+if (typeof window !== "undefined") {
+  window.__mmSwipeBack = async () => {
+    const before = window.location.href;
+    holdImages();
+    window.history.back();
+    await afterNavigation(before);
+    await decodeVisibleImages();
+    return window.location.href !== before;
+  };
+}

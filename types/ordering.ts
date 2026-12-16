@@ -38,6 +38,8 @@ export type OrderingGroup = {
   selectionMode?: "single-component";
   min: number;
   max: number | null;
+  // Set by softLimits(): the store's own "up to N", kept for the label after max was lifted.
+  storeLimit?: number;
   options: OrderingOption[];
 };
 

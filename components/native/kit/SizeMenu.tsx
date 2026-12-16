@@ -44,7 +44,7 @@ export default function SizeMenu({ name, item, sizes, current, onPick, className
   return (
     <>
       <button ref={button} type="button" data-no-swipe="" aria-haspopup="listbox" aria-expanded={open} aria-label={`${name} size: ${label}. Change size`} onClick={() => setOpen(!open)}
-        className={`pointer-events-auto relative z-[1] inline-flex h-7 w-fit cursor-pointer items-center gap-1 rounded-full bg-slate-100 pl-2.5 pr-[7px] text-[12.5px] font-semibold leading-none text-slate-700 transition-colors active:bg-slate-200 dark:bg-surface-hover dark:text-slate-200 focus-ring ${className}`}>
+        className={`pointer-events-auto relative z-[1] inline-flex h-[26px] w-fit cursor-pointer items-center gap-1 rounded-full bg-slate-100 pl-2.5 pr-[7px] text-[12px] font-semibold leading-none text-slate-700 transition-colors active:bg-slate-200 dark:bg-surface-hover dark:text-slate-200 focus-ring ${className}`}>
         {label}<ChevronsUpDown size={13} strokeWidth={2.4} aria-hidden="true" className="shrink-0" />
       </button>
       {open && typeof document !== "undefined" ? createPortal(

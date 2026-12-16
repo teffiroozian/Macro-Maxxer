@@ -6,7 +6,8 @@ import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { ChevronDown, ChevronUp, Pencil, Trash2 } from "lucide-react";
+import { Pencil, Trash2 } from "lucide-react";
+import ReviewLabel from "@/components/native/kit/ReviewLabel";
 import { useSwipeToDelete } from "@/hooks/useSwipeToDelete";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
@@ -91,8 +92,8 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
           <div className="native-fade-in flex h-10 items-center gap-2 pl-1.5 pr-2">
             <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
             {edit ? null : <button type="button" onClick={() => setConfirming(true)} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Clear</button>}
-            <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center gap-[3px] text-sm font-extrabold text-accent-strong focus-ring">
-              Hide<ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" />
+            <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center focus-ring">
+              <ReviewLabel open />
             </button>
           </div>
         ) : (
@@ -103,7 +104,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
               ))}
             </span>
             <span className="min-w-0 flex-1 truncate text-sm font-bold">{title}</span>
-            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">{edit ? countText : "Review"}<ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" /></span>
+            <ReviewLabel open={false} text={edit ? countText : undefined} />
           </button>
         )}
 

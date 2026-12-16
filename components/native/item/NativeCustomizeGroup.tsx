@@ -9,6 +9,8 @@ import { Radio } from "./NativeSectionCard";
 import { Segmented } from "../builder/NativeOrderingBuilder";
 import NativeSortControl, { sortByMacros, type ChoiceSort } from "./NativeSortControl";
 import { byLayer } from "./ingredientLayers";
+import PartFacts from "@/components/native/nutrition/PartFacts";
+import { useLongPress } from "@/hooks/useLongPress";
 
 export type CustomizeHandlers = {
   incrementIngredient: (id: string) => void;
@@ -48,7 +50,20 @@ const Chevron = () => (
   <svg width="8" height="14" viewBox="0 0 8 14" aria-hidden="true" className="mr-1 shrink-0"><path d="m1 1 6 6-6 6" stroke="#94a3b8" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
-export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
+// Press and hold a row for that ingredient's full nutrition label (Tef, 2026-12-16).
+export function CustomizeRowView(props: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
+  const { row } = props;
+  const [facts, setFacts] = useState(false);
+  const press = useLongPress(row.nutrition && noneKind(row.name) === undefined ? () => setFacts(true) : undefined);
+  return (
+    <div {...press} className="select-none [-webkit-touch-callout:none]">
+      <CustomizeRowInner {...props} />
+      {facts ? <PartFacts parts={[{ key: row.key, name: row.name, image: row.image, nutrition: row.nutrition }]} onClose={() => setFacts(false)} /> : null}
+    </div>
+  );
+}
+
+function CustomizeRowInner({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
   const t = row.target;
   const body = <RowBody row={row} />;
   const border = first ? "" : "border-t border-slate-100";
@@ -205,7 +220,15 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
       return <CustomizeRowView key={entry.key} row={entry.row} handlers={handlers} first={row === 0} />;
     })
     : sortByMacros(tab.rows, sort, unitRowMacros, (r) => noneKind(r.name) !== undefined).map((row, i) => <CustomizeRowView key={row.key} row={row} handlers={handlers} first={i === 0} />);
-  const pad = (tab: (typeof tabs)[number]) => `min-h-[45vh] px-5 ${tab.id === "__included" ? "pt-2" : "pt-1"}`;
+  const pad = (tab: (typeof tabs)[number]) => `min-h-[45vh] px-5 ${tab.id === "__included" ? "pt-2" : "pt-3"}`;
+  // The sort row belongs to its tab's page, so it slides in with the rows instead of popping in
+  // (Included keeps the stacking order, so only the choice tabs sort).
+  const page = (tab: (typeof tabs)[number]) => (
+    <>
+      {tab.id !== "__included" ? <NativeSortControl title={tab.title} sort={sort} onChange={setSort} className="pb-1" /> : null}
+      {body(tab)}
+    </>
+  );
   const moving = dx !== 0 || settling;
   return (
     <div className="flex flex-col">
@@ -222,8 +245,6 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
           );
         })}
       </div>
-      {/* Included keeps the stacking order, so only the choice tabs sort. */}
-      {active.id !== "__included" ? <NativeSortControl title={active.title} sort={sort} onChange={setSort} className="px-5 pt-3" /> : null}
       <div className="overflow-x-clip">
         <div ref={panel} role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title}
           className={`relative ${pad(active)} ${dragging || snap ? "" : "transition-transform duration-[260ms] ease-out"}`}
@@ -253,10 +274,10 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
           onPointerUp={endSwipe} onPointerCancel={() => { swipe.current = null; setDragging(false); setDx(0); }}
           // A swipe must not also tap the row under the finger.
           onClickCapture={(event) => { if (swiped.current) { event.stopPropagation(); event.preventDefault(); swiped.current = false; } }}>
-          {body(active)}
+          {page(active)}
           {/* The neighbouring tabs ride beside the panel while it moves. */}
-          {moving && prev ? <div aria-hidden="true" inert className={`pointer-events-none absolute right-full top-0 w-full ${pad(prev)}`}>{body(prev)}</div> : null}
-          {moving && next ? <div aria-hidden="true" inert className={`pointer-events-none absolute left-full top-0 w-full ${pad(next)}`}>{body(next)}</div> : null}
+          {moving && prev ? <div aria-hidden="true" inert className={`pointer-events-none absolute right-full top-0 w-full ${pad(prev)}`}>{page(prev)}</div> : null}
+          {moving && next ? <div aria-hidden="true" inert className={`pointer-events-none absolute left-full top-0 w-full ${pad(next)}`}>{page(next)}</div> : null}
         </div>
       </div>
     </div>

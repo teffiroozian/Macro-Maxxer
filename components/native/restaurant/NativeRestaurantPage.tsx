@@ -79,7 +79,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const yoursOrder = useYoursPageOrder();
   const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
   // Leaving an Explore page lands at the top of the restaurant page.
-  useLayoutEffect(() => { if (!exploring && !yours) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring, yours]);
+  useLayoutEffect(() => { if (!exploring && !yours && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring, yours]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();

@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, type ReactNode } from "react";
-import { ChevronDown, ChevronUp } from "lucide-react";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import Button from "./Button";
+import ReviewLabel from "./ReviewLabel";
 import { MacroStack, type MacroCoverages, type MacroValues } from "./MacroDisplay";
 
 // The one floating island (audit A2.5): item page, builders, bundles and the
@@ -53,9 +53,7 @@ export default function Island({ title, summary, avatars, open = false, onToggle
             {expanded || !summary ? title : `${title} · ${summary}`}
           </span>
           {onToggle && review ? (
-            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">
-              {expanded ? "Hide" : "Review"}{expanded ? <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" /> : <ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" />}
-            </span>
+            <ReviewLabel open={expanded} />
           ) : null}
         </button>
         {review ? (

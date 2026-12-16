@@ -63,7 +63,7 @@ function PickNote({ range, prompt, list }: { range: string; prompt: string; list
 function GridAdd({ title, quantity, onAdd, onRemove }: { title: string; quantity: number; onAdd: () => void; onRemove: () => void }) {
   if (quantity <= 0) {
     return (
-      <button type="button" aria-label={`Add ${title}`} onClick={(event) => { flyToBagIfAdded(event.currentTarget); onAdd(); }}
+      <button type="button" aria-label={`Add ${title}`} onClick={(event) => { flyToBagIfAdded(event.currentTarget, undefined, event.currentTarget.closest("article")?.querySelector("[data-fly-photo]")); onAdd(); }}
         className="mt-2.5 flex h-[34px] w-full cursor-pointer items-center justify-center gap-1.5 rounded-full bg-slate-100 text-[13px] font-bold text-accent-strong active:bg-slate-200 dark:bg-surface-hover focus-ring">
         <Plus size={13} strokeWidth={3} aria-hidden="true" />Add
       </button>
@@ -106,7 +106,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   // 2-3 sizes: the size bar under the card, quick to flip. More, or flavors: the size pill under the
   // name, which opens the size menu (Tef, 2026-12-16; it replaced the wide dropdown at the bottom).
   const menuPill = sizes.length > 0 && (sizeStyle === "menu" || sizes.length > 3 || flavors);
-  const pill = menuPill ? <SizeMenu name={title} item={item} sizes={sizes} current={defaultVariant} onPick={(variant) => onSize?.(variant.id)} className="mt-1.5" /> : null;
+  const pill = menuPill ? <SizeMenu name={title} item={item} sizes={sizes} current={defaultVariant} onPick={(variant) => onSize?.(variant.id)} className="mt-1" /> : null;
   const prompt = bundlePickPrompt(item);
   const range = prompt ? bundleCalorieRangeText(item) : "";
   const named = sizeLabel ? `${title}, ${sizeLabel}` : title;
@@ -117,7 +117,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
     : `${rank ? `Number ${rank}, ` : ""}${named}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const badge = rank ? <span className={`absolute flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-[13px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)] dark:bg-control ${list ? "-left-1.5 -top-1.5" : "left-[7px] top-[7px]"}`}>{rank}</span> : null;
   const photo = (
-    <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "aspect-square w-full"}`}>
+    <span data-fly-photo="" className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "aspect-square w-full"}`}>
       <RestaurantItemImage
         src={item.image}
         alt=""
@@ -147,11 +147,11 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         </span>
       ) : (
         <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
-          <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
+          <span className={`line-clamp-2 font-heading text-sm ${pill ? "" : "min-h-[38px] "} font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50`}>{name}</span>
           {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
           {pill}
           {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
-          {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
+          {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className={pill ? "mt-auto pt-3" : "mt-2"} />}
           {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
         </span>
       )}

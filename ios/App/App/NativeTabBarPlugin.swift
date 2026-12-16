@@ -49,6 +49,158 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     func mark(_ what: String) {}
     #endif
 
+    // MARK: Edge swipe back
+    //
+    // WebKit's own back swipe shows a blank page for single-page-app steps (it has no
+    // picture of them), then the page loads (Tef, 2026-12-16). Each forward slide keeps
+    // its stand-in, the real old screen, so a left-edge swipe can slide the page off
+    // over that picture like UINavigationController. On release the page goes back
+    // under the picture, which fades once the page has drawn. Screens without a kept
+    // picture (reached without a slide) keep WebKit's gesture.
+    private struct Kept { let view: UIView; let parent: URL?; let child: URL }
+    private var backStack: [Kept] = []
+    private var slideFromURL: URL?
+    private var edgePan: UIScreenEdgePanGestureRecognizer?
+    private var urlWatch: NSKeyValueObservation?
+    private var swipeDim: UIView?
+    private var swiping: Kept?
+    private let keepMax = 6
+
+    private func keep(_ view: UIView, parent: URL?, child: URL) {
+        backStack.append(Kept(view: view, parent: parent, child: child))
+        if backStack.count > keepMax { backStack.removeFirst(backStack.count - keepMax) }
+        syncGestures()
+    }
+
+    // The kept picture belongs to this page only when it was taken on the way here.
+    private func usableKept() -> Kept? {
+        guard let url = bridge?.webView?.url else { return nil }
+        // Gone back some other way (no slide): drop the pictures of the pages we left.
+        if backStack.contains(where: { $0.child == url }) {
+            while let top = backStack.last, top.child != url { backStack.removeLast() }
+        }
+        guard let top = backStack.last, top.child == url else { return nil }
+        return top
+    }
+
+    private func syncGestures() {
+        guard let webView = bridge?.webView else { return }
+        let ours = swiping != nil || usableKept() != nil
+        edgePan?.isEnabled = ours
+        webView.allowsBackForwardNavigationGestures = !ours
+    }
+
+    func installEdgeSwipe() {
+        guard edgePan == nil, let webView = bridge?.webView, let host = bridge?.viewController?.view else { return }
+        let pan = UIScreenEdgePanGestureRecognizer(target: self, action: #selector(edgePanned(_:)))
+        pan.edges = .left
+        host.addGestureRecognizer(pan)
+        webView.scrollView.panGestureRecognizer.require(toFail: pan)
+        edgePan = pan
+        urlWatch = webView.observe(\.url, options: [.new]) { [weak self] _, _ in
+            DispatchQueue.main.async { self?.syncGestures() }
+        }
+        syncGestures()
+    }
+
+    @objc private func edgePanned(_ pan: UIScreenEdgePanGestureRecognizer) {
+        guard let webView = bridge?.webView, let host = bridge?.viewController?.view else { return }
+        let width = max(1, host.bounds.width)
+        switch pan.state {
+        case .began:
+            guard slideAnimator == nil, standIn == nil, swiping == nil, let kept = usableKept() else {
+                // Cancels this touch's gesture.
+                pan.isEnabled = false
+                pan.isEnabled = true
+                return
+            }
+            swiping = kept
+            let picture = kept.view
+            picture.frame = webView.frame
+            picture.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
+            picture.isUserInteractionEnabled = true
+            host.insertSubview(picture, belowSubview: webView)
+            let dim = UIView(frame: host.bounds)
+            dim.backgroundColor = .black
+            dim.alpha = 0.12
+            dim.isUserInteractionEnabled = false
+            host.insertSubview(dim, aboveSubview: picture)
+            swipeDim = dim
+            webView.layer.shadowColor = UIColor.black.cgColor
+            webView.layer.shadowOpacity = 0.14
+            webView.layer.shadowRadius = 12
+            webView.layer.shadowOffset = CGSize(width: -4, height: 0)
+            webView.layer.shadowPath = UIBezierPath(rect: webView.bounds).cgPath
+            if let bar = self.bar { host.bringSubviewToFront(bar) }
+        case .changed:
+            guard let kept = swiping else { return }
+            let x = max(0, pan.translation(in: host).x)
+            let p = min(1, x / width)
+            webView.transform = CGAffineTransform(translationX: x, y: 0)
+            kept.view.transform = CGAffineTransform(translationX: -width * 0.3 * (1 - p), y: 0)
+            swipeDim?.alpha = 0.12 * (1 - p)
+        case .ended, .cancelled, .failed:
+            guard let kept = swiping else { return }
+            let x = max(0, pan.translation(in: host).x)
+            let v = pan.velocity(in: host).x
+            let go = pan.state == .ended && (v > 500 || (x > width * 0.4 && v > -200))
+            let remaining = go ? width - x : x
+            let speed = abs(v) > 1 ? min(0.35, max(0.18, Double(remaining / abs(v)))) : 0.3
+            let animator = UIViewPropertyAnimator(duration: speed, dampingRatio: 1)
+            animator.addAnimations { [weak self] in
+                if go {
+                    webView.transform = CGAffineTransform(translationX: width, y: 0)
+                    kept.view.transform = .identity
+                    self?.swipeDim?.alpha = 0
+                } else {
+                    webView.transform = .identity
+                    kept.view.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
+                    self?.swipeDim?.alpha = 0.12
+                }
+            }
+            animator.addCompletion { [weak self] _ in
+                guard let self else { return }
+                self.swipeDim?.removeFromSuperview()
+                self.swipeDim = nil
+                webView.layer.shadowOpacity = 0
+                if go { self.finishSwipeBack(kept) } else {
+                    kept.view.removeFromSuperview()
+                    kept.view.transform = .identity
+                    webView.transform = .identity
+                    self.swiping = nil
+                    self.syncGestures()
+                }
+            }
+            animator.startAnimation()
+        default:
+            break
+        }
+    }
+
+    // The picture now covers the screen; go back underneath it, then let it fade.
+    private func finishSwipeBack(_ kept: Kept) {
+        guard let webView = bridge?.webView, let host = bridge?.viewController?.view else { return }
+        host.insertSubview(kept.view, aboveSubview: webView)
+        if let bar = self.bar { host.bringSubviewToFront(bar) }
+        webView.transform = .identity
+        if let index = backStack.lastIndex(where: { $0.view === kept.view }) { backStack.remove(at: index) }
+        var lifted = false
+        let lift = { [weak self] in
+            guard !lifted else { return }
+            lifted = true
+            UIView.animate(withDuration: 0.16, animations: { kept.view.alpha = 0 }) { _ in
+                kept.view.removeFromSuperview()
+                kept.view.alpha = 1
+                self?.swiping = nil
+                self?.syncGestures()
+            }
+        }
+        let script = "if (window.__mmSwipeBack) { return await window.__mmSwipeBack(); } history.back(); await new Promise(r => setTimeout(r, 350)); return false;"
+        webView.callAsyncJavaScript(script, arguments: [:], in: nil, in: .page) { _ in DispatchQueue.main.async { lift() } }
+        // Never leave the app on the picture.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { lift() }
+    }
+
     private func endSlide() {
         slideAnimator?.stopAnimation(true)
         slideAnimator = nil
@@ -84,6 +236,9 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             if let bar = self.bar { host.bringSubviewToFront(bar) }
             self.standIn = standIn
             self.slideDirection = direction
+            self.slideFromURL = webView.url
+            // Going back with the button: that page's kept picture is no longer needed.
+            if direction == "back", self.backStack.last?.child == webView.url { self.backStack.removeLast() }
             self.slideToken += 1
             let token = self.slideToken
             self.mark("begin \(direction)")
@@ -152,6 +307,13 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             animator.addCompletion { [weak self] _ in
                 guard let self, self.slideAnimator === animator else { return }
                 self.slideAnimator = nil
+                // Keep the old screen's picture: the edge swipe shows it under the page.
+                if forward, let child = webView.url {
+                    standIn.removeFromSuperview()
+                    standIn.transform = .identity
+                    self.keep(standIn, parent: self.slideFromURL, child: child)
+                    self.standIn = nil
+                }
                 self.endSlide()
             }
             self.slideAnimator = animator
@@ -214,6 +376,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     private let recorderQueue = DispatchQueue(label: "mm.debug.recorder")
 
     public override func load() {
+        DispatchQueue.main.async { [weak self] in self?.installEdgeSwipe() }
         guard ProcessInfo.processInfo.environment["MM_DEBUG_SHOTS"] == "1" else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 6) { [weak self] in self?.runDebugShots() }
     }

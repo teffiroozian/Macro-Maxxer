@@ -2,7 +2,11 @@
 import { BackButton } from "@/components/native/kit/Surface";
 import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Bean, Check, ChevronDown, ChevronUp, Drumstick, LeafyGreen, Lock, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
+import { Bean, Check, ChevronDown, ChevronRight, Drumstick, LeafyGreen, Lock, SquarePlus, Sprout, Trash2, UtensilsCrossed, type LucideIcon } from "lucide-react";
+import ReviewLabel from "@/components/native/kit/ReviewLabel";
+import { useSwipeToDelete } from "@/hooks/useSwipeToDelete";
+import { useLongPress } from "@/hooks/useLongPress";
+import PartFacts from "@/components/native/nutrition/PartFacts";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import { scaleMacros } from "@/components/native/item/nativeItemModel";
@@ -22,7 +26,7 @@ import { CORE_NUTRITION_KEYS, getProteinPer100Calories, scaleCoverageTotals, sum
 import { findRestaurantImage } from "@/lib/restaurantImages";
 import { buildOrderingCartPayload } from "@/lib/ordering/cart";
 import { evaluateOrdering, type ActiveOrderingGroup } from "@/lib/ordering/evaluate";
-import { builderSelectionChanges, getBuilderPortionId, getBuilderPortionOptions, presentOrderingGroups, splitDoubleChanges, withDoublePortions, type BuilderOrderingGroup, type BuilderOrderingOption } from "@/lib/ordering/builderInteractions";
+import { builderSelectionChanges, getBuilderPortionId, getBuilderPortionOptions, presentOrderingGroups, softLimits, splitDoubleChanges, withDoublePortions, type BuilderOrderingGroup, type BuilderOrderingOption } from "@/lib/ordering/builderInteractions";
 import { getOrderingIncludedIngredients } from "@/lib/ordering/builderPresentation";
 import { isBuilderPresentationGroup } from "@/lib/ordering/presentation";
 import type { CartItem } from "@/types/cart";
@@ -83,7 +87,7 @@ type Props = {
 // come from the shared ordering engine; restaurants only supply data and
 // verified rules.
 export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack, onAdd, title, islandTitle, variants, initialQuantities, adaptQuantities, buildCartItem, submitLabel, initialQuantity }: Props) {
-  const plan = useMemo(() => withDoublePortions(item.orderingPlan!), [item.orderingPlan]);
+  const plan = useMemo(() => softLimits(withDoublePortions(item.orderingPlan!)), [item.orderingPlan]);
   const [state, setState] = useState<{ planId: string; quantities: SavedOrdering["quantities"] }>(() => ({ planId: plan.id, quantities: initialQuantities ?? {} }));
   let quantities = state.quantities;
   if (state.planId !== plan.id) {
@@ -265,7 +269,7 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
         </div>
       </main>
 
-      <OrderingIsland key={state.planId} title={islandTitle ?? `Your ${(title ?? item.name).toLowerCase()}`} rows={selectedRows} nutrition={nutrition} complete={Boolean(result.nutrition)} onAdd={add}
+      <OrderingIsland key={state.planId} title={islandTitle ?? islandName(title ?? item.name)} rows={selectedRows} nutrition={nutrition} complete={Boolean(result.nutrition)} onAdd={add}
         submitLabel={submitLabel} initialQuantity={initialQuantity} onRemove={(path) => change(builderSelectionChanges(groups, path, false))} onChange={change} />
       {confirmClear ? <ClearConfirm onCancel={() => setConfirmClear(false)} onClear={() => { setQuantities({}); setConfirmClear(false); setShowMissing(false); }} /> : null}
     </>
@@ -339,7 +343,7 @@ function GroupSection({ active, restaurantId, onChange, level = 2 }: { active: B
   const total = options.reduce((sum, entry) => sum + entry.quantity, 0);
   const reached = splitSelection ? options.filter((entry) => entry.quantity > 0).length >= 2 : !swap && group.max !== null && total >= group.max;
   // Required groups need no "Required · Choose one" line; split and limits do.
-  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 1 && group.min === group.max ? `Pick ${group.min}` : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : group.max !== null ? `Up to ${group.max}` : undefined;
+  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 1 && group.min === group.max ? `Pick ${group.min}` : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : (group.storeLimit ?? group.max) !== null ? `Up to ${group.storeLimit ?? group.max}` : undefined;
   const headingId = `order-${active.path.replace(/[^a-z0-9]+/gi, "-")}`;
   const select = (entry: BuilderOrderingOption, on: boolean) => {
     // A required radio keeps its pick when tapped again.
@@ -387,8 +391,12 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   const scoops = !serving && !split && (entry.option.max ?? 1) > 1 ? Math.min(entry.option.max ?? 1, 8) : 0;
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   const calories = nutrition ? roundCalories(nutrition.calories) : undefined;
+  // Press and hold for the ingredient's full label (Tef, 2026-12-16).
+  const [facts, setFacts] = useState(false);
+  const press = useLongPress(nutrition ? () => setFacts(true) : undefined);
   return (
-    <div className={`rounded-3xl ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+    <div {...press} className={`select-none rounded-3xl [-webkit-touch-callout:none] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+      {facts ? <PartFacts parts={[{ key: entry.path, name: entry.option.label, image: image.path, nutrition }]} onClose={() => setFacts(false)} /> : null}
       <button
         type="button"
         role={single ? "radio" : undefined}
@@ -474,6 +482,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [expanded]);
+  const [facts, setFacts] = useState(false);
   const submit = () => { if (onAdd(quantity)) { setQuantity(1); setOpen(false); } else setOpen(false); };
   return (
     <>
@@ -491,9 +500,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
             {expanded ? title : empty ? `${title} · Pick your ingredients` : `${title} · ${rows.length} ${rows.length === 1 ? "item" : "items"}`}
           </span>
           {empty ? null : (
-            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">
-              {expanded ? "Hide" : "Review"}{expanded ? <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" /> : <ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" />}
-            </span>
+            <ReviewLabel open={expanded} />
           )}
         </button>
         {/* The review grows open and folds shut (rows 0fr <-> 1fr animate the real height). */}
@@ -503,39 +510,16 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
               <div className="overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 400px))" }}>
                 {score !== undefined ? <div className="mb-1.5"><NativeProteinScorePill score={score} /></div> : null}
                 <ul aria-label="In your build">
-                  {rows.map((row) => (
-                    <li key={row.path} className="border-t border-surface-well py-2.5 first:border-t-0">
-                      <div className="flex gap-2.5">
-                        <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
-                        <span className="block min-w-0 flex-1">
-                          {/* Name, portion and remove share the top line, so every row's macros get the same width. */}
-                          <span className="flex h-7 items-center gap-2">
-                            <span className="min-w-0 flex-1 truncate text-[14.5px] font-bold">{row.label}</span>
-                            {row.portion ? row.choices ? (
-                              <button type="button" aria-expanded={editing === row.path} aria-label={`${row.label} portion, ${row.portion}. Change`} onClick={() => setEditing(editing === row.path ? null : row.path)}
-                                className="flex h-7 shrink-0 cursor-pointer items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-ring dark:bg-surface-hover dark:text-slate-200">
-                                {row.portion}<ChevronDown size={11} strokeWidth={3} className={editing === row.path ? "rotate-180" : ""} aria-hidden="true" />
-                              </button>
-                            ) : <span className={`flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold dark:bg-surface-hover ${row.fixed ? "text-slate-500 dark:text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{row.portion}</span> : null}
-                            {row.fixed ? <span aria-hidden="true" className="w-7 shrink-0" /> : (
-                              <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
-                            )}
-                          </span>
-                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" left className="mt-1" /> : null}
-                        </span>
-                      </div>
-                      {editing === row.path && row.choices ? (
-                        <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
-                          onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); setEditing(null); } }}
-                          options={row.choices.map((choice) => ({ value: choice.label, label: choice.label }))} />
-                      ) : null}
-                    </li>
-                  ))}
+                  {rows.map((row) => <BuildRow key={row.path} row={row} editing={editing === row.path} onEdit={() => setEditing(editing === row.path ? null : row.path)} onDone={() => setEditing(null)} onChange={onChange} onRemove={onRemove} />)}
                 </ul>
+                <button type="button" onClick={() => setFacts(true)} className="mx-auto flex h-10 cursor-pointer items-center gap-0.5 text-[13.5px] font-bold text-accent-strong active:opacity-70 focus-ring">
+                  Full label &amp; macro breakdown<ChevronRight size={15} strokeWidth={2.6} aria-hidden="true" />
+                </button>
               </div>
             </div>
           </div>
         )}
+        {facts ? <PartFacts parts={rows.map((row) => ({ key: row.path, name: row.portion ? `${row.label} (${row.portion})` : row.label, image: row.image, nutrition: row.nutrition }))} onClose={() => setFacts(false)} /> : null}
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
         <MacroTotalRow result={islandCoverage} />
@@ -598,4 +582,55 @@ function navBottom(nav: HTMLElement | null) {
   if (!nav) return 0;
   const top = parseFloat(getComputedStyle(nav).top);
   return (Number.isFinite(top) ? top : nav.getBoundingClientRect().top) + nav.offsetHeight;
+}
+
+// One line of the build review. Swipe left to delete, like the Order bar's rows (Tef, 2026-12-16);
+// parts that come with the item (fixed) don't move.
+function BuildRow({ row, editing, onEdit, onDone, onChange, onRemove }: {
+  row: SelectedRow; editing: boolean; onEdit: () => void; onDone: () => void;
+  onChange: (changes: SavedOrdering["quantities"]) => void;
+  onRemove: (path: string) => void;
+}) {
+  const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(() => onRemove(row.path));
+  return (
+    <li className="relative border-t border-surface-well first:border-t-0">
+      {row.fixed ? null : (
+        <button ref={actionRef} type="button" onClick={remove} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }}
+          className="absolute inset-y-1.5 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-2xl bg-error pl-6 text-[12px] font-bold text-white focus-ring">
+          <span className="flex flex-col items-center gap-0.5"><Trash2 size={17} strokeWidth={2.3} aria-hidden="true" />Delete</span>
+        </button>
+      )}
+      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...(row.fixed ? {} : cardProps)} className="relative bg-white py-2.5 dark:bg-surface-card">
+                      <div className="flex gap-2.5">
+                        <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
+                        <span className="block min-w-0 flex-1">
+                          {/* Name, portion and remove share the top line, so every row's macros get the same width. */}
+                          <span className="flex h-7 items-center gap-2">
+                            <span className="min-w-0 flex-1 truncate text-[14.5px] font-bold">{row.label}</span>
+                            {row.portion ? row.choices ? (
+                              <button type="button" aria-expanded={editing} aria-label={`${row.label} portion, ${row.portion}. Change`} onClick={onEdit}
+                                className="flex h-7 shrink-0 cursor-pointer items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-ring dark:bg-surface-hover dark:text-slate-200">
+                                {row.portion}<ChevronDown size={11} strokeWidth={3} className={editing ? "rotate-180" : ""} aria-hidden="true" />
+                              </button>
+                            ) : <span className={`flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold dark:bg-surface-hover ${row.fixed ? "text-slate-500 dark:text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{row.portion}</span> : null}
+                          </span>
+                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" left className="mt-1" /> : null}
+                        </span>
+                      </div>
+                      {editing && row.choices ? (
+                        <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
+                          onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); onDone(); } }}
+                          options={row.choices.map((choice) => ({ value: choice.label, label: choice.label }))} />
+                      ) : null}
+                      </div>
+                    </li>
+  );
+}
+
+// The island names the build: "Your burrito bowl". Items named only "Create Your Own" (Sweetgreen)
+// would read "Your create your own", so the phrase drops out: "Build Your Own 6-inch" -> "Your 6-inch",
+// nothing left -> "Your build".
+export function islandName(name: string) {
+  const rest = name.replace(/\b(create|build|make|design)[\s-]+(your|ur)[\s-]+own\b/i, "").replace(/\s{2,}/g, " ").replace(/^[\s,:·-]+|[\s,:·-]+$/g, "");
+  return `Your ${(rest || "build").toLowerCase()}`;
 }

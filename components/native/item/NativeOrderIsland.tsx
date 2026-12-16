@@ -1,6 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import ReviewLabel from "@/components/native/kit/ReviewLabel";
 import { useRubberBand } from "@/hooks/useRubberBand";
 import { islandCard, islandOnPage } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
@@ -31,16 +31,16 @@ function ChangeList({ changes, onReset }: { changes: ItemChange[]; onReset?: () 
     <div className="flex flex-col">
       {open ? (
         <div className="native-fade-in flex h-10 items-center gap-2 pl-1.5 pr-2">
-          <span className="min-w-0 flex-1 truncate pl-1.5 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
+          <span className="min-w-0 flex-1 truncate pl-1.5 text-sm font-bold text-slate-500 dark:text-slate-400">{title}</span>
           {onReset ? <button type="button" onClick={() => { onReset(); setOpen(false); }} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Reset</button> : null}
-          <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center gap-[3px] text-sm font-extrabold text-accent-strong focus-ring">
-            Hide<ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" />
+          <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center focus-ring">
+            <ReviewLabel open />
           </button>
         </div>
       ) : (
-        <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="native-fade-in flex h-9 cursor-pointer items-center gap-2 rounded-[20px] pl-3 pr-2 text-left focus-ring">
-          <span className="min-w-0 flex-1 truncate text-sm font-bold">{title}</span>
-          <span className="flex shrink-0 items-center gap-[3px] text-sm font-bold">View<ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" /></span>
+        <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="native-fade-in flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-3 pr-2 text-left focus-ring">
+          <span className="min-w-0 flex-1 truncate text-sm font-bold text-slate-500 dark:text-slate-400">{title}</span>
+          <ReviewLabel open={false} />
         </button>
       )}
       <div inert={!open} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
@@ -88,7 +88,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       ) : (
       <MacroStack values={total} dividers live />
       )}
-      {portion || quantity > 1 || estimated ? (
+      {portion || estimated ? (
         <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">
           {[portion ? `${portion.slices} of ${portion.of} slices` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
         </p>

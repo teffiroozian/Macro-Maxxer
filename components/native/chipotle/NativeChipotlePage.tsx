@@ -156,7 +156,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const screen = entree ?? group ?? "bases";
   useEffect(() => {
     // Including the way back: leaving a build lands at the top of the page.
-    window.scrollTo({ top: 0, behavior: "instant" });
+    if (!document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" });
   }, [screen]);
 
   const open = (key: "build" | "menu", value: string) => slideForward(() => router.push(`${pathname}?${key}=${value}`, { scroll: false }));

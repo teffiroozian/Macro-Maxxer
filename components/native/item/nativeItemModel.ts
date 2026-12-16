@@ -63,6 +63,8 @@ export type CustomizeRow = {
   name: string;
   image?: string;
   macros: Macros;
+  // One portion's full label (press and hold a row).
+  nutrition?: Partial<Nutrition> | null;
   plus?: boolean;
   // On the item by default: listed under the Included tab.
   included?: boolean;
@@ -137,11 +139,11 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const unit = toMacros(ingredient.nutrition);
       const image = ingredientIcon(ingredient.label);
       if (tab.selectionMode === "single") {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else if (hasEasyPortion(ingredient)) {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count, min: ingredient.minQuantity }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count, min: ingredient.minQuantity }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
     });
     if (rows.length > 0) groups.push({ id: tab.id, title: tab.sectionTitle ?? tab.label, rows, changed });
@@ -166,6 +168,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
           name: addon.name,
           image: ingredientIcon(addon.name),
           macros: scaleMacros(toMacros(addon.nutrition), Math.max(count, 1)),
+          nutrition: addon.nutrition,
           plus: true,
           // The group-wide cap is enforced by the existing increment handler; reflect it here.
           control: { kind: "stepper", count, max: total >= max ? count : max },
@@ -183,6 +186,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
         name: addon.name,
         image: ingredientIcon(addon.name),
         macros: toMacros(addon.nutrition),
+        nutrition: addon.nutrition,
         plus: true,
         control: { kind: "radio", selected: active === addon.name },
         target: { type: "addon", ref, addon },
