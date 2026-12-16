@@ -247,7 +247,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     if (variantChanged && defaultVariantId) p.onSelectVariant(defaultVariantId);
   };
   // Everything that differs from the item as it comes, for the island's change list (E1, Tef 2026-12-16).
-  const changes: ItemChange[] = ingredientChanges(tabs, p.ingredientCounts);
+  const changes: ItemChange[] = ingredientChanges(tabs, p.ingredientCounts, p.restaurantId);
   if (variantChanged && variantGroup) {
     const row = (id?: string) => variantGroup!.rows.find((r) => r.target.type === "variant" && r.target.id === id);
     const isNoneRow = (r?: CustomizeRow) => !r || /^no\b/i.test(r.name);

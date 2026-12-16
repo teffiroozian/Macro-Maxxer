@@ -378,7 +378,7 @@ export type ItemChange = { key: string; name: string; image?: string; tag: ItemC
 // (the new pick), not a removal plus an addition. Extra and Removed show the difference they make.
 export const ZERO_MACROS: Macros = { calories: 0, protein: 0, carbs: 0, totalFat: 0 };
 
-export function ingredientChanges(tabs: ResolvedIngredientTab[], counts: Record<string, number>): ItemChange[] {
+export function ingredientChanges(tabs: ResolvedIngredientTab[], counts: Record<string, number>, restaurantId?: string): ItemChange[] {
   const changes: ItemChange[] = [];
   const seen = new Set<string>();
   // An ingredient can sit in "Included" and in its own one-pick tab (Buns): judge it by the one-pick tab.
@@ -392,7 +392,7 @@ export function ingredientChanges(tabs: ResolvedIngredientTab[], counts: Record<
     const d = i.defaultCount;
     if (c === d) return;
     const amount = (n: number) => (hasEasyPortion(i) ? ingredientAmountMacros(i, n) : scaleMacros(toMacros(i.nutrition), n));
-    const line = (tag: ItemChangeTag, macros: Macros) => changes.push({ key: i.id, name: i.label, image: ingredientIcon(i.label), tag, macros });
+    const line = (tag: ItemChangeTag, macros: Macros) => changes.push({ key: i.id, name: i.label, image: partImage(i.label, restaurantId), tag, macros });
     if (tab.selectionMode === "single") {
       const options = tab.ingredients.filter((o) => !o.isNoneOption);
       if (c > 0 && d === 0) line(options.some((o) => o.defaultCount > 0) ? "Swapped" : "Extra", amount(c));
