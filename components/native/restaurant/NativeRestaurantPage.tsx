@@ -30,7 +30,8 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 import type { RestaurantData } from "@/types/restaurant";
-import MenuControlsBar, { MenuModeToggle } from "./menu/MenuControlsBar";
+import { MenuModeToggle } from "./menu/MenuControlsBar";
+import FullMenuBar from "./menu/FullMenuBar";
 import type { MenuLayout } from "./menu/MenuDisplaySheet";
 import MenuItemCard from "./menu/MenuItemCard";
 import MenuRefineSheet from "./menu/MenuRefineSheet";
@@ -103,7 +104,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const view = views[showing] ?? defaultView(menu);
   const setViewState = (next: RestaurantMenuView) => setViews((current) => ({ ...current, [showing]: next }));
   const [layout, setLayout] = useState<MenuLayout>("list");
-  const [sheet, setSheet] = useState<"refine" | null>(null);
+  const [sheet, setSheet] = useState<"refine" | "categories" | "nutrition" | null>(null);
   // Opened from a search result: the menu starts on that search.
   const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
   const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
@@ -303,7 +304,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               </div>
               <div ref={menuTop} aria-hidden="true" />
               <div className={`sticky top-[calc(var(--safe-area-top)+52px)] z-[calc(var(--z-sticky)-1)] bg-white dark:bg-surface-card ${pinned ? "shadow-[0_1px_0_#e2e8f0] dark:shadow-[0_1px_0_var(--border-divider)]" : ""}`}>
-                <MenuControlsBar count={result.rows.length} total={filterCount ? result.pool : undefined} noun={showing === "ingredients" ? "ingredients" : "items"} sort={view.sort} activeCount={filterCount} layout={layout} onLayout={changeLayout} onRefine={() => setSheet("refine")} />
+                <FullMenuBar count={result.rows.length} total={filterCount ? result.pool : undefined} noun={showing === "ingredients" ? "ingredients" : "items"} sort={view.sort} hasFiber={menu.hasFiber} nutritionCount={filterCount} layout={layout} onSort={setSort} onLayout={changeLayout} onCategories={() => setSheet("categories")} onNutrition={() => setSheet("nutrition")} />
               </div>
             </>
           )}
@@ -360,7 +361,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
         </section>
       </main>
 
-      {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
+      {sheet ? <MenuRefineSheet only={sheet === "refine" ? undefined : sheet} menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {/* Searching is about finding an item; the order bar comes back after. */}
       {searching ? null : <NativeOrderBar restaurantId={id} />}
     </>

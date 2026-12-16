@@ -16,7 +16,11 @@ import OrderClearSheet from "./OrderClearSheet";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getCartItemImagePresentation } from "@/lib/cart/cartItemLookup";
-import { formatCartItemName } from "@/lib/cart/displayLabels";
+import { formatCartItemName, summarizeItem } from "@/lib/cart/displayLabels";
+import { orderSizeChoices, withSize } from "@/lib/native/orderSizes";
+import OrderSizeMenu from "./OrderSizeMenu";
+import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
+import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
@@ -37,6 +41,8 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
   const [confirming, setConfirming] = useState(false);
   const { requestAddItems } = useCartAddConfirmation();
   const [notice, setNotice] = useState<SavedNotice | null>(null);
+  // Tapping a row opens that item to change it, as on the Order page.
+  const { editState, openModal, closeEditModal } = useCartItemEditModal();
   const closeNotice = useCallback(() => setNotice(null), []);
   // A saved edit stays on this page and offers the updated meal for the order.
   const saveMeal = () => {
@@ -93,7 +99,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
         {/* Opens and closes by sliding (Tef, 2026-12-15): the list's row grows from zero height. */}
         <div inert={!expanded} className={`-mt-1 grid transition-[grid-template-rows,opacity,margin] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[1fr] opacity-100" : "-mb-2.5 grid-rows-[0fr] opacity-0"}`}>
           <ul aria-label="In your order" className="min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
-            {items.map((item) => <Row key={item.id} item={item} onQuantity={(q) => (q <= 0 ? removeItem(item.id) : updateQuantity(item.id, q))} />)}
+            {items.map((item) => <Row key={item.id} item={item} onOpen={() => void openModal(item, "edit")} onQuantity={(q) => (q <= 0 ? removeItem(item.id) : updateQuantity(item.id, q))} />)}
           </ul>
         </div>
 
@@ -116,6 +122,23 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
         )}
       </section>
       {toast}
+      {editState ? (
+        <ItemRouteModal
+          restaurantId={editState.restaurant.id}
+          restaurantName={editState.restaurant.name}
+          restaurantPath={`/restaurant/${editState.restaurant.id}`}
+          item={editState.sourceItem}
+          menuItems={editState.restaurant.items}
+          addons={editState.addons}
+          ingredients={editState.restaurant.ingredients}
+          customizationRules={editState.restaurant.customizationRules}
+          builderConfig={editState.restaurant.builderConfig}
+          closeBehavior="local"
+          editCartItemId={editState.cartItemId}
+          initialMode={editState.mode}
+          onClose={closeEditModal}
+        />
+      ) : null}
       {confirming ? (
         <OrderClearSheet count={count} onClose={() => setConfirming(false)} onClear={() => { setConfirming(false); setOpen(false); clearCart(); }} />
       ) : null}
@@ -124,24 +147,34 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
 }
 
 // Swipe left to delete, as on the Order page's cards (Tef, 2026-12-15).
-function Row({ item, onQuantity }: { item: CartItem; onQuantity: (quantity: number) => void }) {
+function Row({ item, onQuantity, onOpen }: { item: CartItem; onQuantity: (quantity: number) => void; onOpen: () => void }) {
+  const { updateItem } = useCart();
   const name = formatCartItemName(item);
   const n = item.nutritionPerItem;
   const value = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v * item.quantity : NaN);
   const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(() => onQuantity(0));
+  const choices = orderSizeChoices(item);
+  const note = choices ? "" : summarizeItem(item);
   return (
     <li className="relative border-t border-surface-well first:border-t-0">
       <button ref={actionRef} type="button" onClick={remove} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }}
         className="absolute inset-y-1.5 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-2xl bg-error pl-6 text-[12px] font-bold text-white focus-ring">
         <span className="flex flex-col items-center gap-0.5"><Trash2 size={17} strokeWidth={2.3} aria-hidden="true" />Delete</span>
       </button>
-      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...cardProps} className="relative flex items-center gap-2.5 bg-white py-2.5 dark:bg-surface-card">
-        <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
-        <span className="block min-w-0 flex-1">
-          <span className="block truncate text-[14px] font-bold">{name}</span>
-          <span className="mt-1.5 block"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>
+      {/* Q2 (Tef, 2026-12-15): the menu card at panel size, roomier; tap the row to change the item. */}
+      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...cardProps} className="relative flex gap-3.5 bg-white py-4 dark:bg-surface-card">
+        <button type="button" aria-label={`Change ${name}`} onClick={() => { if (!open) onOpen(); }} className="absolute inset-0 cursor-pointer focus-ring" />
+        <RestaurantItemImage src={item.image} alt="" imagePresentation={getCartItemImagePresentation(item)} fitFood containerClassName="pointer-events-none relative flex size-[76px] shrink-0 items-center justify-center overflow-hidden rounded-[18px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
+        <span className="pointer-events-none relative flex min-w-0 flex-1 flex-col pt-0.5">
+          <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${item.quantity > 0 ? "pr-[96px]" : "pr-10"}`}>{name}</span>
+          {choices ? (
+            <span className="pointer-events-auto">
+              <OrderSizeMenu name={name} item={choices.item} sizes={choices.sizes} current={choices.current} onPick={(variant) => updateItem(item.id, withSize(item, choices.item, variant))} />
+            </span>
+          ) : note ? <span className="mt-1 block truncate text-[12.5px] leading-4 text-slate-500 dark:text-slate-400">{note}</span> : null}
+          <span className="mt-auto block pt-2.5"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>
         </span>
-        <span data-no-swipe="">
+        <span data-no-swipe="" className="absolute right-0 top-3.5">
           <NativeStepper name={name} count={item.quantity} max={9} onDecrement={() => onQuantity(item.quantity - 1)} onIncrement={() => onQuantity(item.quantity + 1)} />
         </span>
       </div>
