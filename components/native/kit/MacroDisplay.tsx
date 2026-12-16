@@ -7,7 +7,7 @@ import { formatCoveredMacro, type MacroCoverage } from "@/lib/nutrition";
 // under it, both centered, title-case labels, the same colors everywhere.
 // Unknown values show "—", a known minimum shows "+". Three sizes:
 //   L  MacroTotal  big calories, split bar, 3-up grams (Your meal, Order overview)
-//   item MacroStack size "l": 22px numbers, 13px labels (item page header)
+//   item MacroStack size "l": 20px numbers, 13px labels (item page header)
 //   M  MacroStack  16px numbers, 12px labels (cards, islands, Order bar)
 //   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices, review)
 
@@ -24,7 +24,7 @@ const COLUMNS = { 3: "grid-cols-[repeat(3,minmax(max-content,1fr))] gap-x-2", 4:
 
 const SIZES = {
   // Item page header: the item's own numbers read first (Tef, 2026-12-14: 16 felt too small).
-  l: { value: "text-[22px] leading-7", label: "text-[13px] leading-4", gap: "gap-0.5" },
+  l: { value: "text-[20px] leading-6", label: "text-[13px] leading-4", gap: "gap-0.5" },
   m: { value: "text-base leading-5", label: "text-xs leading-4", gap: "gap-0.5" },
   s: { value: "text-[13px] leading-4", label: "text-[11px] leading-[14px]", gap: "gap-px" },
   // S on narrow cards (2-column grids): a notch smaller so four values fit.

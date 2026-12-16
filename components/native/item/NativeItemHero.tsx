@@ -14,7 +14,7 @@ export default function NativeItemHero({ image, presentation, combo, title, subt
     <div className="rounded-b-[28px] bg-white dark:bg-surface-card">
       {combo
         ? <NativeComboHero itemImage={image} sideImage={combo.sideImage} drinkImage={combo.drinkImage} bowl={combo.bowl} className="h-[330px] bg-surface-well px-5 pb-[30px] pt-[50px] dark:bg-app-background" />
-        : <NativeImageWell src={image} presentation={presentation} className="h-[330px] bg-surface-well px-5 pb-[30px] pt-[50px] dark:bg-app-background" />}
+        : <NativeImageWell src={image} presentation={presentation} fill={0.7} className="h-[330px] bg-surface-well px-5 pb-[30px] pt-[50px] dark:bg-app-background" />}
       <div className="relative -mt-7 flex flex-col items-center gap-2 rounded-t-[28px] bg-white px-5 pb-[26px] pt-6 text-center dark:bg-surface-card">
         <div className="flex items-center gap-[7px]">
           {restaurantLogo ? (
@@ -23,7 +23,7 @@ export default function NativeItemHero({ image, presentation, combo, title, subt
           <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">{restaurantName}</span>
           {editing ? <span className="rounded-full bg-[#ecfdf3] px-2 py-[3px] text-[10.5px] font-bold uppercase tracking-[0.06em] text-accent-strong">Editing</span> : null}
         </div>
-        <h1 className="font-heading text-[25px] font-bold leading-[1.15] tracking-[-0.025em] text-slate-900 [text-wrap:balance] dark:text-slate-50">{title}</h1>
+        <h1 className="font-heading text-[21px] font-bold leading-[1.15] tracking-[-0.025em] text-slate-900 [text-wrap:balance] dark:text-slate-50">{title}</h1>
         {subtitle ? <p className="text-sm text-slate-500 dark:text-slate-400">{subtitle}</p> : null}
         {proteinScore !== undefined ? <span className="mt-0.5" role="img" aria-label={`Protein Score ${proteinScore.toFixed(1)} grams of protein per 100 calories`}><NativeProteinScorePill score={proteinScore} /></span> : null}
         <div className="w-full pt-3" role="group" aria-label={`Nutrition per item: ${macroSummary(macros)}`}><MacroStack values={macros} size="l" dividers /></div>

@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ArrowDown, ArrowUp, Droplet, Drumstick, Flame, LayoutGrid, Leaf, ListOrdered, Rows3, Shapes, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
+import { ArrowDown, ArrowUp, Droplet, Drumstick, Flame, LayoutGrid, LayoutList, Leaf, ListOrdered, Rows3, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { getNaturalRankDirection, getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, toRankSort, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
 import type { MenuLayout } from "./MenuDisplaySheet";
 
@@ -72,7 +72,7 @@ export default function FullMenuBar({ count, total, noun = "items", sort, hasFib
           <Layout size={18} strokeWidth={2.2} aria-hidden="true" />
         </button>
         <button type="button" aria-haspopup="dialog" aria-label="Categories" onClick={onCategories} className={round}>
-          <Shapes size={18} strokeWidth={2.2} aria-hidden="true" />
+          <LayoutList size={18} strokeWidth={2.2} aria-hidden="true" />
         </button>
         <button type="button" aria-haspopup="dialog" aria-label={nutritionCount ? `Nutrition, ${nutritionCount} set` : "Nutrition"} onClick={onNutrition} className={round}>
           <SlidersHorizontal size={18} strokeWidth={2.2} aria-hidden="true" />

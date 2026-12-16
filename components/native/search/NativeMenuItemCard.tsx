@@ -53,8 +53,9 @@ export default function NativeMenuItemCard({ result, layout, note = "", score, o
         alt=""
         imagePresentation={view.imagePresentation}
         fitFood
+        fitFill={list ? undefined : 0.75}
         fallbackClassName="object-cover"
-        containerClassName={`flex shrink-0 items-center justify-center overflow-hidden bg-slate-100 ${view.image ? "dark:bg-image-placeholder" : "dark:bg-surface-hover"} ${list ? "size-[68px] rounded-[18px] min-[375px]:size-[84px]" : "h-[104px] w-full rounded-[17px]"}`}
+        containerClassName={`flex shrink-0 items-center justify-center overflow-hidden bg-slate-100 ${view.image ? "dark:bg-image-placeholder" : "dark:bg-surface-hover"} ${list ? "size-[68px] rounded-[18px] min-[375px]:size-[84px]" : "aspect-square w-full rounded-[17px]"}`}
         fallback={<CutleryIcon className="size-6 text-slate-400" />}
       />
       <span className={`block min-w-0 ${list ? "flex-1 pt-px" : "flex w-full flex-1 flex-col px-1 pt-2.5"}`}>

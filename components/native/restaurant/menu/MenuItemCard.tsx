@@ -117,12 +117,13 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
     : `${rank ? `Number ${rank}, ` : ""}${named}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const badge = rank ? <span className={`absolute flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-[13px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)] dark:bg-control ${list ? "-left-1.5 -top-1.5" : "left-[7px] top-[7px]"}`}>{rank}</span> : null;
   const photo = (
-    <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "h-[104px] w-full"}`}>
+    <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "aspect-square w-full"}`}>
       <RestaurantItemImage
         src={item.image}
         alt=""
         imagePresentation={item.imagePresentation}
         fitFood
+        fitFill={list ? undefined : 0.75}
         containerClassName={`flex size-full items-center justify-center overflow-hidden bg-slate-100 ${item.image ? "dark:bg-image-placeholder" : "dark:bg-surface-hover"} ${list ? "rounded-[18px]" : "rounded-[17px]"}`}
         fallback={<CutleryIcon className="size-6 text-slate-400" />}
       />

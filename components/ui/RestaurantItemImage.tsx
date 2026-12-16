@@ -32,6 +32,7 @@ export default function RestaurantItemImage({
   fallback = null,
   overlay,
   fitFood = false,
+  fitFill,
 }: {
   src?: string;
   alt: string;
@@ -72,11 +73,13 @@ export default function RestaurantItemImage({
   // Zoom the photo so the food (not the file's empty padding) fills ~88% of the box.
   // Menu cards use it; needs a box with a fixed width and height. Item-level overrides win.
   fitFood?: boolean;
+  // Share of the box the food fills when fitFood is on (default 0.88).
+  fitFill?: number;
 }) {
   const resolved = resolveItemImagePresentation(imagePresentation, fallbackClassName, fallbackBackgroundColor);
   const backgroundStyle = itemImageContainerStyle(resolved);
 
-  const fitted = fitFood && !imagePresentation && renderer === "img" && !isLogoImage(src) ? contentFitStyles(src) : undefined;
+  const fitted = fitFood && !imagePresentation && renderer === "img" && !isLogoImage(src) ? contentFitStyles(src, fitFill) : undefined;
   if (fitted) {
     return (
       <div className={containerClassName} style={{ ...containerStyle, ...backgroundStyle, containerType: "size" }}>
