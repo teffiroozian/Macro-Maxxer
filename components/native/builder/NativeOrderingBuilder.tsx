@@ -21,7 +21,7 @@ import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaura
 import { card, pressable } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
-import { ingredientIcon } from "@/lib/foodIcons";
+import { partImage } from "@/lib/partPhotos";
 import { CORE_NUTRITION_KEYS, getProteinPer100Calories, scaleCoverageTotals, sumNutritionWithCoverage } from "@/lib/nutrition";
 import { findRestaurantImage } from "@/lib/restaurantImages";
 import { buildOrderingCartPayload } from "@/lib/ordering/cart";
@@ -286,7 +286,7 @@ function optionImage(restaurantId: string, option: OrderingOption) {
   const photo = itemId ? ((variantId ? findRestaurantImage(restaurantId, "variant", `${itemId}/${variantId}`) : undefined)
     ?? findRestaurantImage(restaurantId, "ingredient", itemId)
     ?? findRestaurantImage(restaurantId, "product", itemId))?.path : undefined;
-  return photo ?? (option.role === "ingredient" ? ingredientIcon(option.label) : undefined);
+  return photo ?? (option.role === "ingredient" ? partImage(option.label, restaurantId) : undefined);
 }
 
 function collectSelected(groups: BuilderOrderingGroup[], restaurantId: string): SelectedRow[] {

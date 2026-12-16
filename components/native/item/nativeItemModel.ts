@@ -3,7 +3,7 @@ import type { ResolvedIngredientTab } from "@/lib/itemDetails/ingredientResoluti
 import type { MenuItem, ResolvedAddonGroups } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
 import { halfPortionLabel } from "@/lib/portionLabels";
-import { ingredientIcon } from "@/lib/foodIcons";
+import { addonImage, partImage } from "@/lib/partPhotos";
 import { formatCalorieNumber, roundCalories } from "@/lib/calorieRounding";
 
 export type Macros = { calories: number; protein: number; carbs: number; totalFat: number };
@@ -88,6 +88,8 @@ export type CustomizeState = {
   sauceCounts: Record<string, number>;
   baselineAddonNames: Record<string, string | undefined>;
   baselineSauceCounts: Record<string, number>;
+  // Lets sauces and drinks use the restaurant's photos (lib/partPhotos).
+  restaurantId?: string;
 };
 
 const DEFAULT_SAUCE_MAX = 5;
@@ -137,7 +139,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const baseline = s.baselineCounts[ingredient.id] ?? ingredient.defaultCount;
       if (count !== baseline) changed = true;
       const unit = toMacros(ingredient.nutrition);
-      const image = ingredientIcon(ingredient.label);
+      const image = partImage(ingredient.label, s.restaurantId);
       if (tab.selectionMode === "single") {
         rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else if (hasEasyPortion(ingredient)) {
@@ -166,7 +168,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
         return {
           key: addon.id ?? addon.name,
           name: addon.name,
-          image: ingredientIcon(addon.name),
+          image: addonImage(addon, s.restaurantId),
           macros: scaleMacros(toMacros(addon.nutrition), Math.max(count, 1)),
           nutrition: addon.nutrition,
           plus: true,
@@ -184,7 +186,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const rows = group.items.map<CustomizeRow>((addon) => ({
         key: addon.id ?? addon.name,
         name: addon.name,
-        image: ingredientIcon(addon.name),
+        image: addonImage(addon, s.restaurantId),
         macros: toMacros(addon.nutrition),
         nutrition: addon.nutrition,
         plus: true,
@@ -216,7 +218,7 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
       const count = s.ingredientCounts[ingredient.id] ?? ingredient.defaultCount;
       const diff = count - ingredient.defaultCount;
       if (diff === 0) return;
-      const image = ingredientIcon(ingredient.label);
+      const image = partImage(ingredient.label, s.restaurantId);
       const unit = toMacros(ingredient.nutrition);
       if (tab.selectionMode === "single") {
         if (count > 0) {
@@ -243,11 +245,11 @@ export function buildMealAdjustments(s: CustomizeState): MealAdjustments {
     if (addonGroupUsesQuantitySelection(ref)) {
       group.items.forEach((addon) => {
         const count = s.sauceCounts[addon.name] ?? 0;
-        if (count > 0) sauces.push({ key: addon.id ?? addon.name, name: addon.name, image: ingredientIcon(addon.name), macros: scaleMacros(toMacros(addon.nutrition), count), prefix: count > 1 ? `${count}× ` : undefined });
+        if (count > 0) sauces.push({ key: addon.id ?? addon.name, name: addon.name, image: addonImage(addon, s.restaurantId), macros: scaleMacros(toMacros(addon.nutrition), count), prefix: count > 1 ? `${count}× ` : undefined });
       });
     } else {
       const addon = s.selectedAddons[ref];
-      if (addon && addon.name !== "None") added.push({ key: addon.id ?? addon.name, name: addon.name, image: ingredientIcon(addon.name), macros: toMacros(addon.nutrition) });
+      if (addon && addon.name !== "None") added.push({ key: addon.id ?? addon.name, name: addon.name, image: addonImage(addon, s.restaurantId), macros: toMacros(addon.nutrition) });
     }
   });
   return { added, removed, sauces };
@@ -265,7 +267,7 @@ export type IngredientTileStatus = "default" | "swapped" | "added" | "removed";
 // tabId: the Customize tab a tap opens (none for parts nobody can change).
 export type IngredientTile = { key: string; name: string; image: string; status: IngredientTileStatus; origin?: string; tabId?: string };
 
-export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Record<string, number>): IngredientTile[] {
+export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Record<string, number>, restaurantId?: string): IngredientTile[] {
   type Ingredient = ResolvedIngredientTab["ingredients"][number];
   const count = (i: Ingredient) => counts[i.id] ?? i.defaultCount;
   // An ingredient can sit in "Included" and in its own choice tab (Buns): judge it by the choice tab.
@@ -281,7 +283,7 @@ export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Reco
     const on = count(i) > 0;
     const choice = singleTab.get(i.id);
     const tabId = i.isReadOnly ? undefined : choice?.id ?? (i.defaultCount > 0 ? "__included" : firstTab.get(i.id));
-    const tile = (status: IngredientTileStatus) => tiles.push({ key: i.id, name: i.label, image: ingredientIcon(i.label), status, tabId });
+    const tile = (status: IngredientTileStatus) => tiles.push({ key: i.id, name: i.label, image: partImage(i.label, restaurantId), status, tabId });
     if (choice) {
       const options = choice.ingredients.filter((o) => !o.isNoneOption);
       const hasDefault = options.some((o) => o.defaultCount > 0);
@@ -291,7 +293,7 @@ export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Reco
         const replacement = options.find((o) => count(o) > 0 && !seen.has(o.id));
         if (!replacement) { if (!options.some((o) => count(o) > 0)) tile("removed"); return; }
         seen.add(replacement.id);
-        tiles.push({ key: replacement.id, name: replacement.label, image: ingredientIcon(replacement.label), status: "swapped", origin: i.id, tabId });
+        tiles.push({ key: replacement.id, name: replacement.label, image: partImage(replacement.label, restaurantId), status: "swapped", origin: i.id, tabId });
       }
       return;
     }
@@ -303,14 +305,14 @@ export function buildIngredientTiles(tabs: ResolvedIngredientTab[], counts: Reco
 
 // Every ingredient the item is made with, in the item's own order. Ones nobody can change
 // (no customize tab holds them) still show, just for information.
-export function withFixedIngredients(tiles: IngredientTile[], tabs: ResolvedIngredientTab[], ingredientIds: string[] | undefined, defs: Array<{ id?: string; name?: string }> | undefined): IngredientTile[] {
+export function withFixedIngredients(tiles: IngredientTile[], tabs: ResolvedIngredientTab[], ingredientIds: string[] | undefined, defs: Array<{ id?: string; name?: string }> | undefined, restaurantId?: string): IngredientTile[] {
   const order = ingredientIds ?? [];
   if (order.length === 0) return tiles;
   const inTabs = new Set(tabs.flatMap((tab) => tab.ingredients.map((i) => i.id)));
   const fixed = order.flatMap((id): IngredientTile[] => {
     if (inTabs.has(id)) return [];
     const name = defs?.find((d) => d.id === id)?.name;
-    return name ? [{ key: id, name, image: ingredientIcon(name), status: "default" }] : [];
+    return name ? [{ key: id, name, image: partImage(name, restaurantId), status: "default" }] : [];
   });
   if (fixed.length === 0) return tiles;
   const rank = (t: IngredientTile) => { const at = order.indexOf(t.origin ?? t.key); return at < 0 ? order.length : at; };
