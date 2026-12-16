@@ -55,6 +55,8 @@ export type OrderingPlan = {
   label?: string;
   baseNutrition: Nutrition;
   groups: OrderingGroup[];
+  // The meal is only whole with its mains (Panda Bowl = base + entrée): "starts at" counts them too.
+  startsAsMeal?: boolean;
 };
 
 export type SavedOrdering = { planId: string; quantities: Record<string, number>; nutritionEvidence?: NutritionEvidence[] };
