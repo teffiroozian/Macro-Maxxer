@@ -2,20 +2,17 @@
 import Link from "@/components/native/NativeLink";
 import { useCallback, useRef, useState, type MouseEvent, type PointerEvent } from "react";
 import { hapticLight, hapticWarning } from "@/lib/native/haptics";
-import { Bookmark, Trash2 } from "lucide-react";
+import { Trash2 } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import OrderClearSheet from "@/components/native/order/OrderClearSheet";
-import OrderSavePreview from "@/components/native/order/OrderSavePreview";
-import SavedMealNameSheet from "@/components/native/saved/SavedMealNameSheet";
-import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { MacroTotal } from "@/components/native/kit/MacroDisplay";
 import Button, { kitButtonClass } from "@/components/native/kit/Button";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
-import { createOrder, findMatchingMeal, restoreOrder } from "@/lib/native/orderWorkspace";
-import { countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
+import { restoreOrder } from "@/lib/native/orderWorkspace";
+import { countLabel, itemCount } from "@/lib/native/savedLibrary";
 import { useCart } from "@/stores/cartStore";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { orderPhotos, orderPlaceName } from "./orderPresentation";
@@ -25,17 +22,16 @@ const SWIPE_OPEN = 96;
 const FULL_SWIPE = 0.55;
 const SPRING = "transform 420ms cubic-bezier(.22,1.2,.36,1)";
 
-// The order in progress: big calories, the macro split, and the two things
-// people do next (Save meal, Finish order). Swiping the card left shows Clear,
+// The order in progress: big calories, the macro split, and where to go next: Edit order (back
+// to the restaurant) and View order (Your Order, which has Save meal and Finish order; Tef 2026-12-16). Swiping the card left shows Clear,
 // like a row in Mail; a long swipe clears it. No 3 dots: tapping opens the
 // order and the buttons cover the rest (Tef, 2026-12-14).
 export default function CurrentOrderCard({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
   const { items, clearCart, changeItems } = useCart();
-  const { meals, updateMeals, updateOrders } = useSavedLibrary();
   const mealEdit = useMealEditActions();
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const closeNotice = useCallback(() => setNotice(null), []);
-  const [overlay, setOverlay] = useState<"clear" | "save" | null>(null);
+  const [overlay, setOverlay] = useState<"clear" | null>(null);
   const close = useCallback(() => setOverlay(null), []);
   // Open (Clear showing) or shut; the finger itself moves the card through the DOM, no re-render per frame.
   const [open, setOpen] = useState(false);
@@ -68,7 +64,6 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
   const place = orderPlaceName(items, restaurants);
   const coverage = buildCartNutritionCoverage(items);
   const { totals } = coverage;
-  const savedMeal = findMatchingMeal(meals, items);
   const say = (text: string, undo?: () => void) => {
     setNotice({ id: Date.now(), text, undo });
   };
@@ -78,22 +73,6 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
     const previous = items;
     clearCart();
     say("Order cleared", () => changeItems((current) => restoreOrder(current, previous)));
-  };
-  const save = () => {
-    close();
-    if (savedMeal) say(`Already saved as ${savedMeal.name}`);
-    else setOverlay("save");
-  };
-  const finish = () => {
-    close();
-    const previous = items;
-    const order = createOrder(items);
-    updateOrders((current) => [...current, order]);
-    clearCart();
-    say("Logged to Recents", () => {
-      updateOrders((current) => current.filter((o) => o.id !== order.id));
-      changeItems((current) => restoreOrder(current, previous));
-    });
   };
 
   const paint = (x: number, animate: boolean) => {
@@ -166,7 +145,7 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
 
   return (
     <section className="native-home-reveal mt-4">
-      <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Your meal</h2>
+      <h2 className="flex h-11 items-center px-0.5 text-xl font-bold text-slate-900 dark:text-slate-50">Your order</h2>
       <div className="relative">
         <button ref={clearRef} type="button" onClick={clear} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }} className="absolute inset-y-0 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-3xl bg-error pl-6 text-[13px] font-bold text-white focus-ring">
           <span className="flex flex-col items-center gap-1"><Trash2 size={20} strokeWidth={2.3} aria-hidden="true" />Clear</span>
@@ -192,17 +171,12 @@ export default function CurrentOrderCard({ restaurants }: { restaurants: Restaur
             <MacroTotal values={totals} coverage={coverage.coverage} />
           </Link>
           <div className="flex gap-2.5">
-            <Button kind="secondary" size="m" onClick={save} className={`flex-1 gap-2 ${savedMeal ? "!text-accent-strong" : ""}`}>
-              <Bookmark size={17} strokeWidth={2.4} fill={savedMeal ? "currentColor" : "none"} aria-hidden="true" />{savedMeal ? "Saved" : "Save meal"}
-            </Button>
-            <Button size="m" onClick={finish} className="flex-1">Finish order</Button>
+            <Link href={editHref} className={`flex-1 ${kitButtonClass({ kind: "secondary" })}`}>Edit order</Link>
+            <Link href="/cart" className={`flex-1 ${kitButtonClass()}`}>View order</Link>
           </div>
         </article>
       </div>
       {overlay === "clear" ? <OrderClearSheet count={itemCount(items)} onClear={clear} onClose={close} /> : null}
-      {overlay === "save" ? (
-        <SavedMealNameSheet title="Save as a meal" preview={<OrderSavePreview items={items} restaurants={restaurants} />} note="Your order stays open." submitLabel="Save meal" onSubmit={(name) => { close(); updateMeals((current) => [...current, createMeal(name, items)]); say(`${name} saved`); }} onClose={close} />
-      ) : null}
       {toast}
     </section>
   );

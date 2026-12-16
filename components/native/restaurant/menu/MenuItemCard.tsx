@@ -10,7 +10,6 @@ import { variantLabelParts } from "@/lib/menuSections/ranking";
 import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
-import SizeDropdown from "./SizeDropdown";
 import SizePill from "./SizePill";
 import SizeMenu from "@/components/native/kit/SizeMenu";
 import { sizeLetters } from "@/lib/native/sizeLetters";
@@ -104,7 +103,9 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
   const list = layout === "list";
   const shape = `w-full min-w-0 rounded-[18px] text-left transition-transform duration-[120ms] motion-reduce:transition-none ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`;
-  const menuPill = sizeStyle === "menu" && sizes.length > 0;
+  // 2-3 sizes: the size bar under the card, quick to flip. More, or flavors: the size pill under the
+  // name, which opens the size menu (Tef, 2026-12-16; it replaced the wide dropdown at the bottom).
+  const menuPill = sizes.length > 0 && (sizeStyle === "menu" || sizes.length > 3 || flavors);
   const pill = menuPill ? <SizeMenu name={title} item={item} sizes={sizes} current={defaultVariant} onPick={(variant) => onSize?.(variant.id)} className="mt-1.5" /> : null;
   const prompt = bundlePickPrompt(item);
   const range = prompt ? bundleCalorieRangeText(item) : "";
@@ -176,14 +177,9 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
-          {/* Flavors or past 4 sizes: one dropdown; otherwise the size bar, in letters on grid cards (Round 10, Tef 2026-12-14). */}
-          {sizes.length > 4 || flavors ? (
-            <SizeDropdown title={`${title} size`} className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
-              options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
-          ) : (
-            <Tabs label={`${title} size`} role="choice" size="s" className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
-              options={sizes.map((size) => { const full = size.label.replace(/\bCt\b/g, "ct"); return { value: size.id, label: list ? full : sizeLetters(full) }; })} />
-          )}
+          {/* 2-3 sizes: the size bar, in letters on grid cards (Round 10, Tef 2026-12-14). */}
+          <Tabs label={`${title} size`} role="choice" size="s" className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
+            options={sizes.map((size) => { const full = size.label.replace(/\bCt\b/g, "ct"); return { value: size.id, label: list ? full : sizeLetters(full) }; })} />
         </>
       ) : null}
       {list ? null : <GridAdd title={title} quantity={quantity} onAdd={prompt || bundleNeedsPicks(item) ? onOpen : onAdd} onRemove={onRemove} />}

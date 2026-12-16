@@ -4,7 +4,7 @@ import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext"
 import { copyItems } from "@/lib/native/savedLibrary";
 import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown, ChevronUp, Pencil, Trash2 } from "lucide-react";
 import { useSwipeToDelete } from "@/hooks/useSwipeToDelete";
@@ -23,6 +23,7 @@ import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
 import { useCart } from "@/stores/cartStore";
+import { useNoScrollBehind, useRubberBand } from "@/hooks/useRubberBand";
 import type { CartItem } from "@/types/cart";
 import { slideForward } from "@/lib/native/pageTransition";
 
@@ -60,6 +61,16 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
+  // Open, the panel never scrolls the page behind: a drag that has nothing to scroll gives a little and
+  // springs back, so it's clear there's no more (Tef, 2026-12-16).
+  const panel = useRef<HTMLElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  const shade = useRef<HTMLDivElement>(null);
+  const showing = open && items.length > 0;
+  useRubberBand(panel, showing, list);
+  useRubberBand(list, showing);
+  useNoScrollBehind(shade, showing);
+
   const toast = notice ? <SavedToast notice={notice} onClose={closeNotice} /> : null;
   if (!edit) {
     if (count === 0) return toast;
@@ -72,8 +83,8 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
     <>
       {/* Keeps the last menu cards clear of the bar. */}
       <div aria-hidden="true" className={edit ? "h-[164px]" : "h-[104px]"} />
-      <div aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-100" : "pointer-events-none opacity-0"}`} />
-      <section aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
+      <div ref={shade} aria-hidden="true" onClick={() => setOpen(false)} className={`fixed inset-0 z-[29] bg-slate-900/40 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-100" : "pointer-events-none opacity-0"}`} />
+      <section ref={panel} aria-label={`Your order, ${count} ${count === 1 ? "item" : "items"}`}
         data-floating-island=""
         className={`${islandAboveTabs} ${islandCard}`}>
         {expanded ? (
@@ -98,7 +109,7 @@ export default function NativeOrderBar({ restaurantId }: { restaurantId?: string
 
         {/* Opens and closes by sliding (Tef, 2026-12-15): the list's row grows from zero height. */}
         <div inert={!expanded} className={`-mt-1 grid transition-[grid-template-rows,opacity,margin] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[1fr] opacity-100" : "-mb-2.5 grid-rows-[0fr] opacity-0"}`}>
-          <ul aria-label="In your order" className="min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
+          <ul ref={list} aria-label="In your order" className="min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 340px))" }}>
             {items.map((item) => <Row key={item.id} item={item} onOpen={() => void openModal(item, "edit")} onQuantity={(q) => (q <= 0 ? removeItem(item.id) : updateQuantity(item.id, q))} />)}
           </ul>
         </div>

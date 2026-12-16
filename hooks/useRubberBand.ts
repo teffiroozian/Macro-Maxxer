@@ -7,18 +7,23 @@ import { useEffect, type RefObject } from "react";
 const GIVE = 0.28;
 const LIMIT = 44;
 
-export function useRubberBand(ref: RefObject<HTMLElement | null>, active = true) {
+// inner: a list inside this one that handles its own drags (a panel around its item list).
+export function useRubberBand(ref: RefObject<HTMLElement | null>, active = true, inner?: RefObject<HTMLElement | null>) {
   useEffect(() => {
     const node = ref.current;
     if (!active || !node) return;
     let startY = 0;
     let pulling = false;
+    let skip = false;
     const start = (event: TouchEvent) => {
+      skip = Boolean(inner?.current && event.target instanceof Node && inner.current.contains(event.target));
+      if (skip) return;
       startY = event.touches[0].clientY;
       pulling = false;
       node.style.transition = "none";
     };
     const move = (event: TouchEvent) => {
+      if (skip) return;
       const dy = event.touches[0].clientY - startY;
       const room = node.scrollHeight - node.clientHeight;
       const atTop = node.scrollTop <= 0;
@@ -49,7 +54,7 @@ export function useRubberBand(ref: RefObject<HTMLElement | null>, active = true)
       node.style.transform = "";
       node.style.transition = "";
     };
-  }, [ref, active]);
+  }, [ref, active, inner]);
 }
 
 // The clear layer behind an open dropdown: a drag on it must not scroll the page either.

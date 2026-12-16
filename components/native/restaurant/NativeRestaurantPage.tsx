@@ -5,7 +5,7 @@ import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
-import { X } from "lucide-react";
+import { ChevronRight, X } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
@@ -109,6 +109,9 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   // Opened from a search result: the menu starts on that search.
   const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
   const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
+  // Arrived from the main search with its words applied: Cancel goes back to that search, and
+  // "Full menu" stays here with the search closed (Tef, 2026-12-16).
+  const [fromSearch, setFromSearch] = useState(() => Boolean(peekPendingMenuSearch(id)));
   useEffect(() => clearPendingMenuSearch(), []);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
@@ -244,7 +247,13 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     window.scrollTo({ top: 0, behavior: "instant" });
     input.current?.focus({ preventScroll: true });
   };
+  const showMenu = () => {
+    setFromSearch(false);
+    flushSync(() => { setSearching(false); setQuery(""); });
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
   const closeSearch = () => {
+    if (fromSearch) { input.current?.blur(); router.back(); return; }
     flushSync(() => { setSearching(false); setQuery(""); });
     window.scrollTo({ top: returnTo.current, behavior: "instant" });
     searchButton.current?.focus({ preventScroll: true });
@@ -319,7 +328,12 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
           )}
 
           {searching ? (
-            text ? <p role="status" className="flex min-h-11 items-center px-5 text-[15px] text-slate-600 dark:text-slate-300"><span><b className="font-bold text-slate-900 dark:text-slate-50">{rows.length}</b> {rows.length === 1 ? "item" : "items"} for “{text}”</span></p> : null
+            text ? (
+              <div className="flex min-h-11 items-center justify-between gap-3 px-5">
+                <p role="status" className="min-w-0 truncate text-[15px] text-slate-600 dark:text-slate-300"><b className="font-bold text-slate-900 dark:text-slate-50">{rows.length}</b> {rows.length === 1 ? "item" : "items"} for “{text}”</p>
+                {fromSearch ? <button type="button" onClick={showMenu} className="flex h-11 shrink-0 cursor-pointer items-center gap-0.5 text-[15px] font-semibold text-accent-strong focus-ring">Full menu<ChevronRight size={16} strokeWidth={2.6} aria-hidden="true" /></button> : null}
+              </div>
+            ) : null
           ) : (
             view.goal || chips.length || narrowed ? (
               <div className="flex items-start gap-3 px-[18px] pb-3 pt-1">
@@ -338,12 +352,12 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
                 {group.rows.map((row, index) => {
                   // Split counts and search results carry their size as a small grey label (L2).
-                  const sizeLabel = searching ? rowSizeLabel(row, byId.get(row.id ?? row.name)) : splitting ? countSizeLabel(row) : undefined;
-                  const title = sizeLabel ? bareTitle(row) : rowTitle(row, variantsShown);
-                  // One card per item (Protein Score, menu order): its size pill opens the size menu (M2).
-                  // The card keeps its place whatever size is picked, since the ranking goes by the size
+                  // One card per item (Protein Score, menu order, search): its size pill opens the size menu
+                  // (M2). The card keeps its place whatever size is picked, since the ranking goes by the size
                   // it ranked with; a picked size only changes the numbers shown (Tef, 2026-12-16).
-                  const full = searching || splitting || variantsShown ? undefined : sizable(row);
+                  const full = (splitting && !searching) || variantsShown ? undefined : sizable(row);
+                  const sizeLabel = full ? undefined : searching ? rowSizeLabel(row, byId.get(row.id ?? row.name)) : splitting ? countSizeLabel(row) : undefined;
+                  const title = sizeLabel || full ? bareTitle(row) : rowTitle(row, variantsShown);
                   const sizeId = full ? picked[rowKey(row)] ?? full.defaultVariantId : undefined;
                   const variant = full && sizeId !== full.defaultVariantId ? full.variants?.find((v) => v.id === sizeId) : undefined;
                   const sized = variant ? { ...row, defaultVariantId: variant.id, variants: [variant] } : row;

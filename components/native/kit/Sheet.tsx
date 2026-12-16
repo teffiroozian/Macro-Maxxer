@@ -1,4 +1,5 @@
 "use client";
+import { useRubberBand } from "@/hooks/useRubberBand";
 import { useId, useRef, type ComponentType, type FormEvent, type ReactNode, type RefObject } from "react";
 import { X } from "lucide-react";
 import SavedSheet from "@/components/native/saved/SavedSheet";
@@ -43,6 +44,14 @@ function Header({ id, title, subtitle, lead, badge, right }: { id: string; title
   );
 }
 
+// A sheet's scrolling body: a drag with nothing more to scroll gives a little and springs back
+// instead of scrolling the page behind (Tef, 2026-12-16: every panel and pop-up).
+function Body({ className, children }: { className: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useRubberBand(ref);
+  return <div ref={ref} className={className}>{children}</div>;
+}
+
 // body: shown in place of the actions, in the same sheet (renaming a saved meal).
 export function ActionSheet({ title, subtitle, lead, onClose, actions, body }: Common & { actions: SheetAction[]; body?: ReactNode }) {
   const id = useId();
@@ -50,7 +59,7 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions, body }: C
   return (
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={first}>
       <Header id={id} title={title} subtitle={subtitle} lead={lead} />
-      <div className="min-h-0 overflow-y-auto px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">
+      <Body className="min-h-0 overflow-y-auto overscroll-contain px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">
         {body ?? <ul className={`overflow-hidden rounded-3xl ${card}`}>
           {actions.map(({ label, icon: Icon, destructive, onSelect }, index) => (
             <li key={label} className="border-t border-slate-100 first:border-t-0 dark:border-divider">
@@ -62,7 +71,7 @@ export function ActionSheet({ title, subtitle, lead, onClose, actions, body }: C
             </li>
           ))}
         </ul>}
-      </div>
+      </Body>
     </SavedSheet>
   );
 }
@@ -73,7 +82,7 @@ export function ContentSheet({ title, subtitle, lead, badge, onClose, tall, init
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={initialFocusRef} tall={tall}>
       <Header id={id} title={title} subtitle={subtitle} lead={lead} badge={badge}
         right={extra ? <span className="-mr-1 flex shrink-0 items-center gap-1">{extra}</span> : undefined} />
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">{children}</div>
+      <Body className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(1.5rem,var(--safe-area-bottom))]">{children}</Body>
     </SavedSheet>
   );
 }
@@ -91,22 +100,22 @@ export function FormSheet({ title, subtitle, lead, badge, onClose, tall, initial
   const close = useRef<HTMLButtonElement>(null);
   const second = useRef<HTMLButtonElement>(null);
   const focusSecond = Boolean(secondary?.focus);
-  const Body = onSubmit ? "form" : "div";
+  const Wrap = onSubmit ? "form" : "div";
   return (
     <SavedSheet titleId={id} onClose={onClose} initialFocusRef={initialFocusRef ?? (focusSecond ? second : close)} tall={tall}>
-      <Body className="flex min-h-0 flex-1 flex-col" {...(onSubmit ? { onSubmit: (event: FormEvent) => { event.preventDefault(); onSubmit(); } } : {})}>
+      <Wrap className="flex min-h-0 flex-1 flex-col" {...(onSubmit ? { onSubmit: (event: FormEvent) => { event.preventDefault(); onSubmit(); } } : {})}>
       <Header id={id} title={title} subtitle={subtitle} lead={lead} badge={badge}
         right={(
           <button ref={close} type="button" onClick={onClose} aria-label="Close" className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full bg-slate-200/80 text-slate-900 active:opacity-80 focus-ring dark:bg-surface-hover dark:text-slate-50">
             <X size={15} strokeWidth={3} aria-hidden="true" />
           </button>
         )} />
-      {children ? <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4">{children}</div> : null}
+      {children ? <Body className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4">{children}</Body> : null}
       <div className={`grid shrink-0 gap-2 border-t border-slate-200/70 px-5 pb-[max(1.25rem,var(--safe-area-bottom))] pt-3 dark:border-divider ${secondary ? "grid-cols-[minmax(96px,auto)_1fr]" : ""}`}>
         {secondary ? <Button ref={second} kind="secondary" onClick={secondary.onClick}>{secondary.label}</Button> : null}
         <Button type={onSubmit ? "submit" : "button"} kind={primary.destructive ? "danger" : "primary"} onClick={primary.onClick} disabled={primary.disabled}><span aria-live="polite">{primary.label}</span></Button>
       </div>
-      </Body>
+      </Wrap>
     </SavedSheet>
   );
 }

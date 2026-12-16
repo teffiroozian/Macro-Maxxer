@@ -7,6 +7,7 @@ import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContex
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
 import { requestSavedTab } from "@/lib/native/savedTabRequest";
+import { requestSearchReset } from "@/lib/native/searchReset";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
@@ -92,6 +93,7 @@ export default function NativeBottomNav() {
     const back = tab !== destination ? leftAt[tab] : undefined;
     if (tab === destination) delete leftAt[tab];
     if (tab === destination && tab === "saved") requestSavedTab("meals");
+    if (tab === destination && tab === "search") requestSearchReset();
     if (back && back.url !== href) {
       guardNavigation(() => { openedFrom = tab; router.replace(back.url, { scroll: false }); restoreScroll(back.url, back.y); });
       return;
