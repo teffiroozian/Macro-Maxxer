@@ -1,6 +1,6 @@
 import { findCartMenuItem, getCartRestaurantMenu } from "@/lib/cart/cartItemLookup";
 import { buildStandardCartItemPayload } from "@/lib/cart/standardItemConfiguration";
-import { recipeSizes } from "@/lib/native/linkedSizes";
+import { personalSizes, recipeSizes } from "@/lib/native/linkedSizes";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { CartItem } from "@/types/cart";
 import type { ItemVariant, MenuItem } from "@/types/menu";
@@ -20,7 +20,7 @@ function sourceOf(item: CartItem): MenuItem | null {
 export function orderSizeChoices(item: CartItem): { item: MenuItem; sizes: ItemVariant[]; current?: ItemVariant } | null {
   const source = sourceOf(item);
   if (!source) return null;
-  const sizes = recipeSizes(source, item.variantId ?? source.defaultVariantId);
+  const sizes = personalSizes(source, recipeSizes(source, item.variantId ?? source.defaultVariantId), item.variantId ?? source.defaultVariantId);
   if (sizes.length < 2) return null;
   return { item: source, sizes, current: sizes.find((size) => size.id === (item.variantId ?? source.defaultVariantId)) };
 }

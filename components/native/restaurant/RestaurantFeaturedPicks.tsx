@@ -1,5 +1,4 @@
 "use client";
-import SizePill from "./menu/SizePill";
 import { useEffect, useRef, useState } from "react";
 import { Drumstick, Flame, Leaf, Sunrise, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { card, pressable } from "@/components/native/saved/savedStyles";
@@ -80,7 +79,8 @@ export default function RestaurantFeaturedPicks({ picks, onOpen, inCart, onAdd, 
       <ul ref={list} className="-mt-1 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3 pb-2 pt-3.5 [scroll-padding:0_12px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {picks.map(({ item, reason, label, size }) => {
           const { Icon, color } = ICONS[reason];
-          const title = size ? bareTitle(item) : rowTitle(item, false);
+          // Featured cards are small: the size leads the name ("8 ct Grilled Nuggets") instead of a pill (Tef, 2026-12-16).
+          const title = size ? `${size} ${bareTitle(item)}` : rowTitle(item, false);
           const nutrition = getDefaultMenuItemNutrition(item);
           const whole = getDefaultMenuItemNutrition(item, NaN);
           // Pizzas show a slice, like their menu card; the pick itself still goes by the whole pizza.
@@ -92,14 +92,13 @@ export default function RestaurantFeaturedPicks({ picks, onOpen, inCart, onAdd, 
             <li key={rowKey(item)} className="relative w-[330px] max-w-[86vw] flex-none snap-start">
               <button type="button" onClick={() => onOpen(item)} aria-label={slices
                 ? `${label}: ${title}, per slice ${roundCalories(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${slices.caption}`
-                : `${label}: ${title}${size ? `, ${size}` : ""}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`} className={`relative flex w-full cursor-pointer items-center gap-3 rounded-3xl pb-3.5 pl-2.5 pr-4 pt-4 text-left focus-ring ${card} ${pressable}`}>
+                : `${label}: ${title}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`} className={`relative flex h-full w-full cursor-pointer items-center gap-3 rounded-3xl pb-3.5 pl-2.5 pr-4 pt-4 text-left focus-ring ${card} ${pressable}`}>
                 <span className="absolute -top-[11px] left-4 flex h-6 items-center gap-1 rounded-full bg-surface-card pl-2 pr-2.5 text-xs font-bold text-slate-900 shadow-[0_0_0_1px_rgb(0_0_0/0.08),0_2px_6px_rgb(15_23_42/0.1)] dark:bg-control dark:text-slate-50 dark:shadow-none">
                   <Icon size={12} strokeWidth={2.6} className={`shrink-0 ${color}`} aria-hidden="true" />{label}
                 </span>
                 <RestaurantItemImage src={item.image} alt="" imagePresentation={item.imagePresentation} fitFood containerClassName="flex size-[84px] shrink-0 items-center justify-center overflow-hidden rounded-[18px] dark:bg-image-placeholder" fallback={<CutleryIcon className="size-7 text-slate-400" />} />
                 <span className="block min-w-0 flex-1">
                   <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${count ? "pr-[84px]" : "pr-8"}`}>{title}</span>
-                  {size ? <SizePill label={size} className="mt-1" /> : null}
                   {slices ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{slices.caption}</span> : null}
                   {slices ? <span aria-hidden="true" className="mt-1.5 block text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
                   <MenuMacros nutrition={shown} roomy className={slices ? "mt-0.5" : "mt-2"} />

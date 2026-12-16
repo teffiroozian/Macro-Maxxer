@@ -18,7 +18,7 @@ import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getCartItemImagePresentation } from "@/lib/cart/cartItemLookup";
 import { formatCartItemName, summarizeItem } from "@/lib/cart/displayLabels";
 import { orderSizeChoices, withSize } from "@/lib/native/orderSizes";
-import OrderSizeMenu from "./OrderSizeMenu";
+import SizeMenu from "@/components/native/kit/SizeMenu";
 import ItemRouteModal from "@/components/item-route-modal/ItemRouteModal";
 import { useCartItemEditModal } from "@/hooks/useCartItemEditModal";
 import { buildCartNutritionCoverage } from "@/lib/cart/nutrition";
@@ -169,7 +169,7 @@ function Row({ item, onQuantity, onOpen }: { item: CartItem; onQuantity: (quanti
           <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${item.quantity > 0 ? "pr-[96px]" : "pr-10"}`}>{name}</span>
           {choices ? (
             <span className="pointer-events-auto">
-              <OrderSizeMenu name={name} item={choices.item} sizes={choices.sizes} current={choices.current} onPick={(variant) => updateItem(item.id, withSize(item, choices.item, variant))} />
+              <SizeMenu name={name} item={choices.item} sizes={choices.sizes} current={choices.current} onPick={(variant) => updateItem(item.id, withSize(item, choices.item, variant))} />
             </span>
           ) : note ? <span className="mt-1 block truncate text-[12.5px] leading-4 text-slate-500 dark:text-slate-400">{note}</span> : null}
           <span className="mt-auto block pt-2.5"><MacroStack values={{ calories: value(n?.calories), protein: value(n?.protein), carbs: value(n?.carbs), totalFat: value(n?.totalFat) }} size="s" align="left" /></span>

@@ -1,21 +1,23 @@
 "use client";
 import { useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ChevronDown } from "lucide-react";
+import { ChevronsUpDown } from "lucide-react";
 import { useNoScrollBehind, useRubberBand } from "@/hooks/useRubberBand";
 import { roundCalories } from "@/lib/calorieRounding";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import { sizeText } from "@/lib/native/orderSizes";
 import type { ItemVariant, MenuItem } from "@/types/menu";
 
-// The grey size label on an order row, with an arrow: tap for every size and its calories, pick one
-// and the row switches in place (Review panel Q2, Tef 2026-12-15). Same look as the Sort menu.
-export default function OrderSizeMenu({ name, item, sizes, current, onPick }: {
+// The size you can change in place: a grey pill with the size and an up-down icon (iOS pop-up button);
+// tap for every size and its calories, pick one and the row or card switches (Review panel Q2, Tef
+// 2026-12-15; Full menu M2 and Your Order Y1, 2026-12-16). Same look as the Sort menu.
+export default function SizeMenu({ name, item, sizes, current, onPick, className = "mt-1.5" }: {
   name: string;
   item: MenuItem;
   sizes: ItemVariant[];
   current?: ItemVariant;
   onPick: (variant: ItemVariant) => void;
+  className?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [place, setPlace] = useState<{ left: number; top?: number; bottom?: number } | null>(null);
@@ -36,8 +38,8 @@ export default function OrderSizeMenu({ name, item, sizes, current, onPick }: {
   return (
     <>
       <button ref={button} type="button" data-no-swipe="" aria-haspopup="listbox" aria-expanded={open} aria-label={`${name} size: ${label}. Change size`} onClick={() => setOpen(!open)}
-        className="relative z-[1] mt-1.5 inline-flex h-7 w-fit cursor-pointer items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-semibold text-slate-700 active:bg-slate-200 dark:bg-surface-hover dark:text-slate-200 focus-ring">
-        {label}<ChevronDown size={12} strokeWidth={3} aria-hidden="true" className="text-slate-500" />
+        className={`pointer-events-auto relative z-[1] inline-flex h-7 w-fit cursor-pointer items-center gap-1 rounded-full bg-slate-100 pl-2.5 pr-[7px] text-[12.5px] font-semibold leading-none text-slate-700 transition-colors active:bg-slate-200 dark:bg-surface-hover dark:text-slate-200 focus-ring ${className}`}>
+        {label}<ChevronsUpDown size={13} strokeWidth={2.4} aria-hidden="true" className="shrink-0" />
       </button>
       {open && typeof document !== "undefined" ? createPortal(
         <>

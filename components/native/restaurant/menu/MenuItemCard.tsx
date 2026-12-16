@@ -12,6 +12,7 @@ import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import SizeDropdown from "./SizeDropdown";
 import SizePill from "./SizePill";
+import SizeMenu from "@/components/native/kit/SizeMenu";
 import { sizeLetters } from "@/lib/native/sizeLetters";
 import { Plus } from "lucide-react";
 import { StepperButton } from "@/components/native/kit/Stepper";
@@ -36,6 +37,9 @@ export type MenuCardProps = {
   onSize?: (id: string) => void;
   // A small grey size label under the name, when this card stands for one size.
   sizeLabel?: string;
+  // "menu": the size sits under the name as a pill that opens the size menu (Full menu M2, Tef
+  // 2026-12-16); default "bar": the size bar under the card (Explore).
+  sizeStyle?: "bar" | "menu";
 };
 
 function Title({ text, query }: { text: string; query?: string }) {
@@ -86,7 +90,7 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
 }
 
 // Protein Score is hidden on menu cards (Tef, 2026-12-14); it still sorts and ranks the menu.
-export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize, sizeLabel }: MenuCardProps) {
+export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize, sizeLabel, sizeStyle = "bar" }: MenuCardProps) {
   const sizes = onSize ? sizeChoices(item) : [];
   // Flavors (no size in their names) always pick from the dropdown pill.
   const flavors = sizes.some((variant) => !variantLabelParts(variant.label).size);
@@ -99,6 +103,9 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const shown = sliceOf ? scaleNutrition(whole, 1 / sliceOf) : whole;
   const caption = sliceOf ? sliceCaption(defaultVariant, nutrition.calories) : undefined;
   const list = layout === "list";
+  const shape = `w-full min-w-0 rounded-[18px] text-left transition-transform duration-[120ms] motion-reduce:transition-none ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`;
+  const menuPill = sizeStyle === "menu" && sizes.length > 0;
+  const pill = menuPill ? <SizeMenu name={title} item={item} sizes={sizes} current={defaultVariant} onPick={(variant) => onSize?.(variant.id)} className="mt-1.5" /> : null;
   const prompt = bundlePickPrompt(item);
   const range = prompt ? bundleCalorieRangeText(item) : "";
   const named = sizeLabel ? `${title}, ${sizeLabel}` : title;
@@ -123,30 +130,49 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   );
   const name = <Title text={title} query={query} />;
 
+  const body = (
+    <>
+      {photo}
+      {list ? (
+        // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
+        <span className="flex min-w-0 flex-1 flex-col pt-px">
+          <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[92px]" : "pr-10"}`}>{name}</span>
+          {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
+          {pill}
+          {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
+          {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
+          {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} size="s" className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
+        </span>
+      ) : (
+        <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
+          <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
+          {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
+          {pill}
+          {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
+          {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
+          {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
+        </span>
+      )}
+    </>
+  );
+
   return (
     <article className={`relative min-w-0 rounded-3xl ${card} ${list ? "p-3" : "flex h-full w-full flex-col p-[9px] pb-2.5"}`}>
-      <button type="button" onClick={onOpen} aria-label={label} className={`w-full min-w-0 cursor-pointer rounded-[18px] text-left transition-transform duration-[120ms] active:scale-[.985] motion-reduce:transition-none motion-reduce:active:scale-100 focus-ring ${list ? "flex gap-3.5" : "flex flex-1 flex-col"}`}>
-        {photo}
-        {list ? (
-          // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
-          <span className="flex min-w-0 flex-1 flex-col pt-px">
-            <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[92px]" : "pr-10"}`}>{name}</span>
-            {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
-            {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
-            {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
-            {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} size="s" className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
+      {menuPill ? (
+        // The size pill is its own button, so the card's open button lies under the content
+        // instead of around it; the content presses with it.
+        <>
+          <button type="button" onClick={onOpen} aria-label={label} className="peer absolute inset-0 cursor-pointer rounded-3xl focus-ring" />
+          <span className={`pointer-events-none relative peer-active:scale-[.985] motion-reduce:peer-active:scale-100 ${shape}`}>
+            {body}
           </span>
-        ) : (
-          <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
-            <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
-            {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
-            {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
-            {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
-            {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}
-          </span>
-        )}
-      </button>
-      {sizes.length ? (
+        </>
+      ) : (
+        <button type="button" onClick={onOpen} aria-label={label} className={`cursor-pointer active:scale-[.985] motion-reduce:active:scale-100 focus-ring ${shape}`}>
+          {body}
+        </button>
+      )}
+      {sizes.length && !menuPill ? (
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />

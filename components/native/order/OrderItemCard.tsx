@@ -7,6 +7,9 @@ import { card, muted } from "@/components/native/saved/savedStyles";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
 import { customizationLine } from "@/lib/native/savedLibrary";
 import type { CartItem } from "@/types/cart";
+import SizeMenu from "@/components/native/kit/SizeMenu";
+import { orderSizeChoices, withSize } from "@/lib/native/orderSizes";
+import { useCart } from "@/stores/cartStore";
 
 
 // The whole card opens the item to edit; only the quantity stepper is its own control.
@@ -19,6 +22,9 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
   onQuantity: (quantity: number) => void;
 }) {
   const name = formatCartItemName(item);
+  // A plain item with sizes shows its size as the pill that switches it in place (Y1, Tef 2026-12-16).
+  const { updateItem } = useCart();
+  const choices = orderSizeChoices(item);
   const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(onRemove);
   return (
     <div className="relative">
@@ -32,7 +38,11 @@ export default function OrderItemCard({ item, loading, onEdit, onRemove, onQuant
         <SavedPhoto item={item} className="size-14 shrink-0 rounded-2xl" />
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-[15.5px] font-bold leading-5">{name}</h3>
-          <p className={`mt-0.5 truncate text-[13px] leading-[18px] ${muted}`}>{customizationLine({ ...item, quantity: 1 })}</p>
+          {choices ? (
+            <span data-no-swipe="" className="block">
+              <SizeMenu name={name} item={choices.item} sizes={choices.sizes} current={choices.current} onPick={(variant) => updateItem(item.id, withSize(item, choices.item, variant))} className="mt-1" />
+            </span>
+          ) : <p className={`mt-0.5 truncate text-[13px] leading-[18px] ${muted}`}>{customizationLine({ ...item, quantity: 1 })}</p>}
         </div>
         {loading
           ? <LoaderCircle size={16} strokeWidth={2.3} className={`shrink-0 animate-spin motion-reduce:animate-none ${muted}`} aria-hidden="true" />

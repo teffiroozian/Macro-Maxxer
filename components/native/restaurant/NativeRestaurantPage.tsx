@@ -1,4 +1,5 @@
 "use client";
+import { cardChoices } from "@/lib/native/linkedSizes";
 import { takePendingItem } from "@/lib/native/pendingItem";
 import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { brandCoverColor } from "@/lib/native/brandColors";
@@ -185,6 +186,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     const variant = item.variants?.find((v) => v.id === (row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
     return { item, variant };
   };
+  // Sizes picked on Full menu cards, by card.
+  const [picked, setPicked] = useState<Record<string, string>>({});
+  const sizable = (row: MenuItem): MenuItem | undefined => {
+    const full = byId.get(row.id ?? row.name);
+    const variantId = row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId ?? full?.defaultVariantId;
+    const variants = full ? cardChoices(full, variantId) : [];
+    return full && variants.length ? { ...full, variants, defaultVariantId: variantId } : undefined;
+  };
   const inCart = (row: MenuItem) => {
     const { item, variant } = source(row);
     return getMatchingItem({ restaurantId: id, itemId: item.id ?? item.name, variantId: variant?.id });
@@ -331,12 +340,20 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
                   // Split counts and search results carry their size as a small grey label (L2).
                   const sizeLabel = searching ? rowSizeLabel(row, byId.get(row.id ?? row.name)) : splitting ? countSizeLabel(row) : undefined;
                   const title = sizeLabel ? bareTitle(row) : rowTitle(row, variantsShown);
-                  const match = inCart(row);
+                  // One card per item (Protein Score, menu order): its size pill opens the size menu (M2).
+                  // The card keeps its place whatever size is picked, since the ranking goes by the size
+                  // it ranked with; a picked size only changes the numbers shown (Tef, 2026-12-16).
+                  const full = searching || splitting || variantsShown ? undefined : sizable(row);
+                  const sizeId = full ? picked[rowKey(row)] ?? full.defaultVariantId : undefined;
+                  const variant = full && sizeId !== full.defaultVariantId ? full.variants?.find((v) => v.id === sizeId) : undefined;
+                  const sized = variant ? { ...row, defaultVariantId: variant.id, variants: [variant] } : row;
+                  const match = inCart(sized);
                   return (
                     <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                       <MenuItemCard
-                        item={row} title={title} sizeLabel={sizeLabel} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
-                        onOpen={() => openItem(row)} onAdd={() => addOne(row)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
+                        item={full ?? row} title={title} sizeLabel={sizeLabel} sizeId={sizeId} onSize={full ? (id) => setPicked((now) => ({ ...now, [rowKey(row)]: id })) : undefined} sizeStyle="menu"
+                        rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
+                        onOpen={() => openItem(sized)} onAdd={() => addOne(sized)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
                       />
                     </li>
                   );

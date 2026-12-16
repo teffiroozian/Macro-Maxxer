@@ -53,3 +53,14 @@ test("group size depends on the piece: 6 tenders, 10 bone-in wings, 12 nuggets",
   const rows = menuRows(cfa, { ...start, sort: "highest-protein" }, { splitCounts: true }).rows;
   assert.deepEqual(labels(rows, "Chick-fil-A Chick-n-Strips®").sort(), ["2 ct", "3 ct", "4 ct"].sort());
 });
+
+test("Size pickers leave out group counts, and Protein Score ranks each item by its standard size", async () => {
+  const { cardChoices } = await import("../lib/native/linkedSizes.ts");
+  const nuggets = cfa.items.find((item) => item.name === "Grilled Nuggets");
+  const choices = cardChoices(nuggets, nuggets.defaultVariantId).map((v) => v.label.replace(/\bCt\b/g, "ct"));
+  assert.ok(choices.length >= 3, `choices: ${choices}`);
+  assert.ok(choices.every((label) => Number.parseInt(label, 10) < 13), `choices: ${choices}`);
+  // One card per item, on the size the restaurant lists first: a size picked on the card never moves it.
+  const row = menuRows(cfa, { ...start, sort: "highest-protein-score" }).rows.find((r) => r.name === "Grilled Nuggets");
+  assert.equal(row.defaultVariantId, nuggets.defaultVariantId);
+});
