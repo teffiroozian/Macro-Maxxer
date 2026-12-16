@@ -1,7 +1,8 @@
 "use client";
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Plus } from "lucide-react";
 import { BackButton } from "@/components/native/kit/Surface";
+import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import Tabs from "@/components/native/kit/Tabs";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
@@ -9,7 +10,6 @@ import { formatOrderDate } from "@/components/native/home/orderPresentation";
 import MealItemRow from "@/components/native/saved/MealItemRow";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import { card, muted, soft } from "@/components/native/saved/savedStyles";
-import { roundCalories } from "@/lib/calorieRounding";
 import { buildCartNutritionTotals } from "@/lib/cart/nutrition";
 import type { PastOrder, SavedMeal } from "@/lib/native/homeCollections";
 import { countLabel, itemCount } from "@/lib/native/savedLibrary";
@@ -21,7 +21,7 @@ type Entry = { id: string; title: string; items: CartItem[] };
 
 // Your saved meals and recent orders at one restaurant, as a page (Round 8 R1, Tef 2026-12-15).
 // Each meal or order opens in place: every item with its own stepper, and Add all at the bottom.
-// Closed cards keep a green Add all beside their photos.
+// Closed cards (K2, Tef 2026-12-15): title, count and round photos on top; the meal's macros and a green + below.
 export default function RestaurantYoursPage({ name, logo, meals, orders, tab, inOrder, onTab, onBack, onAddAll, onAddOne, onRemoveOne }: {
   name: string;
   logo?: string;
@@ -64,14 +64,17 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
             {entries.map((entry) => {
               const expanded = entry.id === openId;
               const count = itemCount(entry.items);
-              const calories = roundCalories(buildCartNutritionTotals(entry.items).calories ?? 0);
+              const totals = buildCartNutritionTotals(entry.items);
               const addAll = () => onAddAll(entry.title, entry.items);
               return (
                 <li key={entry.id} className={`rounded-3xl px-4 pb-4 pt-3 ${card}`}>
                   <button type="button" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : entry.id)} className="flex min-h-11 w-full cursor-pointer items-center gap-3 text-left focus-ring">
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-base font-bold leading-5">{entry.title}</span>
-                      <span className={`mt-0.5 block text-[13px] leading-[18px] ${muted}`}>{countLabel(count)} · {calories.toLocaleString("en-US")} cal</span>
+                      <span className={`mt-0.5 block text-[13px] leading-[18px] ${muted}`}>{countLabel(count)}</span>
+                    </span>
+                    <span aria-hidden="true" className={`flex shrink-0 pl-2.5 transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-0" : "opacity-100"}`}>
+                      {entry.items.slice(0, 3).map((item) => <SavedPhoto key={item.id} item={item} className="-ml-2.5 size-9 shrink-0 rounded-full border-2 border-white shadow-[0_1px_3px_rgba(15,23,42,0.18)] dark:border-surface" />)}
                     </span>
                     <ChevronDown size={18} strokeWidth={2.4} aria-hidden="true" className={`shrink-0 text-slate-400 transition-transform duration-300 motion-reduce:transition-none ${expanded ? "rotate-180" : ""}`} />
                   </button>
@@ -86,12 +89,12 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
                   </div>
                   <div inert={expanded} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[0fr] opacity-0" : "grid-rows-[1fr] opacity-100"}`}>
                     <div className="min-h-0 overflow-hidden">
-                      <div className="mt-2.5 flex items-center gap-3">
-                        <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1.5 overflow-hidden">
-                          {entry.items.slice(0, 4).map((item) => <SavedPhoto key={item.id} item={item} className="size-11 shrink-0 rounded-[13px]" />)}
-                        </span>
+                      <div className="mt-3 flex items-end justify-between gap-3 border-t border-slate-100 pt-3 dark:border-divider">
+                        <MacroStack values={{ calories: totals.calories, protein: totals.protein, carbs: totals.carbs, totalFat: totals.totalFat }} size="m" align="left" />
                         {/* Green like the open card's button (Tef, 2026-12-14). */}
-                        <button type="button" aria-label={`Add all of ${entry.title}`} onClick={addAll} className={`shrink-0 ${kitButtonClass()} !h-10 !px-4 !text-sm`}>Add all</button>
+                        <button type="button" aria-label={`Add all of ${entry.title}`} onClick={addAll} className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-accent-strong text-white transition-transform active:scale-95 focus-ring">
+                          <Plus size={20} strokeWidth={2.8} aria-hidden="true" />
+                        </button>
                       </div>
                     </div>
                   </div>

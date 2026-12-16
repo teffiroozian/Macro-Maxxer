@@ -10,6 +10,7 @@ import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
 import SizeDropdown from "./SizeDropdown";
+import SizePill from "./SizePill";
 import { sizeLetters } from "@/lib/native/sizeLetters";
 import { Plus } from "lucide-react";
 import { StepperButton } from "@/components/native/kit/Stepper";
@@ -32,6 +33,8 @@ export type MenuCardProps = {
   // Items with sizes: the size shown, and a size bar under the card to change it.
   sizeId?: string;
   onSize?: (id: string) => void;
+  // A small grey size label under the name, when this card stands for one size.
+  sizeLabel?: string;
 };
 
 function Title({ text, query }: { text: string; query?: string }) {
@@ -82,7 +85,7 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
 }
 
 // Protein Score is hidden on menu cards (Tef, 2026-12-14); it still sorts and ranks the menu.
-export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize }: MenuCardProps) {
+export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize, sizeLabel }: MenuCardProps) {
   const sizes = onSize ? sizeChoices(item) : [];
   // Pizzas cut into slices show a slice's numbers, with the whole pizza and its cut under the name.
   const defaultVariant = item.variants?.find((v) => v.id === (sizeId ?? item.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
@@ -95,11 +98,12 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
   const list = layout === "list";
   const prompt = bundlePickPrompt(item);
   const range = prompt ? bundleCalorieRangeText(item) : "";
+  const named = sizeLabel ? `${title}, ${sizeLabel}` : title;
   const label = prompt
-    ? `${rank ? `Number ${rank}, ` : ""}${title}, ${range ? range.replace("–", " to ").replace(" cal", " calories") : "calories depend on your picks"}, ${prompt}`
+    ? `${rank ? `Number ${rank}, ` : ""}${named}, ${range ? range.replace("–", " to ").replace(" cal", " calories") : "calories depend on your picks"}, ${prompt}`
     : sliceOf
-    ? `${rank ? `Number ${rank}, ` : ""}${title}, per slice ${roundCalories(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
-    : `${rank ? `Number ${rank}, ` : ""}${title}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
+    ? `${rank ? `Number ${rank}, ` : ""}${named}, per slice ${roundCalories(shown.calories ?? 0)} calories, ${Math.round(shown.protein ?? 0)} grams protein; ${caption}`
+    : `${rank ? `Number ${rank}, ` : ""}${named}, ${roundCalories(nutrition.calories ?? 0)} calories, ${Math.round(nutrition.protein ?? 0)} grams protein`;
   const badge = rank ? <span className={`absolute flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-1.5 text-[13px] font-bold text-accent-strong shadow-[0_1px_4px_rgba(15,23,42,0.2)] dark:bg-control ${list ? "-left-1.5 -top-1.5" : "left-[7px] top-[7px]"}`}>{rank}</span> : null;
   const photo = (
     <span className={`relative block shrink-0 ${list ? "size-[68px] min-[375px]:size-[84px]" : "h-[104px] w-full"}`}>
@@ -124,6 +128,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
           // The macros sit on the card's bottom edge however long the name is (Tef, 2026-12-14).
           <span className="flex min-w-0 flex-1 flex-col pt-px">
             <span className={`line-clamp-2 font-heading text-[15px] font-bold leading-5 tracking-[-0.02em] text-slate-900 dark:text-slate-50 ${quantity ? "pr-[92px]" : "pr-10"}`}>{name}</span>
+            {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-xs font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {sliceOf ? <span aria-hidden="true" className="mt-auto block pt-2 text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-400">Per slice</span> : null}
             {prompt ? <PickNote range={range} prompt={prompt} list /> : <MenuMacros nutrition={shown} mode={mode} size="s" className={sliceOf ? "mt-0.5" : "mt-auto pt-2"} />}
@@ -131,6 +136,7 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         ) : (
           <span className="flex w-full flex-1 flex-col px-1 pt-2.5">
             <span className="line-clamp-2 min-h-[38px] font-heading text-sm font-bold leading-[19px] tracking-[-0.02em] text-slate-900 dark:text-slate-50">{name}</span>
+            {sizeLabel ? <SizePill label={sizeLabel} className="mt-1" /> : null}
             {caption ? <span aria-hidden="true" className="mt-0.5 block truncate text-[11px] font-medium text-slate-500 dark:text-slate-400">{caption}</span> : null}
             {prompt ? <PickNote range={range} prompt={prompt} list={false} /> : <MenuMacros nutrition={shown} mode={mode} tile className="mt-2" />}
             {sliceOf ? <span aria-hidden="true" className="mt-0.5 block text-center text-[9px] font-bold uppercase tracking-[0.06em] text-slate-400">per slice</span> : null}

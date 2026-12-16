@@ -6,10 +6,10 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
 import { matchesOrderedTerms } from "@/lib/search/matchText";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
-import { isCateringCategory, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
+import { GROUP_PIECES, isCateringCategory, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
 import { readPreferences } from "@/lib/native/preferences";
-import { getOfficialRankingItems, selectRankingItems } from "@/lib/menuSections/ranking";
+import { getOfficialRankingItems, selectRankingItems, variantLabelParts } from "@/lib/menuSections/ranking";
 import type { CategorySelectionState } from "@/lib/menuSections/resultCounts";
 import { getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
 import { applyRestaurantMenuSectionOrder, getCategoryLabel, hasDeclaredMenuOrder, sortItems } from "@/lib/menuSections/sorting";
@@ -78,15 +78,62 @@ export const defaultView = (menu: RestaurantMenu): RestaurantMenuView => ({
 
 // The chosen part of the menu, one row per listed item or size, before any
 // nutrition limit.
-export function poolRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">): MenuItem[] {
-  const rows = selectRankingItems(run(menu.official, scopeOf(view.filters)), view.sort, view.filters, menu.sizePreference);
+export type RowOptions = { splitCounts?: boolean };
+
+export function poolRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">, options: RowOptions = {}): MenuItem[] {
+  const scoped = run(menu.official, scopeOf(view.filters));
+  const one = selectRankingItems(scoped, view.sort, view.filters, menu.sizePreference);
+  const rows = options.splitCounts && splitsCounts(view) ? splitCountSizes(menu, scoped, one, view) : one;
   // The main menu is food for one: party packs, catering and "Meal for 2"
   // stay in their own sections (Explore), never in the main Full menu.
   return view.filters.categoryPreset === "main" ? rows.filter((item) => !isGroupSizeItem(item.name)) : rows;
 }
 
-export function menuRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">): { rows: MenuItem[]; pool: number } {
-  const pool = poolRows(menu, view);
+// ── Sizes and counts (Tef, 2026-12-15) ──────────────────────────────────
+// The Full menu ranked by an amount (protein, calories, carbs, fat, fiber) lists every piece count
+// on its own card (5, 8 and 12 ct rank where they belong), labeled with a small grey size pill.
+// Protein Score is a ratio (every count scores the same), cup sizes (Small/Medium/Large) would fill a
+// "lowest" list with Smalls, and Explore is for browsing: those keep one card per item.
+const COUNT_SIZE = /\b(\d+)\s*(?:ct|count|pc|pcs|piece|pieces)\b/i;
+const rowVariantLabel = (row: MenuItem) => (row.variants?.length === 1 ? row.variants[0].label : "");
+const piecesOf = (row: MenuItem) => { const match = COUNT_SIZE.exec(rowVariantLabel(row)); return match ? Number(match[1]) : undefined; };
+
+export function splitsCounts(view: Pick<RestaurantMenuView, "filters" | "sort">): boolean {
+  if (isDefaultOrderSort(view.sort) || view.filters.showServingSizeVariants) return false;
+  return getRankState(view.sort).metric !== "protein-score";
+}
+
+function splitCountSizes(menu: RestaurantMenu, scoped: MenuItem[], one: MenuItem[], view: Pick<RestaurantMenuView, "filters" | "sort">): MenuItem[] {
+  const every = selectRankingItems(scoped, view.sort, { ...view.filters, showServingSizeVariants: true }, menu.sizePreference);
+  const counts = new Map<string, MenuItem[]>();
+  for (const row of every) {
+    const pieces = piecesOf(row);
+    // Over 12 pieces is a group size: it stays out, as it always has.
+    if (pieces === undefined || pieces >= GROUP_PIECES) continue;
+    const key = row.id ?? row.name;
+    counts.set(key, [...(counts.get(key) ?? []), row]);
+  }
+  return one.flatMap((row) => {
+    if (piecesOf(row) === undefined) return [row];
+    const sizes = counts.get(row.id ?? row.name);
+    return sizes && sizes.length > 1 ? sizes : [row];
+  });
+}
+
+// The size a row stands for ("8 ct", "Large") when its item comes in more than one size, shown as a
+// small grey label under the name wherever the item stands on its own (L2, Tef 2026-12-15).
+export function rowSizeLabel(row: MenuItem, family: MenuItem | undefined): string | undefined {
+  if ((family?.variants?.length ?? 0) < 2 || family?.variantGroupKind === "component") return undefined;
+  const label = rowVariantLabel(row).trim();
+  return label && variantLabelParts(label).size ? label.replace(/\bCt\b/g, "ct") : undefined;
+}
+// A row's count label when the Full menu lists counts apart.
+export const countSizeLabel = (row: MenuItem) => (piecesOf(row) !== undefined ? rowVariantLabel(row).trim().replace(/\bCt\b/g, "ct") : undefined);
+// The item's name alone, for cards that carry the size label.
+export const bareTitle = (row: MenuItem) => getRankedMenuItemTitle(row.name, undefined);
+
+export function menuRows(menu: RestaurantMenu, view: Pick<RestaurantMenuView, "filters" | "sort">, options: RowOptions = {}): { rows: MenuItem[]; pool: number } {
+  const pool = poolRows(menu, view, options);
   const rows = run(pool, nutritionOf(view.filters));
   return { rows: isDefaultOrderSort(view.sort) ? sortItems(rows, view.sort, "menu") : sortItems([...rows].sort((a, b) => a.name.localeCompare(b.name)), view.sort, "menu"), pool: pool.length };
 }
@@ -257,7 +304,7 @@ export const goalLabel = (id: GoalId) => GOALS.find((goal) => goal.id === id)?.l
 // ── Featured picks ───────────────────────────────────────────────────────
 
 export type PickReason = "score" | "protein" | "breakfast" | "fiber" | "carbs" | "calories";
-export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string };
+export type FeaturedPick = { item: MenuItem; reason: PickReason; label: string; size?: string };
 
 const PICK_LIMIT = 4;
 // Side-type sections (sides, drinks, treats, sauces, Other) versus mains.
@@ -322,7 +369,8 @@ export function featuredPicks(menu: RestaurantMenu): FeaturedPick[] {
     if (!found || picks.some((pick) => pick.item.id === found.item.id)) continue;
     picks.push({ item: found.item, reason, label });
   }
-  return picks;
+  const families = new Map(menu.items.map((item) => [item.id ?? item.name, item]));
+  return picks.map((pick) => ({ ...pick, size: rowSizeLabel(pick.item, families.get(pick.item.id ?? pick.item.name)) }));
 }
 
 // Explore the menu: one card per real menu category, in menu order.

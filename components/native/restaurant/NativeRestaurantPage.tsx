@@ -21,7 +21,7 @@ import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
+  applyGoal, bareTitle, clearNutrition, countSizeLabel, rowSizeLabel, splitsCounts, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
   hasCategories, isNarrowed, menuRows, reconcile, rowKey, rowTitle, searchRows, type GoalId, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
@@ -155,7 +155,9 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     toMenu();
   };
 
-  const result = useMemo(() => menuRows(menu, view), [menu, view]);
+  // Ranked by an amount, the Full menu lists each piece count on its own card (Tef, 2026-12-15).
+  const result = useMemo(() => menuRows(menu, view, { splitCounts: true }), [menu, view]);
+  const splitting = splitsCounts(view);
   const text = query.trim();
   const found = useMemo(() => (searching && text ? searchRows(menu, text) : null), [menu, searching, text]);
   const everything = useMemo(() => {
@@ -325,12 +327,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               {group.title ? <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{group.rows.length}</span></h3> : null}
               <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
                 {group.rows.map((row, index) => {
-                  const title = rowTitle(row, variantsShown);
+                  // Split counts and search results carry their size as a small grey label (L2).
+                  const sizeLabel = searching ? rowSizeLabel(row, byId.get(row.id ?? row.name)) : splitting ? countSizeLabel(row) : undefined;
+                  const title = sizeLabel ? bareTitle(row) : rowTitle(row, variantsShown);
                   const match = inCart(row);
                   return (
                     <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                       <MenuItemCard
-                        item={row} title={title} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
+                        item={row} title={title} sizeLabel={sizeLabel} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
                         onOpen={() => openItem(row)} onAdd={() => addOne(row)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
                       />
                     </li>
