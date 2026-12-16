@@ -4,7 +4,6 @@ import { ChevronDown, Plus } from "lucide-react";
 import { BackButton } from "@/components/native/kit/Surface";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import Tabs from "@/components/native/kit/Tabs";
-import { kitButtonClass } from "@/components/native/kit/Button";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { formatOrderDate } from "@/components/native/home/orderPresentation";
 import MealItemRow from "@/components/native/saved/MealItemRow";
@@ -36,13 +35,6 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
   onAddOne: (item: CartItem) => void;
   onRemoveOne: (item: CartItem) => void;
 }) {
-  const entries: Entry[] = tab === "meals"
-    ? meals.map((meal) => ({ id: meal.id, title: meal.name, items: meal.items }))
-    : orders.map((order) => ({ id: order.id, title: formatOrderDate(order.placedAt), items: order.items }));
-  // All start closed (Tef, 2026-12-15); one open at a time.
-  const [open, setOpen] = useState<string | null | undefined>(undefined);
-  const openId = open ?? null;
-
   return (
     <>
       <div aria-hidden="true" className="fixed inset-x-0 top-0 z-[var(--z-sticky)] h-[var(--safe-area-top)] bg-slate-50 dark:bg-app-background" />
@@ -56,11 +48,39 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <div className="sticky z-[var(--z-sticky)] bg-slate-50 px-[18px] pb-3 pt-1 dark:bg-app-background" style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
-          <Tabs label="Show" value={tab} onChange={(next) => { setOpen(undefined); onTab(next); }}
+          <Tabs label="Show" value={tab} onChange={onTab}
             options={[{ value: "meals", label: "Saved", count: meals.length }, { value: "orders", label: "Recents", count: orders.length }]} />
         </div>
+        <YoursList name={name} meals={meals} orders={orders} tab={tab} inOrder={inOrder} onAddAll={onAddAll} onAddOne={onAddOne} onRemoveOne={onRemoveOne} className="pt-1" />
+      </main>
+    </>
+  );
+}
+
+// Saved meals or recent orders at one restaurant: cards that open in place, each item with its own
+// stepper; the meal's totals and a green + stay at the bottom whether open or closed.
+export function YoursList({ name, meals, orders, tab, inOrder, onAddAll, onAddOne, onRemoveOne, className = "" }: {
+  name: string;
+  meals: SavedMeal[];
+  orders: PastOrder[];
+  tab: YoursTab;
+  inOrder: (item: CartItem) => number;
+  onAddAll: (label: string, items: CartItem[]) => void;
+  onAddOne: (item: CartItem) => void;
+  onRemoveOne: (item: CartItem) => void;
+  className?: string;
+}) {
+  const entries: Entry[] = tab === "meals"
+    ? meals.map((meal) => ({ id: meal.id, title: meal.name, items: meal.items }))
+    : orders.map((order) => ({ id: order.id, title: formatOrderDate(order.placedAt), items: order.items }));
+  // All start closed (Tef, 2026-12-15); one open at a time.
+  const [open, setOpen] = useState<string | null | undefined>(undefined);
+  const openId = open ?? null;
+
+  return (
+    <>
         {entries.length ? (
-          <ul className="flex flex-col gap-3 px-[18px] pt-1">
+          <ul className={`flex flex-col gap-3 px-[18px] ${className}`}>
             {entries.map((entry) => {
               const expanded = entry.id === openId;
               const count = itemCount(entry.items);
@@ -84,11 +104,11 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
                       <ul className="mt-1">
                         {entry.items.map((item, index) => <MealItemRow key={item.id} item={item} first={!index} count={inOrder(item)} onAdd={() => onAddOne(item)} onRemove={() => onRemoveOne(item)} />)}
                       </ul>
-                      <button type="button" onClick={addAll} className={`mt-2 ${kitButtonClass({ block: true })}`}>Add all {countLabel(count)}</button>
                     </div>
                   </div>
-                  <div inert={expanded} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${expanded ? "grid-rows-[0fr] opacity-0" : "grid-rows-[1fr] opacity-100"}`}>
-                    <div className="min-h-0 overflow-hidden">
+                  {/* Open or closed, the meal's totals and + stay at the bottom (Tef, 2026-12-16). */}
+                  <div>
+                    <div>
                       <div className="mt-3 flex items-end justify-between gap-3 border-t border-slate-100 pt-3 dark:border-divider">
                         <MacroStack values={{ calories: totals.calories, protein: totals.protein, carbs: totals.carbs, totalFat: totals.totalFat }} size="m" align="left" />
                         {/* Green like the open card's button (Tef, 2026-12-14). */}
@@ -103,7 +123,6 @@ export default function RestaurantYoursPage({ name, logo, meals, orders, tab, in
             })}
           </ul>
         ) : <p className={`px-8 pt-14 text-center text-base leading-[22px] ${soft}`}>{tab === "meals" ? `No saved meals from ${name} yet.` : `No recent orders from ${name} yet.`}</p>}
-      </main>
     </>
   );
 }

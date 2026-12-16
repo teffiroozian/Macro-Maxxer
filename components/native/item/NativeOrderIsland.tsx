@@ -32,7 +32,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       )}
       {portion || quantity > 1 || estimated ? (
         <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">
-          {[portion ? `${portion.slices} of ${portion.of} slices` : quantity > 1 ? `Total for ${quantity} items` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
+          {[portion ? `${portion.slices} of ${portion.of} slices` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
         </p>
       ) : null}
       <div className="flex gap-1.5">

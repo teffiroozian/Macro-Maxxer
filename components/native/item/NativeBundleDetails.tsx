@@ -309,7 +309,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
         {status ? <p className="px-3 text-center text-[13px] font-bold text-slate-900 dark:text-slate-50">{item.name} · {status}</p> : null}
         {anyPicked ? <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" /> : null}
         <MacroTotalRow result={anyPicked ? islandCoverage : { ...islandCoverage, totals: EMPTY }} muted={!anyPicked} />
-        {!complete && anyPicked ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total so far</p> : quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
+        {!complete && anyPicked ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total so far</p> : null}
         <div className="flex gap-1.5">
           <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 text-slate-900 dark:bg-surface-hover dark:text-slate-50">
             <button type="button" onClick={() => setQuantity((q) => Math.max(1, q - 1))} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 items-center justify-center disabled:opacity-30 focus-ring">

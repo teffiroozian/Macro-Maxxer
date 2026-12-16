@@ -11,9 +11,9 @@ import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemC
 import ExploreCategoryPage from "@/components/native/restaurant/ExploreCategoryPage";
 import NativeRestaurantCover from "@/components/native/restaurant/NativeRestaurantCover";
 import RestaurantFeaturedPicks from "@/components/native/restaurant/RestaurantFeaturedPicks";
-import RestaurantShortcuts, { type YoursTab } from "@/components/native/restaurant/RestaurantShortcuts";
+import RestaurantTabs, { type RestaurantTab, type YoursTab } from "@/components/native/restaurant/RestaurantShortcuts";
 import RestaurantTopBar from "@/components/native/restaurant/RestaurantTopBar";
-import RestaurantYoursPage from "@/components/native/restaurant/RestaurantYoursPage";
+import RestaurantYoursPage, { YoursList } from "@/components/native/restaurant/RestaurantYoursPage";
 import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
 import { useRestaurantScroll } from "@/components/native/restaurant/useRestaurantScroll";
@@ -81,6 +81,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const yoursParam = params.get("yours");
   const yours: YoursTab | null = yoursParam === "meals" || yoursParam === "orders" ? yoursParam : null;
   const yoursOrder = useYoursPageOrder();
+  const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
   const buildParam = params.get("build");
   const menuParam = params.get("menu");
   const entree = isBuildEntree(buildParam) && config?.entreeOptions?.[buildParam] ? buildParam : null;
@@ -307,12 +308,16 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         ) : (
           <>
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
-            <RestaurantShortcuts meals={meals} orders={orders} onOpen={(tab) => slideForward(() => router.push(`${pathname}?yours=${tab}`, { scroll: false }))} />
-            <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
-              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
-              <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
-              <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
-            </div>
+            <RestaurantTabs meals={meals} orders={orders} value={pageTab} onChange={setPageTab} />
+            {pageTab === "menu" ? (
+              <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
+                <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
+                <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
+                <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
+              </div>
+            ) : (
+              <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />
+            )}
           </>
         )}
       </main>

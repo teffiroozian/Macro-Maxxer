@@ -67,7 +67,6 @@ export default function Island({ title, summary, avatars, open = false, onToggle
         ) : null}
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         <MacroStack values={values} coverage={coverage} muted={muted} dividers live />
-        {quantity !== undefined && quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
           {quantity !== undefined && onQuantity ? (
             <div className="flex h-[52px] items-center rounded-[26px] bg-slate-200/80 dark:bg-surface-hover">

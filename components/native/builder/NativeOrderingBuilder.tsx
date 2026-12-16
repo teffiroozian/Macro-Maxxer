@@ -539,7 +539,6 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
         <MacroTotalRow result={islandCoverage} />
-        {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
           <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">

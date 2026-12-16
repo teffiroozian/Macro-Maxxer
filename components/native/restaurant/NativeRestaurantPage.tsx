@@ -41,9 +41,9 @@ import ExploreCategoryPage from "./ExploreCategoryPage";
 import NativeRestaurantCover from "./NativeRestaurantCover";
 import RestaurantFeaturedPicks from "./RestaurantFeaturedPicks";
 import RestaurantCategories from "./RestaurantCategories";
-import RestaurantShortcuts, { type YoursTab } from "./RestaurantShortcuts";
+import RestaurantTabs, { type RestaurantTab, type YoursTab } from "./RestaurantShortcuts";
 import RestaurantTopBar from "./RestaurantTopBar";
-import RestaurantYoursPage from "./RestaurantYoursPage";
+import RestaurantYoursPage, { YoursList } from "./RestaurantYoursPage";
 import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import { useRestaurantScroll } from "./useRestaurantScroll";
 import { slideBack, slideForward } from "@/lib/native/pageTransition";
@@ -77,6 +77,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const yoursParam = params.get("yours");
   const yours: YoursTab | null = yoursParam === "meals" || yoursParam === "orders" ? yoursParam : null;
   const yoursOrder = useYoursPageOrder();
+  const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
   // Leaving an Explore page lands at the top of the restaurant page.
   useLayoutEffect(() => { if (!exploring && !yours) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring, yours]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
@@ -304,16 +305,20 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
         {searching ? <div aria-hidden="true" className="h-[calc(var(--safe-area-top)+52px)]" /> : (
           <>
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
-            <RestaurantShortcuts meals={meals} orders={orders} onOpen={(tab) => slideForward(() => router.push(`${pathname}?yours=${tab}`, { scroll: false }))} />
-            <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
-              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
-              {builderSection}
-              <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
-            </div>
+            <RestaurantTabs meals={meals} orders={orders} value={pageTab} onChange={setPageTab} />
+            {pageTab === "menu" ? (
+              <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
+                <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
+                {builderSection}
+                <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
+              </div>
+            ) : (
+              <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />
+            )}
           </>
         )}
 
-        <section aria-label={searching ? `Search ${name}` : "Full menu"} className={`min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)] ${searching ? "" : "mx-1.5 mb-4 rounded-[28px] bg-white pb-2 pt-7 dark:bg-surface-card"}`} onTouchMove={() => input.current?.blur()}>
+        {searching || pageTab === "menu" ? <section aria-label={searching ? `Search ${name}` : "Full menu"} className={`min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)] ${searching ? "" : "mx-1.5 mb-4 rounded-[28px] bg-white pb-2 pt-7 dark:bg-surface-card"}`} onTouchMove={() => input.current?.blur()}>
           {searching ? null : (
             <>
               <div className="flex items-center gap-2 pb-1 pl-[18px] pr-3">
@@ -389,7 +394,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               <button type="button" onClick={() => (hasCategories(view.filters) ? setFilters(clearNutrition(view.filters)) : reset())} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{hasCategories(view.filters) ? "Reset filters" : `Show ${menu.main.label}`}</button>
             </div>
           )}
-        </section>
+        </section> : null}
       </main>
 
       {sheet ? <MenuRefineSheet only={sheet === "refine" ? undefined : sheet} menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}

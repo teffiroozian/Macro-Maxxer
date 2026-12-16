@@ -5,7 +5,9 @@ import { hapticLight, hapticWarning } from "@/lib/native/haptics";
 // Swipe a card left to show a red Delete behind it; a long swipe deletes straight away (with a haptic
 // as it arms), like iOS Mail. The finger moves the card through the DOM, no re-render per frame.
 // Same feel as Home's "Your meal" card.
-const SWIPE_OPEN = 92;
+const SWIPE_OPEN = 102;
+// White space between the moved card and the red button, so the two never touch (Tef, 2026-12-16).
+const GAP = 10;
 const FULL_SWIPE = 0.55;
 const SPRING = "transform 420ms cubic-bezier(.22,1.2,.36,1)";
 
@@ -25,8 +27,8 @@ export function useSwipeToDelete(onDelete: () => void) {
     if (button) {
       const reveal = Math.min(1, Math.max(0, -x / SWIPE_OPEN));
       button.style.transition = animate ? "width 420ms cubic-bezier(.22,1.2,.36,1), opacity 200ms" : "none";
-      button.style.width = `${Math.max(0, -x) + 24}px`;
-      button.style.opacity = x < 0 ? "1" : "0";
+      button.style.width = `${Math.max(0, -x - GAP) + 24}px`;
+      button.style.opacity = x < -GAP ? "1" : "0";
       const icon = button.firstElementChild as HTMLElement | null;
       if (icon) { icon.style.transition = button.style.transition; icon.style.transform = `scale(${0.6 + 0.4 * reveal})`; icon.style.opacity = String(reveal); }
     }
