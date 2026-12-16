@@ -140,7 +140,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
   );
   const state: CustomizeState = {
     tabs, item, addons: p.addons, ingredientCounts: p.ingredientCounts, baselineCounts,
-    selectedAddons: p.selectedAddons, sauceCounts: p.sauceCounts, baselineAddonNames, baselineSauceCounts,
+    selectedAddons: p.selectedAddons, sauceCounts: p.sauceCounts, baselineAddonNames, baselineSauceCounts, restaurantId: p.restaurantId,
   };
   const baseGroups = buildCustomizeGroups(state);
   // Component variants (Chick-fil-A's cheese or protein) change what's inside the item, so they're
@@ -210,7 +210,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
 
   // What's on the item, for the Ingredients grid; the cheese choice joins it as a swappable tile.
   const defaultVariantId = getDefaultVariantId(item);
-  let tiles: IngredientTile[] = withFixedIngredients(buildIngredientTiles(tabs, p.ingredientCounts), tabs, item.ingredients, p.ingredients);
+  let tiles: IngredientTile[] = withFixedIngredients(buildIngredientTiles(tabs, p.ingredientCounts, p.restaurantId), tabs, item.ingredients, p.ingredients, p.restaurantId);
   if (variantsAsCustomize) {
     const chosen = p.variants!.find((v) => v.id === p.selectedVariantId);
     const standard = p.variants!.find((v) => v.id === defaultVariantId);
