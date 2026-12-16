@@ -43,9 +43,9 @@ test("Subway opens in the staged preview with the store's section order; the liv
   assert.ok(!subway[0].isComingSoon && !/Staged Preview/.test(subway[0].name), "the staged Subway, not the coming-soon placeholder");
 });
 
-test("144 items in 192 versions; subs come as 6-inch and Footlong, Footlong first picked", () => {
-  assert.equal(orderable.length, 144);
-  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 192);
+test("145 items in 193 versions; subs come as 6-inch and Footlong, Footlong first picked", () => {
+  assert.equal(orderable.length, 145);
+  assert.equal(orderable.reduce((n, i) => n + (i.variants?.length || 1), 0), 193);
   const subs = menu.items.filter((i) => i.category === "Sandwiches" && !i.orderingPlan);
   assert.equal(subs.length, 25);
   for (const s of subs) {
