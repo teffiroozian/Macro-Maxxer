@@ -39,3 +39,17 @@ test("size label only for items sold in more than one size", () => {
   assert.equal(rowSizeLabel(cfa.official.find((r) => r.id === single.id) ?? single, single), undefined);
   for (const pick of featuredPicks(cfa)) if (pick.size) assert.ok(pick.size.length < 20);
 });
+
+test("group size depends on the piece: 6 tenders, 10 bone-in wings, 12 nuggets", async () => {
+  const { isGroupSizeItem, isGroupPieces } = await import("../lib/menuSections/sectionRoles.ts");
+  assert.equal(isGroupPieces("Chick-fil-A Chick-n-Strips®", 10), true);
+  assert.equal(isGroupPieces("Chick-fil-A Chick-n-Strips®", 4), false);
+  assert.equal(isGroupPieces("Chick-fil-A Chick-n-Minis®", 10), true);
+  assert.equal(isGroupPieces("Grilled Nuggets", 12), false);
+  assert.equal(isGroupSizeItem("10 Classic Wings"), false);
+  assert.equal(isGroupSizeItem("15 Classic Wings"), true);
+  assert.equal(isGroupSizeItem("12 Boneless Wings"), false);
+  assert.equal(isGroupSizeItem("6 Finger Caniac"), false);
+  const rows = menuRows(cfa, { ...start, sort: "highest-protein" }, { splitCounts: true }).rows;
+  assert.deepEqual(labels(rows, "Chick-fil-A Chick-n-Strips®").sort(), ["2 ct", "3 ct", "4 ct"].sort());
+});

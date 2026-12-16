@@ -12,7 +12,7 @@ import { resolveCardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
-import { matchSize, recipeSizes } from "@/lib/native/linkedSizes";
+import { cardChoices, matchSize } from "@/lib/native/linkedSizes";
 import {
   clearNutrition, countActive, createRestaurantMenu, defaultView, filterChips, groupRows, hasCategories, isNarrowed, menuRows,
   reconcile, rowKey, rowTitle, smartSectionSort, type MenuGroup, type RestaurantMenuView,
@@ -90,7 +90,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
     if (sizesSplit) return undefined;
     const full = fullById.get(row.id ?? row.name);
     const variantId = row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId ?? full?.defaultVariantId;
-    const variants = full ? recipeSizes(full, variantId) : [];
+    const variants = full ? cardChoices(full, variantId) : [];
     return full && variants.length ? { ...full, variants, defaultVariantId: variantId } : undefined;
   };
   const sizeOf = (row: MenuItem) => sizes[rowKey(row)] ?? sizable(row)?.defaultVariantId;

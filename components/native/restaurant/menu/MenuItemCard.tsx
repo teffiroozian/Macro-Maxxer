@@ -6,6 +6,7 @@ import { card } from "@/components/native/saved/savedStyles";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import { sizeChoices } from "@/lib/native/linkedSizes";
+import { variantLabelParts } from "@/lib/menuSections/ranking";
 import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { MenuItem } from "@/types/menu";
 import MenuMacros from "./MenuMacros";
@@ -87,6 +88,8 @@ function AddControl({ title, quantity, onAdd, onRemove, raised }: { title: strin
 // Protein Score is hidden on menu cards (Tef, 2026-12-14); it still sorts and ranks the menu.
 export default function MenuItemCard({ item, title, rank, mode, layout, query, quantity, onOpen, onAdd, onRemove, sizeId, onSize, sizeLabel }: MenuCardProps) {
   const sizes = onSize ? sizeChoices(item) : [];
+  // Flavors (no size in their names) always pick from the dropdown pill.
+  const flavors = sizes.some((variant) => !variantLabelParts(variant.label).size);
   // Pizzas cut into slices show a slice's numbers, with the whole pizza and its cut under the name.
   const defaultVariant = item.variants?.find((v) => v.id === (sizeId ?? item.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
   const picked = sizes.length > 0 && sizeId !== undefined && sizeId !== item.defaultVariantId;
@@ -147,8 +150,8 @@ export default function MenuItemCard({ item, title, rank, mode, layout, query, q
         <>
           {/* Inset line: it stops short of the card's edges. */}
           <span aria-hidden="true" className={`block h-px bg-slate-100 dark:bg-divider ${list ? "mx-1.5 mt-3" : "mx-1 mt-2.5"}`} />
-          {/* Past 4 choices one dropdown; otherwise the size bar, in letters on grid cards (Round 10, Tef 2026-12-14). */}
-          {sizes.length > 4 ? (
+          {/* Flavors or past 4 sizes: one dropdown; otherwise the size bar, in letters on grid cards (Round 10, Tef 2026-12-14). */}
+          {sizes.length > 4 || flavors ? (
             <SizeDropdown title={`${title} size`} className={list ? "mt-2.5" : "mt-2"} value={defaultVariant?.id} onChange={(id) => onSize?.(id)}
               options={sizes.map((size) => ({ value: size.id, label: size.label.replace(/\bCt\b/g, "ct") }))} />
           ) : (

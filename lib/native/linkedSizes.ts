@@ -23,6 +23,16 @@ export function recipeSizes(item: MenuItem, variantId: string | undefined): Item
   return sizes.length > 1 ? sizes : [];
 }
 
+// What a menu card lets you pick: the recipe's sizes, or else its flavors (a Float's 10 sodas). Under 5
+// choices show as a size bar, more as one dropdown pill (Tef, 2026-12-15: flavors had no selector).
+// Component variants (a salad's protein and dressing swaps) stay on the item page.
+export function cardChoices(item: MenuItem, variantId: string | undefined): ItemVariant[] {
+  const sizes = recipeSizes(item, variantId);
+  if (sizes.length) return sizes;
+  if (item.variantGroupKind === "component") return [];
+  const variants = item.variants ?? [];
+  return variants.length > 1 ? variants : [];
+}
 
 const norm = (label: string) => label.trim().toLowerCase().replace(/\s+/g, " ");
 
@@ -44,6 +54,8 @@ export function matchSize(from: MenuItem, fromId: string, to: MenuItem): string 
   if (index < 0 || !toSizes.length) return undefined;
   const same = toSizes.find((variant) => norm(variant.label) === norm(fromSizes[index].label));
   if (same) return same.id;
+  // Flavors only follow the same flavor.
+  if (!variantLabelParts(fromSizes[index].label).size) return undefined;
   const fromValues = numbers(from);
   const toValues = numbers(to);
   const picked = fromValues[index];

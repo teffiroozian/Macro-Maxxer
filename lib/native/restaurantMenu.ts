@@ -6,7 +6,7 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { filterMenuItems, getSearchTerms, RANKED_ALL_FILTER_KEYS, type RankedAllFilterKey } from "@/lib/menuSections/filtering";
 import { matchesOrderedTerms } from "@/lib/search/matchText";
 import { getPrimaryMenuCategory, matchesMenuMembership } from "@/lib/menuSections/memberships";
-import { GROUP_PIECES, isCateringCategory, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
+import { isCateringCategory, isGroupPieces, isGroupSizeItem, isMainCategory, isSideCategory } from "@/lib/menuSections/sectionRoles";
 import { getNutritionControlData, reconcileNutritionThresholds } from "@/lib/menuSections/nutritionPresets";
 import { readPreferences } from "@/lib/native/preferences";
 import { getOfficialRankingItems, selectRankingItems, variantLabelParts } from "@/lib/menuSections/ranking";
@@ -108,8 +108,8 @@ function splitCountSizes(menu: RestaurantMenu, scoped: MenuItem[], one: MenuItem
   const counts = new Map<string, MenuItem[]>();
   for (const row of every) {
     const pieces = piecesOf(row);
-    // Over 12 pieces is a group size: it stays out, as it always has.
-    if (pieces === undefined || pieces >= GROUP_PIECES) continue;
+    // A group size (over 12 nuggets, 10 wings, 6 tenders) stays out.
+    if (pieces === undefined || isGroupPieces(row.name, pieces)) continue;
     const key = row.id ?? row.name;
     counts.set(key, [...(counts.get(key) ?? []), row]);
   }

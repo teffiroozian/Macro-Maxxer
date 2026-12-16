@@ -22,17 +22,29 @@ export const isCateringCategory = (id: string) => CATERING_WORDS.test(id);
 
 // An item sized for a group, read from its name: party/crew/group packs,
 // catering, "Meal for 2", family meals, dozens, per-person shares, or 13+
-// pieces ("30 Classic Wings", "25-Finger Tailgate", "30 for $30"). These never
+// pieces by type ("30 Classic Wings", "25-Finger Tailgate", "30 for $30"). These never
 // show as featured picks or in the main Full menu, wherever they are filed.
 const GROUP_ITEM = /party pack|crew pack|group pack|watch party|catering|tailgate|\bfeast\b|platter|\bfamily\b|per person|\bdozen\b|\b(?:meal|feast|bundle|box|pack|deal|combo)s? for (?:\d+|two|four)\b/i;
 const PIECE_COUNT = /(\d+)\s*(?:-\s*)?(?:pc\b|pcs\b|piece|ct\b|count\b|(?:classic |boneless |mix & match |spicy |chicken |crispy )*(?:wings?|tenders?|fingers?|nuggets?|nuggs?|strips?)\b)|^(\d+) for \$/i;
-// More than 12 pieces is for sharing (Tef, 2026-12-14): 15 and 20 wings move out; a 12-count nugget or a
-// 10-piece wing order stays a one-person item.
+// How many pieces one person orders depends on the piece (Tef, 2026-12-15): small pieces (nuggets,
+// bites, boneless) up to 12; bone-in wings up to 10; tenders, strips, fingers and mini sandwiches up
+// to 6, so Chick-fil-A's 10 ct Chick-n-Strips and Chick-n-Minis are for sharing, a Cane's 6-finger
+// Caniac is not. More than that is a group size.
 export const GROUP_PIECES = 13;
+const BIG_PIECE = /tenders?|strips?|fingers?|minis?\b|sliders?/i;
+const BONE_IN_WING = /wings?\b/i;
+export function personalPieceLimit(name: string | undefined): number {
+  if (!name) return GROUP_PIECES - 1;
+  if (BIG_PIECE.test(name)) return 6;
+  if (BONE_IN_WING.test(name) && !/boneless/i.test(name)) return 10;
+  return GROUP_PIECES - 1;
+}
+// A count of an item ("10 ct" of Chick-n-Strips) sized for a group.
+export const isGroupPieces = (name: string | undefined, pieces: number) => pieces > personalPieceLimit(name);
 export function isGroupSizeItem(name: string | undefined): boolean {
   if (!name) return false;
   if (GROUP_ITEM.test(name)) return true;
   const count = PIECE_COUNT.exec(name);
   const n = count ? Number(count[1] ?? count[2]) : 0;
-  return n >= GROUP_PIECES;
+  return n > 0 && isGroupPieces(name, n);
 }
