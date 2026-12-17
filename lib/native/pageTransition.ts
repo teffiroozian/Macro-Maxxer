@@ -1,5 +1,6 @@
 import { NativeTabBar, nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
 import { clearPressState } from "@/lib/native/pressState";
+import { isRestoringScroll, rememberScroll } from "@/lib/native/scrollMemory";
 
 // iOS-style push and pop between screens, with the View Transitions API.
 // The browser snapshots the old screen first, then runs the navigation, then
@@ -37,7 +38,8 @@ function afterNavigation(before: string) {
       const now = Date.now();
       if (now - started > TIMEOUT_MS) return resolve();
       const moved = window.location.href !== before;
-      const loading = document.querySelector("[data-route-loading]") !== null;
+      // Still putting the page back where it was left (scrollMemory): not drawn yet.
+      const loading = document.querySelector("[data-route-loading]") !== null || isRestoringScroll();
       if (moved && !loading) {
         const next = `${document.documentElement.scrollHeight}:${document.body.getElementsByTagName("*").length}:${Math.round(window.scrollY)}`;
         if (next !== signature) {
@@ -116,6 +118,7 @@ async function nativeSlide(direction: SlideDirection, navigate: () => void) {
     if (typeof CSSTransition !== "undefined" && animation instanceof CSSTransition) animation.finish();
   }
   holdImages();
+  if (direction === "forward") rememberScroll();
   await afterPaint();
   let navigated = false;
   const go = () => { if (!navigated) { navigated = true; navigate(); } };
@@ -172,9 +175,17 @@ if (typeof window !== "undefined") {
   window.__mmSwipeBack = async () => {
     const before = window.location.href;
     holdImages();
+    rememberScroll();
     window.history.back();
     await afterNavigation(before);
     await decodeVisibleImages();
     return window.location.href !== before;
   };
+}
+
+// A push that slides in the app (so the edge swipe has the screen underneath to show) and is a
+// plain push on the website.
+export function pushScreen(push: () => void) {
+  if (typeof window !== "undefined" && nativeTabBarAvailable()) slideForward(push);
+  else push();
 }

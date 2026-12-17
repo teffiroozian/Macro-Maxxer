@@ -56,7 +56,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
     // its stand-in, the real old screen, so a left-edge swipe can slide the page off
     // over that picture like UINavigationController. On release the page goes back
     // under the picture, which fades once the page has drawn. Screens without a kept
-    // picture (reached without a slide) keep WebKit's gesture.
+    // picture (tab roots) have no swipe; WebKit's own gesture is never used.
     private struct Kept { let view: UIView; let parent: URL?; let child: URL }
     private var backStack: [Kept] = []
     private var slideFromURL: URL?
@@ -85,9 +85,10 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
 
     private func syncGestures() {
         guard let webView = bridge?.webView else { return }
-        let ours = swiping != nil || usableKept() != nil
-        edgePan?.isEnabled = ours
-        webView.allowsBackForwardNavigationGestures = !ours
+        edgePan?.isEnabled = swiping != nil || usableKept() != nil
+        // WebKit's own swipe stays off: it also swipes FORWARD from the right edge (a carousel
+        // swiped too far went to the next page, Tef 2026-12-17) and shows a blank page going back.
+        webView.allowsBackForwardNavigationGestures = false
     }
 
     func installEdgeSwipe() {

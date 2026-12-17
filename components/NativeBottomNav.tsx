@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useMemo, useRef, type ReactNode } from "react";
 // Registers the edge swipe-back handler on every screen.
 import "@/lib/native/pageTransition";
+import { restoreScroll } from "@/lib/native/scrollMemory";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
@@ -28,34 +29,6 @@ let openedFrom: NativeDestination | null = null;
 // Where each tab was left (page and scroll), like an iOS tab bar: coming back
 // to a tab returns there, and tapping the tab you are on goes to its top page.
 const leftAt: Partial<Record<NativeDestination, { url: string; y: number }>> = {};
-
-// The page stays hidden until it sits where it was left, so it never shows at the top first and
-// then jumps down (Tef, 2026-12-16). It shows anyway after a short wait.
-function restoreScroll(url: string, y: number) {
-  const started = Date.now();
-  const root = document.documentElement;
-  if (y > 0) root.classList.add("native-restoring");
-  const reveal = () => root.classList.remove("native-restoring");
-  let held = 0;
-  const settle = () => {
-    window.scrollTo({ top: y, behavior: "instant" });
-    // Two frames in place in a row, so a page that scrolls itself on mount can't undo it unseen.
-    held = Math.abs(window.scrollY - y) < 2 ? held + 1 : 0;
-    if (held >= 2 || Date.now() - started > 700) { reveal(); return; }
-    requestAnimationFrame(settle);
-  };
-  const tick = () => {
-    if (`${window.location.pathname}${window.location.search}` === url) {
-      settle();
-      // Once more after the page has drawn its content.
-      window.setTimeout(() => window.scrollTo({ top: y, behavior: "instant" }), 120);
-      return;
-    }
-    if (Date.now() - started < 1500) window.setTimeout(tick, 16);
-    else reveal();
-  };
-  tick();
-}
 
 function NativeTab({ label, active, onClick, children }: {
   label: string;
