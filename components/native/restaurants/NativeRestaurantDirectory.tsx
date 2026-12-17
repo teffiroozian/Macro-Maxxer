@@ -29,7 +29,7 @@ export default function NativeRestaurantDirectory({ restaurants }: { restaurants
         {recents.length ? <NativeRecentRestaurants recents={recents} /> : null}
       </div>
       {sorted.length ? (
-        <section className="pt-3" aria-label="All restaurants">
+        <section className="pt-8" aria-label="All restaurants">
           <div className="flex h-11 items-center justify-between px-5">
             <h2 className="text-xl font-bold">All restaurants</h2>
             <span className="text-sm text-slate-500 dark:text-slate-400">{sorted.length}, A–Z</span>

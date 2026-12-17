@@ -61,12 +61,16 @@ async function topItems(restaurantId: string, count: number): Promise<CartItem[]
     .filter((item) => isStandaloneMenuItem(item) && (item.nutrition?.calories ?? 0) >= 200 && (item.nutrition?.calories ?? 0) <= 900)
     .sort((a, b) => (b.nutrition?.protein ?? 0) - (a.nutrition?.protein ?? 0))
     .slice(0, count)
-    .map((item) => ({
-      id: crypto.randomUUID(),
-      restaurantId,
-      itemId: item.id ?? item.name,
-      ...buildStandardCartItemPayload({ item, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, undefined) }),
-    }));
+    .map((item) => {
+      // The size a menu card adds, so a sample item and a quick add count as the same item.
+      const selectedVariant = item.variants?.find((variant) => variant.id === item.defaultVariantId) ?? item.variants?.[0];
+      return {
+        id: crypto.randomUUID(),
+        restaurantId,
+        itemId: item.id ?? item.name,
+        ...buildStandardCartItemPayload({ item, selectedVariant, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, selectedVariant) }),
+      };
+    });
 }
 
 const DAY = 86_400_000;

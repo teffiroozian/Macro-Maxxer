@@ -34,11 +34,27 @@ function slotTitle(slot: BundleSlot, byId: Map<string, MenuItem>): string {
   return slot.label;
 }
 
+// "Wings (up to 2 flavors)": the limit is a rule the screen enforces, not text it shows (Tef, 2026-12-14).
+const KIND_LIMIT = /\s*\((?:pick\s+)?up to (\d+) (?:flavou?rs?|kinds?|types?|sauces?)\)\s*/i;
+export function slotKindLimit(slot: BundleSlot): number | undefined {
+  if (slot.maxKinds) return slot.maxKinds;
+  const match = slot.label.match(KIND_LIMIT);
+  return match ? Number(match[1]) : undefined;
+}
+export const cleanSlotLabel = (label: string) => label.replace(KIND_LIMIT, " ").replace(/\s+/g, " ").trim();
+
+// Pick-your-flavor slots (a mix of flavors, or one flavor for the whole group): the screen starts empty
+// and the menu's + opens the item, so nothing is chosen for you (Tef, 2026-12-14). Card numbers still use
+// the restaurant's default contents.
+export const isFlavorPick = (slot: BundleSlot) => (slot.kind === "mix" || slot.kind === "group") && slot.options.length > 1;
+export const bundleNeedsPicks = (item: MenuItem) => Boolean(item.bundle?.slots.some(isFlavorPick));
+
 export function resolveBundleSlots(bundle: BundleConfig, menuItems: MenuItem[]): ResolvedBundleSlot[] {
   const byId = new Map(menuItems.map((m) => [m.id ?? m.name, m]));
   return bundle.slots.map((slot) => ({
     ...slot,
-    label: slotTitle(slot, byId),
+    label: cleanSlotLabel(slotTitle(slot, byId)),
+    maxKinds: slotKindLimit(slot),
     resolved: slot.options.flatMap((option) => {
       const item = byId.get(option.itemId);
       if (!item) return [];
@@ -56,10 +72,12 @@ export function resolveBundleSlots(bundle: BundleConfig, menuItems: MenuItem[]):
 
 const required = (slot: BundleSlot) => (slot.kind === "choice" ? 1 : slot.kind === "mix" || slot.kind === "group" ? slot.quantity ?? 1 : 0);
 
-export function defaultBundleSelection(slots: BundleSlot[]): BundleSelection {
+// startEmpty: flavor picks start with nothing chosen (the item page); totals elsewhere still use the defaults.
+export function defaultBundleSelection(slots: BundleSlot[], { startEmpty = false }: { startEmpty?: boolean } = {}): BundleSelection {
   const selection: BundleSelection = {};
   for (const slot of slots) {
     const picks: Record<string, number> = {};
+    if (startEmpty && isFlavorPick(slot)) { selection[slot.id] = picks; continue; }
     if (slot.kind === "fixed") picks[slot.options[0]?.itemId] = slot.quantity ?? 1;
     else if (slot.kind === "group") {
       const id = slot.defaultItemIds?.[0];
@@ -80,8 +98,9 @@ export function isBundleComplete(slots: BundleSlot[], selection: BundleSelection
   return slots.every((slot) => slotPicked(selection, slot.id) >= required(slot));
 }
 
+// A group needs one default id (it fills every unit); a choice one; a mix one per unit.
 export const hasBundleDefaults = (slots: BundleSlot[]) =>
-  slots.every((slot) => slot.kind === "fixed" || slot.kind === "addon" || (slot.defaultItemIds?.length ?? 0) >= required(slot));
+  slots.every((slot) => slot.kind === "fixed" || slot.kind === "addon" || (slot.defaultItemIds?.length ?? 0) >= (slot.kind === "group" ? 1 : required(slot)));
 
 // Items still to pick before the bundle has a full total (for "Pick 4 drinks").
 export function bundleRemaining(slots: BundleSlot[], selection: BundleSelection) {
@@ -120,6 +139,12 @@ export function setChoice(selection: BundleSelection, slotId: string, itemId: st
 export const isSlotFull = (selection: BundleSelection, slot: BundleSlot) =>
   (slot.kind === "mix" || slot.kind === "fixed" || (slot.kind === "addon" && slot.quantity !== undefined)) && slotPicked(selection, slot.id) >= (slot.quantity ?? 1);
 
+// "Up to 2 flavors": once two are in, a third can't start.
+export function isKindLimitReached(selection: BundleSelection, slot: BundleSlot) {
+  const limit = slotKindLimit(slot);
+  return limit !== undefined && Object.values(selection[slot.id] ?? {}).filter((count) => count > 0).length >= limit;
+}
+
 export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: string, delta: 1 | -1): BundleSelection {
   if (slot.kind === "group" || slot.kind === "choice") return selection;
   const picks = { ...(selection[slot.id] ?? {}) };
@@ -129,13 +154,14 @@ export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: 
   if (delta > 0) {
     if (isSlotFull(selection, slot)) return selection;
     if (slot.maxPerOption && next > slot.maxPerOption) return selection;
+    if (current === 0 && isKindLimitReached(selection, slot)) return selection;
   }
   if (next === 0) delete picks[itemId]; else picks[itemId] = next;
   return { ...selection, [slot.id]: picks };
 }
 
-export function isDefaultSelection(slots: BundleSlot[], selection: BundleSelection) {
-  const base = defaultBundleSelection(slots);
+export function isDefaultSelection(slots: BundleSlot[], selection: BundleSelection, options: { startEmpty?: boolean } = {}) {
+  const base = defaultBundleSelection(slots, options);
   return slots.every((slot) => JSON.stringify(Object.entries(base[slot.id]).sort()) === JSON.stringify(Object.entries(selection[slot.id] ?? {}).sort()));
 }
 
@@ -144,8 +170,9 @@ export function bundlePickPrompt(item: MenuItem): string | null {
   if (!item.bundle || hasBundleDefaults(item.bundle.slots)) return null;
   const empty = defaultBundleSelection(item.bundle.slots);
   const n = bundleRemaining(item.bundle.slots, empty);
+  if (n <= 0) return null;
   const slot = item.bundle.slots.find((s) => s.kind === "mix" && slotPicked(empty, s.id) === 0) ?? item.bundle.slots.find((s) => s.kind === "choice" || s.kind === "group");
-  const word = (slot?.label ?? "item").toLowerCase();
+  const word = cleanSlotLabel(slot?.label ?? "item").toLowerCase();
   return `Pick ${n} ${n === 1 ? word.replace(/s$/, "") : /s$/.test(word) ? word : `${word}s`}`;
 }
 

@@ -3,9 +3,17 @@ import type { ContentSearchResult } from "./searchAllContent";
 import { getDefaultMenuItemNutrition } from "@/lib/nutrition";
 import { resolveEffectiveIngredientNutrition } from "@/lib/ingredientNutrition";
 import type { CoreMacros } from "@/types/nutrition";
+import { variantLabelParts } from "@/lib/menuSections/ranking";
 export function nativeResultCount(count: number, scope: "restaurants" | "menu-items") {
   const noun = scope === "restaurants" ? "restaurant" : "menu item";
   return `${count} ${noun}${count === 1 ? "" : "s"}`;
+}
+// The size a result stands for ("4 piece"), as the menu cards' grey pill (G1, Tef 2026-12-16):
+// only when the item comes in sizes and its name doesn't already say it.
+function resultSize(name: string, count: number, kind: string | undefined, label: string | undefined) {
+  if (count < 2 || kind === "component" || !label || !variantLabelParts(label).size) return undefined;
+  const size = label.trim().replace(/\bCt\b/g, "ct");
+  return name.toLowerCase().includes(size.toLowerCase()) ? undefined : size;
 }
 export function nativeResultPresentation(result: ContentSearchResult) {
   if (result.kind === "builder-entree") return { name: result.entreeOption.label, image: result.entreeOption.image, imagePresentation: undefined, nutrition: undefined, missing: [] as (keyof CoreMacros)[], note: "Build your own" };
@@ -22,7 +30,7 @@ export function nativeResultPresentation(result: ContentSearchResult) {
   // Pizzas show a slice, with the whole pizza in the caption; ranking still goes by the whole pizza.
   const whole = getDefaultMenuItemNutrition(item);
   const slices = defaultSliceView(item, whole);
-  return { name: item.name, image: item.image, imagePresentation: item.imagePresentation, nutrition: slices?.slice ?? whole, missing, note: "", sliceCaption: slices?.caption };
+  return { name: item.name, image: item.image, imagePresentation: item.imagePresentation, nutrition: slices?.slice ?? whole, missing, note: "", sliceCaption: slices?.caption, size: resultSize(item.name, variants.length, item.variantGroupKind, variant?.label) };
 }
 export function nativeResultKey(result: import("@/types/search").SearchResult) {
   return `${result.kind}:${result.restaurant.id}:${result.kind === "restaurant" ? "" : result.kind === "menu-item" ? result.item.id : result.kind === "builder-entree" ? result.entreeId : result.ingredient.id}`;

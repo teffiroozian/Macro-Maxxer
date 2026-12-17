@@ -2,6 +2,7 @@
 import { BackButton } from "@/components/native/kit/Surface";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Check, LayoutList } from "lucide-react";
+import { useNoScrollBehind, useRubberBand } from "@/hooks/useRubberBand";
 import ChipotleReadyMadeMenu from "@/components/native/chipotle/ChipotleReadyMadeMenu";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
@@ -36,6 +37,11 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
   const section = sections.find((entry) => entry.id === active) ?? sections[0];
   const [picker, setPicker] = useState(false);
   const strip = useRef<HTMLDivElement>(null);
+  // The open list bounces instead of scrolling the page behind it.
+  const list = useRef<HTMLUListElement>(null);
+  const behind = useRef<HTMLDivElement>(null);
+  useRubberBand(list, picker);
+  useNoScrollBehind(behind, picker);
   // While a tap's jump is running, scrolling must not move the active tab.
   const jumping = useRef(0);
   const allItems = useMemo(() => sections.flatMap((entry) => entry.items), [sections]);
@@ -127,11 +133,6 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
         <nav aria-label="Menu categories" className={`sticky ${picker ? "z-[calc(var(--z-nav)+1)]" : "z-[var(--z-sticky)]"} bg-slate-50 px-3.5 pb-3 pt-1 dark:bg-app-background`} style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
           <div className="flex items-center rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] dark:bg-surface-card">
-            <button type="button" aria-label="All categories" aria-haspopup="listbox" aria-expanded={picker} onClick={() => setPicker(!picker)}
-              className="relative flex h-[38px] w-[42px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-slate-100 text-slate-700 dark:bg-surface-hover dark:text-slate-200 focus-ring">
-              <LayoutList size={18} strokeWidth={2.2} aria-hidden="true" />
-            </button>
-            <span aria-hidden="true" className="mx-1.5 h-6 w-px shrink-0 bg-slate-200 dark:bg-divider" />
             <div ref={strip} className="relative flex min-w-0 flex-1 gap-0.5 overflow-x-auto rounded-full [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {sections.map((entry) => {
                 const on = entry.id === section.id;
@@ -144,11 +145,17 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
                 );
               })}
             </div>
+            <span aria-hidden="true" className="mx-1.5 h-6 w-px shrink-0 bg-slate-200 dark:bg-divider" />
+            {/* All categories: on the right, no fill, just the divider and the icon (Tef, 2026-12-14). */}
+            <button type="button" aria-label="All categories" aria-haspopup="listbox" aria-expanded={picker} onClick={() => setPicker(!picker)}
+              className={`relative flex h-[38px] w-[42px] shrink-0 cursor-pointer items-center justify-center rounded-full active:opacity-70 focus-ring ${picker ? "text-accent-strong" : "text-slate-700 dark:text-slate-200"}`}>
+              <LayoutList size={19} strokeWidth={2.2} aria-hidden="true" />
+            </button>
           </div>
           {picker ? (
             <>
-              <div aria-hidden="true" className="fixed inset-0 z-[-1]" onClick={() => setPicker(false)} />
-              <ul role="listbox" aria-label="All categories" className="native-menu-pop absolute left-3.5 top-full z-10 -mt-1 max-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-var(--safe-area-bottom)-140px)] w-[250px] overflow-y-auto overscroll-contain rounded-3xl bg-white p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_24px_48px_-16px_rgb(15_23_42/0.4)] dark:bg-surface-card">
+              <div ref={behind} aria-hidden="true" className="fixed inset-0 z-[-1]" onClick={() => setPicker(false)} />
+              <ul ref={list} role="listbox" aria-label="All categories" className="native-menu-pop native-menu-pop-right absolute right-3.5 top-full z-10 -mt-1 max-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-var(--safe-area-bottom)-140px)] w-[250px] overflow-y-auto overscroll-contain rounded-3xl bg-white p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_24px_48px_-16px_rgb(15_23_42/0.4)] dark:bg-surface-card">
                 {sections.map((entry) => {
                   const on = entry.id === section.id;
                   const Icon = getCategoryIcon(entry.id);

@@ -35,7 +35,7 @@ const rangeStyle = (color: string, fill: number) => ({ "--range-color": color, "
 // categories it covers and the nutrition limits. Each part folds away and shows
 // its current choice. Shared by the full menu, the Ingredients view and the
 // Explore pages (which hide Categories, since they are one category).
-export default function MenuRefineSheet({ menu, view, matching, action, disabled, showCategories = true, onFilters, onSort, onReset, onClose }: {
+export default function MenuRefineSheet({ menu, view, matching, action, disabled, showCategories = true, only, onFilters, onSort, onReset, onClose }: {
   menu: RestaurantMenu;
   view: RestaurantMenuView;
   // Items left after every limit, shown beside each active limit.
@@ -43,6 +43,46 @@ export default function MenuRefineSheet({ menu, view, matching, action, disabled
   action: string;
   disabled: boolean;
   showCategories?: boolean;
+  // The Full menu's bar opens one part on its own (F1, Tef 2026-12-15).
+  only?: "categories" | "nutrition";
+  onFilters: (filters: Filters) => void;
+  onSort: (sort: SortOption) => void;
+  onReset: () => void;
+  onClose: () => void;
+}) {
+  if (only) return <RefinePart part={only} menu={menu} view={view} matching={matching} action={action} disabled={disabled} onFilters={onFilters} onReset={onReset} onClose={onClose} />;
+  return <RefineAll menu={menu} view={view} matching={matching} action={action} disabled={disabled} showCategories={showCategories} onFilters={onFilters} onSort={onSort} onReset={onReset} onClose={onClose} />;
+}
+
+function RefinePart({ part, menu, view, matching, action, disabled, onFilters, onReset, onClose }: {
+  part: "categories" | "nutrition";
+  menu: RestaurantMenu;
+  view: RestaurantMenuView;
+  matching: number;
+  action: string;
+  disabled: boolean;
+  onFilters: (filters: Filters) => void;
+  onReset: () => void;
+  onClose: () => void;
+}) {
+  const nutritionSet = countActive(view.filters);
+  return (
+    <MenuSheet title={part === "categories" ? "Categories" : "Nutrition"} badge={part === "nutrition" ? nutritionSet || undefined : undefined} action={action} disabled={disabled}
+      onReset={part === "nutrition" ? () => onFilters(clearNutrition(view.filters)) : onReset} onClose={onClose}>
+      {part === "categories"
+        ? <Categories menu={menu} filters={view.filters} onChange={onFilters} />
+        : <Nutrition items={menu.items} filters={view.filters} matching={matching} onChange={onFilters} />}
+    </MenuSheet>
+  );
+}
+
+function RefineAll({ menu, view, matching, action, disabled, showCategories, onFilters, onSort, onReset, onClose }: {
+  menu: RestaurantMenu;
+  view: RestaurantMenuView;
+  matching: number;
+  action: string;
+  disabled: boolean;
+  showCategories: boolean;
   onFilters: (filters: Filters) => void;
   onSort: (sort: SortOption) => void;
   onReset: () => void;

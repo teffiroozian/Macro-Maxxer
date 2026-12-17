@@ -1,11 +1,16 @@
 "use client";
 
-import { Bookmark, CircleUserRound, Home, Search } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Store } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, useRef, type ReactNode } from "react";
+// Registers the edge swipe-back handler on every screen.
+import "@/lib/native/pageTransition";
+import { restoreScroll } from "@/lib/native/scrollMemory";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
+import { requestSavedTab } from "@/lib/native/savedTabRequest";
+import { requestSearchReset } from "@/lib/native/searchReset";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
@@ -24,20 +29,6 @@ let openedFrom: NativeDestination | null = null;
 // Where each tab was left (page and scroll), like an iOS tab bar: coming back
 // to a tab returns there, and tapping the tab you are on goes to its top page.
 const leftAt: Partial<Record<NativeDestination, { url: string; y: number }>> = {};
-
-function restoreScroll(url: string, y: number) {
-  const started = Date.now();
-  const tick = () => {
-    if (`${window.location.pathname}${window.location.search}` === url) {
-      window.scrollTo({ top: y, behavior: "instant" });
-      // Once more after the page has drawn its content.
-      window.setTimeout(() => window.scrollTo({ top: y, behavior: "instant" }), 120);
-      return;
-    }
-    if (Date.now() - started < 1500) window.setTimeout(tick, 16);
-  };
-  tick();
-}
 
 function NativeTab({ label, active, onClick, children }: {
   label: string;
@@ -82,6 +73,7 @@ export default function NativeBottomNav() {
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
+      if (href === "/saved") window.dispatchEvent(new Event("native-nav-reselect-saved"));
       return;
     }
     const here = `${window.location.pathname}${window.location.search}`;
@@ -89,6 +81,8 @@ export default function NativeBottomNav() {
     // Tapping the tab you're already in (from a page inside it) goes to its top page.
     const back = tab !== destination ? leftAt[tab] : undefined;
     if (tab === destination) delete leftAt[tab];
+    if (tab === destination && tab === "saved") requestSavedTab("meals");
+    if (tab === destination && tab === "search") requestSearchReset();
     if (back && back.url !== href) {
       guardNavigation(() => { openedFrom = tab; router.replace(back.url, { scroll: false }); restoreScroll(back.url, back.y); });
       return;
@@ -119,8 +113,8 @@ export default function NativeBottomNav() {
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/", "home")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search", "search")}>
-          <Search size={21} strokeWidth={2} aria-hidden="true" />
+        <NativeTab label="Menus" active={destination === "search"} onClick={() => navigate("/search", "search")}>
+          <Store size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved", "saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />

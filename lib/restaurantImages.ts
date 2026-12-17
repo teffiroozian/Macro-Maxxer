@@ -58,14 +58,18 @@ export function withRestaurantLogo<T extends RestaurantIndexEntry>(entry: T, ass
   return asset ? { ...entry, logo: asset.path } : entry;
 }
 
+const isRemoteImage = (src?: string) => typeof src === "string" && /^https?:\/\//.test(src);
+
 // An image-only overlay: never reconstruct menus or touch ordering/nutrition.
 export function withRestaurantImages(menu: RestaurantMenu, restaurant: string, assets = getRestaurantImageAssets()): RestaurantMenu {
   const image = (role: ImageRole, id: string, original?: string) => findRestaurantImage(restaurant, role, id, assets)?.path ?? original;
   if (!assets.some(asset => asset.restaurant === restaurant)) return menu;
   return { ...menu,
     items: menu.items.map(item => ({ ...item, image: image("product", item.id, item.image)!,
+      // A size without its own approved photo uses the item's approved one, never the restaurant's
+      // own photo (McDonald's 4 piece Strips carried a "Protein 31g" marketing badge, Tef 2026-12-16).
       ...(item.variants ? { variants: item.variants.map(variant => ({ ...variant, image: image("variant", `${item.id}/${variant.id}`,
-        variant.id === item.defaultVariantId && !isUsableImageSource(variant.image)
+        (variant.id === item.defaultVariantId && !isUsableImageSource(variant.image)) || isRemoteImage(variant.image)
           ? image("product", item.id, variant.image) : variant.image) })) } : {}),
     })),
     ...(menu.ingredients ? { ingredients: menu.ingredients.map(ingredient => ({ ...ingredient,

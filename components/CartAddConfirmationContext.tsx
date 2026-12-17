@@ -4,6 +4,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import { useCart } from "@/stores/cartStore";
 import { trackAddToCart } from "@/lib/analytics";
 import { getCartItemAddToCartAnalytics } from "@/lib/cart/itemAccessors";
+import { formatCartItemName } from "@/lib/cart/displayLabels";
 import type { CartItem } from "@/types/cart";
 
 type OnAdded = (result: { replaced: boolean }) => void;
@@ -13,11 +14,18 @@ type PendingConflict = {
   onAdded?: OnAdded;
 };
 
+// A saved meal or past order whose items are all in the order already.
+type PendingRepeat = PendingConflict & { name: string };
+
 type CartAddConfirmationContextValue = {
   pendingConflict: PendingConflict | null;
+  pendingRepeat: PendingRepeat | null;
+  confirmRepeat: () => void;
   requestAddItem: (item: CartItem, onAdded?: OnAdded) => void;
   // Adds a whole meal behind one confirmation.
-  requestAddItems: (items: CartItem[], onAdded?: OnAdded) => void;
+  // meal: the name of a saved meal or past order being added whole. If the order already holds
+  // all of it, the add waits for a yes, so a second tap does not double it (Tef, 2026-12-15).
+  requestAddItems: (items: CartItem[], onAdded?: OnAdded, meal?: string) => void;
   confirmAddAnyway: () => void;
   confirmReplaceCart: () => void;
   cancelPendingAdd: () => void;
@@ -34,6 +42,7 @@ const CartAddConfirmationContext = createContext<CartAddConfirmationContextValue
 export function CartAddConfirmationProvider({ children }: { children: ReactNode }) {
   const { items, addItem, clearCart } = useCart();
   const [pendingConflict, setPendingConflict] = useState<PendingConflict | null>(null);
+  const [pendingRepeat, setPendingRepeat] = useState<PendingRepeat | null>(null);
 
   // Every successful add that reaches the cart store funnels through here,
   // so this is the single place the add_to_cart GA4 event fires — one event
@@ -45,7 +54,14 @@ export function CartAddConfirmationProvider({ children }: { children: ReactNode 
     trackAddToCart(getCartItemAddToCartAnalytics(item, item.quantity));
   };
 
-  const requestAddItems = (added: CartItem[], onAdded?: OnAdded) => {
+  const same = (a: CartItem, b: CartItem) => a.restaurantId === b.restaurantId && a.itemId === b.itemId && formatCartItemName(a) === formatCartItemName(b);
+  const holds = (item: CartItem) => items.filter((entry) => same(entry, item)).reduce((sum, entry) => sum + entry.quantity, 0) >= item.quantity;
+
+  const requestAddItems = (added: CartItem[], onAdded?: OnAdded, meal?: string) => {
+    if (meal && added.length > 0 && added.every(holds)) {
+      setPendingRepeat({ name: meal, items: added, onAdded });
+      return;
+    }
     // Compare against every restaurant already represented in the cart
     // (not just the first item) so an already-mixed cart from a prior "Add
     // Anyway" only reconfirms when the new item is from a restaurant that
@@ -65,6 +81,14 @@ export function CartAddConfirmationProvider({ children }: { children: ReactNode 
 
   const cancelPendingAdd = () => {
     setPendingConflict(null);
+    setPendingRepeat(null);
+  };
+
+  const confirmRepeat = () => {
+    if (!pendingRepeat) return;
+    pendingRepeat.items.forEach(addItemAndTrack);
+    pendingRepeat.onAdded?.({ replaced: false });
+    setPendingRepeat(null);
   };
 
   const confirmAddAnyway = () => {
@@ -84,7 +108,7 @@ export function CartAddConfirmationProvider({ children }: { children: ReactNode 
 
   return (
     <CartAddConfirmationContext.Provider
-      value={{ pendingConflict, requestAddItem, requestAddItems, confirmAddAnyway, confirmReplaceCart, cancelPendingAdd }}
+      value={{ pendingConflict, pendingRepeat, confirmRepeat, requestAddItem, requestAddItems, confirmAddAnyway, confirmReplaceCart, cancelPendingAdd }}
     >
       {children}
     </CartAddConfirmationContext.Provider>

@@ -1,17 +1,20 @@
 "use client";
+import { takePendingItem } from "@/lib/native/pendingItem";
 import { brandCoverColor } from "@/lib/native/brandColors";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
 import ExploreCategoryPage from "@/components/native/restaurant/ExploreCategoryPage";
 import NativeRestaurantCover from "@/components/native/restaurant/NativeRestaurantCover";
 import RestaurantFeaturedPicks from "@/components/native/restaurant/RestaurantFeaturedPicks";
-import RestaurantShortcuts, { type YoursTab } from "@/components/native/restaurant/RestaurantShortcuts";
+import RestaurantTabs, { type RestaurantTab, type YoursTab } from "@/components/native/restaurant/RestaurantShortcuts";
 import RestaurantTopBar from "@/components/native/restaurant/RestaurantTopBar";
-import RestaurantYoursSheet from "@/components/native/restaurant/RestaurantYoursSheet";
+import RestaurantYoursPage, { YoursList } from "@/components/native/restaurant/RestaurantYoursPage";
+import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import MenuItemCard from "@/components/native/restaurant/menu/MenuItemCard";
 import { useRestaurantScroll } from "@/components/native/restaurant/useRestaurantScroll";
 import { getEntreeBaseSummary } from "@/components/restaurant-view/chipotle/entreeBaseSummary";
@@ -75,6 +78,10 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
+  const yoursParam = params.get("yours");
+  const yours: YoursTab | null = yoursParam === "meals" || yoursParam === "orders" ? yoursParam : null;
+  const yoursOrder = useYoursPageOrder();
+  const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
   const buildParam = params.get("build");
   const menuParam = params.get("menu");
   const entree = isBuildEntree(buildParam) && config?.entreeOptions?.[buildParam] ? buildParam : null;
@@ -134,22 +141,22 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   }), [groupItems, config]);
 
 
-  const [yours, setYours] = useState<YoursTab | null>(null);
-  const [searching, setSearching] = useState(false);
-  const [query, setQuery] = useState("");
+  // Opened from a search result: the menu starts on that search.
+  const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
+  const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
+  useEffect(() => clearPendingMenuSearch(), []);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const listTop = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const searchButton = useRef<HTMLButtonElement>(null);
   const { compact } = useRestaurantScroll(bar, listTop);
-  const closeYours = useCallback(() => setYours(null), []);
 
   // Each screen starts at its top.
   const screen = entree ?? group ?? "bases";
   useEffect(() => {
     // Including the way back: leaving a build lands at the top of the page.
-    window.scrollTo({ top: 0, behavior: "instant" });
+    if (!document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" });
   }, [screen]);
 
   const open = (key: "build" | "menu", value: string) => slideForward(() => router.push(`${pathname}?${key}=${value}`, { scroll: false }));
@@ -162,8 +169,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const confirmAdded = () => dismissLastAddedPreview();
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    closeYours();
-    requestAddItems(added, confirmAdded);
+    requestAddItems(added, confirmAdded, label);
   };
   const addBuild = (added: CartItem, done: () => void) => {
     requestAddItems([added], () => {
@@ -185,6 +191,14 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     const { item, variant } = source(row);
     void openPreview(id, item, variant?.id);
   };
+  // A saved meal or recent order opened here waits in the island; leaving the restaurant drops it.
+  // Arriving from Continue browsing with an item tapped: open it over the menu (after the page slide).
+  useEffect(() => {
+    const waiting = takePendingItem(id);
+    if (!waiting) return;
+    const timer = window.setTimeout(() => void openPreview(id, waiting.item, waiting.variantId), 420);
+    return () => window.clearTimeout(timer);
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   const addOne = (row: MenuItem) => {
     const match = inCart(row);
     if (match) {
@@ -223,6 +237,19 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const listProps = { inCart, onOpen: openItem, onAdd: addOne, onRemove: (match: CartItem) => updateQuantity(match.id, match.quantity - 1) };
 
 
+  // Saved / Recents at this restaurant: a page of its own (Round 8 R1, Tef 2026-12-15).
+  if (yours) {
+    return (
+      <>
+        <RestaurantYoursPage name={name} logo={logo} meals={meals} orders={orders} tab={yours}
+          inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll}
+          onTab={(tab) => router.replace(`${pathname}?yours=${tab}`, { scroll: false })}
+          onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }} />
+        <NativeOrderBar restaurantId={id} />
+      </>
+    );
+  }
+
   if (entree) {
     return (
       <ChipotleBuild
@@ -251,7 +278,7 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
           onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        <NativeOrderBar />
+        <NativeOrderBar restaurantId={id} />
       </>
     );
   }
@@ -281,18 +308,21 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
         ) : (
           <>
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
-            <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
-            <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
-              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
-              <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
-              <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
-            </div>
+            <RestaurantTabs meals={meals} orders={orders} value={pageTab} onChange={setPageTab} />
+            {pageTab === "menu" ? (
+              <div className="flex flex-col gap-3.5 pb-4 pt-3.5">
+                <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
+                <div ref={listTop} aria-hidden="true" className="-mt-3.5" />
+                <ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />
+              </div>
+            ) : (
+              <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />
+            )}
           </>
         )}
       </main>
-      {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
       {/* The order so far, on the page and the menus; a build has its own card instead. */}
-      {searching ? null : <NativeOrderBar />}
+      {searching ? null : <NativeOrderBar restaurantId={id} />}
     </>
   );
 }

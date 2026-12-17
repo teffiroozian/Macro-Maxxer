@@ -1,5 +1,6 @@
 "use client";
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
+import { useNoScrollBehind, useRubberBand } from "@/hooks/useRubberBand";
 import { ChevronDown, ChevronUp, type LucideIcon } from "lucide-react";
 
 // One sort control for every list in the app: menu sections, sides, drinks,
@@ -7,12 +8,18 @@ import { ChevronDown, ChevronUp, type LucideIcon } from "lucide-react";
 // of icon rows with radio marks.
 export type SortChoice<V extends string> = { value: V; label: string; Icon: LucideIcon };
 
-export function NativeSortRow<V extends string>({ title, value, options, onChange, label, className = "", onMenuChange }: {
+export function NativeSortRow<V extends string>({ title, value, options, onChange, label, className = "", onMenuChange, menuAlign = "left" }: {
   title: string; value: V; options: SortChoice<V>[]; onChange: (value: V) => void;
   // Shown on the trigger when the value isn't one of the options (the menu's "Custom").
   label?: string; className?: string; onMenuChange?: (open: boolean) => void;
+  // "right": the row sits at the right edge (beside a section title), so the menu opens leftwards.
+  menuAlign?: "left" | "right";
 }) {
   const [menu, setMenu] = useState(false);
+  const list = useRef<HTMLDivElement>(null);
+  const behind = useRef<HTMLDivElement>(null);
+  useRubberBand(list, menu);
+  useNoScrollBehind(behind, menu);
   const toggle = (next: boolean) => { setMenu(next); onMenuChange?.(next); };
   const current = label ?? options.find((o) => o.value === value)?.label;
   return (
@@ -24,8 +31,8 @@ export function NativeSortRow<V extends string>({ title, value, options, onChang
       </button>
       {menu ? (
         <>
-          <div aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => toggle(false)} />
-          <div role="radiogroup" aria-label={`Sort ${title}`} className="native-menu-pop absolute left-6 top-full z-10 -mt-1 w-[232px] rounded-[18px] bg-white px-3 py-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
+          <div ref={behind} aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => toggle(false)} />
+          <div ref={list} role="radiogroup" aria-label={`Sort ${title}`} className={`native-menu-pop absolute ${menuAlign === "right" ? "native-menu-pop-right right-0" : "left-6"} top-full z-10 -mt-1 w-[232px] rounded-[18px] bg-white px-3 py-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card`}>
             {options.map(({ value: option, label: optionLabel, Icon }) => {
               const on = option === value;
               return (

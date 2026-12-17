@@ -1,4 +1,5 @@
 "use client";
+import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Droplet, Drumstick, Flame, Leaf, Wheat, X, Zap } from "lucide-react";
 import { NativeSectionSort, type SortChoice } from "@/components/native/NativeSectionSort";
@@ -11,7 +12,7 @@ import { resolveCardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
-import { matchSize, recipeSizes } from "@/lib/native/linkedSizes";
+import { cardChoices, matchSize } from "@/lib/native/linkedSizes";
 import {
   clearNutrition, countActive, createRestaurantMenu, defaultView, filterChips, groupRows, hasCategories, isNarrowed, menuRows,
   reconcile, rowKey, rowTitle, smartSectionSort, type MenuGroup, type RestaurantMenuView,
@@ -78,10 +79,11 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
   // With each size listed as its own row, there's no size bar.
   const sizesSplit = Boolean(view.filters.showServingSizeVariants || view.filters.separateSizesInProteinScore);
 
-  // Sizes on the cards. Linked (the default), a size picked on one card moves
-  // every other card in its section to the matching size.
+  // Sizes on the cards. Each card keeps its own size; with "Link sizes" on, a size picked on one
+  // card moves every other card in its section to the matching size. Off by default: matches
+  // across different items (4 piece Strips vs 4 piece McNuggets) can look random (Tef, 2026-12-16).
   const [sizes, setSizes] = useState<Record<string, string>>({});
-  const [unlinked, setUnlinked] = useState<Record<string, boolean>>({});
+  const [linked, setLinked] = useState<Record<string, boolean>>({});
   const [lastPicked, setLastPicked] = useState<Record<string, string>>({});
   // Menu rows are one size of an item; the size bar offers all of the item's sizes.
   const fullById = useMemo(() => new Map(items.map((item) => [item.id ?? item.name, item])), [items]);
@@ -89,7 +91,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
     if (sizesSplit) return undefined;
     const full = fullById.get(row.id ?? row.name);
     const variantId = row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId ?? full?.defaultVariantId;
-    const variants = full ? recipeSizes(full, variantId) : [];
+    const variants = full ? cardChoices(full, variantId) : [];
     return full && variants.length ? { ...full, variants, defaultVariantId: variantId } : undefined;
   };
   const sizeOf = (row: MenuItem) => sizes[rowKey(row)] ?? sizable(row)?.defaultVariantId;
@@ -105,13 +107,13 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
     return next;
   };
   const pickSize = (group: MenuGroup, row: MenuItem, id: string) => {
-    setSizes((current) => (unlinked[group.id] ? { ...current, [rowKey(row)]: id } : synced(group.rows, row, id, current)));
+    setSizes((current) => (!linked[group.id] ? { ...current, [rowKey(row)]: id } : synced(group.rows, row, id, current)));
     setLastPicked((current) => ({ ...current, [group.id]: rowKey(row) }));
   };
   // Linking again lines the section up with the card picked last.
   const toggleLinked = (group: MenuGroup) => {
-    const linking = Boolean(unlinked[group.id]);
-    setUnlinked((current) => ({ ...current, [group.id]: !linking }));
+    const linking = !linked[group.id];
+    setLinked((current) => ({ ...current, [group.id]: linking }));
     if (!linking) return;
     const from = group.rows.find((row) => rowKey(row) === lastPicked[group.id]) ?? group.rows.find((row) => sizable(row));
     const id = from ? sizeOf(from) : undefined;
@@ -125,7 +127,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
     return () => cancelAnimationFrame(frame);
   }, []);
   const changeLayout = (next: MenuLayout) => {
-    setLayout(next);
+    keepScrollPlace(() => setLayout(next));
     try { localStorage.setItem(LAYOUT_KEY, next === "grid" ? "grid" : "rows"); } catch { /* storage unavailable */ }
   };
 
@@ -197,7 +199,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
 
       {groups.map((group) => {
         const sizedCount = group.rows.filter((row) => sizable(row)).length;
-        const linkSwitch = sizedCount > 1 ? <SizesLinked on={!unlinked[group.id]} onToggle={() => toggleLinked(group)} /> : undefined;
+        const linkSwitch = sizedCount > 1 ? <SizesLinked on={Boolean(linked[group.id])} onToggle={() => toggleLinked(group)} /> : undefined;
         return (
         <div key={group.id} data-menu-group={anchored ? group.id : undefined} className="px-[18px] pb-3.5">
           {group.title && groups.length > 1 ? (
@@ -206,7 +208,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
                 value={group.sort} options={SECTION_SORTS.filter((option) => option.value !== "highest-fiber" || menu.hasFiber)} label={sortLabel(group.sort)}
                 onChange={(value) => saveOverrides({ ...overrides, [group.id]: value })}
                 // Green when this section ranks differently from the menu.
-                highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" rowTrailing={linkSwitch} />
+                highlighted={group.sort !== view.sort} headingClassName="h-11 px-0.5 text-lg font-bold" rowClassName="px-0.5" trailing={linkSwitch} />
             ) : (
               <div className="flex h-11 items-center justify-between gap-3 px-0.5">
                 <h3 className="flex items-center gap-2 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{group.rows.length}</span></h3>
@@ -224,7 +226,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
               const sized = variant ? { ...row, defaultVariantId: variant.id, variants: [variant] } : row;
               const match = inCart(sized);
               return (
-                <li key={rowKey(row)} className="min-w-0">
+                <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                   <MenuItemCard
                     item={full ?? row} title={title} sizeId={sizeId} onSize={full ? (id) => pickSize(group, row, id) : undefined} rank={!isDefaultOrderSort(group.sort) ? index + 1 : undefined} mode={anchored ? resolveCardDisplayMode(isDefaultOrderSort(group.sort) ? undefined : getRankState(group.sort).metric, view.filters.cardDisplayOverride) : mode} layout={layout} quantity={match?.quantity ?? 0}
                     onOpen={() => onOpen(sized)} onAdd={() => onAdd(sized, title)} onRemove={() => { if (match) onRemove(match); }}
@@ -250,12 +252,12 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
   );
 }
 
-// "Sizes linked" and a small switch, at the right of a section's title.
+// "Link sizes" and a small switch, at the right of a section's title.
 function SizesLinked({ on, onToggle }: { on: boolean; onToggle: () => void }) {
   return (
     <button type="button" role="switch" aria-checked={on} onClick={onToggle}
       className="flex min-h-8 shrink-0 cursor-pointer items-center gap-[7px] text-[12.5px] font-semibold text-slate-500 focus-ring dark:text-slate-400">
-      Sizes linked
+      Link sizes
       <span aria-hidden="true" className={`relative h-[18px] w-[30px] shrink-0 rounded-full transition-colors duration-200 motion-reduce:transition-none ${on ? "bg-accent-strong" : "bg-slate-300 dark:bg-control"}`}>
         <span className={`absolute top-0.5 size-3.5 rounded-full bg-white shadow-[0_1px_2px_rgba(15,23,42,0.25)] transition-[left] duration-200 motion-reduce:transition-none dark:bg-surface-card ${on ? "left-[14px]" : "left-0.5"}`} />
       </span>

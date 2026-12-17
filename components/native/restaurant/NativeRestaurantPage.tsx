@@ -1,9 +1,13 @@
 "use client";
+import { cardChoices } from "@/lib/native/linkedSizes";
+import { takePendingItem } from "@/lib/native/pendingItem";
+import { keepScrollPlace } from "@/lib/native/keepScrollPlace";
 import { brandCoverColor } from "@/lib/native/brandColors";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
-import { X } from "lucide-react";
+import { ChevronRight, X } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
@@ -18,7 +22,7 @@ import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  applyGoal, clearNutrition, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
+  applyGoal, bareTitle, clearNutrition, countSizeLabel, rowSizeLabel, splitsCounts, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
   hasCategories, isNarrowed, menuRows, reconcile, rowKey, rowTitle, searchRows, type GoalId, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
@@ -27,7 +31,8 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
 import type { RestaurantData } from "@/types/restaurant";
-import MenuControlsBar, { MenuModeToggle } from "./menu/MenuControlsBar";
+import { MenuModeToggle } from "./menu/MenuControlsBar";
+import FullMenuBar from "./menu/FullMenuBar";
 import type { MenuLayout } from "./menu/MenuDisplaySheet";
 import MenuItemCard from "./menu/MenuItemCard";
 import MenuRefineSheet from "./menu/MenuRefineSheet";
@@ -36,9 +41,10 @@ import ExploreCategoryPage from "./ExploreCategoryPage";
 import NativeRestaurantCover from "./NativeRestaurantCover";
 import RestaurantFeaturedPicks from "./RestaurantFeaturedPicks";
 import RestaurantCategories from "./RestaurantCategories";
-import RestaurantShortcuts, { type YoursTab } from "./RestaurantShortcuts";
+import RestaurantTabs, { type RestaurantTab, type YoursTab } from "./RestaurantShortcuts";
 import RestaurantTopBar from "./RestaurantTopBar";
-import RestaurantYoursSheet from "./RestaurantYoursSheet";
+import RestaurantYoursPage, { YoursList } from "./RestaurantYoursPage";
+import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import { useRestaurantScroll } from "./useRestaurantScroll";
 import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
@@ -66,9 +72,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const { openPreview } = useGlobalItemPreview();
   const router = useRouter();
   const pathname = usePathname();
-  const exploring = useSearchParams().get("explore");
+  const params = useSearchParams();
+  const exploring = params.get("explore");
+  const yoursParam = params.get("yours");
+  const yours: YoursTab | null = yoursParam === "meals" || yoursParam === "orders" ? yoursParam : null;
+  const yoursOrder = useYoursPageOrder();
+  const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
   // Leaving an Explore page lands at the top of the restaurant page.
-  useLayoutEffect(() => { if (!exploring) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring]);
+  useLayoutEffect(() => { if (!exploring && !yours && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring, yours]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();
@@ -95,10 +106,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const view = views[showing] ?? defaultView(menu);
   const setViewState = (next: RestaurantMenuView) => setViews((current) => ({ ...current, [showing]: next }));
   const [layout, setLayout] = useState<MenuLayout>("list");
-  const [sheet, setSheet] = useState<"refine" | null>(null);
-  const [yours, setYours] = useState<YoursTab | null>(null);
-  const [searching, setSearching] = useState(false);
-  const [query, setQuery] = useState("");
+  const [sheet, setSheet] = useState<"refine" | "categories" | "nutrition" | null>(null);
+  // Opened from a search result: the menu starts on that search.
+  const [searching, setSearching] = useState(() => Boolean(peekPendingMenuSearch(id)));
+  const [query, setQuery] = useState(() => peekPendingMenuSearch(id));
+  // Arrived from the main search with its words applied: Cancel goes back to that search, and
+  // "Full menu" stays here with the search closed (Tef, 2026-12-16).
+  const [fromSearch, setFromSearch] = useState(() => Boolean(peekPendingMenuSearch(id)));
+  useEffect(() => clearPendingMenuSearch(), []);
   const returnTo = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   const menuTop = useRef<HTMLDivElement>(null);
@@ -106,7 +121,6 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const searchButton = useRef<HTMLButtonElement>(null);
   const { compact, pinned } = useRestaurantScroll(bar, menuTop);
   const closeSheet = useCallback(() => setSheet(null), []);
-  const closeYours = useCallback(() => setYours(null), []);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -115,7 +129,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     return () => cancelAnimationFrame(frame);
   }, []);
   const changeLayout = (next: MenuLayout) => {
-    setLayout(next);
+    keepScrollPlace(() => setLayout(next));
     try { localStorage.setItem(LAYOUT_KEY, next === "grid" ? "grid" : "rows"); } catch { /* storage unavailable */ }
   };
 
@@ -147,7 +161,9 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     toMenu();
   };
 
-  const result = useMemo(() => menuRows(menu, view), [menu, view]);
+  // Ranked by an amount, the Full menu lists each piece count on its own card (Tef, 2026-12-15).
+  const result = useMemo(() => menuRows(menu, view, { splitCounts: true }), [menu, view]);
+  const splitting = splitsCounts(view);
   const text = query.trim();
   const found = useMemo(() => (searching && text ? searchRows(menu, text) : null), [menu, searching, text]);
   const everything = useMemo(() => {
@@ -174,6 +190,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     const variant = item.variants?.find((v) => v.id === (row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
     return { item, variant };
   };
+  // Sizes picked on Full menu cards, by card.
+  const [picked, setPicked] = useState<Record<string, string>>({});
+  const sizable = (row: MenuItem): MenuItem | undefined => {
+    const full = byId.get(row.id ?? row.name);
+    const variantId = row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId ?? full?.defaultVariantId;
+    const variants = full ? cardChoices(full, variantId) : [];
+    return full && variants.length ? { ...full, variants, defaultVariantId: variantId } : undefined;
+  };
   const inCart = (row: MenuItem) => {
     const { item, variant } = source(row);
     return getMatchingItem({ restaurantId: id, itemId: item.id ?? item.name, variantId: variant?.id });
@@ -182,6 +206,14 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     const { item, variant } = source(row);
     void openPreview(id, item, variant?.id);
   };
+  // A saved meal or recent order opened here waits in the island; leaving the restaurant drops it.
+  // Arriving from Continue browsing with an item tapped: open it over the menu (after the page slide).
+  useEffect(() => {
+    const waiting = takePendingItem(id);
+    if (!waiting) return;
+    const timer = window.setTimeout(() => void openPreview(id, waiting.item, waiting.variantId), 420);
+    return () => window.clearTimeout(timer);
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   const addOne = (row: MenuItem) => {
     const match = inCart(row);
     if (match) {
@@ -206,8 +238,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   };
   const addAll = (label: string, list: CartItem[]) => {
     const added = copyItems(list);
-    closeYours();
-    requestAddItems(added, confirmAdded);
+    requestAddItems(added, confirmAdded, label);
   };
 
   // iOS only opens the keyboard when focus lands inside the tap itself.
@@ -217,7 +248,13 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     window.scrollTo({ top: 0, behavior: "instant" });
     input.current?.focus({ preventScroll: true });
   };
+  const showMenu = () => {
+    setFromSearch(false);
+    flushSync(() => { setSearching(false); setQuery(""); });
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
   const closeSearch = () => {
+    if (fromSearch) { input.current?.blur(); router.back(); return; }
     flushSync(() => { setSearching(false); setQuery(""); });
     window.scrollTo({ top: returnTo.current, behavior: "instant" });
     searchButton.current?.focus({ preventScroll: true });
@@ -230,6 +267,19 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
     () => categories.map((category) => ({ id: category.id, label: category.label, items: productMenu.items.filter((item) => getPrimaryMenuCategory(item) === category.id) })),
     [categories, productMenu],
   );
+  // Saved / Recents at this restaurant: a page of its own (Round 8 R1, Tef 2026-12-15).
+  if (yours) {
+    return (
+      <>
+        <RestaurantYoursPage name={name} logo={logo} meals={meals} orders={orders} tab={yours}
+          inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll}
+          onTab={(tab) => router.replace(`${pathname}?yours=${tab}`, { scroll: false })}
+          onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }} />
+        <NativeOrderBar restaurantId={id} />
+      </>
+    );
+  }
+
   if (exploring && exploreSections.some((section) => section.id === exploring)) {
     return (
       <>
@@ -239,7 +289,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
           onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }}
           inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
         />
-        <NativeOrderBar />
+        <NativeOrderBar restaurantId={id} />
       </>
     );
   }
@@ -255,16 +305,20 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
         {searching ? <div aria-hidden="true" className="h-[calc(var(--safe-area-top)+52px)]" /> : (
           <>
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
-            <RestaurantShortcuts meals={meals} orders={orders} onOpen={setYours} />
-            <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
-              <RestaurantFeaturedPicks picks={picks} onOpen={openItem} />
-              {builderSection}
-              <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
-            </div>
+            <RestaurantTabs meals={meals} orders={orders} value={pageTab} onChange={setPageTab} />
+            {pageTab === "menu" ? (
+              <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
+                <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
+                {builderSection}
+                <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
+              </div>
+            ) : (
+              <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />
+            )}
           </>
         )}
 
-        <section aria-label={searching ? `Search ${name}` : "Full menu"} className={`min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)] ${searching ? "" : "mx-1.5 mb-4 rounded-[28px] bg-white pb-2 pt-7 dark:bg-surface-card"}`} onTouchMove={() => input.current?.blur()}>
+        {searching || pageTab === "menu" ? <section aria-label={searching ? `Search ${name}` : "Full menu"} className={`min-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-52px)] ${searching ? "" : "mx-1.5 mb-4 rounded-[28px] bg-white pb-2 pt-7 dark:bg-surface-card"}`} onTouchMove={() => input.current?.blur()}>
           {searching ? null : (
             <>
               <div className="flex items-center gap-2 pb-1 pl-[18px] pr-3">
@@ -273,13 +327,18 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               </div>
               <div ref={menuTop} aria-hidden="true" />
               <div className={`sticky top-[calc(var(--safe-area-top)+52px)] z-[calc(var(--z-sticky)-1)] bg-white dark:bg-surface-card ${pinned ? "shadow-[0_1px_0_#e2e8f0] dark:shadow-[0_1px_0_var(--border-divider)]" : ""}`}>
-                <MenuControlsBar count={result.rows.length} total={filterCount ? result.pool : undefined} noun={showing === "ingredients" ? "ingredients" : "items"} sort={view.sort} activeCount={filterCount} layout={layout} onLayout={changeLayout} onRefine={() => setSheet("refine")} />
+                <FullMenuBar count={result.rows.length} total={filterCount ? result.pool : undefined} noun={showing === "ingredients" ? "ingredients" : "items"} sort={view.sort} hasFiber={menu.hasFiber} nutritionCount={filterCount} layout={layout} onSort={setSort} onLayout={changeLayout} onCategories={() => setSheet("categories")} onNutrition={() => setSheet("nutrition")} />
               </div>
             </>
           )}
 
           {searching ? (
-            text ? <p role="status" className="flex min-h-11 items-center px-5 text-[15px] text-slate-600 dark:text-slate-300"><span><b className="font-bold text-slate-900 dark:text-slate-50">{rows.length}</b> {rows.length === 1 ? "item" : "items"} for “{text}”</span></p> : null
+            text ? (
+              <div className="flex min-h-11 items-center justify-between gap-3 px-5">
+                <p role="status" className="min-w-0 truncate text-[15px] text-slate-600 dark:text-slate-300"><b className="font-bold text-slate-900 dark:text-slate-50">{rows.length}</b> {rows.length === 1 ? "item" : "items"} for “{text}”</p>
+                {fromSearch ? <button type="button" onClick={showMenu} className="flex h-11 shrink-0 cursor-pointer items-center gap-0.5 text-[15px] font-semibold text-accent-strong focus-ring">Full menu<ChevronRight size={16} strokeWidth={2.6} aria-hidden="true" /></button> : null}
+              </div>
+            ) : null
           ) : (
             view.goal || chips.length || narrowed ? (
               <div className="flex items-start gap-3 px-[18px] pb-3 pt-1">
@@ -297,13 +356,23 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               {group.title ? <h3 className="flex h-11 items-center gap-2 px-0.5 text-lg font-bold">{group.title}<span className="text-[15px] font-normal text-slate-500 dark:text-slate-400">{group.rows.length}</span></h3> : null}
               <ul className={layout === "list" ? "flex flex-col gap-2.5" : "grid grid-cols-2 gap-2.5"}>
                 {group.rows.map((row, index) => {
-                  const title = rowTitle(row, variantsShown);
-                  const match = inCart(row);
+                  // Split counts and search results carry their size as a small grey label (L2).
+                  // One card per item (Protein Score, menu order, search): its size pill opens the size menu
+                  // (M2). The card keeps its place whatever size is picked, since the ranking goes by the size
+                  // it ranked with; a picked size only changes the numbers shown (Tef, 2026-12-16).
+                  const full = (splitting && !searching) || variantsShown ? undefined : sizable(row);
+                  const sizeLabel = full ? undefined : searching ? rowSizeLabel(row, byId.get(row.id ?? row.name)) : splitting ? countSizeLabel(row) : undefined;
+                  const title = sizeLabel || full ? bareTitle(row) : rowTitle(row, variantsShown);
+                  const sizeId = full ? picked[rowKey(row)] ?? full.defaultVariantId : undefined;
+                  const variant = full && sizeId !== full.defaultVariantId ? full.variants?.find((v) => v.id === sizeId) : undefined;
+                  const sized = variant ? { ...row, defaultVariantId: variant.id, variants: [variant] } : row;
+                  const match = inCart(sized);
                   return (
-                    <li key={rowKey(row)} className="min-w-0">
+                    <li key={rowKey(row)} className={layout === "list" ? "min-w-0" : "flex min-w-0"}>
                       <MenuItemCard
-                        item={row} title={title} rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
-                        onOpen={() => openItem(row)} onAdd={() => addOne(row)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
+                        item={full ?? row} title={title} sizeLabel={sizeLabel} sizeId={sizeId} onSize={full ? (id) => setPicked((now) => ({ ...now, [rowKey(row)]: id })) : undefined} sizeStyle="menu"
+                        rank={ranked ? index + 1 : undefined} mode={mode} layout={layout} query={searching ? text : undefined} quantity={match?.quantity ?? 0}
+                        onOpen={() => openItem(sized)} onAdd={() => addOne(sized)} onRemove={() => { if (match) updateQuantity(match.id, match.quantity - 1); }}
                       />
                     </li>
                   );
@@ -325,13 +394,12 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               <button type="button" onClick={() => (hasCategories(view.filters) ? setFilters(clearNutrition(view.filters)) : reset())} className="mt-2 h-11 cursor-pointer px-3 text-base font-semibold text-accent-strong focus-ring">{hasCategories(view.filters) ? "Reset filters" : `Show ${menu.main.label}`}</button>
             </div>
           )}
-        </section>
+        </section> : null}
       </main>
 
-      {sheet === "refine" ? <MenuRefineSheet menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
-      {yours ? <RestaurantYoursSheet name={name} meals={meals} orders={orders} initial={yours} onAdd={addAll} onClose={closeYours} /> : null}
+      {sheet ? <MenuRefineSheet only={sheet === "refine" ? undefined : sheet} menu={menu} view={view} matching={result.rows.length} action={action} disabled={!result.rows.length} onFilters={setFilters} onSort={setSort} onReset={reset} onClose={closeSheet} /> : null}
       {/* Searching is about finding an item; the order bar comes back after. */}
-      {searching ? null : <NativeOrderBar />}
+      {searching ? null : <NativeOrderBar restaurantId={id} />}
     </>
   );
 }

@@ -1,4 +1,5 @@
 "use client";
+import { withoutAdded } from "@/lib/cart/sameItem";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
@@ -42,7 +43,7 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
   useLayoutEffect(() => { if (!buildingId) window.scrollTo({ top: 0, behavior: "instant" }); }, [buildingId]);
 
   const { requestAddItems } = useCartAddConfirmation();
-  const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
+  const { items: cartItems, addItem, changeItems, dismissLastAddedPreview } = useCart();
   const [notice, setNotice] = useState<SavedNotice | null>(null);
   const noticeId = useRef(0);
 
@@ -66,7 +67,7 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
       dismissLastAddedPreview();
       noticeId.current += 1;
       setNotice({ id: noticeId.current, text: `${added.name} added to order`, undo: () => {
-        removeItem(added.id);
+        changeItems((current) => withoutAdded(current, [added]));
         if (replaced) before.forEach(addItem);
         dismissLastAddedPreview();
       } });

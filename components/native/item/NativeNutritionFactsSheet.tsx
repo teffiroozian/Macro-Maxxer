@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { DAILY_VALUES, percentDV } from "./nativeItemModel";
+import { DAILY_VALUES } from "./nativeItemModel";
 import type { Nutrition } from "@/types/nutrition";
 import type { FactsPart } from "./factsParts";
 import { roundCalories } from "@/lib/calorieRounding";
@@ -91,15 +91,16 @@ export default function NativeNutritionFactsSheet({ open, onClose, nutrition: to
               <span className="text-[22px] font-extrabold text-slate-900">Calories</span>
               <span className="font-heading text-[32px] font-extrabold leading-none text-slate-900">{roundCalories(nutrition.calories ?? 0).toLocaleString("en-US")}</span>
             </div>
-            <p className="py-1 text-right text-[11px] font-bold text-slate-500">% Daily Value*</p>
+            {/* No % Daily Value: restaurants publish grams only (Tef, 2026-12-15). Label left, amount right. */}
+            <div className="h-1" />
             {rows.map((row) => (
               <div key={row.label} className={`flex justify-between border-t border-slate-200 py-[7px] text-sm text-slate-900 ${row.sub ? "pl-4 font-medium" : "font-extrabold"}`}>
-                <span>{row.label} <span className="font-medium">{Math.round((row.value as number) * 10) / 10}{row.unit}</span></span>
-                <span className="font-extrabold">{row.dv ? percentDV(row.value, row.dv) : ""}</span>
+                <span>{row.label}</span>
+                <span className="font-medium tabular-nums">{Math.round((row.value as number) * 10) / 10}{row.unit}</span>
               </div>
             ))}
             <div className="h-[5px] bg-slate-900" />
-            <p className="pt-2 text-[11px] leading-[1.5] text-slate-500">*Percent Daily Values are based on a 2,000 calorie diet. Includes your customizations; values for modified items are estimates.</p>
+            <p className="pt-2 text-[11px] leading-[1.5] text-slate-500">Includes your customizations; values for modified items are estimates.</p>
           </div>
         </div>
       </div>

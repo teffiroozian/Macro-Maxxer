@@ -8,6 +8,7 @@ import type { BuilderEntreeOption } from "@/types/builder";
 import type { IngredientItem, MenuItem } from "@/types/menu";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
+import { pushScreen } from "@/lib/native/pageTransition";
 
 // Shared "select a menu item" / "start a build" behavior for every Global
 // Search surface (nav dropdown + mobile overlay, homepage hero) — the two
@@ -41,7 +42,7 @@ export function useMenuItemSelectionHandlers({
       // support.
       const query = searchParams.toString();
       const href = `/restaurant/${restaurant.id}/${toItemSlug(item)}`;
-      router.push(query ? `${href}?${query}` : href);
+      pushScreen(() => router.push(query ? `${href}?${query}` : href));
       return;
     }
 
@@ -60,7 +61,7 @@ export function useMenuItemSelectionHandlers({
     // Explicitly request the ingredient/entree-selection view rather than
     // relying on the restaurant page's default-view behavior for
     // hasBuildYourOwn restaurants. Ingredient preselection stays deferred.
-    router.push(`/restaurant/${restaurant.id}?view=ingredients`);
+    pushScreen(() => router.push(`/restaurant/${restaurant.id}?view=ingredients`));
   };
 
   const handleStartEntreeBuild = (
@@ -76,7 +77,7 @@ export function useMenuItemSelectionHandlers({
     // request it directly rather than importing Chipotle's own
     // resolveDefaultViewForEntree into this restaurant-agnostic module.
     const params = new URLSearchParams({ entree: entreeId, view: "ingredients" });
-    router.push(`/restaurant/${restaurant.id}?${params.toString()}`);
+    pushScreen(() => router.push(`/restaurant/${restaurant.id}?${params.toString()}`));
   };
 
   return { handleSelectMenuItem, handleStartBuild, handleStartEntreeBuild };

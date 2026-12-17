@@ -1,19 +1,76 @@
 "use client";
+import { useRef, useState } from "react";
+import ReviewLabel from "@/components/native/kit/ReviewLabel";
+import { useRubberBand } from "@/hooks/useRubberBand";
 import { islandCard, islandOnPage } from "@/components/native/kit/Island";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import { scaleCoverageTotals, type NutritionCoverageTotals } from "@/lib/nutrition";
-import { scaleMacros, type Macros } from "./nativeItemModel";
+import NativeImageWell from "./NativeImageWell";
+import { scaleMacros, type ItemChange, type ItemChangeTag, type Macros } from "./nativeItemModel";
 
 export const MAX_ORDER_QUANTITY = 9;
 
-export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit, onRemove, portion, estimated }: {
+const TAG: Record<ItemChangeTag, string> = {
+  Extra: "bg-[#ecfdf3] text-accent-strong",
+  Swapped: "bg-[#ecfdf3] text-accent-strong",
+  Less: "bg-slate-100 text-slate-600 dark:bg-surface-hover dark:text-slate-300",
+  Removed: "bg-[#fef2f2] text-[#b91c1c]",
+};
+
+// The item's changes from how it comes (E1, Tef 2026-12-16): closed, one line with View; open, each
+// change as a compact review-panel row (photo, name in the heading font, tag, 4-macro row) and Reset.
+function ChangeList({ changes, onReset }: { changes: ItemChange[]; onReset?: () => void }) {
+  const [open, setOpen] = useState(false);
+  const list = useRef<HTMLUListElement>(null);
+  useRubberBand(list, open);
+  const title = `${changes.length} ${changes.length === 1 ? "change" : "changes"}`;
+  return (
+    <div className="flex flex-col">
+      {open ? (
+        <div className="native-fade-in flex h-10 items-center gap-2 pl-1.5 pr-2">
+          <span className="min-w-0 flex-1 truncate pl-1.5 text-sm font-bold text-slate-500 dark:text-slate-400">{title}</span>
+          {onReset ? <button type="button" onClick={() => { onReset(); setOpen(false); }} className="flex h-10 shrink-0 cursor-pointer items-center px-2 text-sm font-bold text-slate-500 active:opacity-70 focus-ring">Reset</button> : null}
+          <button type="button" aria-expanded onClick={() => setOpen(false)} className="flex h-10 shrink-0 cursor-pointer items-center focus-ring">
+            <ReviewLabel open />
+          </button>
+        </div>
+      ) : (
+        <button type="button" aria-expanded={false} onClick={() => setOpen(true)} className="native-fade-in flex h-10 cursor-pointer items-center gap-2 rounded-[20px] pl-3 pr-2 text-left focus-ring">
+          <span className="min-w-0 flex-1 truncate text-sm font-bold text-slate-500 dark:text-slate-400">{title}</span>
+          <ReviewLabel open={false} />
+        </button>
+      )}
+      <div inert={!open} className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+        <ul ref={list} aria-label="Changes" className="min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2" style={{ maxHeight: "max(160px, calc(var(--app-viewport-height) - var(--safe-area-top) - 360px))" }}>
+          {changes.map((change) => (
+            <li key={change.key} className="flex gap-3 border-t border-surface-well py-2.5 first:border-t-0">
+              <NativeImageWell src={change.image} className="size-11 shrink-0 rounded-[13px] p-1" />
+              <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+                <span className="flex min-w-0 items-center gap-1.5">
+                  <span className={`truncate font-heading text-[14px] font-bold leading-[18px] tracking-[-0.02em] ${change.tag === "Removed" ? "text-slate-500 dark:text-slate-400" : "text-slate-900 dark:text-slate-50"}`}>{change.name}</span>
+                  <span className={`shrink-0 rounded-full px-[7px] py-px text-[11.5px] font-semibold leading-4 ${TAG[change.tag]}`}>{change.tag}</span>
+                </span>
+                <MacroStack values={change.macros} size="s" align="left" />
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit, onRemove, portion, estimated, changes = [], onResetChanges }: {
   perItem: Macros; coverage?: NutritionCoverageTotals; quantity: number; onQuantityChange: (next: number) => void; label: string; disabled: boolean; onSubmit: () => void;
   // Part of a pizza: totals are that share of it, and there's no quantity (one line of slices).
   portion?: { slices: number; of: number };
   estimated?: boolean;
+  // What differs from the item as it comes; Reset puts it back.
+  changes?: ItemChange[];
+  onResetChanges?: () => void;
   // Editing an item already in the order: at one, the minus is a trash can that takes it out.
   onRemove?: () => void;
 }) {
@@ -22,6 +79,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
   const total = scaleMacros(perItem, factor);
   return (
     <div className={`${islandOnPage} ${islandCard}`}>
+      {changes.length ? <ChangeList changes={changes} onReset={onResetChanges} /> : null}
       {coverage && !coverage.isComplete ? (
         <>
           <NutritionBreakdown result={scaleCoverageTotals(coverage, factor)} tableFirst className="px-1" />
@@ -30,9 +88,9 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       ) : (
       <MacroStack values={total} dividers live />
       )}
-      {portion || quantity > 1 || estimated ? (
+      {portion || estimated ? (
         <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">
-          {[portion ? `${portion.slices} of ${portion.of} slices` : quantity > 1 ? `Total for ${quantity} items` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
+          {[portion ? `${portion.slices} of ${portion.of} slices` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
         </p>
       ) : null}
       <div className="flex gap-1.5">

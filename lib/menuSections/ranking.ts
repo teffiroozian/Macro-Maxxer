@@ -52,7 +52,8 @@ function variantDimensions(item: MenuItem): { size: string; recipe: string } {
 // A variant label's size ("12 ct", "Large") and the rest of it (the recipe or flavor).
 export function variantLabelParts(text: string): { size: string; recipe: string } {
   const label = text.trim().toLowerCase();
-  const sizePattern = /\b(?:extra[\s-]+small|extra[\s-]+large|x[\s-]?small|x[\s-]?large|kids?|small|medium|large|regular|short|tall|grande|venti|trenta)\b|\b\d+(?:\.\d+)?\s*(?:ct|count|pc|pcs|piece|pieces|oz|fl\s*oz|ml|g)\b/gi;
+  // Cup / Bowl (soups) and Half / Whole (sandwiches) are sizes too (Tef, 2026-12-16).
+  const sizePattern = /\b(?:extra[\s-]+small|extra[\s-]+large|x[\s-]?small|x[\s-]?large|kids?|small|medium|large|regular|short|tall|grande|venti|trenta|cup|bowl|half|whole)\b|\b\d+(?:\.\d+)?\s*(?:ct|count|pc|pcs|piece|pieces|oz|fl\s*oz|ml|g)\b/gi;
   const size = label.match(sizePattern)?.join(" ") ?? "";
   const recipe = label.replace(sizePattern, " ").replace(/[®™()[\],-]/g, " ").replace(/\s+/g, " ").trim();
   return { size, recipe };

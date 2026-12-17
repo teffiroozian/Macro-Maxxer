@@ -38,6 +38,8 @@ export type OrderingGroup = {
   selectionMode?: "single-component";
   min: number;
   max: number | null;
+  // Set by softLimits(): the store's own "up to N", kept for the label after max was lifted.
+  storeLimit?: number;
   options: OrderingOption[];
 };
 
@@ -55,6 +57,8 @@ export type OrderingPlan = {
   label?: string;
   baseNutrition: Nutrition;
   groups: OrderingGroup[];
+  // The meal is only whole with its mains (Panda Bowl = base + entrée): "starts at" counts them too.
+  startsAsMeal?: boolean;
 };
 
 export type SavedOrdering = { planId: string; quantities: Record<string, number>; nutritionEvidence?: NutritionEvidence[] };

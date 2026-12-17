@@ -1,30 +1,32 @@
-import { Bookmark, History, type LucideIcon } from "lucide-react";
-import { formatOrderDate, orderPhotos } from "@/components/native/home/orderPresentation";
-import SavedPhoto from "@/components/native/saved/SavedPhoto";
-import { card, muted, pressable } from "@/components/native/saved/savedStyles";
+import { Bookmark, History, UtensilsCrossed, type LucideIcon } from "lucide-react";
 import type { PastOrder, SavedMeal } from "@/lib/native/homeCollections";
-import { countLabel, itemCount } from "@/lib/native/savedLibrary";
-import type { CartItem } from "@/types/cart";
 
 export type YoursTab = "meals" | "orders";
+export type RestaurantTab = "menu" | YoursTab;
 
-// Shown only for what exists; a single shortcut takes the full width.
-export default function RestaurantShortcuts({ meals, orders, onOpen }: { meals: SavedMeal[]; orders: PastOrder[]; onOpen: (tab: YoursTab) => void }) {
+// Menu | Saved | Recent under the restaurant cover (TA with icons, Tef 2026-12-16). Saved and Recent
+// show their cards right on the page. Hidden until there is a saved meal or a past order here.
+export default function RestaurantTabs({ meals, orders, value, onChange }: { meals: SavedMeal[]; orders: PastOrder[]; value: RestaurantTab; onChange: (tab: RestaurantTab) => void }) {
   if (!meals.length && !orders.length) return null;
-  const shortcut = (tab: YoursTab, Icon: LucideIcon, title: string, text: string, items: CartItem[]) => (
-    <button type="button" aria-haspopup="dialog" onClick={() => onOpen(tab)} className={`block min-w-0 flex-1 cursor-pointer rounded-3xl px-3.5 pb-[13px] pt-3 text-left focus-ring ${card} ${pressable}`}>
-      <span className="flex items-center" aria-hidden="true">
-        {orderPhotos(items).slice(0, 2).map((item, index) => <span key={item.id} className={`relative rounded-[15px] border-2 border-white dark:border-surface-card ${index ? "-ml-[15px]" : ""}`}><SavedPhoto item={item} className="size-10 rounded-[13px]" /></span>)}
-        <Icon size={18} strokeWidth={2.3} className="ml-auto text-accent-strong" />
-      </span>
-      <span className="mt-2.5 block truncate text-base font-bold leading-5">{title}</span>
-      <span className={`mt-px block truncate text-sm leading-[18px] ${muted}`}>{text}</span>
-    </button>
-  );
+  const tabs: { value: RestaurantTab; label: string; Icon: LucideIcon }[] = [
+    { value: "menu", label: "Menu", Icon: UtensilsCrossed },
+    { value: "meals", label: "Saved", Icon: Bookmark },
+    { value: "orders", label: "Recent", Icon: History },
+  ];
   return (
-    <div className="flex gap-2.5 px-[18px] pt-3.5">
-      {meals.length ? shortcut("meals", Bookmark, "Saved meals", countLabel(meals.length, "meal"), meals.flatMap((meal) => meal.items)) : null}
-      {orders.length ? shortcut("orders", History, "Last order", `${formatOrderDate(orders[0].placedAt)}, ${countLabel(itemCount(orders[0].items))}`, orders[0].items) : null}
+    <div className="px-[18px] pt-3.5">
+      <div role="tablist" aria-label="Show" className="flex rounded-full bg-white p-1 shadow-[0_1px_2px_rgba(15,23,42,0.06),0_4px_14px_rgba(15,23,42,0.06)] dark:bg-surface-card">
+        {tabs.map(({ value: tab, label, Icon }) => {
+          const on = tab === value;
+          return (
+            <button key={tab} type="button" role="tab" aria-selected={on} onClick={() => onChange(tab)}
+              className={`flex h-10 min-w-0 flex-1 cursor-pointer items-center justify-center gap-[7px] rounded-full text-[15px] font-semibold transition-colors duration-200 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white" : "text-slate-700 dark:text-slate-300"}`}>
+              <Icon size={17} strokeWidth={2.2} aria-hidden="true" />
+              <span className="truncate">{label}</span>
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import { isLogoImage } from "@/lib/logoPresentation";
 import type { CSSProperties, ReactNode } from "react";
 import AppImage from "@/components/ui/AppImage";
+import { contentFitStyles } from "@/lib/imageContentBounds";
 import { itemImageContainerStyle, resolveItemImagePresentation } from "@/lib/itemImagePresentation";
 import type { ItemImagePresentation } from "@/types/menu";
 
@@ -30,6 +31,8 @@ export default function RestaurantItemImage({
   priority,
   fallback = null,
   overlay,
+  fitFood = false,
+  fitFill,
 }: {
   src?: string;
   alt: string;
@@ -67,9 +70,27 @@ export default function RestaurantItemImage({
   // `containerClassName` (most already do) so the overlay positions
   // against the image box itself.
   overlay?: ReactNode;
+  // Zoom the photo so the food (not the file's empty padding) fills ~88% of the box.
+  // Menu cards use it; needs a box with a fixed width and height. Item-level overrides win.
+  fitFood?: boolean;
+  // Share of the box the food fills when fitFood is on (default 0.88).
+  fitFill?: number;
 }) {
   const resolved = resolveItemImagePresentation(imagePresentation, fallbackClassName, fallbackBackgroundColor);
   const backgroundStyle = itemImageContainerStyle(resolved);
+
+  const fitted = fitFood && !imagePresentation && renderer === "img" && !isLogoImage(src) ? contentFitStyles(src, fitFill) : undefined;
+  if (fitted) {
+    return (
+      <div className={containerClassName} style={{ ...containerStyle, ...backgroundStyle, containerType: "size" }}>
+        <span className="block" style={fitted.box}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={src} alt={alt} style={fitted.image} />
+        </span>
+        {overlay}
+      </div>
+    );
+  }
 
   return (
     <div

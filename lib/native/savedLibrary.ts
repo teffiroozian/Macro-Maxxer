@@ -8,7 +8,7 @@ import type { CartItem } from "@/types/cart";
 import { cartItemPortion, portionLabel } from "@/lib/pizzaPortions";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 
-export type SavedTab = "meals" | "items" | "history";
+export type SavedTab = "meals" | "history";
 export type SavedSort = "newest" | "oldest";
 export const ALL_RESTAURANTS = "all";
 export const MEAL_NAME_LIMIT = 40;
@@ -17,7 +17,7 @@ export const restaurantIds = (items: CartItem[]) => [...new Set(items.map((item)
 export const itemCount = (items: CartItem[]) => items.reduce((sum, item) => sum + item.quantity, 0);
 export const countLabel = (count: number, noun = "item") => `${count} ${noun}${count === 1 ? "" : "s"}`;
 // The cart keeps a size's id but not its label, so look it up in the menu.
-function sizeLabel(item: CartItem) {
+export function sizeLabel(item: CartItem) {
   const menu = getCartRestaurantMenu(item.restaurantId);
   const source = menu ? findCartMenuItem(menu, item.itemId) : null;
   if (!source?.variants || source.variants.length < 2) return "";
