@@ -161,7 +161,7 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
                   const Icon = getCategoryIcon(entry.id);
                   return (
                     <li key={entry.id}>
-                      <button type="button" role="option" aria-selected={on} onClick={() => pick(entry.id)} className={`flex h-[50px] w-full cursor-pointer items-center gap-3 rounded-2xl px-2.5 text-left focus-ring ${on ? "bg-accent-soft" : "active:bg-slate-100 dark:active:bg-surface-hover"}`}>
+                      <button type="button" role="option" aria-selected={on} onClick={() => pick(entry.id)} className={`flex h-[50px] w-full cursor-pointer items-center gap-3 rounded-2xl px-2.5 text-left focus-ring ${on ? "bg-slate-100 dark:bg-surface-hover" : "active:bg-slate-100 dark:active:bg-surface-hover"}`}>
                         <Icon size={18} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
                         <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{entry.label}</span>
                         <span className="text-sm tabular-nums text-slate-500 dark:text-slate-400">{entry.items.length}</span>

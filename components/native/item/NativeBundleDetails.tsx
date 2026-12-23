@@ -100,7 +100,7 @@ function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; s
           return (
             <button key={option.id} type="button" role="radio" aria-checked={isSelected} onClick={() => onSelect(option.id)}
               className={`flex min-h-16 w-full items-center gap-3 rounded-[18px] bg-white p-[10px] text-left dark:bg-surface-card ${ringTransition} ${isSelected ? CARD_RING_SELECTED : CARD_RING} focus-ring`}>
-              <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-[#e5f2ec] px-2 font-heading text-[15px] font-bold text-accent-strong">{quantity}×</span>
+              <span className="flex h-11 min-w-11 flex-none items-center justify-center rounded-xl bg-slate-100 dark:bg-surface-hover px-2 font-heading text-[15px] font-bold text-slate-700 dark:text-slate-200">{quantity}×</span>
               <span className="flex min-w-0 flex-1 flex-col gap-2">
                 <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{optionLabel(option)}</span>
                 <NativeMacroLine macros={scaleMacros(toMacros(option.nutrition), quantity)} align="start" />
@@ -157,7 +157,7 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
                   <tbody>
                     {group.map((option) => {
                       const active = option.id === selectedId;
-                      const cell = `h-11 border-t border-surface-well px-1.5 ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
+                      const cell = `h-11 border-t border-surface-well px-1.5 ${active ? "bg-slate-100 dark:bg-surface-hover font-heading text-[12px] font-bold" : "font-semibold"}`;
                       return (
                         <tr key={option.id} onClick={() => onSelect(option.id)} className="cursor-pointer">
                           <td className={`${cell} rounded-l-[10px] text-left text-slate-700 dark:text-slate-200`}>

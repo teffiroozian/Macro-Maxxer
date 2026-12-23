@@ -1,7 +1,7 @@
 "use client";
 import { slicesLabel } from "@/lib/pizzaPortions";
 
-const round = "flex size-11 items-center justify-center rounded-full bg-accent-soft text-accent-strong active:opacity-80 disabled:opacity-30 focus-ring";
+const round = "flex size-11 items-center justify-center rounded-full bg-slate-100 dark:bg-surface-hover text-slate-700 dark:text-slate-200 active:opacity-80 disabled:opacity-30 focus-ring";
 
 // How much of the pizza: a slice stepper (1 to N) with a Whole pizza shortcut. Starts on the whole pizza.
 export default function NativeSlicePicker({ of, picked, onPick }: { of: number; picked: number; onPick: (slices: number) => void }) {
@@ -32,7 +32,7 @@ export default function NativeSlicePicker({ of, picked, onPick }: { of: number; 
 export function WholePizzaButton({ on, onClick }: { on: boolean; onClick: () => void }) {
   return (
     <button type="button" onClick={onClick} aria-pressed={on}
-      className={`min-h-9 rounded-full border-[1.5px] px-3.5 text-[13px] font-semibold focus-ring ${on ? "border-accent-strong bg-accent-soft text-accent-strong" : "border-slate-300 bg-white text-slate-700 dark:bg-surface-card dark:text-slate-200"}`}>
+      className={`min-h-9 rounded-full border-[1.5px] px-3.5 text-[13px] font-semibold focus-ring ${on ? "border-accent-strong bg-slate-100 dark:bg-surface-hover text-slate-700 dark:text-slate-200" : "border-slate-300 bg-white text-slate-700 dark:bg-surface-card dark:text-slate-200"}`}>
       Whole pizza
     </button>
   );

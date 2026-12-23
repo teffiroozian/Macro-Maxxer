@@ -15,6 +15,7 @@ import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
+import PortionMenu, { type PortionChoice } from "@/components/native/kit/PortionMenu";
 import { PickMark } from "@/components/native/kit/Stepper";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
@@ -311,8 +312,8 @@ function collectSelected(groups: BuilderOrderingGroup[], restaurantId: string): 
         const effect = chosen?.option.effect ?? entry.option.effect;
         const panel = effect.kind === "none" ? standardNutrition(entry.option) : effect.nutrition;
         if (panel) {
-          // Half and double portions show their share of the macros, matching the total below.
-          const amount = split && !chosen ? entry.quantity : 1;
+          // Half, double and 2× portions show their share of the macros, matching the total below.
+          const amount = chosen ? 1 : entry.quantity;
           const nutrition = amount !== 1 ? scaleMacros(panel, amount) as Nutrition : panel;
           const fixed = (entry.option.min ?? 0) > 0 || (entry.option.effect.kind === "included" && group.group.min > 0 && group.group.max === 1 && !split);
           rows.push({ path: entry.path, label: entry.option.label, portion: fixed && !portion ? "Included" : portion, nutrition, image: optionImage(restaurantId, entry.option), fixed, choices: choices && choices.length > 1 ? choices : undefined });
@@ -382,20 +383,38 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   const on = entry.quantity > 0;
   const locked = (entry.option.min ?? 0) > 0;
   const unavailable = entry.option.max === 0 || blocked;
-  const nutrition = standardNutrition(entry.option);
   const image = { path: optionImage(restaurantId, entry.option) };
   const serving = servingOf(entry);
   const portions = serving ? getBuilderPortionOptions(serving.group) : [];
   const chosen = serving?.options.find((option) => option.quantity > 0);
   const portionId = chosen && serving ? getBuilderPortionId(serving.group, chosen.option.id) : undefined;
   const scoops = !serving && !split && (entry.option.max ?? 1) > 1 ? Math.min(entry.option.max ?? 1, 8) : 0;
+  const regular = standardNutrition(entry.option);
+  const times = (amount: number) => regular ? regular.calories * amount : undefined;
+  // The numbers follow the portion on the pill (Half, Light, Extra, 2x), like the review below.
+  const nutrition = !on || !regular ? regular
+    : chosen && chosen.option.effect.kind !== "none" ? chosen.option.effect.nutrition
+    : split || scoops ? scaleMacros(regular, entry.quantity) as Nutrition : regular;
+  const menu: { options: PortionChoice[]; selected?: string; onSelect: (id: string) => void } | null = !on || locked ? null
+    : onDouble ? { options: [{ id: "1", label: "Regular", calories: times(1) }, { id: "2", label: "Double", calories: times(2) }], selected: String(entry.quantity), onSelect: (id) => onDouble(id === "2") }
+    : serving && portions.length > 1 ? {
+      options: portions.map((portion) => ({ id: portion.id, label: portion.label, calories: portion.effect.kind === "none" ? undefined : portion.effect.nutrition.calories })), selected: portionId,
+      onSelect: (id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)]))),
+    }
+    : scoops ? {
+      options: Array.from({ length: scoops }, (_, index) => ({
+        id: String(index + 1), label: counted ? `${index + 1}×` : index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`, calories: times(index + 1),
+        disabled: groupMax !== null && groupTotal - entry.quantity + index + 1 > groupMax,
+      })), selected: String(entry.quantity), onSelect: (id) => onChange({ [entry.path]: Number(id) }),
+    } : null;
+  const half = split && on && entry.quantity === 0.5;
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   const calories = nutrition ? roundCalories(nutrition.calories) : undefined;
   // Press and hold for the ingredient's full label (Tef, 2026-12-16).
   const [facts, setFacts] = useState(false);
   const press = useLongPress(nutrition ? () => setFacts(true) : undefined);
   return (
-    <div {...press} className={`select-none rounded-3xl [-webkit-touch-callout:none] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+    <div {...press} className={`relative select-none rounded-3xl [-webkit-touch-callout:none] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
       {facts ? <PartFacts parts={[{ key: entry.path, name: entry.option.label, image: image.path, nutrition }]} onClose={() => setFacts(false)} /> : null}
       <button
         type="button"
@@ -405,37 +424,24 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         aria-disabled={locked || unavailable || undefined}
         aria-label={`${entry.option.label}${calories !== undefined ? `, ${calories} calories` : ""}${locked ? ", included" : ""}${unavailable ? ", limit reached" : ""}`}
         onClick={() => { if (!locked && !unavailable) onToggle(!on); }}
-        className={`flex w-full items-center gap-3 rounded-3xl py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
+        className={`flex w-full items-center gap-3 rounded-3xl py-[7px] pl-2 pr-2.5 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
       >
-        <RestaurantItemImage src={image?.path} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
+        <RestaurantItemImage src={image.path} alt="" containerClassName="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
         <span className="block min-w-0 flex-1">
-          <span className="flex items-center gap-1.5">
-            <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{entry.option.label}</span>
-            {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300">Half</span> : null}
-          </span>
-          {nutrition ? <MenuMacros nutrition={nutrition} size="s" left className="mt-1.5" /> : null}
+          <span className="block font-heading text-[13px] font-bold leading-4 tracking-[-0.02em]">{entry.option.label}</span>
+          {nutrition ? <MenuMacros nutrition={nutrition} size="row" left className="mt-[3px]" /> : null}
         </span>
         {locked ? (
           <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
         ) : (
-          <PickMark on={on} single={single} />
+          // The + keeps its place under the pill, so a picked card never re-wraps or grows.
+          <span className={menu || half ? "invisible" : ""}><PickMark on={on} single={single} /></span>
         )}
       </button>
-      {onDouble ? (
-        <Segmented label={`${entry.option.label} portion`} options={[{ id: "1", label: "Regular" }, { id: "2", label: "Double" }]} selected={String(entry.quantity)}
-          onSelect={(id) => onDouble(id === "2")} />
-      ) : null}
-      {on && serving && portions.length > 1 ? (
-        <Segmented label={`${entry.option.label} portion`} options={portions.map((portion) => ({ id: portion.id, label: portion.label }))} selected={portionId}
-          onSelect={(id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)])))} />
-      ) : null}
-      {on && scoops ? (
-        <Segmented label={`${entry.option.label} amount`} selected={String(entry.quantity)}
-          options={Array.from({ length: scoops }, (_, index) => ({
-            id: String(index + 1), label: counted ? `${index + 1}×` : index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`,
-            disabled: groupMax !== null && groupTotal - entry.quantity + index + 1 > groupMax,
-          }))}
-          onSelect={(id) => onChange({ [entry.path]: Number(id) })} />
+      {menu ? (
+        <span className="absolute bottom-2 right-2"><PortionMenu label={`${entry.option.label} portion`} {...menu} /></span>
+      ) : half ? (
+        <span className="pointer-events-none absolute bottom-2 right-2 flex h-7 items-center rounded-full bg-slate-100 px-3 text-xs font-semibold text-slate-700 dark:bg-surface-hover dark:text-slate-200">Half</span>
       ) : null}
     </div>
   );

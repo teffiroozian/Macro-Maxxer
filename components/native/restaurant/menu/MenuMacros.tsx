@@ -11,7 +11,7 @@ export default function MenuMacros({ nutrition, mode = "standard", roomy = false
   tile?: boolean;
   // Featured picks: spread across the card.
   roomy?: boolean;
-  size?: "m" | "s" | "xs";
+  size?: "m" | "s" | "row" | "xs";
   // Columns packed close at the start (build-your-own rows and reviews, Tef 2026-12-14).
   left?: boolean;
   className?: string;

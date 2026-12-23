@@ -188,7 +188,7 @@ export default function ChipotleReadyMadeMenu({ restaurantId, items, sizePrefere
           <ul aria-label="Active filters" className="flex flex-wrap gap-2 pb-3">
             {chips.map((chip) => (
               <li key={chip.key}>
-                <button type="button" onClick={() => setFilters({ ...view.filters, [chip.key]: undefined })} aria-label={`Remove ${chip.label}`} className="relative flex h-8 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-accent-soft px-[11px] text-sm font-semibold text-accent-strong before:absolute before:-inset-y-1.5 before:inset-x-0 before:content-[''] active:opacity-80 focus-ring">
+                <button type="button" onClick={() => setFilters({ ...view.filters, [chip.key]: undefined })} aria-label={`Remove ${chip.label}`} className="relative flex h-8 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-slate-100 dark:bg-surface-hover px-[11px] text-sm font-semibold text-slate-700 dark:text-slate-200 before:absolute before:-inset-y-1.5 before:inset-x-0 before:content-[''] active:opacity-80 focus-ring">
                   {chip.label}<X size={12} strokeWidth={3} aria-hidden="true" />
                 </button>
               </li>

@@ -25,3 +25,9 @@ test("the shared macro component never left- or right-aligns a number and its la
   const { source } = files.find(({ name }) => name === KIT);
   assert.doesNotMatch(source, /text-(left|right)|items-(start|end)/);
 });
+
+// Tef's rule (2026-12-23): no light green background on any button, pill or control; use the grey one.
+test("native screens have no light green controls", () => {
+  const strays = files.filter(({ source }) => /bg-accent-soft|bg-success-soft|bg-accent-strong\/(10|15|20)|bg-emerald-(50|100)|bg-\[#(e5f2ec|e7f3ee|ecfdf5)\]/.test(source));
+  assert.deepEqual(strays.map(({ name }) => name), []);
+});

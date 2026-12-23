@@ -71,11 +71,11 @@ export default function Stepper({ name, count, max = 99, min = 0, onDecrement, o
   );
 }
 
-// A one-tap pick (build-your-own ingredient): white + on the track, or a green check on a light green track once picked.
+// A one-tap pick (build-your-own ingredient): white + on the track, or a green check once picked.
 // `single` rows (pick one) show an empty white circle instead of +.
 export function PickMark({ on, single = false }: { on: boolean; single?: boolean }) {
   return (
-    <span aria-hidden="true" className={`flex h-[34px] shrink-0 items-center rounded-full p-[3px] transition-colors duration-150 motion-reduce:transition-none ${on ? "bg-[#e7f3ee] dark:bg-accent-strong/20" : "bg-slate-100 dark:bg-surface-hover"}`}>
+    <span aria-hidden="true" className="flex h-[34px] shrink-0 items-center rounded-full bg-slate-100 p-[3px] dark:bg-surface-hover">
       <span className={`flex size-7 items-center justify-center rounded-full ${on ? "bg-accent-strong text-white" : `${raised} text-accent-strong`}`}>
         {on ? <Check size={14} strokeWidth={3.2} /> : single ? null : <Plus size={13} strokeWidth={3} />}
       </span>

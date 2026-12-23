@@ -10,6 +10,7 @@ import { formatCoveredMacro, type MacroCoverage } from "@/lib/nutrition";
 //   item MacroStack size "l": 20px numbers, 13px labels (item page header)
 //   M  MacroStack  16px numbers, 12px labels (cards, islands, Order bar)
 //   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices)
+//   Row MacroStack 11px numbers, 10px labels (builder ingredient cards)
 //   XS MacroStack  10px numbers, 10px labels (build review rows)
 
 export type MacroKey = "calories" | "protein" | "carbs" | "totalFat";
@@ -30,6 +31,8 @@ const SIZES = {
   s: { value: "text-[13px] leading-4", label: "text-[11px] leading-[14px]", gap: "gap-px" },
   // S on narrow cards (2-column grids): a notch smaller so four values fit.
   tile: { value: "text-xs leading-[15px]", label: "text-[10px] leading-[13px]", gap: "gap-px" },
+  // Builder ingredient cards (Tef's pick S2, 2026-12-23).
+  row: { value: "text-[11px] leading-[14px]", label: "text-[10px] leading-3", gap: "gap-0" },
   // Build review rows: 10px numbers and labels (Tef's pick D1, 2026-12-23).
   xs: { value: "text-[10px] leading-[13px]", label: "text-[10px] leading-[13px]", gap: "gap-0" },
 } as const;
@@ -50,7 +53,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   coverage?: MacroCoverages;
   // Which columns to show; the default is the four macros.
   keys?: readonly StackKey[];
-  size?: "l" | "m" | "s" | "xs";
+  size?: "l" | "m" | "s" | "row" | "xs";
   // "left": packed at the start, a little closer (rows, reviews, saved cards). Every number is
   // always centered over its own label, whatever the align (Tef, 2026-12-23).
   align?: "spread" | "start" | "left";
@@ -69,7 +72,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   const sizes = SIZES[compact && size === "s" ? "tile" : size];
   return (
     <div
-      className={`${align === "left" ? `flex ${size === "s" || size === "xs" ? "gap-3.5" : "gap-4"}` : align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
+      className={`${align === "left" ? `flex ${size !== "m" && size !== "l" ? "gap-3.5" : "gap-4"}` : align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
       aria-live={live ? "polite" : undefined}
       aria-atomic={live || undefined}
       aria-label={live ? macroSummary(values, coverage, keys) : undefined}
@@ -79,7 +82,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
         const shown = text(key, values, coverage);
         const known = shown !== "—";
         return (
-          <span key={key} className={`flex flex-col items-center text-center ${sizes.gap} ${size === "xs" ? "min-w-6" : ""} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
+          <span key={key} className={`flex flex-col items-center text-center ${sizes.gap} ${size === "xs" || size === "row" ? "min-w-6" : ""} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
             <span className={`block whitespace-nowrap font-heading font-bold tracking-[-0.02em] tabular-nums ${sizes.value} ${muted || !known ? "text-slate-400" : macroColorTokens[key].valueClassName}`}>{shown}</span>
             <span className={`block text-slate-500 dark:text-slate-400 ${sizes.label}`}>{compact && key === "calories" ? "Cal" : MACRO_LABELS[key]}</span>
             {delta !== undefined ? (

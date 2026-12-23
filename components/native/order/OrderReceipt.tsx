@@ -15,7 +15,7 @@ export default function OrderReceipt({ order, saved, onUndo, onSave, onExport, o
     <SavedSheet titleId="order-receipt-title" onClose={onClose}>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-5">
         <div className="flex flex-col items-center text-center">
-          <span className="flex size-[72px] items-center justify-center rounded-full bg-accent-soft text-accent-strong"><Check size={34} strokeWidth={2.6} aria-hidden="true" /></span>
+          <span className="flex size-[72px] items-center justify-center rounded-full bg-accent-strong text-white"><Check size={34} strokeWidth={2.6} aria-hidden="true" /></span>
           <h2 id="order-receipt-title" className="mt-3.5 font-heading text-xl font-bold leading-[27px] tracking-[-0.02em]">Added to your orders</h2>
           <p className={`mt-1 text-base leading-[22px] ${soft}`}>Today, {formatOrderTime(order.placedAt)}. No food was purchased.</p>
         </div>
