@@ -1,12 +1,22 @@
 "use client";
 
-import { Bookmark, CircleUserRound, Home, Search } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Store, Trash2 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useMemo, useRef, type ReactNode } from "react";
+import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
+// Registers the edge swipe-back handler on every screen.
+import "@/lib/native/pageTransition";
+import { restoreScroll } from "@/lib/native/scrollMemory";
 import { useBuildInProgressGuard } from "@/components/BuildInProgressGuardContext";
 import { useCart } from "@/stores/cartStore";
 import { hapticSelection } from "@/lib/native/haptics";
+import { requestSavedTab } from "@/lib/native/savedTabRequest";
+import { requestSearchReset } from "@/lib/native/searchReset";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
+import { ActionSheet } from "@/components/native/kit/Sheet";
+import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
+import { useLongPress } from "@/hooks/useLongPress";
+import { useMealEditActions } from "@/hooks/useMealEditActions";
+import { restoreOrder } from "@/lib/native/orderWorkspace";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
 import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
@@ -24,20 +34,6 @@ let openedFrom: NativeDestination | null = null;
 // Where each tab was left (page and scroll), like an iOS tab bar: coming back
 // to a tab returns there, and tapping the tab you are on goes to its top page.
 const leftAt: Partial<Record<NativeDestination, { url: string; y: number }>> = {};
-
-function restoreScroll(url: string, y: number) {
-  const started = Date.now();
-  const tick = () => {
-    if (`${window.location.pathname}${window.location.search}` === url) {
-      window.scrollTo({ top: y, behavior: "instant" });
-      // Once more after the page has drawn its content.
-      window.setTimeout(() => window.scrollTo({ top: y, behavior: "instant" }), 120);
-      return;
-    }
-    if (Date.now() - started < 1500) window.setTimeout(tick, 16);
-  };
-  tick();
-}
 
 function NativeTab({ label, active, onClick, children }: {
   label: string;
@@ -69,7 +65,7 @@ function NativeTab({ label, active, onClick, children }: {
 export default function NativeBottomNav() {
   const pathname = usePathname();
   const router = useRouter();
-  const { items } = useCart();
+  const { items, clearCart, changeItems } = useCart();
   const { guardNavigation } = useBuildInProgressGuard();
   const cartCount = useMemo(() => items.reduce((total, item) => total + item.quantity, 0), [items]);
   const root = getActiveNativeDestination(pathname);
@@ -82,6 +78,7 @@ export default function NativeBottomNav() {
     if (pathname === href) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       if (href === "/search") window.dispatchEvent(new Event("native-nav-reselect"));
+      if (href === "/saved") window.dispatchEvent(new Event("native-nav-reselect-saved"));
       return;
     }
     const here = `${window.location.pathname}${window.location.search}`;
@@ -89,6 +86,8 @@ export default function NativeBottomNav() {
     // Tapping the tab you're already in (from a page inside it) goes to its top page.
     const back = tab !== destination ? leftAt[tab] : undefined;
     if (tab === destination) delete leftAt[tab];
+    if (tab === destination && tab === "saved") requestSavedTab("meals");
+    if (tab === destination && tab === "search") requestSearchReset();
     if (back && back.url !== href) {
       guardNavigation(() => { openedFrom = tab; router.replace(back.url, { scroll: false }); restoreScroll(back.url, back.y); });
       return;
@@ -99,15 +98,34 @@ export default function NativeBottomNav() {
   // iOS 26+: a real Liquid Glass bar is drawn natively over this one. This
   // bar stays in place, invisible, so the native one can copy its position.
   const navRef = useRef<HTMLElement>(null);
+  // Hold the bag to clear the order, with Undo instead of a question first (Tef, 2026-12-23).
+  // Not while a saved meal is being edited: its items stand in for the order then.
+  const { edit } = useMealEditActions();
+  const canClear = cartCount > 0 && !edit;
+  const [clearing, setClearing] = useState(false);
+  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  const closeClearing = useCallback(() => setClearing(false), []);
+  const closeNotice = useCallback(() => setNotice(null), []);
+  const clearOrder = () => {
+    setClearing(false);
+    if (!canClear) return;
+    const previous = items;
+    clearCart();
+    setNotice({ id: Date.now(), text: "Order cleared", undo: () => changeItems((current) => restoreOrder(current, previous)) });
+  };
+  const holdBag = useLongPress(canClear ? () => setClearing(true) : undefined);
   const nativeGlass = useNativeGlassTabBar({
     navRef,
     active: destination,
     badge: cartCount,
+    canClear,
     keyboardOpen,
+    onClear: clearOrder,
     onTap: (id) => navigate(NATIVE_HREFS[id], id),
   });
 
   return (
+    <>
     <nav
       ref={navRef}
       aria-label="Primary navigation"
@@ -119,8 +137,8 @@ export default function NativeBottomNav() {
         <NativeTab label="Home" active={destination === "home"} onClick={() => navigate("/", "home")}>
           <Home size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
-        <NativeTab label="Search" active={destination === "search"} onClick={() => navigate("/search", "search")}>
-          <Search size={21} strokeWidth={2} aria-hidden="true" />
+        <NativeTab label="Menus" active={destination === "search"} onClick={() => navigate("/search", "search")}>
+          <Store size={21} strokeWidth={2} aria-hidden="true" />
         </NativeTab>
         <NativeTab label="Saved" active={destination === "saved"} onClick={() => navigate("/saved", "saved")}>
           <Bookmark size={21} strokeWidth={2} aria-hidden="true" />
@@ -134,6 +152,7 @@ export default function NativeBottomNav() {
         aria-label={getOrderCountLabel(cartCount)}
         aria-current={destination === "order" ? "page" : undefined}
         onClick={() => navigate("/cart", "order")}
+        {...holdBag}
         className={`glass-surface native-order-tab flex size-[62px] flex-none cursor-pointer items-center justify-center rounded-full transition-colors duration-200 ease-out focus-ring ${
           destination === "order" ? "native-order-active text-white dark:text-slate-950" : "text-slate-700 dark:text-slate-300 active:bg-slate-900/[.06] dark:active:bg-surface-hover"
         }`}
@@ -141,5 +160,9 @@ export default function NativeBottomNav() {
         <OrderBagIcon count={cartCount} />
       </button>
     </nav>
+    {/* iOS 26 shows its own menu above the bag; the web bar asks with a sheet. */}
+    {clearing ? <ActionSheet title="Your order" onClose={closeClearing} actions={[{ label: "Clear order", icon: Trash2, destructive: true, onSelect: clearOrder }]} /> : null}
+    <div aria-live="polite">{notice ? <SavedToast key={notice.id} notice={notice} onClose={closeNotice} /> : null}</div>
+    </>
   );
 }

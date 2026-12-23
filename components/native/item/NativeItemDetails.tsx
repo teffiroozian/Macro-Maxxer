@@ -30,8 +30,8 @@ import NativeSlicePicker, { EstimateNote, WholePizzaButton } from "./NativeSlice
 import { scaleNutrition, slicesLabel, type EstimateState } from "@/lib/pizzaPortions";
 import NativeVariantRail from "./NativeVariantRail";
 import {
-  buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, mergeSameTabs, ingredientResets, toMacros,
-  type CustomizeGroup, type CustomizeRow, type CustomizeState, type IngredientTile, type MealRow,
+  buildCustomizeGroups, buildIngredientTiles, buildMealAdjustments, withFixedIngredients, extrasLabel, extrasTabLabel, orderExtras, mergeSameTabs, ingredientResets, ingredientChanges, scaleMacros, subMacros, toMacros, ZERO_MACROS,
+  type CustomizeGroup, type ItemChange, type CustomizeRow, type CustomizeState, type IngredientTile, type MealRow,
 } from "./nativeItemModel";
 
 export type NativeItemComboState = {
@@ -246,6 +246,38 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     resets.forEach((r) => p.customizeHandlers.setIngredientCount(r.id, r.count));
     if (variantChanged && defaultVariantId) p.onSelectVariant(defaultVariantId);
   };
+  // Everything that differs from the item as it comes, for the island's change list (E1, Tef 2026-12-16).
+  const changes: ItemChange[] = ingredientChanges(tabs, p.ingredientCounts, p.restaurantId);
+  if (variantChanged && variantGroup) {
+    const row = (id?: string) => variantGroup!.rows.find((r) => r.target.type === "variant" && r.target.id === id);
+    const isNoneRow = (r?: CustomizeRow) => !r || /^no\b/i.test(r.name);
+    const picked = row(p.selectedVariantId);
+    const standard = row(defaultVariantId);
+    if (isNoneRow(picked) && standard) changes.push({ key: standard.key, name: standard.name, image: standard.image, tag: "Removed", macros: subMacros(ZERO_MACROS, standard.macros) });
+    else if (picked) changes.push({ key: picked.key, name: picked.name, image: picked.image, tag: isNoneRow(standard) ? "Extra" : "Swapped", macros: picked.macros });
+  }
+  const addonResets: Array<() => void> = [];
+  groups.filter((g) => addonRefs.has(g.id)).forEach((g) => g.rows.forEach((r) => {
+    if (r.target.type === "sauce") {
+      const addon = r.target.addon;
+      const c = p.sauceCounts[addon.name] ?? 0;
+      const b = baselineSauceCounts[addon.name] ?? 0;
+      if (c === b) return;
+      const unit = toMacros(addon.nutrition);
+      changes.push({ key: `sauce:${r.key}`, name: c > 1 ? `${r.name} ×${c}` : r.name, image: r.image, tag: c === 0 ? "Removed" : c > b ? "Extra" : "Less", macros: scaleMacros(unit, c - b) });
+      addonResets.push(() => { for (let n = c; n < b; n++) p.customizeHandlers.incrementSauce(addon); for (let n = c; n > b; n--) p.customizeHandlers.decrementSauce(addon); });
+    } else if (r.target.type === "addon" && r.target.addon && r.control.kind === "radio") {
+      const ref = r.target.ref;
+      const baseName = baselineAddonNames[ref] && baselineAddonNames[ref] !== "None" ? baselineAddonNames[ref] : undefined;
+      const on = r.control.selected;
+      const wasOn = baseName === r.name;
+      if (on === wasOn) return;
+      if (on) changes.push({ key: `addon:${r.key}`, name: r.name, image: r.image, tag: baseName ? "Swapped" : "Extra", macros: r.macros });
+      else if (!g.rows.some((o) => o !== r && o.control.kind === "radio" && o.control.selected && o.name !== "None")) changes.push({ key: `addon:${r.key}`, name: r.name, image: r.image, tag: "Removed", macros: subMacros(ZERO_MACROS, r.macros) });
+      if (wasOn || on) addonResets.push(() => p.customizeHandlers.selectAddon(ref, baseName ? p.addons?.[ref]?.items.find((a) => a.name === baseName) ?? null : null));
+    }
+  }));
+  const resetChanges = () => { resetIngredients(); addonResets.forEach((reset) => reset()); };
   // Switching protein keeps Extra: the old protein's extra portion moves to the new one.
   const selectVariant = (id: string) => {
     const from = extraOf(p.selectedVariantId);
@@ -396,7 +428,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
       <NativeOrderIsland
         perItem={perItem} coverage={perItemCoverage} quantity={p.quantity}
         onQuantityChange={(next) => p.onQuantityChange(Math.min(MAX_ORDER_QUANTITY, Math.max(1, next)))}
-        portion={partial} estimated={p.estimate?.estimated}
+        portion={partial} estimated={p.estimate?.estimated} changes={changes} onResetChanges={resetChanges}
         label={partial ? `${p.isEditing ? "Update" : "Add"} ${slicesLabel(partial.slices)}` : p.submitLabel} disabled={p.submitDisabled} onSubmit={p.onSubmit} onRemove={p.onRemove}
       />
       <NativeCustomizePage open={customizeOpen} title={title} groups={customizeGroups} handlers={handlers} onClose={closeCustomize} initialTab={customizeTab} fixed={fixedParts} />

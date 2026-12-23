@@ -52,7 +52,7 @@ export default function NativeDeveloperPage() {
         </Group>
 
         <Group title="Sample states">
-          <Row Icon={Star} title={busy ? "Loading sample data…" : "Load sample data"} detail="Favorites, an order, 3 meals, 4 items, 6 past orders" onClick={busy ? undefined : () => void sample()} />
+          <Row Icon={Star} title={busy ? "Loading sample data…" : "Load sample data"} detail="Favorites, an order, 3 meals, 6 past orders" onClick={busy ? undefined : () => void sample()} />
           <Row Icon={CircleSlash} title="Empty app" detail="Nothing saved, no order: every empty state" onClick={() => { loadEmptyState(); reload(); }} />
           {backup ? <Row Icon={RotateCcw} title="Restore my data" detail="Puts back what this phone had before" onClick={() => { restoreBackup(); reload(); }} /> : null}
         </Group>

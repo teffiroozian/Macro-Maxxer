@@ -51,19 +51,23 @@ export function getOrderingStartingSummary(item: MenuItem): StartingSummary {
   const plan = item.orderingPlan;
   const unknown: StartingSummary = { nutrition: null, description: "Choose ingredients to calculate your meal" };
   if (!plan) return unknown;
-  const meal = isMealBuilder(plan);
+  const meal = isMealBuilder(plan) || Boolean(plan.startsAsMeal);
   let quantities: SavedOrdering["quantities"] = {};
   const chosen: string[] = [];
   const choiceGroups: string[] = [];
   const presented = () => presentOrderingGroups(evaluateOrdering(plan, quantities).groups);
-  const groupIds = presented().filter(active => active.group.min > 0 && (meal || !isMainGroup(active.group))).map(active => active.path);
-  for (const groupPath of groupIds) {
-    const active = presented().find(group => group.path === groupPath) as BuilderOrderingGroup | undefined;
-    if (!active) return unknown;
+  // A pick can open a nested required group (Panda: "One base" opens the base list), so look again after each pick.
+  const done = new Set<string>();
+  const nextGroup = () => presented().find(active => !done.has(active.path) && active.group.min > 0 && (meal || !isMainGroup(active.group))) as BuilderOrderingGroup | undefined;
+  for (let active = nextGroup(); active; active = nextGroup()) {
+    done.add(active.path);
     let best: { quantities: SavedOrdering["quantities"]; calories: number; label: string } | undefined;
     for (const entry of active.options) {
       if (entry.option.max === 0) continue;
-      const next = { ...quantities, ...builderSelectionChanges([active], entry.path, true) };
+      const changes = builderSelectionChanges([active], entry.path, true);
+      // "Pick 2" where one option may be taken twice (Panda Plate): take the cheapest one twice.
+      const times = active.group.min > 1 && (entry.option.max ?? 1) >= active.group.min ? active.group.min : 1;
+      const next = { ...quantities, ...Object.fromEntries(Object.entries(changes).map(([key, value]) => [key, value > 0 ? value * times : value])) };
       const evaluated = evaluateOrdering(plan, next);
       const preview: Nutrition | undefined = evaluated.previewNutrition;
       // Only unmet requirements for groups the user still chooses are acceptable;

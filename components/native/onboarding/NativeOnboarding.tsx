@@ -2,7 +2,7 @@
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import Image from "next/image";
-import { Beef, Check, Flame, Search, X, Zap, type LucideIcon } from "lucide-react";
+import { Beef, Check, ChevronLeft, Flame, Search, X, Zap, type LucideIcon } from "lucide-react";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { useFavoriteRestaurants } from "@/hooks/useHomeCollections";
 import { matchRestaurants, sortRestaurants } from "@/lib/native/restaurantDirectory";
@@ -10,11 +10,17 @@ import { readPreferences, setPreferences } from "@/lib/native/preferences";
 import { SORT_OPTION_VALUES, type SortOption } from "@/lib/menuSections/sortOptions";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 
-// First launch only: Welcome, pick favorites, pick how menus open. Every step
-// can be skipped, and finishing or skipping never shows it again.
+// First launch only: Welcome, pick favorites, pick how menus open. No skipping: both picks take
+// seconds and shape the app from the start (Tef, 2026-12-15). Finishing never shows it again.
 export const ONBOARDED_KEY = "macro-maxxer:onboarded";
 
 const RING = ["chickfila", "chipotle", "fiveguys", "wendys", "mcdonalds", "cava"];
+// Ring radii, in percent of the ring box.
+// Ring radius in percent of the ring box, seconds per turn, and direction (Round 17 R1).
+const RINGS = [
+  { radius: 30.5, turn: 90, reverse: true, from: 0, count: 6, start: -90 },
+  { radius: 44.6, turn: 150, reverse: false, from: 6, count: 12, start: -75 },
+];
 const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIcon }[] = [
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN, title: "Most protein", detail: "Highest grams of protein first", Icon: Beef },
   { value: SORT_OPTION_VALUES.LOWEST_CALORIES, title: "Fewest calories", detail: "Lightest items first", Icon: Flame },
@@ -22,7 +28,6 @@ const SORTS: { value: SortOption; title: string; detail: string; Icon: LucideIco
 ];
 
 const primary = kitButtonClass({ size: "l", block: true });
-const quiet = "flex h-11 cursor-pointer items-center px-3 text-[15px] font-semibold text-slate-500 active:opacity-80 focus-ring dark:text-slate-400";
 const heading = "font-heading text-[28px] font-bold leading-[1.15] tracking-[-0.02em]";
 
 function Dots({ on }: { on: number }) {
@@ -35,7 +40,11 @@ function Dots({ on }: { on: number }) {
 
 export default function NativeOnboarding({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
   const [show, setShow] = useState(false);
-  const [step, setStep] = useState(0);
+  // The step on screen, the one sliding away (if any), and which way: screens swipe sideways
+  // like pages instead of jumping (Tef, 2026-12-15).
+  const [view, setView] = useState<{ step: number; from: number | null; back: boolean }>({ step: 0, from: null, back: false });
+  const [leaving, setLeaving] = useState(false);
+  const go = (step: number) => setView((now) => ({ step, from: now.step, back: step < now.step }));
   useEffect(() => {
     try { if (!localStorage.getItem(ONBOARDED_KEY)) setShow(true); } catch {}
   }, []);
@@ -46,16 +55,44 @@ export default function NativeOnboarding({ restaurants }: { restaurants: Restaur
     return () => { document.body.style.overflow = overflow; };
   }, [show]);
   if (!show) return null;
+  // Done: the onboarding fades away while Home rises into place underneath.
   const finish = () => {
     try { localStorage.setItem(ONBOARDED_KEY, String(Date.now())); } catch {}
-    setShow(false);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setShow(false); return; }
+    setLeaving(true);
+    document.documentElement.classList.add("native-landing");
+    window.setTimeout(() => setShow(false), 320);
+    window.setTimeout(() => document.documentElement.classList.remove("native-landing"), 900);
   };
+  const screen = (step: number) => (
+    step === 0 ? <Welcome restaurants={restaurants} onNext={() => go(1)} />
+      : step === 1 ? <Favorites restaurants={restaurants} onBack={() => go(0)} onNext={() => go(2)} />
+        : <SortStep onBack={() => go(1)} onDone={finish} />
+  );
+  const page = "absolute inset-0 flex flex-col bg-slate-50 dark:bg-app-background";
   return (
-    <div role="dialog" aria-modal="true" aria-label="Welcome to Macro Maxxer" className="fixed inset-0 z-[var(--z-dialog)] flex flex-col bg-slate-50 text-slate-900 dark:bg-app-background dark:text-slate-50">
-      {step === 0 ? <Welcome restaurants={restaurants} onNext={() => setStep(1)} /> : null}
-      {step === 1 ? <Favorites restaurants={restaurants} onNext={() => setStep(2)} /> : null}
-      {step === 2 ? <SortStep onDone={finish} /> : null}
+    <div role="dialog" aria-modal="true" aria-label="Welcome to Macro Maxxer" className={`fixed inset-0 z-[var(--z-dialog)] overflow-hidden bg-slate-50 text-slate-900 dark:bg-app-background dark:text-slate-50 ${leaving ? "onboarding-leave pointer-events-none" : ""}`}>
+      {/* Keyed by step, so a screen keeps its state (your picks) while it slides away. */}
+      {(view.from === null ? [view.step] : [view.from, view.step]).map((step) => {
+        const out = step !== view.step;
+        return (
+          <div key={step} aria-hidden={out ? true : undefined} inert={out}
+            className={`${page} ${out ? (view.back ? "onboarding-out-right" : "onboarding-out-left") : view.from === null ? "" : view.back ? "onboarding-in-left" : "onboarding-in-right"}`}
+            onAnimationEnd={out ? (event) => { if (event.target === event.currentTarget) setView((now) => ({ ...now, from: null })); } : undefined}>
+            {screen(step)}
+          </div>
+        );
+      })}
     </div>
+  );
+}
+
+// A minimal back chevron, top left, no circle (Tef, 2026-12-15).
+function Back({ onClick }: { onClick: () => void }) {
+  return (
+    <button type="button" aria-label="Back" onClick={onClick} className="-ml-2.5 flex size-11 shrink-0 cursor-pointer items-center justify-center text-slate-900 active:opacity-60 focus-ring dark:text-slate-50">
+      <ChevronLeft size={26} strokeWidth={2.4} aria-hidden="true" />
+    </button>
   );
 }
 
@@ -64,26 +101,39 @@ function Footer({ children }: { children: ReactNode }) {
 }
 
 function Welcome({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[]; onNext: () => void }) {
-  const ring = useMemo(() => {
+  // Two rings around the logo (Round 16 D1 + Round 17 R1, Tef 2026-12-15): six favourites close in,
+  // twelve more outside, every restaurant logo the same size. The rings turn slowly in opposite
+  // directions; each logo turns back at the same pace, so it stays upright. Placed in percent so
+  // the rings shrink with a narrow phone.
+  const rings = useMemo(() => {
     const picked = RING.flatMap((id) => restaurants.find((r) => r.id === id) ?? []);
-    return [...picked, ...restaurants.filter((r) => !picked.includes(r))].slice(0, 6);
+    const all = [...picked, ...restaurants.filter((r) => !picked.includes(r))];
+    return RINGS.map((ring) => ({
+      ...ring,
+      spots: all.slice(ring.from, ring.from + ring.count).map((r, i) => {
+        const angle = ((ring.start + (i * 360) / ring.count) * Math.PI) / 180;
+        return { r, left: `${50 + ring.radius * Math.cos(angle)}%`, top: `${50 + ring.radius * Math.sin(angle)}%` };
+      }),
+    }));
   }, [restaurants]);
+  const spin = (turn: number, reverse: boolean) => ({ animationDuration: `${turn}s`, animationDirection: reverse ? "reverse" : "normal" });
   return (
     <>
-      <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-7 pt-[var(--safe-area-top)]">
-        <div className="relative size-[300px] shrink-0" aria-hidden="true">
-          <span className="absolute inset-10 rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" />
-          <Image src="/logo.svg" alt="" width={90} height={90} priority className="absolute left-[105px] top-[105px]" />
-          {ring.map((r, i) => {
-            const a = ((-90 + i * 60) * Math.PI) / 180;
-            return (
-              <span key={r.id} className="absolute flex rounded-full shadow-elev-2" style={{ left: 150 + 118 * Math.cos(a) - 26, top: 150 + 118 * Math.sin(a) - 26 }}>
-                <NativeRestaurantLogo src={r.logo} size={52} />
-              </span>
-            );
-          })}
+      <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto overflow-x-hidden px-7 pt-[var(--safe-area-top)]">
+        <div className="relative -mx-7 aspect-square w-[min(372px,calc(100vw-18px),46dvh)] shrink-0" aria-hidden="true">
+          {rings.map(({ radius }) => <span key={radius} className="absolute rounded-full border-[1.5px] border-dashed border-slate-200 dark:border-slate-700" style={{ inset: `${50 - radius}%` }} />)}
+          <Image src="/logo.svg" alt="" width={76} height={76} priority className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
+          {rings.map(({ radius, turn, reverse, spots }) => (
+            <div key={radius} className="welcome-ring-spin absolute inset-0" style={spin(turn, reverse)}>
+              {spots.map(({ r, left, top }) => (
+                <span key={r.id} className="absolute -translate-x-1/2 -translate-y-1/2" style={{ left, top }}>
+                  <span className="welcome-ring-spin flex rounded-full shadow-elev-2" style={spin(turn, !reverse)}><NativeRestaurantLogo src={r.logo} size={38} /></span>
+                </span>
+              ))}
+            </div>
+          ))}
         </div>
-        <h1 className={`${heading} mt-8 text-center`}>Find the most protein where you already eat</h1>
+        <h1 className={`${heading} mt-5 text-center`}>High protein food, anywhere you eat</h1>
         <p className="mt-2.5 text-center text-base leading-[23px] text-slate-600 dark:text-slate-300">Every menu item ranked by protein, calories and Protein Score, from each restaurant’s published nutrition.</p>
       </div>
       <Footer>
@@ -94,7 +144,7 @@ function Welcome({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[];
   );
 }
 
-function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[]; onNext: () => void }) {
+function Favorites({ restaurants, onBack, onNext }: { restaurants: RestaurantIndexEntry[]; onBack: () => void; onNext: () => void }) {
   const { favorites, toggle } = useFavoriteRestaurants();
   const [query, setQuery] = useState("");
   const all = useMemo(() => sortRestaurants(restaurants), [restaurants]);
@@ -102,7 +152,8 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
   const picks = favorites.flatMap((id) => all.find((r) => r.id === id) ?? []);
   return (
     <>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-[calc(var(--safe-area-top)+24px)]">
+      <div className="shrink-0 px-5 pt-[calc(var(--safe-area-top)+6px)]"><Back onClick={onBack} /></div>
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-2">
         <Image src="/logo.svg" alt="" width={44} height={44} />
         <h1 className={`${heading} mt-5`}>Where do you usually eat?</h1>
         <p className="mt-2 text-base text-slate-500 dark:text-slate-400">Pick a few. They’ll be first on Home. You can change them anytime.</p>
@@ -139,12 +190,12 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
             {shown.map((r) => {
               const on = favorites.includes(r.id);
               return (
-                <li key={r.id}>
+                <li key={r.id} className="flex">
                   <button
                     type="button"
                     onClick={() => toggle(r.id)}
                     aria-pressed={on}
-                    className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-3xl border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
+                    className={`relative flex h-full w-full cursor-pointer flex-col items-center gap-2 rounded-3xl border-2 bg-surface-card px-1 pb-[11px] pt-3.5 shadow-elev-2 active:scale-[0.97] transition-transform focus-ring ${on ? "border-accent-strong dark:border-accent" : "border-transparent"}`}
                   >
                     <NativeRestaurantLogo src={r.logo} size={46} />
                     <span className="line-clamp-2 text-center text-[13px] font-semibold leading-4">{r.name}</span>
@@ -164,14 +215,14 @@ function Favorites({ restaurants, onNext }: { restaurants: RestaurantIndexEntry[
       </div>
       <Footer>
         <Dots on={1} />
-        <button type="button" onClick={onNext} className={primary}>{picks.length ? `Continue with ${picks.length}` : "Continue"}</button>
-        <button type="button" onClick={onNext} className={`${quiet} mx-auto mt-1.5`}>Skip for now</button>
+        {/* At least one pick to go on. */}
+        <button type="button" onClick={onNext} disabled={!picks.length} className={primary}>{picks.length ? `Continue with ${picks.length}` : "Pick at least one"}</button>
       </Footer>
     </>
   );
 }
 
-function SortStep({ onDone }: { onDone: () => void }) {
+function SortStep({ onBack, onDone }: { onBack: () => void; onDone: () => void }) {
   const [sort, setSort] = useState<SortOption>(() => {
     const current = readPreferences().defaultSort;
     return SORTS.some((s) => s.value === current) ? current : SORT_OPTION_VALUES.HIGHEST_PROTEIN;
@@ -179,10 +230,8 @@ function SortStep({ onDone }: { onDone: () => void }) {
   const done = () => { setPreferences({ defaultSort: sort }); onDone(); };
   return (
     <>
-      <div className="flex justify-end px-3 pt-[calc(var(--safe-area-top)+8px)]">
-        <button type="button" onClick={onDone} className={quiet}>Skip</button>
-      </div>
-      <div className="min-h-0 flex-1 overflow-y-auto px-[22px] pt-12">
+      <div className="shrink-0 px-5 pt-[calc(var(--safe-area-top)+6px)]"><Back onClick={onBack} /></div>
+      <div className="min-h-0 flex-1 overflow-y-auto px-[22px] pt-8">
         <h1 className={`${heading} text-center`}>What matters most to you?</h1>
         <p className="mt-2.5 text-center text-base leading-[23px] text-slate-600 dark:text-slate-300">Menus open ranked this way. You can change it anytime in Profile.</p>
         <div role="radiogroup" aria-label="Rank menus by" className="mt-[18px] flex flex-col gap-2.5">

@@ -1,4 +1,5 @@
 import { variantLabelParts } from "@/lib/menuSections/ranking";
+import { isGroupPieces } from "@/lib/menuSections/sectionRoles";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { ItemVariant, MenuItem } from "@/types/menu";
 
@@ -23,6 +24,28 @@ export function recipeSizes(item: MenuItem, variantId: string | undefined): Item
   return sizes.length > 1 ? sizes : [];
 }
 
+// Group counts (Chick-fil-A's 30 ct, McDonald's 40 piece) stay out of size pickers (Tef, 2026-12-16);
+// the size in use always stays. One size left means no picker.
+const COUNT = /\b(\d+)\s*(?:ct|count|pc|pcs|piece|pieces)\b/i;
+export function personalSizes(item: MenuItem, sizes: ItemVariant[], keepId?: string): ItemVariant[] {
+  const kept = sizes.filter((variant) => {
+    if (variant.id === keepId) return true;
+    const count = COUNT.exec(variant.label);
+    return !count || !isGroupPieces(item.name, Number(count[1]));
+  });
+  return kept.length > 1 ? kept : [];
+}
+
+// What a menu card lets you pick: the recipe's sizes, or else its flavors (a Float's 10 sodas). Under 5
+// choices show as a size bar, more as one dropdown pill (Tef, 2026-12-15: flavors had no selector).
+// Component variants (a salad's protein and dressing swaps) stay on the item page.
+export function cardChoices(item: MenuItem, variantId: string | undefined): ItemVariant[] {
+  const sizes = personalSizes(item, recipeSizes(item, variantId), variantId);
+  if (sizes.length) return sizes;
+  if (item.variantGroupKind === "component") return [];
+  const variants = item.variants ?? [];
+  return variants.length > 1 ? variants : [];
+}
 
 const norm = (label: string) => label.trim().toLowerCase().replace(/\s+/g, " ");
 
@@ -44,6 +67,8 @@ export function matchSize(from: MenuItem, fromId: string, to: MenuItem): string 
   if (index < 0 || !toSizes.length) return undefined;
   const same = toSizes.find((variant) => norm(variant.label) === norm(fromSizes[index].label));
   if (same) return same.id;
+  // Flavors only follow the same flavor.
+  if (!variantLabelParts(fromSizes[index].label).size) return undefined;
   const fromValues = numbers(from);
   const toValues = numbers(to);
   const picked = fromValues[index];

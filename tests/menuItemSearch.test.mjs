@@ -27,10 +27,10 @@ const index = [{
 test("menu search matches name tokens in order with intervening words", () => {
   assert.deepEqual(
     searchAllContent(index, "lavender matcha").map((result) => result.item.name),
-    ["Lavender Matcha", "Iced Lavender Cream Matcha"],
+    // In-order names first; a name with the words in another order still matches, last (loose search, 2026-12-15).
+    ["Lavender Matcha", "Iced Lavender Cream Matcha", "Matcha Lavender"],
   );
   assert.equal(searchAllContent(index, "caramel latte")[0].item.name, "Iced Caramel Protein Latte");
-  assert.equal(searchAllContent(index, "lavender matcha").some((result) => result.item.name === "Matcha Lavender"), false);
 });
 
 test("Starbucks search result names omit selected size suffixes", () => {

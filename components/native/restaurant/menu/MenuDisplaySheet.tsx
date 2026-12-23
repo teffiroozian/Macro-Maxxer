@@ -37,7 +37,7 @@ export default function MenuDisplaySheet({ layout, mode, filters, onLayout, onCh
         {MODES.map((option) => {
           const on = option.mode === mode;
           return (
-            <button key={option.mode} type="button" role="radio" aria-checked={on} onClick={() => onChange({ ...filters, cardDisplayOverride: option.mode })} className={`min-w-0 cursor-pointer rounded-[18px] p-3 text-left focus-ring ${on ? "bg-accent-soft shadow-[inset_0_0_0_2px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1px_rgb(0_0_0/0.08)] dark:shadow-[inset_0_0_0_1px_var(--border-hairline)]"}`}>
+            <button key={option.mode} type="button" role="radio" aria-checked={on} onClick={() => onChange({ ...filters, cardDisplayOverride: option.mode })} className={`min-w-0 cursor-pointer rounded-[18px] p-3 text-left focus-ring ${on ? "bg-slate-100 dark:bg-surface-hover shadow-[inset_0_0_0_2px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1px_rgb(0_0_0/0.08)] dark:shadow-[inset_0_0_0_1px_var(--border-hairline)]"}`}>
               <span className="block text-[15px] font-bold leading-5">{option.label}</span>
               <span className="mt-1.5 flex flex-wrap gap-x-2.5 gap-y-1">
                 {option.macros.map(([key, label]) => <span key={key} className="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-300"><span aria-hidden="true" className={`size-2 rounded-full ${macroColorTokens[key].segmentClassName}`} />{label}</span>)}

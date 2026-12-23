@@ -1,7 +1,8 @@
 "use client";
 import { BackButton } from "@/components/native/kit/Surface";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Check, LayoutList } from "lucide-react";
+import { LayoutList } from "lucide-react";
+import AppleMenu from "@/components/native/kit/AppleMenu";
 import ChipotleReadyMadeMenu from "@/components/native/chipotle/ChipotleReadyMadeMenu";
 import { getCategoryIcon } from "@/data/menuCategoryIcons";
 import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
@@ -34,7 +35,6 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
 }) {
   const [active, setActive] = useState(current);
   const section = sections.find((entry) => entry.id === active) ?? sections[0];
-  const [picker, setPicker] = useState(false);
   const strip = useRef<HTMLDivElement>(null);
   // While a tap's jump is running, scrolling must not move the active tab.
   const jumping = useRef(0);
@@ -99,16 +99,10 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
     const left = tab.offsetLeft - strip.current.scrollLeft;
     if (left < 0 || left + tab.offsetWidth > strip.current.clientWidth) strip.current.scrollTo({ left: tab.offsetLeft - 8, behavior: jumping.current ? "instant" : "smooth" }); // Two smooth scrolls at once cancel each other in Chrome/WebKit.
   }, [active]);
-  useEffect(() => {
-    if (!picker) return;
-    const close = (event: KeyboardEvent) => { if (event.key === "Escape") setPicker(false); };
-    window.addEventListener("keydown", close);
-    return () => window.removeEventListener("keydown", close);
-  }, [picker]);
 
   // Jumps are instant: a long smooth scroll over a big menu is slow and is
   // cancelled by the tab strip's own scroll.
-  const pick = (id: string) => { setPicker(false); setActive(id); jumpTo(id, false); };
+  const pick = (id: string) => { setActive(id); jumpTo(id, false); };
   if (!section) return null;
   return (
     <>
@@ -125,13 +119,8 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
       </header>
 
       <main className="native-nav-page min-h-[var(--app-viewport-height)] bg-slate-50 pb-6 pl-[var(--safe-area-left)] pr-[var(--safe-area-right)] pt-[calc(var(--safe-area-top)+52px)] text-slate-900 dark:bg-app-background dark:text-slate-50">
-        <nav aria-label="Menu categories" className={`sticky ${picker ? "z-[calc(var(--z-nav)+1)]" : "z-[var(--z-sticky)]"} bg-slate-50 px-3.5 pb-3 pt-1 dark:bg-app-background`} style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
+        <nav aria-label="Menu categories" className={`sticky z-[var(--z-sticky)] bg-slate-50 px-3.5 pb-3 pt-1 dark:bg-app-background`} style={{ top: `calc(var(--safe-area-top) + ${HEADER}px)` }}>
           <div className="flex items-center rounded-full bg-white p-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_6px_16px_-8px_rgb(15_23_42/0.25)] dark:bg-surface-card">
-            <button type="button" aria-label="All categories" aria-haspopup="listbox" aria-expanded={picker} onClick={() => setPicker(!picker)}
-              className="relative flex h-[38px] w-[42px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-slate-100 text-slate-700 dark:bg-surface-hover dark:text-slate-200 focus-ring">
-              <LayoutList size={18} strokeWidth={2.2} aria-hidden="true" />
-            </button>
-            <span aria-hidden="true" className="mx-1.5 h-6 w-px shrink-0 bg-slate-200 dark:bg-divider" />
             <div ref={strip} className="relative flex min-w-0 flex-1 gap-0.5 overflow-x-auto rounded-full [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {sections.map((entry) => {
                 const on = entry.id === section.id;
@@ -144,28 +133,13 @@ export default function ExploreCategoryPage({ restaurantId, restaurantName, rest
                 );
               })}
             </div>
+            <span aria-hidden="true" className="mx-1.5 h-6 w-px shrink-0 bg-slate-200 dark:bg-divider" />
+            {/* All categories: on the right, no fill, just the divider and the icon (Tef, 2026-12-14). */}
+            <span className="relative flex h-[38px] w-[42px] shrink-0 items-center justify-center rounded-full text-slate-700 active:opacity-70 focus-within:ring-2 focus-within:ring-accent-strong dark:text-slate-200">
+              <LayoutList size={19} strokeWidth={2.2} aria-hidden="true" />
+              <AppleMenu label="All categories" selected={section.id} onSelect={pick} options={sections.map((entry) => ({ id: entry.id, label: `${entry.label} (${entry.items.length})` }))} />
+            </span>
           </div>
-          {picker ? (
-            <>
-              <div aria-hidden="true" className="fixed inset-0 z-[-1]" onClick={() => setPicker(false)} />
-              <ul role="listbox" aria-label="All categories" className="native-menu-pop absolute left-3.5 top-full z-10 -mt-1 max-h-[calc(var(--app-viewport-height)-var(--safe-area-top)-var(--safe-area-bottom)-140px)] w-[250px] overflow-y-auto overscroll-contain rounded-3xl bg-white p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_24px_48px_-16px_rgb(15_23_42/0.4)] dark:bg-surface-card">
-                {sections.map((entry) => {
-                  const on = entry.id === section.id;
-                  const Icon = getCategoryIcon(entry.id);
-                  return (
-                    <li key={entry.id}>
-                      <button type="button" role="option" aria-selected={on} onClick={() => pick(entry.id)} className={`flex h-[50px] w-full cursor-pointer items-center gap-3 rounded-2xl px-2.5 text-left focus-ring ${on ? "bg-accent-soft" : "active:bg-slate-100 dark:active:bg-surface-hover"}`}>
-                        <Icon size={18} strokeWidth={2.1} className="shrink-0 text-slate-500 dark:text-slate-400" aria-hidden="true" />
-                        <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{entry.label}</span>
-                        <span className="text-sm tabular-nums text-slate-500 dark:text-slate-400">{entry.items.length}</span>
-                        {on ? <Check size={16} strokeWidth={2.8} className="shrink-0 text-accent-strong" aria-hidden="true" /> : <span className="w-4" />}
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            </>
-          ) : null}
         </nav>
         <ChipotleReadyMadeMenu restaurantId={restaurantId} items={allItems} sizePreference={sizePreference} stickyTop={HEADER + 58} anchored
           inCart={inCart} onOpen={onOpen} onAdd={onAdd} onRemove={onRemove} />

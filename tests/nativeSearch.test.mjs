@@ -100,7 +100,7 @@ test("search ranking and filters reuse menu metrics and keep relevance order for
   const filtered = filterSearchResults(results,{caloriesMax:450});
   assert.ok(filtered.length > 0);
   assert.ok(filtered.every(r => r.kind === "menu-item" && nativeResultPresentation(r).nutrition.calories <= 450));
-  assert.match(rankingNote(rankSearchResults(results,{metric:"score",direction:"high"})[0],{metric:"score",direction:"high"}),/^\d+\.\dg \/ 100 cal$/);
+  assert.equal(rankingNote(rankSearchResults(results,{metric:"score",direction:"high"})[0],{metric:"score",direction:"high"}),"");
   assert.equal(rankingNote(results[0],{metric:"protein",direction:"high"}),"");
 });
 

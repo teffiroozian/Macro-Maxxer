@@ -14,10 +14,7 @@ export const DEFAULT_SORT_CHOICES: { value: SortOption; label: string }[] = [
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN, label: "Highest protein" },
   { value: SORT_OPTION_VALUES.HIGHEST_PROTEIN_SCORE, label: "Protein Score" },
   { value: SORT_OPTION_VALUES.LOWEST_CALORIES, label: "Lowest calories" },
-  { value: SORT_OPTION_VALUES.LOWEST_CARBS, label: "Lowest carbs" },
-  { value: SORT_OPTION_VALUES.LOWEST_FAT, label: "Lowest fat" },
   { value: SORT_OPTION_VALUES.HIGHEST_FIBER, label: "Highest fiber" },
-  { value: SORT_OPTION_VALUES.DEFAULT_ORDER, label: "Menu order" },
 ];
 
 let cache: Preferences | null = null;

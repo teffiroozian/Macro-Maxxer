@@ -1,5 +1,6 @@
 import { NativeTabBar, nativeTabBarAvailable } from "@/hooks/useNativeGlassTabBar";
 import { clearPressState } from "@/lib/native/pressState";
+import { isRestoringScroll, rememberScroll } from "@/lib/native/scrollMemory";
 
 // iOS-style push and pop between screens, with the View Transitions API.
 // The browser snapshots the old screen first, then runs the navigation, then
@@ -10,7 +11,8 @@ import { clearPressState } from "@/lib/native/pressState";
 // while the next page renders, then the whole web view slides in. Nothing in
 // the page itself moves or changes.
 //
-// The swipe-back gesture never comes through here: WKWebView animates that
+// The swipe-back gesture comes through __mmSwipeBack (below) when the app
+// kept a picture of the screen underneath; otherwise WKWebView animates that
 // one itself. Tab switches don't either, as on iOS. Browsers without view
 // transitions just navigate.
 
@@ -36,7 +38,8 @@ function afterNavigation(before: string) {
       const now = Date.now();
       if (now - started > TIMEOUT_MS) return resolve();
       const moved = window.location.href !== before;
-      const loading = document.querySelector("[data-route-loading]") !== null;
+      // Still putting the page back where it was left (scrollMemory): not drawn yet.
+      const loading = document.querySelector("[data-route-loading]") !== null || isRestoringScroll();
       if (moved && !loading) {
         const next = `${document.documentElement.scrollHeight}:${document.body.getElementsByTagName("*").length}:${Math.round(window.scrollY)}`;
         if (next !== signature) {
@@ -115,6 +118,7 @@ async function nativeSlide(direction: SlideDirection, navigate: () => void) {
     if (typeof CSSTransition !== "undefined" && animation instanceof CSSTransition) animation.finish();
   }
   holdImages();
+  if (direction === "forward") rememberScroll();
   await afterPaint();
   let navigated = false;
   const go = () => { if (!navigated) { navigated = true; navigate(); } };
@@ -162,3 +166,26 @@ export function slideTo(direction: SlideDirection, navigate: () => void) {
 
 export const slideForward = (navigate: () => void) => slideTo("forward", navigate);
 export const slideBack = (navigate: () => void) => slideTo("back", navigate);
+
+// The app's own edge swipe (NativeTabBarPlugin.edgePanned) slides the page off over a picture of
+// the screen underneath, then calls this to go back under that picture; it lifts the picture once
+// the page is drawn, so the person never sees a blank or half-built screen.
+declare global { interface Window { __mmSwipeBack?: () => Promise<boolean> } }
+if (typeof window !== "undefined") {
+  window.__mmSwipeBack = async () => {
+    const before = window.location.href;
+    holdImages();
+    rememberScroll();
+    window.history.back();
+    await afterNavigation(before);
+    await decodeVisibleImages();
+    return window.location.href !== before;
+  };
+}
+
+// A push that slides in the app (so the edge swipe has the screen underneath to show) and is a
+// plain push on the website.
+export function pushScreen(push: () => void) {
+  if (typeof window !== "undefined" && nativeTabBarAvailable()) slideForward(push);
+  else push();
+}

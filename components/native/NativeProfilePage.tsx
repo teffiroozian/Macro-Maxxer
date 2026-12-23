@@ -1,18 +1,15 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowDownWideNarrow, Check, ChevronRight, MessageCircle, Shield, Store, Wrench, Zap } from "lucide-react";
+import { ArrowDownWideNarrow, Check, ChevronRight, Drumstick, Flame, Leaf, MessageCircle, Shield, Store, Wrench, Zap, type LucideIcon } from "lucide-react";
 import OrderSheet from "@/components/native/order/OrderSheet";
-import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { FeedbackSheet, RequestRestaurantSheet } from "@/components/native/profile/ProfileForms";
 import { Group, Row } from "@/components/native/profile/ProfileRows";
 import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
 import { card, muted } from "@/components/native/saved/savedStyles";
 import { useSavedLibrary, useStorageReady } from "@/hooks/useHomeCollections";
-import { buildCartMacroTotals } from "@/lib/cart/nutrition";
 import { DEV_UNLOCK_KEY, devPageAlwaysOn } from "@/lib/native/devTools";
 import { DEFAULT_SORT_CHOICES, setPreferences, usePreferences } from "@/lib/native/preferences";
-import { getProteinPer100Calories } from "@/lib/nutrition";
 import { getAllRestaurants } from "@/lib/restaurants";
 
 const restaurants = getAllRestaurants();
@@ -29,10 +26,15 @@ function Toggle({ on, label, onChange }: { on: boolean; label: string; onChange:
   );
 }
 
-function Choice({ label, on, onPick }: { label: string; on: boolean; onPick: () => void }) {
+const SORT_ICONS: Record<string, LucideIcon> = { "highest-protein": Drumstick, "highest-protein-score": Zap, "lowest-calories": Flame, "highest-fiber": Leaf };
+
+function Choice({ label, Icon, on, onPick }: { label: string; Icon?: LucideIcon; on: boolean; onPick: () => void }) {
   return (
     <button type="button" role="radio" aria-checked={on} onClick={onPick} className="flex min-h-[52px] w-full cursor-pointer items-center justify-between gap-3 text-left text-base focus-ring">
-      <span className={on ? "font-bold" : "font-medium"}>{label}</span>
+      <span className="flex items-center gap-3">
+        {Icon ? <span className="flex size-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Icon size={16} strokeWidth={2.2} aria-hidden="true" /></span> : null}
+        <span className={on ? "font-bold" : "font-medium"}>{label}</span>
+      </span>
       {on ? <Check size={18} strokeWidth={2.6} className="text-accent-strong dark:text-accent" aria-hidden="true" /> : null}
     </button>
   );
@@ -80,8 +82,6 @@ export default function NativeProfilePage() {
   // Stats come from what's saved on this device.
   const firstUse = Math.min(...orders.map((o) => o.placedAt), ...meals.map((m) => m.savedAt), ...items.map((i) => i.savedAt));
   const since = Number.isFinite(firstUse) ? `Since ${new Date(firstUse).toLocaleDateString("en-US", { month: "long", year: new Date(firstUse).getFullYear() === new Date().getFullYear() ? undefined : "numeric" })}` : "";
-  const all = buildCartMacroTotals(orders.flatMap((o) => o.items));
-  const average = orders.length ? getProteinPer100Calories(all.protein, all.calories) : undefined;
   const counts = new Map<string, number>();
   for (const order of orders) for (const id of new Set(order.items.map((i) => i.restaurantId))) counts.set(id, (counts.get(id) ?? 0) + 1);
   const spots = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 4).flatMap(([id]) => restaurants.find((r) => r.id === id) ?? []);
@@ -98,16 +98,10 @@ export default function NativeProfilePage() {
         <div className="grid grid-cols-3">
           <Stat value={ready ? orders.length : 0} label="Orders logged" />
           <Stat value={ready ? meals.length : 0} label="Saved meals" />
-          <Stat value={ready ? items.length : 0} label="Items saved" />
+          <Stat value={ready ? counts.size : 0} label="Restaurants" />
         </div>
-        {typeof average === "number" && prefs.showProteinScore ? (
-          <p className="mt-4 flex items-center justify-between gap-3 border-t border-slate-100 pt-3.5 dark:border-divider">
-            <span className="text-sm text-slate-600 dark:text-slate-300">Average order</span>
-            <span role="img" aria-label={`${average.toFixed(1)} grams of protein per 100 calories`}><NativeProteinScorePill score={average} className="text-[12.5px]" /></span>
-          </p>
-        ) : null}
         {spots.length ? (
-          <p className={`flex items-center justify-between gap-3 ${typeof average === "number" && prefs.showProteinScore ? "mt-3" : "mt-4 border-t border-slate-100 pt-3.5 dark:border-divider"}`}>
+          <p className={`flex items-center justify-between gap-3 mt-4 border-t border-slate-100 pt-3.5 dark:border-divider`}>
             <span className="text-sm text-slate-600 dark:text-slate-300">Go-to spots</span>
             <span className="flex" aria-label={spots.map((r) => r.name).join(", ")}>
               {spots.map((r, i) => <span key={r.id} className={`flex rounded-full ring-2 ring-white dark:ring-surface-card ${i ? "-ml-2" : ""}`}><NativeRestaurantLogo src={r.logo} size={34} /></span>)}
@@ -139,7 +133,7 @@ export default function NativeProfilePage() {
       {sheet === "sort" ? (
         <OrderSheet title="Default sort" onClose={close}>
           <div role="radiogroup" aria-label="Default sort" className="[&>*+*]:border-t [&>*+*]:border-slate-100 dark:[&>*+*]:border-divider">
-            {DEFAULT_SORT_CHOICES.map((c) => <Choice key={c.value} label={c.label} on={c.value === prefs.defaultSort} onPick={() => { setPreferences({ defaultSort: c.value }); close(); }} />)}
+            {DEFAULT_SORT_CHOICES.map((c) => <Choice key={c.value} label={c.label} Icon={SORT_ICONS[c.value]} on={c.value === prefs.defaultSort} onPick={() => { setPreferences({ defaultSort: c.value }); close(); }} />)}
           </div>
         </OrderSheet>
       ) : null}

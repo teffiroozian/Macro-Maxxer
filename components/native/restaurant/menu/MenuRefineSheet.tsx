@@ -35,7 +35,7 @@ const rangeStyle = (color: string, fill: number) => ({ "--range-color": color, "
 // categories it covers and the nutrition limits. Each part folds away and shows
 // its current choice. Shared by the full menu, the Ingredients view and the
 // Explore pages (which hide Categories, since they are one category).
-export default function MenuRefineSheet({ menu, view, matching, action, disabled, showCategories = true, onFilters, onSort, onReset, onClose }: {
+export default function MenuRefineSheet({ menu, view, matching, action, disabled, showCategories = true, only, onFilters, onSort, onReset, onClose }: {
   menu: RestaurantMenu;
   view: RestaurantMenuView;
   // Items left after every limit, shown beside each active limit.
@@ -43,6 +43,46 @@ export default function MenuRefineSheet({ menu, view, matching, action, disabled
   action: string;
   disabled: boolean;
   showCategories?: boolean;
+  // The Full menu's bar opens one part on its own (F1, Tef 2026-12-15).
+  only?: "categories" | "nutrition";
+  onFilters: (filters: Filters) => void;
+  onSort: (sort: SortOption) => void;
+  onReset: () => void;
+  onClose: () => void;
+}) {
+  if (only) return <RefinePart part={only} menu={menu} view={view} matching={matching} action={action} disabled={disabled} onFilters={onFilters} onReset={onReset} onClose={onClose} />;
+  return <RefineAll menu={menu} view={view} matching={matching} action={action} disabled={disabled} showCategories={showCategories} onFilters={onFilters} onSort={onSort} onReset={onReset} onClose={onClose} />;
+}
+
+function RefinePart({ part, menu, view, matching, action, disabled, onFilters, onReset, onClose }: {
+  part: "categories" | "nutrition";
+  menu: RestaurantMenu;
+  view: RestaurantMenuView;
+  matching: number;
+  action: string;
+  disabled: boolean;
+  onFilters: (filters: Filters) => void;
+  onReset: () => void;
+  onClose: () => void;
+}) {
+  const nutritionSet = countActive(view.filters);
+  return (
+    <MenuSheet title={part === "categories" ? "Categories" : "Nutrition"} badge={part === "nutrition" ? nutritionSet || undefined : undefined} action={action} disabled={disabled}
+      onReset={part === "nutrition" ? () => onFilters(clearNutrition(view.filters)) : onReset} onClose={onClose}>
+      {part === "categories"
+        ? <Categories menu={menu} filters={view.filters} onChange={onFilters} />
+        : <Nutrition items={menu.items} filters={view.filters} matching={matching} onChange={onFilters} />}
+    </MenuSheet>
+  );
+}
+
+function RefineAll({ menu, view, matching, action, disabled, showCategories, onFilters, onSort, onReset, onClose }: {
+  menu: RestaurantMenu;
+  view: RestaurantMenuView;
+  matching: number;
+  action: string;
+  disabled: boolean;
+  showCategories: boolean;
   onFilters: (filters: Filters) => void;
   onSort: (sort: SortOption) => void;
   onReset: () => void;
@@ -100,7 +140,7 @@ function Fold({ title, Icon, summary, open, onToggle, children }: { title: strin
   return (
     <section aria-label={title} className="mb-2.5 rounded-3xl bg-white shadow-[0_0_0_1px_rgb(15_23_42/0.07),0_1px_2px_rgb(15_23_42/0.04)] dark:bg-surface-card dark:shadow-[0_0_0_1px_var(--border-hairline)]">
       <button type="button" aria-expanded={open} onClick={onToggle} className="flex h-[62px] w-full cursor-pointer items-center gap-3 rounded-3xl px-3.5 text-left focus-ring">
-        <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent-strong" aria-hidden="true"><Icon size={18} strokeWidth={2.3} /></span>
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 dark:bg-surface-hover text-slate-700 dark:text-slate-200" aria-hidden="true"><Icon size={18} strokeWidth={2.3} /></span>
         <span className="flex-1 font-heading text-[17px] font-bold tracking-[-0.02em]">{title}</span>
         <span className="max-w-[45%] truncate text-[15px] font-semibold text-accent-strong">{summary}</span>
         <ChevronDown size={18} strokeWidth={2.4} className={`shrink-0 text-slate-400 transition-transform duration-150 motion-reduce:transition-none ${open ? "rotate-180" : ""}`} aria-hidden="true" />
@@ -123,7 +163,7 @@ function RankRows({ menu, sort, onSort }: { menu: RestaurantMenu; sort: SortOpti
       </button>
       {on && metric ? (
         <button type="button" onClick={() => onSort(toRankSort(metric, direction === "highest" ? "lowest" : "highest"))} aria-label={`${direction === "highest" ? "Highest" : "Lowest"} first, tap to flip`}
-          className="flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-full bg-accent-soft pl-2 pr-2.5 text-[13px] font-bold text-accent-strong focus-ring">
+          className="flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-full bg-slate-100 dark:bg-surface-hover pl-2 pr-2.5 text-[13px] font-bold text-slate-700 dark:text-slate-200 focus-ring">
           {direction === "highest" ? <ArrowDown size={14} strokeWidth={2.6} aria-hidden="true" /> : <ArrowUp size={14} strokeWidth={2.6} aria-hidden="true" />}
           {direction === "highest" ? "Highest" : "Lowest"}
         </button>
@@ -196,7 +236,7 @@ function Categories({ menu, filters, onChange }: { menu: RestaurantMenu; filters
             <li key={category.id} className="relative overflow-hidden border-t border-slate-100 first:border-t-0 dark:border-divider">
               <SwipeOnly label={category.label} onOnly={() => only(category.id)}>
               <button type="button" role="checkbox" aria-checked={state === "some" ? "mixed" : state === "all"} onClick={() => onChange(toggleCategoryMembership(filters, selected, category.id, state))} className="flex h-12 w-full cursor-pointer items-center gap-3 bg-[var(--sheet-row-bg,transparent)] text-left focus-ring">
-                <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent-strong dark:text-white" : state === "some" ? "bg-accent-soft text-accent-strong shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
+                <span className={`flex size-[22px] shrink-0 items-center justify-center rounded-[7px] ${state === "all" ? "bg-accent-strong text-white dark:bg-accent-strong dark:text-white" : state === "some" ? "bg-slate-100 dark:bg-surface-hover text-slate-700 dark:text-slate-200 shadow-[inset_0_0_0_1.5px_var(--product-accent)]" : "bg-surface-card shadow-[inset_0_0_0_1.5px_var(--border-control)]"}`} aria-hidden="true">
                   {state === "all" ? <Check size={14} strokeWidth={3.4} /> : state === "some" ? <Minus size={14} strokeWidth={3.4} /> : null}
                 </span>
                 <span className="min-w-0 flex-1 truncate text-base font-medium">{category.label}</span>
@@ -239,7 +279,7 @@ function SwipeOnly({ label, onOnly, children }: { label: string; onOnly: () => v
       style={{ touchAction: "pan-y" }}
       className="relative"
     >
-      <span aria-hidden="true" className={`absolute inset-y-0 right-0 flex items-center justify-end rounded-l-xl pr-3 text-sm font-bold transition-colors ${dx >= SWIPE_ONLY ? "bg-accent-strong text-white" : "bg-accent-soft text-accent-strong"}`} style={{ width: Math.max(dx, 0) }}>{dx > 30 ? "Only" : ""}</span>
+      <span aria-hidden="true" className={`absolute inset-y-0 right-0 flex items-center justify-end rounded-l-xl pr-3 text-sm font-bold transition-colors ${dx >= SWIPE_ONLY ? "bg-accent-strong text-white" : "bg-slate-100 dark:bg-surface-hover text-slate-700 dark:text-slate-200"}`} style={{ width: Math.max(dx, 0) }}>{dx > 30 ? "Only" : ""}</span>
       <div className={`relative bg-white dark:bg-surface-card ${dx ? "" : "transition-transform duration-200 ease-out"}`} style={{ transform: `translateX(${-dx}px)` }}>
         {children}
       </div>

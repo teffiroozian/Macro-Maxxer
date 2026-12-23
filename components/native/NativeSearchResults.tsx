@@ -1,12 +1,13 @@
 "use client";
 import { LayoutGrid, Rows3, X } from "lucide-react";
 import type { Filters } from "@/lib/menuSections/filterOptions";
-import { ALL_SCOPE_ITEM_LIMIT, ALL_SCOPE_RESTAURANT_LIMIT, rankingNote, searchFilterChips, type NativeSearchScope, type SearchRanking, type ServingRestaurant } from "@/lib/native/searchResults";
+import { ALL_SCOPE_ITEM_LIMIT, ALL_SCOPE_RESTAURANT_LIMIT, rankingNote, rankingScore, searchFilterChips, type NativeSearchScope, type SearchRanking, type ServingRestaurant } from "@/lib/native/searchResults";
 import { nativeResultCount, nativeResultKey } from "@/lib/search/nativeSearchPresentation";
 import type { ContentSearchResult } from "@/lib/search/searchAllContent";
 import type { SearchIndexEntry } from "@/lib/search/searchIndex";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import type { SearchResult } from "@/types/search";
+import { setPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
 import NativeMenuItemCard from "./search/NativeMenuItemCard";
 import NativeNoResults from "./search/NativeNoResults";
 import NativeRestaurantRow from "./search/NativeRestaurantRow";
@@ -72,7 +73,7 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
 
   const servingCards = (list: ServingRestaurant[]) => (
     <ul className="flex flex-col gap-2.5">
-      {list.map((entry) => <NativeServingRow key={entry.restaurant.id} serving={entry} query={shownQuery} onSelect={(selected) => onSelect({ kind: "restaurant", restaurant: selected })} />)}
+      {list.map((entry) => <NativeServingRow key={entry.restaurant.id} serving={entry} query={shownQuery} onSelect={(selected) => { setPendingMenuSearch(selected.id, shownQuery); onSelect({ kind: "restaurant", restaurant: selected }); }} />)}
     </ul>
   );
   const heading = (title: string, detail?: string) => (
@@ -109,7 +110,7 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
         <div className="flex min-h-11 flex-wrap items-center gap-2 px-0.5 py-1">
           <p aria-live="polite" className="mr-auto text-sm text-slate-600 dark:text-slate-300">{chips.length ? <>{items.length} of {totalItems}<span className="sr-only"> menu items</span></> : nativeResultCount(totalItems, "menu-items")}</p>
           {chips.map((chip) => (
-            <button key={chip.key} type="button" onClick={() => onFilters({ ...filters, [chip.key]: undefined })} aria-label={`Remove filter: ${chip.label}`} className="relative flex h-9 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-accent-soft px-3 text-sm font-semibold text-accent-strong before:absolute before:-inset-y-1 before:inset-x-0 focus-ring">{chip.label}<X size={13} strokeWidth={3} aria-hidden="true" /></button>
+            <button key={chip.key} type="button" onClick={() => onFilters({ ...filters, [chip.key]: undefined })} aria-label={`Remove filter: ${chip.label}`} className="relative flex h-9 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full bg-slate-100 dark:bg-surface-hover px-3 text-sm font-semibold text-slate-700 dark:text-slate-200 before:absolute before:-inset-y-1 before:inset-x-0 focus-ring">{chip.label}<X size={13} strokeWidth={3} aria-hidden="true" /></button>
           ))}
           <button type="button" onClick={() => onLayout(layout === "list" ? "grid" : "list")} aria-label={`Show as ${layout === "list" ? "grid" : "list"}`} className="-mr-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-600 active:bg-slate-900/[.06] dark:text-slate-300 dark:active:bg-surface-hover focus-ring">
             {layout === "list" ? <LayoutGrid size={19} strokeWidth={2.2} aria-hidden="true" /> : <Rows3 size={19} strokeWidth={2.2} aria-hidden="true" />}
@@ -117,7 +118,7 @@ export default function NativeSearchResults({ query, pending, loadingItems, scop
         </div>
         {items.length ? (
           <div className={`grid ${layout === "grid" ? "grid-cols-2 gap-3" : "grid-cols-1 gap-2.5"}`}>
-            {items.map((result) => <NativeMenuItemCard key={nativeResultKey(result)} result={result} layout={layout} note={rankingNote(result, ranking)} onSelect={onSelect} />)}
+            {items.map((result) => <NativeMenuItemCard key={nativeResultKey(result)} result={result} layout={layout} note={rankingNote(result, ranking)} score={rankingScore(result, ranking)} onSelect={onSelect} />)}
           </div>
         ) : <NativeNoResults title="No items fit these filters" detail={`Loosen or clear them to see ${nativeResultCount(totalItems, "menu-items")} for “${shownQuery}”.`} primary={{ label: "Clear filters", onClick: () => onFilters({}) }} />}
       </>
