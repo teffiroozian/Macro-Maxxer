@@ -508,6 +508,7 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             visible: call.getBool("visible") ?? false,
             active: call.getString("active") ?? "",
             badge: call.getInt("badge") ?? 0,
+            canClear: call.getBool("canClear") ?? false,
             dark: call.getBool("dark") ?? false,
             frame: CGRect(
                 x: call.getDouble("x") ?? 0,
@@ -527,6 +528,9 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 glassBar.onTap = { [weak self] id in
                     self?.notifyListeners("tap", data: ["id": id])
                 }
+                glassBar.onClear = { [weak self] in
+                    self?.notifyListeners("clear", data: [:])
+                }
                 host.addSubview(glassBar)
                 self.bar = glassBar
             }
@@ -541,6 +545,7 @@ struct GlassTabBarState {
     var visible: Bool
     var active: String
     var badge: Int
+    var canClear: Bool
     var dark: Bool
     var frame: CGRect
 }
@@ -552,6 +557,7 @@ struct GlassTabBarState {
 @available(iOS 26.0, *)
 final class GlassTabBar: UIView, UITabBarDelegate {
     var onTap: ((String) -> Void)?
+    var onClear: (() -> Void)?
 
     private struct Tab {
         let id: String
@@ -579,7 +585,7 @@ final class GlassTabBar: UIView, UITabBarDelegate {
     private let orderGlass = UIVisualEffectView()
     private let orderButton = UIButton(type: .custom)
     private let badgeLabel = UILabel()
-    private var state = GlassTabBarState(visible: false, active: "", badge: 0, dark: false, frame: .zero)
+    private var state = GlassTabBarState(visible: false, active: "", badge: 0, canClear: false, dark: false, frame: .zero)
     // What the bar shows right now. A tap sets it at once, so the icon turns
     // green on touch instead of after the page has changed.
     private var shownActive = ""
@@ -694,7 +700,18 @@ final class GlassTabBar: UIView, UITabBarDelegate {
         hasLaidOut = true
     }
 
+    // Hold the bag, slide up to Clear order and let go (Tef, 2026-12-23): the system's own
+    // hold menu. A plain tap still opens the order. No menu while there is nothing to clear.
+    private lazy var orderMenu = UIMenu(children: [
+        UIAction(title: "Clear order", image: UIImage(systemName: "trash"), attributes: .destructive) { [weak self] _ in
+            self?.onClear?()
+        },
+    ])
+
     private func configure(animated: Bool) {
+        let menu = state.canClear ? orderMenu : nil
+        if orderButton.menu !== menu { orderButton.menu = menu }
+
         let index = tabs.firstIndex { $0.id == shownActive }
         let item = index.map { items[$0] }
         if tabBar.selectedItem !== item {

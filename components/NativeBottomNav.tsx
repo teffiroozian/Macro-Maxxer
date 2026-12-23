@@ -1,8 +1,8 @@
 "use client";
 
-import { Bookmark, CircleUserRound, Home, Store } from "lucide-react";
+import { Bookmark, CircleUserRound, Home, Store, Trash2 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useMemo, useRef, type ReactNode } from "react";
+import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
 // Registers the edge swipe-back handler on every screen.
 import "@/lib/native/pageTransition";
 import { restoreScroll } from "@/lib/native/scrollMemory";
@@ -12,6 +12,11 @@ import { hapticSelection } from "@/lib/native/haptics";
 import { requestSavedTab } from "@/lib/native/savedTabRequest";
 import { requestSearchReset } from "@/lib/native/searchReset";
 import OrderBagIcon from "@/components/icons/OrderBagIcon";
+import { ActionSheet } from "@/components/native/kit/Sheet";
+import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
+import { useLongPress } from "@/hooks/useLongPress";
+import { useMealEditActions } from "@/hooks/useMealEditActions";
+import { restoreOrder } from "@/lib/native/orderWorkspace";
 import { useNativeSearchKeyboard } from "@/hooks/useNativeSearchKeyboard";
 import { useNativeGlassTabBar } from "@/hooks/useNativeGlassTabBar";
 import { getActiveNativeDestination, getOrderCountLabel, type NativeDestination } from "@/lib/native/navigation";
@@ -60,7 +65,7 @@ function NativeTab({ label, active, onClick, children }: {
 export default function NativeBottomNav() {
   const pathname = usePathname();
   const router = useRouter();
-  const { items } = useCart();
+  const { items, clearCart, changeItems } = useCart();
   const { guardNavigation } = useBuildInProgressGuard();
   const cartCount = useMemo(() => items.reduce((total, item) => total + item.quantity, 0), [items]);
   const root = getActiveNativeDestination(pathname);
@@ -93,15 +98,34 @@ export default function NativeBottomNav() {
   // iOS 26+: a real Liquid Glass bar is drawn natively over this one. This
   // bar stays in place, invisible, so the native one can copy its position.
   const navRef = useRef<HTMLElement>(null);
+  // Hold the bag to clear the order, with Undo instead of a question first (Tef, 2026-12-23).
+  // Not while a saved meal is being edited: its items stand in for the order then.
+  const { edit } = useMealEditActions();
+  const canClear = cartCount > 0 && !edit;
+  const [clearing, setClearing] = useState(false);
+  const [notice, setNotice] = useState<SavedNotice | null>(null);
+  const closeClearing = useCallback(() => setClearing(false), []);
+  const closeNotice = useCallback(() => setNotice(null), []);
+  const clearOrder = () => {
+    setClearing(false);
+    if (!canClear) return;
+    const previous = items;
+    clearCart();
+    setNotice({ id: Date.now(), text: "Order cleared", undo: () => changeItems((current) => restoreOrder(current, previous)) });
+  };
+  const holdBag = useLongPress(canClear ? () => setClearing(true) : undefined);
   const nativeGlass = useNativeGlassTabBar({
     navRef,
     active: destination,
     badge: cartCount,
+    canClear,
     keyboardOpen,
+    onClear: clearOrder,
     onTap: (id) => navigate(NATIVE_HREFS[id], id),
   });
 
   return (
+    <>
     <nav
       ref={navRef}
       aria-label="Primary navigation"
@@ -128,6 +152,7 @@ export default function NativeBottomNav() {
         aria-label={getOrderCountLabel(cartCount)}
         aria-current={destination === "order" ? "page" : undefined}
         onClick={() => navigate("/cart", "order")}
+        {...holdBag}
         className={`glass-surface native-order-tab flex size-[62px] flex-none cursor-pointer items-center justify-center rounded-full transition-colors duration-200 ease-out focus-ring ${
           destination === "order" ? "native-order-active text-white dark:text-slate-950" : "text-slate-700 dark:text-slate-300 active:bg-slate-900/[.06] dark:active:bg-surface-hover"
         }`}
@@ -135,5 +160,9 @@ export default function NativeBottomNav() {
         <OrderBagIcon count={cartCount} />
       </button>
     </nav>
+    {/* iOS 26 shows its own menu above the bag; the web bar asks with a sheet. */}
+    {clearing ? <ActionSheet title="Your order" onClose={closeClearing} actions={[{ label: "Clear order", icon: Trash2, destructive: true, onSelect: clearOrder }]} /> : null}
+    <div aria-live="polite">{notice ? <SavedToast key={notice.id} notice={notice} onClose={closeNotice} /> : null}</div>
+    </>
   );
 }
