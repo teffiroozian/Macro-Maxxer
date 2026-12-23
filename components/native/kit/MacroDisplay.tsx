@@ -48,7 +48,8 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   // Which columns to show; the default is the four macros.
   keys?: readonly StackKey[];
   size?: "l" | "m" | "s";
-  // "left": packed at the start and each number/label left-aligned (saved meal cards, Tef 2026-12-14).
+  // "left": packed at the start, a little closer (rows, reviews, saved cards). Every number is
+  // always centered over its own label, whatever the align (Tef, 2026-12-23).
   align?: "spread" | "start" | "left";
   // Thin lines between columns, for totals that sit on their own (islands).
   dividers?: boolean;
@@ -75,7 +76,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
         const shown = text(key, values, coverage);
         const known = shown !== "—";
         return (
-          <span key={key} className={`flex flex-col ${align === "left" ? "items-start text-left" : "items-center text-center"} ${sizes.gap} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
+          <span key={key} className={`flex flex-col items-center text-center ${sizes.gap} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
             <span className={`block whitespace-nowrap font-heading font-bold tracking-[-0.02em] tabular-nums ${sizes.value} ${muted || !known ? "text-slate-400" : macroColorTokens[key].valueClassName}`}>{shown}</span>
             <span className={`block text-slate-500 dark:text-slate-400 ${sizes.label}`}>{compact && key === "calories" ? "Cal" : MACRO_LABELS[key]}</span>
             {delta !== undefined ? (

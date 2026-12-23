@@ -12,7 +12,7 @@ export default function MenuMacros({ nutrition, mode = "standard", roomy = false
   // Featured picks: spread across the card.
   roomy?: boolean;
   size?: "m" | "s";
-  // Numbers and labels flush left, packed close (build-your-own rows and reviews, Tef 2026-12-14).
+  // Columns packed close at the start (build-your-own rows and reviews, Tef 2026-12-14).
   left?: boolean;
   className?: string;
 }) {
