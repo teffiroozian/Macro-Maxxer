@@ -6,6 +6,7 @@ import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResoluti
 import { CORE_NUTRITION_KEYS, getProteinPer100Calories, resolveMenuItemVariantNutrition, sumNutritionWithCoverage } from "@/lib/nutrition";
 import { addonGroupUsesQuantitySelection } from "@/lib/addonGroups";
 import { ingredientIcon } from "@/lib/foodIcons";
+import { partImage } from "@/lib/partPhotos";
 import { canScoreProtein } from "@/components/native/nutrition/MacroTotalRow";
 import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -217,7 +218,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     const isNone = (v?: ItemVariant) => !v || /^no\b/i.test(v.label);
     const cheese = !isNone(chosen) ? { variant: chosen!, status: chosen!.id === defaultVariantId ? "default" as const : isNone(standard) ? "added" as const : "swapped" as const }
       : !isNone(standard) ? { variant: standard!, status: "removed" as const } : undefined;
-    if (cheese) tiles.push({ key: `variant:${cheese.variant.id}`, name: cheese.variant.label, image: ingredientIcon(cheese.variant.label), status: cheese.status, tabId: "__variant" });
+    if (cheese) tiles.push({ key: `variant:${cheese.variant.id}`, name: cheese.variant.label, image: partImage(cheese.variant.label, p.restaurantId), status: cheese.status, tabId: "__variant" });
   }
   // Sauces you add show up as added parts, and open the sauces tab.
   // Packs count as toppings, so they open the Toppings tab.
