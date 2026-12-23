@@ -60,12 +60,14 @@ function formatUpdated(lastUpdated?: string) {
 
 // builderSection: Build Your Own entry cards for imported builder restaurants;
 // builder items themselves stay out of the ranked menu.
-export default function NativeRestaurantPage({ restaurantData, builderSection, menuItems, ingredientItems }: {
+export default function NativeRestaurantPage({ restaurantData, builderSection, menuItems, ingredientItems, ownExplore = false }: {
   restaurantData: RestaurantData;
   builderSection?: ReactNode;
   menuItems?: MenuItem[];
   // Build Your Own restaurants: every ingredient, for the full menu's Ingredients view.
   ingredientItems?: MenuItem[];
+  // builderSection brings its own Explore the menu cards (Chipotle).
+  ownExplore?: boolean;
 }) {
   const { id, name, logo, menuSizeSelector } = restaurantData;
   const items = menuItems ?? restaurantData.items;
@@ -310,7 +312,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
               <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
                 <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} />
                 {builderSection}
-                <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />
+                {ownExplore ? null : <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} />}
               </div>
             ) : (
               <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />

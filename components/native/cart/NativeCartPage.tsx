@@ -26,6 +26,7 @@ import type { PastOrder } from "@/lib/native/homeCollections";
 import { createOrder, findMatchingMeal, restoreLine, restoreOrder } from "@/lib/native/orderWorkspace";
 import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
 import { getAllRestaurants } from "@/lib/restaurants";
+import { useOpenRestaurantAfterAdd } from "@/hooks/useOpenRestaurantAfterAdd";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import { groupByRestaurant } from "./cartPresentation";
@@ -36,7 +37,7 @@ const restaurants = getAllRestaurants();
 
 export default function NativeCartPage() {
   const ready = useStorageReady();
-  const { items, totals, hasPartialNutritionData, updateQuantity, removeItem, clearCart, changeItems, dismissLastAddedPreview } = useCart();
+  const { items, totals, hasPartialNutritionData, updateQuantity, removeItem, clearCart, changeItems } = useCart();
   const { meals, orders, updateMeals, updateOrders } = useSavedLibrary();
   const { requestAddItems } = useCartAddConfirmation();
   const { editState, loadingEditItemId, openModal, closeEditModal } = useCartItemEditModal();
@@ -62,6 +63,7 @@ export default function NativeCartPage() {
   const count = itemCount(items);
   const filled = ready && items.length > 0;
 
+  const openRestaurant = useOpenRestaurantAfterAdd();
   const say = (text: string, undo?: () => void) => {
     noticeId.current += 1;
     setNotice({ id: noticeId.current, text, undo });
@@ -79,15 +81,8 @@ export default function NativeCartPage() {
   };
   const add = (label: string, source: CartItem[]) => {
     const added = copyItems(source);
-    const before = items;
     close();
-    requestAddItems(added, ({ replaced }) => {
-      dismissLastAddedPreview();
-      say(`${label} added to your order`, () => changeItems((current) => {
-        const rest = current.filter((item) => !added.some((other) => other.id === item.id));
-        return replaced ? restoreOrder(rest, before) : rest;
-      }));
-    });
+    requestAddItems(added, () => openRestaurant(added), label);
   };
   const save = () => {
     if (savedMeal) say(`Already saved as ${savedMeal.name}`);

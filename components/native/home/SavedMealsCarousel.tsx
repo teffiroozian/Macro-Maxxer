@@ -1,5 +1,4 @@
 "use client";
-import { withoutAdded } from "@/lib/cart/sameItem";
 import Link from "@/components/native/NativeLink";
 import { useCallback, useEffect, useRef, useState } from "react";
 import SavedDeleteSheet from "@/components/native/saved/SavedDeleteSheet";
@@ -12,9 +11,8 @@ import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useMealEditActions } from "@/hooks/useMealEditActions";
 import { peekMealEditFlash, takeMealEditFlash } from "@/lib/native/mealEdit";
 import type { SavedMeal } from "@/lib/native/homeCollections";
-import { restoreOrder } from "@/lib/native/orderWorkspace";
 import { changeMeal, copyItems, duplicateMeal } from "@/lib/native/savedLibrary";
-import { useCart } from "@/stores/cartStore";
+import { useOpenRestaurantAfterAdd } from "@/hooks/useOpenRestaurantAfterAdd";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 
@@ -26,7 +24,7 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
   const [openMeal, mealSheet] = useOpenSavedMeal(restaurants);
   const { meals, updateMeals } = useSavedLibrary();
   const mealEdit = useMealEditActions();
-  const { items, changeItems, dismissLastAddedPreview } = useCart();
+  const openRestaurant = useOpenRestaurantAfterAdd();
   const { requestAddItems } = useCartAddConfirmation();
   const [overlay, setOverlay] = useState<Overlay | null>(null);
   const dots = useCarouselPage();
@@ -46,15 +44,8 @@ export default function SavedMealsCarousel({ restaurants }: { restaurants: Resta
   };
   const add = (meal: SavedMeal) => {
     const added = copyItems(meal.items);
-    const before = items;
     close();
-    requestAddItems(added, ({ replaced }) => {
-      dismissLastAddedPreview();
-      say(`${meal.name} added to order`, () => changeItems((current) => {
-        const rest = withoutAdded(current, added);
-        return replaced ? restoreOrder(rest, before) : rest;
-      }));
-    }, meal.name);
+    requestAddItems(added, () => openRestaurant(added), meal.name);
   };
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
 

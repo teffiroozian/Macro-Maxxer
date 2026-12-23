@@ -75,7 +75,7 @@ export default function RestaurantFeaturedPicks({ picks, onOpen, inCart, onAdd, 
   };
   if (!picks.length) return null;
   return (
-    <RestaurantPanel id="restaurant-picks" title="Featured picks" bleed>
+    <RestaurantPanel id="restaurant-picks" section="picks" title="Featured picks" bleed>
       <ul ref={list} className="-mt-1 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3 pb-2 pt-3.5 [scroll-padding:0_12px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {picks.map(({ item, reason, label, size }) => {
           const { Icon, color } = ICONS[reason];

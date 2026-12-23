@@ -1,5 +1,4 @@
 "use client";
-import { withoutAdded } from "@/lib/cart/sameItem";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { Bookmark, Search, X } from "lucide-react";
@@ -16,7 +15,7 @@ import { requestedSavedTab, requestSavedTab } from "@/lib/native/savedTabRequest
 import { getAllRestaurants } from "@/lib/restaurants";
 import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 import { useSwipePager } from "@/hooks/useSwipePager";
-import { useCart } from "@/stores/cartStore";
+import { useOpenRestaurantAfterAdd } from "@/hooks/useOpenRestaurantAfterAdd";
 import type { CartItem } from "@/types/cart";
 import SavedDeleteSheet from "./saved/SavedDeleteSheet";
 import SavedEmpty from "./saved/SavedEmpty";
@@ -38,7 +37,7 @@ const restaurants = getAllRestaurants().filter((restaurant) => !restaurant.isCom
 export default function NativeSavedPage() {
   const ready = useStorageReady();
   const { meals, orders, updateMeals } = useSavedLibrary();
-  const { items: cartItems, addItem, changeItems, dismissLastAddedPreview } = useCart();
+  const openRestaurant = useOpenRestaurantAfterAdd();
   const { requestAddItems } = useCartAddConfirmation();
   const [tab, setTab] = useState<SavedTab>(requestedSavedTab);
   // The tab a slide is heading to: the tab control switches as the slide starts.
@@ -106,21 +105,10 @@ export default function NativeSavedPage() {
     setNotice({ id: noticeId.current, text: message, undo });
   };
 
-  // then: Edit opens the order instead of showing the notice.
-  const addToOrder = (label: string, source: CartItem[], then?: () => void) => {
+  const addToOrder = (label: string, source: CartItem[]) => {
     const added = copyItems(source);
-    const before = cartItems;
     close();
-    requestAddItems(added, ({ replaced }) => {
-      // This page confirms with its own notice instead of the Just added sheet.
-      dismissLastAddedPreview();
-      if (then) { then(); return; }
-      say(`${label} added to order`, () => {
-        changeItems((current) => withoutAdded(current, added));
-        if (replaced) before.forEach(addItem);
-        dismissLastAddedPreview();
-      });
-    }, label);
+    requestAddItems(added, () => openRestaurant(added), label);
   };
   const meal = overlay ? meals.find((m) => m.id === overlay.id) : undefined;
   const order = overlay ? orders.find((o) => o.id === overlay.id) : undefined;

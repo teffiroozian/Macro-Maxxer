@@ -68,7 +68,7 @@ type Props = {
   item: MenuItem;
   logo: string;
   onBack: () => void;
-  onAdd: (item: CartItem, added: () => void) => void;
+  onAdd: (item: CartItem) => void;
   title?: string;
   islandTitle?: string;
   variants?: BuilderVariants;
@@ -189,12 +189,12 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
     if (buildCartItem) {
       const built = buildCartItem(result.quantities, quantity);
       if (!built) return false;
-      onAdd(built, () => setQuantities({}));
+      onAdd(built);
       return true;
     }
     const payload = buildOrderingCartPayload(item, plan, result.quantities, quantity);
     if (!payload) return false;
-    onAdd({ ...payload, id: crypto.randomUUID(), restaurantId } as CartItem, () => setQuantities({}));
+    onAdd({ ...payload, id: crypto.randomUUID(), restaurantId } as CartItem);
     return true;
   };
 

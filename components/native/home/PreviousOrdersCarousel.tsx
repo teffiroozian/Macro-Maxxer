@@ -1,5 +1,4 @@
 "use client";
-import { withoutAdded } from "@/lib/cart/sameItem";
 import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
@@ -11,16 +10,16 @@ import { useSavedLibrary } from "@/hooks/useHomeCollections";
 import { useOpenSavedMeal } from "@/hooks/useOpenSavedMeal";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { requestSavedTab } from "@/lib/native/savedTabRequest";
-import { findMatchingMeal, restoreOrder } from "@/lib/native/orderWorkspace";
+import { findMatchingMeal } from "@/lib/native/orderWorkspace";
 import { copyItems, countLabel, createMeal, itemCount } from "@/lib/native/savedLibrary";
-import { useCart } from "@/stores/cartStore";
+import { useOpenRestaurantAfterAdd } from "@/hooks/useOpenRestaurantAfterAdd";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { formatOrderDate, orderItemNames, orderPlaceName } from "./orderPresentation";
 
 export default function PreviousOrdersCarousel({ restaurants }: { restaurants: RestaurantIndexEntry[] }) {
   const router = useRouter();
   const { orders, meals, updateMeals } = useSavedLibrary();
-  const { items, changeItems, dismissLastAddedPreview } = useCart();
+  const openRestaurant = useOpenRestaurantAfterAdd();
   const { requestAddItems } = useCartAddConfirmation();
   // Same card as Saved meals (Tef, 2026-12-14): tap opens the restaurant with
   // the order in the Order bar, + adds it, the 3 dots save or edit it.
@@ -37,18 +36,10 @@ export default function PreviousOrdersCarousel({ restaurants }: { restaurants: R
     setNotice({ id: noticeId.current, text, undo });
   };
   // Copies the order into the cart. A different restaurant asks first, as anywhere else.
-  const addToCart = (order: PastOrder, then: (undo: () => void) => void) => {
+  const add = (order: PastOrder) => {
     const added = copyItems(order.items);
-    const before = items;
-    requestAddItems(added, ({ replaced }) => {
-      dismissLastAddedPreview();
-      then(() => changeItems((current) => {
-        const rest = withoutAdded(current, added);
-        return replaced ? restoreOrder(rest, before) : rest;
-      }));
-    }, "This order");
+    requestAddItems(added, () => openRestaurant(added), "This order");
   };
-  const add = (order: PastOrder) => addToCart(order, (undo) => say(`${orderPlaceName(order.items, restaurants)} order added`, undo));
   const save = (order: PastOrder) => {
     const match = findMatchingMeal(meals, order.items);
     if (match) say(`Already saved as ${match.name}`);
