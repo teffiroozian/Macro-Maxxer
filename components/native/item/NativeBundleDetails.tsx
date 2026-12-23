@@ -11,6 +11,7 @@ import {
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
+import { MacroCells, MacroHeadCells } from "@/components/native/kit/MacroDisplay";
 import MacroTotalRow from "@/components/native/nutrition/MacroTotalRow";
 import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown";
 import { scaleCoverageTotals, sumNutritionWithCoverage } from "@/lib/nutrition";
@@ -119,8 +120,6 @@ function GroupRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; s
   );
 }
 
-const fmt = (value: number | undefined, unit = "") => (typeof value === "number" && Number.isFinite(value) ? `${formatMacro("calories", value)}${unit}` : "—");
-
 // Versions of one item (Chalupa Supreme: chicken, steak, beef): rows per item;
 // the picked item opens a compact B3-style table of its versions. Board 4b.
 function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundleSlot; selectedId?: string; onSelect: (id: string) => void }) {
@@ -152,16 +151,13 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
                   <thead>
                     <tr className="text-[9.5px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">
                       <th scope="col" className="px-1.5 pb-2 text-left">Version</th>
-                      <th scope="col" className="px-1.5 pb-2 text-right">Cal</th>
-                      <th scope="col" className="px-1.5 pb-2 text-right">Protein</th>
-                      <th scope="col" className="px-1.5 pb-2 text-right">Carbs</th>
-                      <th scope="col" className="px-1.5 pb-2 text-right">Fat</th>
+                      <MacroHeadCells className="px-1.5 pb-2" />
                     </tr>
                   </thead>
                   <tbody>
                     {group.map((option) => {
                       const active = option.id === selectedId;
-                      const cell = `h-11 border-t border-surface-well px-1.5 text-right ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
+                      const cell = `h-11 border-t border-surface-well px-1.5 ${active ? "bg-[#e5f2ec] font-heading text-[12px] font-bold" : "font-semibold"}`;
                       return (
                         <tr key={option.id} onClick={() => onSelect(option.id)} className="cursor-pointer">
                           <td className={`${cell} rounded-l-[10px] text-left text-slate-700 dark:text-slate-200`}>
@@ -170,10 +166,7 @@ function VariantChoiceRows({ slot, selectedId, onSelect }: { slot: ResolvedBundl
                               {option.variantLabel}
                             </label>
                           </td>
-                          <td className={`${cell} text-slate-900 dark:text-slate-50`}>{fmt(option.nutrition.calories)}</td>
-                          <td className={`${cell} text-[#c2410c]`}>{fmt(option.nutrition.protein, "g")}</td>
-                          <td className={`${cell} text-[#ca8a04]`}>{fmt(option.nutrition.carbs, "g")}</td>
-                          <td className={`${cell} rounded-r-[10px] text-[#2563eb]`}>{fmt(option.nutrition.totalFat, "g")}</td>
+                          <MacroCells values={toMacros(option.nutrition)} className={cell} lastClassName="rounded-r-[10px]" />
                         </tr>
                       );
                     })}

@@ -98,6 +98,27 @@ function formatDelta(key: StackKey, value: number | undefined) {
   return `${rounded > 0 ? "+" : "−"}${Math.abs(rounded)}${key === "calories" ? "" : "g"}`;
 }
 
+// Tables (an item's versions, the order breakdown): the four macros as columns, each number centered
+// under its own heading. Every native macro table uses these two (Tef, 2026-12-23).
+export function MacroHeadCells({ className = "" }: { className?: string }) {
+  return MACRO_KEYS.map((key) => <th key={key} scope="col" className={`text-center ${className}`}>{key === "calories" ? "Cal" : MACRO_LABELS[key]}</th>);
+}
+
+// `plain` keeps the numbers neutral, so a colored total row stands out.
+export function MacroCells({ values, coverage, plain = false, className = "", lastClassName = "" }: {
+  values: MacroValues;
+  coverage?: MacroCoverages;
+  plain?: boolean;
+  className?: string;
+  lastClassName?: string;
+}) {
+  return MACRO_KEYS.map((key, index) => {
+    const shown = text(key, values, coverage);
+    const tone = shown === "—" ? "text-slate-400" : plain ? "text-slate-700 dark:text-slate-200" : macroColorTokens[key].valueClassName;
+    return <td key={key} className={`text-center tabular-nums ${tone} ${className} ${index === MACRO_KEYS.length - 1 ? lastClassName : ""}`}>{shown}</td>;
+  });
+}
+
 // L: the headline total. Big calories, the protein/carbs/fat split bar, then
 // the three gram values. Anything extra (Protein Score, breakdown) goes in children.
 export function MacroTotal({ values, coverage, className = "", children }: {
