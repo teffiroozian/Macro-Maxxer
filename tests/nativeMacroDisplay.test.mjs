@@ -31,3 +31,9 @@ test("native screens have no light green controls", () => {
   const strays = files.filter(({ source }) => /bg-accent-soft|bg-success-soft|bg-accent-strong\/(10|15|20)|bg-emerald-(50|100)|bg-\[#(e5f2ec|e7f3ee|ecfdf5)\]/.test(source));
   assert.deepEqual(strays.map(({ name }) => name), []);
 });
+
+// Tef's rule (2026-12-23): dropdowns open Apple's own menu, through kit/AppleMenu.tsx.
+test("native dropdowns all use the Apple menu", () => {
+  const strays = files.filter(({ name, source }) => name !== "components/native/kit/AppleMenu.tsx" && /<select|aria-haspopup="(listbox|menu)"/.test(source));
+  assert.deepEqual(strays.map(({ name }) => name), []);
+});
