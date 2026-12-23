@@ -5,11 +5,12 @@ import { formatCoveredMacro, type MacroCoverage } from "@/lib/nutrition";
 
 // The one macro display (audit A2.1). Always stacked: number on top, label
 // under it, both centered, title-case labels, the same colors everywhere.
-// Unknown values show "—", a known minimum shows "+". Three sizes:
+// Unknown values show "—", a known minimum shows "+". Sizes:
 //   L  MacroTotal  big calories, split bar, 3-up grams (Your meal, Order overview)
 //   item MacroStack size "l": 20px numbers, 13px labels (item page header)
 //   M  MacroStack  16px numbers, 12px labels (cards, islands, Order bar)
-//   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices, review)
+//   S  MacroStack  13px numbers, 11px labels (rows, grid tiles, choices)
+//   XS MacroStack  10px numbers, 10px labels (build review rows)
 
 export type MacroKey = "calories" | "protein" | "carbs" | "totalFat";
 // Fiber only appears when a menu is sorted by fiber (Calories, Protein, Fiber).
@@ -28,7 +29,9 @@ const SIZES = {
   m: { value: "text-base leading-5", label: "text-xs leading-4", gap: "gap-0.5" },
   s: { value: "text-[13px] leading-4", label: "text-[11px] leading-[14px]", gap: "gap-px" },
   // S on narrow cards (2-column grids): a notch smaller so four values fit.
-  xs: { value: "text-xs leading-[15px]", label: "text-[10px] leading-[13px]", gap: "gap-px" },
+  tile: { value: "text-xs leading-[15px]", label: "text-[10px] leading-[13px]", gap: "gap-px" },
+  // Build review rows: 10px numbers and labels (Tef's pick D1, 2026-12-23).
+  xs: { value: "text-[10px] leading-[13px]", label: "text-[10px] leading-[13px]", gap: "gap-0" },
 } as const;
 
 function text(key: StackKey, values: MacroValues, coverage?: MacroCoverages) {
@@ -47,7 +50,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   coverage?: MacroCoverages;
   // Which columns to show; the default is the four macros.
   keys?: readonly StackKey[];
-  size?: "l" | "m" | "s";
+  size?: "l" | "m" | "s" | "xs";
   // "left": packed at the start, a little closer (rows, reviews, saved cards). Every number is
   // always centered over its own label, whatever the align (Tef, 2026-12-23).
   align?: "spread" | "start" | "left";
@@ -63,10 +66,10 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
   compact?: boolean;
   className?: string;
 }) {
-  const sizes = SIZES[compact && size === "s" ? "xs" : size];
+  const sizes = SIZES[compact && size === "s" ? "tile" : size];
   return (
     <div
-      className={`${align === "left" ? `flex ${size === "s" ? "gap-3.5" : "gap-4"}` : align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
+      className={`${align === "left" ? `flex ${size === "s" || size === "xs" ? "gap-3.5" : "gap-4"}` : align === "start" ? "flex gap-4" : compact ? "flex justify-between gap-1" : `grid ${COLUMNS[keys.length === 3 ? 3 : 4]}`} ${className}`}
       aria-live={live ? "polite" : undefined}
       aria-atomic={live || undefined}
       aria-label={live ? macroSummary(values, coverage, keys) : undefined}
@@ -76,7 +79,7 @@ export function MacroStack({ values, coverage, keys = MACRO_KEYS, size = "m", al
         const shown = text(key, values, coverage);
         const known = shown !== "—";
         return (
-          <span key={key} className={`flex flex-col items-center text-center ${sizes.gap} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
+          <span key={key} className={`flex flex-col items-center text-center ${sizes.gap} ${size === "xs" ? "min-w-6" : ""} ${dividers && index > 0 ? "border-l border-surface-well" : ""}`}>
             <span className={`block whitespace-nowrap font-heading font-bold tracking-[-0.02em] tabular-nums ${sizes.value} ${muted || !known ? "text-slate-400" : macroColorTokens[key].valueClassName}`}>{shown}</span>
             <span className={`block text-slate-500 dark:text-slate-400 ${sizes.label}`}>{compact && key === "calories" ? "Cal" : MACRO_LABELS[key]}</span>
             {delta !== undefined ? (

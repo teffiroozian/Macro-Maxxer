@@ -585,13 +585,27 @@ function navBottom(nav: HTMLElement | null) {
 }
 
 // One line of the build review. Swipe left to delete, like the Order bar's rows (Tef, 2026-12-16);
-// parts that come with the item (fixed) don't move.
+// parts that come with the item (fixed) don't move. A tap on the row opens its portions; the grey tag
+// only shows when the portion isn't Regular (Tef's pick D1, 2026-12-23).
 function BuildRow({ row, editing, onEdit, onDone, onChange, onRemove }: {
   row: SelectedRow; editing: boolean; onEdit: () => void; onDone: () => void;
   onChange: (changes: SavedOrdering["quantities"]) => void;
   onRemove: (path: string) => void;
 }) {
   const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(() => onRemove(row.path));
+  const tag = row.portion && row.portion !== "Regular" ? row.portion : null;
+  const line = (
+    <>
+      <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
+      <span className="flex min-w-0 flex-1 flex-col gap-1">
+        <span className="flex items-center gap-[7px]">
+          <span className="min-w-0 truncate font-heading text-xs font-bold leading-[15px] tracking-[-0.02em]">{row.label}</span>
+          {tag ? <span className="shrink-0 whitespace-nowrap rounded-full bg-slate-100 px-[7px] py-px text-[11px] font-semibold leading-4 text-slate-600 dark:bg-surface-hover dark:text-slate-300">{tag}</span> : null}
+        </span>
+        {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="xs" left /> : null}
+      </span>
+    </>
+  );
   return (
     <li className="relative border-t border-surface-well first:border-t-0">
       {row.fixed ? null : (
@@ -600,23 +614,14 @@ function BuildRow({ row, editing, onEdit, onDone, onChange, onRemove }: {
           <span className="flex flex-col items-center gap-0.5"><Trash2 size={17} strokeWidth={2.3} aria-hidden="true" />Delete</span>
         </button>
       )}
-      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...(row.fixed ? {} : cardProps)} className="relative bg-white py-2.5 dark:bg-surface-card">
-                      <div className="flex gap-2.5">
-                        <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
-                        <span className="block min-w-0 flex-1">
-                          {/* Name, portion and remove share the top line, so every row's macros get the same width. */}
-                          <span className="flex h-7 items-center gap-2">
-                            <span className="min-w-0 flex-1 truncate text-[14.5px] font-bold">{row.label}</span>
-                            {row.portion ? row.choices ? (
-                              <button type="button" aria-expanded={editing} aria-label={`${row.label} portion, ${row.portion}. Change`} onClick={onEdit}
-                                className="flex h-7 shrink-0 cursor-pointer items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-ring dark:bg-surface-hover dark:text-slate-200">
-                                {row.portion}<ChevronDown size={11} strokeWidth={3} className={editing ? "rotate-180" : ""} aria-hidden="true" />
-                              </button>
-                            ) : <span className={`flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold dark:bg-surface-hover ${row.fixed ? "text-slate-500 dark:text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{row.portion}</span> : null}
-                          </span>
-                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" left className="mt-1" /> : null}
-                        </span>
-                      </div>
+      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...(row.fixed ? {} : cardProps)} className="relative bg-white py-[9px] dark:bg-surface-card">
+        {row.choices ? (
+          <button type="button" aria-expanded={editing} aria-label={`${row.label} portion, ${row.portion ?? "Regular"}. Change`} onClick={onEdit}
+            className="flex w-full cursor-pointer items-center gap-3 rounded-xl text-left focus-ring">
+            {line}
+            <ChevronDown size={15} strokeWidth={2.6} className={`shrink-0 text-slate-400 transition-transform duration-200 motion-reduce:transition-none ${editing ? "rotate-180" : ""}`} aria-hidden="true" />
+          </button>
+        ) : <div className="flex items-center gap-3">{line}</div>}
                       {editing && row.choices ? (
                         <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
                           onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); onDone(); } }}
