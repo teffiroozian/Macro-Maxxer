@@ -105,7 +105,7 @@ for (const id of menu.experience.builderItemIds) {
   addAfter(group("dressings"), "Yogurt Dill", PART.urfa); note(item, PART.urfa);
   addAfter(group("toppings") ?? group("kids-toppings"), "Crumbled Feta", PART.crisps); note(item, PART.crisps);
   const chips = printed(/SIDES/, CHIPS.guide);
-  if (group("sides")) addAfter(group("sides"), "Harissa BBQ Pita Chips", { name: CHIPS.name, id: `cava-${slug(CHIPS.name)}`, n: chips.n, ev: evidence(chips.row, 1, "published", "Complete official panel for this named portion.") });
+  if (group("sides")) addAfter(group("sides"), group("sides").options.some(o => o.label === "Harissa BBQ Pita Chips") ? "Harissa BBQ Pita Chips" : "Classic Pita Chips", { name: CHIPS.name, id: `cava-${slug(CHIPS.name)}`, n: chips.n, ev: evidence(chips.row, 1, "published", "Complete official panel for this named portion.") });
   item.orderingPlan.unavailable = item.orderingPlan.unavailable?.filter(u => u.name !== "Pita Crisps");
   if (item.source.generated.unavailable) item.source.generated.unavailable = item.source.generated.unavailable.filter(u => u.name !== "Pita Crisps");
 }

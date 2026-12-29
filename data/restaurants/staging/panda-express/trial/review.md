@@ -28,15 +28,15 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 
 ## Left out
 
-- Cantonese BBQ Brisket: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.
-- Grilled Mandarin Salmon: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates.
+- Cantonese BBQ Brisket: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29).
+- Grilled Mandarin Salmon: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29).
 - Panda Crafted Beverages: One combined row with ranges (140-240 cal) for the whole line. Not an item: the four drinks are added one by one from Panda's store menu (craftedDrinks), and this row gives their zeros.
 - Fanta Strawberry (TX Only): Texas-only recipe of Fanta Strawberry; the national one is kept.
 
 ## Known gaps
 
-- **Cantonese BBQ Brisket** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.
-- **Grilled Mandarin Salmon** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates.
+- **Cantonese BBQ Brisket** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29).
+- **Grilled Mandarin Salmon** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29).
 - **Eggplant Tofu** (L1): ordering site prints 340 cal, the nutrition table 310: within the conflict rule, the table's full panel is kept
 - **Half and Half** (L1): Half and Half: two halves of a base in place of one full base. Panda publishes the full base only, so a half is calculated as exactly half of it (Panda serves the two halves in the space of one base).
 - **A La Carte sizes** (L3): Panda sells entrées and bases à la carte in sizes it publishes no nutrition for; each is shown at Panda's standard (bowl/plate) portion only

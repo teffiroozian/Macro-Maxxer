@@ -1,6 +1,6 @@
 {
   "restaurant": "panda-express",
-  "generatedAt": "2026-12-29T17:56:17.438Z",
+  "generatedAt": "2026-12-29T18:10:30.947Z",
   "evidenceRetrievedAt": {
     "nutrition": "2026-11-26T00:13:22Z",
     "order": "2026-11-26T00:15:40Z"
@@ -314,7 +314,7 @@
       "new": true,
       "upcharge": 2.25,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates."
+      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
     },
     {
       "name": "Grilled Mandarin Salmon",
@@ -323,7 +323,7 @@
       "new": true,
       "upcharge": 3,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
+      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
     }
   ],
   "items": [
@@ -9818,6 +9818,113 @@
       ]
     },
     {
+      "name": "Cantonese BBQ Brisket",
+      "category": "Entrées · Plate Portion",
+      "hidden": false,
+      "portion": "5.61 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "transFat",
+            "cholesterol",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+          "numbers": {
+            "calories": {
+              "value": 410,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            },
+            "protein": {
+              "value": 44,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            },
+            "carbs": {
+              "value": 14,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            },
+            "totalFat": {
+              "value": 19,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            },
+            "satFat": {
+              "value": 5,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            },
+            "sodium": {
+              "value": 1040,
+              "level": "L1",
+              "method": "published",
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Grilled Mandarin Salmon",
+      "category": "Entrées · Plate Portion",
+      "hidden": false,
+      "portion": "4 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "transFat",
+            "cholesterol",
+            "sodium",
+            "fiber",
+            "sugars"
+          ],
+          "from": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
+          "numbers": {
+            "calories": {
+              "value": 190,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "protein": {
+              "value": 18,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "carbs": {
+              "value": 7,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "totalFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "White Steamed Rice (kids size)",
       "category": "Panda Cub Meal",
       "hidden": true,
@@ -10410,113 +10517,6 @@
       ]
     },
     {
-      "name": "Cantonese BBQ Brisket",
-      "category": "Entrées · Plate Portion",
-      "hidden": false,
-      "portion": "5.61 oz",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [
-            "transFat",
-            "cholesterol",
-            "fiber",
-            "sugars"
-          ],
-          "from": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
-          "numbers": {
-            "calories": {
-              "value": 410,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            },
-            "protein": {
-              "value": 44,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            },
-            "carbs": {
-              "value": 14,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            },
-            "totalFat": {
-              "value": 19,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            },
-            "satFat": {
-              "value": 5,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            },
-            "sodium": {
-              "value": 1040,
-              "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "name": "Grilled Mandarin Salmon",
-      "category": "Entrées · Plate Portion",
-      "hidden": false,
-      "portion": "4 oz",
-      "variants": [
-        {
-          "completeness": "full",
-          "missing": [
-            "transFat",
-            "cholesterol",
-            "sodium",
-            "fiber",
-            "sugars"
-          ],
-          "from": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
-          "numbers": {
-            "calories": {
-              "value": 190,
-              "level": "L1",
-              "method": "calculated",
-              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
-            },
-            "protein": {
-              "value": 18,
-              "level": "L1",
-              "method": "calculated",
-              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
-            },
-            "carbs": {
-              "value": 7,
-              "level": "L1",
-              "method": "calculated",
-              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
-            },
-            "totalFat": {
-              "value": 10,
-              "level": "L1",
-              "method": "calculated",
-              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
-            },
-            "satFat": {
-              "value": 2,
-              "level": "L1",
-              "method": "calculated",
-              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
-            }
-          }
-        }
-      ]
-    },
-    {
       "name": "Bowl",
       "category": "Bowls & Plates",
       "bundle": true,
@@ -10558,7 +10558,9 @@
             "Beijing Beef",
             "Broccoli Beef",
             "Black Pepper Sirloin Steak",
-            "Honey Walnut Shrimp"
+            "Honey Walnut Shrimp",
+            "Cantonese BBQ Brisket",
+            "Grilled Mandarin Salmon"
           ],
           "default": "The Original Orange Chicken"
         }
@@ -10606,7 +10608,9 @@
             "Beijing Beef",
             "Broccoli Beef",
             "Black Pepper Sirloin Steak",
-            "Honey Walnut Shrimp"
+            "Honey Walnut Shrimp",
+            "Cantonese BBQ Brisket",
+            "Grilled Mandarin Salmon"
           ],
           "default": "The Original Orange Chicken + The Original Orange Chicken"
         }
@@ -10654,7 +10658,9 @@
             "Beijing Beef",
             "Broccoli Beef",
             "Black Pepper Sirloin Steak",
-            "Honey Walnut Shrimp"
+            "Honey Walnut Shrimp",
+            "Cantonese BBQ Brisket",
+            "Grilled Mandarin Salmon"
           ],
           "default": "The Original Orange Chicken + The Original Orange Chicken + The Original Orange Chicken"
         }
