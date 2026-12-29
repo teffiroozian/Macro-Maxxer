@@ -21,7 +21,7 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
 }) {
   return (
     <>
-      <RestaurantPanel id="chipotle-bases" title="Build your own">
+      <RestaurantPanel id="chipotle-bases" section="build" title="Build your own">
         <ul className="grid grid-cols-2 gap-2.5">
           {bases.map((base) => (
             <li key={base.id} className="min-w-0">
@@ -41,7 +41,7 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
       </RestaurantPanel>
 
       {readyMade.length ? (
-        <RestaurantPanel id="chipotle-explore-menu" title="Explore the menu">
+        <RestaurantPanel id="chipotle-explore-menu" section="explore" title="Explore the menu">
           <ExploreGrid items={readyMade.map((group) => ({ id: group.id, label: group.label, count: group.count, image: group.image }))} onPick={(id) => onMenu(id as R)} />
         </RestaurantPanel>
       ) : null}

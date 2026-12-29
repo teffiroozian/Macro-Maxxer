@@ -11,7 +11,7 @@ import RestaurantPanel from "./RestaurantPanel";
 export default function RestaurantCategories({ categories, onPick }: { categories: ExploreCategory[]; onPick: (id: string) => void }) {
   if (categories.length < 2) return null;
   return (
-    <RestaurantPanel id="restaurant-categories" title="Explore the menu">
+    <RestaurantPanel id="restaurant-categories" section="explore" title="Explore the menu">
       <ExploreGrid items={categories.map(({ id, label, count, photo }) => ({ id, label, count, image: photo?.image, imagePresentation: photo?.imagePresentation }))} onPick={onPick} />
     </RestaurantPanel>
   );

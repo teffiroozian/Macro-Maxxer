@@ -179,8 +179,8 @@ test("outside official breakfast hours, Breakfast moves below the main entrées 
 
 test("group-size items are read from the name, in every restaurant", async () => {
   const { isGroupSizeItem, isCateringCategory } = await import("../lib/menuSections/sectionRoles.ts");
-  for (const name of ["Nuggs Party Pack", "30 Classic Wings", "100 Mix & Match Wings", "30 for $30 Boneless Wings", "15 pc Classic Meal for 2", "25-Finger Tailgate", "30 pc Boneless Crew Pack", "Family Feast", "Chick-fil-A Nuggets 30 ct"]) assert.ok(isGroupSizeItem(name), name);
-  for (const name of ["10 PC. Chicken Nuggets", "20 Boneless Wings", "The Box Combo", "Kids' 4PC Nuggets", "Big Mac"]) assert.ok(!isGroupSizeItem(name), name);
+  for (const name of ["Nuggs Party Pack", "30 Classic Wings", "100 Mix & Match Wings", "30 for $30 Boneless Wings", "15 pc Classic Meal for 2", "25-Finger Tailgate", "30 pc Boneless Crew Pack", "Family Feast", "Chick-fil-A Nuggets 30 ct", "20 Boneless Wings", "15 Crispy Tenders"]) assert.ok(isGroupSizeItem(name), name);
+  for (const name of ["10 PC. Chicken Nuggets", "12 ct Nuggets", "The Box Combo", "Kids' 4PC Nuggets", "Big Mac"]) assert.ok(!isGroupSizeItem(name), name);
   for (const id of ["catering", "tailgates", "wing group packs", "family feasts", "feed a crowd", "family charboxes"]) assert.ok(isCateringCategory(id), id);
 });
 

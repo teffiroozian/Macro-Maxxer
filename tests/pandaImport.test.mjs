@@ -27,21 +27,23 @@ test("Panda Express opens in the staged preview with its own section order, logo
   assert.deepEqual(groups.map((g) => g.title).sort(), [...(await import("../lib/menuSections/sectionRoles.ts")).mainSections(menu.categoryOrder), "Balanced Protein Meals"].sort());
 });
 
-test("bases and entrées are Panda's published portions; full panels except the two calories-only new entrées", () => {
+test("bases and entrées are Panda's published portions; the two new entrées are flagged Estimated", () => {
   assert.equal(byName("The Original Orange Chicken").nutrition.calories, 560);
   assert.equal(byName("Grilled Teriyaki Chicken").nutrition.protein, 38);
   assert.equal(byName("Chow Mein").nutrition.calories, 520);
   assert.equal(byName("Super Greens (Entrée)").nutrition.calories, 45);
-  const caloriesOnly = ["Cantonese BBQ Brisket", "Grilled Mandarin Salmon"];
-  for (const i of orderable.filter((i) => !caloriesOnly.includes(i.name))) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
+  const newEntrees = ["Cantonese BBQ Brisket", "Grilled Mandarin Salmon"];
+  for (const i of orderable) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
     for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
-  // New entrées: Panda prints only calories so far. Macros stay blank (never 0), and they are not plate options.
-  // Brisket also carries Panda's launch protein, fat and sodium as reported in the press, flagged with the Estimated note.
-  assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, totalFat: 19, sodium: 1040 });
+  // New entrées: calories, protein, carbs and sat fat are on Panda's store menu. Brisket's fat and sodium come from the press,
+  // Salmon's fat is worked out from its calories (sodium stays blank, never 0). Neither is a plate option.
+  assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, carbs: 14, totalFat: 19, satFat: 5, sodium: 1040 });
   const brisket = byName("Cantonese BBQ Brisket").variants[0];
   assert.ok(brisket.nutritionEstimated && /press/.test(brisket.estimateNote));
-  assert.deepEqual(byName("Grilled Mandarin Salmon").nutrition, { calories: 190 });
-  for (const name of caloriesOnly) {
+  assert.deepEqual(byName("Grilled Mandarin Salmon").nutrition, { calories: 190, protein: 18, carbs: 7, totalFat: 10, satFat: 2 });
+  const salmon = byName("Grilled Mandarin Salmon").variants[0];
+  assert.ok(salmon.nutritionEstimated && /worked out/.test(salmon.estimateNote));
+  for (const name of newEntrees) {
     assert.ok(!slotsOf("Plate")[1].options.some((o) => o.itemId === byName(name).id), `${name} not in plates`);
   }
 });
@@ -88,6 +90,15 @@ test("fountain drinks come in Panda's four cup sizes, 22 oz by default", () => {
   assert.ok(!menu.items.some((i) => /\bice\b/i.test(i.name)));
 });
 
+test("the four Panda Crafted Beverages carry their own calories and carbs; unknown sugars stay blank", () => {
+  for (const [name, calories, carbs, sugars] of [["Peach Lychee Flavored Refresher", 210, 53], ["Pomegranate Pineapple Flavored Lemonade", 240, 62, 57],
+    ["Watermelon Mango Flavored Refresher", 210, 53], ["Strawberry Dragonfruit Refresher", 140, 34, 32]]) {
+    const n = byName(name).nutrition;
+    assert.deepEqual([n.calories, n.carbs, n.protein, n.totalFat, n.sugars], [calories, carbs, 0, 0, sugars], name);
+    assert.equal(byName(name).category, "Drinks");
+  }
+});
+
 test("Balanced Protein Meals land on Panda's printed numbers; Teriyaki Sauce is optional", () => {
   for (const [name, cal, protein] of [["Double Protein Plate", 935, 85.5], ["Harmonious Macros Plate", 650, 63]]) {
     const slots = slotsOf(name);
@@ -105,4 +116,15 @@ test("bottles the store sells: a 20 oz bottle on the fountain drink, plus Dasani
   assert.equal(byName("Coca-Cola Zero Sugar").variants.at(-1).nutrition.sodium, 65);
   assert.equal(byName("Coca-Cola Mexico").nutrition.calories, 150);
   assert.equal(byName("Dasani").nutrition.calories, 0);
+});
+
+test("Rangoon Nachos: two orders of rangoons plus one entrée portion, sauces off, matching the listed totals", () => {
+  for (const [name, calories, protein, carbs] of [["Teriyaki Chicken Rangoon Nachos", 660, 48, 61], ["BBQ Brisket Rangoon Nachos", 790, 54, 62]]) {
+    const slots = slotsOf(name);
+    const total = bundleTotal(slots, defaultBundleSelection(slots));
+    assert.deepEqual([total.calories, total.protein, total.carbs], [calories, protein, carbs], name);
+    assert.equal(byName(name).nutrition.calories, calories, `${name} card`);
+    assert.equal(slots[0].quantity, 2);
+    assert.equal(slots[2].kind, "addon"); assert.equal(slots[2].resolved.length, 3);
+  }
 });

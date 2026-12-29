@@ -2,7 +2,6 @@ import type { Filters } from "@/lib/menuSections/filterOptions";
 import { itemMatchesNutritionFilters } from "@/lib/menuSections/filtering";
 import { countActive, filterChips, type FilterChip } from "@/lib/native/restaurantMenu";
 import {
-  formatScore,
   getMetricValue,
   getProteinScore,
   naturalDirection,
@@ -55,12 +54,14 @@ export function filterSearchResults(results: ContentSearchResult[], filters: Fil
 
 // Protein Score and Fiber are not in the card's four macros, so ranking by
 // them shows the value on the card.
+export function rankingScore(result: ContentSearchResult, ranking: SearchRanking): number | undefined {
+  return result.kind === "menu-item" && ranking?.metric === "score" ? getProteinScore(result.item) : undefined;
+}
+
 export function rankingNote(result: ContentSearchResult, ranking: SearchRanking): string {
   if (result.kind !== "menu-item" || !ranking) return "";
-  if (ranking.metric === "score") {
-    const score = getProteinScore(result.item);
-    return score === undefined ? "" : `${formatScore(score)}g / 100 cal`;
-  }
+  // Protein Score shows as the app's own pill (rankingScore), not as text.
+  if (ranking.metric === "score") return "";
   if (ranking.metric === "fiber") {
     const fiber = getMetricValue(result.item, "fiber");
     return fiber === undefined ? "" : `${Math.round(fiber)}g fiber`;

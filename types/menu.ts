@@ -321,6 +321,8 @@ export type BundleSlot = {
   // choice/group: one id; mix: item ids repeated per unit. Absent = no default.
   defaultItemIds?: string[];
   maxPerOption?: number;
+  // mix: at most this many different options ("up to 2 flavors"). Read from the label when the import left it there.
+  maxKinds?: number;
 };
 export type BundleConfig = { slots: BundleSlot[] };
 

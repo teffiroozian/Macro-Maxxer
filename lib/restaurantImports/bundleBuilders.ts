@@ -101,7 +101,7 @@ function makeBuilder(spec: Spec, builder: BundleBuilder, byId: Map<string, MenuI
     importClassification: { capabilities: ["builder"], availability: { kind: "permanent" }, nutrition: "calculated" },
     nutrition: bundle.nutrition,
     defaultOrder: -1,
-    orderingPlan: { id: `${builder.id}:plan`, label: "Build your own", required: true, baseNutrition: zero, groups },
+    orderingPlan: { id: `${builder.id}:plan`, label: "Build your own", required: true, baseNutrition: zero, groups, startsAsMeal: true },
   };
 }
 

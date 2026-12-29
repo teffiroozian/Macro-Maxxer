@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import Link from "@/components/native/NativeLink";
 import { ChevronRight, Minus, Plus } from "lucide-react";
 import Button from "@/components/native/kit/Button";
@@ -21,12 +22,16 @@ export default function NativeFavoritesSheet({ mode, favorites, others, onMode, 
   onClose: () => void;
 }) {
   const editing = mode === "edit";
+  // Changes save as you make them, so there is one way out: Done. It goes back to the list when that is
+  // where Edit was tapped, else it closes.
+  const [startedIn] = useState(mode);
+  const done = () => (startedIn === "all" && favorites.length ? onMode("all") : onClose());
   return (
     <ContentSheet
       title={editing ? "Edit favorites" : "Favorites"}
       tall
       onClose={onClose}
-      extra={editing ? null : <Button kind="text" onClick={() => onMode("edit")} className="text-base">Edit</Button>}
+      extra={<Button kind="text" onClick={editing ? done : () => onMode("edit")} className="text-base">{editing ? "Done" : "Edit"}</Button>}
     >
       <div>
         {editing ? (

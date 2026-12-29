@@ -19,7 +19,7 @@ export default function FavoriteRestaurants({ restaurants, itemCounts }: {
   const others = summaries.filter((r) => !favorites.includes(r.id));
 
   return (
-    <section className="mt-4">
+    <section className="mt-8">
       <NativeFavoritesSection favorites={picks} onSeeAll={() => setSheet("all")} onEdit={() => setSheet("edit")} />
       {sheet ? <NativeFavoritesSheet mode={sheet} favorites={picks} others={others} onMode={setSheet} onToggle={toggle} onMove={move} onClose={closeSheet} /> : null}
     </section>

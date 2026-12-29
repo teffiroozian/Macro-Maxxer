@@ -32,7 +32,12 @@ const NAME_RANK = {
   EXACT: 0,
   PARTIAL: 1, // starts-with or contains
   TOKEN: 2, // query words appear in order, just not as one contiguous phrase
-  WEAK: 3, // name didn't match at all; category text did (items only)
+  // Every query word is somewhere in the name, in any order and inside longer words ("egg b" finds
+  // "Bacon, Egg & Cheese Croissan'wich"). Loose on purpose (Tef, 2026-12-15): people search for
+  // things that might exist without knowing the name, and a restaurant's own search already
+  // matches this way, so both now find the same items.
+  LOOSE: 3,
+  WEAK: 4, // the name alone didn't match; the name and category text together did (items only)
 } as const;
 
 type ItemMatch = {
@@ -61,8 +66,10 @@ function getItemMatch(
     nameRank = NAME_RANK.PARTIAL;
   } else if (nameTier === NAME_RANK_TIER.TOKEN_MATCH && matchesOrderedTerms(name, terms)) {
     nameRank = NAME_RANK.TOKEN;
-  } else if (matchesText(categories.join(" "), terms)) {
-    // Name didn't match at all — fall back to a weak category-text match.
+  } else if (matchesText(name, terms)) {
+    nameRank = NAME_RANK.LOOSE;
+  } else if (matchesText([name, ...categories].join(" "), terms)) {
+    // The name alone didn't match: fall back to a weak match across name and category text.
     nameRank = NAME_RANK.WEAK;
   } else {
     return null;

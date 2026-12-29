@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import NativeDocBar from "@/components/native/NativeDocBar";
-import HomeBackdrop from "@/components/home/HomeBackdrop";
-import HomeSectionContainer from "@/components/home/HomeSectionContainer";
-import SurfaceCard from "@/components/ui/SurfaceCard";
+import LegalDocument from "@/components/legal/LegalDocument";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -18,30 +15,7 @@ const listClassName = "mt-3 list-disc space-y-1.5 pl-5 text-sm leading-7 text-sl
 
 export default function PrivacyPage() {
   return (
-    <div className="relative isolate min-h-[var(--app-viewport-height)]">
-      <HomeBackdrop />
-      <NativeDocBar title="Privacy Policy" other={{ href: "/terms", label: "Terms" }} />
-
-
-
-      <main>
-        <HomeSectionContainer className="pb-12 pt-8 sm:pb-16 sm:pt-12">
-          <div className="mx-auto max-w-3xl">
-            <div className="text-center">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-accent-strong">Privacy</p>
-              <h1 className="mt-3 font-heading text-3xl font-bold tracking-tight text-slate-950 dark:text-slate-50 sm:text-4xl">
-                Privacy Policy
-              </h1>
-              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">Last updated: December 14, 2026</p>
-            </div>
-
-            <SurfaceCard
-              as="article"
-              radius="large"
-              shadow="sm"
-              padding="none"
-              className="mt-8 space-y-9 bg-white/90 dark:bg-surface-card p-6 backdrop-blur-sm sm:p-10"
-            >
+    <LegalDocument eyebrow="Privacy" title="Privacy Policy" updated="December 14, 2026" other={{ href: "/terms", label: "Terms" }}>
               <section>
                 <h2 className={sectionHeadingClassName}>1. Introduction</h2>
                 <p className={paragraphClassName}>
@@ -163,10 +137,6 @@ export default function PrivacyPage() {
                   .
                 </p>
               </section>
-            </SurfaceCard>
-          </div>
-        </HomeSectionContainer>
-      </main>
-    </div>
+    </LegalDocument>
   );
 }

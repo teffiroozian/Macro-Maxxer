@@ -9,6 +9,8 @@ import { Radio } from "./NativeSectionCard";
 import { Segmented } from "../builder/NativeOrderingBuilder";
 import NativeSortControl, { sortByMacros, type ChoiceSort } from "./NativeSortControl";
 import { byLayer } from "./ingredientLayers";
+import PartFacts from "@/components/native/nutrition/PartFacts";
+import { useLongPress } from "@/hooks/useLongPress";
 
 export type CustomizeHandlers = {
   incrementIngredient: (id: string) => void;
@@ -48,7 +50,20 @@ const Chevron = () => (
   <svg width="8" height="14" viewBox="0 0 8 14" aria-hidden="true" className="mr-1 shrink-0"><path d="m1 1 6 6-6 6" stroke="#94a3b8" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
-export function CustomizeRowView({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
+// Press and hold a row for that ingredient's full nutrition label (Tef, 2026-12-16).
+export function CustomizeRowView(props: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
+  const { row } = props;
+  const [facts, setFacts] = useState(false);
+  const press = useLongPress(row.nutrition && noneKind(row.name) === undefined ? () => setFacts(true) : undefined);
+  return (
+    <div {...press} className="select-none [-webkit-touch-callout:none]">
+      <CustomizeRowInner {...props} />
+      {facts ? <PartFacts parts={[{ key: row.key, name: row.name, image: row.image, nutrition: row.nutrition }]} onClose={() => setFacts(false)} /> : null}
+    </div>
+  );
+}
+
+function CustomizeRowInner({ row, handlers, first }: { row: CustomizeRow; handlers: CustomizeHandlers; first: boolean }) {
   const t = row.target;
   const body = <RowBody row={row} />;
   const border = first ? "" : "border-t border-slate-100";
@@ -120,7 +135,6 @@ type IncludedEntry =
   | { kind: "row"; key: string; name: string; group: string; row: CustomizeRow; link?: string }
   | { kind: "fixed"; key: string; name: string; group: string; part: FixedPart };
 
-const SWIPE_TAB = 64;
 
 // One group at a time behind plain text tabs. "Included" always comes first:
 // everything on the item, in the order it's stacked. Parts with one pick (bun,
@@ -145,23 +159,77 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
   const [activeId, setActiveId] = useState(() => tabs.find((t) => t.id === initialTabId)?.id ?? tabs[0]?.id);
   const [sort, setSort] = useState<ChoiceSort>("lowest-calories");
   const active = tabs.find((t) => t.id === activeId) ?? tabs[0];
-  // Swipe left or right across the list to move to the next or previous tab.
-  const swipe = useRef<{ x: number; y: number; horizontal?: boolean } | null>(null);
+  // Swipe left or right across the list to move to the next or previous tab. The panel follows the
+  // finger and the neighbouring tab slides in beside it, like a page (Tef, 2026-12-16).
+  const swipe = useRef<{ x: number; y: number; horizontal?: boolean; lastX: number; lastT: number; v: number } | null>(null);
   const swiped = useRef(false);
+  const panel = useRef<HTMLDivElement>(null);
   const [dx, setDx] = useState(0);
+  const [dragging, setDragging] = useState(false);
+  const [settling, setSettling] = useState(false);
+  const [snap, setSnap] = useState(false);
   if (!active) return null;
-  const onIncluded = active.id === "__included";
-  const isRadio = !onIncluded && active.rows[0]?.control.kind === "radio";
+  const isRadio = active.id !== "__included" && active.rows[0]?.control.kind === "radio";
   const openTab = (id: string) => { setActiveId(id); document.getElementById(`customize-tab-${id}`)?.scrollIntoView({ block: "nearest", inline: "nearest" }); };
   const index = tabs.indexOf(active);
+  const prev = tabs[index - 1];
+  const next = tabs[index + 1];
   const endSwipe = () => {
     const s = swipe.current;
     swipe.current = null;
+    setDragging(false);
     swiped.current = Boolean(s?.horizontal);
-    const next = dx <= -SWIPE_TAB ? tabs[index + 1] : dx >= SWIPE_TAB ? tabs[index - 1] : undefined;
-    setDx(0);
-    if (next) openTab(next.id);
+    if (!s?.horizontal || settling) return setDx(0);
+    const width = panel.current?.offsetWidth ?? 360;
+    // A quarter of the width, or a quick flick, turns the page.
+    const forward = next && (dx <= -width / 4 || (dx < -24 && s.v < -0.35));
+    const back = prev && (dx >= width / 4 || (dx > 24 && s.v > 0.35));
+    const target = forward ? next : back ? prev : undefined;
+    if (!target) return setDx(0);
+    setSettling(true);
+    setDx(forward ? -width : width);
+    window.setTimeout(() => {
+      setSnap(true);
+      setDx(0);
+      setSettling(false);
+      openTab(target.id);
+      requestAnimationFrame(() => requestAnimationFrame(() => setSnap(false)));
+    }, 260);
   };
+  const body = (tab: (typeof tabs)[number]) => tab.id === "__included"
+    ? included.map((entry, row) => {
+      const border = row === 0 ? "" : "border-t border-slate-100";
+      if (entry.kind === "fixed") {
+        return (
+          <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>
+            <RowArt name={entry.part.name} image={entry.part.image} />
+            <span className="min-w-0 flex-1 text-left text-[14.5px] font-bold text-slate-900 dark:text-slate-50">{entry.part.name}</span>
+          </div>
+        );
+      }
+      const link = entry.link;
+      if (link) {
+        const linked = tabs.find((t) => t.id === link);
+        return (
+          <button key={entry.key} type="button" onClick={() => openTab(link)} aria-label={`${entry.row.name}. Change in ${linked?.title ?? "its tab"}`}
+            className={`flex w-full cursor-pointer items-center gap-3 py-[10px] active:opacity-80 ${border} focus-ring`}>
+            <RowBody row={entry.row} /><Chevron />
+          </button>
+        );
+      }
+      return <CustomizeRowView key={entry.key} row={entry.row} handlers={handlers} first={row === 0} />;
+    })
+    : sortByMacros(tab.rows, sort, unitRowMacros, (r) => noneKind(r.name) !== undefined).map((row, i) => <CustomizeRowView key={row.key} row={row} handlers={handlers} first={i === 0} />);
+  const pad = (tab: (typeof tabs)[number]) => `min-h-[45vh] px-5 ${tab.id === "__included" ? "pt-2" : "pt-3"}`;
+  // The sort row belongs to its tab's page, so it slides in with the rows instead of popping in
+  // (Included keeps the stacking order, so only the choice tabs sort).
+  const page = (tab: (typeof tabs)[number]) => (
+    <>
+      {tab.id !== "__included" ? <NativeSortControl title={tab.title} sort={sort} onChange={setSort} className="pb-1" /> : null}
+      {body(tab)}
+    </>
+  );
+  const moving = dx !== 0 || settling;
   return (
     <div className="flex flex-col">
       <div role="tablist" aria-label="Customize groups" className="flex gap-5 overflow-x-auto border-b border-slate-200 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:border-divider">
@@ -177,55 +245,40 @@ export default function NativeCustomizeGroupList({ groups, handlers, initialTabI
           );
         })}
       </div>
-      {/* Included keeps the stacking order, so only the choice tabs sort. */}
-      {!onIncluded ? <NativeSortControl title={active.title} sort={sort} onChange={setSort} className="px-5 pt-3" /> : null}
-      <div role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title}
-        className={`min-h-[45vh] px-5 ${onIncluded ? "pt-2" : "pt-1"} ${dx ? "" : "transition-transform duration-200 ease-out"}`}
-        style={{ touchAction: "pan-y", transform: dx ? `translateX(${dx * 0.35}px)` : undefined }}
-        onPointerDown={(event) => {
-          // The screen's left edge belongs to the iPhone's swipe back.
-          if (event.pointerType === "touch" && event.clientX < 28) return;
-          swipe.current = { x: event.clientX, y: event.clientY };
-        }}
-        onPointerMove={(event) => {
-          const s = swipe.current; if (!s) return;
-          const x = event.clientX - s.x; const y = event.clientY - s.y;
-          if (s.horizontal === undefined && (Math.abs(x) > 10 || Math.abs(y) > 10)) {
-            s.horizontal = Math.abs(x) > Math.abs(y) * 1.5;
-            if (!s.horizontal) { swipe.current = null; return; }
-            event.currentTarget.setPointerCapture(event.pointerId);
-          }
-          // No tab past the first or last: the list only gives a little.
-          const edge = (x > 0 && index === 0) || (x < 0 && index === tabs.length - 1);
-          if (s.horizontal) setDx(edge ? x / 4 : x);
-        }}
-        onPointerUp={endSwipe} onPointerCancel={() => { swipe.current = null; setDx(0); }}
-        // A swipe must not also tap the row under the finger.
-        onClickCapture={(event) => { if (swiped.current) { event.stopPropagation(); event.preventDefault(); swiped.current = false; } }}>
-        {onIncluded
-          ? included.map((entry, index) => {
-            const border = index === 0 ? "" : "border-t border-slate-100";
-            if (entry.kind === "fixed") {
-              return (
-                <div key={entry.key} className={`flex items-center gap-3 py-[10px] ${border}`}>
-                  <RowArt name={entry.part.name} image={entry.part.image} />
-                  <span className="min-w-0 flex-1 text-left text-[14.5px] font-bold text-slate-900 dark:text-slate-50">{entry.part.name}</span>
-                </div>
-              );
+      <div className="overflow-x-clip">
+        <div ref={panel} role={isRadio ? "radiogroup" : "tabpanel"} aria-label={active.title}
+          className={`relative ${pad(active)} ${dragging || snap ? "" : "transition-transform duration-[260ms] ease-out"}`}
+          style={{ touchAction: "pan-y", transform: dx ? `translateX(${dx}px)` : undefined }}
+          onPointerDown={(event) => {
+            // The screen's left edge belongs to the iPhone's swipe back.
+            if (settling || (event.pointerType === "touch" && event.clientX < 28)) return;
+            swipe.current = { x: event.clientX, y: event.clientY, lastX: event.clientX, lastT: event.timeStamp, v: 0 };
+          }}
+          onPointerMove={(event) => {
+            const s = swipe.current; if (!s) return;
+            const x = event.clientX - s.x; const y = event.clientY - s.y;
+            if (s.horizontal === undefined && (Math.abs(x) > 10 || Math.abs(y) > 10)) {
+              s.horizontal = Math.abs(x) > Math.abs(y) * 1.5;
+              if (!s.horizontal) { swipe.current = null; return; }
+              event.currentTarget.setPointerCapture(event.pointerId);
+              setDragging(true);
             }
-            const link = entry.link;
-            if (link) {
-              const tab = tabs.find((t) => t.id === link);
-              return (
-                <button key={entry.key} type="button" onClick={() => openTab(link)} aria-label={`${entry.row.name}. Change in ${tab?.title ?? "its tab"}`}
-                  className={`flex w-full cursor-pointer items-center gap-3 py-[10px] active:opacity-80 ${border} focus-ring`}>
-                  <RowBody row={entry.row} /><Chevron />
-                </button>
-              );
-            }
-            return <CustomizeRowView key={entry.key} row={entry.row} handlers={handlers} first={index === 0} />;
-          })
-          : sortByMacros(active.rows, sort, unitRowMacros, (r) => noneKind(r.name) !== undefined).map((row, index) => <CustomizeRowView key={row.key} row={row} handlers={handlers} first={index === 0} />)}
+            if (!s.horizontal) return;
+            const dt = event.timeStamp - s.lastT;
+            if (dt > 0) s.v = (event.clientX - s.lastX) / dt;
+            s.lastX = event.clientX; s.lastT = event.timeStamp;
+            // No tab past the first or last: the list only gives a little.
+            const edge = (x > 0 && !prev) || (x < 0 && !next);
+            setDx(edge ? x / 4 : x);
+          }}
+          onPointerUp={endSwipe} onPointerCancel={() => { swipe.current = null; setDragging(false); setDx(0); }}
+          // A swipe must not also tap the row under the finger.
+          onClickCapture={(event) => { if (swiped.current) { event.stopPropagation(); event.preventDefault(); swiped.current = false; } }}>
+          {page(active)}
+          {/* The neighbouring tabs ride beside the panel while it moves. */}
+          {moving && prev ? <div aria-hidden="true" inert className={`pointer-events-none absolute right-full top-0 w-full ${pad(prev)}`}>{page(prev)}</div> : null}
+          {moving && next ? <div aria-hidden="true" inert className={`pointer-events-none absolute left-full top-0 w-full ${pad(next)}`}>{page(next)}</div> : null}
+        </div>
       </div>
     </div>
   );

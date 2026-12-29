@@ -1,45 +1,25 @@
 "use client";
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
+import AppleMenu from "@/components/native/kit/AppleMenu";
 import { ChevronDown, ChevronUp, type LucideIcon } from "lucide-react";
 
 // One sort control for every list in the app: menu sections, sides, drinks,
-// customize tabs and sauces. A plain underlined "Sort: …" trigger opens a menu
-// of icon rows with radio marks.
+// customize tabs and sauces. A plain underlined "Sort: …" trigger opens Apple's menu.
 export type SortChoice<V extends string> = { value: V; label: string; Icon: LucideIcon };
 
-export function NativeSortRow<V extends string>({ title, value, options, onChange, label, className = "", onMenuChange }: {
+export function NativeSortRow<V extends string>({ title, value, options, onChange, label, className = "" }: {
   title: string; value: V; options: SortChoice<V>[]; onChange: (value: V) => void;
   // Shown on the trigger when the value isn't one of the options (the menu's "Custom").
-  label?: string; className?: string; onMenuChange?: (open: boolean) => void;
+  label?: string; className?: string;
 }) {
-  const [menu, setMenu] = useState(false);
-  const toggle = (next: boolean) => { setMenu(next); onMenuChange?.(next); };
   const current = label ?? options.find((o) => o.value === value)?.label;
   return (
-    <div className={`relative flex items-center gap-1.5 ${className}`}>
+    <div className={`flex items-center gap-1.5 ${className}`}>
       <span className="text-[13px] text-slate-500 dark:text-slate-400">Sort</span>
-      <button type="button" aria-haspopup="listbox" aria-expanded={menu} aria-label={`Sort ${title}, ${current}`} onClick={() => toggle(!menu)}
-        className="flex h-8 cursor-pointer items-center gap-1 text-[13px] font-semibold text-slate-900 underline decoration-slate-300 underline-offset-[3px] focus-ring dark:text-slate-50">
-        {current}<ChevronDown size={11} strokeWidth={3} className="text-slate-500 dark:text-slate-400" aria-hidden="true" />
-      </button>
-      {menu ? (
-        <>
-          <div aria-hidden="true" className="fixed inset-0 z-[5]" onClick={() => toggle(false)} />
-          <div role="radiogroup" aria-label={`Sort ${title}`} className="native-menu-pop absolute left-6 top-full z-10 -mt-1 w-[232px] rounded-[18px] bg-white px-3 py-1 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_16px_32px_-12px_rgb(15_23_42/0.35)] dark:bg-surface-card">
-            {options.map(({ value: option, label: optionLabel, Icon }) => {
-              const on = option === value;
-              return (
-                <button key={option} type="button" role="radio" aria-checked={on} onClick={() => { toggle(false); onChange(option); }}
-                  className="flex h-11 w-full cursor-pointer items-center gap-2.5 border-t border-slate-100 text-left first:border-t-0 focus-ring dark:border-divider">
-                  <Icon size={18} strokeWidth={on ? 2.4 : 2.1} className={`shrink-0 ${on ? "text-accent-strong" : "text-slate-500 dark:text-slate-400"}`} aria-hidden="true" />
-                  <span className={`min-w-0 flex-1 truncate text-[14px] ${on ? "font-bold text-slate-900 dark:text-slate-50" : "font-medium text-slate-700 dark:text-slate-200"}`}>{optionLabel}</span>
-                  <span aria-hidden="true" className={`size-[18px] shrink-0 rounded-full ${on ? "border-[6px] border-accent-strong bg-white dark:border-accent dark:bg-surface-card" : "border-2 border-control bg-surface-card"}`} />
-                </button>
-              );
-            })}
-          </div>
-        </>
-      ) : null}
+      <span className="relative flex h-8 items-center gap-1 rounded text-[13px] font-semibold text-slate-900 underline decoration-slate-300 underline-offset-[3px] focus-within:ring-2 focus-within:ring-accent-strong dark:text-slate-50">
+        <span aria-hidden="true">{current}</span><ChevronDown size={11} strokeWidth={3} className="text-slate-500 dark:text-slate-400" aria-hidden="true" />
+        <AppleMenu label={`Sort ${title}`} selected={value} onSelect={(id) => onChange(id as V)} options={options.map((option) => ({ id: option.value, label: option.label }))} />
+      </span>
     </div>
   );
 }
@@ -54,7 +34,6 @@ export function NativeSectionSort<V extends string>({ title, count, open, onTogg
   // Shown at the right of the sort row, only while it's open ("Sizes linked").
   rowTrailing?: ReactNode;
 }) {
-  const [menu, setMenu] = useState(false);
   return (
     <>
       <div className={`flex items-center justify-between gap-3 ${headingClassName}`}>
@@ -71,9 +50,9 @@ export function NativeSectionSort<V extends string>({ title, count, open, onTogg
         {trailing}
       </div>
       {/* A fixed height animates both ways in every WebKit, so the row slides instead of jumping. */}
-      <div inert={!open} className={`transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${open ? "h-[42px] opacity-100" : "h-0 opacity-0"} ${menu ? "overflow-visible" : "overflow-hidden"}`}>
+      <div inert={!open} className={`transition-[height,opacity] duration-200 ease-out motion-reduce:transition-none ${open ? "h-[42px] opacity-100" : "h-0 opacity-0"} overflow-hidden`}>
         <div className={`flex items-center justify-between gap-3 pb-2.5 ${rowClassName}`}>
-          <NativeSortRow title={title} value={value} options={options} onChange={onChange} label={label} onMenuChange={setMenu} />
+          <NativeSortRow title={title} value={value} options={options} onChange={onChange} label={label} />
           {rowTrailing}
         </div>
       </div>

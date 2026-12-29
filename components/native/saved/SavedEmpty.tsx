@@ -5,19 +5,12 @@ import type { RestaurantIndexEntry } from "@/types/restaurant";
 import { card, primaryButton, soft } from "./savedStyles";
 
 const MEALS = "/restaurants/chipotle/menu/high-protein";
-const ITEMS = "/restaurants/chickfila/menu";
 const COPY: Record<SavedTab, { title: string; body: string; action: string; photos: string[] }> = {
   meals: {
     title: "Make a meal worth repeating",
     body: "Build it once, save it, and load it into your order from here.",
     action: "Build a meal",
     photos: [`${MEALS}/high-protein-low-calorie-bowl.jpg`, `${MEALS}/double-high-protein-bowl.jpg`, `${MEALS}/double-high-protein-burrito.jpg`],
-  },
-  items: {
-    title: "Keep your go-to items",
-    body: "Save any menu item with your changes, like extra chicken or no cheese.",
-    action: "Browse restaurants",
-    photos: [`${ITEMS}/sandwiches/grilled-chicken-sandwich.webp`, `${ITEMS}/chicken/grilled-nuggets.webp`, `${ITEMS}/sides/fruit-cup.webp`],
   },
   history: {
     title: "No orders yet",

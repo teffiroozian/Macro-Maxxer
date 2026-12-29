@@ -11,6 +11,8 @@ type NativeTabBarPlugin = Plugin & {
     visible: boolean;
     active: string;
     badge: number;
+    // Holding the bag offers Clear order.
+    canClear: boolean;
     dark: boolean;
     x: number;
     y: number;
@@ -23,6 +25,7 @@ type NativeTabBarPlugin = Plugin & {
   beginSlide(options: { direction: "forward" | "back" }): Promise<{ ok: boolean }>;
   finishSlide(options: { moved: boolean }): Promise<void>;
   addListener(event: "tap", listener: (data: { id: NativeDestination }) => void): Promise<PluginListenerHandle>;
+  addListener(event: "clear", listener: () => void): Promise<PluginListenerHandle>;
   addListener(event: "refresh", listener: () => void): Promise<PluginListenerHandle>;
 };
 
@@ -66,18 +69,21 @@ function isCovered(nav: HTMLElement) {
  * Mirrors the web tab bar into a native Liquid Glass bar on iOS 26+.
  * Returns true while the native bar is in charge, so the web bar can hide.
  */
-export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTap }: {
+export function useNativeGlassTabBar({ navRef, active, badge, canClear, keyboardOpen, onTap, onClear }: {
   navRef: RefObject<HTMLElement | null>;
   active: NativeDestination | null;
   badge: number;
+  canClear: boolean;
   keyboardOpen: boolean;
   onTap: (id: NativeDestination) => void;
+  onClear: () => void;
 }) {
   useNativeAppearance();
   const [enabled, setEnabled] = useState(false);
   const onTapRef = useRef(onTap);
-  useEffect(() => { onTapRef.current = onTap; }, [onTap]);
-  const stateRef = useRef({ active, badge, keyboardOpen });
+  const onClearRef = useRef(onClear);
+  useEffect(() => { onTapRef.current = onTap; onClearRef.current = onClear; }, [onTap, onClear]);
+  const stateRef = useRef({ active, badge, canClear, keyboardOpen });
   const syncRef = useRef<() => void>(() => {});
 
   useEffect(() => {
@@ -96,7 +102,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       frame = 0;
       const nav = navRef.current;
       if (!nav) return;
-      const { active: current, badge: count, keyboardOpen: typing } = stateRef.current;
+      const { active: current, badge: count, canClear: clearable, keyboardOpen: typing } = stateRef.current;
       const rect = nav.getBoundingClientRect();
       // A bounce past either end drags fixed elements along with the page.
       // Take that offset back out so the native bar stays put, like a real
@@ -122,6 +128,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
         visible: typing ? false : restingVisible,
         active: current ?? "",
         badge: count,
+        canClear: clearable,
         dark: getTheme() === "dark",
         ...resting,
       };
@@ -134,6 +141,7 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
     syncRef.current = schedule;
 
     const tap = NativeTabBar.addListener("tap", ({ id }) => onTapRef.current(id));
+    const clear = NativeTabBar.addListener("clear", () => onClearRef.current());
     const observer = new MutationObserver(schedule);
     observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "open", "hidden"] });
     // During a page slide the old screen is a frozen picture, so the cover
@@ -155,14 +163,15 @@ export function useNativeGlassTabBar({ navRef, active, badge, keyboardOpen, onTa
       events.forEach((name) => window.removeEventListener(name, schedule, { capture: true }));
       unsubscribeTheme();
       tap.then((handle) => handle.remove()).catch(() => {});
-      NativeTabBar.update({ visible: false, active: "", badge: 0, dark: false, x: 0, y: 0, width: 0, height: 0 }).catch(() => {});
+      clear.then((handle) => handle.remove()).catch(() => {});
+      NativeTabBar.update({ visible: false, active: "", badge: 0, canClear: false, dark: false, x: 0, y: 0, width: 0, height: 0 }).catch(() => {});
     };
   }, [enabled, navRef]);
 
   useEffect(() => {
-    stateRef.current = { active, badge, keyboardOpen };
+    stateRef.current = { active, badge, canClear, keyboardOpen };
     syncRef.current();
-  }, [active, badge, keyboardOpen]);
+  }, [active, badge, canClear, keyboardOpen]);
 
   return enabled;
 }

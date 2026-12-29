@@ -6,6 +6,7 @@ import { useMemo, useSyncExternalStore } from "react";
 import { buildCartMacroTotals, hasPartialCartNutritionData } from "@/lib/cart/nutrition";
 import { CART_STORAGE_KEY, deserializeCartItems, serializeCartItems } from "@/lib/cart/persistence";
 import type { CartItem, CartState } from "@/types/cart";
+import { findSameCartItemIndex } from "@/lib/cart/sameItem";
 import { hapticLight, hapticSuccess } from "@/lib/native/haptics";
 import { loadImportedMenus } from "@/lib/restaurantImports/catalog";
 export type { CartItem, CartMacros, CartState } from "@/types/cart";
@@ -147,7 +148,7 @@ const addItem = (item: CartItem) => {
   hapticSuccess();
   setCartState((prev) => {
     // checks for existing items in the cart
-    const existingIndex = prev.items.findIndex((cartItem) => cartItem.id === item.id);
+    const existingIndex = findSameCartItemIndex(prev.items, item);
 
     // if it doesn't exist add as new item
     if (existingIndex === -1) {
@@ -332,6 +333,9 @@ export const __cartStoreTestUtils = {
   },
   hydrateCartFromStorage,
 };
+
+// Items in the order right now, for code outside React (the fly-to-bag animation).
+export const getCartCount = () => getSnapshot().items.reduce((sum, item) => sum + item.quantity, 0);
 
 // public api for the cart store for current cart data and functions to change cart
 export const useCart = () => {

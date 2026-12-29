@@ -1,4 +1,6 @@
+"use client";
 import Image from "next/image";
+import { useEffect } from "react";
 import { isLightCover } from "@/lib/native/brandColors";
 import { COVER_HEIGHT } from "./useCoverScrolled";
 
@@ -11,7 +13,31 @@ export default function NativeRestaurantCover({ name, logo, cover, color, update
   updatedLabel?: string;
 }) {
   const dark = Boolean(color && !cover && isLightCover(color));
+  // iOS paints the space above a pulled-down page with the page's own background, not with anything
+  // drawn above it, so near the top the page background takes the cover's color; further down it
+  // goes back, so a bounce at the bottom never shows it (Tef, 2026-12-16).
+  useEffect(() => {
+    const fill = cover ? "#0f172a" : color;
+    if (!fill) return;
+    const roots = [document.documentElement, document.body];
+    let shown = false;
+    const paint = () => {
+      const near = window.scrollY < window.innerHeight / 2;
+      if (near === shown) return;
+      shown = near;
+      roots.forEach((node) => { node.style.backgroundColor = near ? fill : ""; });
+    };
+    paint();
+    window.addEventListener("scroll", paint, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", paint);
+      roots.forEach((node) => { node.style.backgroundColor = ""; });
+    };
+  }, [cover, color]);
   return (
+    <div className="relative w-full">
+    {/* Pulling the page down shows the cover's color above it, not the page's white (Tef, 2026-12-15). */}
+    <div aria-hidden="true" className="absolute inset-x-0 bottom-[calc(100%-1px)] h-[100vh] bg-slate-900" style={{ backgroundColor: cover ? undefined : color }} />
     <div className="relative w-full overflow-hidden rounded-b-[30px] bg-slate-900" style={{ height: COVER_HEIGHT, backgroundColor: cover ? undefined : color }}>
       {cover ? <Image src={cover} alt="" fill priority sizes="100vw" className="object-cover" /> : null}
       {cover || !color ? (
@@ -30,6 +56,7 @@ export default function NativeRestaurantCover({ name, logo, cover, color, update
           {updatedLabel ? <p className={`text-[13px] font-medium ${dark ? "text-slate-900/75" : "text-white/85"}`}>Updated {updatedLabel}</p> : null}
         </div>
       </div>
+    </div>
     </div>
   );
 }

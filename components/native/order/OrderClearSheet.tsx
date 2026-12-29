@@ -8,7 +8,7 @@ export default function OrderClearSheet({ count, onClear, onClose }: { count: nu
     <FormSheet title="Clear your order?" onClose={onClose}
       secondary={{ label: "Keep order", onClick: onClose, focus: true }}
       primary={{ label: "Clear order", onClick: onClear, destructive: true }}>
-      <p className={`text-base leading-[22px] ${soft}`}>This removes {countLabel(count)} without adding {count === 1 ? "it" : "them"} to History.</p>
+      <p className={`text-base leading-[22px] ${soft}`}>This removes {countLabel(count)} without adding {count === 1 ? "it" : "them"} to Recents.</p>
     </FormSheet>
   );
 }

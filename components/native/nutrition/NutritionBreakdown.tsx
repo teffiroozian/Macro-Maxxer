@@ -1,22 +1,8 @@
 "use client";
 import { useId, useState } from "react";
 import { ChevronDown, Info } from "lucide-react";
-import { macroColorTokens } from "@/components/nutrition/macroColorTokens";
-import {
-  CORE_NUTRITION_KEYS,
-  describeNutritionCoverage,
-  formatCoveredMacro,
-  type CoreNutritionKey,
-  type NutritionCoverageTotals,
-} from "@/lib/nutrition";
-import { formatCalorieNumber } from "@/lib/calorieRounding";
-
-const HEAD: Record<CoreNutritionKey, string> = { calories: "Cal", protein: "Protein", carbs: "Carbs", totalFat: "Fat" };
-
-function cell(key: CoreNutritionKey, value: number | undefined) {
-  if (value === undefined || !Number.isFinite(value)) return "—";
-  return key === "calories" ? formatCalorieNumber(value) : `${Math.round(value)}g`;
-}
+import { MacroCells, MacroHeadCells } from "@/components/native/kit/MacroDisplay";
+import { describeNutritionCoverage, type NutritionCoverageTotals } from "@/lib/nutrition";
 
 export function NutritionBreakdownTable({ result }: { result: NutritionCoverageTotals }) {
   return (
@@ -25,23 +11,19 @@ export function NutritionBreakdownTable({ result }: { result: NutritionCoverageT
         <thead>
           <tr className="text-[10.5px] font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">
             <th scope="col" className="w-[38%] pb-1.5 text-left font-bold">Item</th>
-            {CORE_NUTRITION_KEYS.map((key) => <th key={key} scope="col" className="pb-1.5 text-right font-bold">{HEAD[key]}</th>)}
+            <MacroHeadCells className="pb-1.5 font-bold" />
           </tr>
         </thead>
         <tbody>
           {result.rows.map((row) => (
             <tr key={row.key} className="border-t border-surface-well">
               <th scope="row" className="truncate py-1.5 pr-2 text-left font-semibold text-slate-700 dark:text-slate-200">{row.quantity > 1 ? `${row.quantity}× ` : ""}{row.label}</th>
-              {CORE_NUTRITION_KEYS.map((key) => (
-                <td key={key} className={`py-1.5 text-right font-semibold ${row.values[key] === undefined ? "text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{cell(key, row.values[key])}</td>
-              ))}
+              <MacroCells values={row.values} plain className="py-1.5 font-semibold" />
             </tr>
           ))}
           <tr className="border-t border-slate-200 dark:border-divider">
             <th scope="row" className="py-1.5 text-left font-extrabold text-slate-900 dark:text-slate-50">Total</th>
-            {CORE_NUTRITION_KEYS.map((key) => (
-              <td key={key} className={`py-1.5 text-right font-extrabold ${macroColorTokens[key].valueClassName}`}>{formatCoveredMacro(key, result.totals[key], result.coverage[key])}</td>
-            ))}
+            <MacroCells values={result.totals} coverage={result.coverage} className="py-1.5 font-extrabold" />
           </tr>
         </tbody>
       </table>

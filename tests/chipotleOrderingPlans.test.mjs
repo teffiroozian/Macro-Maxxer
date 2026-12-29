@@ -13,6 +13,7 @@ import { evaluateOrdering, validateOrderingPlan } from "../lib/ordering/evaluate
 import {
   builderSelectionChanges,
   presentOrderingGroups,
+  softLimits,
   splitDoubleChanges,
   withDoublePortions,
 } from "../lib/ordering/builderInteractions.ts";
@@ -153,4 +154,14 @@ test("cart items keep Chipotle's saved build format, name and rounding", () => {
   assert.equal(item.selection.type, "build-your-own");
   assert.equal(item.selection.buildConfiguration.options.proteinPortionMode, "double");
   assert.equal(item.macrosPerItem.calories, Math.round(previousTotals(chipotleConfiguration(doubled, quantities)).calories));
+});
+
+test("soft limits keep the protein as one flat list (no full vs two halves picker)", () => {
+  for (const entree of ["bowl", "burrito"]) {
+    const chipotlePlan = buildChipotlePlan(chipotlePlanContexts(entree)[0], ingredients, config);
+    const plan = softLimits(withDoublePortions(chipotlePlan.plan));
+    const protein = presentOrderingGroups(evaluateOrdering(plan, {}).groups).find((group) => group.group.id === "proteins");
+    assert.ok(protein.splitSelection, entree);
+    assert.ok(protein.options.some((entry) => entry.option.label === "Chicken"), entree);
+  }
 });
