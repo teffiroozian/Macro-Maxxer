@@ -255,6 +255,24 @@
           "items": 80
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-29T17:35:07.376Z",
+      "restaurants": [
+        {
+          "id": "cava",
+          "reviewSha256": "4bcb0b43c7864bbb44a6aca9301a39ffc06e028c97b987881bf827b6f2046655",
+          "menuSha256": "c50d3c44115007482f367854e400804aae81dadccd64744ea2d2db76c7bceae3",
+          "items": 53
+        },
+        {
+          "id": "panda-express",
+          "reviewSha256": "6c9ceb452216e0c07461a545a4b4baafcdaf5dea674eff25f82d413ae8f1934c",
+          "menuSha256": "96d70408912a2fab1e48b9f5d912faadd05a7cfd1bfea2e5016d9ca10e55a1cd",
+          "items": 82
+        }
+      ]
     }
   ]
 }
