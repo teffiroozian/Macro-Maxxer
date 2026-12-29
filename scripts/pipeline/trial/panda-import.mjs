@@ -100,7 +100,33 @@ for (const it of items) it.defaultVariant ??= it.variants[0];
 for (const it of items) if (it.drink) for (const v of it.variants) if (v.n.calories === 0) for (const k of NUTRIENTS) if (!known(v.n[k]) && k !== "sodium") v.n[k] = 0;
 for (const it of items) byKey.set(key(it.name), it);
 
-// ---- 2. Bundles.
+// ---- 2. Cross-check: the Plate page's printed calories against the table.
+const orderChecks = [], orderOnly = [];
+for (const [i, s] of orderEv.steps.entries()) for (const o of s.options) {
+  const it = i === 0 ? bases.find(b => key(b.name) === key(o.name)) : entrees.find(e => key(e.name) === key(o.name) || (key(o.name) === key("Super Greens") && e.name === "Super Greens (Entrée)"));
+  if (!it) { orderOnly.push({ ...o, step: s.title, why: cfg.orderOnly[o.name] }); continue; }
+  const ours = it.variants[0].n.calories;
+  orderChecks.push({ name: it.name, printed: o.calories, table: ours, result: compareCalories(o.calories, ours) });
+}
+// New entrées on the Plate page that Panda's table does not have yet: shown with the printed calories only (Tef's rule:
+// calories-only items are published, the other numbers stay blank, never 0). Once an entrée's calories and macros are all
+// known (config.pressReported) it is also an option inside Bowls and Plates, as on Panda's order page; until then it is
+// left out of them, so those totals stay complete.
+for (const o of orderOnly) {
+  const n = Object.fromEntries(NUTRIENTS.map(k => [k, null])); n.calories = o.calories;
+  // Press-reported launch numbers (config.pressReported, approved by Tef): merged in and flagged with the app's Estimated note.
+  const pr = cfg.pressReported?.[o.name];
+  if (pr) Object.assign(n, pr.values);
+  const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: !pr, press: pr, portion: pr?.portion, variants: [{ label: display(o.name), n,
+    from: pr ? `Plate page, ${orderEv.store}: ${o.calories} cal; ${pr.basis ?? "store menu and press-reported figures"}: ${Object.entries(pr.values).map(([k, v]) => `${k} ${v}`).join(", ")} (${pr.sources.map(s => s.url).join(" ; ")})`
+      : `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`,
+    url: pr ? pr.sources[0].url : cfg.app.storeUrl, retrievedAt: pr ? `${pr.checkedAt}T00:00:00Z` : orderEv.retrievedAt,
+    matchedBy: pr ? pr.basis ?? "store menu and press-reported figures" : "ordering site printed calories", method: pr ? pr.method ?? "press-reported" : undefined }] });
+  it.defaultVariant = it.variants[0];
+  if (["calories", "protein", "carbs", "totalFat"].every(k => known(n[k]))) entrees.push(it);
+}
+
+// ---- 3. Bundles.
 const bundles = [];
 const find = (name) => { const it = byKey.get(key(display(name))); if (!it) throw new Error(`no item "${name}"`); return it; };
 const half = (name) => halves.find(h => h.of === find(name));
@@ -138,31 +164,7 @@ for (const b of bundles) {
   b.picks = picks;
 }
 
-// ---- 3. Cross-check: the Plate page's printed calories against the table.
-const orderChecks = [], orderOnly = [];
-for (const [i, s] of orderEv.steps.entries()) for (const o of s.options) {
-  const it = i === 0 ? bases.find(b => key(b.name) === key(o.name)) : entrees.find(e => key(e.name) === key(o.name) || (key(o.name) === key("Super Greens") && e.name === "Super Greens (Entrée)"));
-  if (!it) { orderOnly.push({ ...o, step: s.title, why: cfg.orderOnly[o.name] }); continue; }
-  const ours = it.variants[0].n.calories;
-  orderChecks.push({ name: it.name, printed: o.calories, table: ours, result: compareCalories(o.calories, ours) });
-}
-// New entrées on the Plate page that Panda's table does not have yet: shown with the printed calories only (Tef's rule:
-// calories-only items are published, the other numbers stay blank, never 0). Not offered inside bowls and plates, so
-// those totals stay complete.
-for (const o of orderOnly) {
-  const n = Object.fromEntries(NUTRIENTS.map(k => [k, null])); n.calories = o.calories;
-  // Press-reported launch numbers (config.pressReported, approved by Tef): merged in and flagged with the app's Estimated note.
-  const pr = cfg.pressReported?.[o.name];
-  if (pr) Object.assign(n, pr.values);
-  const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: !pr, press: pr, portion: pr?.portion, variants: [{ label: display(o.name), n,
-    from: pr ? `Plate page, ${orderEv.store}: ${o.calories} cal; ${pr.basis ?? "store menu and press-reported figures"}: ${Object.entries(pr.values).map(([k, v]) => `${k} ${v}`).join(", ")} (${pr.sources.map(s => s.url).join(" ; ")})`
-      : `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`,
-    url: pr ? pr.sources[0].url : cfg.app.storeUrl, retrievedAt: pr ? `${pr.checkedAt}T00:00:00Z` : orderEv.retrievedAt,
-    matchedBy: pr ? pr.basis ?? "store menu and press-reported figures" : "ordering site printed calories", method: pr ? pr.method ?? "press-reported" : undefined }] });
-  it.defaultVariant = it.variants[0];
-}
-// Rangoon Nachos: two orders of rangoons + one entrée portion, sauces optional (config.rangoonNachos). Built here because the
-// Brisket is only added just above.
+// Rangoon Nachos: two orders of rangoons + one entrée portion, sauces optional (config.rangoonNachos).
 for (const m of cfg.rangoonNachos.list) {
   const part = (name) => items.find(i => !i.hidden && key(i.name) === key(display(name))) ?? (() => { throw new Error(`no item "${name}"`); })();
   const b = { name: m.name, category: cfg.rangoonNachos.category, listed: m.listed, slots: [
@@ -174,7 +176,7 @@ for (const m of cfg.rangoonNachos.list) {
   b.total = sumPanels(b.picks.map(p => p.defaultVariant.n));
   bundles.push(b);
 }
-const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c => c.name === it.name)).map(it => it.name);
+const notOnPlatePage = [...entrees, ...bases].filter(it => !it.press && !orderChecks.some(c => c.name === it.name)).map(it => it.name);
 
 // ---- 4. App format (ImportedRestaurant).
 const order = cfg.app.categoryOrder;

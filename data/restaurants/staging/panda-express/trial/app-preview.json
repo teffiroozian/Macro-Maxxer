@@ -8633,518 +8633,6 @@
         }
       },
       {
-        "id": "panda-express-white-steamed-rice-kids-size",
-        "name": "White Steamed Rice (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 66,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 120,
-          "protein": 2,
-          "carbs": 27,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "defaultOrder": 66,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "White Steamed Rice (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
-              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-super-greens-kids-size",
-        "name": "Super Greens (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 67,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 45,
-          "protein": 2,
-          "carbs": 4,
-          "totalFat": 2,
-          "satFat": 1,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 170,
-          "fiber": 2,
-          "sugars": 2
-        },
-        "defaultOrder": 67,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Super Greens (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
-              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-water",
-        "name": "Water",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 68,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 0,
-          "protein": 0,
-          "carbs": 0,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 0,
-          "fiber": 0,
-          "sugars": 0
-        },
-        "defaultOrder": 68,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Water"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
-              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-honest-kids-appley-ever-after-juice",
-        "name": "Honest Kids Appley Ever After Juice",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 69,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 35,
-          "protein": 0,
-          "carbs": 9,
-          "totalFat": 0,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 15,
-          "fiber": 0,
-          "sugars": 8
-        },
-        "defaultOrder": 69,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Honest Kids Appley Ever After Juice"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
-              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-the-original-orange-chicken-kids-size",
-        "name": "The Original Orange Chicken (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 70,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 360,
-          "protein": 12,
-          "carbs": 41,
-          "totalFat": 16,
-          "satFat": 3,
-          "transFat": 0,
-          "cholesterol": 40,
-          "sodium": 650,
-          "fiber": 1,
-          "sugars": 16
-        },
-        "defaultOrder": 70,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "The Original Orange Chicken (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
-              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-chow-mein-kids-size",
-        "name": "Chow Mein (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 71,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 100,
-          "protein": 3,
-          "carbs": 17,
-          "totalFat": 2,
-          "satFat": 0,
-          "transFat": 0,
-          "cholesterol": 0,
-          "sodium": 200,
-          "fiber": 1,
-          "sugars": 2
-        },
-        "defaultOrder": 71,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Chow Mein (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
-              "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-grilled-teriyaki-chicken-kids-size",
-        "name": "Grilled Teriyaki Chicken (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 72,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 150,
-          "protein": 20,
-          "carbs": 7,
-          "totalFat": 5,
-          "satFat": 1,
-          "transFat": 0,
-          "cholesterol": 100,
-          "sodium": 330,
-          "fiber": 0,
-          "sugars": 5
-        },
-        "defaultOrder": 72,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Grilled Teriyaki Chicken (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
-              "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
-        "id": "panda-express-broccoli-beef-kids-size",
-        "name": "Broccoli Beef (kids size)",
-        "image": "/logo.svg",
-        "category": "Panda Cub Meal",
-        "categories": [
-          "Panda Cub Meal"
-        ],
-        "servingType": "single",
-        "navigationCategories": [
-          {
-            "label": "Panda Cub Meal",
-            "order": 2,
-            "itemOrder": 73,
-            "sourceUrl": "https://www.pandaexpress.com/menu",
-            "orderEvidence": "source_sequence"
-          }
-        ],
-        "nutrition": {
-          "calories": 140,
-          "protein": 13,
-          "carbs": 10,
-          "totalFat": 5,
-          "satFat": 2,
-          "transFat": 0,
-          "cholesterol": 25,
-          "sodium": 450,
-          "fiber": 2,
-          "sugars": 5
-        },
-        "defaultOrder": 73,
-        "source": {
-          "menu": {
-            "tags": [],
-            "pins": []
-          },
-          "generated": {
-            "provider": "Panda Express",
-            "menu": {
-              "itemIds": [
-                "Broccoli Beef (kids size)"
-              ],
-              "role": "standalone_product",
-              "scope": "https://www.pandaexpress.com/menu",
-              "trialKind": "bundle-only part"
-            },
-            "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/nutritioninformation",
-              "retrievedAt": "2026-11-26T00:13:22Z",
-              "provider": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
-              "panel": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
-              "matchedBy": "nutrition table row"
-            },
-            "image": {
-              "fallback": "/logo.svg",
-              "candidates": [],
-              "status": "missing",
-              "reason": "Trial import: images are collected separately"
-            }
-          }
-        },
-        "sourceOnly": true
-      },
-      {
         "id": "panda-express-cantonese-bbq-brisket",
         "name": "Cantonese BBQ Brisket",
         "image": "/logo.svg",
@@ -9157,7 +8645,7 @@
           {
             "label": "Entrées · Plate Portion",
             "order": 3,
-            "itemOrder": 74,
+            "itemOrder": 66,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9170,7 +8658,7 @@
           "satFat": 5,
           "sodium": 1040
         },
-        "defaultOrder": 74,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -9266,7 +8754,7 @@
           {
             "label": "Entrées · Plate Portion",
             "order": 3,
-            "itemOrder": 75,
+            "itemOrder": 67,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9278,7 +8766,7 @@
           "totalFat": 10,
           "satFat": 2
         },
-        "defaultOrder": 75,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -9359,6 +8847,518 @@
           }
         ],
         "defaultVariantId": "panda-express-grilled-mandarin-salmon-plate-portion"
+      },
+      {
+        "id": "panda-express-white-steamed-rice-kids-size",
+        "name": "White Steamed Rice (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 68,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 120,
+          "protein": 2,
+          "carbs": 27,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "defaultOrder": 68,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "White Steamed Rice (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
+              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-super-greens-kids-size",
+        "name": "Super Greens (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 69,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 45,
+          "protein": 2,
+          "carbs": 4,
+          "totalFat": 2,
+          "satFat": 1,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 170,
+          "fiber": 2,
+          "sugars": 2
+        },
+        "defaultOrder": 69,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Super Greens (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
+              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-water",
+        "name": "Water",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 70,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 0,
+          "protein": 0,
+          "carbs": 0,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 0
+        },
+        "defaultOrder": 70,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Water"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
+              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-honest-kids-appley-ever-after-juice",
+        "name": "Honest Kids Appley Ever After Juice",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 71,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 35,
+          "protein": 0,
+          "carbs": 9,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 15,
+          "fiber": 0,
+          "sugars": 8
+        },
+        "defaultOrder": 71,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Honest Kids Appley Ever After Juice"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
+              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-the-original-orange-chicken-kids-size",
+        "name": "The Original Orange Chicken (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 72,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 360,
+          "protein": 12,
+          "carbs": 41,
+          "totalFat": 16,
+          "satFat": 3,
+          "transFat": 0,
+          "cholesterol": 40,
+          "sodium": 650,
+          "fiber": 1,
+          "sugars": 16
+        },
+        "defaultOrder": 72,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "The Original Orange Chicken (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
+              "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-chow-mein-kids-size",
+        "name": "Chow Mein (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 73,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 100,
+          "protein": 3,
+          "carbs": 17,
+          "totalFat": 2,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 200,
+          "fiber": 1,
+          "sugars": 2
+        },
+        "defaultOrder": 73,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Chow Mein (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
+              "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-grilled-teriyaki-chicken-kids-size",
+        "name": "Grilled Teriyaki Chicken (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 74,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 150,
+          "protein": 20,
+          "carbs": 7,
+          "totalFat": 5,
+          "satFat": 1,
+          "transFat": 0,
+          "cholesterol": 100,
+          "sodium": 330,
+          "fiber": 0,
+          "sugars": 5
+        },
+        "defaultOrder": 74,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Grilled Teriyaki Chicken (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
+              "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
+      },
+      {
+        "id": "panda-express-broccoli-beef-kids-size",
+        "name": "Broccoli Beef (kids size)",
+        "image": "/logo.svg",
+        "category": "Panda Cub Meal",
+        "categories": [
+          "Panda Cub Meal"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Panda Cub Meal",
+            "order": 2,
+            "itemOrder": 75,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 140,
+          "protein": 13,
+          "carbs": 10,
+          "totalFat": 5,
+          "satFat": 2,
+          "transFat": 0,
+          "cholesterol": 25,
+          "sodium": 450,
+          "fiber": 2,
+          "sugars": 5
+        },
+        "defaultOrder": 75,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Broccoli Beef (kids size)"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle-only part"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "provider": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
+              "panel": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
+              "matchedBy": "nutrition table row"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        },
+        "sourceOnly": true
       },
       {
         "id": "panda-express-bowl",
@@ -9470,6 +9470,12 @@
                 },
                 {
                   "itemId": "panda-express-honey-walnut-shrimp"
+                },
+                {
+                  "itemId": "panda-express-cantonese-bbq-brisket"
+                },
+                {
+                  "itemId": "panda-express-grilled-mandarin-salmon"
                 }
               ],
               "defaultItemIds": [
@@ -9619,6 +9625,12 @@
                 },
                 {
                   "itemId": "panda-express-honey-walnut-shrimp"
+                },
+                {
+                  "itemId": "panda-express-cantonese-bbq-brisket"
+                },
+                {
+                  "itemId": "panda-express-grilled-mandarin-salmon"
                 }
               ],
               "quantity": 2,
@@ -9770,6 +9782,12 @@
                 },
                 {
                   "itemId": "panda-express-honey-walnut-shrimp"
+                },
+                {
+                  "itemId": "panda-express-cantonese-bbq-brisket"
+                },
+                {
+                  "itemId": "panda-express-grilled-mandarin-salmon"
                 }
               ],
               "quantity": 3,
@@ -11775,6 +11793,36 @@
         ]
       },
       {
+        "id": "panda-express-cantonese-bbq-brisket",
+        "kind": "item",
+        "keys": [
+          "src:cantonese-bbq-brisket",
+          "name:entrees plate portion/cantonese bbq brisket"
+        ]
+      },
+      {
+        "id": "panda-express-cantonese-bbq-brisket-plate-portion",
+        "kind": "variant",
+        "keys": [
+          "panda-express-cantonese-bbq-brisket/variant:plate portion"
+        ]
+      },
+      {
+        "id": "panda-express-grilled-mandarin-salmon",
+        "kind": "item",
+        "keys": [
+          "src:grilled-mandarin-salmon",
+          "name:entrees plate portion/grilled mandarin salmon"
+        ]
+      },
+      {
+        "id": "panda-express-grilled-mandarin-salmon-plate-portion",
+        "kind": "variant",
+        "keys": [
+          "panda-express-grilled-mandarin-salmon/variant:plate portion"
+        ]
+      },
+      {
         "id": "panda-express-white-steamed-rice-kids-size",
         "kind": "item",
         "keys": [
@@ -11836,36 +11884,6 @@
         "keys": [
           "src:broccoli-beef-kids-size",
           "name:panda cub meal/broccoli beef kids size"
-        ]
-      },
-      {
-        "id": "panda-express-cantonese-bbq-brisket",
-        "kind": "item",
-        "keys": [
-          "src:cantonese-bbq-brisket",
-          "name:entrees plate portion/cantonese bbq brisket"
-        ]
-      },
-      {
-        "id": "panda-express-cantonese-bbq-brisket-plate-portion",
-        "kind": "variant",
-        "keys": [
-          "panda-express-cantonese-bbq-brisket/variant:plate portion"
-        ]
-      },
-      {
-        "id": "panda-express-grilled-mandarin-salmon",
-        "kind": "item",
-        "keys": [
-          "src:grilled-mandarin-salmon",
-          "name:entrees plate portion/grilled mandarin salmon"
-        ]
-      },
-      {
-        "id": "panda-express-grilled-mandarin-salmon-plate-portion",
-        "kind": "variant",
-        "keys": [
-          "panda-express-grilled-mandarin-salmon/variant:plate portion"
         ]
       },
       {
@@ -11950,7 +11968,7 @@
       }
     ]
   },
-  "reviewSha256": "145d8bba2029d0a5565676c75ca27b1b6590fd514930bd17e242f833ef90cbe4",
+  "reviewSha256": "f208e5caa86db8672940a4cd839fd00c5aa40f372fff057cf2c12d174b63b0fd",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -11961,14 +11979,14 @@
     {
       "name": "Cantonese BBQ Brisket",
       "reasons": [
-        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates."
+        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
       ],
       "level": 2
     },
     {
       "name": "Grilled Mandarin Salmon",
       "reasons": [
-        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
+        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
       ],
       "level": 2
     },

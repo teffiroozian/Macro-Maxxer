@@ -144,8 +144,8 @@
     "sugars": { "Pomegranate Pineapple Flavored Lemonade": 57, "Strawberry Dragonfruit Refresher": 32 }
   },
   "orderOnly": {
-    "Cantonese BBQ Brisket": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.",
-    "Grilled Mandarin Salmon": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
+    "Cantonese BBQ Brisket": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29).",
+    "Grilled Mandarin Salmon": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
   },
   "pressReported": {
     "about": "Numbers Panda gave at launch that reached us only through press coverage, not Panda's nutrition table. Tef approved using them on 2026-12-08 until the table has the item. Shown with the app's Estimated note; carbs and anything not printed stay blank.",
