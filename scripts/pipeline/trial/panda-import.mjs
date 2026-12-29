@@ -21,7 +21,7 @@ import { packagedDrink } from "./packaged-drinks.mjs";
 const dir = resolve("data/restaurants/staging/panda-express");
 const cfg = JSON.parse(readFileSync(resolve(dir, "import.config.json"), "utf8"));
 const read = (k) => JSON.parse(readFileSync(resolve(dir, cfg.evidence[k]), "utf8"));
-const nutEv = read("nutrition"), orderEv = read("order");
+const nutEv = read("nutrition"), orderEv = read("order"), popups = read("popups");
 const SITE = cfg.app.storeUrl;
 const clean = (s) => s.replace(/[®™]/g, "").replace(/\*+/g, "").trim();
 const key = (s) => norm(clean(String(s)).replace(/['’]/g, ""));
@@ -62,6 +62,17 @@ for (const name of [...new Set(drinkRows.map(r => r.name))]) {
   if (rows.some(r => cfg.leftOut[r.id] !== undefined || cfg.leftOut[`${r.section} / ${r.name}`] !== undefined)) continue;
   const it = add({ name: display(name), category: "Drinks", drink: true, variants: rows.map(r => ({ label: `${r.values.portion} oz`, ...take(r) })) });
   it.defaultVariant = it.variants.find(v => v.label === `${cfg.drinkDefaultSize} oz`);
+}
+// Panda Crafted Beverages: calories and carbs per drink from the store menu, the zeros from the table's combined row.
+for (const name of cfg.craftedDrinks.list) {
+  const p = popups.items.find(i => i.name === name), t = take(rowsIn("Fountain & Panda Crafted Beverages").find(r => r.name === cfg.craftedDrinks.row));
+  if (!p) throw new Error(`no store popup for "${name}"`);
+  const { calories: [lo, hi], carbs: [cLo, cHi] } = Object.fromEntries(["calories", "carbs"].map(k => [k, t.row.values[k].raw.split("-").map(Number)]));
+  if (p.calories < lo || p.calories > hi || p.carbs < cLo || p.carbs > cHi) throw new Error(`${name}: outside the table's range`);
+  add({ name, category: "Drinks", drink: true, portion: `${p.servingOz} oz`, variants: [{ label: `${p.servingOz} oz`,
+    n: { ...t.n, calories: p.calories, carbs: p.carbs, sugars: cfg.craftedDrinks.sugars[name] ?? null },
+    from: `Panda's store menu (${popups.store}): ${p.calories} cal, ${p.carbs} g carbs; zeros and sugars from the ${t.from}`,
+    url: p.page, retrievedAt: popups.retrievedAt, matchedBy: "store menu item popup" }] });
 }
 // Bottles the store sells (config.bottles, from the store's Drinks page): the maker's label from data/packaged-drinks.json,
 // scaled to the bottle when the label is for another size. A bottle of a fountain drink is one more version of it.
@@ -144,10 +155,10 @@ for (const o of orderOnly) {
   const pr = cfg.pressReported?.[o.name];
   if (pr) Object.assign(n, pr.values);
   const it = add({ name: display(o.name), category: ENTREES, caloriesOnly: !pr, press: pr, portion: pr?.portion, variants: [{ label: display(o.name), n,
-    from: pr ? `Plate page, ${orderEv.store}: ${o.calories} cal; press-reported launch figures: ${Object.entries(pr.values).map(([k, v]) => `${k} ${v}`).join(", ")} (${pr.sources.map(s => s.url).join(" ; ")})`
+    from: pr ? `Plate page, ${orderEv.store}: ${o.calories} cal; ${pr.basis ?? "store menu and press-reported figures"}: ${Object.entries(pr.values).map(([k, v]) => `${k} ${v}`).join(", ")} (${pr.sources.map(s => s.url).join(" ; ")})`
       : `Plate page, ${orderEv.store}: "${o.name}" printed ${o.calories} cal (calories only)`,
     url: pr ? pr.sources[0].url : cfg.app.storeUrl, retrievedAt: pr ? `${pr.checkedAt}T00:00:00Z` : orderEv.retrievedAt,
-    matchedBy: pr ? "press-reported launch figures" : "ordering site printed calories", method: pr ? "press-reported" : undefined }] });
+    matchedBy: pr ? pr.basis ?? "store menu and press-reported figures" : "ordering site printed calories", method: pr ? pr.method ?? "press-reported" : undefined }] });
   it.defaultVariant = it.variants[0];
 }
 // Rangoon Nachos: two orders of rangoons + one entrée portion, sauces optional (config.rangoonNachos). Built here because the
@@ -283,7 +294,7 @@ const md = [
   ...off.map(c => `  - ${c.name}: page ${c.printed}, table ${c.table} — ${c.result}`),
   `- Not on the sampled store's Plate page (kept: they are in Panda's brand-wide table): ${notOnPlatePage.join(", ")}.`,
   `- Preset plates vs Panda's printed numbers: ${presetChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.printed.calories} / ${c.printed.protein} g (${c.result})`).join("; ")}. The Double Protein Plate's half rice + half Super Greens confirms a half is half of the base.`,
-  `- Rangoon Nachos, parts vs the totals listed in press reviews: ${nachoChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.listed.calories} / ${c.listed.protein} g (${c.result})`).join("; ")}.`,
+  `- Rangoon Nachos, parts vs the totals on Panda's store menu: ${nachoChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.listed.calories} / ${c.listed.protein} g (${c.result})`).join("; ")}.`,
   `- Every table row used or explained: ${unused.length ? "NO" : "yes"}. Halves are exactly half: ${builtIn.some(b => /half/.test(b)) ? "NO" : "yes"}. No ice: ${builtIn.some(b => /ice/.test(b)) ? "FAIL" : "yes"}.`,
   `- App structure: ${errors.length ? errors.length + " errors" : "OK"}.`, "",
   `## Decisions`, "",

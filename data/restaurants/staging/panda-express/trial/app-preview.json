@@ -8263,8 +8263,8 @@
         "defaultVariantId": "panda-express-vitaminwater-xxx-22-oz"
       },
       {
-        "id": "panda-express-coca-cola-mexico",
-        "name": "Coca-Cola Mexico",
+        "id": "panda-express-peach-lychee-flavored-refresher",
+        "name": "Peach Lychee Flavored Refresher",
         "image": "/logo.svg",
         "category": "Drinks",
         "categories": [
@@ -8281,6 +8281,252 @@
           }
         ],
         "nutrition": {
+          "calories": 210,
+          "protein": 0,
+          "carbs": 53,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0
+        },
+        "defaultOrder": 60,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Peach Lychee Flavored Refresher"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+              "retrievedAt": "2026-12-29T17:55:00Z",
+              "provider": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "panel": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "matchedBy": "store menu item popup"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-pomegranate-pineapple-flavored-lemonade",
+        "name": "Pomegranate Pineapple Flavored Lemonade",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 61,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 240,
+          "protein": 0,
+          "carbs": 62,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 57
+        },
+        "defaultOrder": 61,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Pomegranate Pineapple Flavored Lemonade"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+              "retrievedAt": "2026-12-29T17:55:00Z",
+              "provider": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "panel": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "matchedBy": "store menu item popup"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-watermelon-mango-flavored-refresher",
+        "name": "Watermelon Mango Flavored Refresher",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 62,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 210,
+          "protein": 0,
+          "carbs": 53,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0
+        },
+        "defaultOrder": 62,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Watermelon Mango Flavored Refresher"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+              "retrievedAt": "2026-12-29T17:55:00Z",
+              "provider": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "panel": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "matchedBy": "store menu item popup"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-strawberry-dragonfruit-refresher",
+        "name": "Strawberry Dragonfruit Refresher",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 63,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 140,
+          "protein": 0,
+          "carbs": 34,
+          "totalFat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugars": 32
+        },
+        "defaultOrder": 63,
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Strawberry Dragonfruit Refresher"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu"
+            },
+            "nutrition": {
+              "method": "published",
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+              "retrievedAt": "2026-12-29T17:55:00Z",
+              "provider": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "panel": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+              "matchedBy": "store menu item popup"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-coca-cola-mexico",
+        "name": "Coca-Cola Mexico",
+        "image": "/logo.svg",
+        "category": "Drinks",
+        "categories": [
+          "Drinks"
+        ],
+        "servingType": "single",
+        "navigationCategories": [
+          {
+            "label": "Drinks",
+            "order": 7,
+            "itemOrder": 64,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
           "calories": 150,
           "protein": 0,
           "carbs": 39,
@@ -8292,7 +8538,7 @@
           "fiber": 0,
           "sugars": 39
         },
-        "defaultOrder": 60,
+        "defaultOrder": 64,
         "source": {
           "menu": {
             "tags": [],
@@ -8337,7 +8583,7 @@
           {
             "label": "Drinks",
             "order": 7,
-            "itemOrder": 61,
+            "itemOrder": 65,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8354,7 +8600,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 61,
+        "defaultOrder": 65,
         "source": {
           "menu": {
             "tags": [],
@@ -8399,7 +8645,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 62,
+            "itemOrder": 66,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8416,7 +8662,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 62,
+        "defaultOrder": 66,
         "source": {
           "menu": {
             "tags": [],
@@ -8463,7 +8709,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 63,
+            "itemOrder": 67,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8480,7 +8726,7 @@
           "fiber": 2,
           "sugars": 2
         },
-        "defaultOrder": 63,
+        "defaultOrder": 67,
         "source": {
           "menu": {
             "tags": [],
@@ -8527,7 +8773,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 64,
+            "itemOrder": 68,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8544,7 +8790,7 @@
           "fiber": 0,
           "sugars": 0
         },
-        "defaultOrder": 64,
+        "defaultOrder": 68,
         "source": {
           "menu": {
             "tags": [],
@@ -8591,7 +8837,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 65,
+            "itemOrder": 69,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8608,7 +8854,7 @@
           "fiber": 0,
           "sugars": 8
         },
-        "defaultOrder": 65,
+        "defaultOrder": 69,
         "source": {
           "menu": {
             "tags": [],
@@ -8655,7 +8901,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 66,
+            "itemOrder": 70,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8672,7 +8918,7 @@
           "fiber": 1,
           "sugars": 16
         },
-        "defaultOrder": 66,
+        "defaultOrder": 70,
         "source": {
           "menu": {
             "tags": [],
@@ -8719,7 +8965,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 67,
+            "itemOrder": 71,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8736,7 +8982,7 @@
           "fiber": 1,
           "sugars": 2
         },
-        "defaultOrder": 67,
+        "defaultOrder": 71,
         "source": {
           "menu": {
             "tags": [],
@@ -8783,7 +9029,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 68,
+            "itemOrder": 72,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8800,7 +9046,7 @@
           "fiber": 0,
           "sugars": 5
         },
-        "defaultOrder": 68,
+        "defaultOrder": 72,
         "source": {
           "menu": {
             "tags": [],
@@ -8847,7 +9093,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 69,
+            "itemOrder": 73,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8864,7 +9110,7 @@
           "fiber": 2,
           "sugars": 5
         },
-        "defaultOrder": 69,
+        "defaultOrder": 73,
         "source": {
           "menu": {
             "tags": [],
@@ -8911,7 +9157,7 @@
           {
             "label": "Entrées · Plate Portion",
             "order": 3,
-            "itemOrder": 70,
+            "itemOrder": 74,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -8924,7 +9170,7 @@
           "satFat": 5,
           "sodium": 1040
         },
-        "defaultOrder": 70,
+        "defaultOrder": 74,
         "source": {
           "menu": {
             "tags": [],
@@ -8941,11 +9187,11 @@
             },
             "nutrition": {
               "method": "press-reported",
-              "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
-              "retrievedAt": "2026-12-08T00:00:00Z",
-              "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
-              "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
-              "matchedBy": "press-reported launch figures"
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+              "retrievedAt": "2026-12-29T00:00:00Z",
+              "provider": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+              "panel": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+              "matchedBy": "store menu and press-reported figures"
             },
             "image": {
               "fallback": "/logo.svg",
@@ -8972,7 +9218,7 @@
               "sodium": 1040
             },
             "nutritionEstimated": true,
-            "estimateNote": "Panda prints only the calories so far. Protein, fat and sodium come from press reviews, and carbs are worked out from the Rangoon Nachos total.",
+            "estimateNote": "Calories, protein, carbs and saturated fat are Panda's own numbers. Total fat and sodium come from press reviews.",
             "source": {
               "menu": {
                 "tags": [],
@@ -8989,11 +9235,11 @@
                 },
                 "nutrition": {
                   "method": "press-reported",
-                  "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
-                  "retrievedAt": "2026-12-08T00:00:00Z",
-                  "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
-                  "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
-                  "matchedBy": "press-reported launch figures"
+                  "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+                  "retrievedAt": "2026-12-29T00:00:00Z",
+                  "provider": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+                  "panel": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+                  "matchedBy": "store menu and press-reported figures"
                 },
                 "image": {
                   "fallback": "/logo.svg",
@@ -9020,15 +9266,19 @@
           {
             "label": "Entrées · Plate Portion",
             "order": 3,
-            "itemOrder": 71,
+            "itemOrder": 75,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
         ],
         "nutrition": {
-          "calories": 190
+          "calories": 190,
+          "protein": 18,
+          "carbs": 7,
+          "totalFat": 10,
+          "satFat": 2
         },
-        "defaultOrder": 71,
+        "defaultOrder": 75,
         "source": {
           "menu": {
             "tags": [],
@@ -9044,12 +9294,12 @@
               "scope": "https://www.pandaexpress.com/menu"
             },
             "nutrition": {
-              "method": "published",
-              "url": "https://www.pandaexpress.com/menu",
-              "retrievedAt": "2026-11-26T00:15:40Z",
-              "provider": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
-              "panel": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
-              "matchedBy": "ordering site printed calories"
+              "method": "calculated",
+              "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+              "retrievedAt": "2026-12-29T00:00:00Z",
+              "provider": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
+              "panel": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
+              "matchedBy": "Panda's store menu; total fat calculated from its calories"
             },
             "image": {
               "fallback": "/logo.svg",
@@ -9058,7 +9308,57 @@
               "reason": "Trial import: images are collected separately"
             }
           }
-        }
+        },
+        "variants": [
+          {
+            "id": "panda-express-grilled-mandarin-salmon-plate-portion",
+            "label": "Plate portion",
+            "image": "/logo.svg",
+            "categories": [
+              "Entrées · Plate Portion"
+            ],
+            "nutrition": {
+              "calories": 190,
+              "protein": 18,
+              "carbs": 7,
+              "totalFat": 10,
+              "satFat": 2
+            },
+            "nutritionEstimated": true,
+            "estimateNote": "Calories, protein, carbs and saturated fat are Panda's own numbers. Total fat is worked out from them.",
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Grilled Mandarin Salmon"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu"
+                },
+                "nutrition": {
+                  "method": "calculated",
+                  "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+                  "retrievedAt": "2026-12-29T00:00:00Z",
+                  "provider": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
+                  "panel": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
+                  "matchedBy": "Panda's store menu; total fat calculated from its calories"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            }
+          }
+        ],
+        "defaultVariantId": "panda-express-grilled-mandarin-salmon-plate-portion"
       },
       {
         "id": "panda-express-bowl",
@@ -9074,7 +9374,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 72,
+            "itemOrder": 76,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9091,7 +9391,7 @@
           "fiber": 1,
           "sugars": 24
         },
-        "defaultOrder": 72,
+        "defaultOrder": 76,
         "bundle": {
           "slots": [
             {
@@ -9223,7 +9523,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 73,
+            "itemOrder": 77,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9240,7 +9540,7 @@
           "fiber": 2,
           "sugars": 48
         },
-        "defaultOrder": 73,
+        "defaultOrder": 77,
         "bundle": {
           "slots": [
             {
@@ -9374,7 +9674,7 @@
           {
             "label": "Bowls & Plates",
             "order": 0,
-            "itemOrder": 74,
+            "itemOrder": 78,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9391,7 +9691,7 @@
           "fiber": 3,
           "sugars": 72
         },
-        "defaultOrder": 74,
+        "defaultOrder": 78,
         "bundle": {
           "slots": [
             {
@@ -9526,7 +9826,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 75,
+            "itemOrder": 79,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9543,7 +9843,7 @@
           "fiber": 2,
           "sugars": 23
         },
-        "defaultOrder": 75,
+        "defaultOrder": 79,
         "bundle": {
           "slots": [
             {
@@ -9647,7 +9947,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 76,
+            "itemOrder": 80,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9664,7 +9964,7 @@
           "fiber": 2,
           "sugars": 14
         },
-        "defaultOrder": 76,
+        "defaultOrder": 80,
         "bundle": {
           "slots": [
             {
@@ -9768,7 +10068,7 @@
           {
             "label": "Panda Cub Meal",
             "order": 2,
-            "itemOrder": 77,
+            "itemOrder": 81,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9785,7 +10085,7 @@
           "fiber": 3,
           "sugars": 12
         },
-        "defaultOrder": 77,
+        "defaultOrder": 81,
         "bundle": {
           "slots": [
             {
@@ -9889,7 +10189,7 @@
           {
             "label": "Balanced Protein Meals",
             "order": 1,
-            "itemOrder": 78,
+            "itemOrder": 82,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -9906,7 +10206,7 @@
           "fiber": 4,
           "sugars": 22
         },
-        "defaultOrder": 78,
+        "defaultOrder": 82,
         "bundle": {
           "slots": [
             {
@@ -9999,7 +10299,7 @@
           {
             "label": "Balanced Protein Meals",
             "order": 1,
-            "itemOrder": 79,
+            "itemOrder": 83,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -10016,7 +10316,7 @@
           "fiber": 10,
           "sugars": 24
         },
-        "defaultOrder": 79,
+        "defaultOrder": 83,
         "bundle": {
           "slots": [
             {
@@ -10109,7 +10409,7 @@
           {
             "label": "Appetizers",
             "order": 5,
-            "itemOrder": 80,
+            "itemOrder": 84,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -10126,7 +10426,7 @@
           "fiber": 4,
           "sugars": 11
         },
-        "defaultOrder": 80,
+        "defaultOrder": 84,
         "bundle": {
           "slots": [
             {
@@ -10214,7 +10514,7 @@
           {
             "label": "Appetizers",
             "order": 5,
-            "itemOrder": 81,
+            "itemOrder": 85,
             "sourceUrl": "https://www.pandaexpress.com/menu",
             "orderEvidence": "source_sequence"
           }
@@ -10227,7 +10527,7 @@
           "satFat": 15,
           "sodium": 1400
         },
-        "defaultOrder": 81,
+        "defaultOrder": 85,
         "bundle": {
           "slots": [
             {
@@ -11427,6 +11727,38 @@
         ]
       },
       {
+        "id": "panda-express-peach-lychee-flavored-refresher",
+        "kind": "item",
+        "keys": [
+          "src:peach-lychee-flavored-refresher",
+          "name:drinks/peach lychee flavored refresher"
+        ]
+      },
+      {
+        "id": "panda-express-pomegranate-pineapple-flavored-lemonade",
+        "kind": "item",
+        "keys": [
+          "src:pomegranate-pineapple-flavored-lemonade",
+          "name:drinks/pomegranate pineapple flavored lemonade"
+        ]
+      },
+      {
+        "id": "panda-express-watermelon-mango-flavored-refresher",
+        "kind": "item",
+        "keys": [
+          "src:watermelon-mango-flavored-refresher",
+          "name:drinks/watermelon mango flavored refresher"
+        ]
+      },
+      {
+        "id": "panda-express-strawberry-dragonfruit-refresher",
+        "kind": "item",
+        "keys": [
+          "src:strawberry-dragonfruit-refresher",
+          "name:drinks/strawberry dragonfruit refresher"
+        ]
+      },
+      {
         "id": "panda-express-coca-cola-mexico",
         "kind": "item",
         "keys": [
@@ -11530,6 +11862,13 @@
         ]
       },
       {
+        "id": "panda-express-grilled-mandarin-salmon-plate-portion",
+        "kind": "variant",
+        "keys": [
+          "panda-express-grilled-mandarin-salmon/variant:plate portion"
+        ]
+      },
+      {
         "id": "panda-express-bowl",
         "kind": "item",
         "keys": [
@@ -11611,7 +11950,7 @@
       }
     ]
   },
-  "reviewSha256": "6c9ceb452216e0c07461a545a4b4baafcdaf5dea674eff25f82d413ae8f1934c",
+  "reviewSha256": "145d8bba2029d0a5565676c75ca27b1b6590fd514930bd17e242f833ef90cbe4",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -11622,14 +11961,14 @@
     {
       "name": "Cantonese BBQ Brisket",
       "reasons": [
-        "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates."
+        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates."
       ],
       "level": 2
     },
     {
       "name": "Grilled Mandarin Salmon",
       "reasons": [
-        "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
+        "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
       ],
       "level": 2
     },
@@ -11699,7 +12038,7 @@
     {
       "name": "Panda Crafted Beverages",
       "reasons": [
-        "Panda prints a range (140-240 cal) for the whole line and no macros: left out."
+        "One combined row with ranges (140-240 cal) for the whole line. Not an item: the four drinks are added one by one from Panda's store menu (craftedDrinks), and this row gives their zeros."
       ],
       "level": 3
     },

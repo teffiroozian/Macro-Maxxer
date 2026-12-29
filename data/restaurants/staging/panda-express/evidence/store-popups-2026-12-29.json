@@ -1,0 +1,80 @@
+{
+  "store": "Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101",
+  "retrievedAt": "2026-12-29T17:55:00Z",
+  "method": "Read from the info popup of each item on Panda's store menu, in Tef's own Chrome with their OK (the site refuses automated browsers). The popup lists serving size, calories, saturated fat, carbohydrate and protein only; null = the row is there but blank.",
+  "items": [
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+      "name": "Peach Lychee Flavored Refresher",
+      "servingOz": 24,
+      "calories": 210,
+      "satFat": null,
+      "carbs": 53,
+      "protein": null
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+      "name": "Pomegranate Pineapple Flavored Lemonade",
+      "servingOz": 24,
+      "calories": 240,
+      "satFat": null,
+      "carbs": 62,
+      "protein": null
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+      "name": "Watermelon Mango Flavored Refresher",
+      "servingOz": 24,
+      "calories": 210,
+      "satFat": null,
+      "carbs": 53,
+      "protein": null
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/panda-crafted-beverages",
+      "name": "Strawberry Dragonfruit Refresher",
+      "servingOz": 24,
+      "calories": 140,
+      "satFat": null,
+      "carbs": 34,
+      "protein": null
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+      "name": "Cantonese BBQ Brisket",
+      "servingOz": 5.61,
+      "calories": 410,
+      "satFat": 5,
+      "carbs": 14,
+      "protein": 44
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes",
+      "name": "Grilled Mandarin Salmon",
+      "servingOz": 4,
+      "calories": 190,
+      "satFat": 2,
+      "carbs": 7,
+      "protein": 18
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/rangoon-nachos",
+      "name": "Teriyaki Chicken Rangoon Nachos",
+      "servingOz": 10.9,
+      "calories": 670,
+      "satFat": 13,
+      "carbs": 61,
+      "protein": 48
+    },
+    {
+      "page": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/rangoon-nachos",
+      "name": "BBQ Brisket Rangoon Nachos",
+      "servingOz": 10.41,
+      "calories": 790,
+      "satFat": 15,
+      "carbs": 62,
+      "protein": 54
+    }
+  ],
+  "craftedRow": "Nutrition table read the same day: Panda Crafted Beverages, 24 oz, 140-240 cal, 0 fat, 0 sodium, 34-62 g carbs, 0 fiber, 32-57 g sugars, 0 protein (unchanged since 2026-11-26)"
+}

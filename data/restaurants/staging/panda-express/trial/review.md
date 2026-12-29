@@ -4,7 +4,7 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 
 ## Score
 
-- 58 menu items (125 sizes): 124 full panel, 0 partial, 1 calories only, 0 none.
+- 62 menu items (129 sizes): 129 full panel, 0 partial, 0 calories only, 0 none.
 - 10 bundles: Bowl, Plate, Bigger Plate, 3 Panda Cub Meals, 2 Balanced Protein Meals and 2 Rangoon Nachos; 14 bundle-only parts (base halves, kids sizes, kids drinks).
 
 ## Checks
@@ -13,7 +13,7 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
   - Eggplant Tofu: page 340, table 310 — close
 - Not on the sampled store's Plate page (kept: they are in Panda's brand-wide table): Black Pepper Chicken, Honey Sesame Chicken Breast, SweetFire Chicken Breast, Chow Fun.
 - Preset plates vs Panda's printed numbers: Double Protein Plate 935 cal / 85.5 g vs 935 / 85 g (match); Harmonious Macros Plate 650 cal / 63 g vs 650 / 63 g (match). The Double Protein Plate's half rice + half Super Greens confirms a half is half of the base.
-- Rangoon Nachos, parts vs the totals listed in press reviews: Teriyaki Chicken Rangoon Nachos 660 cal / 48 g vs 670 / 48 g (match); BBQ Brisket Rangoon Nachos 790 cal / 54 g vs 790 / 54 g (match).
+- Rangoon Nachos, parts vs the totals on Panda's store menu: Teriyaki Chicken Rangoon Nachos 660 cal / 48 g vs 670 / 48 g (match); BBQ Brisket Rangoon Nachos 790 cal / 54 g vs 790 / 54 g (match).
 - Every table row used or explained: yes. Halves are exactly half: yes. No ice: yes.
 - App structure: OK.
 
@@ -28,15 +28,15 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 
 ## Left out
 
-- Cantonese BBQ Brisket: New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates.
-- Grilled Mandarin Salmon: New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
-- Panda Crafted Beverages: Panda prints a range (140-240 cal) for the whole line and no macros: left out.
+- Cantonese BBQ Brisket: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.
+- Grilled Mandarin Salmon: New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates.
+- Panda Crafted Beverages: One combined row with ranges (140-240 cal) for the whole line. Not an item: the four drinks are added one by one from Panda's store menu (craftedDrinks), and this row gives their zeros.
 - Fanta Strawberry (TX Only): Texas-only recipe of Fanta Strawberry; the national one is kept.
 
 ## Known gaps
 
-- **Cantonese BBQ Brisket** (L2): New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates.
-- **Grilled Mandarin Salmon** (L2): New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates.
+- **Cantonese BBQ Brisket** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.
+- **Grilled Mandarin Salmon** (L2): New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates.
 - **Eggplant Tofu** (L1): ordering site prints 340 cal, the nutrition table 310: within the conflict rule, the table's full panel is kept
 - **Half and Half** (L1): Half and Half: two halves of a base in place of one full base. Panda publishes the full base only, so a half is calculated as exactly half of it (Panda serves the two halves in the space of one base).
 - **A La Carte sizes** (L3): Panda sells entrées and bases à la carte in sizes it publishes no nutrition for; each is shown at Panda's standard (bowl/plate) portion only
@@ -46,10 +46,10 @@ Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved
 - **POWERade Mountain Berry Blast (20 oz bottle)** (L1): not in Panda's table: the maker's label from the shared drinks reference, scaled to the bottle
 - **Coca-Cola Mexico (12 oz glass bottle)** (L1): not in Panda's table: the maker's label from the shared drinks reference
 - **Dasani (16 oz bottle)** (L1): not in Panda's table: the maker's label from the shared drinks reference, scaled to the bottle
-- **Panda Crafted Beverages** (L3): Panda prints a range (140-240 cal) for the whole line and no macros: left out.
+- **Panda Crafted Beverages** (L3): One combined row with ranges (140-240 cal) for the whole line. Not an item: the four drinks are added one by one from Panda's store menu (craftedDrinks), and this row gives their zeros.
 - **Fanta Strawberry (TX Only)** (L3): Texas-only recipe of Fanta Strawberry; the national one is kept.
 
 ## Item names (for food icons)
 
-Barq's Root Beer, Beijing Beef, Black Pepper Chicken, Black Pepper Sirloin Steak, Black Tea, Broccoli Beef, Cantonese BBQ Brisket, Cherry Coca-Cola, Chicken Egg Roll, Chicken Potstickers (3 pc), Chili Sauce, Chow Fun, Chow Mein, Coca-Cola, Coca-Cola Mexico, Coca-Cola Zero Sugar, Cream Cheese Rangoon (3 pc), Dasani, Diet Coke, Dr Pepper, Eggplant Tofu, Fanta Fruit Punch, Fanta Orange, Fanta Strawberry, Fortune Cookie, Fried Rice, Fuze Lemon Black Tea, Fuze Raspberry Tea, Grilled Mandarin Salmon, Grilled Teriyaki Chicken, Hi-C Flashin Fruit Punch, Honey Sesame Chicken Breast, Honey Walnut Shrimp, Hot & Sour Soup, Hot Mustard, Kung Pao Chicken, Mello Yellow, Minute Maid Lemonade, Minute Maid Light Lemonade, Mushroom Chicken, POWERade Mountain Berry Blast, Potsticker Sauce, Quinoa Fried Rice, Soy Sauce, Sprite, Sprite Zero, String Bean Chicken Breast, Super Greens, Super Greens (Entrée), Sweet & Sour Sauce, Sweet Tea, SweetFire Chicken Breast, Teriyaki Sauce, The Original Orange Chicken, Tree Top Apple Crisps, Vegetable Spring Rolls (2 pc), Vitaminwater XXX, White Steamed Rice.
+Barq's Root Beer, Beijing Beef, Black Pepper Chicken, Black Pepper Sirloin Steak, Black Tea, Broccoli Beef, Cantonese BBQ Brisket, Cherry Coca-Cola, Chicken Egg Roll, Chicken Potstickers (3 pc), Chili Sauce, Chow Fun, Chow Mein, Coca-Cola, Coca-Cola Mexico, Coca-Cola Zero Sugar, Cream Cheese Rangoon (3 pc), Dasani, Diet Coke, Dr Pepper, Eggplant Tofu, Fanta Fruit Punch, Fanta Orange, Fanta Strawberry, Fortune Cookie, Fried Rice, Fuze Lemon Black Tea, Fuze Raspberry Tea, Grilled Mandarin Salmon, Grilled Teriyaki Chicken, Hi-C Flashin Fruit Punch, Honey Sesame Chicken Breast, Honey Walnut Shrimp, Hot & Sour Soup, Hot Mustard, Kung Pao Chicken, Mello Yellow, Minute Maid Lemonade, Minute Maid Light Lemonade, Mushroom Chicken, POWERade Mountain Berry Blast, Peach Lychee Flavored Refresher, Pomegranate Pineapple Flavored Lemonade, Potsticker Sauce, Quinoa Fried Rice, Soy Sauce, Sprite, Sprite Zero, Strawberry Dragonfruit Refresher, String Bean Chicken Breast, Super Greens, Super Greens (Entrée), Sweet & Sour Sauce, Sweet Tea, SweetFire Chicken Breast, Teriyaki Sauce, The Original Orange Chicken, Tree Top Apple Crisps, Vegetable Spring Rolls (2 pc), Vitaminwater XXX, Watermelon Mango Flavored Refresher, White Steamed Rice.
 

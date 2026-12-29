@@ -1,6 +1,6 @@
 {
   "restaurant": "panda-express",
-  "generatedAt": "2026-12-29T17:27:29.953Z",
+  "generatedAt": "2026-12-29T17:56:17.438Z",
   "evidenceRetrievedAt": {
     "nutrition": "2026-11-26T00:13:22Z",
     "order": "2026-11-26T00:15:40Z"
@@ -22,12 +22,12 @@
     }
   ],
   "score": {
-    "full": 124,
+    "full": 129,
     "partial": 0,
-    "calories-only": 1,
+    "calories-only": 0,
     "none": 0,
-    "items": 58,
-    "sizes": 125,
+    "items": 62,
+    "sizes": 129,
     "bundles": 10,
     "hiddenParts": 14
   },
@@ -163,7 +163,8 @@
         "name": "Teriyaki Chicken Rangoon Nachos",
         "listed": {
           "calories": 670,
-          "protein": 48
+          "protein": 48,
+          "carbs": 61
         },
         "ours": {
           "calories": 660,
@@ -176,7 +177,8 @@
         "name": "BBQ Brisket Rangoon Nachos",
         "listed": {
           "calories": 790,
-          "protein": 54
+          "protein": 54,
+          "carbs": 62
         },
         "ours": {
           "calories": 790,
@@ -312,7 +314,7 @@
       "new": true,
       "upcharge": 2.25,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates."
+      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates."
     },
     {
       "name": "Grilled Mandarin Salmon",
@@ -321,7 +323,7 @@
       "new": true,
       "upcharge": 3,
       "step": "Choose Two Entrées",
-      "why": "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
+      "why": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
     }
   ],
   "items": [
@@ -9376,6 +9378,298 @@
       ]
     },
     {
+      "name": "Peach Lychee Flavored Refresher",
+      "category": "Drinks",
+      "hidden": false,
+      "portion": "24 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pomegranate Pineapple Flavored Lemonade",
+      "category": "Drinks",
+      "hidden": false,
+      "portion": "24 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+          "numbers": {
+            "calories": {
+              "value": 240,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "carbs": {
+              "value": 62,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sugars": {
+              "value": 57,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 240 cal, 62 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Watermelon Mango Flavored Refresher",
+      "category": "Drinks",
+      "hidden": false,
+      "portion": "24 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [
+            "sugars"
+          ],
+          "from": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+          "numbers": {
+            "calories": {
+              "value": 210,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "carbs": {
+              "value": 53,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 210 cal, 53 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Strawberry Dragonfruit Refresher",
+      "category": "Drinks",
+      "hidden": false,
+      "portion": "24 oz",
+      "variants": [
+        {
+          "completeness": "full",
+          "missing": [],
+          "from": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)",
+          "numbers": {
+            "calories": {
+              "value": 140,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "protein": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "carbs": {
+              "value": 34,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "totalFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "satFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "transFat": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "cholesterol": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sodium": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "fiber": {
+              "value": 0,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            },
+            "sugars": {
+              "value": 32,
+              "level": "L1",
+              "method": "published",
+              "source": "Panda's store menu (Lake & Del Mar, 216 S. Lake Ave., Pasadena, CA 91101): 140 cal, 34 g carbs; zeros and sugars from the nutrition table \"Fountain & Panda Crafted Beverages / Panda Crafted Beverages\" (24 oz)"
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "Coca-Cola Mexico",
       "category": "Drinks",
       "hidden": false,
@@ -10129,43 +10423,43 @@
             "fiber",
             "sugars"
           ],
-          "from": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+          "from": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
           "numbers": {
             "calories": {
               "value": 410,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             },
             "protein": {
               "value": 44,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             },
             "carbs": {
               "value": 14,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             },
             "totalFat": {
               "value": 19,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             },
             "satFat": {
               "value": 5,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             },
             "sodium": {
               "value": 1040,
               "level": "L1",
               "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
+              "source": "Plate page, Lake & Del Mar, CA: 410 cal; store menu and press-reported figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes ; https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)"
             }
           }
         }
@@ -10175,27 +10469,48 @@
       "name": "Grilled Mandarin Salmon",
       "category": "Entrées · Plate Portion",
       "hidden": false,
+      "portion": "4 oz",
       "variants": [
         {
-          "completeness": "calories-only",
+          "completeness": "full",
           "missing": [
-            "protein",
-            "carbs",
-            "totalFat",
-            "satFat",
             "transFat",
             "cholesterol",
             "sodium",
             "fiber",
             "sugars"
           ],
-          "from": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)",
+          "from": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)",
           "numbers": {
             "calories": {
               "value": 190,
               "level": "L1",
-              "method": "published",
-              "source": "Plate page, Lake & Del Mar, CA: \"Grilled Mandarin Salmon\" printed 190 cal (calories only)"
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "protein": {
+              "value": 18,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "carbs": {
+              "value": 7,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "totalFat": {
+              "value": 10,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
+            },
+            "satFat": {
+              "value": 2,
+              "level": "L1",
+              "method": "calculated",
+              "source": "Plate page, Lake & Del Mar, CA: 190 cal; Panda's store menu; total fat calculated from its calories: protein 18, carbs 7, totalFat 10, satFat 2 (https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes)"
             }
           }
         }
