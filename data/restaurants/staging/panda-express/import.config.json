@@ -24,7 +24,8 @@
   "evidence": {
     "nutrition": "evidence/nutrition.json",
     "order": "evidence/order-plate.json",
-    "store": "evidence/store-menu-2026-12-08.json"
+    "store": "evidence/store-menu-2026-12-08.json",
+    "popups": "evidence/store-popups-2026-12-29.json"
   },
   "reader": "scripts/pipeline/trial/panda-import.mjs",
   "app": {
@@ -133,27 +134,45 @@
   },
   "drinkDefaultSize": "22",
   "leftOut": {
-    "Fountain & Panda Crafted Beverages / Panda Crafted Beverages": "Panda prints a range (140-240 cal) for the whole line and no macros: left out.",
+    "Fountain & Panda Crafted Beverages / Panda Crafted Beverages": "One combined row with ranges (140-240 cal) for the whole line. Not an item: the four drinks are added one by one from Panda's store menu (craftedDrinks), and this row gives their zeros.",
     "Fountain & Panda Crafted Beverages / Fanta Strawberry (TX Only)": "Texas-only recipe of Fanta Strawberry; the national one is kept."
   },
+  "craftedDrinks": {
+    "about": "Panda's store menu prints calories and carbs for each drink (24 oz) and leaves fat and protein blank; the nutrition table's combined row prints 0 for fat, sodium, fiber and protein across the whole line, so those are 0. Sugars are 32-57 g for the line: 57 g can only be the Lemonade (the others have at most 53 g carbs), and 32 g is taken as the lowest-carb drink. The other two stay blank.",
+    "row": "Panda Crafted Beverages",
+    "list": ["Peach Lychee Flavored Refresher", "Pomegranate Pineapple Flavored Lemonade", "Watermelon Mango Flavored Refresher", "Strawberry Dragonfruit Refresher"],
+    "sugars": { "Pomegranate Pineapple Flavored Lemonade": 57, "Strawberry Dragonfruit Refresher": 32 }
+  },
   "orderOnly": {
-    "Cantonese BBQ Brisket": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates.",
-    "Grilled Mandarin Salmon": "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
+    "Cantonese BBQ Brisket": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates.",
+    "Grilled Mandarin Salmon": "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
   },
   "pressReported": {
     "about": "Numbers Panda gave at launch that reached us only through press coverage, not Panda's nutrition table. Tef approved using them on 2026-12-08 until the table has the item. Shown with the app's Estimated note; carbs and anything not printed stay blank.",
     "Cantonese BBQ Brisket": {
       "values": { "protein": 44, "carbs": 14, "totalFat": 19, "satFat": 5, "sodium": 1040 },
       "portion": "5.61 oz",
-      "note": "Panda prints only the calories so far. Protein, fat and sodium come from press reviews, and carbs are worked out from the Rangoon Nachos total.",
+      "note": "Calories, protein, carbs and saturated fat are Panda's own numbers. Total fat and sodium come from press reviews.",
       "sources": [
+        { "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes", "what": "Panda's store menu, 2026-12-29: 5.61 oz, 410 cal, 5 g saturated fat, 14 g carbs, 44 g protein (confirms the worked-out carbs and saturated fat)" },
         { "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/", "what": "Tasting Table review: 410 cal, 19 g fat, 44 g protein, 1,040 mg sodium, 5.61 oz, without sides" },
         { "url": "https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu", "what": "Restaurant Business: Panda's chef on the 44 g of protein" },
         { "url": "https://sporked.com/article/panda-express-cantonese-bbq-brisket/", "what": "Sporked: same 410 cal and 44 g protein" },
         { "url": "https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/", "what": "The Impulsive Buy, BBQ Brisket Rangoon Nachos: 790 cal, 15 g saturated fat, 62 g carbs, 54 g protein. Minus two orders of Cream Cheese Rangoon (380 cal, 10 g saturated fat, 48 g carbs, 10 g protein) leaves 410 cal, 5 g, 14 g, 44 g. Calories and protein land exactly on the Brisket's own numbers; 14 g carbs + 44 g protein + 19 g fat = 403 cal, against 410" }
       ],
       "conflict": "FatSecret and Fast Food Post list an earlier 5.33 oz serving at 385 cal / 42 g protein. Not used: 410 cal matches Panda's current order page.",
-      "checkedAt": "2026-12-08"
+      "checkedAt": "2026-12-29"
+    },
+    "Grilled Mandarin Salmon": {
+      "values": { "protein": 18, "carbs": 7, "totalFat": 10, "satFat": 2 },
+      "portion": "4 oz",
+      "method": "calculated",
+      "basis": "Panda's store menu; total fat calculated from its calories",
+      "note": "Calories, protein, carbs and saturated fat are Panda's own numbers. Total fat is worked out from them.",
+      "sources": [
+        { "url": "https://www.pandaexpress.com/location/lake-del-mar-px/menu/classic-takeout-boxes", "what": "Panda's store menu, 2026-12-29: 4 oz, 190 cal, 2 g saturated fat, 7 g carbs, 18 g protein. (190 - 18x4 - 7x4) / 9 = 10 g fat. Sodium not found" }
+      ],
+      "checkedAt": "2026-12-29"
     }
   },
   "markers": "Names in Panda's table carry * or ** footnote markers; the footnote text itself was not on the saved table. Markers are dropped from names. Several starred items (Chow Fun, Black Pepper Chicken, SweetFire Chicken Breast) were not on the sampled store's Plate page, so they likely are not at every Panda.",
@@ -162,13 +181,13 @@
     "Bases · Plate Portion"
   ],
   "rangoonNachos": {
-    "about": "Rangoon Nachos (nationwide since 2026-11-18, online and app orders only, limited time): six Cream Cheese Rangoons, which is two published orders of 3, topped with one entrée portion, plus Chili, Teriyaki and Sweet & Sour sauce packets. Built from Panda's published parts. The listed totals come from press reviews and are a cross-check only; they match without the sauces, so sauces are optional and start at none.",
+    "about": "Rangoon Nachos (nationwide since 2026-11-18, online and app orders only, limited time): six Cream Cheese Rangoons, which is two published orders of 3, topped with one entrée portion, plus Chili, Teriyaki and Sweet & Sour sauce packets. Built from Panda's published parts. The listed totals are on Panda's store menu (read 2026-12-29) and are a cross-check only; they match without the sauces, so sauces are optional and start at none.",
     "category": "Appetizers",
     "rangoon": "Cream Cheese Rangoon",
     "sauces": ["Teriyaki Sauce", "Chili Sauce", "Sweet & Sour Sauce"],
     "list": [
-      { "name": "Teriyaki Chicken Rangoon Nachos", "entree": "Grilled Teriyaki Chicken", "listed": { "calories": 670, "protein": 48 } },
-      { "name": "BBQ Brisket Rangoon Nachos", "entree": "Cantonese BBQ Brisket", "listed": { "calories": 790, "protein": 54 } }
+      { "name": "Teriyaki Chicken Rangoon Nachos", "entree": "Grilled Teriyaki Chicken", "listed": { "calories": 670, "protein": 48, "carbs": 61 } },
+      { "name": "BBQ Brisket Rangoon Nachos", "entree": "Cantonese BBQ Brisket", "listed": { "calories": 790, "protein": 54, "carbs": 62 } }
     ],
     "sources": [
       { "url": "https://www.tastingtable.com/2322231/panda-express-rangoon-nachos-review/", "what": "Tasting Table: contents, 670 cal / 48 g and 790 cal / 54 g, nationwide from Nov 18, digital orders only" },
