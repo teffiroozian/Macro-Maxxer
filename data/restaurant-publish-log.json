@@ -273,6 +273,18 @@
           "items": 82
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-29T18:05:46.668Z",
+      "restaurants": [
+        {
+          "id": "panda-express",
+          "reviewSha256": "145d8bba2029d0a5565676c75ca27b1b6590fd514930bd17e242f833ef90cbe4",
+          "menuSha256": "1bdb28221b302a58ca870e24ba2a0dcdc948ae713b9abc3c4b207c04e5fd7305",
+          "items": 86
+        }
+      ]
     }
   ]
 }
