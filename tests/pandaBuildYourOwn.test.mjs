@@ -50,3 +50,21 @@ test("half and half uses Panda's half portions", () => {
   const expected = ["panda-express-chow-mein-half", "panda-express-super-greens-half", "panda-express-broccoli-beef"].reduce((sum, id) => sum + item(id).nutrition.calories, 0);
   assert.equal(Math.round(result.nutrition.calories), Math.round(expected));
 });
+
+test("Brisket and Salmon can be picked in every size, as on Panda's order page, and mark the build as an estimate", () => {
+  for (const [size, count] of [["bowl", 1], ["plate", 2], ["bigger-plate", 3]]) {
+    const plan = item(`panda-express-build-${size}`).orderingPlan;
+    for (const [id, calories] of [["panda-express-cantonese-bbq-brisket", 410], ["panda-express-grilled-mandarin-salmon", 190], ["panda-express-broccoli-beef", 190]]) {
+      const result = evaluateOrdering(plan, {
+        [path("base", "one")]: 1,
+        [path("base", "one", "base-one", "panda-express-super-greens")]: 1,
+        [path("entrees", id)]: count,
+      });
+      assert.deepEqual(result.errors, [], `${size} ${id}`);
+      assert.equal(result.nutrition.calories, 180 + calories * count, `${size} ${id}`);
+      assert.equal(result.nutritionEvidence.some((e) => e.estimated), id !== "panda-express-broccoli-beef", `${size} ${id}`);
+      // Salmon's sodium is not published: the total leaves it blank instead of counting it as 0.
+      assert.equal(result.nutrition.sodium === undefined, id === "panda-express-grilled-mandarin-salmon", `${size} ${id} sodium`);
+    }
+  }
+});
