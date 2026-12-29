@@ -36,8 +36,8 @@ test("bases and entrées are Panda's published portions; full panels except the 
   for (const i of orderable.filter((i) => !caloriesOnly.includes(i.name))) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
     for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
   // New entrées: Panda prints only calories so far. Macros stay blank (never 0), and they are not plate options.
-  // Brisket also carries Panda's launch protein, fat and sodium as reported in the press, flagged with the Estimated note.
-  assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, totalFat: 19, sodium: 1040 });
+  // Brisket also carries launch protein, fat and sodium as reported in the press, and carbs worked out from the Rangoon Nachos total, flagged with the Estimated note.
+  assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, carbs: 14, totalFat: 19, satFat: 5, sodium: 1040 });
   const brisket = byName("Cantonese BBQ Brisket").variants[0];
   assert.ok(brisket.nutritionEstimated && /press/.test(brisket.estimateNote));
   assert.deepEqual(byName("Grilled Mandarin Salmon").nutrition, { calories: 190 });
@@ -105,4 +105,15 @@ test("bottles the store sells: a 20 oz bottle on the fountain drink, plus Dasani
   assert.equal(byName("Coca-Cola Zero Sugar").variants.at(-1).nutrition.sodium, 65);
   assert.equal(byName("Coca-Cola Mexico").nutrition.calories, 150);
   assert.equal(byName("Dasani").nutrition.calories, 0);
+});
+
+test("Rangoon Nachos: two orders of rangoons plus one entrée portion, sauces off, matching the listed totals", () => {
+  for (const [name, calories, protein, carbs] of [["Teriyaki Chicken Rangoon Nachos", 660, 48, 61], ["BBQ Brisket Rangoon Nachos", 790, 54, 62]]) {
+    const slots = slotsOf(name);
+    const total = bundleTotal(slots, defaultBundleSelection(slots));
+    assert.deepEqual([total.calories, total.protein, total.carbs], [calories, protein, carbs], name);
+    assert.equal(byName(name).nutrition.calories, calories, `${name} card`);
+    assert.equal(slots[0].quantity, 2);
+    assert.equal(slots[2].kind, "addon"); assert.equal(slots[2].resolved.length, 3);
+  }
 });

@@ -19,6 +19,7 @@ import NativeChoiceSet, { NativeMacroLine, type ChoiceEntry } from "./NativeChoi
 import NativeImageWell from "./NativeImageWell";
 import NativeItemHero from "./NativeItemHero";
 import { MAX_ORDER_QUANTITY } from "./NativeOrderIsland";
+import { EstimateNote } from "./NativeSlicePicker";
 import NativeSectionCard, { CARD_RING, CARD_RING_SELECTED, Radio, ringTransition } from "./NativeSectionCard";
 import { formatMacro, scaleMacros, toMacros, type Macros } from "./nativeItemModel";
 
@@ -236,6 +237,9 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
     return option && count > 0 ? [{ slotId: slot.id, slotLabel: slot.label, label: optionLabel(option), item: option.item, count, nutrition: option.nutrition }] : [];
   }));
 
+  // A chosen part with estimated numbers (Panda's Brisket) makes the total an estimate too.
+  const estimated = picks.map((pick) => pick.item.variants?.find((v) => v.id === pick.item.defaultVariantId)).find((v) => v?.nutritionEstimated);
+
   return (
     <div className="relative h-full w-full overflow-hidden bg-surface-well dark:bg-app-background">
       <NativeItemTopBar onBack={onBack} title={item.name} image={image} presentation={item.imagePresentation} condensed={topBar.condensed} />
@@ -295,6 +299,7 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
             </NativeSectionCard>
           );
         })}
+        {estimated ? <EstimateNote note={estimated.estimateNote} /> : null}
       </div>
 
       {/* White total island, same family as the build-your-own total. */}
