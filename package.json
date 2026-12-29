@@ -9,7 +9,7 @@
     "dev:ios:watch": "scripts/dev-watch.sh dev:ios:staged",
     "dev:watch": "scripts/dev-watch.sh dev",
     "build": "next build",
-    "build:capacitor": "node scripts/build-capacitor.mjs",
+    "build:capacitor": "NODE_OPTIONS=--max-old-space-size=4096 node scripts/build-capacitor.mjs",
     "ios:install": "node scripts/ios-install.mjs",
     "ios:live": "node scripts/ios-install.mjs --live",
     "ios:install:staged": "NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW=staged node scripts/ios-install.mjs",
