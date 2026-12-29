@@ -31,3 +31,14 @@ test("sweet potatoes, Urfa Tahini Caesar and pita crisps are in every build-your
     }
   }
 });
+
+test("Braised Lamb and Harissa BBQ Pita Chips, ended with the winter menu, are gone from the menu and every builder", () => {
+  const labels = (group) => group.options.flatMap((o) => [o.label, ...(o.groups ?? []).flatMap(labels)]);
+  assert.equal(item("Harissa Bbq Pita Chips"), undefined);
+  assert.ok(!menu.ingredients.some((i) => i.name === "Braised Lamb"));
+  for (const id of menu.experience.builderItemIds) {
+    const groups = menu.items.find((i) => i.id === id).orderingPlan.groups, all = groups.flatMap(labels);
+    for (const label of ["Braised Lamb", "Harissa BBQ Pita Chips"]) assert.ok(!all.includes(label), `${id} ${label}`);
+    assert.ok(all.includes("Spicy Lamb Meatballs"), id);
+  }
+});
