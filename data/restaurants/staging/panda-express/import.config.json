@@ -137,19 +137,20 @@
     "Fountain & Panda Crafted Beverages / Fanta Strawberry (TX Only)": "Texas-only recipe of Fanta Strawberry; the national one is kept."
   },
   "orderOnly": {
-    "Cantonese BBQ Brisket": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates.",
+    "Cantonese BBQ Brisket": "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates.",
     "Grilled Mandarin Salmon": "New premium entrée. Panda prints only its calories (190 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with calories only, the other numbers blank until Panda publishes them, and not offered inside bowls and plates."
   },
   "pressReported": {
     "about": "Numbers Panda gave at launch that reached us only through press coverage, not Panda's nutrition table. Tef approved using them on 2026-12-08 until the table has the item. Shown with the app's Estimated note; carbs and anything not printed stay blank.",
     "Cantonese BBQ Brisket": {
-      "values": { "protein": 44, "totalFat": 19, "sodium": 1040 },
+      "values": { "protein": 44, "carbs": 14, "totalFat": 19, "satFat": 5, "sodium": 1040 },
       "portion": "5.61 oz",
-      "note": "Calories are from Panda's order page. Protein, fat and sodium are Panda's launch figures as reported in the press; Panda hasn't added the Brisket to its nutrition table yet, and carbs weren't given.",
+      "note": "Panda prints only the calories so far. Protein, fat and sodium come from press reviews, and carbs are worked out from the Rangoon Nachos total.",
       "sources": [
         { "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/", "what": "Tasting Table review: 410 cal, 19 g fat, 44 g protein, 1,040 mg sodium, 5.61 oz, without sides" },
         { "url": "https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu", "what": "Restaurant Business: Panda's chef on the 44 g of protein" },
-        { "url": "https://sporked.com/article/panda-express-cantonese-bbq-brisket/", "what": "Sporked: same 410 cal and 44 g protein" }
+        { "url": "https://sporked.com/article/panda-express-cantonese-bbq-brisket/", "what": "Sporked: same 410 cal and 44 g protein" },
+        { "url": "https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/", "what": "The Impulsive Buy, BBQ Brisket Rangoon Nachos: 790 cal, 15 g saturated fat, 62 g carbs, 54 g protein. Minus two orders of Cream Cheese Rangoon (380 cal, 10 g saturated fat, 48 g carbs, 10 g protein) leaves 410 cal, 5 g, 14 g, 44 g. Calories and protein land exactly on the Brisket's own numbers; 14 g carbs + 44 g protein + 19 g fat = 403 cal, against 410" }
       ],
       "conflict": "FatSecret and Fast Food Post list an earlier 5.33 oz serving at 385 cal / 42 g protein. Not used: 410 cal matches Panda's current order page.",
       "checkedAt": "2026-12-08"
@@ -160,6 +161,21 @@
     "Entrées · Plate Portion",
     "Bases · Plate Portion"
   ],
+  "rangoonNachos": {
+    "about": "Rangoon Nachos (nationwide since 2026-11-18, online and app orders only, limited time): six Cream Cheese Rangoons, which is two published orders of 3, topped with one entrée portion, plus Chili, Teriyaki and Sweet & Sour sauce packets. Built from Panda's published parts. The listed totals come from press reviews and are a cross-check only; they match without the sauces, so sauces are optional and start at none.",
+    "category": "Appetizers",
+    "rangoon": "Cream Cheese Rangoon",
+    "sauces": ["Teriyaki Sauce", "Chili Sauce", "Sweet & Sour Sauce"],
+    "list": [
+      { "name": "Teriyaki Chicken Rangoon Nachos", "entree": "Grilled Teriyaki Chicken", "listed": { "calories": 670, "protein": 48 } },
+      { "name": "BBQ Brisket Rangoon Nachos", "entree": "Cantonese BBQ Brisket", "listed": { "calories": 790, "protein": 54 } }
+    ],
+    "sources": [
+      { "url": "https://www.tastingtable.com/2322231/panda-express-rangoon-nachos-review/", "what": "Tasting Table: contents, 670 cal / 48 g and 790 cal / 54 g, nationwide from Nov 18, digital orders only" },
+      { "url": "https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/", "what": "The Impulsive Buy: six rangoons, one brisket portion, 790 cal / 54 g" }
+    ],
+    "checkedAt": "2026-12-29"
+  },
   "presetPlates": {
     "category": "Balanced Protein Meals",
     "about": "Panda's pre-set plates (store menu, Balanced Protein Meals). Each lists its parts and Panda prints its calories and protein; our sum of the published portions must match.",

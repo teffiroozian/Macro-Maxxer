@@ -150,6 +150,19 @@ for (const o of orderOnly) {
     matchedBy: pr ? "press-reported launch figures" : "ordering site printed calories", method: pr ? "press-reported" : undefined }] });
   it.defaultVariant = it.variants[0];
 }
+// Rangoon Nachos: two orders of rangoons + one entrée portion, sauces optional (config.rangoonNachos). Built here because the
+// Brisket is only added just above.
+for (const m of cfg.rangoonNachos.list) {
+  const part = (name) => items.find(i => !i.hidden && key(i.name) === key(display(name))) ?? (() => { throw new Error(`no item "${name}"`); })();
+  const b = { name: m.name, category: cfg.rangoonNachos.category, listed: m.listed, slots: [
+    { label: "Rangoons", kind: "fixed", quantity: 2, options: [part(cfg.rangoonNachos.rangoon)], def: null },
+    { label: "Topping", kind: "fixed", quantity: 1, options: [part(m.entree)], def: null },
+    { label: "Sauces", kind: "addon", options: cfg.rangoonNachos.sauces.map(part), def: null },
+  ] };
+  b.picks = b.slots.filter(s => s.kind === "fixed").flatMap(s => Array(s.quantity).fill(s.options[0]));
+  b.total = sumPanels(b.picks.map(p => p.defaultVariant.n));
+  bundles.push(b);
+}
 const notOnPlatePage = [...entrees, ...bases].filter(it => !orderChecks.some(c => c.name === it.name)).map(it => it.name);
 
 // ---- 4. App format (ImportedRestaurant).
@@ -217,6 +230,9 @@ for (const o of orderOnly) if (!o.why) builtIn.push(`Plate page option not in th
 const presetChecks = bundles.filter(b => b.printed).map(b => ({ name: b.name, printed: b.printed, ours: { calories: round2(b.total.calories), protein: round2(b.total.protein) },
   result: compareCalories(b.printed.calories, label.calories(b.total.calories)), proteinOk: Math.abs(b.total.protein - b.printed.protein) <= 1 }));
 for (const c of presetChecks) if (c.result !== "match" || !c.proteinOk) builtIn.push(`${c.name}: sum ${c.ours.calories} cal / ${c.ours.protein} g vs Panda ${c.printed.calories} / ${c.printed.protein}`);
+const nachoChecks = bundles.filter(b => b.listed).map(b => ({ name: b.name, listed: b.listed, ours: { calories: round2(b.total.calories), protein: round2(b.total.protein) },
+  result: compareCalories(b.listed.calories, b.total.calories), proteinOk: Math.abs(b.total.protein - b.listed.protein) <= 1 }));
+for (const c of nachoChecks) if (c.result !== "match" || !c.proteinOk) builtIn.push(`${c.name}: sum ${c.ours.calories} cal / ${c.ours.protein} g vs listed ${c.listed.calories} / ${c.listed.protein}`);
 const conflicts = orderChecks.filter(c => c.result === "conflict");
 if (conflicts.length) builtIn.push(`Plate page vs table conflicts: ${conflicts.map(c => `${c.name} ${c.printed}/${c.table}`).join(", ")}`);
 
@@ -251,7 +267,7 @@ const result = { restaurant: cfg.id, generatedAt: new Date().toISOString(), evid
   sources: [{ id: "panda-nutrition-table", level: "L1", what: "Panda Express nutrition table", url: nutEv.url, sha256: nutEv.sha256 },
     { id: "panda-order-plate", level: "cross-check", what: `Plate page, ${orderEv.store}`, url: orderEv.url, sha256: orderEv.sha256 }],
   score: { ...score, items: shown.length, sizes: shown.flatMap(i => i.variants).length, bundles: bundles.length, hiddenParts: resultItems.filter(i => i.hidden).length },
-  checks: { orderPage: orderChecks, presetPlates: presetChecks, notOnPlatePage, builtIn, appErrors: errors }, bundleTotals, orderOnly, items: resultItems };
+  checks: { orderPage: orderChecks, presetPlates: presetChecks, rangoonNachos: nachoChecks, notOnPlatePage, builtIn, appErrors: errors }, bundleTotals, orderOnly, items: resultItems };
 mkdirSync(resolve(dir, "trial"), { recursive: true });
 writeFileSync(resolve(dir, "trial/result.json"), JSON.stringify(result, null, 2) + "\n");
 
@@ -261,12 +277,13 @@ const md = [
   `Nutrition from Panda's own table at pandaexpress.com/nutritioninformation (saved ${nutEv.retrievedAt.slice(0, 10)}; the site's human check blocks automated reads, so the saved copy is the evidence). Plate steps and printed calories from the ordering site's Plate page (${orderEv.store}).`, "",
   `## Score`, "",
   `- ${shown.length} menu items (${score.full + score.partial + score["calories-only"] + score.none} sizes): ${score.full} full panel, ${score.partial} partial, ${score["calories-only"]} calories only, ${score.none} none.`,
-  `- ${bundles.length} bundles: Bowl, Plate, Bigger Plate and 3 Panda Cub Meals; ${resultItems.filter(i => i.hidden).length} bundle-only parts (base halves, kids sizes, kids drinks).`, "",
+  `- ${bundles.length} bundles: Bowl, Plate, Bigger Plate, 3 Panda Cub Meals, 2 Balanced Protein Meals and 2 Rangoon Nachos; ${resultItems.filter(i => i.hidden).length} bundle-only parts (base halves, kids sizes, kids drinks).`, "",
   `## Checks`, "",
   `- Plate page vs table: ${orderChecks.length - off.length} of ${orderChecks.length} match.${off.length ? " Differ:" : ""}`,
   ...off.map(c => `  - ${c.name}: page ${c.printed}, table ${c.table} — ${c.result}`),
   `- Not on the sampled store's Plate page (kept: they are in Panda's brand-wide table): ${notOnPlatePage.join(", ")}.`,
   `- Preset plates vs Panda's printed numbers: ${presetChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.printed.calories} / ${c.printed.protein} g (${c.result})`).join("; ")}. The Double Protein Plate's half rice + half Super Greens confirms a half is half of the base.`,
+  `- Rangoon Nachos, parts vs the totals listed in press reviews: ${nachoChecks.map(c => `${c.name} ${c.ours.calories} cal / ${c.ours.protein} g vs ${c.listed.calories} / ${c.listed.protein} g (${c.result})`).join("; ")}.`,
   `- Every table row used or explained: ${unused.length ? "NO" : "yes"}. Halves are exactly half: ${builtIn.some(b => /half/.test(b)) ? "NO" : "yes"}. No ice: ${builtIn.some(b => /ice/.test(b)) ? "FAIL" : "yes"}.`,
   `- App structure: ${errors.length ? errors.length + " errors" : "OK"}.`, "",
   `## Decisions`, "",

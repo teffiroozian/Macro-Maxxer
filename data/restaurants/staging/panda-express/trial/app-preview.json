@@ -8919,7 +8919,9 @@
         "nutrition": {
           "calories": 410,
           "protein": 44,
+          "carbs": 14,
           "totalFat": 19,
+          "satFat": 5,
           "sodium": 1040
         },
         "defaultOrder": 70,
@@ -8941,8 +8943,8 @@
               "method": "press-reported",
               "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
               "retrievedAt": "2026-12-08T00:00:00Z",
-              "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
-              "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+              "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+              "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
               "matchedBy": "press-reported launch figures"
             },
             "image": {
@@ -8964,11 +8966,13 @@
             "nutrition": {
               "calories": 410,
               "protein": 44,
+              "carbs": 14,
               "totalFat": 19,
+              "satFat": 5,
               "sodium": 1040
             },
             "nutritionEstimated": true,
-            "estimateNote": "Calories are from Panda's order page. Protein, fat and sodium are Panda's launch figures as reported in the press; Panda hasn't added the Brisket to its nutrition table yet, and carbs weren't given.",
+            "estimateNote": "Panda prints only the calories so far. Protein, fat and sodium come from press reviews, and carbs are worked out from the Rangoon Nachos total.",
             "source": {
               "menu": {
                 "tags": [],
@@ -8987,8 +8991,8 @@
                   "method": "press-reported",
                   "url": "https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/",
                   "retrievedAt": "2026-12-08T00:00:00Z",
-                  "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
-                  "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, totalFat 19, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/)",
+                  "provider": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
+                  "panel": "Plate page, Lake & Del Mar, CA: 410 cal; press-reported launch figures: protein 44, carbs 14, totalFat 19, satFat 5, sodium 1040 (https://www.tastingtable.com/2185922/panda-express-cantonese-bbq-brisket-review/ ; https://www.restaurantbusinessonline.com/food/how-panda-promise-evolving-shape-chains-american-chinese-menu ; https://sporked.com/article/panda-express-cantonese-bbq-brisket/ ; https://www.theimpulsivebuy.com/wordpress/2026/12/02/panda-express-bbq-brisket-rangoon-nachos-review/)",
                   "matchedBy": "press-reported launch figures"
                 },
                 "image": {
@@ -10070,6 +10074,212 @@
             "menu": {
               "itemIds": [
                 "Harmonious Macros Plate"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "panel": "sum of default contents",
+              "matchedBy": "bundle slots"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-teriyaki-chicken-rangoon-nachos",
+        "name": "Teriyaki Chicken Rangoon Nachos",
+        "image": "/logo.svg",
+        "category": "Appetizers",
+        "categories": [
+          "Appetizers"
+        ],
+        "servingType": "single",
+        "portionScope": "individual",
+        "navigationCategories": [
+          {
+            "label": "Appetizers",
+            "order": 5,
+            "itemOrder": 80,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 660,
+          "protein": 48,
+          "carbs": 61,
+          "totalFat": 25,
+          "satFat": 13,
+          "transFat": 0,
+          "cholesterol": 250,
+          "sodium": 970,
+          "fiber": 4,
+          "sugars": 11
+        },
+        "defaultOrder": 80,
+        "bundle": {
+          "slots": [
+            {
+              "id": "s1",
+              "label": "Rangoons",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-cream-cheese-rangoon-3-pc"
+                }
+              ],
+              "quantity": 2
+            },
+            {
+              "id": "s2",
+              "label": "Topping",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-grilled-teriyaki-chicken"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s3",
+              "label": "Sauces",
+              "kind": "addon",
+              "options": [
+                {
+                  "itemId": "panda-express-teriyaki-sauce"
+                },
+                {
+                  "itemId": "panda-express-chili-sauce"
+                },
+                {
+                  "itemId": "panda-express-sweet-and-sour-sauce"
+                }
+              ]
+            }
+          ]
+        },
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "Teriyaki Chicken Rangoon Nachos"
+              ],
+              "role": "standalone_product",
+              "scope": "https://www.pandaexpress.com/menu",
+              "trialKind": "bundle"
+            },
+            "nutrition": {
+              "method": "calculated",
+              "url": "https://www.pandaexpress.com/nutritioninformation",
+              "retrievedAt": "2026-11-26T00:13:22Z",
+              "panel": "sum of default contents",
+              "matchedBy": "bundle slots"
+            },
+            "image": {
+              "fallback": "/logo.svg",
+              "candidates": [],
+              "status": "missing",
+              "reason": "Trial import: images are collected separately"
+            }
+          }
+        }
+      },
+      {
+        "id": "panda-express-bbq-brisket-rangoon-nachos",
+        "name": "BBQ Brisket Rangoon Nachos",
+        "image": "/logo.svg",
+        "category": "Appetizers",
+        "categories": [
+          "Appetizers"
+        ],
+        "servingType": "single",
+        "portionScope": "individual",
+        "navigationCategories": [
+          {
+            "label": "Appetizers",
+            "order": 5,
+            "itemOrder": 81,
+            "sourceUrl": "https://www.pandaexpress.com/menu",
+            "orderEvidence": "source_sequence"
+          }
+        ],
+        "nutrition": {
+          "calories": 790,
+          "protein": 54,
+          "carbs": 62,
+          "totalFat": 35,
+          "satFat": 15,
+          "sodium": 1400
+        },
+        "defaultOrder": 81,
+        "bundle": {
+          "slots": [
+            {
+              "id": "s1",
+              "label": "Rangoons",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-cream-cheese-rangoon-3-pc"
+                }
+              ],
+              "quantity": 2
+            },
+            {
+              "id": "s2",
+              "label": "Topping",
+              "kind": "fixed",
+              "options": [
+                {
+                  "itemId": "panda-express-cantonese-bbq-brisket"
+                }
+              ],
+              "quantity": 1
+            },
+            {
+              "id": "s3",
+              "label": "Sauces",
+              "kind": "addon",
+              "options": [
+                {
+                  "itemId": "panda-express-teriyaki-sauce"
+                },
+                {
+                  "itemId": "panda-express-chili-sauce"
+                },
+                {
+                  "itemId": "panda-express-sweet-and-sour-sauce"
+                }
+              ]
+            }
+          ]
+        },
+        "source": {
+          "menu": {
+            "tags": [],
+            "pins": []
+          },
+          "generated": {
+            "provider": "Panda Express",
+            "menu": {
+              "itemIds": [
+                "BBQ Brisket Rangoon Nachos"
               ],
               "role": "standalone_product",
               "scope": "https://www.pandaexpress.com/menu",
@@ -11382,10 +11592,26 @@
           "src:harmonious-macros-plate",
           "name:balanced protein meals/harmonious macros plate"
         ]
+      },
+      {
+        "id": "panda-express-teriyaki-chicken-rangoon-nachos",
+        "kind": "item",
+        "keys": [
+          "src:teriyaki-chicken-rangoon-nachos",
+          "name:appetizers/teriyaki chicken rangoon nachos"
+        ]
+      },
+      {
+        "id": "panda-express-bbq-brisket-rangoon-nachos",
+        "kind": "item",
+        "keys": [
+          "src:bbq-brisket-rangoon-nachos",
+          "name:appetizers/bbq brisket rangoon nachos"
+        ]
       }
     ]
   },
-  "reviewSha256": "52bccb32e3e727271222adef88d4b11da9b44124a1239e26f72f39498224665f",
+  "reviewSha256": "6c9ceb452216e0c07461a545a4b4baafcdaf5dea674eff25f82d413ae8f1934c",
   "sampledLocation": {
     "kind": "store_menu",
     "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -11396,7 +11622,7 @@
     {
       "name": "Cantonese BBQ Brisket",
       "reasons": [
-        "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs blank. Not offered inside bowls and plates."
+        "New premium entrée. Panda prints only its calories (410 on the Plate page); it is not in Panda's nutrition table yet (checked 2026-12-08). Shown with its order-page calories plus the press-reported launch numbers in pressReported; carbs and saturated fat worked out from the Rangoon Nachos total. Not offered inside bowls and plates."
       ],
       "level": 2
     },
