@@ -5607,29 +5607,6 @@
                         "retrievedAt": "2026-11-25T00:40:38.194Z",
                         "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
                         "method": "browser_rendered",
-                        "locator": "ordering controls #mains #braised-lamb-10681",
-                        "sourceRecordId": "braised-lamb-10681"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 1 · table 1 · row 22"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:0",
-                        "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.194Z",
-                        "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                        "method": "browser_rendered",
                         "locator": "ordering controls #mains #roasted-vegetables-10689",
                         "sourceRecordId": "roasted-vegetables-10689"
                       },
@@ -6123,29 +6100,6 @@
                         "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                         "method": "official_document",
                         "locator": "page 2 · table 1 · row 69"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:0",
-                        "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.194Z",
-                        "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                        "method": "browser_rendered",
-                        "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                        "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 2 · table 1 · row 71"
                       },
                       "factor": 1,
                       "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -9260,51 +9214,6 @@
                               "itemId": "cava-spicy-lamb-meatballs-0548e4f8"
                             },
                             {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 1,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 210,
-                                  "totalFat": 12,
-                                  "satFat": 6,
-                                  "transFat": 0,
-                                  "cholesterol": 65,
-                                  "sodium": 450,
-                                  "carbs": 2,
-                                  "fiber": 1,
-                                  "sugars": 0,
-                                  "protein": 24
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "published",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:0",
-                                  "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.194Z",
-                                  "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 1,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained."
-                              },
-                              "itemId": "cava-braised-lamb-67742d6d"
-                            },
-                            {
                               "id": "roasted-vegetables-10689",
                               "label": "Roasted Vegetables",
                               "max": 1,
@@ -9680,51 +9589,6 @@
                                 "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
                               },
                               "itemId": "cava-spicy-lamb-meatballs-7ebdbf85"
-                            },
-                            {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 2,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 105,
-                                  "totalFat": 6,
-                                  "satFat": 3,
-                                  "transFat": 0,
-                                  "cholesterol": 32.5,
-                                  "sodium": 225,
-                                  "carbs": 1,
-                                  "fiber": 0.5,
-                                  "sugars": 0,
-                                  "protein": 12
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "explicit_portion",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:0",
-                                  "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.194Z",
-                                  "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 0.5,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
-                              },
-                              "itemId": "cava-braised-lamb-9ff2f304"
                             },
                             {
                               "id": "roasted-vegetables-10689",
@@ -15236,51 +15100,6 @@
                       "importLevel": 2
                     },
                     {
-                      "id": "harissa-bbq-pita-chips-11056",
-                      "label": "Harissa BBQ Pita Chips",
-                      "max": 1,
-                      "effect": {
-                        "kind": "add",
-                        "nutrition": {
-                          "calories": 280,
-                          "totalFat": 10,
-                          "satFat": 2,
-                          "transFat": 0,
-                          "cholesterol": 0,
-                          "sodium": 850,
-                          "carbs": 43,
-                          "fiber": 5,
-                          "sugars": 3,
-                          "protein": 10
-                        }
-                      },
-                      "role": "side",
-                      "provenance": {
-                        "method": "published",
-                        "estimated": false,
-                        "ordering": {
-                          "sourceId": "cava:builder:53b33003103b055a:0",
-                          "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                          "retrievedAt": "2026-11-25T00:40:38.194Z",
-                          "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                          "method": "browser_rendered",
-                          "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                          "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                        },
-                        "panel": {
-                          "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                          "retrievedAt": "2026-11-24T19:16:47.023Z",
-                          "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                          "method": "official_document",
-                          "locator": "page 2 · table 1 · row 71"
-                        },
-                        "factor": 1,
-                        "explanation": "Complete official panel for this named portion; ordering calories retained."
-                      },
-                      "importLevel": 2
-                    },
-                    {
                       "id": "garlic-ranch-pita-chips",
                       "label": "Garlic Ranch Pita Chips",
                       "max": 1,
@@ -16772,29 +16591,6 @@
                     "retrievedAt": "2026-11-25T00:40:38.194Z",
                     "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
                     "method": "browser_rendered",
-                    "locator": "ordering controls #mains #braised-lamb-10681",
-                    "sourceRecordId": "braised-lamb-10681"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 1 · table 1 · row 22"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:0",
-                    "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.194Z",
-                    "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                    "method": "browser_rendered",
                     "locator": "ordering controls #mains #roasted-vegetables-10689",
                     "sourceRecordId": "roasted-vegetables-10689"
                   },
@@ -17288,29 +17084,6 @@
                     "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                     "method": "official_document",
                     "locator": "page 2 · table 1 · row 69"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:0",
-                    "url": "https://cava.com/builder/byo-greens-grains-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.194Z",
-                    "sha256": "cbf2de55d9d3be56466fb83a20f18282b0180541b7ae25a2285be8fe35026d06",
-                    "method": "browser_rendered",
-                    "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                    "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 2 · table 1 · row 71"
                   },
                   "factor": 1,
                   "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -18227,29 +18000,6 @@
                         "retrievedAt": "2026-11-25T00:40:38.214Z",
                         "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
                         "method": "browser_rendered",
-                        "locator": "ordering controls #mains #braised-lamb-10681",
-                        "sourceRecordId": "braised-lamb-10681"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 1 · table 1 · row 22"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:3",
-                        "url": "https://cava.com/builder/byo-pita",
-                        "retrievedAt": "2026-11-25T00:40:38.214Z",
-                        "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                        "method": "browser_rendered",
                         "locator": "ordering controls #mains #roasted-vegetables-10689",
                         "sourceRecordId": "roasted-vegetables-10689"
                       },
@@ -18720,29 +18470,6 @@
                         "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                         "method": "official_document",
                         "locator": "page 2 · table 1 · row 66"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:3",
-                        "url": "https://cava.com/builder/byo-pita",
-                        "retrievedAt": "2026-11-25T00:40:38.214Z",
-                        "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                        "method": "browser_rendered",
-                        "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                        "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 2 · table 1 · row 71"
                       },
                       "factor": 1,
                       "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -19895,51 +19622,6 @@
                               "itemId": "cava-spicy-lamb-meatballs-0548e4f8"
                             },
                             {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 1,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 210,
-                                  "totalFat": 12,
-                                  "satFat": 6,
-                                  "transFat": 0,
-                                  "cholesterol": 65,
-                                  "sodium": 450,
-                                  "carbs": 2,
-                                  "fiber": 1,
-                                  "sugars": 0,
-                                  "protein": 24
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "published",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:3",
-                                  "url": "https://cava.com/builder/byo-pita",
-                                  "retrievedAt": "2026-11-25T00:40:38.214Z",
-                                  "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 1,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained."
-                              },
-                              "itemId": "cava-braised-lamb-67742d6d"
-                            },
-                            {
                               "id": "roasted-vegetables-10689",
                               "label": "Roasted Vegetables",
                               "max": 1,
@@ -20315,51 +19997,6 @@
                                 "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
                               },
                               "itemId": "cava-spicy-lamb-meatballs-7ebdbf85"
-                            },
-                            {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 2,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 105,
-                                  "totalFat": 6,
-                                  "satFat": 3,
-                                  "transFat": 0,
-                                  "cholesterol": 32.5,
-                                  "sodium": 225,
-                                  "carbs": 1,
-                                  "fiber": 0.5,
-                                  "sugars": 0,
-                                  "protein": 12
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "explicit_portion",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:3",
-                                  "url": "https://cava.com/builder/byo-pita",
-                                  "retrievedAt": "2026-11-25T00:40:38.214Z",
-                                  "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 0.5,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
-                              },
-                              "itemId": "cava-braised-lamb-9ff2f304"
                             },
                             {
                               "id": "roasted-vegetables-10689",
@@ -25826,51 +25463,6 @@
                   "max": 1,
                   "options": [
                     {
-                      "id": "harissa-bbq-pita-chips-11056",
-                      "label": "Harissa BBQ Pita Chips",
-                      "max": 1,
-                      "effect": {
-                        "kind": "add",
-                        "nutrition": {
-                          "calories": 280,
-                          "totalFat": 10,
-                          "satFat": 2,
-                          "transFat": 0,
-                          "cholesterol": 0,
-                          "sodium": 850,
-                          "carbs": 43,
-                          "fiber": 5,
-                          "sugars": 3,
-                          "protein": 10
-                        }
-                      },
-                      "role": "side",
-                      "provenance": {
-                        "method": "published",
-                        "estimated": false,
-                        "ordering": {
-                          "sourceId": "cava:builder:53b33003103b055a:3",
-                          "url": "https://cava.com/builder/byo-pita",
-                          "retrievedAt": "2026-11-25T00:40:38.214Z",
-                          "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                          "method": "browser_rendered",
-                          "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                          "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                        },
-                        "panel": {
-                          "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                          "retrievedAt": "2026-11-24T19:16:47.023Z",
-                          "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                          "method": "official_document",
-                          "locator": "page 2 · table 1 · row 71"
-                        },
-                        "factor": 1,
-                        "explanation": "Complete official panel for this named portion; ordering calories retained."
-                      },
-                      "importLevel": 2
-                    },
-                    {
                       "id": "garlic-ranch-pita-chips",
                       "label": "Garlic Ranch Pita Chips",
                       "max": 1,
@@ -27224,29 +26816,6 @@
                     "retrievedAt": "2026-11-25T00:40:38.214Z",
                     "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
                     "method": "browser_rendered",
-                    "locator": "ordering controls #mains #braised-lamb-10681",
-                    "sourceRecordId": "braised-lamb-10681"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 1 · table 1 · row 22"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:3",
-                    "url": "https://cava.com/builder/byo-pita",
-                    "retrievedAt": "2026-11-25T00:40:38.214Z",
-                    "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                    "method": "browser_rendered",
                     "locator": "ordering controls #mains #roasted-vegetables-10689",
                     "sourceRecordId": "roasted-vegetables-10689"
                   },
@@ -27717,29 +27286,6 @@
                     "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                     "method": "official_document",
                     "locator": "page 2 · table 1 · row 66"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:3",
-                    "url": "https://cava.com/builder/byo-pita",
-                    "retrievedAt": "2026-11-25T00:40:38.214Z",
-                    "sha256": "b5e363c963a2065b81ee8ad0f4f2788eca7224b6ec21ad9c8cdbd10fbad1217c",
-                    "method": "browser_rendered",
-                    "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                    "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 2 · table 1 · row 71"
                   },
                   "factor": 1,
                   "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -28745,29 +28291,6 @@
                         "retrievedAt": "2026-11-25T00:40:38.210Z",
                         "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
                         "method": "browser_rendered",
-                        "locator": "ordering controls #mains #braised-lamb-10681",
-                        "sourceRecordId": "braised-lamb-10681"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 1 · table 1 · row 22"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:2",
-                        "url": "https://cava.com/builder/byo-salad-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.210Z",
-                        "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                        "method": "browser_rendered",
                         "locator": "ordering controls #mains #roasted-vegetables-10689",
                         "sourceRecordId": "roasted-vegetables-10689"
                       },
@@ -29261,29 +28784,6 @@
                         "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                         "method": "official_document",
                         "locator": "page 2 · table 1 · row 69"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:2",
-                        "url": "https://cava.com/builder/byo-salad-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.210Z",
-                        "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                        "method": "browser_rendered",
-                        "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                        "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 2 · table 1 · row 71"
                       },
                       "factor": 1,
                       "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -30925,51 +30425,6 @@
                               "itemId": "cava-spicy-lamb-meatballs-0548e4f8"
                             },
                             {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 1,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 210,
-                                  "totalFat": 12,
-                                  "satFat": 6,
-                                  "transFat": 0,
-                                  "cholesterol": 65,
-                                  "sodium": 450,
-                                  "carbs": 2,
-                                  "fiber": 1,
-                                  "sugars": 0,
-                                  "protein": 24
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "published",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:2",
-                                  "url": "https://cava.com/builder/byo-salad-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.210Z",
-                                  "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 1,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained."
-                              },
-                              "itemId": "cava-braised-lamb-67742d6d"
-                            },
-                            {
                               "id": "roasted-vegetables-10689",
                               "label": "Roasted Vegetables",
                               "max": 1,
@@ -31345,51 +30800,6 @@
                                 "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
                               },
                               "itemId": "cava-spicy-lamb-meatballs-7ebdbf85"
-                            },
-                            {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 2,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 105,
-                                  "totalFat": 6,
-                                  "satFat": 3,
-                                  "transFat": 0,
-                                  "cholesterol": 32.5,
-                                  "sodium": 225,
-                                  "carbs": 1,
-                                  "fiber": 0.5,
-                                  "sugars": 0,
-                                  "protein": 12
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "explicit_portion",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:2",
-                                  "url": "https://cava.com/builder/byo-salad-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.210Z",
-                                  "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 0.5,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
-                              },
-                              "itemId": "cava-braised-lamb-9ff2f304"
                             },
                             {
                               "id": "roasted-vegetables-10689",
@@ -36901,51 +36311,6 @@
                       "importLevel": 2
                     },
                     {
-                      "id": "harissa-bbq-pita-chips-11056",
-                      "label": "Harissa BBQ Pita Chips",
-                      "max": 1,
-                      "effect": {
-                        "kind": "add",
-                        "nutrition": {
-                          "calories": 280,
-                          "totalFat": 10,
-                          "satFat": 2,
-                          "transFat": 0,
-                          "cholesterol": 0,
-                          "sodium": 850,
-                          "carbs": 43,
-                          "fiber": 5,
-                          "sugars": 3,
-                          "protein": 10
-                        }
-                      },
-                      "role": "side",
-                      "provenance": {
-                        "method": "published",
-                        "estimated": false,
-                        "ordering": {
-                          "sourceId": "cava:builder:53b33003103b055a:2",
-                          "url": "https://cava.com/builder/byo-salad-bowl",
-                          "retrievedAt": "2026-11-25T00:40:38.210Z",
-                          "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                          "method": "browser_rendered",
-                          "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                          "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                        },
-                        "panel": {
-                          "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                          "retrievedAt": "2026-11-24T19:16:47.023Z",
-                          "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                          "method": "official_document",
-                          "locator": "page 2 · table 1 · row 71"
-                        },
-                        "factor": 1,
-                        "explanation": "Complete official panel for this named portion; ordering calories retained."
-                      },
-                      "importLevel": 2
-                    },
-                    {
                       "id": "garlic-ranch-pita-chips",
                       "label": "Garlic Ranch Pita Chips",
                       "max": 1,
@@ -38368,29 +37733,6 @@
                     "retrievedAt": "2026-11-25T00:40:38.210Z",
                     "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
                     "method": "browser_rendered",
-                    "locator": "ordering controls #mains #braised-lamb-10681",
-                    "sourceRecordId": "braised-lamb-10681"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 1 · table 1 · row 22"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:2",
-                    "url": "https://cava.com/builder/byo-salad-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.210Z",
-                    "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                    "method": "browser_rendered",
                     "locator": "ordering controls #mains #roasted-vegetables-10689",
                     "sourceRecordId": "roasted-vegetables-10689"
                   },
@@ -38884,29 +38226,6 @@
                     "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                     "method": "official_document",
                     "locator": "page 2 · table 1 · row 69"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:2",
-                    "url": "https://cava.com/builder/byo-salad-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.210Z",
-                    "sha256": "6aebbf444a481d0be901791ba0a4354a460ef70dba9ae5f1e0504a8bc5ce37de",
-                    "method": "browser_rendered",
-                    "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                    "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 2 · table 1 · row 71"
                   },
                   "factor": 1,
                   "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -39863,29 +39182,6 @@
                         "retrievedAt": "2026-11-25T00:40:38.206Z",
                         "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
                         "method": "browser_rendered",
-                        "locator": "ordering controls #mains #braised-lamb-10681",
-                        "sourceRecordId": "braised-lamb-10681"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 1 · table 1 · row 22"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:1",
-                        "url": "https://cava.com/builder/grains-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.206Z",
-                        "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                        "method": "browser_rendered",
                         "locator": "ordering controls #mains #roasted-vegetables-10689",
                         "sourceRecordId": "roasted-vegetables-10689"
                       },
@@ -40379,29 +39675,6 @@
                         "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                         "method": "official_document",
                         "locator": "page 2 · table 1 · row 69"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:1",
-                        "url": "https://cava.com/builder/grains-bowl",
-                        "retrievedAt": "2026-11-25T00:40:38.206Z",
-                        "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                        "method": "browser_rendered",
-                        "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                        "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 2 · table 1 · row 71"
                       },
                       "factor": 1,
                       "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -41863,51 +41136,6 @@
                               "itemId": "cava-spicy-lamb-meatballs-0548e4f8"
                             },
                             {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 1,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 210,
-                                  "totalFat": 12,
-                                  "satFat": 6,
-                                  "transFat": 0,
-                                  "cholesterol": 65,
-                                  "sodium": 450,
-                                  "carbs": 2,
-                                  "fiber": 1,
-                                  "sugars": 0,
-                                  "protein": 24
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "published",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:1",
-                                  "url": "https://cava.com/builder/grains-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.206Z",
-                                  "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 1,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained."
-                              },
-                              "itemId": "cava-braised-lamb-67742d6d"
-                            },
-                            {
                               "id": "roasted-vegetables-10689",
                               "label": "Roasted Vegetables",
                               "max": 1,
@@ -42283,51 +41511,6 @@
                                 "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
                               },
                               "itemId": "cava-spicy-lamb-meatballs-7ebdbf85"
-                            },
-                            {
-                              "id": "braised-lamb-10681",
-                              "label": "Braised Lamb",
-                              "max": 2,
-                              "effect": {
-                                "kind": "add",
-                                "nutrition": {
-                                  "calories": 105,
-                                  "totalFat": 6,
-                                  "satFat": 3,
-                                  "transFat": 0,
-                                  "cholesterol": 32.5,
-                                  "sodium": 225,
-                                  "carbs": 1,
-                                  "fiber": 0.5,
-                                  "sugars": 0,
-                                  "protein": 12
-                                }
-                              },
-                              "role": "ingredient",
-                              "provenance": {
-                                "method": "explicit_portion",
-                                "estimated": false,
-                                "ordering": {
-                                  "sourceId": "cava:builder:53b33003103b055a:1",
-                                  "url": "https://cava.com/builder/grains-bowl",
-                                  "retrievedAt": "2026-11-25T00:40:38.206Z",
-                                  "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                                  "method": "browser_rendered",
-                                  "locator": "ordering controls #mains #braised-lamb-10681",
-                                  "sourceRecordId": "braised-lamb-10681"
-                                },
-                                "panel": {
-                                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                                  "method": "official_document",
-                                  "locator": "page 1 · table 1 · row 22"
-                                },
-                                "factor": 0.5,
-                                "explanation": "Complete official panel for this named portion; ordering calories retained. Half portion follows captured instruction: Select one full portion or two half portions."
-                              },
-                              "itemId": "cava-braised-lamb-9ff2f304"
                             },
                             {
                               "id": "roasted-vegetables-10689",
@@ -47839,51 +47022,6 @@
                       "importLevel": 2
                     },
                     {
-                      "id": "harissa-bbq-pita-chips-11056",
-                      "label": "Harissa BBQ Pita Chips",
-                      "max": 1,
-                      "effect": {
-                        "kind": "add",
-                        "nutrition": {
-                          "calories": 280,
-                          "totalFat": 10,
-                          "satFat": 2,
-                          "transFat": 0,
-                          "cholesterol": 0,
-                          "sodium": 850,
-                          "carbs": 43,
-                          "fiber": 5,
-                          "sugars": 3,
-                          "protein": 10
-                        }
-                      },
-                      "role": "side",
-                      "provenance": {
-                        "method": "published",
-                        "estimated": false,
-                        "ordering": {
-                          "sourceId": "cava:builder:53b33003103b055a:1",
-                          "url": "https://cava.com/builder/grains-bowl",
-                          "retrievedAt": "2026-11-25T00:40:38.206Z",
-                          "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                          "method": "browser_rendered",
-                          "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                          "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                        },
-                        "panel": {
-                          "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                          "retrievedAt": "2026-11-24T19:16:47.023Z",
-                          "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                          "method": "official_document",
-                          "locator": "page 2 · table 1 · row 71"
-                        },
-                        "factor": 1,
-                        "explanation": "Complete official panel for this named portion; ordering calories retained."
-                      },
-                      "importLevel": 2
-                    },
-                    {
                       "id": "garlic-ranch-pita-chips",
                       "label": "Garlic Ranch Pita Chips",
                       "max": 1,
@@ -49260,29 +48398,6 @@
                     "retrievedAt": "2026-11-25T00:40:38.206Z",
                     "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
                     "method": "browser_rendered",
-                    "locator": "ordering controls #mains #braised-lamb-10681",
-                    "sourceRecordId": "braised-lamb-10681"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 1 · table 1 · row 22"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:1",
-                    "url": "https://cava.com/builder/grains-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.206Z",
-                    "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                    "method": "browser_rendered",
                     "locator": "ordering controls #mains #roasted-vegetables-10689",
                     "sourceRecordId": "roasted-vegetables-10689"
                   },
@@ -49776,29 +48891,6 @@
                     "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                     "method": "official_document",
                     "locator": "page 2 · table 1 · row 69"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:1",
-                    "url": "https://cava.com/builder/grains-bowl",
-                    "retrievedAt": "2026-11-25T00:40:38.206Z",
-                    "sha256": "f007bcf86ce75b646f6cbc527fba8a507c5b44b1dc06aa30518a7371341fb534",
-                    "method": "browser_rendered",
-                    "locator": "ordering controls #sides #harissa-bbq-pita-chips-11056",
-                    "sourceRecordId": "harissa-bbq-pita-chips-11056"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 2 · table 1 · row 71"
                   },
                   "factor": 1,
                   "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -50696,29 +49788,6 @@
                         "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                         "method": "official_document",
                         "locator": "page 1 · table 1 · row 35"
-                      },
-                      "factor": 1,
-                      "explanation": "Complete official panel for this named portion; ordering calories retained."
-                    },
-                    {
-                      "method": "published",
-                      "estimated": false,
-                      "ordering": {
-                        "sourceId": "cava:builder:53b33003103b055a:4",
-                        "url": "https://cava.com/builder/kids-meal",
-                        "retrievedAt": "2026-11-25T00:40:38.217Z",
-                        "sha256": "500f131f072eccb48f418100791cab6f0052e54f34cd112910c7e215aa15afa6",
-                        "method": "browser_rendered",
-                        "locator": "ordering controls #kids-mains #braised-lamb-11095",
-                        "sourceRecordId": "braised-lamb-11095"
-                      },
-                      "panel": {
-                        "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                        "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                        "retrievedAt": "2026-11-24T19:16:47.023Z",
-                        "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                        "method": "official_document",
-                        "locator": "page 1 · table 1 · row 38"
                       },
                       "factor": 1,
                       "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -52201,51 +51270,6 @@
                         "explanation": "Complete official panel for this named portion; ordering calories retained."
                       },
                       "itemId": "cava-falafel-809c9409"
-                    },
-                    {
-                      "id": "braised-lamb-11095",
-                      "label": "Braised Lamb",
-                      "max": 1,
-                      "effect": {
-                        "kind": "add",
-                        "nutrition": {
-                          "calories": 110,
-                          "totalFat": 6,
-                          "satFat": 3,
-                          "transFat": 0,
-                          "cholesterol": 30,
-                          "sodium": 230,
-                          "carbs": 1,
-                          "fiber": 0,
-                          "sugars": 0,
-                          "protein": 12
-                        }
-                      },
-                      "role": "ingredient",
-                      "provenance": {
-                        "method": "published",
-                        "estimated": false,
-                        "ordering": {
-                          "sourceId": "cava:builder:53b33003103b055a:4",
-                          "url": "https://cava.com/builder/kids-meal",
-                          "retrievedAt": "2026-11-25T00:40:38.217Z",
-                          "sha256": "500f131f072eccb48f418100791cab6f0052e54f34cd112910c7e215aa15afa6",
-                          "method": "browser_rendered",
-                          "locator": "ordering controls #kids-mains #braised-lamb-11095",
-                          "sourceRecordId": "braised-lamb-11095"
-                        },
-                        "panel": {
-                          "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                          "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                          "retrievedAt": "2026-11-24T19:16:47.023Z",
-                          "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                          "method": "official_document",
-                          "locator": "page 1 · table 1 · row 38"
-                        },
-                        "factor": 1,
-                        "explanation": "Complete official panel for this named portion; ordering calories retained."
-                      },
-                      "itemId": "cava-braised-lamb-7f32682f"
                     },
                     {
                       "id": "spicy-lamb-meatballs-11096",
@@ -54227,29 +53251,6 @@
                     "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
                     "method": "official_document",
                     "locator": "page 1 · table 1 · row 35"
-                  },
-                  "factor": 1,
-                  "explanation": "Complete official panel for this named portion; ordering calories retained."
-                },
-                {
-                  "method": "published",
-                  "estimated": false,
-                  "ordering": {
-                    "sourceId": "cava:builder:53b33003103b055a:4",
-                    "url": "https://cava.com/builder/kids-meal",
-                    "retrievedAt": "2026-11-25T00:40:38.217Z",
-                    "sha256": "500f131f072eccb48f418100791cab6f0052e54f34cd112910c7e215aa15afa6",
-                    "method": "browser_rendered",
-                    "locator": "ordering controls #kids-mains #braised-lamb-11095",
-                    "sourceRecordId": "braised-lamb-11095"
-                  },
-                  "panel": {
-                    "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                    "retrievedAt": "2026-11-24T19:16:47.023Z",
-                    "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                    "method": "official_document",
-                    "locator": "page 1 · table 1 · row 38"
                   },
                   "factor": 1,
                   "explanation": "Complete official panel for this named portion; ordering calories retained."
@@ -60152,87 +59153,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "cava-harissa-bbq-pita-chips",
-            "name": "Harissa Bbq Pita Chips",
-            "importClassification": {
-              "capabilities": [
-                "standard"
-              ],
-              "availability": {
-                "kind": "permanent"
-              },
-              "nutrition": "official"
-            },
-            "image": "/logo.svg",
-            "category": "Sides",
-            "categories": [
-              "Sides"
-            ],
-            "servingType": "single",
-            "nutrition": {
-              "calories": 280,
-              "protein": 10,
-              "carbs": 43,
-              "totalFat": 10,
-              "satFat": 2,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 850,
-              "fiber": 5,
-              "sugars": 3
-            },
-            "defaultOrder": 0,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "CAVA",
-                "menu": {
-                  "itemIds": [
-                    "/menu/harissa-bbq-pita-chips"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://cava.com/locations/paramus-nj",
-                  "fixedDefault": true,
-                  "defaultRecipe": [
-                    "Barbecue meets the Mediterranean. Our classic pita chips mixed with a kick of cayenne and a blend of spices. A little spicy, a little smoky, and a tiny bit sweet."
-                  ],
-                  "defaultVariant": "Complete unmodified Harissa Bbq Pita Chips"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "sourceId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf",
-                  "extractionId": "cava:assets-ctfassets-net-kugm9fp9ib18-ki4gri5pvt2rtpcjbqpjr-c78bed9be8448e2ab700f440f6faa83e-kt6-26-an-anguide-retail-t-mktan11724-pdf#page 2 · table 1 · row 71",
-                  "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
-                  "locator": "page 2 · table 1 · row 71",
-                  "retrievedAt": "2026-11-24T19:16:47.023Z",
-                  "sha256": "5cb5cdf3ee3deff420e049e5e4109db0c2bd3c3c98ee6170e322c8b6dc75e31b",
-                  "serving": null,
-                  "verification": "official_standard_default_product_agreement",
-                  "policy": "standard-default-v2"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [
-                    {
-                      "url": "https://images.ctfassets.net/kugm9fp9ib18/4aQNbCjA8r2RoFWO74CPOl/54002d6c03deb8e1d3f02429ce2cfd50/Harissa_BBQ_Pita_Chips_20260519_web.webp?w=600&h=600&fit=fill&q=75",
-                      "sourceUrl": "https://cava.com/menu",
-                      "locator": "img[489]",
-                      "sha256": "27931c8c5291f863e2de3025c46dbdec0636f1cf7272532403fa454313b028c1",
-                      "retrievedAt": "2026-11-24T23:18:09.403030+00:00",
-                      "association": "product_link"
-                    }
-                  ],
-                  "status": "restricted",
-                  "reason": "Official terms restrict reuse; no applicable permission supplied",
-                  "rightsUrl": "https://cava.com/terms"
-                }
-              }
-            }
           },
           {
             "id": "cava-side-harissa",
@@ -68526,43 +67446,6 @@
             }
           },
           {
-            "id": "cava-braised-lamb-67742d6d",
-            "name": "Braised Lamb",
-            "categories": [
-              "Mains"
-            ],
-            "nutrition": {
-              "calories": 210,
-              "totalFat": 12,
-              "satFat": 6,
-              "transFat": 0,
-              "cholesterol": 65,
-              "sodium": 450,
-              "carbs": 2,
-              "fiber": 1,
-              "sugars": 0,
-              "protein": 24
-            },
-            "maxQuantity": 1,
-            "defaultOrder": 0,
-            "hideFromIngredientView": true,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "CAVA",
-                "menu": {
-                  "role": "selectable_component"
-                },
-                "nutrition": {
-                  "method": "published"
-                }
-              }
-            }
-          },
-          {
             "id": "cava-roasted-vegetables-da45d2b4",
             "name": "Roasted Vegetables",
             "categories": [
@@ -68800,43 +67683,6 @@
               "carbs": 1.5,
               "fiber": 0.5,
               "sugars": 0.5,
-              "protein": 12
-            },
-            "maxQuantity": 2,
-            "defaultOrder": 0,
-            "hideFromIngredientView": true,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "CAVA",
-                "menu": {
-                  "role": "selectable_component"
-                },
-                "nutrition": {
-                  "method": "explicit_portion"
-                }
-              }
-            }
-          },
-          {
-            "id": "cava-braised-lamb-9ff2f304",
-            "name": "Braised Lamb",
-            "categories": [
-              "Mains"
-            ],
-            "nutrition": {
-              "calories": 105,
-              "totalFat": 6,
-              "satFat": 3,
-              "transFat": 0,
-              "cholesterol": 32.5,
-              "sodium": 225,
-              "carbs": 1,
-              "fiber": 0.5,
-              "sugars": 0,
               "protein": 12
             },
             "maxQuantity": 2,
@@ -70450,43 +69296,6 @@
             }
           },
           {
-            "id": "cava-braised-lamb-7f32682f",
-            "name": "Braised Lamb",
-            "categories": [
-              "Kids Mains"
-            ],
-            "nutrition": {
-              "calories": 110,
-              "totalFat": 6,
-              "satFat": 3,
-              "transFat": 0,
-              "cholesterol": 30,
-              "sodium": 230,
-              "carbs": 1,
-              "fiber": 0,
-              "sugars": 0,
-              "protein": 12
-            },
-            "maxQuantity": 1,
-            "defaultOrder": 0,
-            "hideFromIngredientView": true,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "CAVA",
-                "menu": {
-                  "role": "selectable_component"
-                },
-                "nutrition": {
-                  "method": "published"
-                }
-              }
-            }
-          },
-          {
             "id": "cava-spicy-lamb-meatballs-99a1a199",
             "name": "Spicy Lamb Meatballs",
             "categories": [
@@ -71215,7 +70024,6 @@
             "cava-greyston-blondie",
             "cava-greyston-brownie",
             "cava-harissa-avocado",
-            "cava-harissa-bbq-pita-chips",
             "cava-side-harissa",
             "cava-side-hummus",
             "cava-jasmine-green-tea",
@@ -72499,7 +71307,7 @@
           }
         ]
       },
-      "reviewSha256": "4bcb0b43c7864bbb44a6aca9301a39ffc06e028c97b987881bf827b6f2046655",
+      "reviewSha256": "d9e418d2f3fe67d7bfe4e84f9679a1f7388b0045745de0e499b5bd21a4219326",
       "sampledLocation": {
         "kind": "pickup",
         "label": "Paramus, NJ (Bergen Town Center), store 10044",
@@ -509105,518 +507913,6 @@
             }
           },
           {
-            "id": "panda-express-white-steamed-rice-kids-size",
-            "name": "White Steamed Rice (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 66,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 120,
-              "protein": 2,
-              "carbs": 27,
-              "totalFat": 0,
-              "satFat": 0,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 0,
-              "fiber": 0,
-              "sugars": 0
-            },
-            "defaultOrder": 66,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "White Steamed Rice (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
-                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-super-greens-kids-size",
-            "name": "Super Greens (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 67,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 45,
-              "protein": 2,
-              "carbs": 4,
-              "totalFat": 2,
-              "satFat": 1,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 170,
-              "fiber": 2,
-              "sugars": 2
-            },
-            "defaultOrder": 67,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Super Greens (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
-                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-water",
-            "name": "Water",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 68,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 0,
-              "protein": 0,
-              "carbs": 0,
-              "totalFat": 0,
-              "satFat": 0,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 0,
-              "fiber": 0,
-              "sugars": 0
-            },
-            "defaultOrder": 68,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Water"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
-                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-honest-kids-appley-ever-after-juice",
-            "name": "Honest Kids Appley Ever After Juice",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 69,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 35,
-              "protein": 0,
-              "carbs": 9,
-              "totalFat": 0,
-              "satFat": 0,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 15,
-              "fiber": 0,
-              "sugars": 8
-            },
-            "defaultOrder": 69,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Honest Kids Appley Ever After Juice"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
-                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-the-original-orange-chicken-kids-size",
-            "name": "The Original Orange Chicken (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 70,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 360,
-              "protein": 12,
-              "carbs": 41,
-              "totalFat": 16,
-              "satFat": 3,
-              "transFat": 0,
-              "cholesterol": 40,
-              "sodium": 650,
-              "fiber": 1,
-              "sugars": 16
-            },
-            "defaultOrder": 70,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "The Original Orange Chicken (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
-                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-chow-mein-kids-size",
-            "name": "Chow Mein (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 71,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 100,
-              "protein": 3,
-              "carbs": 17,
-              "totalFat": 2,
-              "satFat": 0,
-              "transFat": 0,
-              "cholesterol": 0,
-              "sodium": 200,
-              "fiber": 1,
-              "sugars": 2
-            },
-            "defaultOrder": 71,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Chow Mein (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
-                  "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-grilled-teriyaki-chicken-kids-size",
-            "name": "Grilled Teriyaki Chicken (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 72,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 150,
-              "protein": 20,
-              "carbs": 7,
-              "totalFat": 5,
-              "satFat": 1,
-              "transFat": 0,
-              "cholesterol": 100,
-              "sodium": 330,
-              "fiber": 0,
-              "sugars": 5
-            },
-            "defaultOrder": 72,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Grilled Teriyaki Chicken (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
-                  "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
-            "id": "panda-express-broccoli-beef-kids-size",
-            "name": "Broccoli Beef (kids size)",
-            "image": "/logo.svg",
-            "category": "Panda Cub Meal",
-            "categories": [
-              "Panda Cub Meal"
-            ],
-            "servingType": "single",
-            "navigationCategories": [
-              {
-                "label": "Panda Cub Meal",
-                "order": 2,
-                "itemOrder": 73,
-                "sourceUrl": "https://www.pandaexpress.com/menu",
-                "orderEvidence": "source_sequence"
-              }
-            ],
-            "nutrition": {
-              "calories": 140,
-              "protein": 13,
-              "carbs": 10,
-              "totalFat": 5,
-              "satFat": 2,
-              "transFat": 0,
-              "cholesterol": 25,
-              "sodium": 450,
-              "fiber": 2,
-              "sugars": 5
-            },
-            "defaultOrder": 73,
-            "source": {
-              "menu": {
-                "tags": [],
-                "pins": []
-              },
-              "generated": {
-                "provider": "Panda Express",
-                "menu": {
-                  "itemIds": [
-                    "Broccoli Beef (kids size)"
-                  ],
-                  "role": "standalone_product",
-                  "scope": "https://www.pandaexpress.com/menu",
-                  "trialKind": "bundle-only part"
-                },
-                "nutrition": {
-                  "method": "published",
-                  "url": "https://www.pandaexpress.com/nutritioninformation",
-                  "retrievedAt": "2026-11-26T00:13:22Z",
-                  "provider": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
-                  "panel": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
-                  "matchedBy": "nutrition table row"
-                },
-                "image": {
-                  "fallback": "/logo.svg",
-                  "candidates": [],
-                  "status": "missing",
-                  "reason": "Trial import: images are collected separately"
-                }
-              }
-            },
-            "sourceOnly": true
-          },
-          {
             "id": "panda-express-cantonese-bbq-brisket",
             "name": "Cantonese BBQ Brisket",
             "image": "/logo.svg",
@@ -509629,7 +507925,7 @@
               {
                 "label": "Entrées · Plate Portion",
                 "order": 3,
-                "itemOrder": 74,
+                "itemOrder": 66,
                 "sourceUrl": "https://www.pandaexpress.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -509642,7 +507938,7 @@
               "satFat": 5,
               "sodium": 1040
             },
-            "defaultOrder": 74,
+            "defaultOrder": 66,
             "source": {
               "menu": {
                 "tags": [],
@@ -509738,7 +508034,7 @@
               {
                 "label": "Entrées · Plate Portion",
                 "order": 3,
-                "itemOrder": 75,
+                "itemOrder": 67,
                 "sourceUrl": "https://www.pandaexpress.com/menu",
                 "orderEvidence": "source_sequence"
               }
@@ -509750,7 +508046,7 @@
               "totalFat": 10,
               "satFat": 2
             },
-            "defaultOrder": 75,
+            "defaultOrder": 67,
             "source": {
               "menu": {
                 "tags": [],
@@ -509831,6 +508127,518 @@
               }
             ],
             "defaultVariantId": "panda-express-grilled-mandarin-salmon-plate-portion"
+          },
+          {
+            "id": "panda-express-white-steamed-rice-kids-size",
+            "name": "White Steamed Rice (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 68,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 120,
+              "protein": 2,
+              "carbs": 27,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 68,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "White Steamed Rice (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
+                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / White Steamed Rice\" (2.5 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-super-greens-kids-size",
+            "name": "Super Greens (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 69,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 45,
+              "protein": 2,
+              "carbs": 4,
+              "totalFat": 2,
+              "satFat": 1,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 170,
+              "fiber": 2,
+              "sugars": 2
+            },
+            "defaultOrder": 69,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Super Greens (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
+                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Super Greens\" (2.6 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-water",
+            "name": "Water",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 70,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 0,
+              "protein": 0,
+              "carbs": 0,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 0,
+              "fiber": 0,
+              "sugars": 0
+            },
+            "defaultOrder": 70,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Water"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
+                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Water\" (16 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-honest-kids-appley-ever-after-juice",
+            "name": "Honest Kids Appley Ever After Juice",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 71,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 35,
+              "protein": 0,
+              "carbs": 9,
+              "totalFat": 0,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 15,
+              "fiber": 0,
+              "sugars": 8
+            },
+            "defaultOrder": 71,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Honest Kids Appley Ever After Juice"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
+                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / Honest Kid’s Appley Ever After Juice\" (6.0 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-the-original-orange-chicken-kids-size",
+            "name": "The Original Orange Chicken (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 72,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 360,
+              "protein": 12,
+              "carbs": 41,
+              "totalFat": 16,
+              "satFat": 3,
+              "transFat": 0,
+              "cholesterol": 40,
+              "sodium": 650,
+              "fiber": 1,
+              "sugars": 16
+            },
+            "defaultOrder": 72,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "The Original Orange Chicken (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
+                  "panel": "nutrition table \"The Original Orange Chicken® Cub Meal / The Original Orange Chicken\" (4 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-chow-mein-kids-size",
+            "name": "Chow Mein (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 73,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 100,
+              "protein": 3,
+              "carbs": 17,
+              "totalFat": 2,
+              "satFat": 0,
+              "transFat": 0,
+              "cholesterol": 0,
+              "sodium": 200,
+              "fiber": 1,
+              "sugars": 2
+            },
+            "defaultOrder": 73,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Chow Mein (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
+                  "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Chow Mein\" (2.3 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-grilled-teriyaki-chicken-kids-size",
+            "name": "Grilled Teriyaki Chicken (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 74,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 150,
+              "protein": 20,
+              "carbs": 7,
+              "totalFat": 5,
+              "satFat": 1,
+              "transFat": 0,
+              "cholesterol": 100,
+              "sodium": 330,
+              "fiber": 0,
+              "sugars": 5
+            },
+            "defaultOrder": 74,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Grilled Teriyaki Chicken (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
+                  "panel": "nutrition table \"Grilled Teriyaki Chicken Cub Meal / Grilled Teriyaki Chicken\" (3.3 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
+          },
+          {
+            "id": "panda-express-broccoli-beef-kids-size",
+            "name": "Broccoli Beef (kids size)",
+            "image": "/logo.svg",
+            "category": "Panda Cub Meal",
+            "categories": [
+              "Panda Cub Meal"
+            ],
+            "servingType": "single",
+            "navigationCategories": [
+              {
+                "label": "Panda Cub Meal",
+                "order": 2,
+                "itemOrder": 75,
+                "sourceUrl": "https://www.pandaexpress.com/menu",
+                "orderEvidence": "source_sequence"
+              }
+            ],
+            "nutrition": {
+              "calories": 140,
+              "protein": 13,
+              "carbs": 10,
+              "totalFat": 5,
+              "satFat": 2,
+              "transFat": 0,
+              "cholesterol": 25,
+              "sodium": 450,
+              "fiber": 2,
+              "sugars": 5
+            },
+            "defaultOrder": 75,
+            "source": {
+              "menu": {
+                "tags": [],
+                "pins": []
+              },
+              "generated": {
+                "provider": "Panda Express",
+                "menu": {
+                  "itemIds": [
+                    "Broccoli Beef (kids size)"
+                  ],
+                  "role": "standalone_product",
+                  "scope": "https://www.pandaexpress.com/menu",
+                  "trialKind": "bundle-only part"
+                },
+                "nutrition": {
+                  "method": "published",
+                  "url": "https://www.pandaexpress.com/nutritioninformation",
+                  "retrievedAt": "2026-11-26T00:13:22Z",
+                  "provider": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
+                  "panel": "nutrition table \"Broccoli Beef Cub Meal / Broccoli Beef\" (4.7 oz)",
+                  "matchedBy": "nutrition table row"
+                },
+                "image": {
+                  "fallback": "/logo.svg",
+                  "candidates": [],
+                  "status": "missing",
+                  "reason": "Trial import: images are collected separately"
+                }
+              }
+            },
+            "sourceOnly": true
           },
           {
             "id": "panda-express-bowl",
@@ -509942,6 +508750,12 @@
                     },
                     {
                       "itemId": "panda-express-honey-walnut-shrimp"
+                    },
+                    {
+                      "itemId": "panda-express-cantonese-bbq-brisket"
+                    },
+                    {
+                      "itemId": "panda-express-grilled-mandarin-salmon"
                     }
                   ],
                   "defaultItemIds": [
@@ -510091,6 +508905,12 @@
                     },
                     {
                       "itemId": "panda-express-honey-walnut-shrimp"
+                    },
+                    {
+                      "itemId": "panda-express-cantonese-bbq-brisket"
+                    },
+                    {
+                      "itemId": "panda-express-grilled-mandarin-salmon"
                     }
                   ],
                   "quantity": 2,
@@ -510242,6 +509062,12 @@
                     },
                     {
                       "itemId": "panda-express-honey-walnut-shrimp"
+                    },
+                    {
+                      "itemId": "panda-express-cantonese-bbq-brisket"
+                    },
+                    {
+                      "itemId": "panda-express-grilled-mandarin-salmon"
                     }
                   ],
                   "quantity": 3,
@@ -512247,6 +511073,36 @@
             ]
           },
           {
+            "id": "panda-express-cantonese-bbq-brisket",
+            "kind": "item",
+            "keys": [
+              "src:cantonese-bbq-brisket",
+              "name:entrees plate portion/cantonese bbq brisket"
+            ]
+          },
+          {
+            "id": "panda-express-cantonese-bbq-brisket-plate-portion",
+            "kind": "variant",
+            "keys": [
+              "panda-express-cantonese-bbq-brisket/variant:plate portion"
+            ]
+          },
+          {
+            "id": "panda-express-grilled-mandarin-salmon",
+            "kind": "item",
+            "keys": [
+              "src:grilled-mandarin-salmon",
+              "name:entrees plate portion/grilled mandarin salmon"
+            ]
+          },
+          {
+            "id": "panda-express-grilled-mandarin-salmon-plate-portion",
+            "kind": "variant",
+            "keys": [
+              "panda-express-grilled-mandarin-salmon/variant:plate portion"
+            ]
+          },
+          {
             "id": "panda-express-white-steamed-rice-kids-size",
             "kind": "item",
             "keys": [
@@ -512308,36 +511164,6 @@
             "keys": [
               "src:broccoli-beef-kids-size",
               "name:panda cub meal/broccoli beef kids size"
-            ]
-          },
-          {
-            "id": "panda-express-cantonese-bbq-brisket",
-            "kind": "item",
-            "keys": [
-              "src:cantonese-bbq-brisket",
-              "name:entrees plate portion/cantonese bbq brisket"
-            ]
-          },
-          {
-            "id": "panda-express-cantonese-bbq-brisket-plate-portion",
-            "kind": "variant",
-            "keys": [
-              "panda-express-cantonese-bbq-brisket/variant:plate portion"
-            ]
-          },
-          {
-            "id": "panda-express-grilled-mandarin-salmon",
-            "kind": "item",
-            "keys": [
-              "src:grilled-mandarin-salmon",
-              "name:entrees plate portion/grilled mandarin salmon"
-            ]
-          },
-          {
-            "id": "panda-express-grilled-mandarin-salmon-plate-portion",
-            "kind": "variant",
-            "keys": [
-              "panda-express-grilled-mandarin-salmon/variant:plate portion"
             ]
           },
           {
@@ -512422,7 +511248,7 @@
           }
         ]
       },
-      "reviewSha256": "145d8bba2029d0a5565676c75ca27b1b6590fd514930bd17e242f833ef90cbe4",
+      "reviewSha256": "f208e5caa86db8672940a4cd839fd00c5aa40f372fff057cf2c12d174b63b0fd",
       "sampledLocation": {
         "kind": "store_menu",
         "label": "Panda Express, Lake & Del Mar, CA (Plate page) + Panda's brand-wide nutrition table",
@@ -512433,14 +511259,14 @@
         {
           "name": "Cantonese BBQ Brisket",
           "reasons": [
-            "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Not offered inside bowls and plates."
+            "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat and sodium come from press reviews (pressReported). Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
           ],
           "level": 2
         },
         {
           "name": "Grilled Mandarin Salmon",
           "reasons": [
-            "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Not offered inside bowls and plates."
+            "New premium entrée, not in Panda's nutrition table yet (checked 2026-12-29). Calories, protein, carbs and saturated fat are on Panda's store menu; total fat is worked out from them (pressReported) and sodium stays blank. Offered inside Bowls and Plates, as on Panda's order page (Bowl page read 2026-12-29)."
           ],
           "level": 2
         },

@@ -36,7 +36,7 @@ test("bases and entrées are Panda's published portions; the two new entrées ar
   for (const i of orderable) for (const n of [i.nutrition, ...(i.variants ?? []).map((v) => v.nutrition)])
     for (const k of ["calories", "protein", "carbs", "totalFat"]) assert.ok(Number.isFinite(n[k]), `${i.name} ${k}`);
   // New entrées: calories, protein, carbs and sat fat are on Panda's store menu. Brisket's fat and sodium come from the press,
-  // Salmon's fat is worked out from its calories (sodium stays blank, never 0). Neither is a plate option.
+  // Salmon's fat is worked out from its calories (sodium stays blank, never 0). Both are plate options, as on Panda's order page.
   assert.deepEqual(byName("Cantonese BBQ Brisket").nutrition, { calories: 410, protein: 44, carbs: 14, totalFat: 19, satFat: 5, sodium: 1040 });
   const brisket = byName("Cantonese BBQ Brisket").variants[0];
   assert.ok(brisket.nutritionEstimated && /press/.test(brisket.estimateNote));
@@ -44,7 +44,7 @@ test("bases and entrées are Panda's published portions; the two new entrées ar
   const salmon = byName("Grilled Mandarin Salmon").variants[0];
   assert.ok(salmon.nutritionEstimated && /worked out/.test(salmon.estimateNote));
   for (const name of newEntrees) {
-    assert.ok(!slotsOf("Plate")[1].options.some((o) => o.itemId === byName(name).id), `${name} not in plates`);
+    assert.ok(slotsOf("Plate")[1].options.some((o) => o.itemId === byName(name).id), `${name} in plates`);
   }
 });
 
