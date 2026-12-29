@@ -3,11 +3,12 @@
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bytes } from "../lib.mjs";
-export const URL = "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf";
+// Winter 2026-27 guide (replaces KT6_26, which stays online at its old address). A new season = a new address: update it here.
+export const URL = "https://assets.ctfassets.net/kugm9fp9ib18/6MogUPDXpVxP9BN37ZsK8C/0431e524827fed0e1b75dd9dba2969e2/WI_27_AN_MKTAN12018_NC.pdf";
 const COLS = ["calories", "fatCalories", "totalFat", "satFat", "transFat", "cholesterol", "sodium", "carbs", "fiber", "sugars", "protein"];
 const SECTIONS = /^(CURATED BOWLS|CURATED PITAS|BASES|MAINS|KIDS MEAL|TOPPINGS|DIPS \+ SPREADS|DRESSINGS|SIDES|DRINKS)\*?$/;
-export async function rows() {
-  const { buf } = await bytes(URL), dir = dirname(fileURLToPath(import.meta.resolve("pdfjs-dist/package.json")));
+export async function rows(url = URL) {
+  const { buf } = await bytes(url), dir = dirname(fileURLToPath(import.meta.resolve("pdfjs-dist/package.json")));
   const { getDocument } = await import(resolve(dir, "legacy/build/pdf.mjs"));
   const doc = await getDocument({ data: new Uint8Array(buf), standardFontDataUrl: resolve(dir, "standard_fonts") + "/", verbosity: 0 }).promise;
   const out = [];
