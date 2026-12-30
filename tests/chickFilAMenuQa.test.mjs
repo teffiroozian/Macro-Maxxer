@@ -339,9 +339,12 @@ test("a cheese choice keeps its SKU and exact nutrition through cart/edit resolu
     ...payload,
   };
   assert.equal(getCartItemVariantId(cartItem), selectedVariant.id);
-  assert.deepEqual(resolveCartItemMainItem(cartItem), {
+  const resolved = resolveCartItemMainItem(cartItem);
+  // The cart shows the approved menu photo, on the website and in the app.
+  assert.match(resolved.image, /^\/restaurants\/chickfila\/imported\/[0-9a-f]{64}\.webp$/);
+  assert.deepEqual(resolved, {
     name: item.name,
-    image: selectedVariant.image ?? item.image,
+    image: resolved.image,
     imagePresentation: item.imagePresentation,
     variantLabel: "No Cheese",
     nutrition,

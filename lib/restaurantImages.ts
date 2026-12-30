@@ -1,4 +1,3 @@
-import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantMenu } from "@/types/menu";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
@@ -44,25 +43,18 @@ function expandRuntimeIndex(index: RuntimeIndex): RestaurantImageRef[] {
   return out;
 }
 
-// The iOS build and its live development server use the approved library.
-// Web builds use the image-preview manifest when asked, else the released one.
+// The iOS app and the website show the same approved photos, from the slim index
+// (ios-runtime.json, built by `npm run images:index`), not the 10 MB review record.
+// A development preview flag swaps in the review manifest instead.
 export function getRestaurantImageAssets(): RestaurantImageRef[] {
-  // A require behind the spelled-out flag (not IS_CAPACITOR_BUILD), so the bundler drops
-  // this index from the website, which never uses it. The app ships the slim index
-  // (ios-runtime.json, built by `npm run images:index`), not the 10 MB review record.
-  if (process.env.NEXT_PUBLIC_CAPACITOR_BUILD === "1") {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    return iosAssets ??= expandRuntimeIndex(require("@/data/restaurant-images/ios-runtime.json") as RuntimeIndex);
-  }
   // A require, not an import, so builds without the preview flag leave the
   // review manifest out of the bundle.
   if (process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_RESTAURANT_IMAGE_PREVIEW === "1") {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     return (require("@/data/restaurant-images/review.json") as RestaurantImageManifest).assets;
   }
-  // The website shows only images released to it (In-N-Out Design A).
   // eslint-disable-next-line @typescript-eslint/no-require-imports
-  return (require("@/data/restaurant-images/published.json") as RestaurantImageManifest).assets;
+  return iosAssets ??= expandRuntimeIndex(require("@/data/restaurant-images/ios-runtime.json") as RuntimeIndex);
 }
 
 // Lookups by restaurant, role and id, built once per asset list (10,000+ photos).
@@ -117,7 +109,6 @@ export function withRestaurantImages(menu: RestaurantMenu, restaurant: string, a
 }
 
 export function refreshApprovedNativeCartImage(item: CartItem): CartItem {
-  if (!IS_CAPACITOR_BUILD) return item;
   const variantId = item.selection.type === "standard"
     ? item.selection.variantId ?? item.variantId : undefined;
   const asset = variantId
