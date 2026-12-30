@@ -39,7 +39,7 @@ export type ReadyMadeGroup = (typeof READY_MADE_GROUPS)[number];
 export const isReadyMadeGroup = (value: string | null): value is ReadyMadeGroup => READY_MADE_GROUPS.includes(value as ReadyMadeGroup);
 
 export type ChipotleBuildContext = { entree: BuildEntree; kidsMeal: ChipotleKidsMealId; count: ChipotleTacoCount };
-export type ChipotlePlan = { context: ChipotleBuildContext; plan: OrderingPlan; items: Map<string, MenuItem>; config?: ChipotleBuilderConfig };
+export type ChipotlePlan = { context: ChipotleBuildContext; plan: OrderingPlan; items: Map<string, MenuItem>; sameAs: Map<string, string>; config?: ChipotleBuilderConfig };
 
 const SPLIT = new Set(["proteins", "rice", "beans"]);
 const PORTIONED = new Set(["rice", "beans", "toppings"]);
@@ -181,7 +181,14 @@ export function buildChipotlePlan(context: ChipotleBuildContext, ingredients: In
 
   // A single protein can be doubled (two full servings), as before.
   const plan: OrderingPlan = withDoublePortions({ id: chipotlePlanId(context), label: config?.entreeOptions?.[entree]?.label, baseNutrition: sum(base), groups });
-  return { context, plan, items, config };
+  // Ready-made meals name some parts by another base's id (a single taco's chicken, a burrito's guacamole).
+  // Those are the same part here, whose numbers this plan already sizes for the base.
+  const sameAs = new Map(ingredients.flatMap((part) => {
+    if (!part.id || items.has(part.id)) return [];
+    const twin = list.find((item) => item.name === part.name && categoryOf(item) === categoryOf(part));
+    return twin ? [[part.id, twin.id!] as const] : [];
+  }));
+  return { context, plan, items, sameAs, config };
 }
 
 // The protein named in a build's title, as before: "Chicken Bowl", "Veggie Tacos".
@@ -247,8 +254,10 @@ export function chipotleConfiguration(chipotlePlan: ChipotlePlan, quantities: Sa
 }
 
 // Chipotle's saved build format -> engine selection, for editing an order or a ready-made preset.
-export function chipotleQuantities(chipotlePlan: ChipotlePlan, configuration: ChipotleBuildConfiguration): SavedOrdering["quantities"] {
-  const { plan, items, config } = chipotlePlan;
+export function chipotleQuantities(chipotlePlan: ChipotlePlan, saved: ChipotleBuildConfiguration): SavedOrdering["quantities"] {
+  const { plan, items, sameAs, config } = chipotlePlan;
+  const here = <T,>(byId: Record<string, T> = {}) => Object.fromEntries(Object.entries(byId).map(([id, value]) => [sameAs.get(id) ?? id, value]));
+  const configuration = { ...saved, selectedIngredientItems: here(saved.selectedIngredientItems), splitPortionModeById: here(saved.splitPortionModeById) };
   const chosen = Object.entries(configuration.selectedIngredientItems ?? {}).filter(([, entry]) => entry.quantity > 0);
   const chosenIds = new Set(chosen.map(([id]) => id));
   const quantities: SavedOrdering["quantities"] = {};

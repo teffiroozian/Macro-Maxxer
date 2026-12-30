@@ -98,6 +98,7 @@ export function evaluateOrdering(plan: OrderingPlan, quantities: SavedOrdering["
   }
 
   const groups = walk(plan.groups, parentPath, 1);
+  if (plan.carriesRounding) for (const key of CORE) if (nutrition[key]! < 0) nutrition[key] = 0;
   if (CORE.some((key) => !Number.isFinite(nutrition[key]) || nutrition[key]! < 0)) {
     errors.push("This selection has incomplete or inconsistent nutrition.");
   }

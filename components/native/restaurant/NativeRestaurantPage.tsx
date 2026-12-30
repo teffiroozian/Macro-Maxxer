@@ -27,6 +27,7 @@ import {
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import { cardPortion, portionFactor, scaleNutrition } from "@/lib/pizzaPortions";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
@@ -202,7 +203,7 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   };
   const inCart = (row: MenuItem) => {
     const { item, variant } = source(row);
-    return getMatchingItem({ restaurantId: id, itemId: item.id ?? item.name, variantId: variant?.id });
+    return getMatchingItem({ restaurantId: id, itemId: item.id ?? item.name, variantId: variant?.id, portion: cardPortion(variant) });
   };
   const openItem = (row: MenuItem) => {
     const { item, variant } = source(row);
@@ -225,11 +226,13 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
       return;
     }
     const { item, variant } = source(row);
+    // Pizza cards show a slice, so + adds a slice.
+    const portion = cardPortion(variant);
     const added: CartItem = {
       id: crypto.randomUUID(),
       restaurantId: id,
       itemId: item.id ?? item.name,
-      ...buildStandardCartItemPayload({ item, selectedVariant: variant, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, variant) }),
+      ...buildStandardCartItemPayload({ item, selectedVariant: variant, quantity: 1, portion, nutritionPerItem: scaleNutrition(resolveMenuItemVariantNutrition(item, variant), portionFactor(portion)) }),
     };
     requestAddItem(added, confirmAdded);
   };

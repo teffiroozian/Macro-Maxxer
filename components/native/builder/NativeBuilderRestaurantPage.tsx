@@ -10,6 +10,7 @@ import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantData } from "@/types/restaurant";
 import NativeOrderingBuilder from "./NativeOrderingBuilder";
+import { resolveReadyMadeBuild } from "@/lib/restaurantImports/readyMadeBuilds";
 import { orderingIngredientItems } from "@/lib/ordering/ingredientMenu";
 import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
@@ -37,12 +38,21 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
   const menuItems = useMemo(() => items.filter((item) => !builderIds.has(item.id ?? "")), [items, builderIds]);
   const ingredientItems = useMemo(() => orderingIngredientItems(id, builders), [id, builders]);
   const building = builders.find((item) => item.id === params.get("build"));
+  // ?preset=<item> opens a ready-made bowl or pita in the builder with its parts picked;
+  // ?edit=<order item> opens one already in the order, and saves back to it.
+  const { items: cartItems, updateItem, dismissLastAddedPreview } = useCart();
+  const editParam = params.get("edit");
+  const editing = editParam ? cartItems.find((entry) => entry.id === editParam && entry.restaurantId === id) : undefined;
+  const readyId = editing?.itemId ?? params.get("preset");
+  const readyMade = useMemo(() => {
+    const ready = building && readyId ? items.find((entry) => entry.id === readyId) : undefined;
+    return ready ? resolveReadyMadeBuild(id, ready, items) : undefined;
+  }, [building, readyId, items, id]);
   // Leaving a build lands at the top, unless the page is being put back where it was.
   const buildingId = building?.id;
   useLayoutEffect(() => { if (!buildingId && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [buildingId]);
 
   const { requestAddItems } = useCartAddConfirmation();
-  const { dismissLastAddedPreview } = useCart();
   const finishBuild = useFinishBuild(Boolean(building));
 
   const builderOptions = restaurantData.builderConfig?.entreeOptions;
@@ -65,6 +75,21 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
     finishBuild();
   });
 
+  if (building && readyMade) {
+    const saved = editing?.selection.type === "standard" ? editing.selection.ordering : undefined;
+    return (
+      <NativeOrderingBuilder key={`${readyMade.item.id}|${editParam ?? ""}`} restaurantId={id} item={readyMade.item} logo={logo} onBack={back}
+        initialQuantities={saved?.planId === readyMade.item.orderingPlan!.id ? saved.quantities : readyMade.quantities}
+        submitLabel={editing ? "Update" : undefined} initialQuantity={editing?.quantity}
+        onAdd={editing
+          ? (built) => {
+              const { id: _id, restaurantId: _restaurant, ...changes } = built;
+              updateItem(editing.id, changes);
+              back();
+            }
+          : addBuild} />
+    );
+  }
   if (building) {
     return <NativeOrderingBuilder key={building.id} restaurantId={id} item={building} logo={logo} onBack={back} onAdd={addBuild} />;
   }

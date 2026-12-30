@@ -1,4 +1,4 @@
-import type { CartCustomization, CartSelectionOption, StandardCartSelection } from "@/types/cart";
+import type { CartCustomization, CartSelectionOption, CartSlicePortion, StandardCartSelection } from "@/types/cart";
 import type { ItemVariant, MenuItem, ResolvedAddonGroups } from "@/types/menu";
 import type { CoreMacros, Nutrition } from "@/types/nutrition";
 import type { ResolvedPanelIngredient } from "@/lib/itemDetails/types";
@@ -315,6 +315,7 @@ export function buildStandardCartItemPayload({
   nutritionPerItem,
   customizations,
   optionSelections,
+  portion,
 }: {
   item: MenuItem;
   selectedVariant?: ItemVariant;
@@ -322,6 +323,8 @@ export function buildStandardCartItemPayload({
   nutritionPerItem: Nutrition;
   customizations?: CartCustomization[];
   optionSelections?: CartSelectionOption[];
+  // Slices of a pizza; nutritionPerItem is already that share of it.
+  portion?: CartSlicePortion;
 }) {
   return {
     name: item.name,
@@ -337,7 +340,7 @@ export function buildStandardCartItemPayload({
       totalFat: nutritionPerItem.totalFat ?? 0,
     },
     nutritionPerItem,
-    selection: { type: "standard" as const, variantId: selectedVariant?.id, optionSelections } satisfies StandardCartSelection,
+    selection: { type: "standard" as const, variantId: selectedVariant?.id, optionSelections, ...(portion ? { portion } : {}) } satisfies StandardCartSelection,
   };
 }
 

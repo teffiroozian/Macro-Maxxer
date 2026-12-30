@@ -42,6 +42,18 @@ export function sliceCaption(variant: Pick<ItemVariant, "label" | "slices"> | un
   return [sizePart(variant?.label), cal, slicesLabel(of)].filter(Boolean).join(" · ");
 }
 
+// What a menu card's + adds: the card shows one slice, so + adds one slice (a pizza that isn't cut adds whole).
+export const cardPortion = (variant?: Pick<ItemVariant, "slices"> | null) => partialPortion(1, sliceCountOf(variant));
+
+// Opening a line of slices from the order: 3 × "1 of 8 slices" opens as 3 slices. More than one
+// pizza's worth can't be shown as slices of one pizza, so that line keeps its slices and its count.
+export function openedPortion(item: Pick<CartItem, "selection" | "quantity">): { slices?: number; times: number } {
+  const portion = cartItemPortion(item);
+  if (!portion) return { times: 1 };
+  const total = portion.slices * item.quantity;
+  return total <= portion.of ? { slices: total, times: 1 } : { slices: portion.slices, times: item.quantity };
+}
+
 export type EstimateState = { estimated: boolean; note?: string };
 
 // Whether the total on screen is our estimate, and why.

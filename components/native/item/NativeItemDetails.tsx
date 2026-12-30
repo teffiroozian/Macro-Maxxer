@@ -77,7 +77,7 @@ export type NativeItemDetailsProps = {
   quantity: number;
   onQuantityChange: (next: number) => void;
   // A pizza cut into slices: how many of them (picked = of is the whole pizza).
-  slices?: { of: number; picked: number; onPick: (slices: number) => void };
+  slices?: { of: number; picked: number; times?: number; onPick: (slices: number) => void };
   estimate?: EstimateState;
   isEditing: boolean;
   combo: NativeItemComboState;
@@ -357,7 +357,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     });
   }
   const slices = p.slices;
-  const partial = slices && slices.picked < slices.of ? { slices: slices.picked, of: slices.of } : undefined;
+  const partial = slices && slices.picked < slices.of ? { slices: slices.picked, of: slices.of, times: slices.times ?? 1 } : undefined;
   if (slices) {
     sections.push({
       key: "portion", title: "How much?",
