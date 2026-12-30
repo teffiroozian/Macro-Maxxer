@@ -62,7 +62,9 @@ const nextConfig: NextConfig = {
     '/restaurant/*/opengraph-image': ['./public/fonts/**/*', './public/logo.svg'],
   },
   images: {
-    unoptimized: isNativeTarget,
+    // Menu photos are already 768 px WebP, so they're served as-is: Vercel's
+    // resizer bills per new image size and saves almost nothing here.
+    unoptimized: true,
     remotePatterns: [
       // Official Chick-fil-A ordering-menu CDN — the generated Chick-fil-A
       // dataset (data/restaurants/chick-fil-a/generated/restaurant.json) points every

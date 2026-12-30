@@ -33,11 +33,12 @@ test("generated fries images are the source of truth for all runtime sizes", asy
   const source = generated.items.find((item) => item.id === "mcd-item-200066");
   const runtime = restaurant.items.find((item) => item.id === source.id);
   assert.equal(source.image, reviewed["200066"].imageUrl);
-  assert.equal(runtime.image, source.image);
+  // Runtime shows the approved photo; the generated file keeps the restaurant's own.
+  assert.match(runtime.image, /^\/restaurants\/mcdonalds\/imported\/[0-9a-f]{64}\.webp$/);
   assert.equal(source.variants.length, 4);
   for (const variant of source.variants) {
     assert.equal(variant.image, reviewed[variant.id.replace("mcd-item-", "")].imageUrl);
-    assert.equal(runtime.variants.find((candidate) => candidate.id === variant.id).image, variant.image);
+    assert.match(runtime.variants.find((candidate) => candidate.id === variant.id).image, /^\/restaurants\/mcdonalds\/imported\/[0-9a-f]{64}\.webp$/);
     assert.ok(variant.image.startsWith("https://s7d1.scene7.com/is/image/mcdonalds/"));
   }
 });
@@ -52,7 +53,7 @@ test("20/40-piece nugget variants are data-owned shareables and excluded from Ma
     assert.deepEqual(sourceVariant.categories, ["shareables"]);
     assert.deepEqual(runtimeVariant.categories, ["shareables"]);
     assert.deepEqual(runtimeVariant.nutrition, sourceVariant.nutrition);
-    assert.equal(runtimeVariant.image, sourceVariant.image);
+    assert.match(runtimeVariant.image, /^\/restaurants\/mcdonalds\/imported\/[0-9a-f]{64}\.webp$/);
     assert.equal(runtimeVariant.label, sourceVariant.label);
   }
   const shareables = filterMenuItems({ ...common, filters: selectCategoryPreset({}, presets.shareables) });

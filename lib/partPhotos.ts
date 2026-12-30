@@ -1,7 +1,7 @@
-// Sauces, drinks, syrups, jams and other small add-ons show the restaurant's AI photo
-// when one exists: the add-on's own photo, or a menu item of the same name ("Ketchup"
-// on a burger uses the Ketchup packet's photo). Everything else, and these parts
-// without a photo yet, use the shared drawn icons.
+// Parts show the restaurant's AI photo when one exists: the part's own ingredient photo,
+// or for sauces, drinks, syrups and other small add-ons a menu item of the same name
+// ("Ketchup" on a burger uses the Ketchup packet's photo). Parts without a photo yet
+// use the shared drawn icons.
 import { ingredientIcon, matchFoodIcon, normalizeFoodName } from "@/lib/foodIcons";
 import { getRestaurantImageAssets } from "@/lib/restaurantImages";
 
@@ -19,11 +19,10 @@ export function isPhotoPart(name: string): boolean {
   return !!icon && PHOTO_FAMILIES.test(icon.replace("/icons/food/", "").replace(".svg", ""));
 }
 
-const byRestaurant = new Map<string, Map<string, string>>();
+const byRestaurant = new Map<string, { ingredient: Map<string, string>; product: Map<string, string> }>();
 function photosByName(restaurantId: string) {
-  let map = byRestaurant.get(restaurantId);
-  if (map) return map;
-  // A part's own ingredient photo wins over a menu item of the same name.
+  let maps = byRestaurant.get(restaurantId);
+  if (maps) return maps;
   const byRole = (role: "ingredient" | "product") => {
     const paths = new Map<string, Set<string>>();
     for (const a of getRestaurantImageAssets()) {
@@ -33,17 +32,21 @@ function photosByName(restaurantId: string) {
       paths.get(key)!.add(a.path);
     }
     // A name with two different photos is ambiguous: leave it to the icon.
-    return [...paths].filter(([, set]) => set.size === 1).map(([key, set]) => [key, [...set][0]] as const);
+    return new Map([...paths].filter(([, set]) => set.size === 1).map(([key, set]) => [key, [...set][0]] as const));
   };
-  map = new Map([...byRole("product"), ...byRole("ingredient")]);
-  byRestaurant.set(restaurantId, map);
-  return map;
+  maps = { ingredient: byRole("ingredient"), product: byRole("product") };
+  byRestaurant.set(restaurantId, maps);
+  return maps;
 }
 
-// An ingredient-style part (row, tile, meal adjustment).
+// An ingredient-style part (row, tile, meal adjustment): the part's own ingredient photo
+// first (meats, cheeses, veggies, breads, sauces), then for sauces and drinks a menu item
+// of the same name, else the drawn icon.
 export function partImage(name: string, restaurantId?: string): string {
-  if (restaurantId && isPhotoPart(name)) {
-    const photo = photosByName(restaurantId).get(nameKey(name));
+  if (restaurantId) {
+    const maps = photosByName(restaurantId);
+    const key = nameKey(name);
+    const photo = maps.ingredient.get(key) ?? (isPhotoPart(name) ? maps.product.get(key) : undefined);
     if (photo) return photo;
   }
   return ingredientIcon(name);

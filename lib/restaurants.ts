@@ -7,7 +7,6 @@ import type { MenuItem, RestaurantMenu } from "@/types/menu";
 import type { RestaurantData, RestaurantIndexEntry } from "@/types/restaurant";
 import { getImportedRestaurantEntries, loadImportedMenu } from "@/lib/restaurantImports/catalog";
 import { withRestaurantExperience } from "@/lib/restaurantExperience";
-import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { withRestaurantImages } from "@/lib/restaurantImages";
 
 // gives restaurant data the RestaurantIndexEntry shape
@@ -22,31 +21,23 @@ const runtimeMenuLoaders: Record<string, () => Promise<RestaurantMenu>> = {
   chickfila: async () => {
     const { CHICKFILA_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/chickfila/generatedRuntimeAdapter");
-    return IS_CAPACITOR_BUILD
-      ? withRestaurantImages(CHICKFILA_GENERATED_RUNTIME_MENU, "chickfila")
-      : CHICKFILA_GENERATED_RUNTIME_MENU;
+    return withRestaurantImages(CHICKFILA_GENERATED_RUNTIME_MENU, "chickfila");
   },
   chipotle: async () => {
     const { CHIPOTLE_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/chipotle/generatedRuntimeAdapter");
-    return IS_CAPACITOR_BUILD
-      ? withRestaurantImages(CHIPOTLE_GENERATED_RUNTIME_MENU, "chipotle")
-      : CHIPOTLE_GENERATED_RUNTIME_MENU;
+    return withRestaurantImages(CHIPOTLE_GENERATED_RUNTIME_MENU, "chipotle");
   },
   mcdonalds: async () => {
     const { MCDONALDS_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/mcdonalds/generatedRuntimeAdapter");
-    return IS_CAPACITOR_BUILD
-      ? withRestaurantImages(MCDONALDS_GENERATED_RUNTIME_MENU, "mcdonalds")
-      : MCDONALDS_GENERATED_RUNTIME_MENU;
+    return withRestaurantImages(MCDONALDS_GENERATED_RUNTIME_MENU, "mcdonalds");
   },
   panda: async () => (await import("@/data/restaurants/panda.json")).default as RestaurantMenu,
   starbucks: async () => {
     const { STARBUCKS_GENERATED_RUNTIME_MENU } =
       await import("@/lib/restaurantBuilders/starbucks/generatedRuntimeAdapter");
-    return IS_CAPACITOR_BUILD
-      ? withRestaurantImages(STARBUCKS_GENERATED_RUNTIME_MENU, "starbucks")
-      : STARBUCKS_GENERATED_RUNTIME_MENU;
+    return withRestaurantImages(STARBUCKS_GENERATED_RUNTIME_MENU, "starbucks");
   },
 };
 

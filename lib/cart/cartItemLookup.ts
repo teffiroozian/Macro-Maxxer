@@ -2,7 +2,6 @@
 // lib/restaurants.ts for the matching getRestaurantData switch) rather than
 // the old hand-authored data/restaurants/chickfila.json, which stays in
 // place temporarily as a fallback/reference until runtime QA is complete.
-import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import { withRestaurantImages } from "@/lib/restaurantImages";
 import { getLoadedImportedMenu } from "@/lib/restaurantImports/catalog";
 import chickfilaMenu from "@/data/restaurants/chick-fil-a/generated/restaurant.json";
@@ -51,7 +50,7 @@ export function getCartRestaurantMenu(restaurantId: string): RestaurantMenu | nu
 // the order brought back the restaurant's own web photo. Built once per restaurant, on first use.
 const approvedMenus = new Map<string, RestaurantMenu>();
 function withApprovedImages(restaurantId: string, menu?: RestaurantMenu): RestaurantMenu | undefined {
-  if (!menu || !IS_CAPACITOR_BUILD) return menu;
+  if (!menu) return menu;
   let approved = approvedMenus.get(restaurantId);
   if (!approved) approvedMenus.set(restaurantId, approved = withRestaurantImages(menu, restaurantId));
   return approved;

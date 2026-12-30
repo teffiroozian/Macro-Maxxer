@@ -1,4 +1,3 @@
-import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 import type { CartItem } from "@/types/cart";
 import type { RestaurantMenu } from "@/types/menu";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
@@ -28,32 +27,58 @@ export type RestaurantImageAsset = {
 );
 export type RestaurantImageManifest = { version: 1; assets: RestaurantImageAsset[] };
 
-// The iOS build and its live development server use the approved library.
-// Web builds use the image-preview manifest when asked, else the released one.
-export function getRestaurantImageAssets(): RestaurantImageAsset[] {
-  // A require behind the spelled-out flag (not IS_CAPACITOR_BUILD), so the
-  // bundler drops this 1.3 MB manifest from the website, which never uses it.
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  if (process.env.NEXT_PUBLIC_CAPACITOR_BUILD === "1") return (require("@/data/restaurant-images/ios-approved.json") as RestaurantImageManifest).assets;
+// What the app needs to show a photo. The full review record stays in ios-approved.json.
+export type RestaurantImageRef = Pick<RestaurantImageAsset, "restaurant" | "role" | "targetId" | "targetName" | "path">;
+type RuntimeIndex = { version: 1; roles: ImageRole[]; restaurants: Record<string, [number, string, string, string][]> };
+
+let iosAssets: RestaurantImageRef[] | undefined;
+function expandRuntimeIndex(index: RuntimeIndex): RestaurantImageRef[] {
+  const out: RestaurantImageRef[] = [];
+  for (const [restaurant, rows] of Object.entries(index.restaurants)) {
+    for (const [role, targetId, targetName, ref] of rows) {
+      out.push({ restaurant, role: index.roles[role], targetId, targetName,
+        path: ref.startsWith("/") ? ref : `/restaurants/${restaurant}/imported/${ref}.webp` });
+    }
+  }
+  return out;
+}
+
+// The iOS app and the website show the same approved photos, from the slim index
+// (ios-runtime.json, built by `npm run images:index`), not the 10 MB review record.
+// A development preview flag swaps in the review manifest instead.
+export function getRestaurantImageAssets(): RestaurantImageRef[] {
   // A require, not an import, so builds without the preview flag leave the
   // review manifest out of the bundle.
   if (process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_RESTAURANT_IMAGE_PREVIEW === "1") {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     return (require("@/data/restaurant-images/review.json") as RestaurantImageManifest).assets;
   }
-  // The website shows only images released to it (In-N-Out Design A).
   // eslint-disable-next-line @typescript-eslint/no-require-imports
-  return (require("@/data/restaurant-images/published.json") as RestaurantImageManifest).assets;
+  return iosAssets ??= expandRuntimeIndex(require("@/data/restaurant-images/ios-runtime.json") as RuntimeIndex);
+}
+
+// Lookups by restaurant, role and id, built once per asset list (10,000+ photos).
+const lookups = new WeakMap<RestaurantImageRef[], Map<string, RestaurantImageRef | null>>();
+function lookupFor(assets: RestaurantImageRef[]) {
+  let map = lookups.get(assets);
+  if (!map) {
+    map = new Map();
+    for (const asset of assets) {
+      const key = `${asset.restaurant}\u0000${asset.role}\u0000${asset.targetId}`;
+      // Ambiguity must never depend on order in a JSON file: two photos for one target = none.
+      map.set(key, map.has(key) ? null : asset);
+    }
+    lookups.set(assets, map);
+  }
+  return map;
 }
 
 export function findRestaurantImage(restaurant: string, role: ImageRole, targetId: string,
-  assets = getRestaurantImageAssets()) {
-  const matches = assets.filter(asset => asset.restaurant === restaurant && asset.role === role && asset.targetId === targetId);
-  // Ambiguity must never depend on order in a JSON file.
-  return matches.length === 1 ? matches[0] : undefined;
+  assets: RestaurantImageRef[] = getRestaurantImageAssets()) {
+  return lookupFor(assets).get(`${restaurant}\u0000${role}\u0000${targetId}`) ?? undefined;
 }
 
-export function withRestaurantLogo<T extends RestaurantIndexEntry>(entry: T, assets = getRestaurantImageAssets()): T {
+export function withRestaurantLogo<T extends RestaurantIndexEntry>(entry: T, assets: RestaurantImageRef[] = getRestaurantImageAssets()): T {
   const asset = findRestaurantImage(entry.id, "logo", entry.id, assets);
   return asset ? { ...entry, logo: asset.path } : entry;
 }
@@ -61,7 +86,7 @@ export function withRestaurantLogo<T extends RestaurantIndexEntry>(entry: T, ass
 const isRemoteImage = (src?: string) => typeof src === "string" && /^https?:\/\//.test(src);
 
 // An image-only overlay: never reconstruct menus or touch ordering/nutrition.
-export function withRestaurantImages(menu: RestaurantMenu, restaurant: string, assets = getRestaurantImageAssets()): RestaurantMenu {
+export function withRestaurantImages(menu: RestaurantMenu, restaurant: string, assets: RestaurantImageRef[] = getRestaurantImageAssets()): RestaurantMenu {
   const image = (role: ImageRole, id: string, original?: string) => findRestaurantImage(restaurant, role, id, assets)?.path ?? original;
   if (!assets.some(asset => asset.restaurant === restaurant)) return menu;
   return { ...menu,
@@ -84,7 +109,6 @@ export function withRestaurantImages(menu: RestaurantMenu, restaurant: string, a
 }
 
 export function refreshApprovedNativeCartImage(item: CartItem): CartItem {
-  if (!IS_CAPACITOR_BUILD) return item;
   const variantId = item.selection.type === "standard"
     ? item.selection.variantId ?? item.variantId : undefined;
   const asset = variantId
@@ -93,6 +117,6 @@ export function refreshApprovedNativeCartImage(item: CartItem): CartItem {
   return asset && asset.path !== item.image ? { ...item, image: asset.path } : item;
 }
 
-export function getRestaurantImageCredit(src?: string, assets = getRestaurantImageAssets()) {
+export function getRestaurantImageCredit(src?: string, assets: RestaurantImageRef[] = getRestaurantImageAssets()) {
   return assets.find(asset => asset.path === src);
 }
