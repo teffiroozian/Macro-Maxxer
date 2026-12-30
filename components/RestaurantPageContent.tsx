@@ -1,4 +1,5 @@
 import RestaurantView from "@/components/RestaurantView";
+import { RouteQueryBoundary } from "@/components/RouteQuery";
 import RestaurantIdentityHeader from "@/components/restaurant-view/RestaurantIdentityHeader";
 import RecentRestaurantTracker from "@/components/RecentRestaurantTracker";
 import ScrollToTopOnMount from "@/components/ScrollToTopOnMount";
@@ -12,8 +13,11 @@ import { getCanonicalMenuItemCount } from "@/lib/restaurantMenuCount";
 
 export default function RestaurantPageContent({
   restaurantData,
+  prebuilt = false,
 }: {
   restaurantData: RestaurantData;
+  /** True on the page that is built ahead of time, where no query string exists yet. */
+  prebuilt?: boolean;
 }) {
   const addons = resolveAddonMenuItems(restaurantData.addonGroups, restaurantData.items);
 
@@ -66,18 +70,20 @@ export default function RestaurantPageContent({
         />
 
         <main className="native-nav-page mx-auto w-full max-w-6xl px-3 pb-12 sm:px-4 lg:px-6">
-          <RestaurantView
-            menuSizeSelector={restaurantData.menuSizeSelector}
-            restaurantId={restaurantData.id}
-            restaurantName={restaurantData.name}
-            restaurantLogo={restaurantData.logo}
-            hasBuildYourOwn={restaurantData.hasBuildYourOwn}
-            items={restaurantData.items}
-            ingredients={restaurantData.ingredients}
-            addons={addons}
-            customizationRules={restaurantData.customizationRules}
-            builderConfig={restaurantData.builderConfig}
-          />
+          <RouteQueryBoundary prebuilt={prebuilt}>
+            <RestaurantView
+              menuSizeSelector={restaurantData.menuSizeSelector}
+              restaurantId={restaurantData.id}
+              restaurantName={restaurantData.name}
+              restaurantLogo={restaurantData.logo}
+              hasBuildYourOwn={restaurantData.hasBuildYourOwn}
+              items={restaurantData.items}
+              ingredients={restaurantData.ingredients}
+              addons={addons}
+              customizationRules={restaurantData.customizationRules}
+              builderConfig={restaurantData.builderConfig}
+            />
+          </RouteQueryBoundary>
           {restaurantData.nutritionSourceAttribution ? (
             <p className="mx-auto mt-12 max-w-3xl border-t border-black/5 pt-5 text-center text-xs leading-5 text-slate-500 sm:mt-14">
               {restaurantData.nutritionSourceAttribution}
