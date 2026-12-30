@@ -3,7 +3,8 @@
 import type { CardDisplayMode } from "@/lib/menuItemCard/rankingMacroDisplay";
 
 import { useEffect, useEffectEvent, useId, useMemo, useRef, useState } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useRouteQuery } from "@/components/RouteQuery";
 import { ChevronDown } from "lucide-react";
 import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, RestaurantCustomizationRules } from "@/types/menu";
 import ItemDetailsPanel, { resolvePanelIngredients } from "./ItemDetailsPanel";
@@ -264,7 +265,7 @@ export default function MenuItemCard({
   const [open, setOpen] = useState(false);
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const searchParams = useRouteQuery();
   const { openPreview } = useGlobalItemPreview();
   const id = useId();
   const shouldOpenModalOnCardClick = mode !== "cart" && Boolean(itemHref) && showDetailsButton;

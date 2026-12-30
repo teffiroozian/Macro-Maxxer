@@ -1,35 +1,20 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import RestaurantPageContent from "@/components/RestaurantPageContent";
 import RestaurantPageSkeleton from "@/components/restaurant-view/RestaurantPageSkeleton";
 import { getRestaurantData } from "@/lib/restaurants";
 import { getStaticRestaurantParams } from "@/lib/staticRouteParams";
-import { IS_CAPACITOR_BUILD } from "@/lib/buildTarget";
 
 type RestaurantPageProps = {
   params: Promise<{ id: string }>;
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
 };
 
+// Every restaurant page is built once at deploy and served as a file. Don't read
+// searchParams here: it makes the server rebuild the whole menu (up to 11 MB of
+// HTML) on every visit. Sorted and filtered URLs share this page, and the
+// layout's canonical link points search engines at the plain one.
 export function generateStaticParams() {
   return getStaticRestaurantParams();
-}
-
-export async function generateMetadata({
-  searchParams,
-}: RestaurantPageProps): Promise<Metadata> {
-  if (IS_CAPACITOR_BUILD) return {};
-
-  const query = await searchParams;
-  if (Object.keys(query).length === 0) return {};
-
-  return {
-    robots: {
-      index: false,
-      follow: true,
-    },
-  };
 }
 
 // recieves id from the url
@@ -49,7 +34,7 @@ export default async function RestaurantPage({
 
   return (
     <Suspense fallback={<RestaurantPageSkeleton />}>
-      <RestaurantPageContent restaurantData={restaurantData} />
+      <RestaurantPageContent restaurantData={restaurantData} prebuilt />
     </Suspense>
   );
 }

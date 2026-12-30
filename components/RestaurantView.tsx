@@ -2,7 +2,8 @@
 
 import type { MenuSizeSelectorCapability } from "@/types/restaurant";
 import { useEffect, useMemo, useState } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useRouteQuery } from "@/components/RouteQuery";
 import type {
   IngredientItem,
   MenuItem,
@@ -42,7 +43,7 @@ function StandardRestaurantView({
 }) {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const searchParams = useRouteQuery();
   const ingredientMenuItems = useMemo<MenuItem[]>(
     () =>
       ingredients

@@ -13,7 +13,8 @@ import {
   useRef,
   useState,
 } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useRouteQuery } from "@/components/RouteQuery";
 import Image from "@/components/ui/AppImage";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import { getRestaurantImagePresentation } from "@/lib/restaurantPresentation";
@@ -300,7 +301,7 @@ export default function ChipotleRestaurantBuilderView({
 
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const searchParams = useRouteQuery();
   const editOrigin = searchParams.get("editOrigin");
   const isEditingFromCart = editOrigin === "cart";
   const { items: cartItems, updateItem } = useCart();
