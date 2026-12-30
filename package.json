@@ -11,6 +11,8 @@
     "build": "next build",
     "build:capacitor": "NODE_OPTIONS=--max-old-space-size=4096 node scripts/build-capacitor.mjs",
     "ios:install": "node scripts/ios-install.mjs",
+    "images:index": "node scripts/restaurant-images/build-runtime-index.mjs",
+    "images:todo": "NODE_ENV=production NEXT_PUBLIC_CAPACITOR_BUILD=1 tsx --tsconfig tsconfig.json scripts/restaurant-images/photos-to-make.mts",
     "ios:live": "node scripts/ios-install.mjs --live",
     "ios:install:staged": "NEXT_PUBLIC_IMPORT_ACCEPTANCE_PREVIEW=staged node scripts/ios-install.mjs",
     "ios:sync-staged": "node scripts/sync-staged-imports.mjs",
