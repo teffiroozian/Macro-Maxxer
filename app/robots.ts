@@ -7,7 +7,10 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: "/",
+      // Item pages are built on each request, there are thousands of them, and
+      // they are already noindex. Share images stay open for link previews.
+      allow: ["/", "/restaurant/*/opengraph-image"],
+      disallow: ["/restaurant/*/", "/api/"],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };
