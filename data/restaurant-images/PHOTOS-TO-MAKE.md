@@ -1,4 +1,4 @@
-# Macro Maxxer: photos to make (13)
+# Macro Maxxer: photos to make (0)
 
 Generated 2026-12-30 by `npm run images:todo` from the app's own menu data. Don't edit by hand; it is rewritten after every menu update and every photo batch.
 
@@ -11,39 +11,14 @@ Generated 2026-12-30 by `npm run images:todo` from the app's own menu data. Don'
 - A line with [also covers: ...] is ONE photo.
 - Then tell Claude the batch name. Claude checks it, adds it to the app and rewrites this file.
 
-## Menu items (10)
+## Menu items (0)
 
-Items on the menu with no photo yet (usually new or seasonal items).
+Nothing to make.
 
-### cava (4)
+## Sauces, drinks and add-ons (0)
 
-- Harissa Chicken Power Bowl
-- Spicy Lamb + Sweet Potato
-- Glazed Salmon + Rice
-- Garlic Ranch Pita Chips
+Nothing to make.
 
-### panda-express (6)
+## Ingredients (0)
 
-- Peach Lychee Flavored Refresher
-- Pomegranate Pineapple Flavored Lemonade
-- Watermelon Mango Flavored Refresher
-- Strawberry Dragonfruit Refresher
-- Teriyaki Chicken Rangoon Nachos
-- BBQ Brisket Rangoon Nachos
-
-## Sauces, drinks and add-ons (1)
-
-Shown on item pages; one photo per sauce or drink.
-
-### cava (1)
-
-- Urfa Tahini Caesar
-
-## Ingredients (2)
-
-Shown on ingredient rows and in builders.
-
-### cava (2)
-
-- Roasted White Sweet Potatoes
-- Pita Crisps
+Nothing to make.
