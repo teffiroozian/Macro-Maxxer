@@ -255,6 +255,54 @@
           "items": 80
         }
       ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-29T17:35:07.376Z",
+      "restaurants": [
+        {
+          "id": "cava",
+          "reviewSha256": "4bcb0b43c7864bbb44a6aca9301a39ffc06e028c97b987881bf827b6f2046655",
+          "menuSha256": "c50d3c44115007482f367854e400804aae81dadccd64744ea2d2db76c7bceae3",
+          "items": 53
+        },
+        {
+          "id": "panda-express",
+          "reviewSha256": "6c9ceb452216e0c07461a545a4b4baafcdaf5dea674eff25f82d413ae8f1934c",
+          "menuSha256": "96d70408912a2fab1e48b9f5d912faadd05a7cfd1bfea2e5016d9ca10e55a1cd",
+          "items": 82
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-29T18:05:46.668Z",
+      "restaurants": [
+        {
+          "id": "panda-express",
+          "reviewSha256": "145d8bba2029d0a5565676c75ca27b1b6590fd514930bd17e242f833ef90cbe4",
+          "menuSha256": "1bdb28221b302a58ca870e24ba2a0dcdc948ae713b9abc3c4b207c04e5fd7305",
+          "items": 86
+        }
+      ]
+    },
+    {
+      "action": "publish",
+      "at": "2026-12-29T18:24:16.253Z",
+      "restaurants": [
+        {
+          "id": "cava",
+          "reviewSha256": "d9e418d2f3fe67d7bfe4e84f9679a1f7388b0045745de0e499b5bd21a4219326",
+          "menuSha256": "f1326f97d890a9bcee043d6570f2d0455e09a4bf16efbd766101c99c6706f7dc",
+          "items": 52
+        },
+        {
+          "id": "panda-express",
+          "reviewSha256": "f208e5caa86db8672940a4cd839fd00c5aa40f372fff057cf2c12d174b63b0fd",
+          "menuSha256": "9afc433ad864005f4a3abb18d8b88fc7803e2ed6ecb50b9f03801c1a06de5219",
+          "items": 86
+        }
+      ]
     }
   ]
 }

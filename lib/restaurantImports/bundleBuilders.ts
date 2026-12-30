@@ -47,10 +47,17 @@ const label = (name: string) => name.replace(/\s*\((half|entrée)\)$/i, "");
 
 function partOption(item: MenuItem, id: string): OrderingOption | undefined {
   if (!complete(item.nutrition)) return undefined;
+  // An entrée with estimated numbers (Panda's Brisket and Salmon) makes the build an estimate too.
+  const variant = item.variants?.find((entry) => entry.id === item.defaultVariantId);
+  const from = item.source?.generated?.nutrition;
   return {
     id, label: label(item.name), max: 1, role: "ingredient", itemId: item.id,
     effect: { kind: "add", nutrition: item.nutrition },
     ...(item.image && item.image !== "/logo.svg" ? { image: item.image } : {}),
+    ...(variant?.nutritionEstimated ? { provenance: {
+      method: "qualified_value_estimate" as const, estimated: true, explanation: variant.estimateNote ?? "",
+      ordering: { sourceId: item.id, url: String(from?.url ?? ""), method: String(from?.method ?? ""), retrievedAt: String(from?.retrievedAt ?? ""), locator: item.name },
+    } } : {}),
   };
 }
 
@@ -101,7 +108,7 @@ function makeBuilder(spec: Spec, builder: BundleBuilder, byId: Map<string, MenuI
     importClassification: { capabilities: ["builder"], availability: { kind: "permanent" }, nutrition: "calculated" },
     nutrition: bundle.nutrition,
     defaultOrder: -1,
-    orderingPlan: { id: `${builder.id}:plan`, label: "Build your own", required: true, baseNutrition: zero, groups },
+    orderingPlan: { id: `${builder.id}:plan`, label: "Build your own", required: true, baseNutrition: zero, groups, startsAsMeal: true },
   };
 }
 

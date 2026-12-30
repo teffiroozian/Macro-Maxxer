@@ -2,7 +2,11 @@
 import { BackButton } from "@/components/native/kit/Surface";
 import Tabs from "@/components/native/kit/Tabs";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Bean, Check, ChevronDown, ChevronUp, Drumstick, LeafyGreen, Lock, Plus, SquarePlus, Sprout, UtensilsCrossed, X, type LucideIcon } from "lucide-react";
+import { Bean, Check, ChevronDown, ChevronRight, Drumstick, LeafyGreen, Lock, SquarePlus, Sprout, Trash2, UtensilsCrossed, type LucideIcon } from "lucide-react";
+import ReviewLabel from "@/components/native/kit/ReviewLabel";
+import { useSwipeToDelete } from "@/hooks/useSwipeToDelete";
+import { useLongPress } from "@/hooks/useLongPress";
+import PartFacts from "@/components/native/nutrition/PartFacts";
 import { CutleryIcon } from "@/components/icons/SearchScopeIcons";
 import { MAX_ORDER_QUANTITY } from "@/components/native/item/NativeOrderIsland";
 import { scaleMacros } from "@/components/native/item/nativeItemModel";
@@ -11,6 +15,8 @@ import NutritionBreakdown from "@/components/native/nutrition/NutritionBreakdown
 import NativeProteinScorePill from "@/components/native/restaurant/NativeProteinScorePill";
 import { kitButtonClass } from "@/components/native/kit/Button";
 import { islandAboveTabs, islandCard } from "@/components/native/kit/Island";
+import PortionMenu, { type PortionChoice } from "@/components/native/kit/PortionMenu";
+import { PickMark } from "@/components/native/kit/Stepper";
 import MenuMacros from "@/components/native/restaurant/menu/MenuMacros";
 import NativeRestaurantLogo from "@/components/native/restaurants/NativeRestaurantLogo";
 import { card, pressable } from "@/components/native/saved/savedStyles";
@@ -21,7 +27,7 @@ import { CORE_NUTRITION_KEYS, getProteinPer100Calories, scaleCoverageTotals, sum
 import { findRestaurantImage } from "@/lib/restaurantImages";
 import { buildOrderingCartPayload } from "@/lib/ordering/cart";
 import { evaluateOrdering, type ActiveOrderingGroup } from "@/lib/ordering/evaluate";
-import { builderSelectionChanges, getBuilderPortionId, getBuilderPortionOptions, presentOrderingGroups, splitDoubleChanges, withDoublePortions, type BuilderOrderingGroup, type BuilderOrderingOption } from "@/lib/ordering/builderInteractions";
+import { builderSelectionChanges, getBuilderPortionId, getBuilderPortionOptions, presentOrderingGroups, softLimits, splitDoubleChanges, withDoublePortions, type BuilderOrderingGroup, type BuilderOrderingOption } from "@/lib/ordering/builderInteractions";
 import { getOrderingIncludedIngredients } from "@/lib/ordering/builderPresentation";
 import { isBuilderPresentationGroup } from "@/lib/ordering/presentation";
 import type { CartItem } from "@/types/cart";
@@ -63,7 +69,7 @@ type Props = {
   item: MenuItem;
   logo: string;
   onBack: () => void;
-  onAdd: (item: CartItem, added: () => void) => void;
+  onAdd: (item: CartItem) => void;
   title?: string;
   islandTitle?: string;
   variants?: BuilderVariants;
@@ -82,7 +88,7 @@ type Props = {
 // come from the shared ordering engine; restaurants only supply data and
 // verified rules.
 export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack, onAdd, title, islandTitle, variants, initialQuantities, adaptQuantities, buildCartItem, submitLabel, initialQuantity }: Props) {
-  const plan = useMemo(() => withDoublePortions(item.orderingPlan!), [item.orderingPlan]);
+  const plan = useMemo(() => softLimits(withDoublePortions(item.orderingPlan!)), [item.orderingPlan]);
   const [state, setState] = useState<{ planId: string; quantities: SavedOrdering["quantities"] }>(() => ({ planId: plan.id, quantities: initialQuantities ?? {} }));
   let quantities = state.quantities;
   if (state.planId !== plan.id) {
@@ -184,12 +190,12 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
     if (buildCartItem) {
       const built = buildCartItem(result.quantities, quantity);
       if (!built) return false;
-      onAdd(built, () => setQuantities({}));
+      onAdd(built);
       return true;
     }
     const payload = buildOrderingCartPayload(item, plan, result.quantities, quantity);
     if (!payload) return false;
-    onAdd({ ...payload, id: crypto.randomUUID(), restaurantId } as CartItem, () => setQuantities({}));
+    onAdd({ ...payload, id: crypto.randomUUID(), restaurantId } as CartItem);
     return true;
   };
 
@@ -264,7 +270,7 @@ export default function NativeOrderingBuilder({ restaurantId, item, logo, onBack
         </div>
       </main>
 
-      <OrderingIsland key={state.planId} title={islandTitle ?? `Your ${(title ?? item.name).toLowerCase()}`} rows={selectedRows} nutrition={nutrition} complete={Boolean(result.nutrition)} onAdd={add}
+      <OrderingIsland key={state.planId} title={islandTitle ?? islandName(title ?? item.name)} rows={selectedRows} nutrition={nutrition} complete={Boolean(result.nutrition)} onAdd={add}
         submitLabel={submitLabel} initialQuantity={initialQuantity} onRemove={(path) => change(builderSelectionChanges(groups, path, false))} onChange={change} />
       {confirmClear ? <ClearConfirm onCancel={() => setConfirmClear(false)} onClear={() => { setQuantities({}); setConfirmClear(false); setShowMissing(false); }} /> : null}
     </>
@@ -306,8 +312,8 @@ function collectSelected(groups: BuilderOrderingGroup[], restaurantId: string): 
         const effect = chosen?.option.effect ?? entry.option.effect;
         const panel = effect.kind === "none" ? standardNutrition(entry.option) : effect.nutrition;
         if (panel) {
-          // Half and double portions show their share of the macros, matching the total below.
-          const amount = split && !chosen ? entry.quantity : 1;
+          // Half, double and 2× portions show their share of the macros, matching the total below.
+          const amount = chosen ? 1 : entry.quantity;
           const nutrition = amount !== 1 ? scaleMacros(panel, amount) as Nutrition : panel;
           const fixed = (entry.option.min ?? 0) > 0 || (entry.option.effect.kind === "included" && group.group.min > 0 && group.group.max === 1 && !split);
           rows.push({ path: entry.path, label: entry.option.label, portion: fixed && !portion ? "Included" : portion, nutrition, image: optionImage(restaurantId, entry.option), fixed, choices: choices && choices.length > 1 ? choices : undefined });
@@ -338,7 +344,7 @@ function GroupSection({ active, restaurantId, onChange, level = 2 }: { active: B
   const total = options.reduce((sum, entry) => sum + entry.quantity, 0);
   const reached = splitSelection ? options.filter((entry) => entry.quantity > 0).length >= 2 : !swap && group.max !== null && total >= group.max;
   // Required groups need no "Required · Choose one" line; split and limits do.
-  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 1 && group.min === group.max ? `Pick ${group.min}` : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : group.max !== null ? `Up to ${group.max}` : undefined;
+  const hint = splitSelection ? (group.min > 0 ? "Pick 1 or 2" : "Up to 2") : group.min > 1 && group.min === group.max ? `Pick ${group.min}` : group.min > 0 ? undefined : group.max === 1 ? "Pick 1" : (group.storeLimit ?? group.max) !== null ? `Up to ${group.storeLimit ?? group.max}` : undefined;
   const headingId = `order-${active.path.replace(/[^a-z0-9]+/gi, "-")}`;
   const select = (entry: BuilderOrderingOption, on: boolean) => {
     // A required radio keeps its pick when tapped again.
@@ -377,17 +383,39 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
   const on = entry.quantity > 0;
   const locked = (entry.option.min ?? 0) > 0;
   const unavailable = entry.option.max === 0 || blocked;
-  const nutrition = standardNutrition(entry.option);
   const image = { path: optionImage(restaurantId, entry.option) };
   const serving = servingOf(entry);
   const portions = serving ? getBuilderPortionOptions(serving.group) : [];
   const chosen = serving?.options.find((option) => option.quantity > 0);
   const portionId = chosen && serving ? getBuilderPortionId(serving.group, chosen.option.id) : undefined;
   const scoops = !serving && !split && (entry.option.max ?? 1) > 1 ? Math.min(entry.option.max ?? 1, 8) : 0;
+  const regular = standardNutrition(entry.option);
+  const times = (amount: number) => regular ? regular.calories * amount : undefined;
+  // The numbers follow the portion on the pill (Half, Light, Extra, 2x), like the review below.
+  const nutrition = !on || !regular ? regular
+    : chosen && chosen.option.effect.kind !== "none" ? chosen.option.effect.nutrition
+    : split || scoops ? scaleMacros(regular, entry.quantity) as Nutrition : regular;
+  const menu: { options: PortionChoice[]; selected?: string; onSelect: (id: string) => void } | null = !on || locked ? null
+    : onDouble ? { options: [{ id: "1", label: "Regular", calories: times(1) }, { id: "2", label: "Double", calories: times(2) }], selected: String(entry.quantity), onSelect: (id) => onDouble(id === "2") }
+    : serving && portions.length > 1 ? {
+      options: portions.map((portion) => ({ id: portion.id, label: portion.label, calories: portion.effect.kind === "none" ? undefined : portion.effect.nutrition.calories })), selected: portionId,
+      onSelect: (id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)]))),
+    }
+    : scoops ? {
+      options: Array.from({ length: scoops }, (_, index) => ({
+        id: String(index + 1), label: counted ? `${index + 1}×` : index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`, calories: times(index + 1),
+        disabled: groupMax !== null && groupTotal - entry.quantity + index + 1 > groupMax,
+      })), selected: String(entry.quantity), onSelect: (id) => onChange({ [entry.path]: Number(id) }),
+    } : null;
+  const half = split && on && entry.quantity === 0.5;
   const ring = on ? "!border-transparent !shadow-[inset_0_0_0_2px_#047857,0_8px_18px_-8px_rgb(4_120_87/0.35)]" : "";
   const calories = nutrition ? roundCalories(nutrition.calories) : undefined;
+  // Press and hold for the ingredient's full label (Tef, 2026-12-16).
+  const [facts, setFacts] = useState(false);
+  const press = useLongPress(nutrition ? () => setFacts(true) : undefined);
   return (
-    <div className={`rounded-3xl ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+    <div {...press} className={`relative select-none rounded-3xl [-webkit-touch-callout:none] ${card} ${ring} ${unavailable ? "opacity-[0.72] saturate-[0.6]" : ""}`}>
+      {facts ? <PartFacts parts={[{ key: entry.path, name: entry.option.label, image: image.path, nutrition }]} onClose={() => setFacts(false)} /> : null}
       <button
         type="button"
         role={single ? "radio" : undefined}
@@ -396,40 +424,24 @@ function OptionRow({ entry, restaurantId, single, split, blocked, groupMax, grou
         aria-disabled={locked || unavailable || undefined}
         aria-label={`${entry.option.label}${calories !== undefined ? `, ${calories} calories` : ""}${locked ? ", included" : ""}${unavailable ? ", limit reached" : ""}`}
         onClick={() => { if (!locked && !unavailable) onToggle(!on); }}
-        className={`flex w-full items-center gap-3 rounded-3xl py-2 pl-2 pr-3 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
+        className={`flex w-full items-center gap-3 rounded-3xl py-[7px] pl-2 pr-2.5 text-left focus-ring ${locked ? "cursor-default" : `cursor-pointer ${pressable}`}`}
       >
-        <RestaurantItemImage src={image?.path} alt="" containerClassName="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100" fallback={<CutleryIcon className="size-6 text-slate-400" />} />
+        <RestaurantItemImage src={image.path} alt="" containerClassName="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
         <span className="block min-w-0 flex-1">
-          <span className="flex items-center gap-1.5">
-            <span className="block font-heading text-[15px] font-bold leading-5 tracking-[-0.02em]">{entry.option.label}</span>
-            {split && on && entry.quantity === 0.5 ? <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300">Half</span> : null}
-          </span>
-          {nutrition ? <MenuMacros nutrition={nutrition} size="s" roomy className="mt-1.5" /> : null}
+          <span className="block font-heading text-[13px] font-bold leading-4 tracking-[-0.02em]">{entry.option.label}</span>
+          {nutrition ? <MenuMacros nutrition={nutrition} size="row" left className="mt-[3px]" /> : null}
         </span>
         {locked ? (
           <span className="flex h-7 shrink-0 items-center gap-1 rounded-full bg-slate-100 px-2.5 text-xs font-bold text-slate-600 dark:bg-surface-hover dark:text-slate-300"><Lock size={11} strokeWidth={2.8} aria-hidden="true" />Included</span>
-        ) : on ? (
-          <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-strong text-white"><Check size={15} strokeWidth={3.2} /></span>
         ) : (
-          <span aria-hidden="true" className={`flex size-7 shrink-0 items-center justify-center rounded-full ${single ? "border-2 border-slate-300" : "bg-accent-soft text-accent-strong"}`}>{single ? null : <Plus size={16} strokeWidth={3} />}</span>
+          // The + keeps its place under the pill, so a picked card never re-wraps or grows.
+          <span className={menu || half ? "invisible" : ""}><PickMark on={on} single={single} /></span>
         )}
       </button>
-      {onDouble ? (
-        <Segmented label={`${entry.option.label} portion`} options={[{ id: "1", label: "Regular" }, { id: "2", label: "Double" }]} selected={String(entry.quantity)}
-          onSelect={(id) => onDouble(id === "2")} />
-      ) : null}
-      {split && on && entry.quantity === 0.5 ? <p className="-mt-0.5 px-4 pb-2.5 text-xs font-semibold text-slate-500 dark:text-slate-400">Half portion each when you pick two</p> : null}
-      {on && serving && portions.length > 1 ? (
-        <Segmented label={`${entry.option.label} portion`} options={portions.map((portion) => ({ id: portion.id, label: portion.label }))} selected={portionId}
-          onSelect={(id) => onChange(Object.fromEntries(serving.options.map((option) => [option.path, Number(option.option.id === id)])))} />
-      ) : null}
-      {on && scoops ? (
-        <Segmented label={`${entry.option.label} amount`} selected={String(entry.quantity)}
-          options={Array.from({ length: scoops }, (_, index) => ({
-            id: String(index + 1), label: counted ? `${index + 1}×` : index === 0 ? "Regular" : index === 1 ? "Extra" : `${index + 1}×`,
-            disabled: groupMax !== null && groupTotal - entry.quantity + index + 1 > groupMax,
-          }))}
-          onSelect={(id) => onChange({ [entry.path]: Number(id) })} />
+      {menu ? (
+        <span className="absolute bottom-2 right-2"><PortionMenu label={`${entry.option.label} portion`} {...menu} /></span>
+      ) : half ? (
+        <span className="pointer-events-none absolute bottom-2 right-2 flex h-7 items-center rounded-full bg-slate-100 px-3 text-xs font-semibold text-slate-700 dark:bg-surface-hover dark:text-slate-200">Half</span>
       ) : null}
     </div>
   );
@@ -476,6 +488,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [expanded]);
+  const [facts, setFacts] = useState(false);
   const submit = () => { if (onAdd(quantity)) { setQuantity(1); setOpen(false); } else setOpen(false); };
   return (
     <>
@@ -493,9 +506,7 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
             {expanded ? title : empty ? `${title} · Pick your ingredients` : `${title} · ${rows.length} ${rows.length === 1 ? "item" : "items"}`}
           </span>
           {empty ? null : (
-            <span className="flex shrink-0 items-center gap-[3px] text-sm font-extrabold text-accent-strong">
-              {expanded ? "Hide" : "Review"}{expanded ? <ChevronDown size={16} strokeWidth={2.8} aria-hidden="true" /> : <ChevronUp size={16} strokeWidth={2.8} aria-hidden="true" />}
-            </span>
+            <ReviewLabel open={expanded} />
           )}
         </button>
         {/* The review grows open and folds shut (rows 0fr <-> 1fr animate the real height). */}
@@ -505,43 +516,19 @@ function OrderingIsland({ title, rows, nutrition, complete, onAdd, onRemove, onC
               <div className="overflow-y-auto overscroll-contain px-2" style={{ maxHeight: "max(180px, calc(var(--app-viewport-height) - var(--safe-area-top) - var(--native-nav-bottom) - 400px))" }}>
                 {score !== undefined ? <div className="mb-1.5"><NativeProteinScorePill score={score} /></div> : null}
                 <ul aria-label="In your build">
-                  {rows.map((row) => (
-                    <li key={row.path} className="border-t border-surface-well py-2.5 first:border-t-0">
-                      <div className="flex gap-2.5">
-                        <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100" fallback={<CutleryIcon className="size-4 text-slate-400" />} />
-                        <span className="block min-w-0 flex-1">
-                          {/* Name, portion and remove share the top line, so every row's macros get the same width. */}
-                          <span className="flex h-7 items-center gap-2">
-                            <span className="min-w-0 flex-1 truncate text-[14.5px] font-bold">{row.label}</span>
-                            {row.portion ? row.choices ? (
-                              <button type="button" aria-expanded={editing === row.path} aria-label={`${row.label} portion, ${row.portion}. Change`} onClick={() => setEditing(editing === row.path ? null : row.path)}
-                                className="flex h-7 shrink-0 cursor-pointer items-center gap-[3px] rounded-full bg-slate-100 pl-2.5 pr-2 text-[12.5px] font-extrabold text-slate-700 focus-ring dark:bg-surface-hover dark:text-slate-200">
-                                {row.portion}<ChevronDown size={11} strokeWidth={3} className={editing === row.path ? "rotate-180" : ""} aria-hidden="true" />
-                              </button>
-                            ) : <span className={`flex h-7 shrink-0 items-center rounded-full bg-slate-100 px-2.5 text-[12.5px] font-extrabold dark:bg-surface-hover ${row.fixed ? "text-slate-500 dark:text-slate-400" : "text-slate-700 dark:text-slate-200"}`}>{row.portion}</span> : null}
-                            {row.fixed ? <span aria-hidden="true" className="w-7 shrink-0" /> : (
-                              <button type="button" onClick={() => onRemove(row.path)} aria-label={`Remove ${row.label}`} className="-mr-1 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 active:bg-slate-100 focus-ring dark:active:bg-surface-hover"><X size={15} strokeWidth={2.6} aria-hidden="true" /></button>
-                            )}
-                          </span>
-                          {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="s" roomy className="mt-1" /> : null}
-                        </span>
-                      </div>
-                      {editing === row.path && row.choices ? (
-                        <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
-                          onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); setEditing(null); } }}
-                          options={row.choices.map((choice) => ({ value: choice.label, label: choice.label }))} />
-                      ) : null}
-                    </li>
-                  ))}
+                  {rows.map((row) => <BuildRow key={row.path} row={row} editing={editing === row.path} onEdit={() => setEditing(editing === row.path ? null : row.path)} onDone={() => setEditing(null)} onChange={onChange} onRemove={onRemove} />)}
                 </ul>
+                <button type="button" onClick={() => setFacts(true)} className="mx-auto flex h-10 cursor-pointer items-center gap-0.5 text-[13.5px] font-bold text-accent-strong active:opacity-70 focus-ring">
+                  Full label &amp; macro breakdown<ChevronRight size={15} strokeWidth={2.6} aria-hidden="true" />
+                </button>
               </div>
             </div>
           </div>
         )}
+        {facts ? <PartFacts parts={rows.map((row) => ({ key: row.path, name: row.portion ? `${row.label} (${row.portion})` : row.label, image: row.image, nutrition: row.nutrition }))} onClose={() => setFacts(false)} /> : null}
         <div className="mx-2 h-px bg-surface-well dark:bg-app-background" />
         {empty ? null : <NutritionBreakdown result={islandCoverage} tableFirst className="px-1" />}
         <MacroTotalRow result={islandCoverage} />
-        {quantity > 1 ? <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">Total for {quantity}</p> : null}
         <div className="flex gap-1.5">
           <div className="flex h-[52px] items-center rounded-[26px] bg-slate-100 dark:bg-surface-hover">
             <button type="button" onClick={() => setQuantity(quantity - 1)} disabled={quantity <= 1} aria-label="Decrease quantity" className="flex h-[52px] w-11 cursor-pointer items-center justify-center disabled:opacity-30 focus-ring">
@@ -601,4 +588,60 @@ function navBottom(nav: HTMLElement | null) {
   if (!nav) return 0;
   const top = parseFloat(getComputedStyle(nav).top);
   return (Number.isFinite(top) ? top : nav.getBoundingClientRect().top) + nav.offsetHeight;
+}
+
+// One line of the build review. Swipe left to delete, like the Order bar's rows (Tef, 2026-12-16);
+// parts that come with the item (fixed) don't move. A tap on the row opens its portions; the grey tag
+// only shows when the portion isn't Regular (Tef's pick D1, 2026-12-23).
+function BuildRow({ row, editing, onEdit, onDone, onChange, onRemove }: {
+  row: SelectedRow; editing: boolean; onEdit: () => void; onDone: () => void;
+  onChange: (changes: SavedOrdering["quantities"]) => void;
+  onRemove: (path: string) => void;
+}) {
+  const { open, remove, cardRef, actionRef, cardProps } = useSwipeToDelete(() => onRemove(row.path));
+  const tag = row.portion && row.portion !== "Regular" ? row.portion : null;
+  const line = (
+    <>
+      <RestaurantItemImage src={row.image} alt="" containerClassName="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-slate-100" fallback={<CutleryIcon className="size-5 text-slate-400" />} />
+      <span className="flex min-w-0 flex-1 flex-col gap-1">
+        <span className="flex items-center gap-[7px]">
+          <span className="min-w-0 truncate font-heading text-xs font-bold leading-[15px] tracking-[-0.02em]">{row.label}</span>
+          {tag ? <span className="shrink-0 whitespace-nowrap rounded-full bg-slate-100 px-[7px] py-px text-[11px] font-semibold leading-4 text-slate-600 dark:bg-surface-hover dark:text-slate-300">{tag}</span> : null}
+        </span>
+        {row.nutrition ? <MenuMacros nutrition={row.nutrition} size="xs" left /> : null}
+      </span>
+    </>
+  );
+  return (
+    <li className="relative border-t border-surface-well first:border-t-0">
+      {row.fixed ? null : (
+        <button ref={actionRef} type="button" onClick={remove} aria-hidden={!open} tabIndex={open ? 0 : -1} style={{ width: 24, opacity: 0 }}
+          className="absolute inset-y-1.5 right-0 flex cursor-pointer flex-col items-center justify-center overflow-hidden rounded-2xl bg-error pl-6 text-[12px] font-bold text-white focus-ring">
+          <span className="flex flex-col items-center gap-0.5"><Trash2 size={17} strokeWidth={2.3} aria-hidden="true" />Delete</span>
+        </button>
+      )}
+      <div ref={cardRef as React.RefObject<HTMLDivElement>} {...(row.fixed ? {} : cardProps)} className="relative bg-white py-[9px] dark:bg-surface-card">
+        {row.choices ? (
+          <button type="button" aria-expanded={editing} aria-label={`${row.label} portion, ${row.portion ?? "Regular"}. Change`} onClick={onEdit}
+            className="flex w-full cursor-pointer items-center gap-3 rounded-xl text-left focus-ring">
+            {line}
+            <ChevronDown size={15} strokeWidth={2.6} className={`shrink-0 text-slate-400 transition-transform duration-200 motion-reduce:transition-none ${editing ? "rotate-180" : ""}`} aria-hidden="true" />
+          </button>
+        ) : <div className="flex items-center gap-3">{line}</div>}
+                      {editing && row.choices ? (
+                        <Tabs label={`${row.label} portion`} role="choice" size="s" className="mt-2" value={row.choices.find((choice) => choice.on)?.label}
+                          onChange={(picked) => { const choice = row.choices?.find((entry) => entry.label === picked); if (choice) { onChange(choice.changes); onDone(); } }}
+                          options={row.choices.map((choice) => ({ value: choice.label, label: choice.label }))} />
+                      ) : null}
+                      </div>
+                    </li>
+  );
+}
+
+// The island names the build: "Your burrito bowl". Items named only "Create Your Own" (Sweetgreen)
+// would read "Your create your own", so the phrase drops out: "Build Your Own 6-inch" -> "Your 6-inch",
+// nothing left -> "Your build".
+export function islandName(name: string) {
+  const rest = name.replace(/\b(create|build|make|design)[\s-]+(your|ur)[\s-]+own\b/i, "").replace(/\s{2,}/g, " ").replace(/^[\s,:·-]+|[\s,:·-]+$/g, "");
+  return `Your ${(rest || "build").toLowerCase()}`;
 }

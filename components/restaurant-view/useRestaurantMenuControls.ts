@@ -63,10 +63,11 @@ export function useRestaurantMenuControls({
 }) {
     const requestedView = searchParams.get("view");
     const supportsIngredientsView = restaurantId !== "starbucks";
-    // Standard restaurant pages are ranking-first. Builder restaurants keep
-    // their ingredient-first entry point, while explicit ?view=menu and
+    // Restaurant pages are ranking-first. Only Chipotle has a website builder
+    // that starts from ingredients; other restaurants with a builder (CAVA,
+    // Panda, Subway, Sweetgreen) must open on their menu items. Explicit
     // ?view=ingredients URLs remain supported for existing deep links.
-    const defaultView: ViewOption = hasBuildYourOwn && supportsIngredientsView ? "ingredients" : "ranking";
+    const defaultView: ViewOption = hasBuildYourOwn && restaurantId === "chipotle" ? "ingredients" : "ranking";
     const viewMode: ViewOption =
         requestedView === "ingredients" && supportsIngredientsView
             ? "ingredients"

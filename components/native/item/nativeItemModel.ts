@@ -63,6 +63,8 @@ export type CustomizeRow = {
   name: string;
   image?: string;
   macros: Macros;
+  // One portion's full label (press and hold a row).
+  nutrition?: Partial<Nutrition> | null;
   plus?: boolean;
   // On the item by default: listed under the Included tab.
   included?: boolean;
@@ -139,11 +141,11 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
       const unit = toMacros(ingredient.nutrition);
       const image = partImage(ingredient.label, s.restaurantId);
       if (tab.selectionMode === "single") {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: unit, included: ingredient.defaultCount > 0, control: { kind: "radio", selected: count > 0 }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else if (hasEasyPortion(ingredient)) {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: ingredientAmountMacros(ingredient, count > 0 ? count : 1), included: ingredient.defaultCount > 0, control: { kind: "portion", count, options: portionOptions(ingredient) }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       } else {
-        rows.push({ key: ingredient.id, name: ingredient.label, image, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count, min: ingredient.minQuantity }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
+        rows.push({ key: ingredient.id, name: ingredient.label, image, nutrition: ingredient.nutrition, macros: scaleMacros(unit, Math.max(count, 1)), included: ingredient.defaultCount > 0, control: { kind: "stepper", count, max: ingredient.maxQuantity ?? count, min: ingredient.minQuantity }, target: { type: "ingredient", id: ingredient.id, idsInTab } });
       }
     });
     if (rows.length > 0) groups.push({ id: tab.id, title: tab.sectionTitle ?? tab.label, rows, changed });
@@ -168,6 +170,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
           name: addon.name,
           image: addonImage(addon, s.restaurantId),
           macros: scaleMacros(toMacros(addon.nutrition), Math.max(count, 1)),
+          nutrition: addon.nutrition,
           plus: true,
           // The group-wide cap is enforced by the existing increment handler; reflect it here.
           control: { kind: "stepper", count, max: total >= max ? count : max },
@@ -185,6 +188,7 @@ export function buildCustomizeGroups(s: CustomizeState): CustomizeGroup[] {
         name: addon.name,
         image: addonImage(addon, s.restaurantId),
         macros: toMacros(addon.nutrition),
+        nutrition: addon.nutrition,
         plus: true,
         control: { kind: "radio", selected: active === addon.name },
         target: { type: "addon", ref, addon },
@@ -365,3 +369,38 @@ export function extrasLabel(titles: string[]) {
 // A row's macros for one unit, so sorting doesn't reshuffle rows as their counts change.
 export const unitRowMacros = (row: CustomizeRow): Macros =>
   row.control.kind === "stepper" && row.control.count > 1 ? scaleMacros(row.macros, 1 / row.control.count) : row.macros;
+
+// One line of the item island's change list: what differs from the item as it comes.
+export type ItemChangeTag = "Extra" | "Swapped" | "Removed" | "Less";
+export type ItemChange = { key: string; name: string; image?: string; tag: ItemChangeTag; macros: Macros };
+
+// Ingredient changes against each ingredient's default count. A swap in a one-pick tab is one line
+// (the new pick), not a removal plus an addition. Extra and Removed show the difference they make.
+export const ZERO_MACROS: Macros = { calories: 0, protein: 0, carbs: 0, totalFat: 0 };
+
+export function ingredientChanges(tabs: ResolvedIngredientTab[], counts: Record<string, number>, restaurantId?: string): ItemChange[] {
+  const changes: ItemChange[] = [];
+  const seen = new Set<string>();
+  // An ingredient can sit in "Included" and in its own one-pick tab (Buns): judge it by the one-pick tab.
+  const singleTab = new Map<string, ResolvedIngredientTab>();
+  tabs.forEach((tab) => { if (tab.selectionMode === "single") tab.ingredients.forEach((i) => { if (!singleTab.has(i.id)) singleTab.set(i.id, tab); }); });
+  tabs.forEach((own) => own.ingredients.forEach((i) => {
+    if (seen.has(i.id) || i.isReadOnly || i.isNoneOption) return;
+    seen.add(i.id);
+    const tab = singleTab.get(i.id) ?? own;
+    const c = counts[i.id] ?? i.defaultCount;
+    const d = i.defaultCount;
+    if (c === d) return;
+    const amount = (n: number) => (hasEasyPortion(i) ? ingredientAmountMacros(i, n) : scaleMacros(toMacros(i.nutrition), n));
+    const line = (tag: ItemChangeTag, macros: Macros) => changes.push({ key: i.id, name: i.label, image: partImage(i.label, restaurantId), tag, macros });
+    if (tab.selectionMode === "single") {
+      const options = tab.ingredients.filter((o) => !o.isNoneOption);
+      if (c > 0 && d === 0) line(options.some((o) => o.defaultCount > 0) ? "Swapped" : "Extra", amount(c));
+      else if (c === 0 && d > 0 && !options.some((o) => o.id !== i.id && (counts[o.id] ?? o.defaultCount) > 0)) line("Removed", subMacros(ZERO_MACROS, amount(d)));
+      return;
+    }
+    if (c === 0) line("Removed", subMacros(ZERO_MACROS, amount(d)));
+    else line(c > d ? "Extra" : "Less", subMacros(amount(c), amount(d)));
+  }));
+  return changes;
+}

@@ -1,22 +1,22 @@
 "use client";
-import { useRef } from "react";
-import { Check } from "lucide-react";
+import { Bookmark, Check, Share } from "lucide-react";
+import { kitButtonClass } from "@/components/native/kit/Button";
 import SavedMacros from "@/components/native/saved/SavedMacros";
 import SavedPhoto from "@/components/native/saved/SavedPhoto";
 import SavedSheet from "@/components/native/saved/SavedSheet";
-import { card, muted, primaryButton, quietButton, row, soft } from "@/components/native/saved/savedStyles";
+import { card, muted, quietButton, row, soft } from "@/components/native/saved/savedStyles";
 import { formatCartItemName } from "@/lib/cart/displayLabels";
 import type { PastOrder } from "@/lib/native/homeCollections";
 import { customizationLine, formatOrderTime } from "@/lib/native/savedLibrary";
 
-export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { order: PastOrder; onUndo: () => void; onHistory: () => void; onClose: () => void }) {
-  const done = useRef<HTMLButtonElement>(null);
+// After Finish order: Undo and Save (as a meal) side by side, Export underneath (Tef, 2026-12-14).
+export default function OrderReceipt({ order, saved, onUndo, onSave, onExport, onClose }: { order: PastOrder; saved: boolean; onUndo: () => void; onSave: () => void; onExport: () => void; onClose: () => void }) {
   return (
-    <SavedSheet titleId="order-receipt-title" onClose={onClose} initialFocusRef={done}>
+    <SavedSheet titleId="order-receipt-title" onClose={onClose}>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-5">
         <div className="flex flex-col items-center text-center">
-          <span className="flex size-[72px] items-center justify-center rounded-full bg-accent-soft text-accent-strong"><Check size={34} strokeWidth={2.6} aria-hidden="true" /></span>
-          <h2 id="order-receipt-title" className="mt-3.5 font-heading text-xl font-bold leading-[27px] tracking-[-0.02em]">Added to History</h2>
+          <span className="flex size-[72px] items-center justify-center rounded-full bg-accent-strong text-white"><Check size={34} strokeWidth={2.6} aria-hidden="true" /></span>
+          <h2 id="order-receipt-title" className="mt-3.5 font-heading text-xl font-bold leading-[27px] tracking-[-0.02em]">Added to your orders</h2>
           <p className={`mt-1 text-base leading-[22px] ${soft}`}>Today, {formatOrderTime(order.placedAt)}. No food was purchased.</p>
         </div>
         <ul className={`mt-[18px] rounded-3xl px-3.5 py-1 ${card}`}>
@@ -34,11 +34,15 @@ export default function OrderReceipt({ order, onUndo, onHistory, onClose }: { or
         <SavedMacros items={order.items} size="m" className="mt-4 px-1" />
       </div>
       <div className="flex shrink-0 flex-col gap-2.5 border-t border-slate-200 px-5 pb-[max(1.5rem,var(--safe-area-bottom))] pt-3 dark:border-divider">
-        <button ref={done} type="button" onClick={onClose} className={primaryButton}>Done</button>
         <div className="flex gap-2">
           <button type="button" onClick={onUndo} className={quietButton}>Undo</button>
-          <button type="button" onClick={onHistory} className={quietButton}>View in History</button>
+          <button type="button" onClick={onSave} disabled={saved} className={quietButton}>
+            <Bookmark size={17} strokeWidth={2.3} fill={saved ? "currentColor" : "none"} aria-hidden="true" />{saved ? "Saved" : "Save"}
+          </button>
         </div>
+        <button type="button" onClick={onExport} className={kitButtonClass({ kind: "text", block: true })}>
+          <Share size={17} strokeWidth={2.3} aria-hidden="true" />Export
+        </button>
       </div>
     </SavedSheet>
   );

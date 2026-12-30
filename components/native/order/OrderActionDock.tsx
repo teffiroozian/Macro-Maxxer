@@ -19,7 +19,7 @@ export default function OrderActionDock({ saved, onSave, onFinish, editing }: {
             <Button size="l" onClick={editing.onSave} disabled={!editing.canSave}>Save changes</Button>
           </>
         ) : (<>
-        <Button kind="secondary" size="l" onClick={onSave} aria-label={saved ? "Saved to Meals" : "Save meal"} className={`!px-3 ${saved ? "!text-accent-strong" : ""}`}>
+        <Button kind="secondary" size="l" onClick={onSave} aria-label={saved ? "Saved" : "Save meal"} className={`!px-3 ${saved ? "!text-accent-strong" : ""}`}>
           <Bookmark size={18} strokeWidth={2.3} fill={saved ? "currentColor" : "none"} aria-hidden="true" />{saved ? "Saved" : "Save meal"}
         </Button>
         <Button size="l" onClick={onFinish}>Finish order</Button>

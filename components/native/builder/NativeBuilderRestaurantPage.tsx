@@ -1,10 +1,10 @@
 "use client";
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useLayoutEffect, useMemo } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import ChipotleBasePicker, { type BaseCard } from "@/components/native/chipotle/ChipotleBasePicker";
 import NativeRestaurantPage from "@/components/native/restaurant/NativeRestaurantPage";
-import SavedToast, { type SavedNotice } from "@/components/native/saved/SavedToast";
+import { useFinishBuild } from "@/hooks/useFinishBuild";
 import { getOrderingStartingSummary, type StartingSummary } from "@/lib/ordering/presentation";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
@@ -37,14 +37,13 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
   const menuItems = useMemo(() => items.filter((item) => !builderIds.has(item.id ?? "")), [items, builderIds]);
   const ingredientItems = useMemo(() => orderingIngredientItems(id, builders), [id, builders]);
   const building = builders.find((item) => item.id === params.get("build"));
-  // Coming back from a build lands at the top of the restaurant page.
+  // Leaving a build lands at the top, unless the page is being put back where it was.
   const buildingId = building?.id;
-  useLayoutEffect(() => { if (!buildingId) window.scrollTo({ top: 0, behavior: "instant" }); }, [buildingId]);
+  useLayoutEffect(() => { if (!buildingId && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [buildingId]);
 
   const { requestAddItems } = useCartAddConfirmation();
-  const { items: cartItems, addItem, removeItem, dismissLastAddedPreview } = useCart();
-  const [notice, setNotice] = useState<SavedNotice | null>(null);
-  const noticeId = useRef(0);
+  const { dismissLastAddedPreview } = useCart();
+  const finishBuild = useFinishBuild(Boolean(building));
 
   const builderOptions = restaurantData.builderConfig?.entreeOptions;
   const bases = useMemo<BaseCard<string>[]>(() => builders.map((item) => {
@@ -60,28 +59,14 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
     if (window.history.length > 1) slideBack(() => router.back());
     else router.replace(pathname, { scroll: false });
   };
-  const addBuild = (added: CartItem, done: () => void) => {
-    const before = cartItems;
-    requestAddItems([added], ({ replaced }) => {
-      dismissLastAddedPreview();
-      noticeId.current += 1;
-      setNotice({ id: noticeId.current, text: `${added.name} added to order`, undo: () => {
-        removeItem(added.id);
-        if (replaced) before.forEach(addItem);
-        dismissLastAddedPreview();
-      } });
-      done();
-    });
-  };
-  const toast = notice ? <SavedToast notice={notice} onClose={() => setNotice(null)} /> : null;
+  // An added build lands on the restaurant page, where the Order bar shows it.
+  const addBuild = (added: CartItem) => requestAddItems([added], () => {
+    dismissLastAddedPreview();
+    finishBuild();
+  });
 
   if (building) {
-    return (
-      <>
-        <NativeOrderingBuilder key={building.id} restaurantId={id} item={building} logo={logo} onBack={back} onAdd={addBuild} />
-        {toast}
-      </>
-    );
+    return <NativeOrderingBuilder key={building.id} restaurantId={id} item={building} logo={logo} onBack={back} onAdd={addBuild} />;
   }
   return (
     <NativeRestaurantPage

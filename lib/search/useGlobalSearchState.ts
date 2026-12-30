@@ -17,6 +17,7 @@ import { trackSearch, type SearchContext } from "@/lib/analytics";
 import type { SearchScope } from "@/components/global-search/ScopeSwitcher";
 import type { RestaurantIndexEntry } from "@/types/restaurant";
 import type { SearchResult } from "@/types/search";
+import { pushScreen } from "@/lib/native/pageTransition";
 
 // How long a query must sit unchanged before it counts as a settled,
 // trackable search (independent of useMenuItemSearch's own 150ms debounce,
@@ -179,7 +180,7 @@ export function useGlobalSearchState() {
       return;
     }
     close();
-    router.push(`/restaurant/${restaurant.id}`);
+    pushScreen(() => router.push(`/restaurant/${restaurant.id}`));
   };
 
   const { handleSelectMenuItem, handleStartBuild, handleStartEntreeBuild } = useMenuItemSelectionHandlers({
