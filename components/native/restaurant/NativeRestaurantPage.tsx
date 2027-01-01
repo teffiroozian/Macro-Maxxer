@@ -7,6 +7,8 @@ import { flushSync } from "react-dom";
 import { ChevronRight, X } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { clearPendingMenuSearch, peekPendingMenuSearch } from "@/lib/native/pendingMenuSearch";
+import { getPrimaryMenuCategory } from "@/lib/menuSections/memberships";
+import { SHOW_PICKS_AND_EXPLORE } from "@/lib/native/hiddenSections";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
 import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
 import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
@@ -20,7 +22,7 @@ import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
 import type { Filters } from "@/lib/menuSections/filterOptions";
 import { getRankState, isDefaultOrderSort, type SortOption } from "@/lib/menuSections/sortOptions";
 import {
-  applyGoal, bareTitle, clearNutrition, countSizeLabel, rowSizeLabel, splitsCounts, countActive, createRestaurantMenu, defaultView, filterChips, goalLabel, groupRows,
+  applyGoal, bareTitle, clearNutrition, countSizeLabel, rowSizeLabel, splitsCounts, countActive, createRestaurantMenu, defaultView, exploreCategories, featuredPicks, filterChips, goalLabel, groupRows,
   hasCategories, isNarrowed, menuRows, reconcile, rowKey, rowTitle, searchRows, type GoalId, type RestaurantMenuView,
 } from "@/lib/native/restaurantMenu";
 import { copyItems, narrowMeals, narrowOrders } from "@/lib/native/savedLibrary";
@@ -35,13 +37,16 @@ import FullMenuBar from "./menu/FullMenuBar";
 import MenuItemCard from "./menu/MenuItemCard";
 import MenuRefineSheet from "./menu/MenuRefineSheet";
 import { linkButton } from "./menu/MenuSheet";
+import ExploreCategoryPage from "./ExploreCategoryPage";
 import NativeRestaurantCover from "./NativeRestaurantCover";
+import RestaurantFeaturedPicks from "./RestaurantFeaturedPicks";
+import RestaurantCategories from "./RestaurantCategories";
 import RestaurantTabs, { type RestaurantTab, type YoursTab } from "./RestaurantShortcuts";
 import RestaurantTopBar from "./RestaurantTopBar";
 import RestaurantYoursPage, { YoursList } from "./RestaurantYoursPage";
 import { useYoursPageOrder } from "@/hooks/useYoursPage";
 import { useRestaurantScroll } from "./useRestaurantScroll";
-import { slideBack } from "@/lib/native/pageTransition";
+import { slideBack, slideForward } from "@/lib/native/pageTransition";
 
 function formatUpdated(lastUpdated?: string) {
   if (!lastUpdated) return undefined;
@@ -52,12 +57,14 @@ function formatUpdated(lastUpdated?: string) {
 
 // builderSection: Build Your Own entry cards for imported builder restaurants;
 // builder items themselves stay out of the ranked menu.
-export default function NativeRestaurantPage({ restaurantData, builderSection, menuItems, ingredientItems }: {
+export default function NativeRestaurantPage({ restaurantData, builderSection, menuItems, ingredientItems, ownExplore = false }: {
   restaurantData: RestaurantData;
   builderSection?: ReactNode;
   menuItems?: MenuItem[];
   // Build Your Own restaurants: every ingredient, for the full menu's Ingredients view.
   ingredientItems?: MenuItem[];
+  // builderSection brings its own Explore the menu cards (Chipotle).
+  ownExplore?: boolean;
 }) {
   const { id, name, logo, menuSizeSelector } = restaurantData;
   const items = menuItems ?? restaurantData.items;
@@ -65,12 +72,13 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
+  const exploring = SHOW_PICKS_AND_EXPLORE ? params.get("explore") : null;
   const yoursParam = params.get("yours");
   const yours: YoursTab | null = yoursParam === "meals" || yoursParam === "orders" ? yoursParam : null;
   const yoursOrder = useYoursPageOrder();
   const [pageTab, setPageTab] = useState<RestaurantTab>("menu");
-  // Leaving Saved / Recents lands at the top of the restaurant page.
-  useLayoutEffect(() => { if (!yours && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [yours]);
+  // Leaving Saved / Recents or an Explore page lands at the top of the restaurant page.
+  useLayoutEffect(() => { if (!exploring && !yours && !document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" }); }, [exploring, yours]);
   const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = useCart();
@@ -86,6 +94,8 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const ingredientMenu = useMemo(() => (ingredientItems?.length ? createRestaurantMenu(id, ingredientItems) : null), [id, ingredientItems]);
   const menu = showing === "ingredients" && ingredientMenu ? ingredientMenu : productMenu;
   const byId = useMemo(() => new Map(menu.items.map((item) => [item.id ?? item.name, item])), [menu]);
+  const categories = useMemo(() => (SHOW_PICKS_AND_EXPLORE ? exploreCategories(productMenu) : []), [productMenu]);
+  const picks = useMemo(() => (SHOW_PICKS_AND_EXPLORE ? featuredPicks(productMenu) : []), [productMenu]);
   const here = useMemo(() => ({ query: "", restaurantId: id, sort: "newest" as const }), [id]);
   const meals = useMemo(() => narrowMeals(savedMeals, here, []), [savedMeals, here]);
   const orders = useMemo(() => narrowOrders(orderHistory, here, []), [orderHistory, here]);
@@ -242,6 +252,10 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
   const clearSearch = () => { search(""); input.current?.focus({ preventScroll: true }); };
 
 
+  const exploreSections = useMemo(
+    () => categories.map((category) => ({ id: category.id, label: category.label, items: productMenu.items.filter((item) => getPrimaryMenuCategory(item) === category.id) })),
+    [categories, productMenu],
+  );
   // Saved / Recents at this restaurant: a page of its own (Round 8 R1, Tef 2026-12-15).
   if (yours) {
     return (
@@ -250,6 +264,20 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
           inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll}
           onTab={(tab) => router.replace(`${pathname}?yours=${tab}`, { scroll: false })}
           onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }} />
+        <NativeOrderBar restaurantId={id} />
+      </>
+    );
+  }
+
+  if (exploring && exploreSections.some((section) => section.id === exploring)) {
+    return (
+      <>
+        <ExploreCategoryPage
+          restaurantId={id} restaurantName={name} restaurantLogo={logo} sections={exploreSections} current={exploring} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
+          onPick={(category) => router.replace(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false })}
+          onBack={() => { if (window.history.length > 1) slideBack(() => router.back()); else router.replace(pathname, { scroll: false }); }}
+          inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
+        />
         <NativeOrderBar restaurantId={id} />
       </>
     );
@@ -268,7 +296,13 @@ export default function NativeRestaurantPage({ restaurantData, builderSection, m
             <NativeRestaurantCover name={name} logo={logo} color={brandCoverColor(id, restaurantData.coverColor)} updatedLabel={formatUpdated(restaurantData.lastUpdated)} />
             <RestaurantTabs meals={meals} orders={orders} value={pageTab} onChange={setPageTab} />
             {pageTab === "menu" ? (
-              builderSection ? <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">{builderSection}</div> : <div aria-hidden="true" className="h-3.5" />
+              builderSection || SHOW_PICKS_AND_EXPLORE ? (
+                <div className="flex flex-col gap-3.5 pb-3.5 pt-3.5">
+                  {SHOW_PICKS_AND_EXPLORE ? <RestaurantFeaturedPicks picks={picks} onOpen={openItem} inCart={inCart} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)} /> : null}
+                  {builderSection}
+                  {SHOW_PICKS_AND_EXPLORE && !ownExplore ? <RestaurantCategories categories={categories} onPick={(category) => slideForward(() => router.push(`${pathname}?explore=${encodeURIComponent(category)}`, { scroll: false }))} /> : null}
+                </div>
+              ) : <div aria-hidden="true" className="h-3.5" />
             ) : (
               <YoursList name={name} meals={meals} orders={orders} tab={pageTab} inOrder={yoursOrder.inOrder} onAddOne={yoursOrder.addOne} onRemoveOne={yoursOrder.removeOne} onAddAll={addAll} className="min-h-[60vh] pb-40 pt-3.5" />
             )}

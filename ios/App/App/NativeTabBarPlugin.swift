@@ -116,6 +116,9 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
                 return
             }
             swiping = kept
+            // The gesture starts a little after the touch does: count from here, so the page
+            // begins under the finger instead of jumping to catch up with it.
+            pan.setTranslation(.zero, in: host)
             let picture = kept.view
             picture.frame = webView.frame
             picture.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
@@ -145,32 +148,26 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             let x = max(0, pan.translation(in: host).x)
             let v = pan.velocity(in: host).x
             let go = pan.state == .ended && (v > 500 || (x > width * 0.4 && v > -200))
-            let remaining = go ? width - x : x
-            let speed = abs(v) > 1 ? min(0.35, max(0.18, Double(remaining / abs(v)))) : 0.3
-            let animator = UIViewPropertyAnimator(duration: speed, dampingRatio: 1)
+            if go {
+                finishSwipeBack(kept, from: x, velocity: v)
+                return
+            }
+            let animator = swipeAnimator(from: x, to: 0, velocity: v)
             animator.addAnimations { [weak self] in
-                if go {
-                    webView.transform = CGAffineTransform(translationX: width, y: 0)
-                    kept.view.transform = .identity
-                    self?.swipeDim?.alpha = 0
-                } else {
-                    webView.transform = .identity
-                    kept.view.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
-                    self?.swipeDim?.alpha = 0.12
-                }
+                webView.transform = .identity
+                kept.view.transform = CGAffineTransform(translationX: -width * 0.3, y: 0)
+                self?.swipeDim?.alpha = 0.12
             }
             animator.addCompletion { [weak self] _ in
                 guard let self else { return }
                 self.swipeDim?.removeFromSuperview()
                 self.swipeDim = nil
                 webView.layer.shadowOpacity = 0
-                if go { self.finishSwipeBack(kept) } else {
-                    kept.view.removeFromSuperview()
-                    kept.view.transform = .identity
-                    webView.transform = .identity
-                    self.swiping = nil
-                    self.syncGestures()
-                }
+                kept.view.removeFromSuperview()
+                kept.view.transform = .identity
+                webView.transform = .identity
+                self.swiping = nil
+                self.syncGestures()
             }
             animator.startAnimation()
         default:
@@ -178,28 +175,83 @@ public class NativeTabBarPlugin: CAPPlugin, CAPBridgedPlugin {
         }
     }
 
-    // The picture now covers the screen; go back underneath it, then let it fade.
-    private func finishSwipeBack(_ kept: Kept) {
+    // Carries on at the finger's own speed after the release, without a bounce.
+    private func swipeAnimator(from x: CGFloat, to target: CGFloat, velocity: CGFloat) -> UIViewPropertyAnimator {
+        let distance = target - x
+        let relative = abs(distance) > 1 ? min(12, max(0, velocity / distance)) : 0
+        let stiffness: CGFloat = 420
+        let spring = UISpringTimingParameters(mass: 1, stiffness: stiffness, damping: 2 * sqrt(stiffness),
+                                              initialVelocity: CGVector(dx: relative, dy: 0))
+        return UIViewPropertyAnimator(duration: 0, timingParameters: spring)
+    }
+
+    // Let go far enough: a copy of this page carries on off the screen while the web view goes
+    // back at once, hidden under the picture of the previous screen. The picture lifts when the
+    // copy is gone and the page is drawn, so there is no wait after the slide.
+    private func finishSwipeBack(_ kept: Kept, from x: CGFloat, velocity: CGFloat) {
         guard let webView = bridge?.webView, let host = bridge?.viewController?.view else { return }
+        let width = max(1, host.bounds.width)
+        let dim = swipeDim
+        swipeDim = nil
+        let page = webView.snapshotView(afterScreenUpdates: false)
         host.insertSubview(kept.view, aboveSubview: webView)
+        if let dim { host.insertSubview(dim, aboveSubview: kept.view) }
+        if let page {
+            page.frame = host.convert(webView.bounds, from: webView)
+            page.isUserInteractionEnabled = false
+            page.layer.shadowColor = UIColor.black.cgColor
+            page.layer.shadowOpacity = 0.14
+            page.layer.shadowRadius = 12
+            page.layer.shadowOffset = CGSize(width: -4, height: 0)
+            page.layer.shadowPath = UIBezierPath(rect: page.bounds).cgPath
+            host.insertSubview(page, aboveSubview: dim ?? kept.view)
+        }
         if let bar = self.bar { host.bringSubviewToFront(bar) }
+        webView.layer.shadowOpacity = 0
         webView.transform = .identity
         if let index = backStack.lastIndex(where: { $0.view === kept.view }) { backStack.remove(at: index) }
+
+        var slid = false
+        var drawn = false
         var lifted = false
         let lift = { [weak self] in
-            guard !lifted else { return }
+            guard slid, drawn, !lifted else { return }
             lifted = true
-            UIView.animate(withDuration: 0.16, animations: { kept.view.alpha = 0 }) { _ in
+            // The page is back: it takes touches again while the picture fades.
+            kept.view.isUserInteractionEnabled = false
+            UIView.animate(withDuration: 0.12, delay: 0, options: .allowUserInteraction, animations: { kept.view.alpha = 0 }) { _ in
                 kept.view.removeFromSuperview()
                 kept.view.alpha = 1
                 self?.swiping = nil
                 self?.syncGestures()
             }
         }
+        let animator = swipeAnimator(from: x, to: width, velocity: velocity)
+        animator.addAnimations {
+            page?.transform = CGAffineTransform(translationX: width - x, y: 0)
+            kept.view.transform = .identity
+            dim?.alpha = 0
+        }
+        animator.addCompletion { _ in
+            page?.removeFromSuperview()
+            dim?.removeFromSuperview()
+            slid = true
+            lift()
+        }
+        animator.startAnimation()
         let script = "if (window.__mmSwipeBack) { return await window.__mmSwipeBack(); } history.back(); await new Promise(r => setTimeout(r, 350)); return false;"
-        webView.callAsyncJavaScript(script, arguments: [:], in: nil, in: .page) { _ in DispatchQueue.main.async { lift() } }
+        webView.callAsyncJavaScript(script, arguments: [:], in: nil, in: .page) { _ in
+            DispatchQueue.main.async {
+                drawn = true
+                lift()
+            }
+        }
         // Never leave the app on the picture.
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { lift() }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+            slid = true
+            drawn = true
+            lift()
+        }
     }
 
     private func endSlide() {
