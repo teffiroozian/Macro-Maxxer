@@ -99,7 +99,7 @@ export default function NativeBuilderRestaurantPage({ restaurantData }: { restau
       menuItems={menuItems}
       ingredientItems={ingredientItems}
       builderSection={bases.length ? (
-        <ChipotleBasePicker<string, string> bases={bases} readyMade={[]} onBuild={(build) => slideForward(() => router.push(`${pathname}?build=${encodeURIComponent(build)}`, { scroll: false }))} onMenu={() => {}} />
+        <ChipotleBasePicker<string> bases={bases} onBuild={(build) => slideForward(() => router.push(`${pathname}?build=${encodeURIComponent(build)}`, { scroll: false }))} />
       ) : null}
     />
   );

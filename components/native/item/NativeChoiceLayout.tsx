@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import type { ItemImagePresentation, ItemVariant, MenuItem } from "@/types/menu";
 import NativeImageWell from "./NativeImageWell";
-import { subMacros, type Macros } from "./nativeItemModel";
+import { type Macros } from "./nativeItemModel";
 import { CARD_RING, CARD_RING_SELECTED, CheckBadge, Radio, ringTransition } from "./NativeSectionCard";
 
 // One choice set for every restaurant: item options, sides and drinks all use it.
@@ -46,32 +46,19 @@ export function NativeNoneArt({ kind, size = 56 }: { kind: "side" | "drink" | "m
   );
 }
 
-// Quiet "See difference" link with a small switch: shows each option's macros against the current pick.
-export function NativeDiffToggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
-  return (
-    <button type="button" role="switch" aria-checked={on} onClick={onToggle} className="flex h-7 items-center gap-2 text-[12.5px] font-medium text-slate-500 focus-ring dark:text-slate-400">
-      <span className="underline decoration-slate-300 underline-offset-[3px]">See difference</span>
-      <span aria-hidden="true" className={`relative h-[16px] w-[28px] rounded-full transition-colors duration-200 motion-reduce:transition-none ${on ? "bg-accent-strong" : "bg-slate-300"}`}>
-        <span className={`absolute left-[2px] top-[2px] size-3 rounded-full bg-white shadow-sm transition-transform duration-200 motion-reduce:transition-none dark:bg-surface-card ${on ? "translate-x-3" : ""}`} />
-      </span>
-    </button>
-  );
-}
-
 function Art({ entry, className }: { entry: ChoiceEntry; className: string }) {
   if (entry.none) return <span className={`flex items-center justify-center bg-slate-100 dark:bg-surface-hover ${className}`}><NativeNoneArt kind={entry.none} /></span>;
   return <NativeImageWell src={entry.image} presentation={entry.presentation} className={className} />;
 }
 
-export default function NativeChoiceSet({ label, entries, selectedId, onSelect, compare = false, rows = false }: {
-  label: string; entries: ChoiceEntry[]; selectedId?: string; onSelect: (id: string) => void; compare?: boolean;
+export default function NativeChoiceSet({ label, entries, selectedId, onSelect, rows = false }: {
+  label: string; entries: ChoiceEntry[]; selectedId?: string; onSelect: (id: string) => void;
   // Sides and drinks always use rows, so the layout doesn't change with the list's length.
   rows?: boolean;
 }) {
   const [expanded, setExpanded] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
   const selected = entries.find((e) => e.id === selectedId);
-  const deltaFor = (entry: ChoiceEntry) => (!compare ? undefined : !selected || entry.id === selected.id ? null : subMacros(entry.macros, selected.macros));
 
   if (!rows && entries.length <= CARD_LAYOUT_MAX) {
     return (
@@ -85,9 +72,9 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
               <CheckBadge selected={isSelected} size={22} className="right-2 top-2" />
               <span className="line-clamp-2 px-1 font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{entry.label}</span>
               <span className="px-1">
-                {entry.none && !compare
+                {entry.none
                   ? <span className="text-[12px] text-slate-500 dark:text-slate-400">0 cal</span>
-                  : <NativeMacroLine macros={entry.macros} delta={deltaFor(entry)} />}
+                  : <NativeMacroLine macros={entry.macros} />}
               </span>
             </button>
           );
@@ -125,7 +112,7 @@ export default function NativeChoiceSet({ label, entries, selectedId, onSelect, 
               ) : (
                 <span className="flex min-w-0 flex-1 flex-col gap-2">
                   <span className="truncate font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{entry.label}</span>
-                  <NativeMacroLine macros={entry.macros} delta={deltaFor(entry)} align="start" />
+                  <NativeMacroLine macros={entry.macros} align="start" />
                 </span>
               )}
               <Radio selected={isSelected} />

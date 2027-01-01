@@ -2,34 +2,22 @@
 import { useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCartAddConfirmation } from "@/components/CartAddConfirmationContext";
-import { useGlobalItemPreview } from "@/components/GlobalItemPreviewContext";
-import { useMenuItemCartAdapter } from "@/components/menu-item-card/useMenuItemCartAdapter";
-import ExploreCategoryPage from "@/components/native/restaurant/ExploreCategoryPage";
 import { getEntreeBaseSummary } from "@/components/restaurant-view/chipotle/entreeBaseSummary";
-import { chipotlePresentationGroupForCompatibleId } from "@/data/restaurants/chipotle-generated-presentation";
-import { trackAddToCart } from "@/lib/analytics";
-import { getCartItemAddToCartAnalytics } from "@/lib/cart/itemAccessors";
-import { buildStandardCartItemPayload } from "@/lib/cart/standardItemConfiguration";
-import { isStandaloneMenuItem } from "@/lib/menuItemCalculations";
-import { createRestaurantMenu } from "@/lib/native/restaurantMenu";
-import { getDefaultMenuItemNutrition, resolveMenuItemVariantNutrition } from "@/lib/nutrition";
 import type { ChipotleBuildConfiguration, ChipotleBuilderConfig } from "@/lib/restaurantBuilders/chipotle";
 import { fromUniversalChipotleBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/cartAdapter";
 import { buildHighProteinBuildConfiguration } from "@/lib/restaurantBuilders/chipotle/highProtein";
 import { useCart } from "@/stores/cartStore";
 import type { CartItem } from "@/types/cart";
 import type { MenuItem } from "@/types/menu";
-import type { CoreMacros } from "@/types/nutrition";
 import type { RestaurantData } from "@/types/restaurant";
 import NativeRestaurantPage from "@/components/native/restaurant/NativeRestaurantPage";
 import { orderingIngredientItems } from "@/lib/ordering/ingredientMenu";
 import { useFinishBuild } from "@/hooks/useFinishBuild";
-import ChipotleBasePicker, { type BaseCard, type ReadyMadeCard } from "./ChipotleBasePicker";
-import NativeOrderBar from "@/components/native/order/NativeOrderBar";
+import ChipotleBasePicker, { type BaseCard } from "./ChipotleBasePicker";
 import NativeOrderingBuilder, { type BuilderVariants } from "@/components/native/builder/NativeOrderingBuilder";
 import {
   BUILD_ENTREES, buildChipotlePlan, chipotleCartItem, chipotleConfiguration, chipotlePlanContexts, chipotlePlanId, chipotleQuantities,
-  isBuildEntree, isReadyMadeGroup, READY_MADE_GROUPS, type BuildEntree, type ChipotleBuildContext, type ReadyMadeGroup,
+  isBuildEntree, type BuildEntree, type ChipotleBuildContext,
 } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
 import type { ChipotleKidsMealId, ChipotleTacoCount } from "@/lib/restaurantBuilders/chipotle";
 import { slideBack, slideForward } from "@/lib/native/pageTransition";
@@ -46,22 +34,15 @@ function includesText(entree: BuildEntree, description: string) {
   return `Includes ${description.charAt(0).toLowerCase()}${description.slice(1)}`;
 }
 
-const macrosOf = (item: MenuItem): CoreMacros => {
-  const n = getDefaultMenuItemNutrition(item);
-  return { calories: n.calories ?? 0, protein: n.protein ?? 0, carbs: n.carbs ?? 0, totalFat: n.totalFat ?? 0 };
-};
-
-// Chipotle on iOS: pick a base or a ready-made group, then build on one page.
-// ?build=<base> opens the builder and ?menu=<group> a ready-made list, so the
-// system back gesture returns to the bases.
+// Chipotle on iOS: pick a base, then build on one page. ?build=<base> opens the
+// builder, so the system back gesture returns to the bases.
 export default function NativeChipotlePage({ restaurantData }: { restaurantData: RestaurantData }) {
-  const { id, name, logo, items, ingredients, menuSizeSelector } = restaurantData;
+  const { id, logo, items, ingredients } = restaurantData;
   const config = restaurantData.builderConfig as ChipotleBuilderConfig | undefined;
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
   const buildParam = params.get("build");
-  const menuParam = params.get("menu");
   const entree = isBuildEntree(buildParam) && config?.entreeOptions?.[buildParam] ? buildParam : null;
   // ?preset=<item> opens a ready-made item in the builder with its
   // ingredients picked; ?edit=<cart item> does the same for a build already
@@ -83,17 +64,9 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const presetInfo = editing
     ? (editing.itemId !== `${id}-build` ? { itemId: editing.itemId, name: editing.name, image: editing.image } : undefined)
     : presetItem ? { itemId: presetItem.id ?? presetItem.name, name: presetItem.name, image: presetItem.image } : undefined;
-  const group = !entree && isReadyMadeGroup(menuParam) ? menuParam : null;
 
-  const { openPreview } = useGlobalItemPreview();
-  const { requestAddItem, updateQuantity, getMatchingItem } = useMenuItemCartAdapter();
   const { requestAddItems } = useCartAddConfirmation();
   const { dismissLastAddedPreview } = cart;
-  const menu = useMemo(
-    () => createRestaurantMenu(id, items.filter(isStandaloneMenuItem), menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined),
-    [id, items, menuSizeSelector],
-  );
-  const byId = useMemo(() => new Map(menu.items.map((item) => [item.id ?? item.name, item])), [menu]);
   const bases = useMemo<BaseCard[]>(() => BUILD_ENTREES.flatMap((base) => {
     const option = config?.entreeOptions?.[base];
     if (!option) return [];
@@ -102,24 +75,14 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   }), [config, ingredients]);
   // The Full menu's Ingredients view: a bowl's plan holds every ingredient at its regular portion.
   const ingredientItems = useMemo(() => orderingIngredientItems(id, [{ orderingPlan: buildChipotlePlan(chipotlePlanContexts("bowl")[0], ingredients ?? [], config).plan } as MenuItem]), [id, ingredients, config]);
-  const groupItems = useMemo(() => Object.fromEntries(READY_MADE_GROUPS.map((key) => [key, menu.items.filter((item) => item.id && chipotlePresentationGroupForCompatibleId(item.id) === key)])) as Record<ReadyMadeGroup, MenuItem[]>, [menu]);
-  const readyMade = useMemo<ReadyMadeCard[]>(() => READY_MADE_GROUPS.flatMap((key) => {
-    const list = groupItems[key];
-    if (!list.length) return [];
-    const lowest = list.map(macrosOf).reduce((low, next) => (next.calories < low.calories ? next : low));
-    const option = config?.entreeOptions?.[key];
-    return [{ id: key, label: option?.label ?? key, image: option?.image ?? list[0].image ?? "", count: list.length, startsAt: lowest }];
-  }), [groupItems, config]);
-
-
   // Each screen starts at its top.
-  const screen = entree ?? group ?? "bases";
+  const screen = entree ?? "bases";
   useEffect(() => {
     // Including the way back: leaving a build lands at the top of the page.
     if (!document.documentElement.classList.contains("native-restoring")) window.scrollTo({ top: 0, behavior: "instant" });
   }, [screen]);
 
-  const open = (key: "build" | "menu", value: string) => slideForward(() => router.push(`${pathname}?${key}=${value}`, { scroll: false }));
+  const open = (base: BuildEntree) => slideForward(() => router.push(`${pathname}?build=${base}`, { scroll: false }));
   const back = () => {
     if (window.history.length > 1) slideBack(() => router.back());
     else router.replace(pathname, { scroll: false });
@@ -129,37 +92,6 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
   const confirmAdded = () => dismissLastAddedPreview();
   const finishBuild = useFinishBuild(Boolean(entree));
   const addBuild = (built: CartItem) => requestAddItems([built], () => { confirmAdded(); finishBuild(); });
-
-  const source = (row: MenuItem) => {
-    const item = byId.get(row.id ?? row.name) ?? row;
-    const variant = item.variants?.find((v) => v.id === (row.variants?.length === 1 ? row.variants[0].id : row.defaultVariantId)) ?? item.variants?.find((v) => v.id === item.defaultVariantId) ?? item.variants?.[0];
-    return { item, variant };
-  };
-  const inCart = (row: MenuItem) => {
-    const { item, variant } = source(row);
-    return getMatchingItem({ restaurantId: id, itemId: item.id ?? item.name, variantId: variant?.id });
-  };
-  const openItem = (row: MenuItem) => {
-    const { item, variant } = source(row);
-    void openPreview(id, item, variant?.id);
-  };
-  const addOne = (row: MenuItem) => {
-    const match = inCart(row);
-    if (match) {
-      updateQuantity(match.id, match.quantity + 1, { markAsJustAdded: true });
-      dismissLastAddedPreview();
-      trackAddToCart(getCartItemAddToCartAnalytics(match, 1));
-      return;
-    }
-    const { item, variant } = source(row);
-    const added: CartItem = {
-      id: crypto.randomUUID(),
-      restaurantId: id,
-      itemId: item.id ?? item.name,
-      ...buildStandardCartItemPayload({ item, selectedVariant: variant, quantity: 1, nutritionPerItem: resolveMenuItemVariantNutrition(item, variant) }),
-    };
-    requestAddItem(added, confirmAdded);
-  };
 
   if (entree) {
     return (
@@ -180,25 +112,11 @@ export default function NativeChipotlePage({ restaurantData }: { restaurantData:
     );
   }
 
-  if (group) {
-    return (
-      <>
-        <ExploreCategoryPage
-          restaurantId={id} restaurantName={name} restaurantLogo={logo} current={group} sizePreference={menuSizeSelector?.enabled ? menuSizeSelector.defaultValue : undefined}
-          sections={readyMade.map((card) => ({ id: card.id, label: card.label, items: groupItems[card.id] }))}
-          onPick={(next) => router.replace(`${pathname}?menu=${next}`, { scroll: false })} onBack={back}
-          inCart={inCart} onOpen={openItem} onAdd={addOne} onRemove={(match) => updateQuantity(match.id, match.quantity - 1)}
-        />
-        <NativeOrderBar restaurantId={id} />
-      </>
-    );
-  }
-
-  // Everything else is the page every restaurant has: picks, Saved / Recent, search and the ranked Full menu.
+  // Everything else is the page every restaurant has: Saved / Recent, search and the ranked Full menu.
   return (
     <NativeRestaurantPage
-      restaurantData={restaurantData} ingredientItems={ingredientItems} ownExplore
-      builderSection={<ChipotleBasePicker bases={bases} readyMade={readyMade} onBuild={(base) => open("build", base)} onMenu={(key) => open("menu", key)} />}
+      restaurantData={restaurantData} ingredientItems={ingredientItems}
+      builderSection={<ChipotleBasePicker bases={bases} onBuild={open} />}
     />
   );
 }

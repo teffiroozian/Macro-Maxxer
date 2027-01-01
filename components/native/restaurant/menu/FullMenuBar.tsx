@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
-import { ArrowDown, ArrowUp, Droplet, Drumstick, Flame, LayoutGrid, LayoutList, Leaf, ListOrdered, Rows3, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
+import { ArrowDown, ArrowUp, Droplet, Drumstick, Flame, LayoutList, Leaf, ListOrdered, SlidersHorizontal, Wheat, Zap, type LucideIcon } from "lucide-react";
 import { getNaturalRankDirection, getRankState, isDefaultOrderSort, SORT_OPTION_VALUES, toRankSort, type RankMetric, type SortOption } from "@/lib/menuSections/sortOptions";
-import type { MenuLayout } from "./MenuDisplaySheet";
 
 const SORTS: { metric: RankMetric; name: string; Icon: LucideIcon }[] = [
   { metric: "protein", name: "protein", Icon: Drumstick },
@@ -15,17 +14,15 @@ const sortLabel = (metric: RankMetric, name: string, direction: "highest" | "low
   metric === "protein-score" ? (direction === "highest" ? "Protein Score" : "Low Protein Score") : `${direction === "highest" ? "High" : "Low"} ${name}`;
 
 // The Full menu's bar (F1, Tef 2026-12-15): the search page's scrolling sort chips, then the count in
-// plain grey with Grid, Categories and Nutrition on the right. Tapping the active chip flips high/low.
-export default function FullMenuBar({ count, total, noun = "items", sort, hasFiber, nutritionCount, layout, onSort, onLayout, onCategories, onNutrition }: {
+// plain grey with Categories and Nutrition on the right. Tapping the active chip flips high/low.
+export default function FullMenuBar({ count, total, noun = "items", sort, hasFiber, nutritionCount, onSort, onCategories, onNutrition }: {
   count: number;
   total?: number;
   noun?: string;
   sort: SortOption;
   hasFiber: boolean;
   nutritionCount: number;
-  layout: MenuLayout;
   onSort: (sort: SortOption) => void;
-  onLayout: (layout: MenuLayout) => void;
   onCategories: () => void;
   onNutrition: () => void;
 }) {
@@ -41,7 +38,6 @@ export default function FullMenuBar({ count, total, noun = "items", sort, hasFib
   }, [sort]);
   const chip = (on: boolean) => `relative flex h-10 shrink-0 cursor-pointer items-center gap-[7px] whitespace-nowrap rounded-full px-3.5 text-[15px] font-bold transition-colors duration-150 motion-reduce:transition-none focus-ring ${on ? "bg-accent-strong text-white shadow-[0_4px_10px_rgb(4_120_87/0.25)] dark:bg-accent-strong dark:text-white" : "text-slate-800 active:bg-slate-900/[.06] dark:text-slate-200 dark:active:bg-surface-hover"}`;
   const round = "relative flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-slate-100 text-slate-700 active:bg-slate-200 dark:bg-surface-hover dark:text-slate-200 focus-ring";
-  const Layout = layout === "grid" ? Rows3 : LayoutGrid;
   return (
     <div role="toolbar" aria-label="Menu controls" className="pb-1.5 pt-1">
       <div className="mx-3 flex rounded-[26px] bg-surface-card p-[5px] shadow-[0_0_0_1px_rgb(0_0_0/0.05),0_4px_14px_rgb(15_23_42/0.08)] dark:shadow-[0_0_0_1px_var(--border-hairline)]">
@@ -68,9 +64,6 @@ export default function FullMenuBar({ count, total, noun = "items", sort, hasFib
         <p role="status" className="min-w-0 flex-1 truncate text-[14px] font-medium text-slate-500 dark:text-slate-400">
           {total !== undefined && total !== count ? `${count} of ${total} ${noun}` : `${count} ${count === 1 ? noun.replace(/s$/, "") : noun}`}
         </p>
-        <button type="button" aria-label={layout === "grid" ? "Show as list" : "Show as grid"} onClick={() => onLayout(layout === "grid" ? "list" : "grid")} className={round}>
-          <Layout size={18} strokeWidth={2.2} aria-hidden="true" />
-        </button>
         <button type="button" aria-haspopup="dialog" aria-label="Categories" onClick={onCategories} className={round}>
           <LayoutList size={18} strokeWidth={2.2} aria-hidden="true" />
         </button>

@@ -3,12 +3,11 @@ import type { ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 import { useSectionOpen } from "@/hooks/useSectionOpen";
 
-// One white section on a restaurant page (Featured picks, Build your own,
-// Explore the menu). Shared by every restaurant page so spacing stays the same
+// One white section on a restaurant page (Build your own). Shared by every restaurant page so spacing stays the same
 // everywhere. Tapping the title folds it; `section` names what is remembered.
 export default function RestaurantPanel({ id, section, title, children, bleed = false }: {
   id: string;
-  section: "picks" | "build" | "explore";
+  section: "build";
   title: string;
   children: ReactNode;
   // Content runs edge to edge (a carousel), so only the title is inset.

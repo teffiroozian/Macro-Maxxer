@@ -2,12 +2,12 @@ import { useSyncExternalStore } from "react";
 import { SORT_OPTION_VALUES, type SortOption } from "@/lib/menuSections/sortOptions";
 
 // App preferences set on the Profile page, kept on the device.
-export type Preferences = { defaultSort: SortOption; showProteinScore: boolean };
+export type Preferences = { defaultSort: SortOption };
 
 const KEY = "macro-maxxer:preferences";
 const EVENT = "macro-maxxer:preferences";
 
-export const DEFAULT_PREFERENCES: Preferences = { defaultSort: SORT_OPTION_VALUES.HIGHEST_PROTEIN, showProteinScore: true };
+export const DEFAULT_PREFERENCES: Preferences = { defaultSort: SORT_OPTION_VALUES.HIGHEST_PROTEIN };
 
 // The sorts a menu can open with, in the order the Profile page lists them.
 export const DEFAULT_SORT_CHOICES: { value: SortOption; label: string }[] = [
@@ -23,7 +23,7 @@ function parse(raw: string | null): Preferences {
   try {
     const data = raw ? JSON.parse(raw) : {};
     const sort = DEFAULT_SORT_CHOICES.some((c) => c.value === data?.defaultSort) ? data.defaultSort : DEFAULT_PREFERENCES.defaultSort;
-    return { defaultSort: sort, showProteinScore: typeof data?.showProteinScore === "boolean" ? data.showProteinScore : true };
+    return { defaultSort: sort };
   } catch {
     return DEFAULT_PREFERENCES;
   }

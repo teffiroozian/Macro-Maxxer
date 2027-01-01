@@ -12,7 +12,7 @@ import type { IngredientItem, ItemVariant, MenuItem, ResolvedAddonGroups, Restau
 import type { Nutrition } from "@/types/nutrition";
 import { NO_DRINK_OPTION, NO_SIDE_OPTION } from "@/lib/comboMeals";
 import { getDefaultVariantId } from "@/lib/menuItemCalculations";
-import { NativeDiffToggle, optionsTitle } from "./NativeChoiceLayout";
+import { optionsTitle } from "./NativeChoiceLayout";
 import NativeComboPicker from "./NativeComboPicker";
 import type { CustomizeHandlers } from "./NativeCustomizeGroup";
 import NativeCustomizePage from "./NativeCustomizePage";
@@ -125,7 +125,6 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     setCustomizeTab((t) => ({ id: tabId, seq: t.seq + 1 }));
     setCustomizeOpen(true);
   };
-  const [compareOptions, setCompareOptions] = useState(false);
   const factsTrigger = useRef<HTMLElement | null>(null);
   // Snapshot of the starting configuration (the saved cart item when editing).
   const [baselineCounts] = useState(() => ({ ...p.ingredientCounts }));
@@ -352,8 +351,7 @@ export default function NativeItemDetails(p: NativeItemDetailsProps) {
     const optionsLabel = optionsTitle(item, p.variants!);
     sections.push({
       key: "options", title: optionsLabel,
-      sub: <NativeDiffToggle on={compareOptions} onToggle={() => setCompareOptions((v) => !v)} />,
-      node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} label={optionsLabel} compare={compareOptions} />,
+      node: <NativeVariantRail item={item} variants={p.variants!} selectedId={p.selectedVariantId} onSelect={p.onSelectVariant} fallbackImage={p.image} label={optionsLabel} />,
     });
   }
   const slices = p.slices;

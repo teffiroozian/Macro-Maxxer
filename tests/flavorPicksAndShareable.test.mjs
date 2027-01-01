@@ -18,10 +18,11 @@ test("13+ pieces are group size; 12-count and 10-piece orders are not", () => {
   assert.equal(isGroupSizeItem("10 Boneless Wings"), false);
 });
 
-test("Wingstop's 15 and 20 piece orders move to its group packs section", () => {
+test("Wingstop's 15 and 20 piece orders leave the menu as group food", () => {
   for (const name of ["20 Boneless Wings", "15 Classic Wings", "20 Crispy Tenders"]) {
-    assert.equal(getPrimaryMenuCategory(byName(name)), "wing group packs", name);
+    assert.equal(byName(name).sourceOnly, true, name);
   }
+  assert.ok(!byName("10 Boneless Wings").sourceOnly);
   assert.equal(getPrimaryMenuCategory(byName("10 Boneless Wings")), "wings by the piece");
 });
 
