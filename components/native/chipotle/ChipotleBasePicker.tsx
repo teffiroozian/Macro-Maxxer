@@ -3,24 +3,19 @@ import { card, pressable } from "@/components/native/saved/savedStyles";
 import { MacroStack } from "@/components/native/kit/MacroDisplay";
 import RestaurantItemImage from "@/components/ui/RestaurantItemImage";
 import type { CoreMacros } from "@/types/nutrition";
-import { ExploreGrid } from "@/components/native/restaurant/RestaurantCategories";
 import RestaurantPanel from "@/components/native/restaurant/RestaurantPanel";
-import type { BuildEntree, ReadyMadeGroup } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
+import type { BuildEntree } from "@/lib/restaurantBuilders/chipotle/orderingPlans";
 import { roundCalories } from "@/lib/calorieRounding";
 
 export type BaseCard<Id extends string = BuildEntree> = { id: Id; label: string; image: string; startsAt: CoreMacros | null; includes: string; startsLabel?: string; note?: string };
-export type ReadyMadeCard<Id extends string = ReadyMadeGroup> = { id: Id; label: string; image: string; count: number; startsAt: CoreMacros | null };
 
-// Each base opens the builder; each ready-made group lists its items.
+// Each base opens the builder.
 // Shared by Chipotle and every imported builder restaurant (CAVA and later).
-export default function ChipotleBasePicker<B extends string = BuildEntree, R extends string = ReadyMadeGroup>({ bases, readyMade, onBuild, onMenu }: {
+export default function ChipotleBasePicker<B extends string = BuildEntree>({ bases, onBuild }: {
   bases: BaseCard<B>[];
-  readyMade: ReadyMadeCard<R>[];
   onBuild: (id: B) => void;
-  onMenu: (id: R) => void;
 }) {
   return (
-    <>
       <RestaurantPanel id="chipotle-bases" section="build" title="Build your own">
         <ul className="grid grid-cols-2 gap-2.5">
           {bases.map((base) => (
@@ -39,13 +34,6 @@ export default function ChipotleBasePicker<B extends string = BuildEntree, R ext
           ))}
         </ul>
       </RestaurantPanel>
-
-      {readyMade.length ? (
-        <RestaurantPanel id="chipotle-explore-menu" section="explore" title="Explore the menu">
-          <ExploreGrid items={readyMade.map((group) => ({ id: group.id, label: group.label, count: group.count, image: group.image }))} onPick={(id) => onMenu(id as R)} />
-        </RestaurantPanel>
-      ) : null}
-    </>
   );
 }
 
