@@ -160,6 +160,34 @@ export function stepCount(selection: BundleSelection, slot: BundleSlot, itemId: 
   return { ...selection, [slot.id]: picks };
 }
 
+// From this many on, one tap on a flavor fills the pick instead of adding one piece (10 wings = 1 tap).
+export const FILL_FROM = 5;
+export const fillsWithOneTap = (slot: BundleSlot) => slot.kind === "mix" && (slot.quantity ?? 1) >= FILL_FROM;
+
+// A new flavor takes whatever is still open; once the pick is full, the flavors share it evenly
+// (10 wings: 10, then 5 + 5, then 4 + 3 + 3). The stepper still moves single pieces.
+export function fillFlavor(selection: BundleSelection, slot: BundleSlot, itemId: string): BundleSelection {
+  const total = slot.quantity ?? 1;
+  const cap = slot.maxPerOption ?? total;
+  const picks = Object.fromEntries(Object.entries(selection[slot.id] ?? {}).filter(([, count]) => count > 0));
+  if (picks[itemId]) return selection;
+  if (slotKindLimit(slot) === 1) return { ...selection, [slot.id]: { [itemId]: Math.min(total, cap) } };
+  if (isKindLimitReached(selection, slot)) return selection;
+  const open = total - slotPicked(selection, slot.id);
+  if (open > 0) return { ...selection, [slot.id]: { ...picks, [itemId]: Math.min(open, cap) } };
+  return { ...selection, [slot.id]: shareEvenly([...Object.keys(picks), itemId], total, cap) };
+}
+
+// Taking a flavor out hands its pieces to the ones left.
+export function dropFlavor(selection: BundleSelection, slot: BundleSlot, itemId: string): BundleSelection {
+  const left = Object.keys(selection[slot.id] ?? {}).filter((id) => id !== itemId && selection[slot.id][id] > 0);
+  const total = slot.quantity ?? 1;
+  return { ...selection, [slot.id]: shareEvenly(left, total, slot.maxPerOption ?? total) };
+}
+
+const shareEvenly = (ids: string[], total: number, cap: number) =>
+  Object.fromEntries(ids.map((id, index) => [id, Math.min(cap, Math.floor(total / ids.length) + (index < total % ids.length ? 1 : 0))] as const).filter(([, count]) => count > 0));
+
 export function isDefaultSelection(slots: BundleSlot[], selection: BundleSelection, options: { startEmpty?: boolean } = {}) {
   const base = defaultBundleSelection(slots, options);
   return slots.every((slot) => JSON.stringify(Object.entries(base[slot.id]).sort()) === JSON.stringify(Object.entries(selection[slot.id] ?? {}).sort()));

@@ -1,3 +1,4 @@
+import { cartItemPortion } from "@/lib/pizzaPortions";
 import { useMemo, useState } from "react";
 import { resolvePanelIngredients } from "@/components/ItemDetailsPanel";
 import type { CartItem } from "@/types/cart";
@@ -82,7 +83,7 @@ export function useItemCustomizationState({
         ? initialVariantId ?? defaultVariantId
         : defaultVariantId
   );
-  const [quantity, setQuantity] = useState(editingCartItem?.quantity ?? 1);
+  const [quantity, setQuantity] = useState(editingCartItem && !cartItemPortion(editingCartItem) ? editingCartItem.quantity : 1);
   const [selectedAddons, setSelectedAddons] = useState<Partial<Record<string, MenuItem>>>(() =>
     getSelectedAddonsFromSelection(item, addons, editingCartItem?.selection)
   );

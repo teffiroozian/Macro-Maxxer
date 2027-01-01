@@ -6,7 +6,8 @@ import { getDisplayVariantLabel } from "@/lib/menuItemCard/titlePresentation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { resolvePanelIngredientTabs } from "@/lib/itemDetails/ingredientResolution";
 import { ingredientResets } from "@/components/native/item/nativeItemModel";
-import { cartItemPortion, countToppings, estimateFor, partialPortion, portionFactor, scaleNutrition, sliceCountOf } from "@/lib/pizzaPortions";
+import { resolveReadyMadeBuild } from "@/lib/restaurantImports/readyMadeBuilds";
+import { countToppings, estimateFor, openedPortion, partialPortion, portionFactor, scaleNutrition, sliceCountOf } from "@/lib/pizzaPortions";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft, Pencil, Utensils, X } from "lucide-react";
 import ItemDetailsPanel, {
@@ -873,8 +874,8 @@ export default function ItemRouteModal({
 
     // Pizzas: how many slices of the pizza (undefined = the whole pizza), and whether the total is our estimate.
     const sliceTotal = sliceCountOf(selectedVariant);
-    const [slicePick, setSlicePick] = useState<number | undefined>(() =>
-        editingCartItem ? cartItemPortion(editingCartItem)?.slices : undefined,
+    const [{ slices: slicePick, times: sliceTimes }, setSlices] = useState<{ slices?: number; times: number }>(() =>
+        editingCartItem ? openedPortion(editingCartItem) : { times: 1 },
     );
     const slicePortion = partialPortion(slicePick, sliceTotal);
     const estimate = useMemo(() => {
@@ -1660,7 +1661,7 @@ export default function ItemRouteModal({
         item,
         ingredients,
         // Part of a pizza is one line of that part: its numbers are the share of the pizza as built.
-        quantity: slicePortion ? 1 : quantity,
+        quantity: slicePortion ? sliceTimes : quantity,
         editingCartItem,
         onUpdateItem: savedItem?.onUpdate,
         standard: {
@@ -1708,6 +1709,11 @@ export default function ItemRouteModal({
     // opens in the real builder with its ingredients already picked, not in
     // this review sheet. Saved-page edits keep the sheet: they save to the
     // saved item, not the order.
+    // The same goes for CAVA's ready-made bowls and pitas.
+    const readyMade = useMemo(
+        () => (IS_CAPACITOR_BUILD && menuItems ? resolveReadyMadeBuild(restaurantId, item, menuItems) : undefined),
+        [restaurantId, item, menuItems],
+    );
     const nativeBuilderEntree = chipotleBuildConfiguration.selectedEntree;
     const nativeBuilderUrl =
         IS_CAPACITOR_BUILD &&
@@ -1719,7 +1725,11 @@ export default function ItemRouteModal({
                       ? `edit=${encodeURIComponent(editingCartItem.id)}`
                       : `preset=${encodeURIComponent(item.id ?? item.name)}`
               }`
-            : null;
+            : IS_CAPACITOR_BUILD && readyMade && !savedItem
+              ? `${restaurantPath}?build=${encodeURIComponent(readyMade.builder.id ?? "")}&${
+                    editingCartItem ? `edit=${encodeURIComponent(editingCartItem.id)}` : `preset=${encodeURIComponent(item.id ?? item.name)}`
+                }`
+              : null;
     const redirectedToBuilder = useRef(false);
     useEffect(() => {
         if (!nativeBuilderUrl || redirectedToBuilder.current) return;
@@ -1911,7 +1921,7 @@ export default function ItemRouteModal({
                         nutrition={nutrition}
                         quantity={quantity}
                         onQuantityChange={setQuantity}
-                        slices={sliceTotal ? { of: sliceTotal, picked: slicePortion?.slices ?? sliceTotal, onPick: (n) => setSlicePick(n >= sliceTotal ? undefined : n) } : undefined}
+                        slices={sliceTotal ? { of: sliceTotal, picked: slicePortion?.slices ?? sliceTotal, times: sliceTimes, onPick: (n) => setSlices({ slices: n >= sliceTotal ? undefined : n, times: 1 }) } : undefined}
                         estimate={estimate}
                         isEditing={Boolean(editingCartItem)}
                         combo={{

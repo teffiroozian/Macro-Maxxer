@@ -6,8 +6,8 @@ import { useMemo, useState } from "react";
 import NativeItemTopBar, { useItemTopBar } from "./NativeItemTopBar";
 import restaurantIndex from "@/data/restaurants/index.json";
 import {
-  bundleRemaining, bundleTotal, defaultBundleSelection, isBundleComplete, isDefaultSelection,
-  isKindLimitReached, isSlotFull, optionLabel, resolveBundleSlots, setChoice, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
+  bundleRemaining, bundleTotal, defaultBundleSelection, dropFlavor, fillFlavor, fillsWithOneTap, isBundleComplete, isDefaultSelection,
+  isKindLimitReached, isSlotFull, optionLabel, resolveBundleSlots, setChoice, slotKindLimit, slotPicked, stepCount, type BundleSelection, type ResolvedBundleSlot,
 } from "@/lib/bundles";
 import type { MenuItem } from "@/types/menu";
 import type { Nutrition } from "@/types/nutrition";
@@ -33,7 +33,11 @@ const plural = (n: number, word: string) => `${n} ${word.toLowerCase()}${n === 1
 // Counter rows: mix slots (pick N in any mix) and add-ons (any number, start at 0).
 // Tapping a row adds one; the S4 stepper adds or takes away. Once the slot is full, or its flavor
 // limit is reached ("up to 2 flavors"), rows not yet picked can't be added (Tef, 2026-12-14).
-function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; selection: BundleSelection; onStep: (itemId: string, delta: 1 | -1) => void }) {
+// Big picks (5+, wings) fill with one tap: a flavor takes them all, a second splits them, and tapping a
+// picked flavor takes it back out.
+function CounterRows({ slot, selection, onStep, onFlavor }: { slot: ResolvedBundleSlot; selection: BundleSelection; onStep: (itemId: string, delta: 1 | -1) => void; onFlavor: (itemId: string, on: boolean) => void }) {
+  const fills = fillsWithOneTap(slot);
+  const swaps = slotKindLimit(slot) === 1;
   const [expanded, setExpanded] = useState(false);
   const picks = selection[slot.id] ?? {};
   const full = isSlotFull(selection, slot);
@@ -43,16 +47,19 @@ function CounterRows({ slot, selection, onStep }: { slot: ResolvedBundleSlot; se
     <div className="flex flex-col gap-2 px-5">
       {visible.map((option) => {
         const count = picks[option.id] ?? 0;
-        const blocked = full || (count === 0 && limited) || (slot.maxPerOption ? count >= slot.maxPerOption : false);
+        const maxed = slot.maxPerOption ? count >= slot.maxPerOption : false;
+        const blocked = fills && count === 0 ? limited && !swaps : full || (count === 0 && limited) || maxed;
+        const tappable = fills ? count > 0 || !blocked : !blocked;
+        const add = () => (fills && count === 0 ? onFlavor(option.id, true) : onStep(option.id, 1));
         return (
-          <div key={option.id} onClick={(event) => { if (!blocked && !(event.target as HTMLElement).closest("button")) onStep(option.id, 1); }}
-            className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING} ${blocked ? "" : "cursor-pointer active:scale-[.99]"} ${blocked && count === 0 ? "opacity-50" : ""}`}>
+          <div key={option.id} onClick={(event) => { if (!tappable || (event.target as HTMLElement).closest("button")) return; if (fills && count > 0) onFlavor(option.id, false); else add(); }}
+            className={`flex min-h-16 items-center gap-3 rounded-[18px] bg-white p-[10px] dark:bg-surface-card ${ringTransition} ${count > 0 ? CARD_RING_SELECTED : CARD_RING} ${tappable ? "cursor-pointer active:scale-[.99]" : ""} ${blocked && count === 0 ? "opacity-50" : ""}`}>
             <NativeImageWell src={option.item.image} presentation={option.item.imagePresentation} className="size-12 flex-none rounded-xl p-1" />
             <span className="flex min-w-0 flex-1 flex-col gap-2">
               <span className="line-clamp-2 font-heading text-[13px] font-bold leading-[1.2] text-slate-900 dark:text-slate-50">{option.item.name}</span>
               <NativeMacroLine macros={toMacros(option.nutrition)} align="start" />
             </span>
-            <Stepper name={option.item.name} count={count} max={blocked ? count : Number.POSITIVE_INFINITY} onDecrement={() => onStep(option.id, -1)} onIncrement={() => onStep(option.id, 1)} />
+            <Stepper name={option.item.name} count={count} max={blocked ? count : Number.POSITIVE_INFINITY} onDecrement={() => onStep(option.id, -1)} onIncrement={add} />
           </div>
         );
       })}
@@ -294,8 +301,9 @@ export default function NativeBundleDetails({ restaurantId, restaurantName, item
           return (
             <NativeSectionCard key={slot.id} step={index + 1} title={slot.label}
               aside={slot.kind === "mix" ? `${picked} of ${slot.quantity ?? 1}` : "Optional"}>
-              {slot.kind === "mix" ? <Pips picked={picked} total={slot.quantity ?? 1} /> : null}
-              <CounterRows slot={slot} selection={selection} onStep={step} />
+              {slot.kind === "mix" && !fillsWithOneTap(slot) ? <Pips picked={picked} total={slot.quantity ?? 1} /> : null}
+              {fillsWithOneTap(slot) ? <p className="px-5 text-[12.5px] text-slate-500 dark:text-slate-400">{slotKindLimit(slot) === 1 ? `One tap picks all ${slot.quantity}.` : `One tap fills all ${slot.quantity}. Tap another to split them.`}</p> : null}
+              <CounterRows slot={slot} selection={selection} onStep={step} onFlavor={(id, on) => setSelection((s) => (on ? fillFlavor : dropFlavor)(s, slot, id))} />
             </NativeSectionCard>
           );
         })}

@@ -56,6 +56,9 @@ export type OrderingPlan = {
   id: string;
   label?: string;
   baseNutrition: Nutrition;
+  // The base also carries a ready-made item's rounding (a few calories either way), so with nearly
+  // everything taken out a total can dip under zero; it then reads zero.
+  carriesRounding?: boolean;
   groups: OrderingGroup[];
   // The meal is only whole with its mains (Panda Bowl = base + entrée): "starts at" counts them too.
   startsAsMeal?: boolean;

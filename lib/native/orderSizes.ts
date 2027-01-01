@@ -2,6 +2,7 @@ import { findCartMenuItem, getCartRestaurantMenu } from "@/lib/cart/cartItemLook
 import { buildStandardCartItemPayload } from "@/lib/cart/standardItemConfiguration";
 import { personalSizes, recipeSizes } from "@/lib/native/linkedSizes";
 import { resolveMenuItemVariantNutrition } from "@/lib/nutrition";
+import { cartItemPortion } from "@/lib/pizzaPortions";
 import type { CartItem } from "@/types/cart";
 import type { ItemVariant, MenuItem } from "@/types/menu";
 
@@ -11,6 +12,8 @@ import type { ItemVariant, MenuItem } from "@/types/menu";
 function sourceOf(item: CartItem): MenuItem | null {
   if (item.customizations?.length) return null;
   const selection = item.selection as { type?: string; optionSelections?: unknown[] } | undefined;
+  // Slices of a pizza show how many ("3 of 8 slices"), which a size switch would turn into whole pizzas.
+  if (cartItemPortion(item)) return null;
   if (selection && (selection.type !== "standard" || selection.optionSelections?.length)) return null;
   const menu = getCartRestaurantMenu(item.restaurantId);
   const found = menu ? findCartMenuItem(menu, item.itemId) : null;

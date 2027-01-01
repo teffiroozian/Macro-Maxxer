@@ -66,7 +66,7 @@ function ChangeList({ changes, onReset }: { changes: ItemChange[]; onReset?: () 
 export default function NativeOrderIsland({ perItem, coverage, quantity, onQuantityChange, label, disabled, onSubmit, onRemove, portion, estimated, changes = [], onResetChanges }: {
   perItem: Macros; coverage?: NutritionCoverageTotals; quantity: number; onQuantityChange: (next: number) => void; label: string; disabled: boolean; onSubmit: () => void;
   // Part of a pizza: totals are that share of it, and there's no quantity (one line of slices).
-  portion?: { slices: number; of: number };
+  portion?: { slices: number; of: number; times?: number };
   estimated?: boolean;
   // What differs from the item as it comes; Reset puts it back.
   changes?: ItemChange[];
@@ -75,7 +75,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
   onRemove?: () => void;
 }) {
   const removes = quantity <= 1 && Boolean(onRemove);
-  const factor = portion ? portion.slices / portion.of : quantity;
+  const factor = portion ? (portion.slices / portion.of) * (portion.times ?? 1) : quantity;
   const total = scaleMacros(perItem, factor);
   return (
     <div className={`${islandOnPage} ${islandCard}`}>
@@ -90,7 +90,7 @@ export default function NativeOrderIsland({ perItem, coverage, quantity, onQuant
       )}
       {portion || estimated ? (
         <p className="-mt-1 text-center text-[11px] font-semibold text-slate-400">
-          {[portion ? `${portion.slices} of ${portion.of} slices` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
+          {[portion ? `${portion.slices} of ${portion.of} slices${(portion.times ?? 1) > 1 ? ` × ${portion.times}` : ""}` : "", estimated ? "Estimated" : ""].filter(Boolean).join(" · ")}
         </p>
       ) : null}
       <div className="flex gap-1.5">
