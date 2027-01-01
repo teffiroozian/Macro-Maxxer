@@ -12,19 +12,27 @@ export function useRubberBand(ref: RefObject<HTMLElement | null>, active = true,
   useEffect(() => {
     const node = ref.current;
     if (!active || !node) return;
+    let startX = 0;
     let startY = 0;
+    let sideways: boolean | null = null;
     let pulling = false;
     let skip = false;
     const start = (event: TouchEvent) => {
       skip = Boolean(inner?.current && event.target instanceof Node && inner.current.contains(event.target));
       if (skip) return;
+      startX = event.touches[0].clientX;
       startY = event.touches[0].clientY;
+      sideways = null;
       pulling = false;
       node.style.transition = "none";
     };
     const move = (event: TouchEvent) => {
       if (skip) return;
+      const dx = event.touches[0].clientX - startX;
       const dy = event.touches[0].clientY - startY;
+      // A sideways drag belongs to a row inside that scrolls across (nutrient chips): leave it alone.
+      if (sideways === null) sideways = Math.abs(dx) > Math.abs(dy);
+      if (sideways) return;
       const room = node.scrollHeight - node.clientHeight;
       const atTop = node.scrollTop <= 0;
       const atEnd = node.scrollTop >= room - 1;
